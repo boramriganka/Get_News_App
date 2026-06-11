@@ -1,20 +1,21 @@
 import React from 'react';
 import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
-import blogPosts, { formatPostDate } from '../../data/blogPosts';
+import blogPosts, { formatPostDate, postReadingTime } from '../../data/blogPosts';
 import useScrollReveal from '../../hooks/useScrollReveal';
 
 const PageContainer = styled.div`
-  padding: 3rem 1.5rem;
-  max-width: 1280px;
+  padding: 3.5rem 1.5rem;
+  max-width: 1200px;
   margin: 0 auto;
 `;
 
 const BackLink = styled(Link)`
-  font-size: 0.8rem;
-  font-weight: 800;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   color: ${({ theme }) => theme.textSecondary};
   transition: color 0.2s;
 
@@ -24,9 +25,10 @@ const BackLink = styled(Link)`
 `;
 
 const Title = styled.h1`
-  font-size: clamp(2.5rem, 7vw, 5rem);
-  letter-spacing: -0.04em;
-  margin: 2rem 0 1rem;
+  font-size: clamp(2.4rem, 6vw, 4.8rem);
+  font-weight: 460;
+  letter-spacing: -0.03em;
+  margin: 2.5rem 0 0.75rem;
 
   em {
     color: ${({ theme }) => theme.accent};
@@ -35,87 +37,107 @@ const Title = styled.h1`
 `;
 
 const Count = styled.p`
-  color: ${({ theme }) => theme.textSecondary};
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
   font-weight: 500;
-  margin-bottom: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-bottom: 3.5rem;
 `;
 
-const Grid = styled.div`
+const Row = styled(Link)`
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 3rem 2rem;
+  grid-template-columns: 4rem 1fr auto;
+  align-items: baseline;
+  gap: 2rem;
+  padding: 1.6rem 0.5rem 1.6rem 0;
+  border-top: 1px solid ${({ theme }) => theme.border};
+  transition: padding-left 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), background 0.3s;
 
-  @media (max-width: 1024px) {
-    grid-template-columns: repeat(2, 1fr);
+  &:last-child {
+    border-bottom: 1px solid ${({ theme }) => theme.border};
   }
 
-  @media (max-width: 700px) {
-    grid-template-columns: 1fr;
-  }
-`;
-
-const Card = styled(Link)`
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid ${({ theme }) => theme.border};
-
-  &:hover .tag-cover {
-    transform: scale(1.03);
+  &:hover {
+    padding-left: 1rem;
+    background: ${({ theme }) => theme.surface};
   }
 
   &:hover h3 {
     color: ${({ theme }) => theme.accent};
   }
+
+  @media (max-width: 800px) {
+    grid-template-columns: 2.6rem 1fr;
+    gap: 1rem;
+  }
 `;
 
-const CoverWrap = styled.div`
+const RowNumber = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: ${({ theme }) => theme.textSecondary};
+`;
+
+const RowBody = styled.div`
+  min-width: 0;
+`;
+
+const RowTitle = styled.h3`
+  font-size: clamp(1.3rem, 2.4vw, 1.9rem);
+  font-weight: 480;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  transition: color 0.25s;
+`;
+
+const RowExcerpt = styled.p`
+  font-family: var(--font-read);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-top: 0.5rem;
+  max-width: 64ch;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
   overflow: hidden;
-  border-radius: 2px;
-  aspect-ratio: 16 / 10;
+
+  @media (max-width: 800px) {
+    display: none;
+  }
 `;
 
-const Cover = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['$cover'].includes(prop),
-})`
-  width: 100%;
-  height: 100%;
-  background: ${({ $cover }) => $cover};
-  transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
-`;
-
-const Meta = styled.p`
-  font-size: 0.75rem;
-  font-weight: 800;
+const RowMeta = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
   color: ${({ theme }) => theme.textSecondary};
-`;
+  white-space: nowrap;
 
-const PostTitle = styled.h3`
-  font-size: 1.4rem;
-  line-height: 1.15;
-  transition: color 0.2s;
-`;
-
-const Excerpt = styled.p`
-  font-size: 0.95rem;
-  color: ${({ theme }) => theme.textSecondary};
-  line-height: 1.7;
+  @media (max-width: 800px) {
+    grid-column: 2;
+    margin-top: 0.5rem;
+  }
 `;
 
 const Empty = styled.p`
   font-size: 1.5rem;
-  opacity: 0.4;
+  opacity: 0.5;
   font-family: var(--font-serif);
   font-style: italic;
   padding: 4rem 0;
 `;
 
+const fmt3 = (n) => String(n).padStart(3, '0');
+
 const TagPage = () => {
   const { tag } = useParams();
-  const gridRef = useScrollReveal();
+  const listRef = useScrollReveal();
   const decoded = decodeURIComponent(tag || '');
   const posts = blogPosts.filter((p) =>
     p.tags.some((t) => t.toLowerCase() === decoded.toLowerCase())
@@ -126,29 +148,31 @@ const TagPage = () => {
 
   return (
     <PageContainer>
-      <BackLink to="/">← All writing</BackLink>
+      <BackLink to="/">Back to the index</BackLink>
       <Title>
         Tagged <em>{displayTag}</em>
       </Title>
       <Count>
-        {posts.length} {posts.length === 1 ? 'post' : 'posts'}
+        {posts.length} {posts.length === 1 ? 'essay' : 'essays'}
       </Count>
 
       {posts.length === 0 ? (
         <Empty>Nothing written under this tag yet.</Empty>
       ) : (
-        <Grid ref={gridRef}>
-          {posts.map((post) => (
-            <Card key={post.slug} to={`/blog/${post.slug}`}>
-              <CoverWrap>
-                <Cover className="tag-cover" $cover={post.cover} />
-              </CoverWrap>
-              <Meta>{formatPostDate(post.date)}</Meta>
-              <PostTitle>{post.title}</PostTitle>
-              <Excerpt>{post.excerpt}</Excerpt>
-            </Card>
+        <div ref={listRef}>
+          {posts.map((post, i) => (
+            <Row key={post.slug} to={`/blog/${post.slug}`}>
+              <RowNumber>{fmt3(posts.length - i)}</RowNumber>
+              <RowBody>
+                <RowTitle>{post.title}</RowTitle>
+                <RowExcerpt>{post.excerpt}</RowExcerpt>
+              </RowBody>
+              <RowMeta>
+                {formatPostDate(post.date)} / {postReadingTime(post)} min
+              </RowMeta>
+            </Row>
           ))}
-        </Grid>
+        </div>
       )}
     </PageContainer>
   );

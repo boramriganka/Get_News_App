@@ -35,9 +35,9 @@ const NavInner = styled.div`
 
 const Logo = styled(Link)`
   font-family: var(--font-serif);
-  font-size: 1.75rem;
-  font-weight: 900;
-  letter-spacing: -0.05em;
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
   color: ${({ theme }) => theme.text};
   display: flex;
   align-items: center;
@@ -45,6 +45,7 @@ const Logo = styled(Link)`
 
   span {
     color: ${({ theme }) => theme.accent};
+    font-style: italic;
   }
 `;
 
@@ -71,13 +72,14 @@ const NavLinks = styled.div`
 const NavLink = styled(Link).withConfig({
   shouldForwardProp: (prop) => !['$active'].includes(prop),
 })`
-  font-size: 0.8rem;
-  font-weight: 800;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   color: ${({ theme, $active }) => $active ? theme.text : theme.textSecondary};
   padding: 1.5rem 0;
-  border-bottom: 2px solid ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  border-bottom: 1px solid ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
   transition: all 0.2s;
 
   &:hover {
@@ -152,7 +154,7 @@ const SearchInputLarge = styled.input`
   color: ${({ theme }) => theme.text};
   padding: 1rem 0;
   outline: none;
-  font-weight: 900;
+  font-weight: 500;
 
   &::placeholder {
     opacity: 0.2;

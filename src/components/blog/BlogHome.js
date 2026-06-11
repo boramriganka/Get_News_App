@@ -1,324 +1,380 @@
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
-import blogPosts, { AUTHOR, formatPostDate } from '../../data/blogPosts';
-import { estimateReadingTime } from '../../utils/readingTime';
+import blogPosts, { AUTHOR, formatPostDate, postReadingTime } from '../../data/blogPosts';
 import useScrollReveal from '../../hooks/useScrollReveal';
 
 const PageContainer = styled.div`
-  padding: 2rem 1.5rem;
-  max-width: 1280px;
+  padding: 0 1.5rem;
+  max-width: 1200px;
   margin: 0 auto;
 `;
 
 const Hero = styled.section`
-  padding: 4rem 0 5rem;
-  border-bottom: 1px solid ${({ theme }) => theme.border};
-  margin-bottom: 4rem;
+  padding: 6rem 0 4.5rem;
+
+  @media (max-width: 700px) {
+    padding: 4rem 0 3rem;
+  }
 `;
 
-const Kicker = styled.p`
-  font-size: 0.8rem;
-  font-weight: 800;
+const HeroLabel = styled.p`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  letter-spacing: 0.15em;
   color: ${({ theme }) => theme.accent};
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
+
+  span {
+    color: ${({ theme }) => theme.textSecondary};
+  }
 `;
 
 const HeroTitle = styled.h1`
-  font-size: clamp(3rem, 9vw, 6.5rem);
-  line-height: 1;
-  letter-spacing: -0.04em;
-  margin: 0 0 2rem;
-  max-width: 18ch;
-  will-change: transform, opacity;
+  font-size: clamp(2.8rem, 7vw, 6.5rem);
+  font-weight: 460;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin: 0 0 2.5rem;
+  max-width: 16ch;
+
+  em {
+    font-style: italic;
+    color: ${({ theme }) => theme.accent};
+  }
 
   .kinetic-word {
     display: inline-block;
     white-space: nowrap;
-    margin-right: 0.25em;
+    margin-right: 0.24em;
   }
 `;
-
-// Oversized name animates in letter by letter (kinetic type, a recurring
-// Awwwards pattern). Words wrap as units so the stagger never breaks a word.
-const KineticName = ({ text }) => {
-  let letterIndex = 0;
-  return text.split(' ').map((word, w) => (
-    <span className="kinetic-word" key={w}>
-      {word.split('').map((char, c) => (
-        <span
-          className="kinetic-letter"
-          key={c}
-          style={{ animationDelay: `${letterIndex++ * 45}ms` }}
-        >
-          {char}
-        </span>
-      ))}
-    </span>
-  ));
-};
 
 const HeroBio = styled.p`
-  font-size: 1.2rem;
-  line-height: 1.7;
+  font-family: var(--font-read);
+  font-size: 1.25rem;
+  line-height: 1.65;
   color: ${({ theme }) => theme.textSecondary};
-  max-width: 60ch;
-  font-weight: 500;
+  max-width: 52ch;
 `;
 
-const SectionLabel = styled.h2`
-  font-family: var(--font-sans);
-  font-size: 0.8rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-bottom: 2.5rem;
-`;
+// Full-bleed topic ticker, broken out of the centered container
+const Marquee = styled.div`
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  border-top: 1px solid ${({ theme }) => theme.border};
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+  overflow: hidden;
+  padding: 0.85rem 0;
+  white-space: nowrap;
 
-const Grid = styled.div`
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 3rem 2rem;
+  .track {
+    display: inline-block;
+    animation: marquee-scroll 40s linear infinite;
+  }
 
-  @media (max-width: 768px) {
-    display: flex;
-    flex-direction: column;
-    gap: 2.5rem;
+  @keyframes marquee-scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  span {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: ${({ theme }) => theme.textSecondary};
+    padding: 0 1.4rem;
+  }
+
+  i {
+    font-style: normal;
+    color: ${({ theme }) => theme.accent};
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .track { animation: none; }
   }
 `;
 
-const PostCard = styled(Link).withConfig({
-  shouldForwardProp: (prop) => !['$variant'].includes(prop),
-})`
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid ${({ theme }) => theme.border};
+const Featured = styled(Link)`
+  display: block;
+  background: ${({ theme }) => theme.surface};
+  margin: 4.5rem 0;
+  padding: 3.5rem 3rem;
+  border: 1px solid ${({ theme }) => theme.border};
+  transition: border-color 0.3s;
 
-  &:hover .post-cover {
-    transform: scale(1.03);
+  &:hover {
+    border-color: ${({ theme }) => theme.accent};
+  }
+
+  &:hover h2 {
+    color: ${({ theme }) => theme.accent};
+  }
+
+  @media (max-width: 700px) {
+    padding: 2rem 1.5rem;
+    margin: 3rem 0;
+  }
+`;
+
+const FeaturedKicker = styled.p`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.accent};
+  margin-bottom: 1.5rem;
+
+  span {
+    color: ${({ theme }) => theme.textSecondary};
+  }
+`;
+
+const FeaturedTitle = styled.h2`
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  font-weight: 480;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  max-width: 22ch;
+  margin-bottom: 1.5rem;
+  transition: color 0.25s;
+`;
+
+const FeaturedExcerpt = styled.p`
+  font-family: var(--font-read);
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: ${({ theme }) => theme.textSecondary};
+  max-width: 58ch;
+  margin-bottom: 2rem;
+`;
+
+const FeaturedCta = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.text};
+  border-bottom: 1px solid ${({ theme }) => theme.accent};
+  padding-bottom: 3px;
+`;
+
+const IndexHeader = styled.div`
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 1.25rem;
+  border-bottom: 2px solid ${({ theme }) => theme.text};
+
+  h2 {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  span {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: ${({ theme }) => theme.textSecondary};
+  }
+`;
+
+const IndexList = styled.div`
+  margin-bottom: 4rem;
+`;
+
+const Row = styled(Link)`
+  display: grid;
+  grid-template-columns: 4rem 1fr auto;
+  align-items: baseline;
+  gap: 2rem;
+  padding: 1.6rem 0.5rem 1.6rem 0;
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+  transition: padding-left 0.3s cubic-bezier(0.165, 0.84, 0.44, 1), background 0.3s;
+
+  &:hover {
+    padding-left: 1rem;
+    background: ${({ theme }) => theme.surface};
   }
 
   &:hover h3 {
     color: ${({ theme }) => theme.accent};
   }
 
-  ${({ $variant, theme }) => $variant === 'hero' && `
-    grid-column: span 12;
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    gap: 3rem;
-    align-items: flex-start;
-    border-bottom: 2px solid ${theme.text};
-    padding-bottom: 3.5rem;
-    margin-bottom: 1.5rem;
-
-    @media (max-width: 968px) {
-      display: flex;
-      flex-direction: column;
-      gap: 1.5rem;
-    }
-  `}
-
-  ${({ $variant }) => $variant === 'featured' && `
-    grid-column: span 6;
-    @media (max-width: 768px) {
-      grid-column: span 12;
-    }
-  `}
-
-  ${({ $variant }) => $variant === 'compact' && `
-    grid-column: span 4;
-    @media (max-width: 1024px) {
-      grid-column: span 6;
-    }
-    @media (max-width: 768px) {
-      grid-column: span 12;
-    }
-  `}
-`;
-
-const CoverWrap = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['$variant'].includes(prop),
-})`
-  overflow: hidden;
-  border-radius: 2px;
-  aspect-ratio: 16 / 10;
-
-  ${({ $variant }) => $variant === 'hero' && `
-    grid-column: span 8;
-    aspect-ratio: 3 / 2;
-    @media (max-width: 1280px) {
-      aspect-ratio: 16 / 9;
-    }
-  `}
-`;
-
-const Cover = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['$cover'].includes(prop),
-})`
-  width: 100%;
-  height: 100%;
-  background: ${({ $cover }) => $cover};
-  display: flex;
-  align-items: flex-end;
-  padding: 1.5rem;
-  transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
-
-  span {
-    font-family: var(--font-serif);
-    font-size: 4rem;
-    font-weight: 900;
-    color: rgba(255, 255, 255, 0.18);
-    line-height: 1;
-    letter-spacing: -0.04em;
+  @media (max-width: 800px) {
+    grid-template-columns: 2.6rem 1fr;
+    gap: 1rem;
+    padding: 1.25rem 0.25rem 1.25rem 0;
   }
 `;
 
-const Content = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['$variant'].includes(prop),
-})`
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-
-  ${({ $variant }) => $variant === 'hero' && `
-    grid-column: span 4;
-    padding-top: 0.5rem;
-  `}
-`;
-
-const Meta = styled.div`
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: ${({ theme }) => theme.accent};
-
-  span.dot {
-    width: 3px;
-    height: 3px;
-    border-radius: 50%;
-    background: ${({ theme }) => theme.textSecondary};
-    opacity: 0.4;
-  }
-
-  span.muted {
-    color: ${({ theme }) => theme.textSecondary};
-  }
-`;
-
-const PostTitle = styled.h3.withConfig({
-  shouldForwardProp: (prop) => !['$variant'].includes(prop),
-})`
-  font-size: ${({ $variant }) =>
-    $variant === 'hero' ? 'clamp(2.5rem, 4vw, 3.5rem)' :
-    $variant === 'featured' ? '1.75rem' : '1.35rem'};
-  color: ${({ theme }) => theme.text};
-  margin: 0;
-  line-height: 1.1;
-  font-weight: 900;
-  transition: color 0.2s;
-`;
-
-const Excerpt = styled.p`
-  font-size: 1rem;
+const RowNumber = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
   color: ${({ theme }) => theme.textSecondary};
-  line-height: 1.7;
 `;
 
-const postReadingTime = (post) =>
-  estimateReadingTime(post.content.map((b) => b.text).join(' '));
+const RowBody = styled.div`
+  min-width: 0;
+`;
 
-const coverInitial = (post) => post.title.charAt(0);
+const RowTitle = styled.h3`
+  font-size: clamp(1.3rem, 2.4vw, 1.9rem);
+  font-weight: 480;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  transition: color 0.25s;
+`;
+
+const RowExcerpt = styled.p`
+  font-family: var(--font-read);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-top: 0.5rem;
+  max-width: 64ch;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  @media (max-width: 800px) {
+    display: none;
+  }
+`;
+
+const RowMeta = styled.div`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  text-align: right;
+  white-space: nowrap;
+
+  b {
+    font-weight: 500;
+    color: ${({ theme }) => theme.accent};
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+
+  @media (max-width: 800px) {
+    grid-column: 2;
+    text-align: left;
+    margin-top: 0.6rem;
+
+    b {
+      display: inline;
+      margin-right: 0.75rem;
+    }
+  }
+`;
+
+const MARQUEE_TOPICS = [
+  'Color Systems', 'Vue at Scale', 'Typography', 'React Patterns',
+  'WCAG Contrast', 'Build Tools', 'Case Studies', 'Design Tokens',
+  'Microinteractions', 'GraphQL', 'Side Projects', 'Reading Systems',
+];
+
+const KineticTitle = () => {
+  // Words wrap as units so the letter stagger never breaks a word
+  const renderWords = (text, startIndex, em = false) => {
+    let i = startIndex;
+    const words = text.split(' ').map((word, w) => (
+      <span className="kinetic-word" key={`${em}-${w}`}>
+        {word.split('').map((char, c) => (
+          <span className="kinetic-letter" key={c} style={{ animationDelay: `${i++ * 16}ms` }}>
+            {char}
+          </span>
+        ))}
+      </span>
+    ));
+    return { words, next: i };
+  };
+
+  const first = renderWords('Build things,', 0);
+  const second = renderWords('write them down.', first.next, true);
+
+  return (
+    <>
+      {first.words}
+      <em>{second.words}</em>
+    </>
+  );
+};
+
+const fmt3 = (n) => String(n).padStart(3, '0');
 
 const BlogHome = () => {
-  const [featured, ...rest] = blogPosts;
-  const gridRef = useScrollReveal();
-  const heroRef = useRef(null);
-
-  // Hero gently recedes as you scroll into the post grid
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    let raf;
-    const onScroll = () => {
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => {
-        const hero = heroRef.current;
-        if (!hero) return;
-        const y = Math.min(window.scrollY, 600);
-        hero.style.transform = `translateY(${y * 0.18}px)`;
-        hero.style.opacity = `${1 - y / 900}`;
-      });
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => {
-      window.removeEventListener('scroll', onScroll);
-      cancelAnimationFrame(raf);
-    };
-  }, []);
+  const [latest, ...rest] = blogPosts;
+  const listRef = useScrollReveal();
+  const tickerItems = [...MARQUEE_TOPICS, ...MARQUEE_TOPICS];
 
   return (
     <PageContainer>
-      <Hero ref={heroRef}>
-        <Kicker>{AUTHOR.tagline}</Kicker>
-        <HeroTitle aria-label={AUTHOR.name}>
-          <KineticName text={AUTHOR.name} />
+      <Hero>
+        <HeroLabel>
+          {AUTHOR.name} <span>/ Software Engineer / Assam, India</span>
+        </HeroLabel>
+        <HeroTitle aria-label="Build things, write them down.">
+          <KineticTitle />
         </HeroTitle>
         <HeroBio>{AUTHOR.bio}</HeroBio>
       </Hero>
 
-      <SectionLabel>Latest Writing</SectionLabel>
-      <Grid ref={gridRef}>
-        <PostCard to={`/blog/${featured.slug}`} $variant="hero">
-          <CoverWrap $variant="hero">
-            <Cover className="post-cover" $cover={featured.cover}>
-              <span>{coverInitial(featured)}</span>
-            </Cover>
-          </CoverWrap>
-          <Content $variant="hero">
-            <Meta>
-              <span>{featured.tags[0]}</span>
-              <span className="dot" />
-              <span className="muted">{formatPostDate(featured.date)}</span>
-              <span className="dot" />
-              <span className="muted">{postReadingTime(featured)} min read</span>
-            </Meta>
-            <PostTitle $variant="hero">{featured.title}</PostTitle>
-            <Excerpt>{featured.excerpt}</Excerpt>
-          </Content>
-        </PostCard>
+      <Marquee aria-hidden="true">
+        <div className="track">
+          {tickerItems.map((topic, i) => (
+            <span key={i}>
+              {topic} <i>·</i>
+            </span>
+          ))}
+        </div>
+      </Marquee>
 
-        {rest.map((post, index) => {
-          const variant = index < 2 ? 'featured' : 'compact';
-          return (
-            <PostCard key={post.slug} to={`/blog/${post.slug}`} $variant={variant}>
-              <CoverWrap $variant={variant}>
-                <Cover className="post-cover" $cover={post.cover}>
-                  <span>{coverInitial(post)}</span>
-                </Cover>
-              </CoverWrap>
-              <Content $variant={variant}>
-                <Meta>
-                  <span>{post.tags[0]}</span>
-                  <span className="dot" />
-                  <span className="muted">{formatPostDate(post.date)}</span>
-                </Meta>
-                <PostTitle $variant={variant}>{post.title}</PostTitle>
-                {variant === 'featured' && <Excerpt>{post.excerpt}</Excerpt>}
-              </Content>
-            </PostCard>
-          );
-        })}
-      </Grid>
+      <Featured to={`/blog/${latest.slug}`}>
+        <FeaturedKicker>
+          Latest essay <span>/ {formatPostDate(latest.date)} / {postReadingTime(latest)} min</span>
+        </FeaturedKicker>
+        <FeaturedTitle>{latest.title}</FeaturedTitle>
+        <FeaturedExcerpt>{latest.excerpt}</FeaturedExcerpt>
+        <FeaturedCta>Read the essay</FeaturedCta>
+      </Featured>
+
+      <IndexHeader>
+        <h2>The Index</h2>
+        <span>{blogPosts.length} essays</span>
+      </IndexHeader>
+
+      <IndexList ref={listRef}>
+        {rest.map((post, i) => (
+          <Row key={post.slug} to={`/blog/${post.slug}`}>
+            <RowNumber>{fmt3(rest.length - i)}</RowNumber>
+            <RowBody>
+              <RowTitle>{post.title}</RowTitle>
+              <RowExcerpt>{post.excerpt}</RowExcerpt>
+            </RowBody>
+            <RowMeta>
+              <b>{post.tags[0]}</b>
+              {formatPostDate(post.date)} / {postReadingTime(post)} min
+            </RowMeta>
+          </Row>
+        ))}
+      </IndexList>
     </PageContainer>
   );
 };

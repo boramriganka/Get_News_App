@@ -10,7 +10,6 @@ import AppRoutes from './routes';
 import { useDarkMode } from './components/useDarkMode';
 import Header from './components/Header';
 import Grain from './components/Grain';
-import Cursor from './components/Cursor';
 import { ThemeProvider } from 'styled-components';
 import { GlobalStyles } from './components/globalstyles.js';
 import { lightTheme, darkTheme } from './components/Themes';
@@ -28,34 +27,49 @@ const MainContent = styled.main`
 `;
 
 const Footer = styled.footer`
-  padding: 6rem 1.5rem;
+  padding: 5rem 1.5rem 3rem;
   border-top: 1px solid ${({ theme }) => theme.border};
-  text-align: center;
   background: ${({ theme }) => theme.body};
   margin-top: 4rem;
 `;
 
+const FooterInner = styled.div`
+  max-width: 1200px;
+  margin: 0 auto;
+`;
+
 const FooterLogo = styled.div`
   font-family: var(--font-serif);
-  font-size: 2.5rem;
-  font-weight: 900;
-  letter-spacing: -0.05em;
-  margin-bottom: 1.5rem;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 460;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-bottom: 2.5rem;
+  max-width: 18ch;
 
-  span {
+  em {
+    font-style: italic;
     color: ${({ theme }) => theme.accent};
   }
 `;
 
 const Copyright = styled.p`
-  font-size: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
   font-weight: 500;
-  opacity: 0.5;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid ${({ theme }) => theme.border};
 `;
 
 // Re-runs the route-enter animation on every navigation. Keying on pathname
-// remounts the wrapper, which restarts the CSS animation — a lightweight
+// remounts the wrapper, which restarts the CSS animation, a lightweight
 // stand-in for the View Transitions API that works in every browser.
 const RouteTransition = ({ children }) => {
   const location = useLocation();
@@ -76,7 +90,6 @@ const App = () => {
         <BrowserRouter>
           <GlobalStyles />
           <Grain />
-          <Cursor />
           <AppContainer>
             <Header theme={theme} toggleTheme={themeToggler} />
 
@@ -87,12 +100,15 @@ const App = () => {
             </MainContent>
 
             <Footer>
-              <FooterLogo>
-                MRIGANKA<span>.</span>
-              </FooterLogo>
-              <Copyright>
-                © 2026 Mriganka Bora. Essays, notes, and a news reader on the side.
-              </Copyright>
+              <FooterInner>
+                <FooterLogo>
+                  Build things, <em>write them down.</em>
+                </FooterLogo>
+                <Copyright>
+                  <span>© 2026 Mriganka Bora</span>
+                  <span>Essays, case studies, and a news reader on the side</span>
+                </Copyright>
+              </FooterInner>
             </Footer>
           </AppContainer>
         </BrowserRouter>

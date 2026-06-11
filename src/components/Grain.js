@@ -20,7 +20,7 @@ const Overlay = styled.div`
   }
 `;
 
-// Subtle film-grain texture over the whole site — a recurring detail on
+// Subtle film-grain texture over the whole site, a recurring detail on
 // award-winning editorial sites that keeps flat colour fields from feeling
 // sterile.
 const Grain = () => <Overlay aria-hidden="true" />;
