@@ -35,9 +35,9 @@ const NavInner = styled.div`
 
 const Logo = styled(Link)`
   font-family: var(--font-serif);
-  font-size: 1.75rem;
-  font-weight: 900;
-  letter-spacing: -0.05em;
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
   color: ${({ theme }) => theme.text};
   display: flex;
   align-items: center;
@@ -45,6 +45,7 @@ const Logo = styled(Link)`
 
   span {
     color: ${({ theme }) => theme.accent};
+    font-style: italic;
   }
 `;
 
@@ -71,13 +72,14 @@ const NavLinks = styled.div`
 const NavLink = styled(Link).withConfig({
   shouldForwardProp: (prop) => !['$active'].includes(prop),
 })`
-  font-size: 0.8rem;
-  font-weight: 800;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   color: ${({ theme, $active }) => $active ? theme.text : theme.textSecondary};
   padding: 1.5rem 0;
-  border-bottom: 2px solid ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  border-bottom: 1px solid ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
   transition: all 0.2s;
 
   &:hover {
@@ -152,7 +154,7 @@ const SearchInputLarge = styled.input`
   color: ${({ theme }) => theme.text};
   padding: 1rem 0;
   outline: none;
-  font-weight: 900;
+  font-weight: 500;
 
   &::placeholder {
     opacity: 0.2;
@@ -175,29 +177,28 @@ const Header = ({ theme, toggleTheme }) => {
 
   const handleSearchSubmit = (e) => {
     if (e.key === 'Enter' && query.trim()) {
-      navigate(`/search?q=${encodeURIComponent(query)}`);
+      navigate(`/news/search?q=${encodeURIComponent(query)}`);
       setShowSearch(false);
       setQuery('');
     }
   };
 
-  const isSavedPage = location.pathname === '/saved';
+  const isSavedPage = location.pathname === '/news/saved';
+  const isNewsSection = location.pathname.startsWith('/news');
 
   return (
     <>
       <NavContainer>
         <NavInner>
           <Logo to="/">
-            JOURNAL<span>.</span>
+            MRIGANKA<span>.</span>
           </Logo>
 
           <NavLinks>
-            <NavLink to="/" $active={location.pathname === '/'}>Top Stories</NavLink>
-            <NavLink to="/category/technology" $active={location.pathname === '/category/technology'}>Technology</NavLink>
-            <NavLink to="/category/business" $active={location.pathname === '/category/business'}>Business</NavLink>
-            <NavLink to="/category/entertainment" $active={location.pathname === '/category/entertainment'}>Entertainment</NavLink>
-            <NavLink to="/queue" $active={location.pathname === '/queue'}>
-              Queue
+            <NavLink to="/" $active={location.pathname === '/' || location.pathname.startsWith('/blog')}>Writing</NavLink>
+            <NavLink to="/about" $active={location.pathname === '/about'}>About</NavLink>
+            <NavLink to="/news" $active={isNewsSection}>
+              News
               {queueCount > 0 && (
                 <Badge
                   badgeContent={queueCount}
@@ -212,7 +213,7 @@ const Header = ({ theme, toggleTheme }) => {
             <HeaderIconButton onClick={() => setShowSearch(true)} aria-label="Open search">
               <SearchIcon sx={{ fontSize: 22 }} />
             </HeaderIconButton>
-            <HeaderIconButton as={Link} to="/saved" $active={isSavedPage} aria-label="Saved articles">
+            <HeaderIconButton as={Link} to="/news/saved" $active={isSavedPage} aria-label="Saved articles">
               {isSavedPage ? <BookmarkIcon sx={{ fontSize: 24 }} /> : <BookmarkBorderIcon sx={{ fontSize: 24 }} />}
             </HeaderIconButton>
             <Toggle theme={theme} toggleTheme={toggleTheme} />

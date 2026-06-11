@@ -62,7 +62,7 @@ const EmptyState = ({ title, message, icon: Icon = BookmarkBorderIcon }) => {
       </IconWrapper>
       <Title>{title}</Title>
       <Message>{message}</Message>
-      <BrowseButton onClick={() => navigate('/')}>Explore Stories</BrowseButton>
+      <BrowseButton onClick={() => navigate('/news')}>Explore Stories</BrowseButton>
     </Container>
   );
 };

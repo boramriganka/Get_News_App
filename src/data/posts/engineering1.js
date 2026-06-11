@@ -1,0 +1,111 @@
+// Engineering essays: frameworks, builds, architecture
+
+const engineeringPosts1 = [
+  {
+    slug: 'migrating-vue-2-to-3-on-a-platform-with-130-million-users',
+    title: 'Migrating Vue 2 to 3 on a Platform With 130 Million Users',
+    excerpt:
+      'You cannot stop the world to swap a framework under an e-commerce platform. Notes on migration order, the compat build, and the bugs that only appear at scale.',
+    date: '2026-01-20',
+    tags: ['Engineering', 'Vue'],
+    content: [
+      { type: 'p', text: 'A framework migration on a small app is a weekend. On an e-commerce platform serving over 130 million users, it is a campaign measured in quarters, where the constraint is not the new API but the requirement that revenue pages never flinch while the ground moves under them.' },
+      { type: 'h2', text: 'Order of operations beats cleverness' },
+      { type: 'p', text: 'The migration that works is boring: upgrade to the last Vue 2.7 release first, because it backports the Composition API and lets you modernize components while still on the old runtime. Then run the official compat build, which boots Vue 3 with Vue 2 behavior shims and screams warnings at every deprecated pattern. Each warning category becomes a ticket. You burn them down by directory, not by feature, because directory ownership maps to team ownership and a migration without clear ownership stalls in review.' },
+      { type: 'p', text: 'The seductive alternative, a long-lived migration branch where the rewrite happens in parallel, fails every time at this scale. The main branch moves daily. By the time the branch is ready, it is a second application that has to be reconciled with three months of drift. Migrate in place, behind flags, shipping every week.' },
+      { type: 'h2', text: 'What actually broke' },
+      { type: 'ul', items: ['Every usage of $children, which Vue 3 removed, and which had quietly become load-bearing in older layout components', 'Event buses built on $on and $off, gone in Vue 3, replaced with small explicit emitter modules', 'Filters in templates, removed entirely, each one rewritten as a computed or a plain function', 'Third-party component libraries that lagged the upgrade, which forced either forks or replacements, and the audit of those dependencies should have happened months earlier than it did'] },
+      { type: 'p', text: 'None of these are hard individually. At scale the problem is census: finding every instance, knowing which are dead code, and proving the fix in pages you cannot manually test because there are thousands of them. We leaned on codemods for the mechanical rewrites and on production error monitoring, sliced by route, to catch what the codemods missed.' },
+      { type: 'h2', text: 'The bugs only scale reveals' },
+      { type: 'p', text: 'The reactivity system change, from Object.defineProperty to Proxies, is invisible in a demo and very visible against ten years of accumulated code. Patterns that mutated arrays by index, or added properties to objects and relied on Vue.set, behaved subtly differently. The worst bugs were not crashes. They were stale views: a price that did not update, a badge that did not clear. Crashes page someone. Staleness just quietly costs money.' },
+      { type: 'quote', text: 'On a platform this size, the framework is the easy part. The migration is really a census of every shortcut anyone took in eight years.' },
+      { type: 'p', text: 'If I compress the campaign into advice: take the 2.7 stepping stone, treat compat warnings as the backlog, migrate in place by ownership boundary, and instrument staleness, not just errors. The new framework is nice. The codebase knowing itself again is the actual prize.' },
+    ],
+  },
+  {
+    slug: 'adopting-the-composition-api-without-rewriting-everything',
+    title: 'Adopting the Composition API Without Rewriting Everything',
+    excerpt:
+      'The Composition API is not a style preference. It is an answer to a specific pain: logic that cannot be extracted. Adopt it where that pain lives and nowhere else.',
+    date: '2025-11-12',
+    tags: ['Engineering', 'Vue'],
+    content: [
+      { type: 'p', text: 'When the Composition API landed, our codebase had hundreds of Options API components that worked fine. The wrong response is a rewrite. The right response is a rule for when each style earns its place, because the Composition API solves one specific problem, and components without that problem gain nothing from the churn.' },
+      { type: 'h2', text: 'The problem it actually solves' },
+      { type: 'p', text: 'In the Options API, a single concern, say, pagination, smears across data, computed, methods, and watchers. Two concerns in one component interleave in all four buckets. Extracting one of them into something reusable meant mixins, and mixins are where clarity goes to die: invisible property injection, name collisions, and no way to trace where anything came from.' },
+      { type: 'p', text: 'A composable replaces that with a function. usePagination() owns its state, its computeds, its methods, in one closure, returning an explicit object. The component that consumes it names what it takes. Greppable, typeable, testable in isolation. That is the entire pitch, and it is enough.' },
+      { type: 'h2', text: 'The adoption rule we settled on' },
+      { type: 'ul', items: ['New components with shared or extractable logic: Composition API with script setup', 'Old components being touched for a feature anyway: migrate if they contain a mixin, otherwise leave them', 'Old components that work and are not being touched: do not touch them, ever, the diff is risk with no payoff', 'Any logic used by two or more components: extract to a composable regardless of what style its consumers use, since Options components can call composables through setup()'] },
+      { type: 'p', text: 'That last point surprises people. You do not need to convert a component to consume a composable. The setup() option works inside an Options component, which means the library of shared logic can grow years ahead of full migration.' },
+      { type: 'h2', text: 'Where teams hurt themselves' },
+      { type: 'p', text: 'The failure mode is composables that are just relocated mixins: grab-bag use-everything functions with twelve return values. A composable should be named after one capability, take its dependencies as arguments, and return the smallest surface that serves it. The second failure mode is reactivity leaks, destructuring a reactive object and wondering why updates stopped. The team needs the refs-versus-reactive conversation exactly once, written down, with a lint rule if you can manage it.' },
+      { type: 'quote', text: 'The Composition API is a tool for extracting logic. If a component has no logic worth extracting, it has no reason to change.' },
+      { type: 'p', text: 'Two years into this policy, the codebase is maybe forty percent Composition API by file count, near one hundred percent for components written this year, and zero rewrites were ever scheduled as projects. The styles coexist fine. Dogma was the only thing that ever threatened the migration, and we declined it.' },
+    ],
+  },
+  {
+    slug: 'webpack-5-optimization-notes-from-a-long-lived-codebase',
+    title: 'Webpack 5 Optimization Notes From a Long-Lived Codebase',
+    excerpt:
+      'Persistent caching, deterministic ids, real code splitting, and the art of reading a bundle analyzer without lying to yourself.',
+    date: '2025-09-03',
+    tags: ['Engineering', 'Build Tools'],
+    content: [
+      { type: 'p', text: 'Webpack is unfashionable, which is convenient for those of us still operating large codebases on it, because the discourse moved on while the tool quietly got good. Upgrading a long-lived application to Webpack 5 and then actually tuning it cut our cold builds by more than half and our CI rebuilds by far more. Notes follow.' },
+      { type: 'h2', text: 'The filesystem cache is the headline' },
+      { type: 'p', text: 'Webpack 5 ships persistent caching: set cache.type to filesystem and rebuilds reuse work across process restarts, which transforms CI. The catch is cache invalidation. The cache must key on everything that affects output, so declare your config and its dependencies in cache.buildDependencies, and version the cache name when you change loaders. The team that does not do this gets a haunted build, where stale artifacts appear and everyone learns to distrust the cache and turns it off, losing the headline feature to one missing config line.' },
+      { type: 'h2', text: 'Determinism is a performance feature' },
+      { type: 'p', text: 'Module and chunk ids default to deterministic in production mode, and that matters more than it sounds: deterministic ids mean a one-line change does not rename every chunk, which means long-term browser caching actually works. Pair it with contenthash in filenames and a stable runtime chunk. The fastest bytes are the ones the returning user already has.' },
+      { type: 'h2', text: 'Splitting where the seams are' },
+      { type: 'ul', items: ['Route-level dynamic imports first, because they map to real user intent and pay for themselves immediately', 'A vendor split that separates the stable heavy libraries from the volatile application code, so the framework chunk survives deploys untouched', 'Component-level splitting only for genuinely heavy leaves, charts, editors, players, because a waterfall of forty tiny chunks trades one problem for another'] },
+      { type: 'p', text: 'Then open the bundle analyzer and resist the urge to feel productive. The analyzer rewards honesty: that 300kb chart library is not large because Webpack failed, it is large because someone imported all of it for one sparkline. Most bundle weight is a product decision wearing a build-tool costume. The config can split weight and cache weight. Only a code change can remove it.' },
+      { type: 'h2', text: 'Two sharp edges' },
+      { type: 'p', text: 'Webpack 5 stopped polyfilling Node core modules, so a decade of transitive dependencies that casually required path or buffer surfaced at once during the upgrade; budget a day for resolve.fallback archaeology. And tree shaking still depends on sideEffects flags being truthful in package.json. One library lying about side effects can anchor a surprising amount of dead code in your output. Audit the big ones by hand.' },
+      { type: 'quote', text: 'Cache correctness is a feature you configure once and benefit from forever, or misconfigure once and distrust forever.' },
+      { type: 'p', text: 'None of this is glamorous. All of it compounds. A build that is fast, deterministic, and trusted changes how a team ships: smaller diffs, more frequent deploys, less fear. That is the actual deliverable of build engineering, and Webpack 5, tuned, delivers it fine.' },
+    ],
+  },
+  {
+    slug: 'bringing-vite-into-a-legacy-build-without-a-rewrite',
+    title: 'Bringing Vite Into a Legacy Build Without a Rewrite',
+    excerpt:
+      'We wanted Vite\'s instant dev server without betting the production pipeline on a migration. Running both, honestly, was the right call for a year.',
+    date: '2025-06-25',
+    tags: ['Engineering', 'Build Tools'],
+    content: [
+      { type: 'p', text: 'Our dev server took most of a minute to boot and several seconds to reflect a save. Vite boots in milliseconds because it does not bundle in development at all: it serves native ES modules and transforms files on demand with esbuild. The temptation is to migrate everything. The discipline is to remember that the production build, with years of Webpack-specific configuration, loaders, and deploy tooling, was not the thing that hurt. Development was.' },
+      { type: 'h2', text: 'The split-stack arrangement' },
+      { type: 'p', text: 'So we ran both: Vite for the dev server, Webpack for production builds. It sounds like heresy and it works, with one ironclad rule: the application code must stay tool-agnostic. That means standard ESM imports everywhere, no webpack-specific magic comments doing load-bearing work in app code, no require calls in module scope, and environment variables accessed through a thin wrapper so import.meta.env and process.env never appear raw in components.' },
+      { type: 'p', text: 'The wrapper point sounds trivial and is the whole game. Every place the two tools disagree, env vars, glob imports, asset URLs, worker instantiation, gets an adapter module with one implementation per tool, selected at build time. App code imports the adapter. The list of adapters is the honest, complete inventory of your coupling to the bundler, and ours fit on one screen.' },
+      { type: 'h2', text: 'What surfaced in the first week' },
+      { type: 'ul', items: ['CommonJS dependencies that Webpack silently interop-ed but Vite\'s stricter ESM pipeline rejected, fixed with optimizeDeps entries and two dependency upgrades', 'Circular imports that Webpack\'s bundling happened to tolerate and native ESM evaluation order did not, which were real latent bugs worth fixing anyway', 'SCSS imports relying on Webpack resolve aliases, mirrored into Vite\'s resolve.alias in ten minutes'] },
+      { type: 'p', text: 'Notice the shape: almost everything Vite rejected was something Webpack was forgiving about, not something Vite was wrong about. The stricter tool became a lint pass for module hygiene. Dev-prod divergence, the obvious risk of a split stack, bit us exactly once in a year, in an asset URL edge case, which the adapter layer then absorbed.' },
+      { type: 'h2', text: 'The endgame' },
+      { type: 'p', text: 'A year later, moving production to Vite was an afternoon, because the split-stack year had already forced every module to be honest. That is the reframe I offer anyone staring at a legacy build: introducing Vite as dev-only is not a compromise on the way to a migration. It is the migration, running in production-shadow mode, paying out dev speed the whole time.' },
+      { type: 'quote', text: 'The fastest migration is the one where the old and new systems run side by side long enough that the cutover becomes boring.' },
+    ],
+  },
+  {
+    slug: 'designing-a-custom-ssr-architecture-and-when-not-to',
+    title: 'Designing a Custom SSR Architecture, and When Not To',
+    excerpt:
+      'We built server-side rendering by hand instead of adopting a framework. Sometimes that is the right call. The reasons are narrower than the blog posts suggest.',
+    date: '2025-04-09',
+    tags: ['Engineering', 'Architecture'],
+    content: [
+      { type: 'p', text: 'Server-side rendering in 2025 usually means adopting a meta-framework and inheriting its conventions, its router, its deployment shape. We built ours by hand instead: a Node rendering service in front of a large existing single-page application. Not because frameworks are bad, but because retrofitting one into an application with years of routing, state, and build history would have been a bigger rewrite than SSR itself.' },
+      { type: 'h2', text: 'The actual requirements' },
+      { type: 'p', text: 'Be honest about why you want SSR, because each reason implies a different amount of machinery. Ours were: meaningful first paint on slow devices for content-heavy landing pages, and correct social and search previews. Notably absent: per-request personalization on the server. That absence is everything. It meant rendered HTML could be cached aggressively, and a cacheable SSR system is an order of magnitude simpler than a personalized one.' },
+      { type: 'h2', text: 'The architecture in five sentences' },
+      { type: 'p', text: 'A Node service receives the request and matches the route. It calls renderToString with the app, wrapped in a router and a fresh store per request, never shared, because a shared store is a data leak between users. Data needed by the route is fetched server-side through the same fetching functions the client uses, resolved before render. The resulting HTML ships with the serialized store snapshot inlined, and the client hydrates against it. A CDN caches the whole response by URL with short TTLs and stale-while-revalidate.' },
+      { type: 'h2', text: 'Where the bodies are buried' },
+      { type: 'ul', items: ['Hydration mismatches: anything that renders differently on server and client, timestamps, locale formatting, feature flags resolved at different times, produces flicker or React warnings, and the fix is making every input to render deterministic per request', 'Memory: renderToString on a big tree is CPU-bound and leak-prone, so the renderer runs with hard memory limits, health checks, and unceremonious process recycling', 'The escape hatch: every route can fall back to plain client-side rendering if the renderer times out, because SSR should be a progressive enhancement, not a single point of failure'] },
+      { type: 'p', text: 'The fallback deserves emphasis. The week we shipped it, a malformed API response started throwing during server render on one route. Users saw a client-rendered page a beat slower than usual. Nobody saw an error page. An SSR system without a CSR fallback turns every rendering bug into an outage.' },
+      { type: 'h2', text: 'When not to do this' },
+      { type: 'p', text: 'If you are starting fresh, take the framework: streaming, code-splitting integration, and caching conventions are years of work you should not reproduce. If your pages are personalized per user, the caching simplification disappears and with it most of the case for hand-rolling. Custom SSR earned its keep for us in one specific situation: a large existing SPA, cacheable pages, and a team that owns its infrastructure. Outside that triangle, I would not sign up again.' },
+      { type: 'quote', text: 'The most important property of our SSR system is that it is allowed to fail. Everything else is implementation detail.' },
+    ],
+  },
+];
+
+export default engineeringPosts1;
