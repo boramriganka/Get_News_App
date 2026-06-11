@@ -88,10 +88,10 @@ const App = () => {
 
             <Footer>
               <FooterLogo>
-                PRASANNA<span>.</span>
+                MRIGANKA<span>.</span>
               </FooterLogo>
               <Copyright>
-                © 2026 Prasanna Baruah. Essays, notes, and a news reader on the side.
+                © 2026 Mriganka Bora. Essays, notes, and a news reader on the side.
               </Copyright>
             </Footer>
           </AppContainer>

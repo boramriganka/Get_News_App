@@ -189,7 +189,7 @@ const Header = ({ theme, toggleTheme }) => {
       <NavContainer>
         <NavInner>
           <Logo to="/">
-            PRASANNA<span>.</span>
+            MRIGANKA<span>.</span>
           </Logo>
 
           <NavLinks>

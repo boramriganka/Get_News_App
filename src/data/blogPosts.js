@@ -3,7 +3,7 @@
 // markdown dependency. `cover` is a CSS gradient used as a typographic cover.
 
 export const AUTHOR = {
-  name: 'Prasanna Baruah',
+  name: 'Mriganka Bora',
   tagline: 'Engineer, reader, and occasional writer.',
   bio: 'I build things for the web and write about software, reading habits, and whatever else is occupying my head that week. This site is my corner of the internet — essays and notes first, with a news reader tucked inside for my daily reading.',
 };
