@@ -4,11 +4,13 @@ import styled from 'styled-components';
 import Store from './store/store';
 import { Provider } from 'react-redux';
 
-import { BrowserRouter } from 'react-router-dom';
+import { BrowserRouter, useLocation } from 'react-router-dom';
 //routes
 import AppRoutes from './routes';
 import { useDarkMode } from './components/useDarkMode';
 import Header from './components/Header';
+import Grain from './components/Grain';
+import Cursor from './components/Cursor';
 import { ThemeProvider } from 'styled-components';
 import { GlobalStyles } from './components/globalstyles.js';
 import { lightTheme, darkTheme } from './components/Themes';
@@ -52,6 +54,18 @@ const Copyright = styled.p`
   letter-spacing: 0.02em;
 `;
 
+// Re-runs the route-enter animation on every navigation. Keying on pathname
+// remounts the wrapper, which restarts the CSS animation — a lightweight
+// stand-in for the View Transitions API that works in every browser.
+const RouteTransition = ({ children }) => {
+  const location = useLocation();
+  return (
+    <div className="route-transition" key={location.pathname}>
+      {children}
+    </div>
+  );
+};
+
 const App = () => {
   const [theme, themeToggler] = useDarkMode();
 
@@ -61,19 +75,23 @@ const App = () => {
       <ThemeProvider theme={themeMode}>
         <BrowserRouter>
           <GlobalStyles />
+          <Grain />
+          <Cursor />
           <AppContainer>
             <Header theme={theme} toggleTheme={themeToggler} />
 
             <MainContent>
-              <AppRoutes />
+              <RouteTransition>
+                <AppRoutes />
+              </RouteTransition>
             </MainContent>
 
             <Footer>
               <FooterLogo>
-                JOURNAL<span>.</span>
+                PRASANNA<span>.</span>
               </FooterLogo>
               <Copyright>
-                © 2026 Premium Editorial Experience. All rights reserved.
+                © 2026 Prasanna Baruah. Essays, notes, and a news reader on the side.
               </Copyright>
             </Footer>
           </AppContainer>

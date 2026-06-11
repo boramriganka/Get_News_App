@@ -175,29 +175,28 @@ const Header = ({ theme, toggleTheme }) => {
 
   const handleSearchSubmit = (e) => {
     if (e.key === 'Enter' && query.trim()) {
-      navigate(`/search?q=${encodeURIComponent(query)}`);
+      navigate(`/news/search?q=${encodeURIComponent(query)}`);
       setShowSearch(false);
       setQuery('');
     }
   };
 
-  const isSavedPage = location.pathname === '/saved';
+  const isSavedPage = location.pathname === '/news/saved';
+  const isNewsSection = location.pathname.startsWith('/news');
 
   return (
     <>
       <NavContainer>
         <NavInner>
           <Logo to="/">
-            JOURNAL<span>.</span>
+            PRASANNA<span>.</span>
           </Logo>
 
           <NavLinks>
-            <NavLink to="/" $active={location.pathname === '/'}>Top Stories</NavLink>
-            <NavLink to="/category/technology" $active={location.pathname === '/category/technology'}>Technology</NavLink>
-            <NavLink to="/category/business" $active={location.pathname === '/category/business'}>Business</NavLink>
-            <NavLink to="/category/entertainment" $active={location.pathname === '/category/entertainment'}>Entertainment</NavLink>
-            <NavLink to="/queue" $active={location.pathname === '/queue'}>
-              Queue
+            <NavLink to="/" $active={location.pathname === '/' || location.pathname.startsWith('/blog')}>Writing</NavLink>
+            <NavLink to="/about" $active={location.pathname === '/about'}>About</NavLink>
+            <NavLink to="/news" $active={isNewsSection}>
+              News
               {queueCount > 0 && (
                 <Badge
                   badgeContent={queueCount}
@@ -212,7 +211,7 @@ const Header = ({ theme, toggleTheme }) => {
             <HeaderIconButton onClick={() => setShowSearch(true)} aria-label="Open search">
               <SearchIcon sx={{ fontSize: 22 }} />
             </HeaderIconButton>
-            <HeaderIconButton as={Link} to="/saved" $active={isSavedPage} aria-label="Saved articles">
+            <HeaderIconButton as={Link} to="/news/saved" $active={isSavedPage} aria-label="Saved articles">
               {isSavedPage ? <BookmarkIcon sx={{ fontSize: 24 }} /> : <BookmarkBorderIcon sx={{ fontSize: 24 }} />}
             </HeaderIconButton>
             <Toggle theme={theme} toggleTheme={toggleTheme} />

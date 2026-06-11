@@ -211,7 +211,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
 
   const handleCardClick = (e) => {
     if (e.target.closest('.no-nav')) return;
-    navigate(`/article/${encodeURIComponent(article.title)}`, { state: { article } });
+    navigate(`/news/article/${encodeURIComponent(article.title)}`, { state: { article } });
   };
 
   const toggleBookmark = (e) => {

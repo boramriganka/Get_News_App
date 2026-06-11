@@ -241,7 +241,7 @@ const Main = () => {
         <PageContainer>
             <HeaderSection>
                 <Title>
-                  Journal Dispatch
+                  The Newsroom
                   <InfoButton onClick={handleInfoClick}>
                     <InfoIcon sx={{ fontSize: 32 }} />
                   </InfoButton>
