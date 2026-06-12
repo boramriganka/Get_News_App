@@ -1,0 +1,408 @@
+{
+  "updatedAt": "2026-06-12T06:45:02.469Z",
+  "items": [
+    {
+      "id": "post_536f077bf823",
+      "type": "signal",
+      "title": "Sample cluster: how the radar groups duplicate stories together",
+      "dek": "Signal note · 2 sources · importance 0.72 · generated draft",
+      "sources": [
+        {
+          "title": "Sample cluster: how the radar groups duplicate stories",
+          "url": "https://news.ycombinator.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Sample cluster: how the radar groups duplicate stories together",
+          "url": "https://hacks.mozilla.org/",
+          "source": "Mozilla Hacks"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Mozilla Hacks published “Sample cluster: how the radar groups duplicate stories together”. The radar grouped this as 2 related items across 2 sources on the Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sample cluster: how the radar groups duplicate stories",
+              "url": "https://news.ycombinator.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Sample cluster: how the radar groups duplicate stories together",
+              "url": "https://hacks.mozilla.org/",
+              "source": "Mozilla Hacks"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8fe7187cd633",
+      "createdAt": "2026-06-12T06:44:56.434Z",
+      "publishedAt": null,
+      "seeded": true,
+      "reviewReasons": [
+        "auto-publish is disabled"
+      ]
+    },
+    {
+      "id": "post_386182550220",
+      "type": "signal",
+      "title": "Sample browser-internals signal from the V8 blog",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Sample browser-internals signal from the V8 blog",
+          "url": "https://v8.dev/blog",
+          "source": "V8 Blog"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "V8 Blog published “Sample browser-internals signal from the V8 blog”. The radar grouped this as a single-source story from V8 Blog on the Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sample browser-internals signal from the V8 blog",
+              "url": "https://v8.dev/blog",
+              "source": "V8 Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1a82c308dfac",
+      "createdAt": "2026-06-12T06:44:56.432Z",
+      "publishedAt": "2026-06-12T06:45:02.469Z",
+      "seeded": true,
+      "autoPublished": false,
+      "reviewedAt": "2026-06-12T06:45:02.469Z"
+    },
+    {
+      "id": "post_1bd5a79e13ea",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-12",
+      "dek": "The 5 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "TypeScript sample release signal from the GitHub releases feed",
+          "url": "https://github.com/microsoft/TypeScript/releases",
+          "source": "TypeScript releases"
+        },
+        {
+          "title": "Sample paper signal: attention and retrieval-augmented generation for LLM apps",
+          "url": "https://arxiv.org/list/cs.AI/recent",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Sample signal: Tech Radar wired to the Vue blog feed",
+          "url": "https://blog.vuejs.org/",
+          "source": "Vue Blog"
+        },
+        {
+          "title": "Sample browser-internals signal from the V8 blog",
+          "url": "https://v8.dev/blog",
+          "source": "V8 Blog"
+        },
+        {
+          "title": "Sample cluster: how the radar groups duplicate stories together",
+          "url": "https://hacks.mozilla.org/",
+          "source": "Mozilla Hacks"
+        }
+      ],
+      "tags": [
+        "typescript",
+        "react",
+        "vue",
+        "ai-papers",
+        "llm",
+        "browser",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 7 signals from 7 sources in the last 24 hours. The strongest activity sits on the React, Vue, Web platform beats. Below are the 5 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "TypeScript sample release signal from the GitHub releases feed — 1 source, importance 0.98, on the TypeScript, React beat.",
+            "Sample paper signal: attention and retrieval-augmented generation for LLM apps — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Sample signal: Tech Radar wired to the Vue blog feed — 2 sources, importance 0.79, on the Vue, React beat.",
+            "Sample browser-internals signal from the V8 blog — 1 source, importance 0.74, on the Browser internals beat.",
+            "Sample cluster: how the radar groups duplicate stories together — 2 sources, importance 0.72, on the Web platform beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "TypeScript sample release signal from the GitHub releases feed",
+              "url": "https://github.com/microsoft/TypeScript/releases",
+              "source": "TypeScript releases"
+            },
+            {
+              "title": "Sample paper signal: attention and retrieval-augmented generation for LLM apps",
+              "url": "https://arxiv.org/list/cs.AI/recent",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Sample signal: Tech Radar wired to the Vue blog feed",
+              "url": "https://blog.vuejs.org/",
+              "source": "Vue Blog"
+            },
+            {
+              "title": "Sample browser-internals signal from the V8 blog",
+              "url": "https://v8.dev/blog",
+              "source": "V8 Blog"
+            },
+            {
+              "title": "Sample cluster: how the radar groups duplicate stories together",
+              "url": "https://hacks.mozilla.org/",
+              "source": "Mozilla Hacks"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-12",
+      "createdAt": "2026-06-12T06:44:33.498Z",
+      "publishedAt": "2026-06-12T06:44:33.499Z",
+      "seeded": true,
+      "autoPublished": true
+    },
+    {
+      "id": "post_1de116227ad8",
+      "type": "signal",
+      "title": "Sample paper signal: attention and retrieval-augmented generation for LLM apps",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Sample paper signal: attention and retrieval-augmented generation for LLM apps",
+          "url": "https://arxiv.org/list/cs.AI/recent",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Sample paper signal: attention and retrieval-augmented generation for LLM apps”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sample paper signal: attention and retrieval-augmented generation for LLM apps",
+              "url": "https://arxiv.org/list/cs.AI/recent",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fe614c900878",
+      "createdAt": "2026-06-12T06:44:33.443Z",
+      "publishedAt": "2026-06-12T06:44:33.443Z",
+      "seeded": true,
+      "autoPublished": true
+    },
+    {
+      "id": "post_9c7427d4fc26",
+      "type": "signal",
+      "title": "Sample signal: Tech Radar wired to the Vue blog feed",
+      "dek": "Signal note · 2 sources · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Sample signal: Tech Radar wired to the Vue blog feed",
+          "url": "https://blog.vuejs.org/",
+          "source": "Vue Blog"
+        },
+        {
+          "title": "Sample signal: Tech Radar wired to the React blog feed",
+          "url": "https://react.dev/blog",
+          "source": "React Blog"
+        }
+      ],
+      "tags": [
+        "vue",
+        "react"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vue Blog published “Sample signal: Tech Radar wired to the Vue blog feed”. The radar grouped this as 2 related items across 2 sources on the Vue, React beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences.",
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Skim the linked notes against your component patterns and React version before adopting anything."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sample signal: Tech Radar wired to the Vue blog feed",
+              "url": "https://blog.vuejs.org/",
+              "source": "Vue Blog"
+            },
+            {
+              "title": "Sample signal: Tech Radar wired to the React blog feed",
+              "url": "https://react.dev/blog",
+              "source": "React Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3628652eb76e",
+      "createdAt": "2026-06-12T06:44:33.443Z",
+      "publishedAt": "2026-06-12T06:44:33.443Z",
+      "seeded": true,
+      "autoPublished": true
+    },
+    {
+      "id": "post_1d8c214f867d",
+      "type": "signal",
+      "title": "TypeScript sample release signal from the GitHub releases feed",
+      "dek": "Signal note · 1 source · importance 0.98 · generated draft",
+      "sources": [
+        {
+          "title": "TypeScript sample release signal from the GitHub releases feed",
+          "url": "https://github.com/microsoft/TypeScript/releases",
+          "source": "TypeScript releases"
+        }
+      ],
+      "tags": [
+        "typescript",
+        "react",
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "TypeScript releases published “TypeScript sample release signal from the GitHub releases feed”. The radar grouped this as a single-source story from TypeScript releases on the TypeScript, React, Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first.",
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift.",
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "TypeScript sample release signal from the GitHub releases feed",
+              "url": "https://github.com/microsoft/TypeScript/releases",
+              "source": "TypeScript releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7e6567c896df",
+      "createdAt": "2026-06-12T06:44:33.441Z",
+      "publishedAt": "2026-06-12T06:44:33.442Z",
+      "seeded": true,
+      "autoPublished": true
+    }
+  ]
+}

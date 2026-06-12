@@ -1,0 +1,161 @@
+{
+  "updatedAt": "2026-06-12T06:44:56.435Z",
+  "seeded": true,
+  "items": [
+    {
+      "id": "sig_986f4218f1d9",
+      "title": "Sample signal: Tech Radar wired to the React blog feed",
+      "source": "react-blog",
+      "sourceName": "React Blog",
+      "url": "https://react.dev/blog",
+      "discussionUrl": null,
+      "author": null,
+      "publishedAt": "2026-06-12T03:44:33.322Z",
+      "summary": "Sample data. The radar now ingests the official React blog. Real posts from react.dev will replace this entry after the first scheduled run.",
+      "tags": [
+        "react"
+      ],
+      "rawSnippet": "Sample data. The radar now ingests the official React blog. Real posts from react.dev will replace this entry after the first scheduled run.",
+      "importanceScore": 0.79,
+      "noveltyScore": 0.22,
+      "sourceCredibility": 0.95,
+      "clusterId": "clu_3628652eb76e",
+      "status": "drafted",
+      "externalScore": null,
+      "fetchedAt": "2026-06-12T06:44:33.328Z"
+    },
+    {
+      "id": "sig_d1344f1f57b8",
+      "title": "Sample cluster: how the radar groups duplicate stories together",
+      "source": "mozilla-hacks",
+      "sourceName": "Mozilla Hacks",
+      "url": "https://hacks.mozilla.org/",
+      "discussionUrl": null,
+      "author": null,
+      "publishedAt": "2026-06-12T02:44:33.322Z",
+      "summary": "Sample data. This is the second member of the demo cluster — note it shares one signal note with its sibling rather than getting its own.",
+      "tags": [
+        "web-platform"
+      ],
+      "rawSnippet": "Sample data. This is the second member of the demo cluster — note it shares one signal note with its sibling rather than getting its own.",
+      "importanceScore": 0.72,
+      "noveltyScore": 0.14,
+      "sourceCredibility": 0.9,
+      "clusterId": "clu_8fe7187cd633",
+      "status": "drafted",
+      "externalScore": null,
+      "fetchedAt": "2026-06-12T06:44:33.337Z"
+    },
+    {
+      "id": "sig_f48e8921e309",
+      "title": "Sample signal: Tech Radar wired to the Vue blog feed",
+      "source": "vue-blog",
+      "sourceName": "Vue Blog",
+      "url": "https://blog.vuejs.org/",
+      "discussionUrl": null,
+      "author": null,
+      "publishedAt": "2026-06-12T01:44:33.322Z",
+      "summary": "Sample data. The radar now ingests the official Vue blog. Real posts from blog.vuejs.org will replace this entry after the first scheduled run.",
+      "tags": [
+        "vue"
+      ],
+      "rawSnippet": "Sample data. The radar now ingests the official Vue blog. Real posts from blog.vuejs.org will replace this entry after the first scheduled run.",
+      "importanceScore": 0.79,
+      "noveltyScore": 0.7,
+      "sourceCredibility": 0.95,
+      "clusterId": "clu_3628652eb76e",
+      "status": "drafted",
+      "externalScore": null,
+      "fetchedAt": "2026-06-12T06:44:33.332Z"
+    },
+    {
+      "id": "sig_f1f3bd09de65",
+      "title": "Sample cluster: how the radar groups duplicate stories",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "discussionUrl": null,
+      "author": "sample",
+      "publishedAt": "2026-06-12T00:44:33.322Z",
+      "summary": "Sample data. When several sources cover one event inside 72 hours, title similarity folds them into a single cluster instead of repeated summaries.",
+      "tags": [],
+      "rawSnippet": "Sample data. When several sources cover one event inside 72 hours, title similarity folds them into a single cluster instead of repeated summaries.",
+      "importanceScore": 0.32,
+      "noveltyScore": 0.9,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_8fe7187cd633",
+      "status": "drafted",
+      "externalScore": 142,
+      "fetchedAt": "2026-06-12T06:44:33.333Z"
+    },
+    {
+      "id": "sig_34044e3eb27e",
+      "title": "Sample paper signal: attention and retrieval-augmented generation for LLM apps",
+      "source": "arxiv-ai",
+      "sourceName": "arXiv AI",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "discussionUrl": null,
+      "author": null,
+      "publishedAt": "2026-06-11T23:44:33.322Z",
+      "summary": "Sample data showing how an arXiv paper signal renders, including AI Lab explainer suggestions. Real cs.AI/cs.CL/cs.LG submissions will replace it.",
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "rawSnippet": "Sample data showing how an arXiv paper signal renders, including AI Lab explainer suggestions. Real cs.AI/cs.CL/cs.LG submissions will replace it.",
+      "importanceScore": 0.9,
+      "noveltyScore": 0.82,
+      "sourceCredibility": 0.8,
+      "clusterId": "clu_fe614c900878",
+      "status": "drafted",
+      "externalScore": null,
+      "fetchedAt": "2026-06-12T06:44:33.333Z"
+    },
+    {
+      "id": "sig_b91a1309edc0",
+      "title": "Sample browser-internals signal from the V8 blog",
+      "source": "v8-blog",
+      "sourceName": "V8 Blog",
+      "url": "https://v8.dev/blog",
+      "discussionUrl": null,
+      "author": null,
+      "publishedAt": "2026-06-11T21:44:33.322Z",
+      "summary": "Sample data. Engine-level posts from v8.dev land on the browser internals beat with high source credibility.",
+      "tags": [
+        "browser"
+      ],
+      "rawSnippet": "Sample data. Engine-level posts from v8.dev land on the browser internals beat with high source credibility.",
+      "importanceScore": 0.74,
+      "noveltyScore": 0.8,
+      "sourceCredibility": 0.95,
+      "clusterId": "clu_1a82c308dfac",
+      "status": "drafted",
+      "externalScore": null,
+      "fetchedAt": "2026-06-12T06:44:33.333Z"
+    },
+    {
+      "id": "sig_6c940723d911",
+      "title": "TypeScript sample release signal from the GitHub releases feed",
+      "source": "rel-typescript",
+      "sourceName": "TypeScript releases",
+      "url": "https://github.com/microsoft/TypeScript/releases",
+      "discussionUrl": null,
+      "author": null,
+      "publishedAt": "2026-06-11T19:44:33.322Z",
+      "summary": "Sample data. Release feeds for React, Vue, Vite, TypeScript, and Node give the radar first-party changelog signals.",
+      "tags": [
+        "typescript",
+        "react",
+        "vue"
+      ],
+      "rawSnippet": "Sample data. Release feeds for React, Vue, Vite, TypeScript, and Node give the radar first-party changelog signals.",
+      "importanceScore": 0.98,
+      "noveltyScore": 1,
+      "sourceCredibility": 0.95,
+      "clusterId": "clu_7e6567c896df",
+      "status": "drafted",
+      "externalScore": null,
+      "fetchedAt": "2026-06-12T06:44:33.337Z"
+    }
+  ]
+}

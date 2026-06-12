@@ -7,6 +7,12 @@ import BlogPost from "./components/blog/BlogPost";
 import TagPage from "./components/blog/TagPage";
 import About from "./components/blog/About";
 
+// Tech Radar (semi-automated signal engine under /radar)
+import RadarHome from "./components/radar/RadarHome";
+import RadarPostPage from "./components/radar/RadarPostPage";
+import DigestPage from "./components/radar/DigestPage";
+import QueuePage from "./components/radar/QueuePage";
+
 // News section (self-contained feature under /news)
 import NewsLayout from "./components/NewsLayout";
 import Main from "./components/main";
@@ -41,6 +47,12 @@ const AppRoutes = () => (
         <Route path="/blog/tag/:tag" element={<TagPage />} />
         <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="/about" element={<About />} />
+
+        {/* Tech Radar — signal engine */}
+        <Route path="/radar" element={<RadarHome />} />
+        <Route path="/radar/post/:id" element={<RadarPostPage />} />
+        <Route path="/radar/digest/:period" element={<DigestPage />} />
+        <Route path="/radar/queue" element={<QueuePage />} />
 
         {/* News reader section */}
         <Route path="/news" element={<NewsLayout />}>

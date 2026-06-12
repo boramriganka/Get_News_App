@@ -196,6 +196,7 @@ const Header = ({ theme, toggleTheme }) => {
 
           <NavLinks>
             <NavLink to="/" $active={location.pathname === '/' || location.pathname.startsWith('/blog')}>Writing</NavLink>
+            <NavLink to="/radar" $active={location.pathname.startsWith('/radar')}>Radar</NavLink>
             <NavLink to="/about" $active={location.pathname === '/about'}>About</NavLink>
             <NavLink to="/news" $active={isNewsSection}>
               News
