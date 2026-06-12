@@ -42,17 +42,18 @@ const LegacySearchRedirect = () => {
 
 const AppRoutes = () => (
     <Routes>
-        {/* Personal blog */}
-        <Route path="/" element={<BlogHome />} />
-        <Route path="/blog/tag/:tag" element={<TagPage />} />
-        <Route path="/blog/:slug" element={<BlogPost />} />
-        <Route path="/about" element={<About />} />
-
-        {/* Tech Radar — signal engine */}
-        <Route path="/radar" element={<RadarHome />} />
+        {/* Tech Radar — the Journal home */}
+        <Route path="/" element={<RadarHome />} />
+        <Route path="/radar" element={<Navigate to="/" replace />} />
         <Route path="/radar/post/:id" element={<RadarPostPage />} />
         <Route path="/radar/digest/:period" element={<DigestPage />} />
         <Route path="/radar/queue" element={<QueuePage />} />
+
+        {/* Personal blog — secondary, linked from the menu and footer */}
+        <Route path="/blog" element={<BlogHome />} />
+        <Route path="/blog/tag/:tag" element={<TagPage />} />
+        <Route path="/blog/:slug" element={<BlogPost />} />
+        <Route path="/about" element={<About />} />
 
         {/* News reader section */}
         <Route path="/news" element={<NewsLayout />}>

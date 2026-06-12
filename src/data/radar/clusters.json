@@ -1,33 +1,52 @@
 {
-  "updatedAt": "2026-06-12T06:44:33.391Z",
+  "updatedAt": "2026-06-12T12:26:31.082Z",
   "items": [
     {
-      "id": "clu_7e6567c896df",
-      "title": "TypeScript sample release signal from the GitHub releases feed",
-      "leadId": "sig_6c940723d911",
+      "id": "clu_821bfc1379a9",
+      "title": "Announcing Vue 3.5",
+      "leadId": "sig_ba0dc9fd1a57",
       "memberIds": [
-        "sig_6c940723d911"
+        "sig_ba0dc9fd1a57"
       ],
       "tags": [
-        "typescript",
-        "react",
-        "vue"
+        "vue",
+        "performance"
       ],
       "sources": [
-        "rel-typescript"
+        "vue-blog"
       ],
       "size": 1,
       "importance": 0.98,
       "novelty": 1,
-      "firstSeenAt": "2026-06-11T19:44:33.322Z",
-      "latestAt": "2026-06-11T19:44:33.322Z"
+      "firstSeenAt": "2024-09-03T00:00:00.000Z",
+      "latestAt": "2024-09-03T00:00:00.000Z"
     },
     {
-      "id": "clu_fe614c900878",
-      "title": "Sample paper signal: attention and retrieval-augmented generation for LLM apps",
-      "leadId": "sig_34044e3eb27e",
+      "id": "clu_4aa2b7713511",
+      "title": "Node.js v22.0.0",
+      "leadId": "sig_23d780d3b831",
       "memberIds": [
-        "sig_34044e3eb27e"
+        "sig_23d780d3b831"
+      ],
+      "tags": [
+        "javascript",
+        "browser"
+      ],
+      "sources": [
+        "rel-node"
+      ],
+      "size": 1,
+      "importance": 0.98,
+      "novelty": 1,
+      "firstSeenAt": "2024-04-24T00:00:00.000Z",
+      "latestAt": "2024-04-24T00:00:00.000Z"
+    },
+    {
+      "id": "clu_8bfd206703d8",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "leadId": "sig_497d9309bb93",
+      "memberIds": [
+        "sig_497d9309bb93"
       ],
       "tags": [
         "ai-papers",
@@ -38,38 +57,133 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-06-11T23:44:33.322Z",
-      "latestAt": "2026-06-11T23:44:33.322Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2025-01-22T00:00:00.000Z",
+      "latestAt": "2025-01-22T00:00:00.000Z"
     },
     {
-      "id": "clu_3628652eb76e",
-      "title": "Sample signal: Tech Radar wired to the Vue blog feed",
-      "leadId": "sig_f48e8921e309",
+      "id": "clu_96ff79f3b403",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "leadId": "sig_0baffed4a75c",
       "memberIds": [
-        "sig_f48e8921e309",
-        "sig_986f4218f1d9"
+        "sig_0baffed4a75c"
       ],
       "tags": [
-        "vue",
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 1,
+      "firstSeenAt": "2022-10-06T00:00:00.000Z",
+      "latestAt": "2022-10-06T00:00:00.000Z"
+    },
+    {
+      "id": "clu_fe50cb54b4a9",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "leadId": "sig_c817fe61f10e",
+      "memberIds": [
+        "sig_c817fe61f10e"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 1,
+      "firstSeenAt": "2020-05-22T00:00:00.000Z",
+      "latestAt": "2020-05-22T00:00:00.000Z"
+    },
+    {
+      "id": "clu_ddf10fd5b9a3",
+      "title": "Attention Is All You Need",
+      "leadId": "sig_32b9d4c781c8",
+      "memberIds": [
+        "sig_32b9d4c781c8"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 1,
+      "firstSeenAt": "2017-06-12T00:00:00.000Z",
+      "latestAt": "2017-06-12T00:00:00.000Z"
+    },
+    {
+      "id": "clu_aed768925f9a",
+      "title": "React 19",
+      "leadId": "sig_80e4d5202250",
+      "memberIds": [
+        "sig_80e4d5202250"
+      ],
+      "tags": [
         "react"
       ],
       "sources": [
-        "vue-blog",
         "react-blog"
       ],
-      "size": 2,
+      "size": 1,
       "importance": 0.79,
-      "novelty": 0.7,
-      "firstSeenAt": "2026-06-12T01:44:33.322Z",
-      "latestAt": "2026-06-12T03:44:33.322Z"
+      "novelty": 0.8,
+      "firstSeenAt": "2024-12-05T00:00:00.000Z",
+      "latestAt": "2024-12-05T00:00:00.000Z"
     },
     {
-      "id": "clu_1a82c308dfac",
-      "title": "Sample browser-internals signal from the V8 blog",
-      "leadId": "sig_b91a1309edc0",
+      "id": "clu_b10c928b9b19",
+      "title": "React Compiler Beta Release",
+      "leadId": "sig_8c94ca3866f7",
       "memberIds": [
-        "sig_b91a1309edc0"
+        "sig_8c94ca3866f7"
+      ],
+      "tags": [
+        "react"
+      ],
+      "sources": [
+        "react-blog"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.89,
+      "firstSeenAt": "2024-10-21T00:00:00.000Z",
+      "latestAt": "2024-10-21T00:00:00.000Z"
+    },
+    {
+      "id": "clu_2f6478f96a54",
+      "title": "TypeScript v5.7.2",
+      "leadId": "sig_12b341a266e8",
+      "memberIds": [
+        "sig_12b341a266e8"
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "sources": [
+        "rel-typescript"
+      ],
+      "size": 1,
+      "importance": 0.76,
+      "novelty": 1,
+      "firstSeenAt": "2024-11-22T00:00:00.000Z",
+      "latestAt": "2024-11-22T00:00:00.000Z"
+    },
+    {
+      "id": "clu_c0745f79a2d4",
+      "title": "Maglev — V8’s Fastest Optimizing JIT",
+      "leadId": "sig_0976efcd9759",
+      "memberIds": [
+        "sig_0976efcd9759"
       ],
       "tags": [
         "browser"
@@ -79,30 +193,28 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-06-11T21:44:33.322Z",
-      "latestAt": "2026-06-11T21:44:33.322Z"
+      "novelty": 1,
+      "firstSeenAt": "2023-12-05T00:00:00.000Z",
+      "latestAt": "2023-12-05T00:00:00.000Z"
     },
     {
-      "id": "clu_8fe7187cd633",
-      "title": "Sample cluster: how the radar groups duplicate stories together",
-      "leadId": "sig_d1344f1f57b8",
+      "id": "clu_d9af0e64b07e",
+      "title": "Vite v6.0.0",
+      "leadId": "sig_ddf96b476d33",
       "memberIds": [
-        "sig_f1f3bd09de65",
-        "sig_d1344f1f57b8"
+        "sig_ddf96b476d33"
       ],
       "tags": [
-        "web-platform"
+        "dev-productivity"
       ],
       "sources": [
-        "hn",
-        "mozilla-hacks"
+        "rel-vite"
       ],
-      "size": 2,
-      "importance": 0.72,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-12T00:44:33.322Z",
-      "latestAt": "2026-06-12T02:44:33.322Z"
+      "size": 1,
+      "importance": 0.67,
+      "novelty": 1,
+      "firstSeenAt": "2024-11-26T00:00:00.000Z",
+      "latestAt": "2024-11-26T00:00:00.000Z"
     }
   ]
 }

@@ -108,6 +108,14 @@ test('matchTopics uses word boundaries (no "rag" inside "storage")', () => {
   assert.deepEqual(matchTopics('React agents?? no - react only', CONFIG.topics), ['react']);
 });
 
+test('cs: keywords match case-sensitively (React vs the ReAct paper)', () => {
+  const topics = [{ id: 'react', label: 'React', weight: 1, keywords: ['cs:React', 'server components'] }];
+  assert.deepEqual(matchTopics('React 19 released', topics), ['react']);
+  assert.deepEqual(matchTopics('Server components everywhere', topics), ['react']);
+  assert.deepEqual(matchTopics('ReAct: Synergizing Reasoning and Acting', topics), []);
+  assert.deepEqual(matchTopics('react hooks guide', topics), []);
+});
+
 test('normalizeItem produces the common schema', () => {
   const signal = normalizeItem(rawItem(), HN_SOURCE, CONFIG);
   assert.match(signal.id, /^sig_[0-9a-f]{12}$/);

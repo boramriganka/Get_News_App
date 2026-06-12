@@ -282,7 +282,8 @@ const RadarHome = () => {
         <HeroDek>{radarConfig.identity.dek}</HeroDek>
         {meta.seeded && (
           <SeededNotice>
-            Sample data — the first scheduled ingest run replaces everything below with live signals.
+            Curated starter set — real stories, hand-picked. The scheduled pipeline replaces this
+            with live signals after its first run.
           </SeededNotice>
         )}
         <DigestStrip>

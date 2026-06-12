@@ -65,7 +65,13 @@ export function timeAgo(iso) {
   if (hours < 24) return `${hours}h ago`;
   const days = Math.round(hours / 24);
   if (days < 14) return `${days}d ago`;
-  return new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  const date = new Date(t);
+  const sameYear = date.getFullYear() === new Date().getFullYear();
+  return date.toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    ...(sameYear ? {} : { year: 'numeric' }),
+  });
 }
 
 export function formatDate(iso) {

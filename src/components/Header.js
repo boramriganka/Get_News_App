@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import styled from 'styled-components';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import Toggle from './Toggler';
@@ -6,6 +6,7 @@ import SearchIcon from '@mui/icons-material/Search';
 import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
 import BookmarkIcon from '@mui/icons-material/Bookmark';
 import CloseIcon from '@mui/icons-material/Close';
+import MenuIcon from '@mui/icons-material/Menu';
 import { useSelector } from 'react-redux';
 import Badge from '@mui/material/Badge';
 
@@ -115,7 +116,17 @@ const HeaderIconButton = styled.button.withConfig({
   }
 `;
 
-const SearchOverlay = styled.div.withConfig({
+// Hamburger trigger — the mobile nav entry point, hidden on desktop where
+// the inline links are visible.
+const MenuButton = styled(HeaderIconButton)`
+  display: none;
+
+  @media (max-width: 900px) {
+    display: flex;
+  }
+`;
+
+const Overlay = styled.div.withConfig({
   shouldForwardProp: (prop) => !['$visible'].includes(prop),
 })`
   position: fixed;
@@ -127,10 +138,73 @@ const SearchOverlay = styled.div.withConfig({
   z-index: 2000;
   display: flex;
   flex-direction: column;
-  padding: 2rem;
+  padding: 2rem 1.5rem;
   transform: ${({ $visible }) => $visible ? 'translateY(0)' : 'translateY(-100%)'};
-  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  visibility: ${({ $visible }) => $visible ? 'visible' : 'hidden'};
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+              visibility 0.4s;
 `;
+
+const OverlayHeader = styled.div`
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 38px;
+`;
+
+const MenuList = styled.nav`
+  max-width: 800px;
+  width: 100%;
+  margin: 3rem auto 0;
+  display: flex;
+  flex-direction: column;
+`;
+
+const MenuLabel = styled.p`
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.accent};
+  margin: 2.5rem 0 0.5rem;
+
+  &:first-child {
+    margin-top: 0;
+  }
+`;
+
+const MenuItem = styled(Link).withConfig({
+  shouldForwardProp: (prop) => !['$active', '$secondary'].includes(prop),
+})`
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  font-family: var(--font-serif);
+  font-size: ${({ $secondary }) => ($secondary ? '1.5rem' : 'clamp(2.2rem, 9vw, 3.2rem)')};
+  font-weight: 460;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: ${({ theme, $active }) => ($active ? theme.accent : theme.text)};
+  padding: ${({ $secondary }) => ($secondary ? '0.85rem 0' : '1.1rem 0')};
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+  transition: color 0.2s;
+
+  &:hover {
+    color: ${({ theme }) => theme.accent};
+  }
+
+  small {
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: ${({ theme }) => theme.textSecondary};
+  }
+`;
+
+const SearchOverlay = styled(Overlay)``;
 
 const SearchHeader = styled.div`
   display: flex;
@@ -168,12 +242,56 @@ const SearchHint = styled.p`
   font-weight: 500;
 `;
 
+// Primary nav = the product (Radar + News). The personal blog and about
+// page are secondary, reachable from the menu and the footer.
+const PRIMARY_ITEMS = [
+  { to: '/', label: 'Radar', hint: 'Signals & briefings', isActive: (p) => p === '/' || p.startsWith('/radar') },
+  { to: '/news', label: 'News', hint: 'Reader', isActive: (p) => p.startsWith('/news') },
+];
+
+const SECONDARY_ITEMS = [
+  { to: '/blog', label: 'Blog', isActive: (p) => p.startsWith('/blog') },
+  { to: '/about', label: 'About', isActive: (p) => p === '/about' },
+];
+
 const Header = ({ theme, toggleTheme }) => {
   const [showSearch, setShowSearch] = useState(false);
+  const [showMenu, setShowMenu] = useState(false);
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
   const location = useLocation();
   const queueCount = useSelector(state => state.ReadQueue.items.length);
+  const menuCloseRef = useRef(null);
+  const menuButtonRef = useRef(null);
+
+  // Close any overlay when the route changes (a menu link was followed).
+  useEffect(() => {
+    setShowMenu(false);
+    setShowSearch(false);
+  }, [location.pathname]);
+
+  // Escape closes, and the page behind an open overlay must not scroll.
+  useEffect(() => {
+    const anyOpen = showMenu || showSearch;
+    document.body.style.overflow = anyOpen ? 'hidden' : '';
+    if (!anyOpen) return undefined;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setShowMenu(false);
+        setShowSearch(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      document.body.style.overflow = '';
+    };
+  }, [showMenu, showSearch]);
+
+  useEffect(() => {
+    if (showMenu) menuCloseRef.current?.focus();
+  }, [showMenu]);
 
   const handleSearchSubmit = (e) => {
     if (e.key === 'Enter' && query.trim()) {
@@ -184,30 +302,28 @@ const Header = ({ theme, toggleTheme }) => {
   };
 
   const isSavedPage = location.pathname === '/news/saved';
-  const isNewsSection = location.pathname.startsWith('/news');
 
   return (
     <>
       <NavContainer>
         <NavInner>
-          <Logo to="/">
-            MRIGANKA<span>.</span>
+          <Logo to="/" aria-label="Journal — home">
+            JOURNAL<span>.</span>
           </Logo>
 
-          <NavLinks>
-            <NavLink to="/" $active={location.pathname === '/' || location.pathname.startsWith('/blog')}>Writing</NavLink>
-            <NavLink to="/radar" $active={location.pathname.startsWith('/radar')}>Radar</NavLink>
-            <NavLink to="/about" $active={location.pathname === '/about'}>About</NavLink>
-            <NavLink to="/news" $active={isNewsSection}>
-              News
-              {queueCount > 0 && (
-                <Badge
-                  badgeContent={queueCount}
-                  color="error"
-                  sx={{ ml: 1, '& .MuiBadge-badge': { fontSize: '0.6rem', height: '16px', minWidth: '16px' } }}
-                />
-              )}
-            </NavLink>
+          <NavLinks aria-label="Primary">
+            {PRIMARY_ITEMS.map((item) => (
+              <NavLink key={item.to} to={item.to} $active={item.isActive(location.pathname)}>
+                {item.label}
+                {item.to === '/news' && queueCount > 0 && (
+                  <Badge
+                    badgeContent={queueCount}
+                    color="error"
+                    sx={{ ml: 1, '& .MuiBadge-badge': { fontSize: '0.6rem', height: '16px', minWidth: '16px' } }}
+                  />
+                )}
+              </NavLink>
+            ))}
           </NavLinks>
 
           <ActionGroup>
@@ -218,11 +334,51 @@ const Header = ({ theme, toggleTheme }) => {
               {isSavedPage ? <BookmarkIcon sx={{ fontSize: 24 }} /> : <BookmarkBorderIcon sx={{ fontSize: 24 }} />}
             </HeaderIconButton>
             <Toggle theme={theme} toggleTheme={toggleTheme} />
+            <MenuButton
+              ref={menuButtonRef}
+              onClick={() => setShowMenu(true)}
+              aria-label="Open menu"
+              aria-expanded={showMenu}
+              aria-controls="site-menu"
+            >
+              <MenuIcon sx={{ fontSize: 24 }} />
+            </MenuButton>
           </ActionGroup>
         </NavInner>
       </NavContainer>
 
-      <SearchOverlay $visible={showSearch}>
+      <Overlay id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" $visible={showMenu}>
+        <OverlayHeader>
+          <Logo to="/" aria-label="Journal — home">
+            JOURNAL<span>.</span>
+          </Logo>
+          <HeaderIconButton ref={menuCloseRef} onClick={() => setShowMenu(false)} aria-label="Close menu">
+            <CloseIcon sx={{ fontSize: 28 }} />
+          </HeaderIconButton>
+        </OverlayHeader>
+
+        <MenuList aria-label="Site">
+          <MenuLabel>Journal</MenuLabel>
+          {PRIMARY_ITEMS.map((item) => (
+            <MenuItem key={item.to} to={item.to} $active={item.isActive(location.pathname)}>
+              {item.label}
+              <small>
+                {item.hint}
+                {item.to === '/news' && queueCount > 0 ? ` · ${queueCount} queued` : ''}
+              </small>
+            </MenuItem>
+          ))}
+
+          <MenuLabel>Personal</MenuLabel>
+          {SECONDARY_ITEMS.map((item) => (
+            <MenuItem key={item.to} to={item.to} $active={item.isActive(location.pathname)} $secondary>
+              {item.label}
+            </MenuItem>
+          ))}
+        </MenuList>
+      </Overlay>
+
+      <SearchOverlay role="dialog" aria-modal="true" aria-label="Search" $visible={showSearch}>
         <SearchHeader>
           <HeaderIconButton onClick={() => setShowSearch(false)} aria-label="Close search">
             <CloseIcon sx={{ fontSize: 32 }} />

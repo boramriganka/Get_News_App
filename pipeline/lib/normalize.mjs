@@ -8,19 +8,22 @@ const keywordRegexCache = new Map();
 
 // Non-alphanumeric boundaries (rather than \b) so keywords like "next.js"
 // match, while short keywords like "rag" don't match inside "storage".
-// An optional plural suffix lets "agent" match "agents".
+// An optional plural suffix lets "agent" match "agents". A "cs:" prefix
+// makes a keyword case-sensitive — "cs:React" matches React but not the
+// ReAct paper.
 function keywordRegex(keyword) {
   let re = keywordRegexCache.get(keyword);
   if (!re) {
-    const escaped = keyword.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    re = new RegExp(`(^|[^a-z0-9])${escaped}(s|es)?([^a-z0-9]|$)`, 'i');
+    const caseSensitive = keyword.startsWith('cs:');
+    const body = (caseSensitive ? keyword.slice(3) : keyword).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    re = new RegExp(`(^|[^a-zA-Z0-9])${body}(s|es)?([^a-zA-Z0-9]|$)`, caseSensitive ? '' : 'i');
     keywordRegexCache.set(keyword, re);
   }
   return re;
 }
 
 export function matchTopics(text, topics) {
-  const haystack = String(text ?? '').toLowerCase();
+  const haystack = String(text ?? '');
   return topics
     .filter((topic) => topic.keywords.some((k) => keywordRegex(k).test(haystack)))
     .map((topic) => topic.id);

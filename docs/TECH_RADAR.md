@@ -16,7 +16,7 @@ local one (Ollama) on your own machine.
 | Pipeline (fetch → normalize → score → cluster → draft → gate) | `pipeline/` |
 | Generated data (committed, deployed) | `src/data/radar/*.json` |
 | Scheduler | `.github/workflows/tech-radar.yml` |
-| UI | `src/components/radar/*`, routes under `/radar` |
+| UI | `src/components/radar/*` — homepage `/` plus `/radar/post/:id`, `/radar/digest/:period`, `/radar/queue` |
 | Approved block registry | `pipeline/lib/validate.mjs` + `src/components/radar/blocks/BlockRenderer.js` |
 
 ## The loop

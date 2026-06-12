@@ -23,7 +23,8 @@ human-first:
 - Frontend systems writing (browser internals, performance, design systems)
 
 Evergreen content lives in `src/data/posts/*` and is rendered by the blog
-(`/`, `/blog/:slug`). Nothing in the automation pipeline writes here.
+(`/blog`, `/blog/:slug`) — linked from the menu and footer as the personal
+section of the site. Nothing in the automation pipeline writes here.
 
 ### 2. Tech Radar (semi-automated, fast)
 
@@ -33,8 +34,10 @@ items, scores them against the site's identity, and turns the best clusters
 into structured drafts. Humans approve everything except low-risk,
 source-attributed signal notes and the daily digest.
 
-Tech Radar lives at `/radar` and is fed by the pipeline in `pipeline/`,
-scheduled by `.github/workflows/tech-radar.yml`.
+Tech Radar is the site's homepage (`/`, with digests, posts, and the queue
+under `/radar/*`) and is fed by the pipeline in `pipeline/`, scheduled by
+`.github/workflows/tech-radar.yml`. The site itself is branded **Journal**;
+primary navigation is Radar + News, with the personal blog one level down.
 
 ---
 

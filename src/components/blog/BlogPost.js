@@ -385,7 +385,7 @@ const BlogPost = () => {
       <Layout>
         <NotFound>
           <p>This essay does not exist, or has wandered off.</p>
-          <BackLink to="/">Back to the index</BackLink>
+          <BackLink to="/blog">Back to the index</BackLink>
         </NotFound>
       </Layout>
     );
@@ -416,7 +416,7 @@ const BlogPost = () => {
         </TocAside>
 
         <PageContainer>
-          <BackLink to="/">Back to the index</BackLink>
+          <BackLink to="/blog">Back to the index</BackLink>
 
           <Kicker>
             {post.tags.map((tag) => (
