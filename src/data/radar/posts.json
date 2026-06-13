@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-06-13T13:46:05.799Z",
+  "updatedAt": "2026-06-13T14:23:16.312Z",
   "items": [
+    {
+      "id": "post_7e223ac22fb1",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-13",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "How to setup a local coding agent on macOS",
+          "url": "https://ikyle.me/blog/2026/how-to-setup-a-local-coding-agent-on-macos",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
+          "url": "https://github.com/Paca-AI/paca",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Launch HN: BitBoard (YC P25) – Analytics Workspace for Agents",
+          "url": "https://bitboard.work/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Skill for your agent to visualize your gbrain and Obsidian",
+          "url": "https://github.com/vladignatyev/brain-map-skill",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Increased Blob store limit for Hobby users",
+          "url": "https://vercel.com/changelog/increased-blob-store-limit-for-hobby-users",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Workflow SDK now runs natively in Nitro v3",
+          "url": "https://vercel.com/changelog/workflow-sdk-now-runs-natively-in-nitro-v3",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 27 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "How to setup a local coding agent on macOS — 1 source, importance 0.84, on the AI coding tools, AI agents beat.",
+            "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration — 1 source, importance 0.61, on the AI agents beat.",
+            "Launch HN: BitBoard (YC P25) – Analytics Workspace for Agents — 1 source, importance 0.61, on the AI agents beat.",
+            "Show HN: Skill for your agent to visualize your gbrain and Obsidian — 1 source, importance 0.57, on the AI agents beat.",
+            "Increased Blob store limit for Hobby users — 1 source, importance 0.43, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How to setup a local coding agent on macOS",
+              "url": "https://ikyle.me/blog/2026/how-to-setup-a-local-coding-agent-on-macos",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
+              "url": "https://github.com/Paca-AI/paca",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Launch HN: BitBoard (YC P25) – Analytics Workspace for Agents",
+              "url": "https://bitboard.work/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Skill for your agent to visualize your gbrain and Obsidian",
+              "url": "https://github.com/vladignatyev/brain-map-skill",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Increased Blob store limit for Hobby users",
+              "url": "https://vercel.com/changelog/increased-blob-store-limit-for-hobby-users",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Workflow SDK now runs natively in Nitro v3",
+              "url": "https://vercel.com/changelog/workflow-sdk-now-runs-natively-in-nitro-v3",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-13",
+      "createdAt": "2026-06-13T14:23:16.310Z",
+      "publishedAt": "2026-06-13T14:23:16.312Z",
+      "autoPublished": true
+    },
     {
       "id": "post_28e4b677e777",
       "type": "signal",
