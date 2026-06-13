@@ -4,6 +4,7 @@ import Reducers from "../reducers/reducers";
 import { deriveArticleId } from '../utils/articleId';
 import { persistMuteFilters } from './muteFiltersSlice';
 import { persistUserPrefs } from './userPrefsSlice';
+import { persistReadingHistory } from './readingHistorySlice';
 
 // One-time migration: add _id to pre-Phase-0 saved articles.
 // Runs before createStore so the store initialises with migrated data.
@@ -48,6 +49,7 @@ store.subscribe(() => {
 
   persistMuteFilters(state.MuteFilters);
   persistUserPrefs(state.UserPrefs);
+  persistReadingHistory(state.ReadingHistory);
 });
 
 export default store;

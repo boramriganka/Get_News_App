@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import styled from 'styled-components';
-import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import Toggle from './Toggler';
 import SearchIcon from '@mui/icons-material/Search';
 import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
@@ -9,6 +9,7 @@ import CloseIcon from '@mui/icons-material/Close';
 import MenuIcon from '@mui/icons-material/Menu';
 import { useSelector } from 'react-redux';
 import Badge from '@mui/material/Badge';
+import GlobalSearchResults from './GlobalSearchResults';
 
 const NavContainer = styled.nav`
   position: sticky;
@@ -235,13 +236,6 @@ const SearchInputLarge = styled.input`
   }
 `;
 
-const SearchHint = styled.p`
-  margin-top: 2rem;
-  font-size: 1.1rem;
-  color: ${({ theme }) => theme.textSecondary};
-  font-weight: 500;
-`;
-
 // Primary nav = the product (Radar + News). The personal blog and about
 // page are secondary, reachable from the menu and the footer.
 const PRIMARY_ITEMS = [
@@ -258,7 +252,6 @@ const Header = ({ theme, toggleTheme }) => {
   const [showSearch, setShowSearch] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
   const [query, setQuery] = useState('');
-  const navigate = useNavigate();
   const location = useLocation();
   const queueCount = useSelector(state => state.ReadQueue.items.length);
   const menuCloseRef = useRef(null);
@@ -293,13 +286,14 @@ const Header = ({ theme, toggleTheme }) => {
     if (showMenu) menuCloseRef.current?.focus();
   }, [showMenu]);
 
-  const handleSearchSubmit = (e) => {
-    if (e.key === 'Enter' && query.trim()) {
-      navigate(`/news/search?q=${encodeURIComponent(query)}`);
-      setShowSearch(false);
-      setQuery('');
-    }
-  };
+  // Reset the query each time the search overlay is dismissed so the next open
+  // starts clean. Enter handling now lives in GlobalSearchResults, which knows
+  // whether a result is highlighted.
+  useEffect(() => {
+    if (!showSearch) setQuery('');
+  }, [showSearch]);
+
+  const closeSearch = () => setShowSearch(false);
 
   const isSavedPage = location.pathname === '/news/saved';
 
@@ -389,10 +383,10 @@ const Header = ({ theme, toggleTheme }) => {
             placeholder="Type to search..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            onKeyDown={handleSearchSubmit}
             autoFocus={showSearch}
+            aria-label="Search Journal"
           />
-          <SearchHint>Press Enter to search the news archives.</SearchHint>
+          {showSearch && <GlobalSearchResults query={query} onClose={closeSearch} />}
         </SearchContent>
       </SearchOverlay>
     </>

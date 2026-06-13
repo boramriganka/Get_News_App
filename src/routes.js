@@ -28,6 +28,7 @@ import SearchResults from "./components/SearchResults";
 import SavedArticles from "./components/SavedArticles";
 import ReadQueuePage from "./components/ReadQueuePage";
 import MuteSettingsPage from "./components/news/MuteSettingsPage";
+import HistoryPage from "./components/news/HistoryPage";
 
 const LegacyCategoryRedirect = () => {
   const { id } = useParams();
@@ -78,6 +79,7 @@ const AppRoutes = () => (
       <Route path="saved" element={<SavedArticles />} />
       <Route path="queue" element={<ReadQueuePage />} />
       <Route path="settings" element={<MuteSettingsPage />} />
+      <Route path="history" element={<HistoryPage />} />
       <Route path="article/:id" element={<ArticleDetail />} />
     </Route>
 

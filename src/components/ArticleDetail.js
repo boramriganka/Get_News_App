@@ -6,10 +6,14 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
 import BookmarkIcon from '@mui/icons-material/Bookmark';
 import ShareIcon from '@mui/icons-material/Share';
+import { Link } from 'react-router-dom';
 import ImageWithFallback from './ImageWithFallback';
 import { BIAS_MAP } from '../data/sourceBias';
 import ArticleCard from './ArticleCard';
 import { cleanArticleContent } from '../utils/cleanContent';
+import { markRead } from '../store/readingHistorySlice';
+import { matchExplainers } from '../utils/matchExplainers';
+import { STOPWORDS } from '../utils/stopwords';
 
 const DetailContainer = styled.div`
   max-width: 1280px;
@@ -275,6 +279,45 @@ const BodyText = styled.div`
   }
 `;
 
+const ChipStrip = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+  padding: 1rem 1.25rem;
+  background: ${({ theme }) => theme.accent}0d;
+  border-left: 3px solid ${({ theme }) => theme.accent};
+  border-radius: 4px;
+`;
+
+const ChipLabel = styled.span`
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: ${({ theme }) => theme.textSecondary};
+`;
+
+const ExplainerChip = styled(Link)`
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  background: ${({ theme }) => theme.body};
+  border: 1px solid ${({ theme }) => theme.accent};
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: ${({ theme }) => theme.accent};
+  transition: all 0.2s;
+
+  &:hover {
+    background: ${({ theme }) => theme.accent};
+    color: ${({ theme }) => theme.body};
+  }
+`;
+
 const ExternalLink = styled.a`
   display: inline-flex;
   align-items: center;
@@ -357,6 +400,21 @@ const ArticleDetail = () => {
   }, [articleFromStore, id]);
 
   const activeArticle = articleFromStore || searchedArticle;
+
+  // Record the read in history once the article is resolved. Keyed on URL so
+  // re-opening the same article refreshes its readAt without duplicating.
+  useEffect(() => {
+    if (activeArticle?.title) {
+      dispatch(markRead(activeArticle));
+    }
+    // Keyed on identity fields so re-opening refreshes readAt without a loop.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeArticle?.url, activeArticle?.title, dispatch]);
+
+  const relatedExplainers = useMemo(
+    () => (activeArticle ? matchExplainers(activeArticle) : []),
+    [activeArticle]
+  );
 
   const [summaryStatus, setSummaryStatus] = useState('idle');
   const [summaryText, setSummaryText] = useState('');
@@ -501,6 +559,16 @@ const ArticleDetail = () => {
       </HeroSection>
 
       <MainContent>
+        {relatedExplainers.length > 0 && (
+          <ChipStrip>
+            <ChipLabel>Read first</ChipLabel>
+            {relatedExplainers.map((ex) => (
+              <ExplainerChip key={ex.slug} to={ex.route}>
+                {ex.title} →
+              </ExplainerChip>
+            ))}
+          </ChipStrip>
+        )}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '2rem' }}>
           <div style={{ display: 'flex', alignItems: 'center' }}>
             <SummariseBtn
@@ -554,14 +622,13 @@ const ArticleDetail = () => {
         {(() => {
           if (!activeArticle || !allArticles.length) return null;
 
-          const stopwords = new Set(['the', 'and', 'a', 'to', 'of', 'in', 'is', 'it', 'on', 'that', 'with', 'for', 'was', 'at', 'by', 'as', 'an', 'be', 'this', 'from']);
           const getKeywords = (title) => {
             if (!title) return [];
             return title
               .toLowerCase()
               .replace(/[^\w\s]/g, '')
               .split(/\s+/)
-              .filter(word => word.length > 2 && !stopwords.has(word))
+              .filter(word => word.length > 2 && !STOPWORDS.has(word))
               .slice(0, 5);
           };
 
