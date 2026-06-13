@@ -1,6 +1,7 @@
-// Vercel serverless function: fetch full article content and summarise with Claude.
-// Falls back through: direct fetch → Wayback Machine → title+description metadata.
-// If ANTHROPIC_API_KEY is absent, returns extractive (first 3 sentences) instead.
+// Vercel serverless function: fetch full article + extractive summarisation.
+// Zero external API dependencies — no AI service, no API keys, no cost ever.
+// Pipeline: direct fetch → Wayback Machine fallback → title+description fallback
+// Summarisation: TF-IDF-style sentence scoring with title-boost and position weighting.
 
 const PAYWALL_SIGNALS = [
   'subscribe to read', 'subscription required', 'sign in to read',
@@ -8,6 +9,15 @@ const PAYWALL_SIGNALS = [
   'to continue reading', 'this article is for subscribers',
   'subscribe for unlimited', 'member-only content', 'paywall',
 ];
+
+const STOPWORDS = new Set([
+  'a','an','the','and','or','but','in','on','at','to','for','of','with',
+  'by','from','is','was','are','were','be','been','has','have','had','do',
+  'does','did','this','that','it','its','as','not','he','she','they','we',
+  'you','i','my','your','our','their','will','would','could','should',
+  'may','may','might','his','her','its','if','then','than','so','about',
+  'up','out','said','says','also','one','two','three','new','more',
+]);
 
 async function fetchHtml(url, timeoutMs = 6000) {
   const res = await fetch(url, {
@@ -47,7 +57,7 @@ function extractText(html) {
     .replace(/&#39;/g, "'")
     .replace(/\s+/g, ' ')
     .trim()
-    .substring(0, 8000);
+    .substring(0, 10000);
 }
 
 function isPaywalled(text) {
@@ -67,15 +77,67 @@ async function fetchWayback(url) {
   return fetchHtml(snapshot, 6000);
 }
 
-function extractiveSummary(text) {
+function tokenise(str) {
+  return str
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length > 2 && !STOPWORDS.has(w));
+}
+
+// TF-style extractive summariser: scores each sentence by word frequency,
+// title-keyword overlap, and position. Returns top-3 in document order.
+function summarise(text, title = '') {
   const sentences = text
+    .replace(/\n+/g, ' ')
     .split(/(?<=[.!?])\s+/)
     .map((s) => s.trim())
-    .filter((s) => s.length > 40 && s.length < 500);
-  return sentences
+    .filter((s) => s.length > 50 && s.length < 600);
+
+  if (sentences.length === 0) return null;
+  if (sentences.length <= 3) return sentences.map((s) => `• ${s}`).join('\n');
+
+  // Word frequency across full text
+  const allWords = tokenise(text);
+  const freq = {};
+  for (const w of allWords) freq[w] = (freq[w] || 0) + 1;
+
+  // Normalise by max frequency so scores are 0-1
+  const maxFreq = Math.max(...Object.values(freq), 1);
+  for (const w in freq) freq[w] /= maxFreq;
+
+  // Title keywords get a score bonus
+  const titleWords = new Set(tokenise(title));
+
+  const scored = sentences.map((sentence, i) => {
+    const words = tokenise(sentence);
+    if (words.length === 0) return { sentence, score: 0, i };
+
+    // Average normalised frequency of words in this sentence
+    let score = words.reduce((sum, w) => sum + (freq[w] || 0), 0) / words.length;
+
+    // Bonus for sentences that share keywords with the title (most relevant)
+    const titleOverlap = words.filter((w) => titleWords.has(w)).length;
+    score += titleOverlap * 0.3;
+
+    // News articles front-load key info — first 20% of sentences score higher
+    const pos = i / sentences.length;
+    if (pos < 0.2) score *= 1.4;
+    else if (pos > 0.85) score *= 1.1; // Conclusion often has key takeaway
+
+    // Penalise very short (likely a subheading or fragment) or very long sentences
+    if (words.length < 8 || words.length > 70) score *= 0.6;
+
+    return { sentence, score, i };
+  });
+
+  // Take top 3 by score, then re-sort into document order for natural reading
+  const top3 = scored
+    .sort((a, b) => b.score - a.score)
     .slice(0, 3)
-    .map((s) => `• ${s}`)
-    .join('\n');
+    .sort((a, b) => a.i - b.i);
+
+  return top3.map((s) => `• ${s.sentence}`).join('\n');
 }
 
 module.exports = async (req, res) => {
@@ -96,7 +158,6 @@ module.exports = async (req, res) => {
       articleText = text;
       contentSource = 'article';
     } else {
-      // Try Wayback Machine for paywalled content
       try {
         const waybackHtml = await fetchWayback(url);
         if (waybackHtml) {
@@ -107,57 +168,30 @@ module.exports = async (req, res) => {
           }
         }
       } catch (_) {
-        // Wayback unavailable — fall through to metadata
+        // Wayback unavailable
       }
     }
   } catch (_) {
-    // Direct fetch failed — fall through to metadata
+    // Direct fetch failed
   }
 
-  const fallbackText = [title, description].filter(Boolean).join('\n\n');
+  const fallbackText = [title, description].filter(Boolean).join(' ');
   const contentToSummarise = articleText || fallbackText;
 
-  console.log(`[summarize] source=${contentSource} content_len=${contentToSummarise.length} url=${url.substring(0, 80)}`);
+  console.log(
+    `[summarize] source=${contentSource} len=${contentToSummarise.length} url=${url.substring(0, 80)}`
+  );
 
   if (!contentToSummarise) {
     return res.status(200).json({ error: 'No content available to summarise' });
   }
 
-  // --- Step 2: Summarise ---
-  const apiKey = process.env.ANTHROPIC_API_KEY;
+  // --- Step 2: Extractive summarisation (no external API) ---
+  const summary = summarise(contentToSummarise, title);
 
-  if (apiKey) {
-    try {
-      const prompt =
-        `You are a concise news summariser. Read the article below and write exactly 3 bullet points (starting each with "• ") that capture the most important facts. Be specific, not vague. Do not start with "The article says". Output ONLY the 3 bullets, nothing else.\n\nARTICLE:\n${contentToSummarise}`;
-
-      const resp = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-          'content-type': 'application/json',
-        },
-        body: JSON.stringify({
-          model: 'claude-haiku-4-5-20251001',
-          max_tokens: 250,
-          messages: [{ role: 'user', content: prompt }],
-        }),
-        signal: AbortSignal.timeout(12000),
-      });
-
-      const data = await resp.json();
-      const summary = data?.content?.[0]?.text?.trim();
-
-      if (summary) {
-        return res.status(200).json({ summary, source: 'claude' });
-      }
-    } catch (_) {
-      // Claude call failed — fall through to extractive
-    }
+  if (!summary) {
+    return res.status(200).json({ error: 'Could not extract summary' });
   }
 
-  // Extractive fallback
-  const summary = extractiveSummary(contentToSummarise);
-  return res.status(200).json({ summary, source: 'extractive' });
+  return res.status(200).json({ summary, source: contentSource });
 };
