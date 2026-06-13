@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-13T19:38:03.355Z",
+  "updatedAt": "2026-06-13T20:10:49.627Z",
   "items": [
     {
       "id": "clu_c54dcb397b93",
@@ -816,7 +816,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.78,
+      "novelty": 1,
       "firstSeenAt": "2026-04-16T07:00:00.000Z",
       "latestAt": "2026-04-16T07:00:00.000Z"
     },
@@ -2584,7 +2584,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-02T00:00:00.000Z",
       "latestAt": "2026-06-02T00:00:00.000Z"
     },
@@ -2618,7 +2618,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.63,
+      "novelty": 0.9,
       "firstSeenAt": "2026-06-01T18:30:00.000Z",
       "latestAt": "2026-06-01T18:30:00.000Z"
     },
@@ -2739,7 +2739,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-05-26T00:01:00.000Z",
       "latestAt": "2026-05-26T00:01:00.000Z"
     },
@@ -3249,7 +3249,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.71,
+      "novelty": 1,
       "firstSeenAt": "2026-04-16T08:00:00.000Z",
       "latestAt": "2026-04-16T08:00:00.000Z"
     },
@@ -3271,74 +3271,6 @@
       "latestAt": "2026-04-16T04:00:00.000Z"
     },
     {
-      "id": "clu_25d7c6b1e0d1",
-      "title": "Seedance 2.0 Video Generation on AI Gateway",
-      "leadId": "sig_2e83eec3610d",
-      "memberIds": [
-        "sig_2e83eec3610d"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-04-15T08:00:00.000Z",
-      "latestAt": "2026-04-15T08:00:00.000Z"
-    },
-    {
-      "id": "clu_70aef85a51ec",
-      "title": "Reduced pricing for Turbo build machines",
-      "leadId": "sig_14bd7d0ae0b8",
-      "memberIds": [
-        "sig_14bd7d0ae0b8"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 0.71,
-      "firstSeenAt": "2026-04-15T06:00:00.000Z",
-      "latestAt": "2026-04-15T06:00:00.000Z"
-    },
-    {
-      "id": "clu_5f5114e91967",
-      "title": "Logs filtering for Vercel Workflows now available",
-      "leadId": "sig_f3399b36fdd1",
-      "memberIds": [
-        "sig_f3399b36fdd1"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-04-14T16:00:00.000Z",
-      "latestAt": "2026-04-14T16:00:00.000Z"
-    },
-    {
-      "id": "clu_764213c765c5",
-      "title": "Elastic Build Machines is now GA",
-      "leadId": "sig_c8ad77c6e1a1",
-      "memberIds": [
-        "sig_c8ad77c6e1a1"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-04-14T08:00:00.000Z",
-      "latestAt": "2026-04-14T08:00:00.000Z"
-    },
-    {
       "id": "clu_717c4773e211",
       "title": "Open source AI must win",
       "leadId": "sig_e137e59ee936",
@@ -3351,7 +3283,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.82,
+      "novelty": 0.67,
       "firstSeenAt": "2026-06-13T02:14:24Z",
       "latestAt": "2026-06-13T02:14:24Z"
     },
@@ -3390,6 +3322,23 @@
       "latestAt": "2026-06-12T15:15:24Z"
     },
     {
+      "id": "clu_d76cb68a80f6",
+      "title": "US bans differential privacy in Census data",
+      "leadId": "sig_5dd82fcec89e",
+      "memberIds": [
+        "sig_5dd82fcec89e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-13T13:54:56Z",
+      "latestAt": "2026-06-13T13:54:56Z"
+    },
+    {
       "id": "clu_4e38e95e9feb",
       "title": "Electric motors with no rare earths",
       "leadId": "sig_f1adb74b89aa",
@@ -3407,23 +3356,6 @@
       "latestAt": "2026-06-12T22:08:03Z"
     },
     {
-      "id": "clu_d76cb68a80f6",
-      "title": "US bans differential privacy in Census data",
-      "leadId": "sig_5dd82fcec89e",
-      "memberIds": [
-        "sig_5dd82fcec89e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-13T13:54:56Z",
-      "latestAt": "2026-06-13T13:54:56Z"
-    },
-    {
       "id": "clu_78163efb6ec9",
       "title": "Every Frame Perfect",
       "leadId": "sig_dbad4cbbb6d2",
@@ -3439,6 +3371,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-13T11:40:20Z",
       "latestAt": "2026-06-13T11:40:20Z"
+    },
+    {
+      "id": "clu_198b734ed443",
+      "title": "Israeli firm BlackCore suspected of meddling in New York and Scotland votes",
+      "leadId": "sig_39d24c99d385",
+      "memberIds": [
+        "sig_39d24c99d385"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-13T07:45:39Z",
+      "latestAt": "2026-06-13T07:45:39Z"
     },
     {
       "id": "clu_34318ba213a8",
@@ -3492,6 +3441,24 @@
       "latestAt": "2026-06-11T20:24:18Z"
     },
     {
+      "id": "clu_6e1ee6aaf10f",
+      "title": "Amazon CEO's talks with U.S. officials triggered crackdown on Anthropic models",
+      "leadId": "sig_12d6598f6f00",
+      "memberIds": [
+        "sig_989cdb1a0573",
+        "sig_12d6598f6f00"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 2,
+      "importance": 0.33,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-06-13T16:57:49Z",
+      "latestAt": "2026-06-13T16:57:49Z"
+    },
+    {
       "id": "clu_de9667becd93",
       "title": "AI OSS tool repo goes archived over night after raising $7.3M Seed",
       "leadId": "sig_d3bb048b2ea1",
@@ -3526,11 +3493,11 @@
       "latestAt": "2026-06-13T11:55:30Z"
     },
     {
-      "id": "clu_198b734ed443",
-      "title": "Israeli firm BlackCore suspected of meddling in New York and Scotland votes",
-      "leadId": "sig_39d24c99d385",
+      "id": "clu_c80c05f1c3d0",
+      "title": "A low-carbon computing platform from your retired phones",
+      "leadId": "sig_60453252d039",
       "memberIds": [
-        "sig_39d24c99d385"
+        "sig_60453252d039"
       ],
       "tags": [],
       "sources": [
@@ -3538,9 +3505,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-13T07:45:39Z",
-      "latestAt": "2026-06-13T07:45:39Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-13T09:38:32Z",
+      "latestAt": "2026-06-13T09:38:32Z"
     },
     {
       "id": "clu_1ee2428b1b70",
@@ -3645,23 +3612,6 @@
       "latestAt": "2026-06-11T00:00:42Z"
     },
     {
-      "id": "clu_6e1ee6aaf10f",
-      "title": "Amazon CEO's Talks with U.S. Officials Triggered Crackdown on Anthropic Models",
-      "leadId": "sig_989cdb1a0573",
-      "memberIds": [
-        "sig_989cdb1a0573"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-06-13T16:57:49Z",
-      "latestAt": "2026-06-13T16:57:49Z"
-    },
-    {
       "id": "clu_f6035227524a",
       "title": "GLM 5.2 Is Out",
       "leadId": "sig_781cb481771f",
@@ -3711,23 +3661,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-13T09:55:32Z",
       "latestAt": "2026-06-13T09:55:32Z"
-    },
-    {
-      "id": "clu_c80c05f1c3d0",
-      "title": "A low-carbon computing platform from your retired phones",
-      "leadId": "sig_60453252d039",
-      "memberIds": [
-        "sig_60453252d039"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-13T09:38:32Z",
-      "latestAt": "2026-06-13T09:38:32Z"
     },
     {
       "id": "clu_6d270a50a5d2",
@@ -3781,6 +3714,23 @@
       "latestAt": "2026-06-10T01:33:43Z"
     },
     {
+      "id": "clu_e79ad42e839f",
+      "title": "GameBoy Workboy",
+      "leadId": "sig_c7b867a866e2",
+      "memberIds": [
+        "sig_c7b867a866e2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-13T17:43:02Z",
+      "latestAt": "2026-06-13T17:43:02Z"
+    },
+    {
       "id": "clu_668d6d0f6e01",
       "title": "Show HN: I am building a map of people who lived in the Roman Empire",
       "leadId": "sig_18c6b547bfcd",
@@ -3815,11 +3765,11 @@
       "latestAt": "2026-06-09T20:41:44Z"
     },
     {
-      "id": "clu_e79ad42e839f",
-      "title": "GameBoy Workboy",
-      "leadId": "sig_c7b867a866e2",
+      "id": "clu_97300da32331",
+      "title": "The adder at the heart of Intel's 8087 floating-point chip",
+      "leadId": "sig_025e51008e63",
       "memberIds": [
-        "sig_c7b867a866e2"
+        "sig_025e51008e63"
       ],
       "tags": [],
       "sources": [
@@ -3827,9 +3777,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-13T17:43:02Z",
-      "latestAt": "2026-06-13T17:43:02Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-13T16:49:42Z",
+      "latestAt": "2026-06-13T16:49:42Z"
     },
     {
       "id": "clu_37e9208b854e",
@@ -4053,11 +4003,11 @@
       "latestAt": "2026-06-06T12:00:56Z"
     },
     {
-      "id": "clu_97300da32331",
-      "title": "The adder at the heart of Intel's 8087 floating-point chip",
-      "leadId": "sig_025e51008e63",
+      "id": "clu_c63dde6dff28",
+      "title": "PwC Report: AI Making Medical Bills Higher",
+      "leadId": "sig_cd6daab1725f",
       "memberIds": [
-        "sig_025e51008e63"
+        "sig_cd6daab1725f"
       ],
       "tags": [],
       "sources": [
@@ -4065,9 +4015,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-13T16:49:42Z",
-      "latestAt": "2026-06-13T16:49:42Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-06-13T17:39:14Z",
+      "latestAt": "2026-06-13T17:39:14Z"
     },
     {
       "id": "clu_9caa4fe04331",
@@ -4087,21 +4037,21 @@
       "latestAt": "2026-06-13T12:20:05Z"
     },
     {
-      "id": "clu_c63dde6dff28",
-      "title": "PwC Report: AI Making Medical Bills Higher",
-      "leadId": "sig_cd6daab1725f",
+      "id": "clu_0eecc8411cb1",
+      "title": "Codex for open source",
+      "leadId": "sig_5d7b3f0a5ec9",
       "memberIds": [
-        "sig_cd6daab1725f"
+        "sig_5d7b3f0a5ec9"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-06-13T17:39:14Z",
-      "latestAt": "2026-06-13T17:39:14Z"
+      "importance": 0.29,
+      "novelty": 0.63,
+      "firstSeenAt": "2026-06-11T22:20:03Z",
+      "latestAt": "2026-06-11T22:20:03Z"
     },
     {
       "id": "clu_796fdc3f807e",
@@ -4119,6 +4069,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-09T18:42:58Z",
       "latestAt": "2026-06-09T18:42:58Z"
+    },
+    {
+      "id": "clu_1b2309049ad4",
+      "title": "Running DOS on Behringers DDX3216 with a DIY x86-Bios from Scratch",
+      "leadId": "sig_bf3f6d3605b5",
+      "memberIds": [
+        "sig_bf3f6d3605b5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-13T18:32:22Z",
+      "latestAt": "2026-06-13T18:32:22Z"
     },
     {
       "id": "clu_8577f8e27622",
@@ -4206,23 +4173,6 @@
       "latestAt": "2026-05-03T17:07:01Z"
     },
     {
-      "id": "clu_1b2309049ad4",
-      "title": "Running DOS on Behringers DDX3216 with a DIY x86-Bios from Scratch",
-      "leadId": "sig_bf3f6d3605b5",
-      "memberIds": [
-        "sig_bf3f6d3605b5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-13T18:32:22Z",
-      "latestAt": "2026-06-13T18:32:22Z"
-    },
-    {
       "id": "clu_c26db5eabddb",
       "title": "Thoughts on AI and Jobs",
       "leadId": "sig_7afed3088811",
@@ -4255,6 +4205,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T19:14:23Z",
       "latestAt": "2026-06-11T19:14:23Z"
+    },
+    {
+      "id": "clu_82673bbcdc1e",
+      "title": "The MilkV Jupiter 2/SpacemiT K3 (RISC-V vector compute)",
+      "leadId": "sig_db3a7fcc5c76",
+      "memberIds": [
+        "sig_db3a7fcc5c76"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-11T18:14:58Z",
+      "latestAt": "2026-06-11T18:14:58Z"
     },
     {
       "id": "clu_ea1386e081c9",
@@ -4306,6 +4273,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-09T14:09:26Z",
       "latestAt": "2026-06-09T14:09:26Z"
+    },
+    {
+      "id": "clu_e3851c6254a8",
+      "title": "Texas is America Inc's new centre of gravity",
+      "leadId": "sig_10908131a29d",
+      "memberIds": [
+        "sig_10908131a29d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-13T19:33:10Z",
+      "latestAt": "2026-06-13T19:33:10Z"
     },
     {
       "id": "clu_0378fe182931",
