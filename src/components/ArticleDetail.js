@@ -318,24 +318,53 @@ const ExplainerChip = styled(Link)`
   }
 `;
 
-const ExternalLink = styled.a`
+const shimmer = keyframes`
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+`;
+
+const SkeletonLine = styled.div`
+  height: 1.1em;
+  background: linear-gradient(
+    90deg,
+    ${({ theme }) => theme.border} 25%,
+    ${({ theme }) => theme.body} 50%,
+    ${({ theme }) => theme.border} 75%
+  );
+  background-size: 200% 100%;
+  animation: ${shimmer} 1.5s infinite linear;
+  border-radius: 3px;
+  margin-bottom: 1.4em;
+  width: ${({ $w }) => $w || '100%'};
+`;
+
+const FullArticleBody = styled.div`
+  font-size: var(--reader-font-size, 1.1rem);
+  line-height: var(--reader-line-height, 1.85);
+  color: ${({ theme }) => theme.text};
+
+  p {
+    margin-bottom: 1.8rem;
+  }
+`;
+
+const ViewOriginalLink = styled.a`
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
-  margin-top: 2rem;
-  padding: 1.25rem 2.5rem;
-  background: ${({ theme }) => theme.text};
-  color: ${({ theme }) => theme.body};
-  font-weight: 800;
+  gap: 0.4rem;
+  margin-top: 3rem;
+  font-size: 0.8rem;
+  font-weight: 700;
   text-transform: uppercase;
-  font-size: 0.85rem;
-  letter-spacing: 0.1em;
-  border-radius: 4px;
-  transition: all 0.2s;
+  letter-spacing: 0.08em;
+  color: ${({ theme }) => theme.textSecondary};
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
 
   &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    color: ${({ theme }) => theme.accent};
+    border-color: ${({ theme }) => theme.accent};
   }
 `;
 
@@ -399,6 +428,27 @@ const ArticleDetail = () => {
   }, [articleFromStore, id]);
 
   const activeArticle = articleFromStore || searchedArticle;
+
+  // Full article content fetched server-side from the source URL.
+  const [fullContent, setFullContent] = useState(null);
+  const [contentStatus, setContentStatus] = useState('loading');
+
+  useEffect(() => {
+    if (!activeArticle?.url) return;
+    setContentStatus('loading');
+    setFullContent(null);
+    fetch(`/api/article?url=${encodeURIComponent(activeArticle.url)}`)
+      .then((r) => r.json())
+      .then((data) => {
+        if (data.paragraphs?.length >= 2) {
+          setFullContent(data);
+          setContentStatus('ready');
+        } else {
+          setContentStatus('failed');
+        }
+      })
+      .catch(() => setContentStatus('failed'));
+  }, [activeArticle?.url]);
 
   // Record the read in history once the article is resolved. Keyed on URL so
   // re-opening the same article refreshes its readAt without duplicating.
@@ -502,7 +552,7 @@ const ArticleDetail = () => {
         <MetaTop>
           <span>{activeArticle.source?.name || 'Top Stories'}</span>
           <span style={{opacity: 0.3}}>|</span>
-          <span>5 min read</span>
+          <span>{fullContent ? `${fullContent.readTime} min read` : '…'}</span>
         </MetaTop>
         <Title>{activeArticle.title}</Title>
         {activeArticle.description && <Description>{activeArticle.description}</Description>}
@@ -510,7 +560,7 @@ const ArticleDetail = () => {
 
       <MetaBar>
         <AuthorBlock>
-          <div className="name"><span>By</span> {activeArticle.author || 'Editorial Staff'}</div>
+          <div className="name"><span>By</span> {fullContent?.byline || activeArticle.author || 'Editorial Staff'}</div>
           <div className="date">{formatDate(activeArticle.publishedAt)}</div>
         </AuthorBlock>
         <ActionGroup>
@@ -583,13 +633,39 @@ const ArticleDetail = () => {
           </SummaryBox>
         )}
 
-        <BodyText>
-          <span className="summary-label">Story Summary</span>
-          <p>{cleanArticleContent(activeArticle.content) || activeArticle.description}</p>
-          <ExternalLink href={activeArticle.url} target="_blank" rel="noopener noreferrer">
-            Read full story at {activeArticle.source?.name || 'source'}
-          </ExternalLink>
-        </BodyText>
+        {/* --- Full article body --- */}
+        {contentStatus === 'loading' && (
+          <>
+            <SkeletonLine />
+            <SkeletonLine $w="92%" />
+            <SkeletonLine $w="97%" />
+            <SkeletonLine $w="85%" />
+            <SkeletonLine $w="100%" />
+            <SkeletonLine $w="78%" style={{ marginBottom: '3em' }} />
+            <SkeletonLine />
+            <SkeletonLine $w="88%" />
+            <SkeletonLine $w="95%" />
+            <SkeletonLine $w="60%" />
+          </>
+        )}
+
+        {contentStatus === 'ready' && (
+          <FullArticleBody>
+            {fullContent.paragraphs.map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+          </FullArticleBody>
+        )}
+
+        {contentStatus === 'failed' && (
+          <BodyText>
+            <p>{cleanArticleContent(activeArticle.content) || activeArticle.description}</p>
+          </BodyText>
+        )}
+
+        <ViewOriginalLink href={activeArticle.url} target="_blank" rel="noopener noreferrer">
+          View original at {activeArticle.source?.name || 'source'} ↗
+        </ViewOriginalLink>
 
         {(() => {
           if (!activeArticle || !allArticles.length) return null;
