@@ -124,17 +124,17 @@ const App = () => {
             <Footer>
               <FooterInner>
                 <FooterLogo>
-                  Signals worth <em>reading twice.</em>
+                  Technology <em>worth understanding.</em>
                 </FooterLogo>
                 <FooterNav aria-label="Footer">
-                  <Link to="/">Radar</Link>
+                  <Link to="/">Explainers</Link>
                   <Link to="/news">News</Link>
                   <Link to="/blog">Personal blog</Link>
                   <Link to="/about">About</Link>
                 </FooterNav>
                 <Copyright>
                   <span>Journal · © 2026 Mriganka Bora</span>
-                  <span>Signals and briefings on the radar — essays in the blog</span>
+                  <span>Explainers, news, and essays on the web and AI</span>
                 </Copyright>
               </FooterInner>
             </Footer>

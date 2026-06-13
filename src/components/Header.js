@@ -245,7 +245,7 @@ const SearchHint = styled.p`
 // Primary nav = the product (Radar + News). The personal blog and about
 // page are secondary, reachable from the menu and the footer.
 const PRIMARY_ITEMS = [
-  { to: '/', label: 'Radar', hint: 'Signals & briefings', isActive: (p) => p === '/' || p.startsWith('/radar') },
+  { to: '/', label: 'Explainers', hint: 'Technology, explained', isActive: (p) => p === '/' || p.startsWith('/explained') || p.startsWith('/topic') },
   { to: '/news', label: 'News', hint: 'Reader', isActive: (p) => p.startsWith('/news') },
 ];
 

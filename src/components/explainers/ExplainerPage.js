@@ -1,0 +1,198 @@
+import React, { useState, useEffect } from 'react';
+import styled from 'styled-components';
+import { Link, useParams, Navigate } from 'react-router-dom';
+import { getBySlug, explainerCategory } from '../../explainers/index';
+import SectionRenderer from './SectionRenderer';
+import { useDocumentTitle } from '../../hooks/useDocumentTitle';
+
+const MODES = [
+  { id: 'simple', label: 'ELI5' },
+  { id: 'dev', label: 'Developer' },
+  { id: 'interview', label: 'Interview' },
+];
+
+const STORAGE_KEY = 'journal_reader_mode';
+
+const Layout = styled.div`
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+`;
+
+const Breadcrumb = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-bottom: 2.5rem;
+
+  a {
+    color: ${({ theme }) => theme.accent};
+    &:hover { text-decoration: underline; }
+  }
+`;
+
+const CategoryChip = styled(Link)`
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  background: ${({ theme }) => theme.accent}18;
+  color: ${({ theme }) => theme.accent};
+  border: 1px solid ${({ theme }) => theme.accent}30;
+  margin-bottom: 1rem;
+  display: block;
+  width: fit-content;
+`;
+
+const Title = styled.h1`
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: ${({ theme }) => theme.text};
+  margin: 0.75rem 0 1rem;
+`;
+
+const Promise = styled.p`
+  font-family: var(--font-read);
+  font-size: 1.15rem;
+  font-style: italic;
+  color: ${({ theme }) => theme.textSecondary};
+  line-height: 1.55;
+  margin-bottom: 2rem;
+`;
+
+const Meta = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+  flex-wrap: wrap;
+`;
+
+const ModeBar = styled.div`
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+`;
+
+const ModeLabel = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-right: 0.25rem;
+`;
+
+const ModeBtn = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$active'].includes(p),
+})`
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: ${({ $active }) => $active ? 600 : 400};
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
+  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
+  cursor: pointer;
+  transition: all 0.15s;
+
+  &:hover:not(:disabled) {
+    border-color: ${({ theme }) => theme.accent};
+    color: ${({ theme, $active }) => $active ? '#fff' : theme.accent};
+  }
+`;
+
+const BackLink = styled(Link)`
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid ${({ theme }) => theme.border};
+
+  &:hover { color: ${({ theme }) => theme.accent}; }
+`;
+
+const ExplainerPage = () => {
+  const { slug } = useParams();
+  const explainer = getBySlug(slug);
+  const [mode, setMode] = useState(() => {
+    try { return localStorage.getItem(STORAGE_KEY) || 'simple'; } catch { return 'simple'; }
+  });
+
+  useDocumentTitle(explainer ? explainer.title : null);
+
+  useEffect(() => {
+    try { localStorage.setItem(STORAGE_KEY, mode); } catch {}
+  }, [mode]);
+
+  if (!explainer) return <Navigate to="/" replace />;
+
+  const cat = explainerCategory(explainer);
+
+  return (
+    <Layout>
+      <Breadcrumb>
+        <Link to="/">Explainers</Link>
+        <span>/</span>
+        {cat && <Link to={`/topic/${cat.id}`}>{cat.short}</Link>}
+      </Breadcrumb>
+
+      {cat && <CategoryChip to={`/topic/${cat.id}`}>{cat.short}</CategoryChip>}
+
+      <Title>{explainer.title}</Title>
+      <Promise>{explainer.promise}</Promise>
+
+      <Meta>
+        <span>{explainer.readingTime} min read</span>
+        <span>{new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+      </Meta>
+
+      <ModeBar>
+        <ModeLabel>Mode</ModeLabel>
+        {MODES.map((m) => (
+          <ModeBtn key={m.id} $active={mode === m.id} onClick={() => setMode(m.id)}>
+            {m.label}
+          </ModeBtn>
+        ))}
+      </ModeBar>
+
+      <SectionRenderer
+        sections={explainer.sections}
+        interactiveId={explainer.interactiveId}
+        mode={mode}
+      />
+
+      <BackLink to="/">Back to all explainers</BackLink>
+    </Layout>
+  );
+};
+
+export default ExplainerPage;

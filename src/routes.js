@@ -1,19 +1,24 @@
 import React from "react";
 import { Routes, Route, Navigate, useParams, useLocation } from "react-router-dom";
 
-// Blog (primary site)
-import BlogHome from "./components/blog/BlogHome";
-import BlogPost from "./components/blog/BlogPost";
-import TagPage from "./components/blog/TagPage";
-import About from "./components/blog/About";
+// Explainer platform (public homepage)
+import ExplainHome from "./components/explainers/ExplainHome";
+import ExplainerPage from "./components/explainers/ExplainerPage";
+import TopicPage from "./components/explainers/TopicPage";
 
-// Tech Radar (semi-automated signal engine under /radar)
+// Tech Radar (internal studio, unlinked from main nav)
 import RadarHome from "./components/radar/RadarHome";
 import RadarPostPage from "./components/radar/RadarPostPage";
 import DigestPage from "./components/radar/DigestPage";
 import QueuePage from "./components/radar/QueuePage";
 
-// News section (self-contained feature under /news)
+// Personal blog
+import BlogHome from "./components/blog/BlogHome";
+import BlogPost from "./components/blog/BlogPost";
+import TagPage from "./components/blog/TagPage";
+import About from "./components/blog/About";
+
+// News section
 import NewsLayout from "./components/NewsLayout";
 import Main from "./components/main";
 import Tech from "./components/tech";
@@ -23,57 +28,65 @@ import SearchResults from "./components/SearchResults";
 import SavedArticles from "./components/SavedArticles";
 import ReadQueuePage from "./components/ReadQueuePage";
 
-// Redirect helpers so pre-conversion bookmarks and deep links keep working.
 const LegacyCategoryRedirect = () => {
-    const { id } = useParams();
-    return <Navigate to={`/news/category/${id}`} replace />;
+  const { id } = useParams();
+  return <Navigate to={`/news/category/${id}`} replace />;
 };
 
 const LegacyArticleRedirect = () => {
-    const { id } = useParams();
-    const location = useLocation();
-    return <Navigate to={`/news/article/${id}`} state={location.state} replace />;
+  const { id } = useParams();
+  const location = useLocation();
+  return <Navigate to={`/news/article/${id}`} state={location.state} replace />;
 };
 
 const LegacySearchRedirect = () => {
-    const location = useLocation();
-    return <Navigate to={`/news/search${location.search}`} replace />;
+  const location = useLocation();
+  return <Navigate to={`/news/search${location.search}`} replace />;
 };
 
 const AppRoutes = () => (
-    <Routes>
-        {/* Tech Radar — the Journal home */}
-        <Route path="/" element={<RadarHome />} />
-        <Route path="/radar" element={<Navigate to="/" replace />} />
-        <Route path="/radar/post/:id" element={<RadarPostPage />} />
-        <Route path="/radar/digest/:period" element={<DigestPage />} />
-        <Route path="/radar/queue" element={<QueuePage />} />
+  <Routes>
+    {/* Explainer platform — the Journal homepage */}
+    <Route path="/" element={<ExplainHome />} />
+    <Route path="/explained/:slug" element={<ExplainerPage />} />
+    <Route path="/topic/:categoryId" element={<TopicPage />} />
 
-        {/* Personal blog — secondary, linked from the menu and footer */}
-        <Route path="/blog" element={<BlogHome />} />
-        <Route path="/blog/tag/:tag" element={<TagPage />} />
-        <Route path="/blog/:slug" element={<BlogPost />} />
-        <Route path="/about" element={<About />} />
+    {/* Tech Radar studio — internal, unlinked from main navigation */}
+    <Route path="/studio" element={<RadarHome />} />
+    <Route path="/studio/post/:id" element={<RadarPostPage />} />
+    <Route path="/studio/digest/:period" element={<DigestPage />} />
+    <Route path="/studio/queue" element={<QueuePage />} />
+    {/* Legacy radar URLs redirect to studio */}
+    <Route path="/radar" element={<Navigate to="/studio" replace />} />
+    <Route path="/radar/post/:id" element={<Navigate to="/studio" replace />} />
+    <Route path="/radar/digest/:period" element={<Navigate to="/studio" replace />} />
+    <Route path="/radar/queue" element={<Navigate to="/studio/queue" replace />} />
 
-        {/* News reader section */}
-        <Route path="/news" element={<NewsLayout />}>
-            <Route index element={<Main />} />
-            <Route path="tech" element={<Tech />} />
-            <Route path="category/:id" element={<CategoryNews />} />
-            <Route path="search" element={<SearchResults />} />
-            <Route path="saved" element={<SavedArticles />} />
-            <Route path="queue" element={<ReadQueuePage />} />
-            <Route path="article/:id" element={<ArticleDetail />} />
-        </Route>
+    {/* Personal blog */}
+    <Route path="/blog" element={<BlogHome />} />
+    <Route path="/blog/tag/:tag" element={<TagPage />} />
+    <Route path="/blog/:slug" element={<BlogPost />} />
+    <Route path="/about" element={<About />} />
 
-        {/* Legacy news routes */}
-        <Route path="/tech" element={<Navigate to="/news/tech" replace />} />
-        <Route path="/category/:id" element={<LegacyCategoryRedirect />} />
-        <Route path="/search" element={<LegacySearchRedirect />} />
-        <Route path="/saved" element={<Navigate to="/news/saved" replace />} />
-        <Route path="/queue" element={<Navigate to="/news/queue" replace />} />
-        <Route path="/article/:id" element={<LegacyArticleRedirect />} />
-    </Routes>
-)
+    {/* News reader section */}
+    <Route path="/news" element={<NewsLayout />}>
+      <Route index element={<Main />} />
+      <Route path="tech" element={<Tech />} />
+      <Route path="category/:id" element={<CategoryNews />} />
+      <Route path="search" element={<SearchResults />} />
+      <Route path="saved" element={<SavedArticles />} />
+      <Route path="queue" element={<ReadQueuePage />} />
+      <Route path="article/:id" element={<ArticleDetail />} />
+    </Route>
+
+    {/* Legacy news routes */}
+    <Route path="/tech" element={<Navigate to="/news/tech" replace />} />
+    <Route path="/category/:id" element={<LegacyCategoryRedirect />} />
+    <Route path="/search" element={<LegacySearchRedirect />} />
+    <Route path="/saved" element={<Navigate to="/news/saved" replace />} />
+    <Route path="/queue" element={<Navigate to="/news/queue" replace />} />
+    <Route path="/article/:id" element={<LegacyArticleRedirect />} />
+  </Routes>
+);
 
 export default AppRoutes;
