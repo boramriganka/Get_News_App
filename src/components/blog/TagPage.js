@@ -148,7 +148,7 @@ const TagPage = () => {
 
   return (
     <PageContainer>
-      <BackLink to="/">Back to the index</BackLink>
+      <BackLink to="/blog">Back to the index</BackLink>
       <Title>
         Tagged <em>{displayTag}</em>
       </Title>

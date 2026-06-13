@@ -1,0 +1,140 @@
+{
+  "updatedAt": "2026-06-12T12:26:31.082Z",
+  "items": [
+    {
+      "id": "post_react19_note",
+      "type": "signal",
+      "title": "React 19 is the new baseline — what actually changed",
+      "dek": "Actions, use(), and stable Server Components move real app plumbing into the framework. A field note on what to adopt first.",
+      "tags": [
+        "react"
+      ],
+      "sources": [
+        {
+          "title": "React 19",
+          "url": "https://react.dev/blog/2024/12/05/react-19",
+          "source": "React Blog"
+        },
+        {
+          "title": "React Compiler Beta Release",
+          "url": "https://react.dev/blog/2024/10/21/react-compiler-beta-release",
+          "source": "React Blog"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "React 19 stabilizes the ideas React has circled for two years: Actions absorb form submission state, use() reads promises and context conditionally, ref becomes a plain prop, and Server Components ship stable for frameworks to build on. None of it forces a rewrite — but together it moves a lot of userland boilerplate into the framework."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Form handling — pending state, optimistic updates, error recovery — stops being a userland pattern and becomes framework vocabulary (useActionState, useOptimistic).",
+            "ref as a prop starts forwardRef on its way out, which simplifies every component library that wraps DOM nodes.",
+            "Stable Server Components plus the compiler beta make RSC-first frameworks the ecosystem’s clear direction of travel."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run the React 19 codemods on a branch and read the upgrade guide’s breaking-changes list — most apps land with mechanical fixes.",
+            "Adopt Actions where you currently hand-roll isSubmitting state; leave working forms alone.",
+            "If you maintain a component library, audit forwardRef usage now rather than after your consumers upgrade."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "React 19",
+              "url": "https://react.dev/blog/2024/12/05/react-19",
+              "source": "React Blog"
+            },
+            {
+              "title": "React Compiler Beta Release",
+              "url": "https://react.dev/blog/2024/10/21/react-compiler-beta-release",
+              "source": "React Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": false,
+      "generator": "human",
+      "autoPublished": false,
+      "clusterId": "clu_aed768925f9a",
+      "createdAt": "2026-06-12T12:26:31.082Z",
+      "publishedAt": "2026-06-12T12:26:31.082Z",
+      "seeded": true
+    },
+    {
+      "id": "post_deepseek_r1_note",
+      "type": "paperBreakdown",
+      "title": "DeepSeek-R1: reasoning via RL, distilled down to runnable sizes",
+      "dek": "The interesting part is not the benchmark race — it is that pure RL produced reasoning behavior, and that distillation carries it into small open models.",
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "sources": [
+        {
+          "title": "DeepSeek-R1 (arXiv 2501.12948)",
+          "url": "https://arxiv.org/abs/2501.12948",
+          "source": "arXiv"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "DeepSeek-R1 trains reasoning with large-scale reinforcement learning, and the R1-Zero ablation shows the behavior emerging without a supervised fine-tuning stage first. For practitioners the release that matters is the distilled family: small dense models that inherit a surprising share of the reasoning capability and run on local hardware."
+        },
+        {
+          "type": "paperBreakdown",
+          "sections": [
+            {
+              "heading": "Method",
+              "content": "R1-Zero applies GRPO-style RL directly to the base model with rule-based rewards for answer correctness and output format — no learned reward model in the loop. R1 proper adds a small cold-start SFT stage and further RL rounds to fix the readability and language-mixing problems R1-Zero exhibits."
+            },
+            {
+              "heading": "Limitations the paper itself flags",
+              "content": "Few-shot prompting degrades performance (zero-shot works better), and software-engineering tasks improved less because RL evaluation there is slow. The smallest distilled models keep the reasoning style but lose a meaningful share of the capability."
+            }
+          ]
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Evidence that reasoning is trainable as a behavior, not just prompted — outcome-reward RL produced self-checking and backtracking on its own.",
+            "Distilled variants run via Ollama on a laptop, which changes what “local model” can mean — including for this site’s own draft pipeline.",
+            "Open weights at this level reset the floor for what closed APIs have to justify charging for."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Pull a distilled reasoning model locally and compare it on one of your real tasks before believing any benchmark table.",
+            "Budget for longer generations: reasoning models trade latency and tokens for accuracy."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "DeepSeek-R1 (arXiv 2501.12948)",
+              "url": "https://arxiv.org/abs/2501.12948",
+              "source": "arXiv"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": false,
+      "generator": "human",
+      "autoPublished": false,
+      "clusterId": "clu_8bfd206703d8",
+      "createdAt": "2026-06-12T12:26:31.082Z",
+      "publishedAt": "2026-06-12T12:26:31.082Z",
+      "seeded": true
+    }
+  ]
+}

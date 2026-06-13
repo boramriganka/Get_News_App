@@ -21,7 +21,17 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "radar:ingest": "node pipeline/run.mjs ingest",
+    "radar:drafts": "node pipeline/run.mjs drafts",
+    "radar:digest": "node pipeline/run.mjs digest",
+    "radar:recluster": "node pipeline/run.mjs recluster",
+    "radar:all": "node pipeline/run.mjs all",
+    "radar:review": "node pipeline/review.mjs list",
+    "radar:approve": "node pipeline/review.mjs approve",
+    "radar:reject": "node pipeline/review.mjs reject",
+    "radar:seed": "node pipeline/seed.mjs",
+    "radar:test": "node --test pipeline/test/*.test.mjs"
   },
   "eslintConfig": {
     "extends": "react-app"

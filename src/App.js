@@ -4,7 +4,7 @@ import styled from 'styled-components';
 import Store from './store/store';
 import { Provider } from 'react-redux';
 
-import { BrowserRouter, useLocation } from 'react-router-dom';
+import { BrowserRouter, Link, useLocation } from 'react-router-dom';
 //routes
 import AppRoutes from './routes';
 import { useDarkMode } from './components/useDarkMode';
@@ -50,6 +50,28 @@ const FooterLogo = styled.div`
   em {
     font-style: italic;
     color: ${({ theme }) => theme.accent};
+  }
+`;
+
+const FooterNav = styled.nav`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin-bottom: 2.5rem;
+
+  a {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: ${({ theme }) => theme.textSecondary};
+    padding: 0.5rem 0;
+    transition: color 0.2s;
+
+    &:hover {
+      color: ${({ theme }) => theme.accent};
+    }
   }
 `;
 
@@ -102,11 +124,17 @@ const App = () => {
             <Footer>
               <FooterInner>
                 <FooterLogo>
-                  Build things, <em>write them down.</em>
+                  Technology <em>worth understanding.</em>
                 </FooterLogo>
+                <FooterNav aria-label="Footer">
+                  <Link to="/">Explainers</Link>
+                  <Link to="/news">News</Link>
+                  <Link to="/blog">Personal blog</Link>
+                  <Link to="/about">About</Link>
+                </FooterNav>
                 <Copyright>
-                  <span>© 2026 Mriganka Bora</span>
-                  <span>Essays, case studies, and a news reader on the side</span>
+                  <span>Journal · © 2026 Mriganka Bora</span>
+                  <span>Explainers, news, and essays on the web and AI</span>
                 </Copyright>
               </FooterInner>
             </Footer>

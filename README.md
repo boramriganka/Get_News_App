@@ -1,43 +1,47 @@
 https://journalofficial.vercel.app/
 
-# Get News App
+# Journal
 
-Get News is a App to read top and latest news headlines of the top news websites like "Time","The Newyork Times",...and 50+ other websites around the world.
+An engineering intelligence lab: it turns frontend, AI, and programming news
+into source-linked signals, briefings, and field notes — with a human-written
+blog one level down. Built with React, Redux Toolkit, and styled-components.
+**Runs entirely on free infrastructure: no paid APIs, no paid models.**
 
-# Features
-```diff
-- It can display top and latest news of 50+ famous news websites around the world
-- Tech News button which on clicked only shows you tech related news.
-- It has a Dark theme plugin for a pleasant experience at night.
-- It is responsive
+The site has two primary features plus a personal section (see
+[docs/STRATEGY.md](docs/STRATEGY.md)):
+
+- **Tech Radar** — the homepage (`/`). A scheduled pipeline fetches public
+  sources (Hacker News, official engineering blogs, GitHub releases, arXiv),
+  normalizes, dedupes, clusters, and scores the items, then turns the best
+  clusters into structured drafts. Short signal notes and a daily briefing
+  can auto-publish behind a safety gate; everything else waits in an
+  editorial queue for human review (`/radar/queue`). It fetches every 20
+  minutes but publishes selectively — the system is an assistant, not an
+  author.
+- **News** — a reader under `/news` (the original app this repo started as).
+- **Personal blog** — long-form essays and case files at `/blog`, linked from
+  the menu and footer.
+
+## Running it
+
+```bash
+npm install
+npm start            # the site, on localhost
+npm run radar:test   # pipeline unit tests
+npm run radar:all    # run the radar pipeline once (fetch → cluster → drafts)
+npm run radar:review # editorial queue CLI
 ```
 
-# Tech Used
-### 1.React
-### 2.Redux
-### 3.styled-components
+The radar is scheduled by `.github/workflows/tech-radar.yml` (free
+public-repo Actions minutes) and "publishes" by committing JSON to
+`src/data/radar/`, which redeploys the site. No API keys or secrets are
+required anywhere in the radar. Optionally, a **local** Ollama model can
+write draft summaries (`RADAR_LLM=ollama`) — still free, still on your
+machine. Operations guide: [docs/TECH_RADAR.md](docs/TECH_RADAR.md).
 
-## Installation
-
-```diff
-+ npm install
-+ npm start
-+ it will run on your machine(localhost).
-```
-
-## Reason why it is not deployed
-
-```diff
-+ This was built using the "news.org api"
-- To deploy in production we need a production plan
-- which is paid and expensive,that's why it is not deployed yet.
-```
-
-## Demo
-<img src="src/screenshot.png" width="400"><br><img src="src/screenshot1.png" width="400">
-
-
+(The legacy `/news` reader proxies NewsAPI's free developer tier via
+`api/news.js`; the radar does not depend on it.)
 
 ## License
-[MIT](https://choosealicense.com/licenses/mit/)
 
+[MIT](https://choosealicense.com/licenses/mit/)

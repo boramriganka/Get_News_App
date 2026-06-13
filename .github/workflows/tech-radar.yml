@@ -1,0 +1,96 @@
+# Tech Radar pipeline — fetch frequently, publish selectively.
+#
+# Completely free to run: public-repo GitHub Actions minutes, keyless public
+# sources (Hacker News, official blog feeds, GitHub releases, arXiv), and no
+# LLM in CI (drafts use the deterministic template; a local Ollama model is
+# an opt-in for local runs only). No secrets required.
+#
+# Cadence (see docs/STRATEGY.md → Publication strategy):
+#   every 20 min  ingest   fetch → normalize → score → cluster (never publishes)
+#   hourly        drafts   structured drafts for top clusters; only short
+#                          signal notes can auto-publish, gated by safety.mjs
+#   daily         digest   one daily briefing, same gate
+#
+# Publishing is the commit: data lands in src/data/radar/, the push to main
+# triggers the Vercel deploy. Cron workflows only run on the default branch,
+# so this activates once merged to main. GitHub pauses schedules after 60
+# days without repo activity — the radar's own commits keep it alive.
+
+name: Tech Radar pipeline
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # ingest
+    - cron: "9 * * * *"      # drafts
+    - cron: "39 13 * * *"    # daily digest (13:39 UTC ≈ 19:09 IST)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Pipeline stage to run
+        type: choice
+        default: all
+        options: [ingest, drafts, digest, recluster, all]
+
+concurrency:
+  group: tech-radar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    # Don't run scheduled jobs on forks.
+    if: github.repository_owner == 'boramriganka'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Resolve mode
+        id: mode
+        env:
+          INPUT_MODE: ${{ inputs.mode }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          MODE="$INPUT_MODE"
+          if [ -z "$MODE" ]; then
+            case "$SCHEDULE" in
+              "*/20 * * * *") MODE=ingest ;;
+              "9 * * * *")    MODE=drafts ;;
+              "39 13 * * *")  MODE=digest ;;
+              *)              MODE=ingest ;;
+            esac
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "Running mode: $MODE"
+
+      - name: Pipeline self-test
+        run: node --test pipeline/test/*.test.mjs
+
+      - name: Run pipeline (${{ steps.mode.outputs.mode }})
+        run: node pipeline/run.mjs ${{ steps.mode.outputs.mode }}
+
+      - name: Commit and push radar data
+        run: |
+          git config user.name "tech-radar-bot"
+          git config user.email "tech-radar-bot@users.noreply.github.com"
+          git add src/data/radar
+          if git diff --cached --quiet; then
+            echo "No data changes — nothing to publish."
+            exit 0
+          fi
+          git commit -m "radar(${{ steps.mode.outputs.mode }}): scheduled data update"
+          for i in 1 2 3 4; do
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push failed (attempt $i) — rebasing and retrying…"
+            git pull --rebase origin main
+            sleep $((2 ** i))
+          done
+          exit 1
