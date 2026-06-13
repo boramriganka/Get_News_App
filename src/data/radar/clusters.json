@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-13T21:34:39.902Z",
+  "updatedAt": "2026-06-13T22:04:28.366Z",
   "items": [
     {
       "id": "clu_c54dcb397b93",
@@ -635,7 +635,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-05-14T16:00:00.000Z",
       "latestAt": "2026-05-14T16:00:00.000Z"
     },
@@ -2158,6 +2158,25 @@
       "latestAt": "2026-05-11T07:11:48.000Z"
     },
     {
+      "id": "clu_c061d7201326",
+      "title": "AI Coding at Home Without Going Broke",
+      "leadId": "sig_49e4f31a2c79",
+      "memberIds": [
+        "sig_49e4f31a2c79"
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-13T16:45:03Z",
+      "latestAt": "2026-06-13T16:45:03Z"
+    },
+    {
       "id": "clu_b625da98213c",
       "title": "Edit Git settings for all projects in a repo",
       "leadId": "sig_4d3aecb88204",
@@ -2194,44 +2213,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-05-18T20:42:00.000Z",
       "latestAt": "2026-05-18T20:42:00.000Z"
-    },
-    {
-      "id": "clu_3c87d13fa546",
-      "title": "How GitHub uses eBPF to improve deployment safety",
-      "leadId": "sig_1aafa3940518",
-      "memberIds": [
-        "sig_1aafa3940518"
-      ],
-      "tags": [
-        "dev-productivity"
-      ],
-      "sources": [
-        "github-eng"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 1,
-      "firstSeenAt": "2026-04-16T16:00:00.000Z",
-      "latestAt": "2026-04-16T16:00:00.000Z"
-    },
-    {
-      "id": "clu_c061d7201326",
-      "title": "AI Coding at Home Without Going Broke",
-      "leadId": "sig_49e4f31a2c79",
-      "memberIds": [
-        "sig_49e4f31a2c79"
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-06-13T16:45:03Z",
-      "latestAt": "2026-06-13T16:45:03Z"
     },
     {
       "id": "clu_e932523d7797",
@@ -2327,6 +2308,25 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-06-01T02:19:07Z",
       "latestAt": "2026-06-01T02:19:07Z"
+    },
+    {
+      "id": "clu_b807c5d8eeb3",
+      "title": "Pyodide 314.0: Python packages can now publish WebAssembly wheels to PyPI",
+      "leadId": "sig_ebb821acc8ae",
+      "memberIds": [
+        "sig_ebb821acc8ae"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.53,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-09T15:54:31Z",
+      "latestAt": "2026-06-09T15:54:31Z"
     },
     {
       "id": "clu_cce22005f9bb",
@@ -3176,7 +3176,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-04-17T07:00:00.000Z",
       "latestAt": "2026-04-17T07:00:00.000Z"
     },
@@ -3744,6 +3744,40 @@
       "latestAt": "2026-06-13T19:54:55Z"
     },
     {
+      "id": "clu_38a64710618a",
+      "title": "What Happens to an Economy When It's Too Hot to Work?",
+      "leadId": "sig_abf63f1f2959",
+      "memberIds": [
+        "sig_abf63f1f2959"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-13T18:35:15Z",
+      "latestAt": "2026-06-13T18:35:15Z"
+    },
+    {
+      "id": "clu_1b2309049ad4",
+      "title": "Running DOS on Behringers DDX3216 with a DIY x86-Bios from Scratch",
+      "leadId": "sig_bf3f6d3605b5",
+      "memberIds": [
+        "sig_bf3f6d3605b5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-13T18:32:22Z",
+      "latestAt": "2026-06-13T18:32:22Z"
+    },
+    {
       "id": "clu_97300da32331",
       "title": "The adder at the heart of Intel's 8087 floating-point chip",
       "leadId": "sig_025e51008e63",
@@ -3982,40 +4016,6 @@
       "latestAt": "2026-06-06T12:00:56Z"
     },
     {
-      "id": "clu_38a64710618a",
-      "title": "What Happens to an Economy When It's Too Hot to Work?",
-      "leadId": "sig_abf63f1f2959",
-      "memberIds": [
-        "sig_abf63f1f2959"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-13T18:35:15Z",
-      "latestAt": "2026-06-13T18:35:15Z"
-    },
-    {
-      "id": "clu_1b2309049ad4",
-      "title": "Running DOS on Behringers DDX3216 with a DIY x86-Bios from Scratch",
-      "leadId": "sig_bf3f6d3605b5",
-      "memberIds": [
-        "sig_bf3f6d3605b5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-13T18:32:22Z",
-      "latestAt": "2026-06-13T18:32:22Z"
-    },
-    {
       "id": "clu_c63dde6dff28",
       "title": "PwC Report: AI Making Medical Bills Higher",
       "leadId": "sig_cd6daab1725f",
@@ -4033,6 +4033,40 @@
       "latestAt": "2026-06-13T17:39:14Z"
     },
     {
+      "id": "clu_82673bbcdc1e",
+      "title": "The MilkV Jupiter 2/SpacemiT K3 (RISC-V vector compute)",
+      "leadId": "sig_db3a7fcc5c76",
+      "memberIds": [
+        "sig_db3a7fcc5c76"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-11T18:14:58Z",
+      "latestAt": "2026-06-11T18:14:58Z"
+    },
+    {
+      "id": "clu_2d315a16993c",
+      "title": "Trophic memory, deer, and a unique scientific object",
+      "leadId": "sig_25a2cadea28e",
+      "memberIds": [
+        "sig_25a2cadea28e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-09T21:59:41Z",
+      "latestAt": "2026-06-09T21:59:41Z"
+    },
+    {
       "id": "clu_796fdc3f807e",
       "title": "The Future of wasi-gfx and wasi:webgpu",
       "leadId": "sig_5263545dd5d9",
@@ -4048,23 +4082,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-09T18:42:58Z",
       "latestAt": "2026-06-09T18:42:58Z"
-    },
-    {
-      "id": "clu_82673bbcdc1e",
-      "title": "The MilkV Jupiter 2/SpacemiT K3 (RISC-V vector compute)",
-      "leadId": "sig_db3a7fcc5c76",
-      "memberIds": [
-        "sig_db3a7fcc5c76"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T18:14:58Z",
-      "latestAt": "2026-06-11T18:14:58Z"
     },
     {
       "id": "clu_8577f8e27622",
@@ -4101,11 +4118,11 @@
       "latestAt": "2026-06-11T00:06:36Z"
     },
     {
-      "id": "clu_2d315a16993c",
-      "title": "Trophic memory, deer, and a unique scientific object",
-      "leadId": "sig_25a2cadea28e",
+      "id": "clu_417674c82a4c",
+      "title": "C47/R47 Calculators",
+      "leadId": "sig_cd198ba22486",
       "memberIds": [
-        "sig_25a2cadea28e"
+        "sig_cd198ba22486"
       ],
       "tags": [],
       "sources": [
@@ -4113,9 +4130,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-09T21:59:41Z",
-      "latestAt": "2026-06-09T21:59:41Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-06-10T19:27:53Z",
+      "latestAt": "2026-06-10T19:27:53Z"
     },
     {
       "id": "clu_d9bf6d7a099a",
@@ -4201,23 +4218,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T11:50:45Z",
       "latestAt": "2026-06-11T11:50:45Z"
-    },
-    {
-      "id": "clu_417674c82a4c",
-      "title": "C47/R47 Calculators",
-      "leadId": "sig_cd198ba22486",
-      "memberIds": [
-        "sig_cd198ba22486"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-10T19:27:53Z",
-      "latestAt": "2026-06-10T19:27:53Z"
     },
     {
       "id": "clu_091e9188cafd",
