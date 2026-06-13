@@ -19,7 +19,9 @@
   },
   "scripts": {
     "start": "react-scripts start",
+    "prebuild": "node scripts/generate-rss.mjs",
     "build": "react-scripts build",
+    "build:rss": "node scripts/generate-rss.mjs",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "radar:ingest": "node pipeline/run.mjs ingest",

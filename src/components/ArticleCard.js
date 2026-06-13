@@ -1,14 +1,21 @@
-import React from 'react';
+import React, { useState } from 'react';
 import styled from 'styled-components';
 import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
 import BookmarkIcon from '@mui/icons-material/Bookmark';
+import MoreVertIcon from '@mui/icons-material/MoreVert';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
+import Menu from '@mui/material/Menu';
+import MenuItem from '@mui/material/MenuItem';
+import IconButton from '@mui/material/IconButton';
+import Tooltip from '@mui/material/Tooltip';
 import ImageWithFallback from './ImageWithFallback';
 import { estimateReadingTime } from '../utils/readingTime';
 import { addToQueue, removeFromQueue } from '../store/readQueueSlice';
-import Tooltip from '@mui/material/Tooltip';
 import BiasLabel from './BiasLabel';
+import { muteSource } from '../store/muteFiltersSlice';
+import { showToast } from '../store/toastSlice';
+import KeywordMuteDialog from './news/KeywordMuteDialog';
 
 const Card = styled.div.withConfig({
   shouldForwardProp: (prop) => !['variant'].includes(prop),
@@ -201,6 +208,9 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
   const bookmarks = useSelector(state => state.Bookmarks.bookmarks);
   const queueItems = useSelector(state => state.ReadQueue.items);
 
+  const [menuAnchor, setMenuAnchor] = useState(null);
+  const [keywordDialogOpen, setKeywordDialogOpen] = useState(false);
+
   if (!article) return null;
 
   const isBookmarked = bookmarks.some(b => b.title === article.title);
@@ -228,64 +238,126 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
     }
   };
 
+  const handleMenuOpen = (e) => {
+    e.stopPropagation();
+    setMenuAnchor(e.currentTarget);
+  };
+
+  const handleMenuClose = (e) => {
+    e?.stopPropagation();
+    setMenuAnchor(null);
+  };
+
+  const handleMuteSource = (e) => {
+    e.stopPropagation();
+    handleMenuClose();
+    const sourceName = article.source?.name;
+    if (!sourceName) return;
+    const action = muteSource(sourceName);
+    dispatch(action);
+    // The ID added by the reducer is not known here; undo via settings page
+    dispatch(showToast({
+      message: `${sourceName} muted · manage in Settings`,
+    }));
+  };
+
+  const handleKeywordDialogOpen = (e) => {
+    e.stopPropagation();
+    handleMenuClose();
+    setKeywordDialogOpen(true);
+  };
+
   return (
-    <Card variant={variant} onClick={handleCardClick}>
-      <ImageContainer variant={variant}>
-        <ImageWithFallback
-          src={article.urlToImage}
-          alt={article.title}
-          className="card-image"
-        />
-      </ImageContainer>
-      <Content variant={variant}>
-        <Meta>
-          <span>{article.source?.name || 'News'}</span>
-          <BiasLabel sourceId={sourceId} />
-          <span className="dot" />
-          <span>{readingTime} min read</span>
-        </Meta>
-        <Headline variant={variant}>{article.title}</Headline>
-        {(variant === 'hero' || variant === 'featured') && (
-          <Summary variant={variant}>{article.description}</Summary>
-        )}
-        <Footer>
-          <AuthorInfo>
-            By <span>{article.author || 'Editorial Staff'}</span>
-          </AuthorInfo>
-          <ReadingTime>{readingTime} min read</ReadingTime>
-          <div style={{ display: 'flex', gap: '4px' }}>
-            <Tooltip title={isInQueue ? "Remove from queue" : "Read later"}>
-              <BookmarkBtn
-                className="no-nav"
-                onClick={toggleQueue}
-                $isBookmarked={isInQueue}
-                aria-label={isInQueue ? "Remove from queue" : "Read later"}
-              >
-                {isInQueue ? (
+    <>
+      <Card variant={variant} onClick={handleCardClick}>
+        <ImageContainer variant={variant}>
+          <ImageWithFallback
+            src={article.urlToImage}
+            alt={article.title}
+            className="card-image"
+          />
+        </ImageContainer>
+        <Content variant={variant}>
+          <Meta>
+            <span>{article.source?.name || 'News'}</span>
+            <BiasLabel sourceId={sourceId} />
+            <span className="dot" />
+            <span>{readingTime} min read</span>
+          </Meta>
+          <Headline variant={variant}>{article.title}</Headline>
+          {(variant === 'hero' || variant === 'featured') && (
+            <Summary variant={variant}>{article.description}</Summary>
+          )}
+          <Footer>
+            <AuthorInfo>
+              By <span>{article.author || 'Editorial Staff'}</span>
+            </AuthorInfo>
+            <ReadingTime>{readingTime} min read</ReadingTime>
+            <div className="no-nav" style={{ display: 'flex', gap: '4px', alignItems: 'center' }}>
+              <Tooltip title={isInQueue ? "Remove from queue" : "Read later"}>
+                <BookmarkBtn
+                  onClick={toggleQueue}
+                  $isBookmarked={isInQueue}
+                  aria-label={isInQueue ? "Remove from queue" : "Read later"}
+                >
+                  {isInQueue ? (
                     <BookmarkIcon sx={{ fontSize: 22 }} />
-                ) : (
+                  ) : (
                     <BookmarkBorderIcon sx={{ fontSize: 22 }} />
-                )}
-              </BookmarkBtn>
-            </Tooltip>
-            <Tooltip title={isBookmarked ? "Remove bookmark" : "Save article"}>
-              <BookmarkBtn
-                className="no-nav"
-                onClick={toggleBookmark}
-                $isBookmarked={isBookmarked}
-                aria-label={isBookmarked ? "Remove bookmark" : "Save article"}
-              >
-                {isBookmarked ? (
+                  )}
+                </BookmarkBtn>
+              </Tooltip>
+              <Tooltip title={isBookmarked ? "Remove bookmark" : "Save article"}>
+                <BookmarkBtn
+                  onClick={toggleBookmark}
+                  $isBookmarked={isBookmarked}
+                  aria-label={isBookmarked ? "Remove bookmark" : "Save article"}
+                >
+                  {isBookmarked ? (
                     <BookmarkIcon sx={{ fontSize: 22 }} />
-                ) : (
+                  ) : (
                     <BookmarkBorderIcon sx={{ fontSize: 22 }} />
-                )}
-              </BookmarkBtn>
-            </Tooltip>
-          </div>
-        </Footer>
-      </Content>
-    </Card>
+                  )}
+                </BookmarkBtn>
+              </Tooltip>
+              <Tooltip title="Article options">
+                <IconButton
+                  size="small"
+                  onClick={handleMenuOpen}
+                  aria-label={`Article options for: ${article.title}`}
+                  aria-haspopup="menu"
+                  aria-expanded={Boolean(menuAnchor)}
+                  sx={{ color: 'inherit', opacity: 0.5, '&:hover': { opacity: 1 } }}
+                >
+                  <MoreVertIcon sx={{ fontSize: 20 }} />
+                </IconButton>
+              </Tooltip>
+            </div>
+          </Footer>
+        </Content>
+      </Card>
+
+      <Menu
+        anchorEl={menuAnchor}
+        open={Boolean(menuAnchor)}
+        onClose={handleMenuClose}
+        onClick={(e) => e.stopPropagation()}
+        MenuListProps={{ role: 'menu', 'aria-label': 'Article actions' }}
+        PaperProps={{ sx: { minWidth: 200, borderRadius: '8px' } }}
+      >
+        <MenuItem role="menuitem" onClick={handleMuteSource} disabled={!article.source?.name}>
+          Mute this source
+        </MenuItem>
+        <MenuItem role="menuitem" onClick={handleKeywordDialogOpen}>
+          Block a keyword…
+        </MenuItem>
+      </Menu>
+
+      <KeywordMuteDialog
+        open={keywordDialogOpen}
+        onClose={() => setKeywordDialogOpen(false)}
+      />
+    </>
   );
 };
 

@@ -1,12 +1,20 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { useSelector, useDispatch } from "react-redux";
 import { fetchCustomNews } from "../actions/fetch_custom_news";
+import { deriveArticleId } from '../utils/articleId';
+import { applyMuteFilters } from '../utils/applyMuteFilters';
+import { selectMuteItems } from '../store/muteFiltersSlice';
+import { selectUserPrefs, setFeedSort } from '../store/userPrefsSlice';
 import styled from 'styled-components';
 import ArticleCard from './ArticleCard';
 import SkeletonCard from './SkeletonCard';
 import InfoIcon from '@mui/icons-material/Info';
+import AccessTimeIcon from '@mui/icons-material/AccessTime';
+import SortIcon from '@mui/icons-material/Sort';
 import Popover from '@mui/material/Popover';
 import Typography from '@mui/material/Typography';
+import Tooltip from '@mui/material/Tooltip';
+import { Link } from 'react-router-dom';
 
 const PageContainer = styled.div`
   padding: 2rem 1.5rem;
@@ -138,6 +146,52 @@ const CustomSelect = styled.select`
   }
 `;
 
+const SortToggle = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$active'].includes(p),
+})`
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: 1px solid ${({ theme }) => theme.border};
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: ${({ theme, $active }) => $active ? theme.accent : theme.textSecondary};
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s;
+
+  &:hover {
+    color: ${({ theme }) => theme.text};
+    border-color: ${({ theme }) => theme.text};
+  }
+`;
+
+const EmptyMuted = styled.div`
+  text-align: center;
+  padding: 6rem 0;
+
+  p {
+    font-size: 1.2rem;
+    opacity: 0.5;
+    font-style: italic;
+    font-family: var(--font-serif);
+    margin-bottom: 1.5rem;
+  }
+
+  a {
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: ${({ theme }) => theme.accent};
+  }
+`;
+
 const UpdateButton = styled.button`
   padding: 0 2rem;
   background: ${({ theme }) => theme.text};
@@ -194,6 +248,8 @@ const Main = () => {
     const open = Boolean(anchorEl);
 
     const customNewsSelector = useSelector((state) => state.CustomSearch);
+    const muteItems = useSelector(selectMuteItems);
+    const { feedSort } = useSelector(selectUserPrefs);
     const dispatch = useDispatch();
 
     useEffect(() => {
@@ -215,7 +271,8 @@ const Main = () => {
             .then(res => res.json())
             .then(res => {
                 if (res.status === 'ok') {
-                    dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: res.articles });
+                    const articles = res.articles.map((a) => ({ ...a, _id: deriveArticleId(a) }));
+                    dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: articles });
                 }
                 setLoading(false);
             })
@@ -235,7 +292,20 @@ const Main = () => {
         }
     }
 
-    const articles = customNewsSelector.customNews;
+    const rawArticles = customNewsSelector.customNews;
+
+    const filtered = useMemo(
+      () => applyMuteFilters(rawArticles, muteItems),
+      [rawArticles, muteItems]
+    );
+
+    const articles = useMemo(
+      () =>
+        feedSort === 'newest'
+          ? [...filtered].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
+          : filtered,
+      [filtered, feedSort]
+    );
 
     return (
         <PageContainer>
@@ -295,6 +365,19 @@ const Main = () => {
                             {updating ? 'Updating...' : 'Update Feed'}
                         </UpdateButton>
                     </Form>
+                    <Tooltip title={feedSort === 'newest' ? 'Switch to relevance order' : 'Switch to newest first'}>
+                      <SortToggle
+                        $active={feedSort === 'newest'}
+                        onClick={() => dispatch(setFeedSort(feedSort === 'newest' ? 'api' : 'newest'))}
+                        aria-label={`Sort order: ${feedSort === 'newest' ? 'Newest first' : 'Relevance'}`}
+                        aria-pressed={feedSort === 'newest'}
+                      >
+                        {feedSort === 'newest'
+                          ? <><AccessTimeIcon sx={{ fontSize: 16 }} /> Newest first</>
+                          : <><SortIcon sx={{ fontSize: 16 }} /> Relevance</>
+                        }
+                      </SortToggle>
+                    </Tooltip>
                 </Controls>
             </HeaderSection>
 
@@ -310,6 +393,11 @@ const Main = () => {
                         />
                     ))}
                 </Grid>
+            ) : rawArticles.length > 0 && articles.length === 0 ? (
+                <EmptyMuted>
+                  <p>All articles on this page have been muted.</p>
+                  <Link to="/news/settings">Manage muted sources →</Link>
+                </EmptyMuted>
             ) : (
                 <div style={{textAlign: 'center', padding: '6rem 0'}}>
                     <p style={{fontSize: '1.5rem', opacity: 0.4, fontFamily: 'var(--font-serif)', fontStyle: 'italic'}}>

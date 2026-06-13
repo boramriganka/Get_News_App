@@ -1,10 +1,12 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import styled from 'styled-components';
 import { searchNews } from '../actions/search_actions';
 import ArticleCard from './ArticleCard';
 import SkeletonCard from './SkeletonCard';
+import { applyMuteFilters } from '../utils/applyMuteFilters';
+import { selectMuteItems } from '../store/muteFiltersSlice';
 
 const PageContainer = styled.div`
   padding: 2rem 1.5rem;
@@ -53,7 +55,9 @@ const SearchResults = () => {
     const query = searchParams.get('q');
     const dispatch = useDispatch();
     const [loading, setLoading] = useState(true);
-    const searchResults = useSelector(state => state.Search.searchNews);
+    // Fixed: state.Search.searchResults (was incorrectly .searchNews)
+    const rawResults = useSelector(state => state.Search.searchResults ?? []);
+    const muteItems = useSelector(selectMuteItems);
 
     useEffect(() => {
         if (query) {
@@ -66,6 +70,11 @@ const SearchResults = () => {
             performSearch();
         }
     }, [query, dispatch]);
+
+    const searchResults = useMemo(
+      () => applyMuteFilters(rawResults, muteItems),
+      [rawResults, muteItems]
+    );
 
     return (
         <PageContainer>

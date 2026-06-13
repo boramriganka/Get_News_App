@@ -63,6 +63,7 @@ const NewsLayout = () => {
     { to: '/news/category/business', label: 'Business' },
     { to: '/news/category/entertainment', label: 'Entertainment' },
     { to: '/news/saved', label: 'Saved' },
+    { to: '/news/settings', label: 'Settings' },
   ];
 
   return (
