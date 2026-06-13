@@ -372,7 +372,6 @@ const ArticleDetail = () => {
     return allArticles.find(a => a.title === decodedId || a.title === id);
   }, [state?.article, id, allArticles]);
 
-  const [loadProgress, setLoadProgress] = useState(0);
   const [isSearching, setIsSearching] = useState(false);
   const [searchedArticle, setSearchedArticle] = useState(null);
 
@@ -440,44 +439,22 @@ const ArticleDetail = () => {
 
     setSummaryStatus('loading');
     try {
-      const summaryTextToUse = activeArticle.content || activeArticle.description;
-      if (!summaryTextToUse) {
+      const params = new URLSearchParams({
+        url: activeArticle.url ?? '',
+        title: activeArticle.title ?? '',
+        description: activeArticle.description ?? '',
+      });
+      const res = await fetch(`/api/summarize?${params}`);
+      const data = await res.json();
+      if (data.error || !data.summary) {
         setSummaryStatus('error');
         return;
       }
-
-      // eslint-disable-next-line no-new-func
-      const module = await new Function('return import("https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2")')();
-      const { pipeline, env } = module;
-
-      env.allowLocalModels = false;
-
-      const summarizer = await pipeline('summarization', 'Xenova/distilbart-cnn-6-6', {
-        progress_callback: (data) => {
-          if (data.status === 'progress') {
-            setLoadProgress(Math.round(data.progress));
-          }
-        }
-      });
-
-      const textToSummarize = `Title: ${activeArticle.title}\nDescription: ${activeArticle.description}\nContent: ${cleanArticleContent(activeArticle.content)}`;
-
-      const output = await summarizer(textToSummarize, {
-        max_new_tokens: 100,
-        iteration_callback: () => {
-        }
-      });
-
-      const rawSummary = output[0].summary_text;
-      const sentences = rawSummary.split(/[.!?]+\s/).filter(s => s.length > 10).slice(0, 3);
-      const formattedSummary = (sentences.map(s => `• ${s.trim()}.`).join('\n')) || rawSummary;
-
-      summaryCache.set(activeArticle.url, formattedSummary);
-      setSummaryText(formattedSummary);
+      summaryCache.set(activeArticle.url, data.summary);
+      setSummaryText(data.summary);
       setSummaryStatus('success');
       setShowSummary(true);
-    } catch (error) {
-      console.error('Local summarisation error:', error);
+    } catch {
       setSummaryStatus('error');
     }
   };
@@ -577,17 +554,12 @@ const ArticleDetail = () => {
               $loading={summaryStatus === 'loading'}
             >
               <span>✦</span>
-              {summaryStatus === 'loading' ? (loadProgress < 100 ? `Downloading Model (${loadProgress}%)` : 'Summarising…') :
+              {summaryStatus === 'loading' ? 'Summarising…' :
                summaryStatus === 'success' ? (showSummary ? 'Hide summary' : 'Read in 30 sec') :
                'Read in 30 sec'}
             </SummariseBtn>
             {summaryStatus === 'error' && <ErrorText>Summary unavailable</ErrorText>}
           </div>
-          {summaryStatus === 'loading' && loadProgress > 0 && loadProgress < 100 && (
-            <div style={{ width: '200px', height: '4px', background: '#eee', borderRadius: '2px', overflow: 'hidden' }}>
-              <div style={{ width: `${loadProgress}%`, height: '100%', background: '#F5A623', transition: 'width 0.3s' }} />
-            </div>
-          )}
         </div>
 
         {showSummary && summaryStatus === 'success' && (
