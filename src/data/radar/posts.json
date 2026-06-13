@@ -1,140 +1,174 @@
 {
-  "updatedAt": "2026-06-12T12:26:31.082Z",
+  "updatedAt": "2026-06-13T10:58:33.747Z",
   "items": [
     {
-      "id": "post_react19_note",
+      "id": "post_1195fdc518d4",
       "type": "signal",
-      "title": "React 19 is the new baseline — what actually changed",
-      "dek": "Actions, use(), and stable Server Components move real app plumbing into the framework. A field note on what to adopt first.",
-      "tags": [
-        "react"
-      ],
+      "title": "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
       "sources": [
         {
-          "title": "React 19",
-          "url": "https://react.dev/blog/2024/12/05/react-19",
-          "source": "React Blog"
-        },
-        {
-          "title": "React Compiler Beta Release",
-          "url": "https://react.dev/blog/2024/10/21/react-compiler-beta-release",
-          "source": "React Blog"
+          "title": "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments",
+          "url": "https://arxiv.org/abs/2606.13681v1",
+          "source": "arXiv AI"
         }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "llm",
+        "agents"
       ],
       "blocks": [
         {
           "type": "summary",
-          "content": "React 19 stabilizes the ideas React has circled for two years: Actions absorb form submission state, use() reads promises and context conditionally, ref becomes a plain prop, and Server Components ship stable for frameworks to build on. None of it forces a rewrite — but together it moves a lot of userland boilerplate into the framework."
+          "content": "arXiv AI published “EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
         },
         {
           "type": "whyItMatters",
           "items": [
-            "Form handling — pending state, optimistic updates, error recovery — stops being a userland pattern and becomes framework vocabulary (useActionState, useOptimistic).",
-            "ref as a prop starts forwardRef on its way out, which simplifies every component library that wraps DOM nodes.",
-            "Stable Server Components plus the compiler beta make RSC-first frameworks the ecosystem’s clear direction of travel."
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
           ]
         },
         {
           "type": "developerImpact",
           "items": [
-            "Run the React 19 codemods on a branch and read the upgrade guide’s breaking-changes list — most apps land with mechanical fixes.",
-            "Adopt Actions where you currently hand-roll isSubmitting state; leave working forms alone.",
-            "If you maintain a component library, audit forwardRef usage now rather than after your consumers upgrade."
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
           ]
         },
         {
           "type": "sources",
           "items": [
             {
-              "title": "React 19",
-              "url": "https://react.dev/blog/2024/12/05/react-19",
-              "source": "React Blog"
-            },
-            {
-              "title": "React Compiler Beta Release",
-              "url": "https://react.dev/blog/2024/10/21/react-compiler-beta-release",
-              "source": "React Blog"
+              "title": "EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments",
+              "url": "https://arxiv.org/abs/2606.13681v1",
+              "source": "arXiv AI"
             }
           ]
         }
       ],
       "status": "published",
-      "generated": false,
-      "generator": "human",
-      "autoPublished": false,
-      "clusterId": "clu_aed768925f9a",
-      "createdAt": "2026-06-12T12:26:31.082Z",
-      "publishedAt": "2026-06-12T12:26:31.082Z",
-      "seeded": true
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_08c286359173",
+      "createdAt": "2026-06-13T10:58:33.747Z",
+      "publishedAt": "2026-06-13T10:58:33.747Z",
+      "autoPublished": true
     },
     {
-      "id": "post_deepseek_r1_note",
-      "type": "paperBreakdown",
-      "title": "DeepSeek-R1: reasoning via RL, distilled down to runnable sizes",
-      "dek": "The interesting part is not the benchmark race — it is that pure RL produced reasoning behavior, and that distillation carries it into small open models.",
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
+      "id": "post_01f90fac9f66",
+      "type": "signal",
+      "title": "Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
       "sources": [
         {
-          "title": "DeepSeek-R1 (arXiv 2501.12948)",
-          "url": "https://arxiv.org/abs/2501.12948",
-          "source": "arXiv"
+          "title": "Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning",
+          "url": "https://arxiv.org/abs/2606.13680v1",
+          "source": "arXiv AI"
         }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
       ],
       "blocks": [
         {
           "type": "summary",
-          "content": "DeepSeek-R1 trains reasoning with large-scale reinforcement learning, and the R1-Zero ablation shows the behavior emerging without a supervised fine-tuning stage first. For practitioners the release that matters is the distilled family: small dense models that inherit a surprising share of the reasoning capability and run on local hardware."
-        },
-        {
-          "type": "paperBreakdown",
-          "sections": [
-            {
-              "heading": "Method",
-              "content": "R1-Zero applies GRPO-style RL directly to the base model with rule-based rewards for answer correctness and output format — no learned reward model in the loop. R1 proper adds a small cold-start SFT stage and further RL rounds to fix the readability and language-mixing problems R1-Zero exhibits."
-            },
-            {
-              "heading": "Limitations the paper itself flags",
-              "content": "Few-shot prompting degrades performance (zero-shot works better), and software-engineering tasks improved less because RL evaluation there is slow. The smallest distilled models keep the reasoning style but lose a meaningful share of the capability."
-            }
-          ]
+          "content": "arXiv AI published “Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
         },
         {
           "type": "whyItMatters",
           "items": [
-            "Evidence that reasoning is trainable as a behavior, not just prompted — outcome-reward RL produced self-checking and backtracking on its own.",
-            "Distilled variants run via Ollama on a laptop, which changes what “local model” can mean — including for this site’s own draft pipeline.",
-            "Open weights at this level reset the floor for what closed APIs have to justify charging for."
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
           ]
         },
         {
           "type": "developerImpact",
           "items": [
-            "Pull a distilled reasoning model locally and compare it on one of your real tasks before believing any benchmark table.",
-            "Budget for longer generations: reasoning models trade latency and tokens for accuracy."
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
           ]
         },
         {
           "type": "sources",
           "items": [
             {
-              "title": "DeepSeek-R1 (arXiv 2501.12948)",
-              "url": "https://arxiv.org/abs/2501.12948",
-              "source": "arXiv"
+              "title": "Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning",
+              "url": "https://arxiv.org/abs/2606.13680v1",
+              "source": "arXiv AI"
             }
           ]
         }
       ],
       "status": "published",
-      "generated": false,
-      "generator": "human",
-      "autoPublished": false,
-      "clusterId": "clu_8bfd206703d8",
-      "createdAt": "2026-06-12T12:26:31.082Z",
-      "publishedAt": "2026-06-12T12:26:31.082Z",
-      "seeded": true
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b3fab8ea6ce2",
+      "createdAt": "2026-06-13T10:58:33.747Z",
+      "publishedAt": "2026-06-13T10:58:33.747Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3dc6382ba26d",
+      "type": "signal",
+      "title": "Program Claude Code, Codex, Pi and other agent harnesses with AI SDK",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Program Claude Code, Codex, Pi and other agent harnesses with AI SDK",
+          "url": "https://vercel.com/changelog/program-agent-harnesses-with-ai-sdk",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Program Claude Code, Codex, Pi and other agent harnesses with AI SDK”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Program Claude Code, Codex, Pi and other agent harnesses with AI SDK",
+              "url": "https://vercel.com/changelog/program-agent-harnesses-with-ai-sdk",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ab69f2d67209",
+      "createdAt": "2026-06-13T10:58:33.743Z",
+      "publishedAt": "2026-06-13T10:58:33.744Z",
+      "autoPublished": true
     }
   ]
 }
