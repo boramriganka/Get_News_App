@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-06-14T06:01:41.156Z",
+  "updatedAt": "2026-06-14T07:57:02.916Z",
   "items": [
-    {
-      "id": "clu_c54dcb397b93",
-      "title": "React 19.2.6 (May 6th, 2026)",
-      "leadId": "sig_7f776a17e0cd",
-      "memberIds": [
-        "sig_7f776a17e0cd",
-        "sig_6a7c69220055",
-        "sig_52805c068996"
-      ],
-      "tags": [
-        "react",
-        "performance"
-      ],
-      "sources": [
-        "rel-react"
-      ],
-      "size": 3,
-      "importance": 0.98,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-06T17:33:20.000Z",
-      "latestAt": "2026-05-06T17:33:39.000Z"
-    },
     {
       "id": "clu_5be63b5fb558",
       "title": "Join the WebMCP origin trial",
@@ -614,29 +592,9 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.67,
+      "novelty": 1,
       "firstSeenAt": "2026-05-11T07:09:32.000Z",
       "latestAt": "2026-05-11T07:09:32.000Z"
-    },
-    {
-      "id": "clu_cdc3885d8e0c",
-      "title": "Vite v8.0.11",
-      "leadId": "sig_aabd9b9f86c0",
-      "memberIds": [
-        "sig_aabd9b9f86c0"
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser"
-      ],
-      "sources": [
-        "rel-vite"
-      ],
-      "size": 1,
-      "importance": 0.93,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-07T06:04:36.000Z",
-      "latestAt": "2026-05-07T06:04:36.000Z"
     },
     {
       "id": "clu_08c286359173",
@@ -1097,7 +1055,7 @@
       ],
       "size": 3,
       "importance": 0.79,
-      "novelty": 0.75,
+      "novelty": 0.88,
       "firstSeenAt": "2026-06-01T18:04:09.000Z",
       "latestAt": "2026-06-01T18:04:24.000Z"
     },
@@ -1173,28 +1131,9 @@
       ],
       "size": 1,
       "importance": 0.79,
-      "novelty": 0.67,
+      "novelty": 1,
       "firstSeenAt": "2026-05-07T08:45:12.000Z",
       "latestAt": "2026-05-07T08:45:12.000Z"
-    },
-    {
-      "id": "clu_3c30eed15251",
-      "title": "Vue v3.5.34",
-      "leadId": "sig_e85630e119be",
-      "memberIds": [
-        "sig_e85630e119be"
-      ],
-      "tags": [
-        "vue"
-      ],
-      "sources": [
-        "rel-vue"
-      ],
-      "size": 1,
-      "importance": 0.79,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-06T07:20:28.000Z",
-      "latestAt": "2026-05-06T07:20:28.000Z"
     },
     {
       "id": "clu_795d164ecea8",
@@ -1554,7 +1493,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-05-07T13:00:00.000Z",
       "latestAt": "2026-05-07T13:00:00.000Z"
     },
@@ -2009,10 +1948,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.59,
+      "importance": 0.6,
       "novelty": 0.86,
       "firstSeenAt": "2026-06-14T02:55:36Z",
       "latestAt": "2026-06-14T02:55:36Z"
+    },
+    {
+      "id": "clu_30c8d31edaff",
+      "title": "Don't trust large context windows",
+      "leadId": "sig_e1f6597c72f6",
+      "memberIds": [
+        "sig_e1f6597c72f6"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-14T06:07:09Z",
+      "latestAt": "2026-06-14T06:07:09Z"
     },
     {
       "id": "clu_b807c5d8eeb3",
@@ -2032,6 +1990,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-09T15:54:31Z",
       "latestAt": "2026-06-09T15:54:31Z"
+    },
+    {
+      "id": "clu_73d8a8ed9634",
+      "title": "Consciousness likely not unique to earthlings, paper says",
+      "leadId": "sig_3b8e0b68e442",
+      "memberIds": [
+        "sig_3b8e0b68e442"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-14T05:27:45Z",
+      "latestAt": "2026-06-14T05:27:45Z"
     },
     {
       "id": "clu_6922db9fa620",
@@ -2809,6 +2786,23 @@
       "latestAt": "2026-05-07T09:00:00.000Z"
     },
     {
+      "id": "clu_d76cb68a80f6",
+      "title": "US bans differential privacy in Census data",
+      "leadId": "sig_5dd82fcec89e",
+      "memberIds": [
+        "sig_5dd82fcec89e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-13T13:54:56Z",
+      "latestAt": "2026-06-13T13:54:56Z"
+    },
+    {
       "id": "clu_717c4773e211",
       "title": "Open source AI must win",
       "leadId": "sig_e137e59ee936",
@@ -2878,21 +2872,22 @@
       "latestAt": "2026-06-13T16:57:49Z"
     },
     {
-      "id": "clu_d76cb68a80f6",
-      "title": "US bans differential privacy in Census data",
-      "leadId": "sig_5dd82fcec89e",
+      "id": "clu_f6035227524a",
+      "title": "GLM 5.2 Is Out",
+      "leadId": "sig_9b8bac1fd57c",
       "memberIds": [
-        "sig_5dd82fcec89e"
+        "sig_781cb481771f",
+        "sig_9b8bac1fd57c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
-      "size": 1,
+      "size": 2,
       "importance": 0.35,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-13T13:54:56Z",
-      "latestAt": "2026-06-13T13:54:56Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-06-13T16:18:31Z",
+      "latestAt": "2026-06-13T16:18:31Z"
     },
     {
       "id": "clu_78163efb6ec9",
@@ -2944,24 +2939,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-12T22:08:03Z",
       "latestAt": "2026-06-12T22:08:03Z"
-    },
-    {
-      "id": "clu_f6035227524a",
-      "title": "GLM 5.2 Is Out",
-      "leadId": "sig_9b8bac1fd57c",
-      "memberIds": [
-        "sig_781cb481771f",
-        "sig_9b8bac1fd57c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-13T16:18:31Z",
-      "latestAt": "2026-06-13T16:18:31Z"
     },
     {
       "id": "clu_98e75fe3fba4",
@@ -3030,6 +3007,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-11T20:24:18Z",
       "latestAt": "2026-06-11T20:24:18Z"
+    },
+    {
+      "id": "clu_b48b7db6b4cc",
+      "title": "10th Gen Honda Civic Updates Are Signed with AOSP Test Keys",
+      "leadId": "sig_cf8362e1b46f",
+      "memberIds": [
+        "sig_cf8362e1b46f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-14T00:49:46Z",
+      "latestAt": "2026-06-14T00:49:46Z"
     },
     {
       "id": "clu_ad483284bf3d",
@@ -3254,23 +3248,6 @@
       "latestAt": "2026-06-10T01:33:43Z"
     },
     {
-      "id": "clu_b48b7db6b4cc",
-      "title": "10th Gen Honda Civic Updates Are Signed with AOSP Test Keys",
-      "leadId": "sig_cf8362e1b46f",
-      "memberIds": [
-        "sig_cf8362e1b46f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-14T00:49:46Z",
-      "latestAt": "2026-06-14T00:49:46Z"
-    },
-    {
       "id": "clu_8be0f6d3129d",
       "title": "ReactOS (FOSS \"Windows\") achieves 3D-accelerated Half-Life on real hardware",
       "leadId": "sig_f785cbbd8164",
@@ -3458,6 +3435,74 @@
       "latestAt": "2026-06-09T18:59:19Z"
     },
     {
+      "id": "clu_88acc29d5bba",
+      "title": "Phoenix LiveView 1.2 Released",
+      "leadId": "sig_49bebae6df11",
+      "memberIds": [
+        "sig_49bebae6df11"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-14T04:53:51Z",
+      "latestAt": "2026-06-14T04:53:51Z"
+    },
+    {
+      "id": "clu_e1f65eb7b98c",
+      "title": "Pac-Man, but You're the Ghost",
+      "leadId": "sig_8848d7614c1e",
+      "memberIds": [
+        "sig_8848d7614c1e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-14T04:18:45Z",
+      "latestAt": "2026-06-14T04:18:45Z"
+    },
+    {
+      "id": "clu_da2bb668b35b",
+      "title": "Software Architecture Guide",
+      "leadId": "sig_618681b067c1",
+      "memberIds": [
+        "sig_618681b067c1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-06-14T04:07:37Z",
+      "latestAt": "2026-06-14T04:07:37Z"
+    },
+    {
+      "id": "clu_192a2cc38434",
+      "title": "Free SQL→ER diagram tool, runs in the browser, nothing uploaded",
+      "leadId": "sig_265fbf47a21d",
+      "memberIds": [
+        "sig_265fbf47a21d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-14T03:43:30Z",
+      "latestAt": "2026-06-14T03:43:30Z"
+    },
+    {
       "id": "clu_0963c362c2b7",
       "title": "The Redistribution of Housing Wealth Caused by Rent Control [pdf]",
       "leadId": "sig_ba1fe5bce09b",
@@ -3504,7 +3549,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-13T21:35:24Z",
       "latestAt": "2026-06-13T21:35:24Z"
     },
@@ -3730,23 +3775,6 @@
       "latestAt": "2026-06-06T12:00:56Z"
     },
     {
-      "id": "clu_da2bb668b35b",
-      "title": "Software Architecture Guide",
-      "leadId": "sig_618681b067c1",
-      "memberIds": [
-        "sig_618681b067c1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-06-14T04:07:37Z",
-      "latestAt": "2026-06-14T04:07:37Z"
-    },
-    {
       "id": "clu_5e3a003e8248",
       "title": "'Tell Him He's a Piece of Shit': Meta's New AI Unit Is a Total Mess",
       "leadId": "sig_ba1d055c7d34",
@@ -3849,11 +3877,11 @@
       "latestAt": "2026-06-10T19:40:34Z"
     },
     {
-      "id": "clu_e1f65eb7b98c",
-      "title": "Pac-Man, but You're the Ghost",
-      "leadId": "sig_8848d7614c1e",
+      "id": "clu_d5d1d1ad1262",
+      "title": "Tribblix: the retro illumos distribution",
+      "leadId": "sig_a7923c36a5ac",
       "memberIds": [
-        "sig_8848d7614c1e"
+        "sig_a7923c36a5ac"
       ],
       "tags": [],
       "sources": [
@@ -3861,16 +3889,16 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-14T04:18:45Z",
-      "latestAt": "2026-06-14T04:18:45Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-06-14T05:23:12Z",
+      "latestAt": "2026-06-14T05:23:12Z"
     },
     {
-      "id": "clu_192a2cc38434",
-      "title": "Free SQL→ER diagram tool, runs in the browser, nothing uploaded",
-      "leadId": "sig_265fbf47a21d",
+      "id": "clu_e57ca87868c8",
+      "title": "Weave: Merging based on language structure and not lines",
+      "leadId": "sig_72892cbedd30",
       "memberIds": [
-        "sig_265fbf47a21d"
+        "sig_72892cbedd30"
       ],
       "tags": [],
       "sources": [
@@ -3878,9 +3906,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-14T03:43:30Z",
-      "latestAt": "2026-06-14T03:43:30Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-14T02:45:38Z",
+      "latestAt": "2026-06-14T02:45:38Z"
+    },
+    {
+      "id": "clu_29fff3bbc646",
+      "title": "Building a serial and VGA \"everything console\"",
+      "leadId": "sig_c8edf4fe0cd6",
+      "memberIds": [
+        "sig_c8edf4fe0cd6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-06-14T02:31:15Z",
+      "latestAt": "2026-06-14T02:31:15Z"
     },
     {
       "id": "clu_800aa99b5efc",
@@ -3985,40 +4030,6 @@
       "latestAt": "2026-06-09T18:42:58Z"
     },
     {
-      "id": "clu_e57ca87868c8",
-      "title": "Weave: Merging based on language structure and not lines",
-      "leadId": "sig_72892cbedd30",
-      "memberIds": [
-        "sig_72892cbedd30"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-14T02:45:38Z",
-      "latestAt": "2026-06-14T02:45:38Z"
-    },
-    {
-      "id": "clu_29fff3bbc646",
-      "title": "Building a serial and VGA \"everything console\"",
-      "leadId": "sig_c8edf4fe0cd6",
-      "memberIds": [
-        "sig_c8edf4fe0cd6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-06-14T02:31:15Z",
-      "latestAt": "2026-06-14T02:31:15Z"
-    },
-    {
       "id": "clu_7f7c846607c5",
       "title": "Apt Encounters of the Third Kind",
       "leadId": "sig_60724ecf587c",
@@ -4034,6 +4045,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-14T02:17:13Z",
       "latestAt": "2026-06-14T02:17:13Z"
+    },
+    {
+      "id": "clu_12c3872f135a",
+      "title": "(Re//Verse 2026) Taxonomy and Deobfuscation of a Real World Binary Obfuscator [pdf]",
+      "leadId": "sig_65f2868c01c3",
+      "memberIds": [
+        "sig_65f2868c01c3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-11T15:06:28Z",
+      "latestAt": "2026-06-11T15:06:28Z"
     },
     {
       "id": "clu_8577f8e27622",
@@ -4087,23 +4115,6 @@
       "latestAt": "2026-06-09T15:41:21Z"
     },
     {
-      "id": "clu_d5d1d1ad1262",
-      "title": "Tribblix: the retro illumos distribution",
-      "leadId": "sig_a7923c36a5ac",
-      "memberIds": [
-        "sig_a7923c36a5ac"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-14T05:23:12Z",
-      "latestAt": "2026-06-14T05:23:12Z"
-    },
-    {
       "id": "clu_c26db5eabddb",
       "title": "Thoughts on AI and Jobs",
       "leadId": "sig_7afed3088811",
@@ -4138,23 +4149,6 @@
       "latestAt": "2026-06-11T19:14:23Z"
     },
     {
-      "id": "clu_12c3872f135a",
-      "title": "(Re//Verse 2026) Taxonomy and Deobfuscation of a Real World Binary Obfuscator [pdf]",
-      "leadId": "sig_65f2868c01c3",
-      "memberIds": [
-        "sig_65f2868c01c3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-11T15:06:28Z",
-      "latestAt": "2026-06-11T15:06:28Z"
-    },
-    {
       "id": "clu_ea1386e081c9",
       "title": "The Riemann Hypothesis – interactive explanation",
       "leadId": "sig_3385d11dceeb",
@@ -4170,6 +4164,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T11:50:45Z",
       "latestAt": "2026-06-11T11:50:45Z"
+    },
+    {
+      "id": "clu_f9d6a67a36f0",
+      "title": "LaserWriter Seeds",
+      "leadId": "sig_a8ac838ed249",
+      "memberIds": [
+        "sig_a8ac838ed249"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-10T22:47:46Z",
+      "latestAt": "2026-06-10T22:47:46Z"
+    },
+    {
+      "id": "clu_b10a04f9b6ad",
+      "title": "The Neat Little Vehicles That Run a Cemetery",
+      "leadId": "sig_bc9f8d996c32",
+      "memberIds": [
+        "sig_bc9f8d996c32"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-10T02:48:08Z",
+      "latestAt": "2026-06-10T02:48:08Z"
     },
     {
       "id": "clu_091e9188cafd",
@@ -4291,23 +4319,6 @@
       "latestAt": "2026-06-10T12:59:07Z"
     },
     {
-      "id": "clu_b10a04f9b6ad",
-      "title": "The Neat Little Vehicles That Run a Cemetery",
-      "leadId": "sig_bc9f8d996c32",
-      "memberIds": [
-        "sig_bc9f8d996c32"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-10T02:48:08Z",
-      "latestAt": "2026-06-10T02:48:08Z"
-    },
-    {
       "id": "clu_a20a14682a4a",
       "title": "Matlab: Communications Toolbox",
       "leadId": "sig_9058ff18daf8",
@@ -4340,6 +4351,23 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-06-13T09:39:57Z",
       "latestAt": "2026-06-13T09:39:57Z"
+    },
+    {
+      "id": "clu_a96f40ad5168",
+      "title": "Beagle: Git, URIs and all the dirty words",
+      "leadId": "sig_d473b967f029",
+      "memberIds": [
+        "sig_d473b967f029"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-06-11T18:05:52Z",
+      "latestAt": "2026-06-11T18:05:52Z"
     },
     {
       "id": "clu_ba76d6d03b9d",
