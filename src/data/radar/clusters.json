@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-14T18:50:42.484Z",
+  "updatedAt": "2026-06-14T19:38:14.887Z",
   "items": [
     {
       "id": "clu_5be63b5fb558",
@@ -83,7 +83,7 @@
       ],
       "size": 2,
       "importance": 0.95,
-      "novelty": 0.67,
+      "novelty": 0.75,
       "firstSeenAt": "2026-06-02T07:00:00.000Z",
       "latestAt": "2026-06-02T07:00:00.000Z"
     },
@@ -103,7 +103,7 @@
       ],
       "size": 1,
       "importance": 0.95,
-      "novelty": 0.75,
+      "novelty": 0.9,
       "firstSeenAt": "2026-05-26T07:00:00.000Z",
       "latestAt": "2026-05-26T07:00:00.000Z"
     },
@@ -123,7 +123,7 @@
       ],
       "size": 1,
       "importance": 0.95,
-      "novelty": 0.71,
+      "novelty": 0.89,
       "firstSeenAt": "2026-05-22T07:00:00.000Z",
       "latestAt": "2026-05-22T07:00:00.000Z"
     },
@@ -146,46 +146,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-05-21T18:00:05.000Z",
       "latestAt": "2026-05-21T18:00:05.000Z"
-    },
-    {
-      "id": "clu_1e774ee78702",
-      "title": "New in Chrome at Google I / O 2026",
-      "leadId": "sig_54d60f0cf098",
-      "memberIds": [
-        "sig_54d60f0cf098"
-      ],
-      "tags": [
-        "browser",
-        "web-platform"
-      ],
-      "sources": [
-        "chrome-blog"
-      ],
-      "size": 1,
-      "importance": 0.95,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-21T07:00:00.000Z",
-      "latestAt": "2026-05-21T07:00:00.000Z"
-    },
-    {
-      "id": "clu_875f29946f91",
-      "title": "Modernize authentication with passkeys, digital credentials, and more",
-      "leadId": "sig_3f9ddc8e7572",
-      "memberIds": [
-        "sig_3f9ddc8e7572"
-      ],
-      "tags": [
-        "browser",
-        "web-platform"
-      ],
-      "sources": [
-        "chrome-blog"
-      ],
-      "size": 1,
-      "importance": 0.95,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-21T07:00:00.000Z",
-      "latestAt": "2026-05-21T07:00:00.000Z"
     },
     {
       "id": "clu_ab69f2d67209",
@@ -869,7 +829,7 @@
       ],
       "size": 3,
       "importance": 0.79,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-01T18:04:09.000Z",
       "latestAt": "2026-06-01T18:04:24.000Z"
     },
@@ -2273,6 +2233,40 @@
       "latestAt": "2026-06-12T22:08:03Z"
     },
     {
+      "id": "clu_da2746a0d368",
+      "title": "No, everyone is not using AI for everything",
+      "leadId": "sig_a9187b00b2f0",
+      "memberIds": [
+        "sig_a9187b00b2f0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-06-14T14:44:29Z",
+      "latestAt": "2026-06-14T14:44:29Z"
+    },
+    {
+      "id": "clu_192a2cc38434",
+      "title": "Free SQL→ER diagram tool, runs in the browser, nothing uploaded",
+      "leadId": "sig_265fbf47a21d",
+      "memberIds": [
+        "sig_265fbf47a21d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-06-14T03:43:30Z",
+      "latestAt": "2026-06-14T03:43:30Z"
+    },
+    {
       "id": "clu_b48b7db6b4cc",
       "title": "10th Gen Honda Civic Updates Are Signed with AOSP Test Keys",
       "leadId": "sig_cf8362e1b46f",
@@ -2393,23 +2387,6 @@
       "latestAt": "2026-06-10T05:01:31Z"
     },
     {
-      "id": "clu_da2746a0d368",
-      "title": "No, everyone is not using AI for everything",
-      "leadId": "sig_a9187b00b2f0",
-      "memberIds": [
-        "sig_a9187b00b2f0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-06-14T14:44:29Z",
-      "latestAt": "2026-06-14T14:44:29Z"
-    },
-    {
       "id": "clu_15c69c0299a4",
       "title": "How to Earn a Billion Dollars",
       "leadId": "sig_278ac10fa14b",
@@ -2425,23 +2402,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-14T11:50:48Z",
       "latestAt": "2026-06-14T11:50:48Z"
-    },
-    {
-      "id": "clu_192a2cc38434",
-      "title": "Free SQL→ER diagram tool, runs in the browser, nothing uploaded",
-      "leadId": "sig_265fbf47a21d",
-      "memberIds": [
-        "sig_265fbf47a21d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-06-14T03:43:30Z",
-      "latestAt": "2026-06-14T03:43:30Z"
     },
     {
       "id": "clu_8be0f6d3129d",
@@ -2699,6 +2659,23 @@
       "latestAt": "2026-06-14T16:28:54Z"
     },
     {
+      "id": "clu_4b437d015fda",
+      "title": "I indexed 669 GB of my GoPro videos using my M1 Max computer and local ML models",
+      "leadId": "sig_53021aae4443",
+      "memberIds": [
+        "sig_53021aae4443"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-14T15:13:57Z",
+      "latestAt": "2026-06-14T15:13:57Z"
+    },
+    {
       "id": "clu_739425a2101f",
       "title": "A 'cold blob' in the Atlantic could be a sign of AMOC shutdown – CNN",
       "leadId": "sig_df778dada47d",
@@ -2852,6 +2829,23 @@
       "latestAt": "2026-06-09T20:41:44Z"
     },
     {
+      "id": "clu_1fe69fabbad4",
+      "title": "Show HN: Kage – Shadow any website to a single binary for offline viewing",
+      "leadId": "sig_3239bbf8425d",
+      "memberIds": [
+        "sig_3239bbf8425d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-06-14T17:25:38Z",
+      "latestAt": "2026-06-14T17:25:38Z"
+    },
+    {
       "id": "clu_3b19f3994421",
       "title": "Linux 7.1",
       "leadId": "sig_969b71bd9aa4",
@@ -2867,23 +2861,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-06-14T16:01:30Z",
       "latestAt": "2026-06-14T16:01:30Z"
-    },
-    {
-      "id": "clu_4b437d015fda",
-      "title": "I indexed 669 GB of my GoPro videos using my M1 Max computer and local ML models",
-      "leadId": "sig_53021aae4443",
-      "memberIds": [
-        "sig_53021aae4443"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-06-14T15:13:57Z",
-      "latestAt": "2026-06-14T15:13:57Z"
     },
     {
       "id": "clu_52c1e3e20b25",
@@ -3056,6 +3033,23 @@
       "latestAt": "2026-06-13T13:58:46Z"
     },
     {
+      "id": "clu_a2a7920ccd8c",
+      "title": "The only scalable delete in Postgres is DROP TABLE",
+      "leadId": "sig_d736ce9617a4",
+      "memberIds": [
+        "sig_d736ce9617a4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-11T16:48:49Z",
+      "latestAt": "2026-06-11T16:48:49Z"
+    },
+    {
       "id": "clu_c289d90c6d73",
       "title": "Automating Myself Out of Development",
       "leadId": "sig_7c4c7c389f7b",
@@ -3071,23 +3065,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-09T18:59:19Z",
       "latestAt": "2026-06-09T18:59:19Z"
-    },
-    {
-      "id": "clu_1fe69fabbad4",
-      "title": "Show HN: Kage – Shadow any website to a single binary for offline viewing",
-      "leadId": "sig_3239bbf8425d",
-      "memberIds": [
-        "sig_3239bbf8425d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-06-14T17:25:38Z",
-      "latestAt": "2026-06-14T17:25:38Z"
     },
     {
       "id": "clu_1616518c52a7",
@@ -3391,26 +3368,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-06-12T02:58:17Z",
       "latestAt": "2026-06-12T02:58:17Z"
-    },
-    {
-      "id": "clu_a2a7920ccd8c",
-      "title": "The only scalable delete in Postgres is DROP TABLE",
-      "leadId": "sig_d736ce9617a4",
-      "memberIds": [
-        "sig_d736ce9617a4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T16:48:49Z",
-      "latestAt": "2026-06-11T16:48:49Z"
     },
     {
       "id": "clu_d1c6dd553edd",
@@ -3549,6 +3509,23 @@
       "latestAt": "2026-06-05T12:00:18Z"
     },
     {
+      "id": "clu_c340ea8a2357",
+      "title": "Rome Fell and Nobody Noticed",
+      "leadId": "sig_b753b42f6e5d",
+      "memberIds": [
+        "sig_b753b42f6e5d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-14T18:29:13Z",
+      "latestAt": "2026-06-14T18:29:13Z"
+    },
+    {
       "id": "clu_6660c86d8fdc",
       "title": "FTX's former Anthropic stake would be worth about $75B at today's valuation",
       "leadId": "sig_f8eadd933b18",
@@ -3685,6 +3662,23 @@
       "latestAt": "2026-06-13T17:39:14Z"
     },
     {
+      "id": "clu_39f66ccf1647",
+      "title": "Global density and biomass of arbuscular mycorrhizal fungal networks",
+      "leadId": "sig_a2f6e1e5fcff",
+      "memberIds": [
+        "sig_a2f6e1e5fcff"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-13T16:58:52Z",
+      "latestAt": "2026-06-13T16:58:52Z"
+    },
+    {
       "id": "clu_82673bbcdc1e",
       "title": "The MilkV Jupiter 2/SpacemiT K3 (RISC-V vector compute)",
       "leadId": "sig_db3a7fcc5c76",
@@ -3753,6 +3747,23 @@
       "latestAt": "2026-06-10T19:40:34Z"
     },
     {
+      "id": "clu_96209421838a",
+      "title": "Show HN: 3D print Z reinforcement via injected loops",
+      "leadId": "sig_b27ff0103550",
+      "memberIds": [
+        "sig_b27ff0103550"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-09T13:17:53Z",
+      "latestAt": "2026-06-09T13:17:53Z"
+    },
+    {
       "id": "clu_b3ec4add30cc",
       "title": "Dillo directory – Directory of useful sites that work reasonably well on Dillo",
       "leadId": "sig_6e82fe9949e0",
@@ -3799,7 +3810,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.91,
+      "novelty": 0.88,
       "firstSeenAt": "2026-06-14T12:15:27Z",
       "latestAt": "2026-06-14T12:15:27Z"
     },
@@ -3855,23 +3866,6 @@
       "latestAt": "2026-06-13T22:54:37Z"
     },
     {
-      "id": "clu_39f66ccf1647",
-      "title": "Global density and biomass of arbuscular mycorrhizal fungal networks",
-      "leadId": "sig_a2f6e1e5fcff",
-      "memberIds": [
-        "sig_a2f6e1e5fcff"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-13T16:58:52Z",
-      "latestAt": "2026-06-13T16:58:52Z"
-    },
-    {
       "id": "clu_a96f40ad5168",
       "title": "Beagle: Git, URIs and all the dirty words",
       "leadId": "sig_d473b967f029",
@@ -3918,9 +3912,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-06-11T15:06:28Z",
       "latestAt": "2026-06-11T15:06:28Z"
+    },
+    {
+      "id": "clu_e17d1ec9ddd1",
+      "title": "Not mine, but it's a website where you can use a segment display",
+      "leadId": "sig_0d368cf93506",
+      "memberIds": [
+        "sig_0d368cf93506"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-11T12:50:29Z",
+      "latestAt": "2026-06-11T12:50:29Z"
     },
     {
       "id": "clu_417674c82a4c",
@@ -3991,23 +4002,6 @@
       "latestAt": "2026-06-09T18:42:58Z"
     },
     {
-      "id": "clu_96209421838a",
-      "title": "Show HN: 3D print Z reinforcement via injected loops",
-      "leadId": "sig_b27ff0103550",
-      "memberIds": [
-        "sig_b27ff0103550"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-09T13:17:53Z",
-      "latestAt": "2026-06-09T13:17:53Z"
-    },
-    {
       "id": "clu_a0a2453e33c8",
       "title": "Raress96/Dolby-Atmos-encoder: PoC Dolby Atmos encoder",
       "leadId": "sig_2064c97681b3",
@@ -4040,6 +4034,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T20:43:32Z",
       "latestAt": "2026-06-11T20:43:32Z"
+    },
+    {
+      "id": "clu_9d5762582db6",
+      "title": "USB Power Delivery: Plugging into the Benefits",
+      "leadId": "sig_09f522d64929",
+      "memberIds": [
+        "sig_09f522d64929"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-11T12:15:22Z",
+      "latestAt": "2026-06-11T12:15:22Z"
     },
     {
       "id": "clu_8577f8e27622",
@@ -4093,23 +4104,6 @@
       "latestAt": "2026-06-09T15:41:21Z"
     },
     {
-      "id": "clu_c340ea8a2357",
-      "title": "Rome Fell and Nobody Noticed",
-      "leadId": "sig_b753b42f6e5d",
-      "memberIds": [
-        "sig_b753b42f6e5d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-14T18:29:13Z",
-      "latestAt": "2026-06-14T18:29:13Z"
-    },
-    {
       "id": "clu_c26db5eabddb",
       "title": "Thoughts on AI and Jobs",
       "leadId": "sig_7afed3088811",
@@ -4142,23 +4136,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T19:14:23Z",
       "latestAt": "2026-06-11T19:14:23Z"
-    },
-    {
-      "id": "clu_9d5762582db6",
-      "title": "USB Power Delivery: Plugging into the Benefits",
-      "leadId": "sig_09f522d64929",
-      "memberIds": [
-        "sig_09f522d64929"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T12:15:22Z",
-      "latestAt": "2026-06-11T12:15:22Z"
     },
     {
       "id": "clu_ea1386e081c9",
@@ -4329,6 +4306,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-10T12:59:07Z",
       "latestAt": "2026-06-10T12:59:07Z"
+    },
+    {
+      "id": "clu_fa5dc800be17",
+      "title": "Chaosnet",
+      "leadId": "sig_135f277366c2",
+      "memberIds": [
+        "sig_135f277366c2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-14T19:14:21Z",
+      "latestAt": "2026-06-14T19:14:21Z"
     },
     {
       "id": "clu_7b14c18edc29",
