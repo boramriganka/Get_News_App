@@ -47,28 +47,39 @@ const Controls = styled.div`
   padding-bottom: 0.5rem;
 `;
 
-const SortToggle = styled.button.withConfig({
+const SortGroup = styled.div`
+  display: flex;
+  align-items: center;
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 6px;
+  overflow: hidden;
+`;
+
+const SortBtn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  background: none;
-  border: 1px solid ${({ theme }) => theme.border};
-  padding: 0.6rem 1rem;
-  border-radius: 4px;
-  font-weight: 700;
-  font-size: 0.75rem;
+  gap: 0.4rem;
+  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  border: none;
+  border-right: 1px solid ${({ theme }) => theme.border};
+  padding: 0.55rem 0.9rem;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.7rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: ${({ theme, $active }) => $active ? theme.accent : theme.textSecondary};
+  letter-spacing: 0.07em;
+  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
   cursor: pointer;
   white-space: nowrap;
-  transition: all 0.2s;
+  transition: all 0.15s;
 
-  &:hover {
-    color: ${({ theme }) => theme.text};
-    border-color: ${({ theme }) => theme.text};
+  &:last-child { border-right: none; }
+
+  &:hover:not(:disabled) {
+    background: ${({ theme, $active }) => $active ? theme.accent : theme.border};
+    color: ${({ theme, $active }) => $active ? '#fff' : theme.text};
   }
 `;
 
@@ -117,18 +128,14 @@ const SavedArticles = () => {
               <HeaderRow>
                 <SectionTitle>Saved Articles</SectionTitle>
                 <Controls>
-                  <Tooltip title={feedSort === 'newest' ? 'Switch to relevance order' : 'Switch to newest first'}>
-                    <SortToggle
-                      $active={feedSort === 'newest'}
-                      onClick={() => dispatch(setFeedSort(feedSort === 'newest' ? 'api' : 'newest'))}
-                      aria-label={`Sort order: ${feedSort === 'newest' ? 'Newest first' : 'Relevance'}`}
-                    >
-                      {feedSort === 'newest'
-                        ? <><AccessTimeIcon sx={{ fontSize: 16 }} /> Newest</>
-                        : <><SortIcon sx={{ fontSize: 16 }} /> Relevance</>
-                      }
-                    </SortToggle>
-                  </Tooltip>
+                  <SortGroup role="group" aria-label="Sort order">
+                    <SortBtn $active={feedSort === 'api'} onClick={() => dispatch(setFeedSort('api'))} aria-pressed={feedSort === 'api'}>
+                      <SortIcon sx={{ fontSize: 14 }} /> Saved order
+                    </SortBtn>
+                    <SortBtn $active={feedSort === 'newest'} onClick={() => dispatch(setFeedSort('newest'))} aria-pressed={feedSort === 'newest'}>
+                      <AccessTimeIcon sx={{ fontSize: 14 }} /> Newest
+                    </SortBtn>
+                  </SortGroup>
                   <Button
                     size="small"
                     startIcon={<FileDownloadIcon />}

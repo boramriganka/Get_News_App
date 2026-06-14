@@ -10,7 +10,7 @@ import MenuItem from '@mui/material/MenuItem';
 import IconButton from '@mui/material/IconButton';
 import Tooltip from '@mui/material/Tooltip';
 import ImageWithFallback from './ImageWithFallback';
-import { estimateReadingTime } from '../utils/readingTime';
+import { estimateFeedReadTime } from '../utils/readingTime';
 import { addToQueue, removeFromQueue } from '../store/readQueueSlice';
 import BiasLabel from './BiasLabel';
 import { muteSource } from '../store/muteFiltersSlice';
@@ -216,7 +216,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
   const isBookmarked = bookmarks.some(b => b.title === article.title);
   const isInQueue = queueItems.some(item => item.url === article.url);
 
-  const readingTime = estimateReadingTime((article.description || '') + (article.content || ''));
+  const readingTime = estimateFeedReadTime(article);
   const sourceId = article.source?.id || article.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
 
   const relativeDate = (dateStr) => {

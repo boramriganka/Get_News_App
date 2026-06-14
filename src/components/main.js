@@ -3,8 +3,9 @@ import { useSelector, useDispatch } from "react-redux";
 import { fetchCustomNews } from "../actions/fetch_custom_news";
 import { deriveArticleId } from '../utils/articleId';
 import { applyMuteFilters } from '../utils/applyMuteFilters';
+import { applyLengthFilter } from '../utils/applyLengthFilter';
 import { selectMuteItems } from '../store/muteFiltersSlice';
-import { selectUserPrefs, setFeedSort } from '../store/userPrefsSlice';
+import { selectUserPrefs, setFeedSort, setFeedLength } from '../store/userPrefsSlice';
 import styled from 'styled-components';
 import ArticleCard from './ArticleCard';
 import SkeletonCard from './SkeletonCard';
@@ -183,6 +184,40 @@ const SortBtn = styled.button.withConfig({
   }
 `;
 
+const LengthGroup = styled.div`
+  display: flex;
+  align-items: center;
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 6px;
+  overflow: hidden;
+  flex-shrink: 0;
+`;
+
+const LengthBtn = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$active'].includes(p),
+})`
+  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  border: none;
+  border-right: 1px solid ${({ theme }) => theme.border};
+  padding: 0.55rem 0.8rem;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+
+  &:last-child { border-right: none; }
+
+  &:hover:not(:disabled) {
+    background: ${({ theme, $active }) => $active ? theme.accent : theme.border};
+    color: ${({ theme, $active }) => $active ? '#fff' : theme.text};
+  }
+`;
+
 const EmptyMuted = styled.div`
   text-align: center;
   padding: 6rem 0;
@@ -261,7 +296,7 @@ const Main = () => {
 
     const customNewsSelector = useSelector((state) => state.CustomSearch);
     const muteItems = useSelector(selectMuteItems);
-    const { feedSort } = useSelector(selectUserPrefs);
+    const { feedSort, feedLength } = useSelector(selectUserPrefs);
     const dispatch = useDispatch();
 
     useEffect(() => {
@@ -311,12 +346,17 @@ const Main = () => {
       [rawArticles, muteItems]
     );
 
+    const lengthFiltered = useMemo(
+      () => applyLengthFilter(filtered, feedLength),
+      [filtered, feedLength]
+    );
+
     const articles = useMemo(
       () =>
         feedSort === 'newest'
-          ? [...filtered].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
-          : filtered,
-      [filtered, feedSort]
+          ? [...lengthFiltered].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
+          : lengthFiltered,
+      [lengthFiltered, feedSort]
     );
 
     return (
@@ -377,6 +417,12 @@ const Main = () => {
                             {updating ? 'Updating...' : 'Update Feed'}
                         </UpdateButton>
                     </Form>
+                    <LengthGroup role="group" aria-label="Article length filter">
+                      <LengthBtn $active={feedLength === 'all'} onClick={() => dispatch(setFeedLength('all'))} aria-pressed={feedLength === 'all'}>All</LengthBtn>
+                      <LengthBtn $active={feedLength === 'short'} onClick={() => dispatch(setFeedLength('short'))} aria-pressed={feedLength === 'short'}>&lt;5 min</LengthBtn>
+                      <LengthBtn $active={feedLength === 'medium'} onClick={() => dispatch(setFeedLength('medium'))} aria-pressed={feedLength === 'medium'}>5–9 min</LengthBtn>
+                      <LengthBtn $active={feedLength === 'long'} onClick={() => dispatch(setFeedLength('long'))} aria-pressed={feedLength === 'long'}>10+ min</LengthBtn>
+                    </LengthGroup>
                     <SortGroup role="group" aria-label="Sort order">
                       <SortBtn
                         $active={feedSort === 'api'}
@@ -410,8 +456,15 @@ const Main = () => {
                 </Grid>
             ) : rawArticles.length > 0 && articles.length === 0 ? (
                 <EmptyMuted>
-                  <p>All articles on this page have been muted.</p>
-                  <Link to="/news/settings">Manage muted sources →</Link>
+                  <p>
+                    {feedLength !== 'all'
+                      ? 'No articles match this length filter.'
+                      : 'All articles on this page have been muted.'}
+                  </p>
+                  {feedLength !== 'all'
+                    ? <button onClick={() => dispatch(setFeedLength('all'))} style={{fontSize:'0.8rem',fontWeight:800,textTransform:'uppercase',letterSpacing:'0.1em',color:'var(--accent)',background:'none',border:'none',cursor:'pointer'}}>Show all lengths</button>
+                    : <Link to="/news/settings">Manage muted sources →</Link>
+                  }
                 </EmptyMuted>
             ) : (
                 <div style={{textAlign: 'center', padding: '6rem 0'}}>
