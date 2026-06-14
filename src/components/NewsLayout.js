@@ -3,6 +3,7 @@ import styled from 'styled-components';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import Badge from '@mui/material/Badge';
+import { FEATURES } from '../config/features';
 
 const SectionBar = styled.div`
   border-bottom: 1px solid ${({ theme }) => theme.border};
@@ -63,7 +64,11 @@ const NewsLayout = () => {
     { to: '/news/category/business', label: 'Business' },
     { to: '/news/category/entertainment', label: 'Entertainment' },
     { to: '/news/saved', label: 'Saved' },
-  ];
+    (FEATURES.articleNotes || FEATURES.highlights) && { to: '/news/notes', label: 'Notes' },
+    { to: '/news/history', label: 'History' },
+    { to: '/news/settings', label: 'Settings' },
+    FEATURES.importArchive && { to: '/news/import', label: 'Import' },
+  ].filter(Boolean);
 
   return (
     <>

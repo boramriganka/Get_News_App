@@ -334,6 +334,15 @@ const BlogHome = () => {
           <KineticTitle />
         </HeroTitle>
         <HeroBio>{AUTHOR.bio}</HeroBio>
+        <p style={{ marginTop: '1.5rem' }}>
+          <a
+            href="/rss.xml"
+            style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', opacity: 0.6 }}
+            aria-label="Subscribe to Journal blog via RSS"
+          >
+            ⬡ Subscribe via RSS
+          </a>
+        </p>
       </Hero>
 
       <Marquee aria-hidden="true">

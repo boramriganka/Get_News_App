@@ -13,6 +13,8 @@ import Grain from './components/Grain';
 import { ThemeProvider } from 'styled-components';
 import { GlobalStyles } from './components/globalstyles.js';
 import { lightTheme, darkTheme } from './components/Themes';
+import ToastStack from './components/ui/ToastStack';
+import StorageWarningBanner from './components/ui/StorageWarningBanner';
 
 const AppContainer = styled.div`
   min-height: 100vh;
@@ -112,6 +114,8 @@ const App = () => {
         <BrowserRouter>
           <GlobalStyles />
           <Grain />
+          <StorageWarningBanner />
+          <ToastStack />
           <AppContainer>
             <Header theme={theme} toggleTheme={themeToggler} />
 

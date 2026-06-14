@@ -1,3 +1,5 @@
+import { deriveArticleId } from '../utils/articleId';
+
 export function fetchTech() {
   return function (dispatch) {
     // NewsAPI v2: using everything or top-headlines
@@ -6,7 +8,8 @@ export function fetchTech() {
       .then((res) => res.json())
       .then((res) => {
         if (res.status === 'ok') {
-          dispatch({ type: 'FETCH_TECH', payload: res.articles });
+          const articles = res.articles.map((a) => ({ ...a, _id: deriveArticleId(a) }));
+          dispatch({ type: 'FETCH_TECH', payload: articles });
         } else {
           console.error('NewsAPI Error (FETCH_TECH):', res.message || 'Unknown error');
         }

@@ -1,245 +1,374 @@
-import React, { useEffect, useState, useMemo } from 'react';
+import React, { useEffect, useState, useMemo, useRef } from 'react';
 import styled, { keyframes, css } from 'styled-components';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
 import BookmarkIcon from '@mui/icons-material/Bookmark';
 import ShareIcon from '@mui/icons-material/Share';
+import EditNoteIcon from '@mui/icons-material/EditNote';
+import { Link } from 'react-router-dom';
 import ImageWithFallback from './ImageWithFallback';
 import { BIAS_MAP } from '../data/sourceBias';
 import ArticleCard from './ArticleCard';
 import { cleanArticleContent } from '../utils/cleanContent';
+import { markRead } from '../store/readingHistorySlice';
+import { matchExplainers } from '../utils/matchExplainers';
+import { STOPWORDS } from '../utils/stopwords';
+import { selectNoteForArticle } from '../store/notesSlice';
+import { selectHighlightsForArticle } from '../store/highlightsSlice';
+import { deriveArticleId } from '../utils/articleId';
+import NotePanel from './news/NotePanel';
+import HighlightTooltip from './news/HighlightTooltip';
+import { FEATURES } from '../config/features';
 
-const DetailContainer = styled.div`
-  max-width: 1280px;
+// ─── Layout ──────────────────────────────────────────────────────────────────
+
+const PageWrapper = styled.div`
+  max-width: 720px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 3rem 1.5rem 6rem;
 `;
 
-const BackNav = styled.div`
-  padding: 2rem 0;
+const Breadcrumb = styled.div`
   display: flex;
   align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-bottom: 2.5rem;
 `;
 
-const IconButton = styled.button.withConfig({
-  shouldForwardProp: (prop) => !['$active'].includes(prop),
-})`
-  background: none;
-  border: 1px solid ${({ theme }) => theme.border};
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: ${({ theme }) => theme.text};
-  cursor: pointer;
-  transition: all 0.2s;
-
-  ${({ theme, $active }) => $active && `
-    background: ${theme.accent};
-    color: white;
-    border-color: ${theme.accent};
-  `}
-
-  &:hover {
-    background: ${({ theme, $active }) => $active ? theme.accent : theme.text};
-    color: ${({ theme, $active }) => $active ? 'white' : theme.body};
-    border-color: ${({ theme, $active }) => $active ? theme.accent : theme.text};
-    opacity: ${({ $active }) => $active ? 0.9 : 1};
-  }
-`;
-
-const BackText = styled.button`
+const BreadcrumbBtn = styled.button`
   background: none;
   border: none;
-  margin-left: 1rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  color: ${({ theme }) => theme.text};
+  padding: 0;
   cursor: pointer;
-  padding: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.accent};
 
-  &:hover {
-    opacity: 0.7;
-  }
+  &:hover { text-decoration: underline; }
 `;
 
-const ArticleHeader = styled.header`
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  margin: 2rem 0 4rem;
-  max-width: 1000px;
-`;
+// ─── Header ──────────────────────────────────────────────────────────────────
 
-const MetaTop = styled.div`
+const ChipRow = styled.div`
   display: flex;
   align-items: center;
-  gap: 1rem;
-  color: ${({ theme }) => theme.accent};
-  font-weight: 800;
-  text-transform: uppercase;
-  font-size: 0.85rem;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+`;
+
+const SourceChip = styled.span`
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
   letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  background: ${({ theme }) => theme.accent}18;
+  color: ${({ theme }) => theme.accent};
+  border: 1px solid ${({ theme }) => theme.accent}30;
+`;
+
+const BiasTag = styled.span`
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  background: ${({ theme }) => theme.border};
+  color: ${({ theme }) => theme.textSecondary};
 `;
 
 const Title = styled.h1`
-  font-size: clamp(2.5rem, 8vw, 5.5rem);
-  line-height: 1.1;
-  font-weight: 900;
-  margin: 0;
-`;
-
-const Description = styled.p`
-  font-size: clamp(1.25rem, 3vw, 1.75rem);
   font-family: var(--font-serif);
-  line-height: 1.4;
-  color: ${({ theme }) => theme.textSecondary};
-  font-style: italic;
-  max-width: 800px;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: ${({ theme }) => theme.text};
+  margin: 0 0 1rem;
 `;
 
-const MetaBar = styled.div`
+const Deck = styled.p`
+  font-family: var(--font-read);
+  font-size: 1.15rem;
+  font-style: italic;
+  color: ${({ theme }) => theme.textSecondary};
+  line-height: 1.6;
+  margin-bottom: 2rem;
+`;
+
+// ─── Meta row ────────────────────────────────────────────────────────────────
+
+const MetaRow = styled.div`
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 2rem 0;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: ${({ theme }) => theme.textSecondary};
+  padding: 1.1rem 0;
   border-top: 1px solid ${({ theme }) => theme.border};
   border-bottom: 1px solid ${({ theme }) => theme.border};
-  margin-bottom: 4rem;
-
-  @media (max-width: 600px) {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-  }
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 `;
 
-const AuthorBlock = styled.div`
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-
-  .name {
-    font-weight: 800;
-    font-size: 1.1rem;
-    color: ${({ theme }) => theme.text};
-    span {
-        font-weight: 400;
-        color: ${({ theme }) => theme.textSecondary};
-    }
-  }
-  .date {
-    font-size: 0.85rem;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-weight: 600;
-    opacity: 0.6;
-    color: ${({ theme }) => theme.text};
-  }
-`;
-
-const ActionGroup = styled.div`
-  display: flex;
-  gap: 1.5rem;
-`;
-
-const HeroSection = styled.div`
-  margin: 0 -1.5rem 4rem;
-  height: 70vh;
-  min-height: 400px;
-  max-height: 800px;
-
-  @media (max-width: 768px) {
-    height: 50vh;
-    min-height: 300px;
-  }
-`;
-
-const MainContent = styled.div`
-  max-width: 800px;
-  margin: 0 auto;
-  padding-bottom: 6rem;
-`;
-
-const pulse = keyframes`
-  0% { opacity: 1; }
-  50% { opacity: 0.5; }
-  100% { opacity: 1; }
-`;
-
-const SummariseBtn = styled.button`
+const MetaInfo = styled.div`
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+`;
+
+const MetaActions = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+`;
+
+const ActionBtn = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$active'].includes(p),
+})`
   background: none;
-  border: 1px solid ${({ theme }) => theme.border};
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: ${({ theme }) => theme.text};
+  border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: ${({ theme, $active }) => $active ? theme.accent : theme.textSecondary};
   cursor: pointer;
-  transition: all 0.2s;
-  margin-bottom: 2rem;
+  transition: all 0.15s;
 
   &:hover {
-    background: ${({ theme }) => theme.border}44;
+    border-color: ${({ theme }) => theme.accent};
+    color: ${({ theme }) => theme.accent};
+  }
+`;
+
+// ─── Hero image ──────────────────────────────────────────────────────────────
+
+const HeroImg = styled.div`
+  margin: 0 -1.5rem 2.5rem;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+`;
+
+// ─── Explainer chips ─────────────────────────────────────────────────────────
+
+const ChipStrip = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+  padding: 0.875rem 1rem;
+  background: ${({ theme }) => theme.accent}0d;
+  border-left: 3px solid ${({ theme }) => theme.accent};
+  border-radius: 0 4px 4px 0;
+`;
+
+const ChipLabel = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+`;
+
+const ExplainerChip = styled(Link)`
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+  border: 1px solid ${({ theme }) => theme.accent}50;
+  color: ${({ theme }) => theme.accent};
+  transition: all 0.15s;
+
+  &:hover {
+    background: ${({ theme }) => theme.accent};
+    border-color: ${({ theme }) => theme.accent};
+    color: #fff;
+  }
+`;
+
+// ─── Summary ─────────────────────────────────────────────────────────────────
+
+const pulse = keyframes`
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+`;
+
+const SummariseBtn = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$loading'].includes(p),
+})`
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid ${({ theme, $loading }) => $loading ? theme.border : theme.accent};
+  background: transparent;
+  color: ${({ theme, $loading }) => $loading ? theme.textSecondary : theme.accent};
+  cursor: ${({ $loading }) => $loading ? 'wait' : 'pointer'};
+  transition: all 0.15s;
+
+  &:hover:not(:disabled) {
+    background: ${({ theme }) => theme.accent}18;
   }
 
   ${({ $loading }) => $loading && css`
     animation: ${pulse} 1.5s ease-in-out infinite;
-    cursor: wait;
   `}
 `;
 
+const ErrorNote = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-left: 0.75rem;
+`;
+
 const SummaryBox = styled.div`
-  background: #FFF8E7;
-  border-left: 3px solid #F5A623;
-  padding: 16px;
-  border-radius: 8px;
+  background: ${({ theme }) => theme.accent}0d;
+  border-left: 3px solid ${({ theme }) => theme.accent};
+  padding: 1.25rem 1.5rem;
+  border-radius: 0 6px 6px 0;
   margin-bottom: 2rem;
-  font-size: 14px;
-  line-height: 1.7;
-  color: #333;
+  font-family: var(--font-read);
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: ${({ theme }) => theme.text};
 
   ul {
     margin: 0;
-    padding-left: 1.25rem;
+    padding: 0;
+    list-style: none;
   }
 
   li {
-    margin-bottom: 0.5rem;
-    &:last-child {
-      margin-bottom: 0;
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 0.6rem;
+
+    &:last-child { margin-bottom: 0; }
+
+    &::before {
+      content: '•';
+      color: ${({ theme }) => theme.accent};
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 0.05em;
     }
   }
 `;
 
-const ErrorText = styled.span`
-  font-size: 0.75rem;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-left: 1rem;
-  font-weight: 500;
+// ─── Article body ─────────────────────────────────────────────────────────────
+
+const shimmer = keyframes`
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 `;
 
-const PerspectiveSection = styled.div`
-  margin-top: 6rem;
-  padding-top: 4rem;
+const SkeletonLine = styled.div`
+  height: 1em;
+  background: linear-gradient(
+    90deg,
+    ${({ theme }) => theme.border} 25%,
+    ${({ theme }) => theme.body} 50%,
+    ${({ theme }) => theme.border} 75%
+  );
+  background-size: 200% 100%;
+  animation: ${shimmer} 1.5s infinite linear;
+  border-radius: 3px;
+  margin-bottom: 1.5em;
+  width: ${({ $w }) => $w || '100%'};
+`;
+
+const ArticleBody = styled.div`
+  font-family: var(--font-read);
+  font-size: 1.1rem;
+  line-height: 1.85;
+  color: ${({ theme }) => theme.text};
+
+  p {
+    margin-bottom: 1.75rem;
+  }
+`;
+
+// ─── Footer ──────────────────────────────────────────────────────────────────
+
+const ViewOriginalLink = styled.a`
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 2.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  padding-bottom: 2px;
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+  transition: color 0.15s, border-color 0.15s;
+
+  &:hover {
+    color: ${({ theme }) => theme.accent};
+    border-color: ${({ theme }) => theme.accent};
+  }
+`;
+
+const HighlightsBlock = styled.div`
+  margin-top: 3rem;
+  padding-top: 2rem;
   border-top: 1px solid ${({ theme }) => theme.border};
 `;
 
-const SectionHeading = styled.h3`
-  font-size: 2rem;
-  font-weight: 900;
-  margin-bottom: 3rem;
+const HighlightQuote = styled.blockquote`
+  margin: 0 0 1rem;
+  padding: 0.75rem 1.1rem;
+  border-left: 3px solid ${({ theme }) => theme.accent};
+  background: ${({ theme }) => theme.accent}0d;
+  border-radius: 0 6px 6px 0;
+  font-family: var(--font-read);
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: ${({ theme }) => theme.text};
+`;
+
+const PerspectiveSection = styled.div`
+  margin-top: 4rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid ${({ theme }) => theme.border};
+`;
+
+const SectionLabel = styled.p`
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-bottom: 2rem;
 `;
 
 const PerspectiveGrid = styled.div`
@@ -247,116 +376,131 @@ const PerspectiveGrid = styled.div`
   grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
 
-  @media (max-width: 768px) {
+  @media (max-width: 540px) {
     grid-template-columns: 1fr;
   }
 `;
 
-const BodyText = styled.div`
-  font-size: 1.25rem;
-  line-height: 1.8;
-  color: ${({ theme }) => theme.text};
-
-  p {
-    margin-bottom: 2rem;
-  }
-
-  .summary-label {
-    display: inline-block;
-    padding: 0.25rem 0.75rem;
-    background: ${({ theme }) => theme.accent}11;
-    color: ${({ theme }) => theme.accent};
-    font-size: 0.75rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    border-radius: 4px;
-    margin-bottom: 1.5rem;
-  }
-`;
-
-const ExternalLink = styled.a`
+const BackLink = styled.button`
+  background: none;
+  border: none;
+  border-top: 1px solid ${({ theme }) => theme.border};
+  padding: 2rem 0 0;
+  margin-top: 3rem;
+  width: 100%;
+  text-align: left;
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
-  margin-top: 2rem;
-  padding: 1.25rem 2.5rem;
-  background: ${({ theme }) => theme.text};
-  color: ${({ theme }) => theme.body};
-  font-weight: 800;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  font-size: 0.85rem;
-  letter-spacing: 0.1em;
-  border-radius: 4px;
-  transition: all 0.2s;
+  cursor: pointer;
+  color: ${({ theme }) => theme.textSecondary};
+  transition: color 0.15s;
 
-  &:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-  }
+  &:hover { color: ${({ theme }) => theme.accent}; }
 `;
 
+// ─── Cache ────────────────────────────────────────────────────────────────────
+
 const summaryCache = new Map();
+
+// ─── Component ───────────────────────────────────────────────────────────────
 
 const ArticleDetail = () => {
   const { state } = useLocation();
   const { id } = useParams();
   const navigate = useNavigate();
   const dispatch = useDispatch();
-  const bookmarks = useSelector(state => state.Bookmarks.bookmarks);
+  const bookmarks = useSelector((s) => s.Bookmarks.bookmarks);
 
-  const techNews = useSelector(state => state.FetchTech.techNews || []);
-  const customNews = useSelector(state => state.CustomSearch.customNews || []);
-  const categoryNews = useSelector(state => state.CategoryNews.categoryNews || {});
-  const searchNews = useSelector(state => state.Search.searchResults || []);
+  const techNews = useSelector((s) => s.FetchTech.techNews || []);
+  const customNews = useSelector((s) => s.CustomSearch.customNews || []);
+  const categoryNews = useSelector((s) => s.CategoryNews.categoryNews || {});
+  const searchNews = useSelector((s) => s.Search.searchResults || []);
 
   const allArticles = useMemo(() => {
-    const flattenedCategoryNews = Object.values(categoryNews).flat().filter(a => typeof a === 'object' && a !== null);
-
+    const flatCat = Object.values(categoryNews)
+      .flat()
+      .filter((a) => typeof a === 'object' && a !== null);
     const combined = [
       ...(Array.isArray(techNews) ? techNews : []),
       ...(Array.isArray(customNews) ? customNews : []),
-      ...flattenedCategoryNews,
-      ...(Array.isArray(searchNews) ? searchNews : [])
+      ...flatCat,
+      ...(Array.isArray(searchNews) ? searchNews : []),
     ];
-    // Deduplicate by URL
-    return combined.filter((v, i, a) => a && a.findIndex(t => t && t.url === v.url) === i);
+    return combined.filter((v, i, a) => a.findIndex((t) => t?.url === v?.url) === i);
   }, [techNews, customNews, categoryNews, searchNews]);
 
   const articleFromStore = useMemo(() => {
     if (state?.article) return state.article;
     const decodedId = decodeURIComponent(id);
-    return allArticles.find(a => a.title === decodedId || a.title === id);
+    return allArticles.find((a) => a.title === decodedId || a.title === id);
   }, [state?.article, id, allArticles]);
 
-  const [loadProgress, setLoadProgress] = useState(0);
   const [isSearching, setIsSearching] = useState(false);
   const [searchedArticle, setSearchedArticle] = useState(null);
 
   useEffect(() => {
     window.scrollTo(0, 0);
-
     if (!articleFromStore && id) {
       const decodedId = decodeURIComponent(id);
       setIsSearching(true);
       fetch(`/api/news?endpoint=everything&q="${encodeURIComponent(decodedId)}"&pageSize=1`)
-        .then(res => res.json())
-        .then(data => {
+        .then((r) => r.json())
+        .then((data) => {
           if (data.status === 'ok' && data.articles.length > 0) {
-            // Find the best match
-            const match = data.articles.find(a => a.title === decodedId) || data.articles[0];
+            const match = data.articles.find((a) => a.title === decodedId) || data.articles[0];
             setSearchedArticle(match);
           }
           setIsSearching(false);
         })
-        .catch(err => {
-          console.error('Search fallback error:', err);
-          setIsSearching(false);
-        });
+        .catch(() => setIsSearching(false));
     }
   }, [articleFromStore, id]);
 
   const activeArticle = articleFromStore || searchedArticle;
+  const activeArticleId = activeArticle ? (activeArticle._id ?? deriveArticleId(activeArticle)) : null;
+
+  // Notes + highlights (Phase 4)
+  const [notePanelOpen, setNotePanelOpen] = useState(false);
+  const bodyRef = useRef(null);
+  const existingNote = useSelector(activeArticleId ? selectNoteForArticle(activeArticleId) : () => null);
+  const articleHighlights = useSelector(activeArticleId ? selectHighlightsForArticle(activeArticleId) : () => []);
+
+  // Full article content — fetched server-side on page open
+  const [fullContent, setFullContent] = useState(null);
+  const [contentStatus, setContentStatus] = useState('loading');
+
+  useEffect(() => {
+    if (!activeArticle?.url) return;
+    setContentStatus('loading');
+    setFullContent(null);
+    fetch(`/api/article?url=${encodeURIComponent(activeArticle.url)}`)
+      .then((r) => r.json())
+      .then((data) => {
+        if (data.paragraphs?.length >= 2) {
+          setFullContent(data);
+          setContentStatus('ready');
+        } else {
+          setContentStatus('failed');
+        }
+      })
+      .catch(() => setContentStatus('failed'));
+  }, [activeArticle?.url]);
+
+  // Mark as read in history
+  useEffect(() => {
+    if (activeArticle?.title) dispatch(markRead(activeArticle));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeArticle?.url, activeArticle?.title, dispatch]);
+
+  const relatedExplainers = useMemo(
+    () => (activeArticle ? matchExplainers(activeArticle) : []),
+    [activeArticle]
+  );
 
   const [summaryStatus, setSummaryStatus] = useState('idle');
   const [summaryText, setSummaryText] = useState('');
@@ -379,225 +523,267 @@ const ArticleDetail = () => {
       setShowSummary(!showSummary);
       return;
     }
-
     setSummaryStatus('loading');
     try {
-      const summaryTextToUse = activeArticle.content || activeArticle.description;
-      if (!summaryTextToUse) {
-        setSummaryStatus('error');
-        return;
-      }
-
-      // eslint-disable-next-line no-new-func
-      const module = await new Function('return import("https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2")')();
-      const { pipeline, env } = module;
-
-      env.allowLocalModels = false;
-
-      const summarizer = await pipeline('summarization', 'Xenova/distilbart-cnn-6-6', {
-        progress_callback: (data) => {
-          if (data.status === 'progress') {
-            setLoadProgress(Math.round(data.progress));
-          }
-        }
+      const params = new URLSearchParams({
+        url: activeArticle.url ?? '',
+        title: activeArticle.title ?? '',
+        description: activeArticle.description ?? '',
       });
-
-      const textToSummarize = `Title: ${activeArticle.title}\nDescription: ${activeArticle.description}\nContent: ${cleanArticleContent(activeArticle.content)}`;
-
-      const output = await summarizer(textToSummarize, {
-        max_new_tokens: 100,
-        iteration_callback: () => {
-        }
-      });
-
-      const rawSummary = output[0].summary_text;
-      const sentences = rawSummary.split(/[.!?]+\s/).filter(s => s.length > 10).slice(0, 3);
-      const formattedSummary = (sentences.map(s => `• ${s.trim()}.`).join('\n')) || rawSummary;
-
-      summaryCache.set(activeArticle.url, formattedSummary);
-      setSummaryText(formattedSummary);
+      const res = await fetch(`/api/summarize?${params}`);
+      const data = await res.json();
+      if (data.error || !data.summary) { setSummaryStatus('error'); return; }
+      summaryCache.set(activeArticle.url, data.summary);
+      setSummaryText(data.summary);
       setSummaryStatus('success');
       setShowSummary(true);
-    } catch (error) {
-      console.error('Local summarisation error:', error);
+    } catch {
       setSummaryStatus('error');
     }
   };
 
+  // ─── Not-found / searching state ─────────────────────────────────────────
+
   if (!activeArticle) {
     return (
-      <DetailContainer>
-        <BackNav>
-          <IconButton onClick={() => navigate(-1)}>
-            <ArrowBackIcon sx={{ fontSize: 20 }} />
-          </IconButton>
-        </BackNav>
-        <ArticleHeader>
-           <Title>{isSearching ? 'Searching...' : 'Story not found'}</Title>
-           <Description>
-             {isSearching ? 'Locating the article in our archives...' : "We couldn't locate the article you're looking for."}
-           </Description>
-        </ArticleHeader>
-      </DetailContainer>
+      <PageWrapper>
+        <Breadcrumb>
+          <BreadcrumbBtn onClick={() => navigate(-1)}>← News</BreadcrumbBtn>
+        </Breadcrumb>
+        <Title style={{ fontFamily: 'inherit', fontWeight: 900 }}>
+          {isSearching ? 'Searching…' : 'Story not found'}
+        </Title>
+        <Deck>
+          {isSearching
+            ? 'Locating the article in our archives…'
+            : "We couldn't locate the article you're looking for."}
+        </Deck>
+      </PageWrapper>
     );
   }
 
-  const isBookmarked = bookmarks.some(b => b.title === activeArticle.title);
+  // ─── Helpers ─────────────────────────────────────────────────────────────
+
+  const isBookmarked = bookmarks.some((b) => b.title === activeArticle.title);
+  const sourceId =
+    activeArticle.source?.id ||
+    activeArticle.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
+  const biasData = BIAS_MAP[sourceId];
 
   const formatDate = (dateStr) => {
-    if (!dateStr) return 'Oct 24, 2026';
-    const date = new Date(dateStr);
-    return date.toLocaleDateString('en-US', {
-        month: 'short',
-        day: 'numeric',
-        year: 'numeric'
+    if (!dateStr) return '';
+    return new Date(dateStr).toLocaleDateString('en-US', {
+      month: 'long', day: 'numeric', year: 'numeric',
     });
   };
 
+  const getKeywords = (title) =>
+    (title || '')
+      .toLowerCase()
+      .replace(/[^\w\s]/g, '')
+      .split(/\s+/)
+      .filter((w) => w.length > 2 && !STOPWORDS.has(w))
+      .slice(0, 5);
+
+  const currentKeywords = getKeywords(activeArticle.title);
+  const currentBias = biasData?.label;
+
+  const perspectives = allArticles
+    .filter((a) => a.url !== activeArticle.url)
+    .filter((a, i, arr) => arr.findIndex((t) => t.url === a.url) === i)
+    .filter((a) => {
+      const sid = a.source?.id || a.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
+      const bias = BIAS_MAP[sid]?.label;
+      if (!bias || bias === currentBias) return false;
+      const kws = new Set(getKeywords(a.title));
+      return currentKeywords.filter((k) => kws.has(k)).length >= 2;
+    })
+    .slice(0, 4);
+
+  // ─── Render ──────────────────────────────────────────────────────────────
+
   return (
-    <DetailContainer>
-      <BackNav>
-        <IconButton onClick={() => navigate(-1)}>
-          <ArrowBackIcon sx={{ fontSize: 20 }} />
-        </IconButton>
-        <BackText onClick={() => navigate(-1)}>Back to stories</BackText>
-      </BackNav>
+    <PageWrapper>
+      {/* Breadcrumb */}
+      <Breadcrumb>
+        <BreadcrumbBtn onClick={() => navigate(-1)}>← News</BreadcrumbBtn>
+        {activeArticle.source?.name && (
+          <>
+            <span>/</span>
+            <span>{activeArticle.source.name}</span>
+          </>
+        )}
+      </Breadcrumb>
 
-      <ArticleHeader>
-        <MetaTop>
-          <span>{activeArticle.source?.name || 'Top Stories'}</span>
-          <span style={{opacity: 0.3}}>|</span>
-          <span>5 min read</span>
-        </MetaTop>
-        <Title>{activeArticle.title}</Title>
-        {activeArticle.description && <Description>{activeArticle.description}</Description>}
-      </ArticleHeader>
+      {/* Source + bias chips */}
+      <ChipRow>
+        <SourceChip>{activeArticle.source?.name || 'News'}</SourceChip>
+        {biasData && <BiasTag>{biasData.label}</BiasTag>}
+      </ChipRow>
 
-      <MetaBar>
-        <AuthorBlock>
-          <div className="name"><span>By</span> {activeArticle.author || 'Editorial Staff'}</div>
-          <div className="date">{formatDate(activeArticle.publishedAt)}</div>
-        </AuthorBlock>
-        <ActionGroup>
-          <IconButton onClick={() => {
-            if (navigator.share) {
-                navigator.share({ title: activeArticle.title, url: activeArticle.url });
-            }
-          }} aria-label="Share story">
-            <ShareIcon sx={{ fontSize: 20 }} />
-          </IconButton>
-          <IconButton
-            onClick={() => dispatch({ type: 'TOGGLE_BOOKMARK', payload: activeArticle })}
-            aria-label={isBookmarked ? "Remove bookmark" : "Save story"}
-            $active={isBookmarked}
-          >
-            {isBookmarked ? <BookmarkIcon sx={{ fontSize: 20 }} /> : <BookmarkBorderIcon sx={{ fontSize: 20 }} />}
-          </IconButton>
-        </ActionGroup>
-      </MetaBar>
+      {/* Title & deck */}
+      <Title>{activeArticle.title}</Title>
+      {activeArticle.description && <Deck>{activeArticle.description}</Deck>}
 
-      <HeroSection>
-        <ImageWithFallback src={activeArticle.urlToImage} alt={activeArticle.title} />
-      </HeroSection>
-
-      <MainContent>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '2rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center' }}>
-            <SummariseBtn
-              onClick={handleSummarise}
-              disabled={summaryStatus === 'loading'}
-              $loading={summaryStatus === 'loading'}
-            >
-              <span>✦</span>
-              {summaryStatus === 'loading' ? (loadProgress < 100 ? `Downloading Model (${loadProgress}%)` : 'Summarising…') :
-               summaryStatus === 'success' ? (showSummary ? 'Hide summary' : 'Read in 30 sec') :
-               'Read in 30 sec'}
-            </SummariseBtn>
-            {summaryStatus === 'error' && <ErrorText>Summary unavailable</ErrorText>}
-          </div>
-          {summaryStatus === 'loading' && loadProgress > 0 && loadProgress < 100 && (
-            <div style={{ width: '200px', height: '4px', background: '#eee', borderRadius: '2px', overflow: 'hidden' }}>
-              <div style={{ width: `${loadProgress}%`, height: '100%', background: '#F5A623', transition: 'width 0.3s' }} />
-            </div>
+      {/* Meta row */}
+      <MetaRow>
+        <MetaInfo>
+          {(fullContent?.byline || activeArticle.author) && (
+            <span>By {fullContent?.byline || activeArticle.author}</span>
           )}
-        </div>
+          {activeArticle.publishedAt && <span>{formatDate(activeArticle.publishedAt)}</span>}
+          <span>{fullContent ? `${fullContent.readTime} min read` : '…'}</span>
+        </MetaInfo>
+        <MetaActions>
+          <ActionBtn
+            onClick={() =>
+              navigator.share?.({ title: activeArticle.title, url: activeArticle.url })
+            }
+            aria-label="Share"
+          >
+            <ShareIcon sx={{ fontSize: 15 }} />
+          </ActionBtn>
+          <ActionBtn
+            onClick={() => dispatch({ type: 'TOGGLE_BOOKMARK', payload: activeArticle })}
+            $active={isBookmarked}
+            aria-label={isBookmarked ? 'Remove bookmark' : 'Save story'}
+          >
+            {isBookmarked
+              ? <BookmarkIcon sx={{ fontSize: 15 }} />
+              : <BookmarkBorderIcon sx={{ fontSize: 15 }} />}
+          </ActionBtn>
+          {FEATURES.articleNotes && (
+            <ActionBtn
+              onClick={() => setNotePanelOpen(true)}
+              $active={Boolean(existingNote)}
+              aria-label={existingNote ? 'Edit note' : 'Add note'}
+              title={existingNote ? 'Edit note' : 'Add note'}
+            >
+              <EditNoteIcon sx={{ fontSize: 17 }} />
+            </ActionBtn>
+          )}
+        </MetaActions>
+      </MetaRow>
 
-        {showSummary && summaryStatus === 'success' && (
-          <SummaryBox>
-            <ul>
-              {summaryText
-                .split('\n')
-                .filter(line => line.trim())
-                .map(line => {
-                  const cleaned = line.trim();
-                  if (cleaned.startsWith('•') || cleaned.startsWith('-') || cleaned.startsWith('*')) {
-                    return cleaned.substring(1).trim();
-                  }
-                  return cleaned;
-                })
-                .map((line, i) => (
-                  <li key={i}>{line}</li>
-                ))
-              }
-            </ul>
-          </SummaryBox>
+      {/* Hero image */}
+      {activeArticle.urlToImage && (
+        <HeroImg>
+          <ImageWithFallback src={activeArticle.urlToImage} alt={activeArticle.title} />
+        </HeroImg>
+      )}
+
+      {/* Explainer cross-links */}
+      {relatedExplainers.length > 0 && (
+        <ChipStrip>
+          <ChipLabel>Read first</ChipLabel>
+          {relatedExplainers.map((ex) => (
+            <ExplainerChip key={ex.slug} to={ex.route}>{ex.title} →</ExplainerChip>
+          ))}
+        </ChipStrip>
+      )}
+
+      {/* Quick summary button */}
+      <div style={{ display: 'flex', alignItems: 'center', marginBottom: '2rem' }}>
+        <SummariseBtn
+          onClick={handleSummarise}
+          disabled={summaryStatus === 'loading'}
+          $loading={summaryStatus === 'loading'}
+        >
+          ✦{' '}
+          {summaryStatus === 'loading'
+            ? 'Summarising…'
+            : summaryStatus === 'success'
+            ? showSummary ? 'Hide summary' : 'Quick summary'
+            : 'Quick summary'}
+        </SummariseBtn>
+        {summaryStatus === 'error' && <ErrorNote>Unavailable</ErrorNote>}
+      </div>
+
+      {showSummary && summaryStatus === 'success' && (
+        <SummaryBox>
+          <ul>
+            {summaryText
+              .split('\n')
+              .filter((l) => l.trim())
+              .map((line) => line.replace(/^[•\-*]\s*/, '').trim())
+              .map((line, i) => <li key={i}>{line}</li>)}
+          </ul>
+        </SummaryBox>
+      )}
+
+      {/* Article body */}
+      {contentStatus === 'loading' && (
+        <>
+          <SkeletonLine />
+          <SkeletonLine $w="91%" />
+          <SkeletonLine $w="96%" />
+          <SkeletonLine $w="84%" />
+          <SkeletonLine $w="100%" />
+          <SkeletonLine $w="77%" style={{ marginBottom: '3em' }} />
+          <SkeletonLine />
+          <SkeletonLine $w="89%" />
+          <SkeletonLine $w="93%" />
+          <SkeletonLine $w="61%" />
+        </>
+      )}
+
+      <div ref={bodyRef}>
+        {contentStatus === 'ready' && (
+          <ArticleBody>
+            {fullContent.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+          </ArticleBody>
         )}
 
-        <BodyText>
-          <span className="summary-label">Story Summary</span>
-          <p>{cleanArticleContent(activeArticle.content) || activeArticle.description}</p>
-          <ExternalLink href={activeArticle.url} target="_blank" rel="noopener noreferrer">
-            Read full story at {activeArticle.source?.name || 'source'}
-          </ExternalLink>
-        </BodyText>
+        {contentStatus === 'failed' && (
+          <ArticleBody>
+            <p>{cleanArticleContent(activeArticle.content) || activeArticle.description}</p>
+          </ArticleBody>
+        )}
+      </div>
 
-        {(() => {
-          if (!activeArticle || !allArticles.length) return null;
+      {/* Saved highlights for this article */}
+      {FEATURES.highlights && articleHighlights.length > 0 && (
+        <HighlightsBlock>
+          <SectionLabel>Your highlights</SectionLabel>
+          {articleHighlights.map((h) => (
+            <HighlightQuote key={h.id}>{h.text}</HighlightQuote>
+          ))}
+        </HighlightsBlock>
+      )}
 
-          const stopwords = new Set(['the', 'and', 'a', 'to', 'of', 'in', 'is', 'it', 'on', 'that', 'with', 'for', 'was', 'at', 'by', 'as', 'an', 'be', 'this', 'from']);
-          const getKeywords = (title) => {
-            if (!title) return [];
-            return title
-              .toLowerCase()
-              .replace(/[^\w\s]/g, '')
-              .split(/\s+/)
-              .filter(word => word.length > 2 && !stopwords.has(word))
-              .slice(0, 5);
-          };
+      <ViewOriginalLink
+        href={activeArticle.url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View original at {activeArticle.source?.name || 'source'} ↗
+      </ViewOriginalLink>
 
-          const currentKeywords = getKeywords(activeArticle.title);
-          const currentSourceId = activeArticle.source?.id || activeArticle.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
-          const currentBias = BIAS_MAP[currentSourceId]?.label;
+      {/* More perspectives */}
+      {perspectives.length >= 2 && (
+        <PerspectiveSection>
+          <SectionLabel>More perspectives on this story</SectionLabel>
+          <PerspectiveGrid>
+            {perspectives.map((p, i) => (
+              <ArticleCard key={p.url + i} article={p} variant="compact" />
+            ))}
+          </PerspectiveGrid>
+        </PerspectiveSection>
+      )}
 
-          const perspectives = allArticles
-            .filter(a => a.url !== activeArticle.url) // Not the current article
-            .filter((a, index, self) => self.findIndex(t => t.url === a.url) === index) // Unique by URL
-            .filter(a => {
-              const otherSourceId = a.source?.id || a.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
-              const otherBias = BIAS_MAP[otherSourceId]?.label;
-              if (!otherBias || otherBias === currentBias) return false;
+      <BackLink onClick={() => navigate(-1)}>← Back to stories</BackLink>
 
-              const otherKeywords = new Set(getKeywords(a.title));
-              const intersection = currentKeywords.filter(k => otherKeywords.has(k));
-              return intersection.length >= 2;
-            })
-            .slice(0, 4);
-
-          if (perspectives.length < 2) return null;
-
-          return (
-            <PerspectiveSection>
-              <SectionHeading>More perspectives on this story</SectionHeading>
-              <PerspectiveGrid>
-                {perspectives.map((p, i) => (
-                  <ArticleCard key={p.url + i} article={p} variant="compact" />
-                ))}
-              </PerspectiveGrid>
-            </PerspectiveSection>
-          );
-        })()}
-      </MainContent>
-    </DetailContainer>
+      {FEATURES.highlights && (
+        <HighlightTooltip containerRef={bodyRef} article={activeArticle} />
+      )}
+      {FEATURES.articleNotes && (
+        <NotePanel
+          article={activeArticle}
+          open={notePanelOpen}
+          onClose={() => setNotePanelOpen(false)}
+        />
+      )}
+    </PageWrapper>
   );
 };
 
