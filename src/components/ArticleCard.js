@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 import styled from 'styled-components';
 import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
 import BookmarkIcon from '@mui/icons-material/Bookmark';
+import WatchLaterOutlinedIcon from '@mui/icons-material/WatchLaterOutlined';
+import WatchLaterIcon from '@mui/icons-material/WatchLater';
 import MoreVertIcon from '@mui/icons-material/MoreVert';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
@@ -376,9 +378,9 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
                   aria-label={isInQueue ? "Remove from queue" : "Read later"}
                 >
                   {isInQueue ? (
-                    <BookmarkIcon sx={{ fontSize: 22 }} />
+                    <WatchLaterIcon sx={{ fontSize: 22 }} />
                   ) : (
-                    <BookmarkBorderIcon sx={{ fontSize: 22 }} />
+                    <WatchLaterOutlinedIcon sx={{ fontSize: 22 }} />
                   )}
                 </BookmarkBtn>
               </Tooltip>

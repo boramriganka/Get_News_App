@@ -1,9 +1,9 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useSelector, useDispatch } from "react-redux";
-import { fetchCustomNews } from "../actions/fetch_custom_news";
-import { deriveArticleId } from '../utils/articleId';
+import { fetchAggregatedNews } from "../actions/fetch_aggregated_news";
 import { applyMuteFilters } from '../utils/applyMuteFilters';
 import { applyLengthFilter } from '../utils/applyLengthFilter';
+import { applySourceFilter, distinctSources } from '../utils/applySourceFilter';
 import { deduplicateArticles } from '../utils/deduplicateArticles';
 import { selectMuteItems } from '../store/muteFiltersSlice';
 import { selectUserPrefs, setFeedSort, setFeedLength, setDedupe } from '../store/userPrefsSlice';
@@ -11,12 +11,15 @@ import { FEATURES } from '../config/features';
 import styled from 'styled-components';
 import ArticleCard from './ArticleCard';
 import SkeletonCard from './SkeletonCard';
+import SourceFilter from './news/SourceFilter';
 import InfoIcon from '@mui/icons-material/Info';
 import AccessTimeIcon from '@mui/icons-material/AccessTime';
 import SortIcon from '@mui/icons-material/Sort';
 import Popover from '@mui/material/Popover';
 import Typography from '@mui/material/Typography';
 import { Link } from 'react-router-dom';
+
+const BATCH = 24; // articles rendered per lazy-load increment
 
 const PageContainer = styled.div`
   padding: 2rem 1.5rem;
@@ -50,9 +53,7 @@ const InfoButton = styled.button`
   opacity: 0.5;
   transition: opacity 0.2s;
 
-  &:hover {
-    opacity: 1;
-  }
+  &:hover { opacity: 1; }
 `;
 
 const Subtitle = styled.p`
@@ -76,76 +77,23 @@ const Grid = styled.div`
 
 const Controls = styled.div`
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  margin-top: 3rem;
-  gap: 2rem;
+  align-items: center;
+  margin-top: 2.5rem;
+  gap: 1rem;
   flex-wrap: wrap;
 `;
 
-const Form = styled.form`
-  display: flex;
-  gap: 1rem;
-  align-items: flex-end;
-  flex: 1;
-  min-width: 300px;
-
-  @media (max-width: 600px) {
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-  }
-
-  .form-control {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-    flex: 1;
-  }
-
-  label {
-    font-size: 0.75rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: ${({ theme }) => theme.textSecondary};
-  }
-`;
-
-const SelectWrapper = styled.div`
-  position: relative;
-  width: 100%;
-
-  &::after {
-    content: '↓';
-    position: absolute;
-    right: 1rem;
-    top: 50%;
-    transform: translateY(-50%);
-    pointer-events: none;
-    font-weight: 900;
-    opacity: 0.5;
-  }
-`;
-
-const CustomSelect = styled.select`
-  appearance: none;
-  padding: 0.85rem 1.25rem;
-  border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 4px;
-  background: ${({ theme }) => theme.body};
-  color: ${({ theme }) => theme.text};
-  font-family: inherit;
+const ControlLabel = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
   font-weight: 600;
-  width: 100%;
-  cursor: pointer;
-  transition: all 0.2s;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  opacity: 0.7;
+  margin-right: -0.5rem;
 
-  &:focus {
-    outline: none;
-    border-color: ${({ theme }) => theme.text};
-    box-shadow: 0 0 0 2px ${({ theme }) => theme.text}11;
-  }
+  @media (max-width: 600px) { display: none; }
 `;
 
 const SortGroup = styled.div`
@@ -185,38 +133,23 @@ const SortBtn = styled.button.withConfig({
   }
 `;
 
-const LengthGroup = styled.div`
-  display: flex;
-  align-items: center;
-  border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 6px;
-  overflow: hidden;
-  flex-shrink: 0;
+const LengthBtn = styled(SortBtn)`
+  padding: 0.55rem 0.8rem;
+  font-size: 0.68rem;
 `;
 
-const LengthBtn = styled.button.withConfig({
-  shouldForwardProp: (p) => !['$active'].includes(p),
-})`
-  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
-  border: none;
-  border-right: 1px solid ${({ theme }) => theme.border};
-  padding: 0.55rem 0.8rem;
+const Sentinel = styled.div`
+  height: 1px;
+`;
+
+const LoadingMore = styled.div`
+  text-align: center;
+  padding: 2.5rem 0;
   font-family: var(--font-mono);
-  font-weight: 600;
-  font-size: 0.68rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.15s;
-
-  &:last-child { border-right: none; }
-
-  &:hover:not(:disabled) {
-    background: ${({ theme, $active }) => $active ? theme.accent : theme.border};
-    color: ${({ theme, $active }) => $active ? '#fff' : theme.text};
-  }
+  color: ${({ theme }) => theme.textSecondary};
 `;
 
 const EmptyMuted = styled.div`
@@ -231,277 +164,226 @@ const EmptyMuted = styled.div`
     margin-bottom: 1.5rem;
   }
 
-  a {
+  a, button {
     font-size: 0.8rem;
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: ${({ theme }) => theme.accent};
-  }
-`;
-
-const UpdateButton = styled.button`
-  padding: 0 2rem;
-  background: ${({ theme }) => theme.text};
-  color: ${({ theme }) => theme.body};
-  border: none;
-  border-radius: 4px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  font-size: 0.85rem;
-  cursor: pointer;
-  transition: all 0.2s;
-  height: 48px;
-  white-space: nowrap;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.75rem;
-
-  &:hover:not(:disabled) {
-    opacity: 0.9;
-    transform: translateY(-1px);
-  }
-
-  &:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
+    background: none;
+    border: none;
+    cursor: pointer;
   }
 `;
 
 const LoadingGrid = () => (
-    <Grid>
-        {[...Array(6)].map((_, i) => (
-            <SkeletonCard key={i} variant={i === 0 ? 'hero' : i < 3 ? 'featured' : 'compact'} />
-        ))}
-    </Grid>
+  <Grid>
+    {[...Array(6)].map((_, i) => (
+      <SkeletonCard key={i} variant={i === 0 ? 'hero' : i < 3 ? 'featured' : 'compact'} />
+    ))}
+  </Grid>
 );
 
 const Main = () => {
-    const [sources, setSources] = useState([]);
-    const [source, setSource] = useState("");
-    const [loading, setLoading] = useState(true);
-    const [updating, setUpdating] = useState(false);
-    const [anchorEl, setAnchorEl] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [anchorEl, setAnchorEl] = useState(null);
+  const [selectedSources, setSelectedSources] = useState(new Set());
+  const [visibleCount, setVisibleCount] = useState(BATCH);
+  const sentinelRef = useRef(null);
 
-    const handleInfoClick = (event) => {
-      setAnchorEl(event.currentTarget);
-    };
+  const open = Boolean(anchorEl);
 
-    const handleInfoClose = () => {
-      setAnchorEl(null);
-    };
+  const customNewsSelector = useSelector((state) => state.CustomSearch);
+  const muteItems = useSelector(selectMuteItems);
+  const { feedSort, feedLength, dedupe } = useSelector(selectUserPrefs);
+  const dispatch = useDispatch();
 
-    const open = Boolean(anchorEl);
+  // Aggregate every category from all sources on first visit, once.
+  useEffect(() => {
+    let active = true;
+    setLoading(true);
+    dispatch(fetchAggregatedNews()).finally(() => {
+      if (active) setLoading(false);
+    });
+    return () => { active = false; };
+  }, [dispatch]);
 
-    const customNewsSelector = useSelector((state) => state.CustomSearch);
-    const muteItems = useSelector(selectMuteItems);
-    const { feedSort, feedLength, dedupe } = useSelector(selectUserPrefs);
-    const dispatch = useDispatch();
+  const rawArticles = customNewsSelector.customNews;
 
-    useEffect(() => {
-        setLoading(true);
-        // Fetch sources
-        fetch(`/api/news?endpoint=top-headlines/sources`)
-            .then(res => res.json())
-            .then(response => {
-                if (response.status === 'ok') {
-                    setSources(response.sources);
-                }
-            })
-            .catch(err => {
-                console.error('Sources Fetch Error:', err);
-            });
+  const filtered = useMemo(
+    () => applyMuteFilters(rawArticles, muteItems),
+    [rawArticles, muteItems]
+  );
 
-        // Fetch initial top headlines if articles are empty
-        fetch(`/api/news?endpoint=top-headlines&country=us`)
-            .then(res => res.json())
-            .then(res => {
-                if (res.status === 'ok') {
-                    const articles = res.articles.map((a) => ({ ...a, _id: deriveArticleId(a) }));
-                    dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: articles });
-                }
-                setLoading(false);
-            })
-            .catch(err => {
-                console.error('Initial News Fetch Error:', err);
-                setLoading(false);
-            });
-    }, [dispatch]);
+  const sourceList = useMemo(() => distinctSources(filtered), [filtered]);
 
-    const getNews = async (e) => {
-        e.preventDefault();
-        if (source && source !== "nothing") {
-            setUpdating(true);
-            await dispatch(fetchCustomNews(source));
-            setUpdating(false);
-            window.scrollTo({ top: 400, behavior: 'smooth' });
+  const sourceFiltered = useMemo(
+    () => applySourceFilter(filtered, selectedSources),
+    [filtered, selectedSources]
+  );
+
+  const lengthFiltered = useMemo(
+    () => applyLengthFilter(sourceFiltered, feedLength),
+    [sourceFiltered, feedLength]
+  );
+
+  const deduped = useMemo(
+    () =>
+      FEATURES.storyClustering && dedupe
+        ? deduplicateArticles(lengthFiltered)
+        : lengthFiltered,
+    [lengthFiltered, dedupe]
+  );
+
+  const articles = useMemo(
+    () =>
+      feedSort === 'newest'
+        ? [...deduped].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
+        : deduped,
+    [deduped, feedSort]
+  );
+
+  // Reset the lazy-load window whenever the filtered result set changes.
+  useEffect(() => { setVisibleCount(BATCH); }, [articles]);
+
+  const visibleArticles = useMemo(
+    () => articles.slice(0, visibleCount),
+    [articles, visibleCount]
+  );
+  const hasMore = visibleCount < articles.length;
+
+  // Infinite scroll: grow the window as the sentinel enters the viewport.
+  useEffect(() => {
+    if (!hasMore) return undefined;
+    const el = sentinelRef.current;
+    if (!el) return undefined;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          setVisibleCount((c) => c + BATCH);
         }
-    }
-
-    const rawArticles = customNewsSelector.customNews;
-
-    const filtered = useMemo(
-      () => applyMuteFilters(rawArticles, muteItems),
-      [rawArticles, muteItems]
+      },
+      { rootMargin: '600px' }
     );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [hasMore, visibleArticles.length]);
 
-    const lengthFiltered = useMemo(
-      () => applyLengthFilter(filtered, feedLength),
-      [filtered, feedLength]
-    );
+  return (
+    <PageContainer>
+      <HeaderSection>
+        <Title>
+          The Newsroom
+          <InfoButton onClick={(e) => setAnchorEl(e.currentTarget)} aria-label="About bias labels">
+            <InfoIcon sx={{ fontSize: 32 }} />
+          </InfoButton>
+        </Title>
+        <Popover
+          open={open}
+          anchorEl={anchorEl}
+          onClose={() => setAnchorEl(null)}
+          anchorOrigin={{ vertical: 'bottom', horizontal: 'left' }}
+          transformOrigin={{ vertical: 'top', horizontal: 'left' }}
+          PaperProps={{ sx: { p: 3, maxWidth: 350, boxShadow: '0 10px 40px rgba(0,0,0,0.15)', borderRadius: '12px' } }}
+        >
+          <Typography variant="h6" sx={{ fontWeight: 800, mb: 1, fontFamily: 'Inter' }}>
+            About Political Bias Labels
+          </Typography>
+          <Typography variant="body2" sx={{ color: 'text.secondary', lineHeight: 1.6 }}>
+            These labels represent approximations of news source positioning (Left, Centre-Left,
+            Centre, Centre-Right, Right) for informational context. They are not editorial
+            judgments and should be used to understand diverse perspectives.
+          </Typography>
+        </Popover>
+        <Subtitle>
+          {loading
+            ? 'Gathering stories from every source…'
+            : `${rawArticles.length} stories from ${sourceList.length} sources, mixed for you.`}
+        </Subtitle>
 
-    const deduped = useMemo(
-      () =>
-        FEATURES.storyClustering && dedupe
-          ? deduplicateArticles(lengthFiltered)
-          : lengthFiltered,
-      [lengthFiltered, dedupe]
-    );
+        <Controls>
+          <SourceFilter
+            sources={sourceList}
+            selected={selectedSources}
+            onChange={setSelectedSources}
+          />
 
-    const articles = useMemo(
-      () =>
-        feedSort === 'newest'
-          ? [...deduped].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
-          : deduped,
-      [deduped, feedSort]
-    );
+          <ControlLabel>Length</ControlLabel>
+          <SortGroup role="group" aria-label="Article length filter">
+            <LengthBtn $active={feedLength === 'all'} onClick={() => dispatch(setFeedLength('all'))} aria-pressed={feedLength === 'all'}>All</LengthBtn>
+            <LengthBtn $active={feedLength === 'short'} onClick={() => dispatch(setFeedLength('short'))} aria-pressed={feedLength === 'short'}>&lt;5 min</LengthBtn>
+            <LengthBtn $active={feedLength === 'medium'} onClick={() => dispatch(setFeedLength('medium'))} aria-pressed={feedLength === 'medium'}>5–9 min</LengthBtn>
+            <LengthBtn $active={feedLength === 'long'} onClick={() => dispatch(setFeedLength('long'))} aria-pressed={feedLength === 'long'}>10+ min</LengthBtn>
+          </SortGroup>
 
-    return (
-        <PageContainer>
-            <HeaderSection>
-                <Title>
-                  The Newsroom
-                  <InfoButton onClick={handleInfoClick}>
-                    <InfoIcon sx={{ fontSize: 32 }} />
-                  </InfoButton>
-                </Title>
-                <Popover
-                  open={open}
-                  anchorEl={anchorEl}
-                  onClose={handleInfoClose}
-                  anchorOrigin={{
-                    vertical: 'bottom',
-                    horizontal: 'left',
-                  }}
-                  transformOrigin={{
-                    vertical: 'top',
-                    horizontal: 'left',
-                  }}
-                  PaperProps={{
-                    sx: {
-                      p: 3,
-                      maxWidth: 350,
-                      boxShadow: '0 10px 40px rgba(0,0,0,0.15)',
-                      borderRadius: '12px'
-                    }
-                  }}
-                >
-                  <Typography variant="h6" sx={{ fontWeight: 800, mb: 1, fontFamily: 'Inter' }}>
-                    About Political Bias Labels
-                  </Typography>
-                  <Typography variant="body2" sx={{ color: 'text.secondary', lineHeight: 1.6 }}>
-                    These labels represent approximations of news source positioning (Left, Centre-Left, Centre, Centre-Right, Right) for informational context. They are not editorial judgments and should be used to understand diverse perspectives.
-                  </Typography>
-                </Popover>
-                <Subtitle>
-                    {sources.length || '...'} curated sources at your fingertips.
-                </Subtitle>
+          <SortGroup role="group" aria-label="Sort order">
+            <SortBtn $active={feedSort === 'api'} onClick={() => dispatch(setFeedSort('api'))} aria-pressed={feedSort === 'api'}>
+              <SortIcon sx={{ fontSize: 14 }} /> Mixed
+            </SortBtn>
+            <SortBtn $active={feedSort === 'newest'} onClick={() => dispatch(setFeedSort('newest'))} aria-pressed={feedSort === 'newest'}>
+              <AccessTimeIcon sx={{ fontSize: 14 }} /> Newest
+            </SortBtn>
+          </SortGroup>
 
-                <Controls>
-                    <Form onSubmit={getNews}>
-                        <div className="form-control">
-                            <label>Select Publication</label>
-                            <SelectWrapper>
-                                <CustomSelect onChange={e => setSource(e.target.value)} value={source}>
-                                    <option value="nothing">Choose a source...</option>
-                                    {sources.map(s => (
-                                        <option key={s.id} value={s.id}>{s.name}</option>
-                                    ))}
-                                </CustomSelect>
-                            </SelectWrapper>
-                        </div>
-                        <UpdateButton type="submit" disabled={updating || !source || source === "nothing"}>
-                            {updating ? 'Updating...' : 'Update Feed'}
-                        </UpdateButton>
-                    </Form>
-                    <LengthGroup role="group" aria-label="Article length filter">
-                      <LengthBtn $active={feedLength === 'all'} onClick={() => dispatch(setFeedLength('all'))} aria-pressed={feedLength === 'all'}>All</LengthBtn>
-                      <LengthBtn $active={feedLength === 'short'} onClick={() => dispatch(setFeedLength('short'))} aria-pressed={feedLength === 'short'}>&lt;5 min</LengthBtn>
-                      <LengthBtn $active={feedLength === 'medium'} onClick={() => dispatch(setFeedLength('medium'))} aria-pressed={feedLength === 'medium'}>5–9 min</LengthBtn>
-                      <LengthBtn $active={feedLength === 'long'} onClick={() => dispatch(setFeedLength('long'))} aria-pressed={feedLength === 'long'}>10+ min</LengthBtn>
-                    </LengthGroup>
-                    <SortGroup role="group" aria-label="Sort order">
-                      <SortBtn
-                        $active={feedSort === 'api'}
-                        onClick={() => dispatch(setFeedSort('api'))}
-                        aria-pressed={feedSort === 'api'}
-                      >
-                        <SortIcon sx={{ fontSize: 14 }} /> Relevance
-                      </SortBtn>
-                      <SortBtn
-                        $active={feedSort === 'newest'}
-                        onClick={() => dispatch(setFeedSort('newest'))}
-                        aria-pressed={feedSort === 'newest'}
-                      >
-                        <AccessTimeIcon sx={{ fontSize: 14 }} /> Newest
-                      </SortBtn>
-                    </SortGroup>
-                    {FEATURES.storyClustering && (
-                      <SortGroup role="group" aria-label="Story grouping">
-                        <SortBtn
-                          $active={dedupe}
-                          onClick={() => dispatch(setDedupe(true))}
-                          aria-pressed={dedupe}
-                        >
-                          Grouped
-                        </SortBtn>
-                        <SortBtn
-                          $active={!dedupe}
-                          onClick={() => dispatch(setDedupe(false))}
-                          aria-pressed={!dedupe}
-                        >
-                          All stories
-                        </SortBtn>
-                      </SortGroup>
-                    )}
-                </Controls>
-            </HeaderSection>
+          {FEATURES.storyClustering && (
+            <SortGroup role="group" aria-label="Story grouping">
+              <SortBtn $active={dedupe} onClick={() => dispatch(setDedupe(true))} aria-pressed={dedupe}>
+                Grouped
+              </SortBtn>
+              <SortBtn $active={!dedupe} onClick={() => dispatch(setDedupe(false))} aria-pressed={!dedupe}>
+                All stories
+              </SortBtn>
+            </SortGroup>
+          )}
+        </Controls>
+      </HeaderSection>
 
-            {loading || updating ? (
-                <LoadingGrid />
-            ) : articles.length > 0 ? (
-                <Grid>
-                    {articles.map((article, index) => (
-                        <ArticleCard
-                            key={(article.url || article.title) + index}
-                            article={article}
-                            variant={index === 0 ? 'hero' : index < 3 ? 'featured' : 'compact'}
-                        />
-                    ))}
-                </Grid>
-            ) : rawArticles.length > 0 && articles.length === 0 ? (
-                <EmptyMuted>
-                  <p>
-                    {feedLength !== 'all'
-                      ? 'No articles match this length filter.'
-                      : 'All articles on this page have been muted.'}
-                  </p>
-                  {feedLength !== 'all'
-                    ? <button onClick={() => dispatch(setFeedLength('all'))} style={{fontSize:'0.8rem',fontWeight:800,textTransform:'uppercase',letterSpacing:'0.1em',color:'var(--accent)',background:'none',border:'none',cursor:'pointer'}}>Show all lengths</button>
-                    : <Link to="/news/settings">Manage muted sources →</Link>
-                  }
-                </EmptyMuted>
-            ) : (
-                <div style={{textAlign: 'center', padding: '6rem 0'}}>
-                    <p style={{fontSize: '1.5rem', opacity: 0.4, fontFamily: 'var(--font-serif)', fontStyle: 'italic'}}>
-                        Select a source to begin your reading experience.
-                    </p>
-                </div>
-            )}
-        </PageContainer>
-    );
-}
+      {loading ? (
+        <LoadingGrid />
+      ) : visibleArticles.length > 0 ? (
+        <>
+          <Grid>
+            {visibleArticles.map((article, index) => (
+              <ArticleCard
+                key={(article.url || article.title) + index}
+                article={article}
+                variant={index === 0 ? 'hero' : index < 3 ? 'featured' : 'compact'}
+              />
+            ))}
+          </Grid>
+          {hasMore && (
+            <>
+              <Sentinel ref={sentinelRef} />
+              <LoadingMore>Loading more stories…</LoadingMore>
+            </>
+          )}
+        </>
+      ) : rawArticles.length > 0 ? (
+        <EmptyMuted>
+          <p>
+            {selectedSources.size > 0
+              ? 'No stories from the selected sources match these filters.'
+              : feedLength !== 'all'
+                ? 'No articles match this length filter.'
+                : 'All articles on this page have been muted.'}
+          </p>
+          {selectedSources.size > 0 ? (
+            <button onClick={() => setSelectedSources(new Set())}>Clear source filter</button>
+          ) : feedLength !== 'all' ? (
+            <button onClick={() => dispatch(setFeedLength('all'))}>Show all lengths</button>
+          ) : (
+            <Link to="/news/settings">Manage muted sources →</Link>
+          )}
+        </EmptyMuted>
+      ) : (
+        <div style={{ textAlign: 'center', padding: '6rem 0' }}>
+          <p style={{ fontSize: '1.5rem', opacity: 0.4, fontFamily: 'var(--font-serif)', fontStyle: 'italic' }}>
+            Couldn't load stories right now. Please try again shortly.
+          </p>
+        </div>
+      )}
+    </PageContainer>
+  );
+};
 
 export default Main;
