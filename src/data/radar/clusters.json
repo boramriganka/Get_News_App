@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-14T16:41:46.997Z",
+  "updatedAt": "2026-06-14T17:35:58.344Z",
   "items": [
     {
       "id": "clu_5be63b5fb558",
@@ -143,7 +143,7 @@
       ],
       "size": 1,
       "importance": 0.95,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-05-21T18:00:05.000Z",
       "latestAt": "2026-05-21T18:00:05.000Z"
     },
@@ -163,7 +163,7 @@
       ],
       "size": 1,
       "importance": 0.95,
-      "novelty": 0.67,
+      "novelty": 1,
       "firstSeenAt": "2026-05-21T07:00:00.000Z",
       "latestAt": "2026-05-21T07:00:00.000Z"
     },
@@ -186,27 +186,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-05-21T07:00:00.000Z",
       "latestAt": "2026-05-21T07:00:00.000Z"
-    },
-    {
-      "id": "clu_ccd3b621b2c7",
-      "title": "15 updates from Google I / O 2026: Powering the agentic web with new capabilities, tools, and features in Chrome",
-      "leadId": "sig_29a8e99b1eee",
-      "memberIds": [
-        "sig_29a8e99b1eee"
-      ],
-      "tags": [
-        "browser",
-        "web-platform",
-        "agents"
-      ],
-      "sources": [
-        "chrome-blog"
-      ],
-      "size": 1,
-      "importance": 0.95,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-19T07:00:00.000Z",
-      "latestAt": "2026-05-19T07:00:00.000Z"
     },
     {
       "id": "clu_ab69f2d67209",
@@ -447,52 +426,9 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.67,
+      "novelty": 0.91,
       "firstSeenAt": "2026-05-20T07:00:00.000Z",
       "latestAt": "2026-05-20T07:00:00.000Z"
-    },
-    {
-      "id": "clu_f248e4266bb0",
-      "title": "Nuxt MCP Toolkit now supports MCP apps",
-      "leadId": "sig_d84418246bc8",
-      "memberIds": [
-        "sig_d84418246bc8"
-      ],
-      "tags": [
-        "vue",
-        "llm",
-        "agents",
-        "web-platform"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.93,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-19T14:00:00.000Z",
-      "latestAt": "2026-05-19T14:00:00.000Z"
-    },
-    {
-      "id": "clu_cc597c130149",
-      "title": "Gemini 3.5 Flash on AI Gateway",
-      "leadId": "sig_61d2eb898109",
-      "memberIds": [
-        "sig_61d2eb898109"
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-papers"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.93,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-19T07:00:00.000Z",
-      "latestAt": "2026-05-19T07:00:00.000Z"
     },
     {
       "id": "clu_08c286359173",
@@ -1124,7 +1060,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-04T18:00:00.000Z",
       "latestAt": "2026-06-04T18:00:00.000Z"
     },
@@ -1200,7 +1136,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-05-26T00:00:00.000Z",
       "latestAt": "2026-05-26T00:00:00.000Z"
     },
@@ -1238,7 +1174,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-05-20T00:00:00.000Z",
       "latestAt": "2026-05-20T00:00:00.000Z"
     },
@@ -1585,6 +1521,44 @@
       "latestAt": "2026-06-13T09:44:25Z"
     },
     {
+      "id": "clu_037cdde858b4",
+      "title": "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model",
+      "leadId": "sig_f9a9fd467da0",
+      "memberIds": [
+        "sig_f9a9fd467da0"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-06-14T15:37:31Z",
+      "latestAt": "2026-06-14T15:37:31Z"
+    },
+    {
+      "id": "clu_a8ae10f2274d",
+      "title": "Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
+      "leadId": "sig_3815ce2ba6c9",
+      "memberIds": [
+        "sig_3815ce2ba6c9"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-14T14:38:37Z",
+      "latestAt": "2026-06-14T14:38:37Z"
+    },
+    {
       "id": "clu_3ae418ebfeca",
       "title": "Making Claude a Chemist",
       "leadId": "sig_ff1536052ad9",
@@ -1642,25 +1616,6 @@
       "latestAt": "2026-06-14T14:56:35Z"
     },
     {
-      "id": "clu_a8ae10f2274d",
-      "title": "Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
-      "leadId": "sig_3815ce2ba6c9",
-      "memberIds": [
-        "sig_3815ce2ba6c9"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-06-14T14:38:37Z",
-      "latestAt": "2026-06-14T14:38:37Z"
-    },
-    {
       "id": "clu_9b95cae5a488",
       "title": "The Birth and Death of JavaScript (2014)",
       "leadId": "sig_d63b7170e677",
@@ -1678,25 +1633,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-14T12:38:31Z",
       "latestAt": "2026-06-14T12:38:31Z"
-    },
-    {
-      "id": "clu_037cdde858b4",
-      "title": "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model",
-      "leadId": "sig_f9a9fd467da0",
-      "memberIds": [
-        "sig_f9a9fd467da0"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-06-14T15:37:31Z",
-      "latestAt": "2026-06-14T15:37:31Z"
     },
     {
       "id": "clu_73d8a8ed9634",
@@ -2082,7 +2018,7 @@
       ],
       "size": 3,
       "importance": 0.43,
-      "novelty": 0.7,
+      "novelty": 0.78,
       "firstSeenAt": "2026-05-31T14:00:00.000Z",
       "latestAt": "2026-06-01T14:00:00.000Z"
     },
@@ -2150,7 +2086,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.75,
+      "novelty": 0.8,
       "firstSeenAt": "2026-05-28T00:00:00.000Z",
       "latestAt": "2026-05-28T00:00:00.000Z"
     },
@@ -2201,7 +2137,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-05-26T00:00:00.000Z",
       "latestAt": "2026-05-26T00:00:00.000Z"
     },
@@ -2252,60 +2188,9 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-05-21T00:00:00.000Z",
       "latestAt": "2026-05-21T00:00:00.000Z"
-    },
-    {
-      "id": "clu_415e6ee4c564",
-      "title": "Chat SDK adds message subjects and direct SDK access",
-      "leadId": "sig_a7fa3fa7a557",
-      "memberIds": [
-        "sig_a7fa3fa7a557"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-05-20T00:00:00.000Z",
-      "latestAt": "2026-05-20T00:00:00.000Z"
-    },
-    {
-      "id": "clu_254988b7d715",
-      "title": "Chat SDK now supports callback URLs on buttons and modals",
-      "leadId": "sig_487f485d1fa6",
-      "memberIds": [
-        "sig_487f485d1fa6"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-05-20T00:00:00.000Z",
-      "latestAt": "2026-05-20T00:00:00.000Z"
-    },
-    {
-      "id": "clu_0a97b8e3774a",
-      "title": "Vercel AI Gateway plugin for WordPress",
-      "leadId": "sig_95d0f01ff547",
-      "memberIds": [
-        "sig_95d0f01ff547"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-05-20T00:00:00.000Z",
-      "latestAt": "2026-05-20T00:00:00.000Z"
     },
     {
       "id": "clu_d76cb68a80f6",
@@ -2566,6 +2451,40 @@
       "latestAt": "2026-06-11T20:24:18Z"
     },
     {
+      "id": "clu_f889288c6718",
+      "title": "Firewood Splitting Simulator",
+      "leadId": "sig_2646c3aeb6bf",
+      "memberIds": [
+        "sig_2646c3aeb6bf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-10T05:01:31Z",
+      "latestAt": "2026-06-10T05:01:31Z"
+    },
+    {
+      "id": "clu_da2746a0d368",
+      "title": "No, everyone is not using AI for everything",
+      "leadId": "sig_a9187b00b2f0",
+      "memberIds": [
+        "sig_a9187b00b2f0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-06-14T14:44:29Z",
+      "latestAt": "2026-06-14T14:44:29Z"
+    },
+    {
       "id": "clu_15c69c0299a4",
       "title": "How to Earn a Billion Dollars",
       "leadId": "sig_278ac10fa14b",
@@ -2821,23 +2740,6 @@
       "latestAt": "2026-06-11T00:00:42Z"
     },
     {
-      "id": "clu_f889288c6718",
-      "title": "Firewood Splitting Simulator",
-      "leadId": "sig_2646c3aeb6bf",
-      "memberIds": [
-        "sig_2646c3aeb6bf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-10T05:01:31Z",
-      "latestAt": "2026-06-10T05:01:31Z"
-    },
-    {
       "id": "clu_b332032575c5",
       "title": "The computer science degree isn’t dead",
       "leadId": "sig_270eb62e028c",
@@ -2853,23 +2755,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-10T01:33:43Z",
       "latestAt": "2026-06-10T01:33:43Z"
-    },
-    {
-      "id": "clu_da2746a0d368",
-      "title": "No, everyone is not using AI for everything",
-      "leadId": "sig_a9187b00b2f0",
-      "memberIds": [
-        "sig_a9187b00b2f0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-06-14T14:44:29Z",
-      "latestAt": "2026-06-14T14:44:29Z"
     },
     {
       "id": "clu_88acc29d5bba",
@@ -3008,6 +2893,23 @@
       "latestAt": "2026-06-09T20:41:44Z"
     },
     {
+      "id": "clu_4b437d015fda",
+      "title": "I indexed 669 GB of my GoPro videos using my M1 Max computer and local ML models",
+      "leadId": "sig_53021aae4443",
+      "memberIds": [
+        "sig_53021aae4443"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-14T15:13:57Z",
+      "latestAt": "2026-06-14T15:13:57Z"
+    },
+    {
       "id": "clu_52c1e3e20b25",
       "title": "Measles surge in Utah sparks fears US could undo decades of progress",
       "leadId": "sig_c52e3f4a35b4",
@@ -3057,6 +2959,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-06-14T14:40:33Z",
       "latestAt": "2026-06-14T14:40:33Z"
+    },
+    {
+      "id": "clu_28d85bd8d453",
+      "title": "Extinction-Level Capitalism",
+      "leadId": "sig_b6b194032afd",
+      "memberIds": [
+        "sig_b6b194032afd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-14T14:29:54Z",
+      "latestAt": "2026-06-14T14:29:54Z"
     },
     {
       "id": "clu_38a64710618a",
@@ -3144,11 +3063,11 @@
       "latestAt": "2026-06-09T18:59:19Z"
     },
     {
-      "id": "clu_28d85bd8d453",
-      "title": "Extinction-Level Capitalism",
-      "leadId": "sig_b6b194032afd",
+      "id": "clu_1245533a9ebe",
+      "title": "Swiss voters reject proposal to cap population at ten million",
+      "leadId": "sig_0563c243fc6d",
       "memberIds": [
-        "sig_b6b194032afd"
+        "sig_0563c243fc6d"
       ],
       "tags": [],
       "sources": [
@@ -3157,8 +3076,25 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-06-14T14:29:54Z",
-      "latestAt": "2026-06-14T14:29:54Z"
+      "firstSeenAt": "2026-06-14T16:28:54Z",
+      "latestAt": "2026-06-14T16:28:54Z"
+    },
+    {
+      "id": "clu_951e2ae29df9",
+      "title": "Dangerous hormone-disrupting chemicals found in US breast milk samples",
+      "leadId": "sig_ac3162083bb9",
+      "memberIds": [
+        "sig_ac3162083bb9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-14T14:47:12Z",
+      "latestAt": "2026-06-14T14:47:12Z"
     },
     {
       "id": "clu_8a0e398fa790",
@@ -3450,6 +3386,23 @@
       "latestAt": "2026-06-12T02:58:17Z"
     },
     {
+      "id": "clu_a2a7920ccd8c",
+      "title": "The only scalable delete in Postgres is DROP TABLE",
+      "leadId": "sig_d736ce9617a4",
+      "memberIds": [
+        "sig_d736ce9617a4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-11T16:48:49Z",
+      "latestAt": "2026-06-11T16:48:49Z"
+    },
+    {
       "id": "clu_d1c6dd553edd",
       "title": "Show HN: Lightweight Task queue on Erlang/OTP, SQLite-backed, no overengineering",
       "leadId": "sig_5cc9925ac6c1",
@@ -3586,11 +3539,11 @@
       "latestAt": "2026-06-05T12:00:18Z"
     },
     {
-      "id": "clu_4b437d015fda",
-      "title": "I indexed 669 GB of my GoPro videos using my M1 Max computer and local ML models",
-      "leadId": "sig_53021aae4443",
+      "id": "clu_3b19f3994421",
+      "title": "Linux 7.1",
+      "leadId": "sig_969b71bd9aa4",
       "memberIds": [
-        "sig_53021aae4443"
+        "sig_969b71bd9aa4"
       ],
       "tags": [],
       "sources": [
@@ -3598,16 +3551,16 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-06-14T15:13:57Z",
-      "latestAt": "2026-06-14T15:13:57Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-06-14T16:01:30Z",
+      "latestAt": "2026-06-14T16:01:30Z"
     },
     {
-      "id": "clu_951e2ae29df9",
-      "title": "Dangerous hormone-disrupting chemicals found in US breast milk samples",
-      "leadId": "sig_ac3162083bb9",
+      "id": "clu_30ee1d000ca9",
+      "title": "Perlisisms",
+      "leadId": "sig_eacb7fee4650",
       "memberIds": [
-        "sig_ac3162083bb9"
+        "sig_eacb7fee4650"
       ],
       "tags": [],
       "sources": [
@@ -3615,9 +3568,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-14T14:47:12Z",
-      "latestAt": "2026-06-14T14:47:12Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-06-14T14:56:56Z",
+      "latestAt": "2026-06-14T14:56:56Z"
     },
     {
       "id": "clu_80662776ee43",
@@ -3756,23 +3709,6 @@
       "latestAt": "2026-06-11T18:14:58Z"
     },
     {
-      "id": "clu_a2a7920ccd8c",
-      "title": "The only scalable delete in Postgres is DROP TABLE",
-      "leadId": "sig_d736ce9617a4",
-      "memberIds": [
-        "sig_d736ce9617a4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T16:48:49Z",
-      "latestAt": "2026-06-11T16:48:49Z"
-    },
-    {
       "id": "clu_bbe584906437",
       "title": "Windows 1.0 and the WinAPI, 40 Years Later",
       "leadId": "sig_645bfba72d45",
@@ -3822,6 +3758,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-10T19:40:34Z",
       "latestAt": "2026-06-10T19:40:34Z"
+    },
+    {
+      "id": "clu_1616518c52a7",
+      "title": "Ask HN: What are you working on? (June 2026)",
+      "leadId": "sig_79153976fc2d",
+      "memberIds": [
+        "sig_79153976fc2d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-06-14T16:05:28Z",
+      "latestAt": "2026-06-14T16:05:28Z"
     },
     {
       "id": "clu_727cb5dd703f",
@@ -4045,23 +3998,6 @@
       "latestAt": "2026-06-09T18:42:58Z"
     },
     {
-      "id": "clu_30ee1d000ca9",
-      "title": "Perlisisms",
-      "leadId": "sig_eacb7fee4650",
-      "memberIds": [
-        "sig_eacb7fee4650"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-14T14:56:56Z",
-      "latestAt": "2026-06-14T14:56:56Z"
-    },
-    {
       "id": "clu_a0a2453e33c8",
       "title": "Raress96/Dolby-Atmos-encoder: PoC Dolby Atmos encoder",
       "leadId": "sig_2064c97681b3",
@@ -4147,6 +4083,23 @@
       "latestAt": "2026-06-09T15:41:21Z"
     },
     {
+      "id": "clu_96209421838a",
+      "title": "Show HN: 3D print Z reinforcement via injected loops",
+      "leadId": "sig_b27ff0103550",
+      "memberIds": [
+        "sig_b27ff0103550"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-09T13:17:53Z",
+      "latestAt": "2026-06-09T13:17:53Z"
+    },
+    {
       "id": "clu_c26db5eabddb",
       "title": "Thoughts on AI and Jobs",
       "leadId": "sig_7afed3088811",
@@ -4196,6 +4149,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T11:50:45Z",
       "latestAt": "2026-06-11T11:50:45Z"
+    },
+    {
+      "id": "clu_f741be7a5497",
+      "title": "Quivers: A year of linear algebra by drawing arrows",
+      "leadId": "sig_935da3587fca",
+      "memberIds": [
+        "sig_935da3587fca"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-10T11:57:21Z",
+      "latestAt": "2026-06-10T11:57:21Z"
     },
     {
       "id": "clu_b10a04f9b6ad",
@@ -4249,21 +4219,38 @@
       "latestAt": "2026-06-09T14:09:26Z"
     },
     {
-      "id": "clu_96209421838a",
-      "title": "Show HN: 3D print Z reinforcement via injected loops",
-      "leadId": "sig_b27ff0103550",
+      "id": "clu_1fe69fabbad4",
+      "title": "Show HN: Kage – Shadow any website to a single binary for offline viewing",
+      "leadId": "sig_3239bbf8425d",
       "memberIds": [
-        "sig_b27ff0103550"
+        "sig_3239bbf8425d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-09T13:17:53Z",
-      "latestAt": "2026-06-09T13:17:53Z"
+      "importance": 0.25,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-06-14T17:25:38Z",
+      "latestAt": "2026-06-14T17:25:38Z"
+    },
+    {
+      "id": "clu_6660c86d8fdc",
+      "title": "FTX's former Anthropic stake would be worth about $75B at today's valuation",
+      "leadId": "sig_f8eadd933b18",
+      "memberIds": [
+        "sig_f8eadd933b18"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-14T16:31:27Z",
+      "latestAt": "2026-06-14T16:31:27Z"
     },
     {
       "id": "clu_3c5672b08f11",
