@@ -9,6 +9,8 @@ import muteFiltersReducer from "../store/muteFiltersSlice";
 import userPrefsReducer from "../store/userPrefsSlice";
 import toastReducer from "../store/toastSlice";
 import readingHistoryReducer from "../store/readingHistorySlice";
+import notesReducer from "../store/notesSlice";
+import highlightsReducer from "../store/highlightsSlice";
 
 const reducers = combineReducers({
   FetchTech: fetchTech,
@@ -21,6 +23,8 @@ const reducers = combineReducers({
   UserPrefs: userPrefsReducer,
   Toast: toastReducer,
   ReadingHistory: readingHistoryReducer,
+  Notes: notesReducer,
+  Highlights: highlightsReducer,
 });
 
 export default reducers;

@@ -9,7 +9,6 @@ import FileDownloadIcon from '@mui/icons-material/FileDownload';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
 import Button from '@mui/material/Button';
-import Tooltip from '@mui/material/Tooltip';
 import { selectUserPrefs, setFeedSort } from '../store/userPrefsSlice';
 import { showToast } from '../store/toastSlice';
 import { buildJsonExport, buildMarkdownExport, triggerDownload } from '../utils/exportArticles';

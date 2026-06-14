@@ -1,10 +1,11 @@
-import React, { useEffect, useState, useMemo } from 'react';
+import React, { useEffect, useState, useMemo, useRef } from 'react';
 import styled, { keyframes, css } from 'styled-components';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
 import BookmarkIcon from '@mui/icons-material/Bookmark';
 import ShareIcon from '@mui/icons-material/Share';
+import EditNoteIcon from '@mui/icons-material/EditNote';
 import { Link } from 'react-router-dom';
 import ImageWithFallback from './ImageWithFallback';
 import { BIAS_MAP } from '../data/sourceBias';
@@ -13,6 +14,12 @@ import { cleanArticleContent } from '../utils/cleanContent';
 import { markRead } from '../store/readingHistorySlice';
 import { matchExplainers } from '../utils/matchExplainers';
 import { STOPWORDS } from '../utils/stopwords';
+import { selectNoteForArticle } from '../store/notesSlice';
+import { selectHighlightsForArticle } from '../store/highlightsSlice';
+import { deriveArticleId } from '../utils/articleId';
+import NotePanel from './news/NotePanel';
+import HighlightTooltip from './news/HighlightTooltip';
+import { FEATURES } from '../config/features';
 
 // ─── Layout ──────────────────────────────────────────────────────────────────
 
@@ -329,6 +336,25 @@ const ViewOriginalLink = styled.a`
   }
 `;
 
+const HighlightsBlock = styled.div`
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid ${({ theme }) => theme.border};
+`;
+
+const HighlightQuote = styled.blockquote`
+  margin: 0 0 1rem;
+  padding: 0.75rem 1.1rem;
+  border-left: 3px solid ${({ theme }) => theme.accent};
+  background: ${({ theme }) => theme.accent}0d;
+  border-radius: 0 6px 6px 0;
+  font-family: var(--font-read);
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: ${({ theme }) => theme.text};
+`;
+
 const PerspectiveSection = styled.div`
   margin-top: 4rem;
   padding-top: 2.5rem;
@@ -436,6 +462,13 @@ const ArticleDetail = () => {
   }, [articleFromStore, id]);
 
   const activeArticle = articleFromStore || searchedArticle;
+  const activeArticleId = activeArticle ? (activeArticle._id ?? deriveArticleId(activeArticle)) : null;
+
+  // Notes + highlights (Phase 4)
+  const [notePanelOpen, setNotePanelOpen] = useState(false);
+  const bodyRef = useRef(null);
+  const existingNote = useSelector(activeArticleId ? selectNoteForArticle(activeArticleId) : () => null);
+  const articleHighlights = useSelector(activeArticleId ? selectHighlightsForArticle(activeArticleId) : () => []);
 
   // Full article content — fetched server-side on page open
   const [fullContent, setFullContent] = useState(null);
@@ -619,6 +652,16 @@ const ArticleDetail = () => {
               ? <BookmarkIcon sx={{ fontSize: 15 }} />
               : <BookmarkBorderIcon sx={{ fontSize: 15 }} />}
           </ActionBtn>
+          {FEATURES.articleNotes && (
+            <ActionBtn
+              onClick={() => setNotePanelOpen(true)}
+              $active={Boolean(existingNote)}
+              aria-label={existingNote ? 'Edit note' : 'Add note'}
+              title={existingNote ? 'Edit note' : 'Add note'}
+            >
+              <EditNoteIcon sx={{ fontSize: 17 }} />
+            </ActionBtn>
+          )}
         </MetaActions>
       </MetaRow>
 
@@ -684,16 +727,28 @@ const ArticleDetail = () => {
         </>
       )}
 
-      {contentStatus === 'ready' && (
-        <ArticleBody>
-          {fullContent.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
-        </ArticleBody>
-      )}
+      <div ref={bodyRef}>
+        {contentStatus === 'ready' && (
+          <ArticleBody>
+            {fullContent.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+          </ArticleBody>
+        )}
 
-      {contentStatus === 'failed' && (
-        <ArticleBody>
-          <p>{cleanArticleContent(activeArticle.content) || activeArticle.description}</p>
-        </ArticleBody>
+        {contentStatus === 'failed' && (
+          <ArticleBody>
+            <p>{cleanArticleContent(activeArticle.content) || activeArticle.description}</p>
+          </ArticleBody>
+        )}
+      </div>
+
+      {/* Saved highlights for this article */}
+      {FEATURES.highlights && articleHighlights.length > 0 && (
+        <HighlightsBlock>
+          <SectionLabel>Your highlights</SectionLabel>
+          {articleHighlights.map((h) => (
+            <HighlightQuote key={h.id}>{h.text}</HighlightQuote>
+          ))}
+        </HighlightsBlock>
       )}
 
       <ViewOriginalLink
@@ -717,6 +772,17 @@ const ArticleDetail = () => {
       )}
 
       <BackLink onClick={() => navigate(-1)}>← Back to stories</BackLink>
+
+      {FEATURES.highlights && (
+        <HighlightTooltip containerRef={bodyRef} article={activeArticle} />
+      )}
+      {FEATURES.articleNotes && (
+        <NotePanel
+          article={activeArticle}
+          open={notePanelOpen}
+          onClose={() => setNotePanelOpen(false)}
+        />
+      )}
     </PageWrapper>
   );
 };
