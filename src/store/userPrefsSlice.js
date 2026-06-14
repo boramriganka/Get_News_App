@@ -3,11 +3,12 @@ import { createVersionedStorage } from '../utils/versionedStorage';
 
 const storage = createVersionedStorage({
   key: 'journal_user_prefs',
-  version: 2,
-  fallback: { feedSort: 'api', feedLength: 'all', fontSize: 'md', lineHeight: 'normal' },
+  version: 3,
+  fallback: { feedSort: 'api', feedLength: 'all', dedupe: true, fontSize: 'md', lineHeight: 'normal' },
   migrate: (envelope) => ({
     feedSort: envelope.data?.feedSort ?? 'api',
-    feedLength: 'all',
+    feedLength: envelope.data?.feedLength ?? 'all',
+    dedupe: envelope.data?.dedupe ?? true,
     fontSize: envelope.data?.fontSize ?? 'md',
     lineHeight: envelope.data?.lineHeight ?? 'normal',
   }),
@@ -25,6 +26,9 @@ const userPrefsSlice = createSlice({
     setFeedLength(state, { payload }) {
       state.feedLength = payload;
     },
+    setDedupe(state, { payload }) {
+      state.dedupe = payload;
+    },
     setFontSize(state, { payload }) {
       state.fontSize = payload;
     },
@@ -37,7 +41,7 @@ const userPrefsSlice = createSlice({
   },
 });
 
-export const { setFeedSort, setFeedLength, setFontSize, setLineHeight, resetPrefs } = userPrefsSlice.actions;
+export const { setFeedSort, setFeedLength, setDedupe, setFontSize, setLineHeight, resetPrefs } = userPrefsSlice.actions;
 export default userPrefsSlice.reducer;
 
 export const selectUserPrefs = (s) => s.UserPrefs ?? { feedSort: 'api', fontSize: 'md', lineHeight: 'normal' };

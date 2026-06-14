@@ -16,6 +16,8 @@ import BiasLabel from './BiasLabel';
 import { muteSource } from '../store/muteFiltersSlice';
 import { showToast } from '../store/toastSlice';
 import KeywordMuteDialog from './news/KeywordMuteDialog';
+import { matchSignalTopics } from '../utils/matchSignalTopics';
+import { FEATURES } from '../config/features';
 
 const Card = styled.div.withConfig({
   shouldForwardProp: (prop) => !['variant'].includes(prop),
@@ -142,6 +144,47 @@ const Headline = styled.h2.withConfig({
   }
 `;
 
+const RadarRow = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+`;
+
+const RadarChip = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  background: ${({ theme }) => theme.accent}14;
+  color: ${({ theme }) => theme.accent};
+  border: 1px solid ${({ theme }) => theme.accent}33;
+`;
+
+const RadarTag = styled.span`
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: ${({ theme }) => theme.textSecondary};
+`;
+
+const ClusterBadge = styled.span`
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: none;
+  padding: 0.1rem 0.45rem;
+  border-radius: 10px;
+  background: ${({ theme }) => theme.border};
+  color: ${({ theme }) => theme.textSecondary};
+`;
+
 const Summary = styled.p.withConfig({
   shouldForwardProp: (prop) => !['variant'].includes(prop),
 })`
@@ -218,6 +261,8 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
 
   const readingTime = estimateFeedReadTime(article);
   const sourceId = article.source?.id || article.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
+  const radarTopics = FEATURES.radarBridge ? matchSignalTopics(article, 2) : [];
+  const cluster = FEATURES.storyClustering ? article._cluster : null;
 
   const relativeDate = (dateStr) => {
     if (!dateStr) return '';
@@ -291,7 +336,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
         <Content variant={variant}>
           <Meta>
             <span>{article.source?.name || 'News'}</span>
-            <BiasLabel sourceId={sourceId} />
+            <BiasLabel sourceId={sourceId} sourceName={article.source?.name} />
             <span className="dot" />
             <span>{readingTime} min read</span>
             {article.publishedAt && (
@@ -300,8 +345,21 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
                 <span>{relativeDate(article.publishedAt)}</span>
               </>
             )}
+            {cluster && cluster.count > 1 && (
+              <ClusterBadge title={`Also covered by ${cluster.sources.slice(0, 5).join(', ')}`}>
+                +{cluster.count - 1} more {cluster.count - 1 === 1 ? 'source' : 'sources'}
+              </ClusterBadge>
+            )}
           </Meta>
           <Headline variant={variant}>{article.title}</Headline>
+          {radarTopics.length > 0 && (
+            <RadarRow>
+              <RadarChip>In Radar</RadarChip>
+              {radarTopics.map((t) => (
+                <RadarTag key={t.id}>{t.label}</RadarTag>
+              ))}
+            </RadarRow>
+          )}
           {(variant === 'hero' || variant === 'featured') && (
             <Summary variant={variant}>{article.description}</Summary>
           )}

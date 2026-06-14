@@ -4,8 +4,10 @@ import { fetchCustomNews } from "../actions/fetch_custom_news";
 import { deriveArticleId } from '../utils/articleId';
 import { applyMuteFilters } from '../utils/applyMuteFilters';
 import { applyLengthFilter } from '../utils/applyLengthFilter';
+import { deduplicateArticles } from '../utils/deduplicateArticles';
 import { selectMuteItems } from '../store/muteFiltersSlice';
-import { selectUserPrefs, setFeedSort, setFeedLength } from '../store/userPrefsSlice';
+import { selectUserPrefs, setFeedSort, setFeedLength, setDedupe } from '../store/userPrefsSlice';
+import { FEATURES } from '../config/features';
 import styled from 'styled-components';
 import ArticleCard from './ArticleCard';
 import SkeletonCard from './SkeletonCard';
@@ -296,7 +298,7 @@ const Main = () => {
 
     const customNewsSelector = useSelector((state) => state.CustomSearch);
     const muteItems = useSelector(selectMuteItems);
-    const { feedSort, feedLength } = useSelector(selectUserPrefs);
+    const { feedSort, feedLength, dedupe } = useSelector(selectUserPrefs);
     const dispatch = useDispatch();
 
     useEffect(() => {
@@ -351,12 +353,20 @@ const Main = () => {
       [filtered, feedLength]
     );
 
+    const deduped = useMemo(
+      () =>
+        FEATURES.storyClustering && dedupe
+          ? deduplicateArticles(lengthFiltered)
+          : lengthFiltered,
+      [lengthFiltered, dedupe]
+    );
+
     const articles = useMemo(
       () =>
         feedSort === 'newest'
-          ? [...lengthFiltered].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
-          : lengthFiltered,
-      [lengthFiltered, feedSort]
+          ? [...deduped].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
+          : deduped,
+      [deduped, feedSort]
     );
 
     return (
@@ -439,6 +449,24 @@ const Main = () => {
                         <AccessTimeIcon sx={{ fontSize: 14 }} /> Newest
                       </SortBtn>
                     </SortGroup>
+                    {FEATURES.storyClustering && (
+                      <SortGroup role="group" aria-label="Story grouping">
+                        <SortBtn
+                          $active={dedupe}
+                          onClick={() => dispatch(setDedupe(true))}
+                          aria-pressed={dedupe}
+                        >
+                          Grouped
+                        </SortBtn>
+                        <SortBtn
+                          $active={!dedupe}
+                          onClick={() => dispatch(setDedupe(false))}
+                          aria-pressed={!dedupe}
+                        >
+                          All stories
+                        </SortBtn>
+                      </SortGroup>
+                    )}
                 </Controls>
             </HeaderSection>
 
