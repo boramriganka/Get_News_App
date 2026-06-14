@@ -219,6 +219,17 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
   const readingTime = estimateReadingTime((article.description || '') + (article.content || ''));
   const sourceId = article.source?.id || article.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
 
+  const relativeDate = (dateStr) => {
+    if (!dateStr) return '';
+    const diff = Date.now() - new Date(dateStr).getTime();
+    const h = Math.floor(diff / 3600000);
+    if (h < 1) return 'Just now';
+    if (h < 24) return `${h}h ago`;
+    const d = Math.floor(h / 24);
+    if (d < 7) return `${d}d ago`;
+    return new Date(dateStr).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  };
+
   const handleCardClick = (e) => {
     if (e.target.closest('.no-nav')) return;
     navigate(`/news/article/${encodeURIComponent(article.title)}`, { state: { article } });
@@ -283,6 +294,12 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
             <BiasLabel sourceId={sourceId} />
             <span className="dot" />
             <span>{readingTime} min read</span>
+            {article.publishedAt && (
+              <>
+                <span className="dot" />
+                <span>{relativeDate(article.publishedAt)}</span>
+              </>
+            )}
           </Meta>
           <Headline variant={variant}>{article.title}</Headline>
           {(variant === 'hero' || variant === 'featured') && (
