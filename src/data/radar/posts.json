@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-06-14T13:46:14.337Z",
+  "updatedAt": "2026-06-14T14:24:44.933Z",
   "items": [
+    {
+      "id": "post_a1e2f9e67a34",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-14",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "AI Coding at Home Without Going Broke",
+          "url": "https://stephen.bochinski.dev/blog/2026/06/13/ai-coding-at-home-without-going-broke",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Don't trust large context windows",
+          "url": "https://garrit.xyz/posts/2026-05-06-dont-trust-large-context-windows",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Making Claude a Chemist",
+          "url": "https://www.anthropic.com/research/making-claude-a-chemist",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The Birth and Death of JavaScript (2014)",
+          "url": "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Consciousness likely not unique to earthlings, paper says",
+          "url": "https://news.ucr.edu/articles/2026/06/10/consciousness-likely-not-unique-earthlings-paper-says",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Increased Blob store limit for Hobby users",
+          "url": "https://vercel.com/changelog/increased-blob-store-limit-for-hobby-users",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "javascript",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 40 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, JavaScript, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI Coding at Home Without Going Broke — 1 source, importance 0.65, on the AI coding tools beat.",
+            "Don't trust large context windows — 1 source, importance 0.63, on the LLMs beat.",
+            "Making Claude a Chemist — 1 source, importance 0.61, on the LLMs beat.",
+            "The Birth and Death of JavaScript (2014) — 1 source, importance 0.58, on the JavaScript beat.",
+            "Consciousness likely not unique to earthlings, paper says — 1 source, importance 0.58, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI Coding at Home Without Going Broke",
+              "url": "https://stephen.bochinski.dev/blog/2026/06/13/ai-coding-at-home-without-going-broke",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Don't trust large context windows",
+              "url": "https://garrit.xyz/posts/2026-05-06-dont-trust-large-context-windows",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Making Claude a Chemist",
+              "url": "https://www.anthropic.com/research/making-claude-a-chemist",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The Birth and Death of JavaScript (2014)",
+              "url": "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Consciousness likely not unique to earthlings, paper says",
+              "url": "https://news.ucr.edu/articles/2026/06/10/consciousness-likely-not-unique-earthlings-paper-says",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Increased Blob store limit for Hobby users",
+              "url": "https://vercel.com/changelog/increased-blob-store-limit-for-hobby-users",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-14",
+      "createdAt": "2026-06-14T14:24:44.932Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"death\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_201298fa2d51",
       "type": "signal",
