@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-15T10:45:25.284Z",
+  "updatedAt": "2026-06-15T13:08:50.019Z",
   "items": [
     {
       "id": "clu_854447e4ce9b",
@@ -613,7 +613,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T17:47:30.000Z",
       "latestAt": "2026-06-11T17:47:30.000Z"
     },
@@ -791,47 +791,9 @@
       ],
       "size": 1,
       "importance": 0.79,
-      "novelty": 0.67,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T07:44:47.000Z",
       "latestAt": "2026-06-11T07:44:47.000Z"
-    },
-    {
-      "id": "clu_47ab4750c062",
-      "title": "Vue v3.5.37",
-      "leadId": "sig_aa688a6ba6cf",
-      "memberIds": [
-        "sig_aa688a6ba6cf"
-      ],
-      "tags": [
-        "vue"
-      ],
-      "sources": [
-        "rel-vue"
-      ],
-      "size": 1,
-      "importance": 0.79,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-06-11T06:51:15.000Z",
-      "latestAt": "2026-06-11T06:51:15.000Z"
-    },
-    {
-      "id": "clu_3dbbe1fcd447",
-      "title": "Vue v3.5.36",
-      "leadId": "sig_a19e2ab6458b",
-      "memberIds": [
-        "sig_a19e2ab6458b"
-      ],
-      "tags": [
-        "vue"
-      ],
-      "sources": [
-        "rel-vue"
-      ],
-      "size": 1,
-      "importance": 0.79,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T03:13:46.000Z",
-      "latestAt": "2026-06-11T03:13:46.000Z"
     },
     {
       "id": "clu_2a6999fefdbf",
@@ -851,25 +813,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-06-12T07:01:00.000Z",
       "latestAt": "2026-06-12T07:01:00.000Z"
-    },
-    {
-      "id": "clu_62c20576eca7",
-      "title": "How Okara runs CMO agents for 120,000 companies on Vercel",
-      "leadId": "sig_8f8b01194a2b",
-      "memberIds": [
-        "sig_8f8b01194a2b"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T04:00:00.000Z",
-      "latestAt": "2026-06-11T04:00:00.000Z"
     },
     {
       "id": "clu_83e5a5e32b61",
@@ -1133,7 +1076,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-12T17:05:08.000Z",
       "latestAt": "2026-06-12T17:05:08.000Z"
     },
@@ -1892,29 +1835,10 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.59,
+      "importance": 0.6,
       "novelty": 1,
       "firstSeenAt": "2026-06-13T19:31:54Z",
       "latestAt": "2026-06-13T19:31:54Z"
-    },
-    {
-      "id": "clu_dae2a47a09f8",
-      "title": "Inverse Rubric Optimization: A testbed for agent science",
-      "leadId": "sig_9906fa365419",
-      "memberIds": [
-        "sig_9906fa365419"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T01:43:19Z",
-      "latestAt": "2026-06-11T01:43:19Z"
     },
     {
       "id": "clu_73d8a8ed9634",
@@ -1955,6 +1879,25 @@
       "latestAt": "2026-06-13T06:43:42Z"
     },
     {
+      "id": "clu_55a7e2fa0df1",
+      "title": "Ported my C game to WASM, here's everybug that I hit",
+      "leadId": "sig_785e4b1d50e1",
+      "memberIds": [
+        "sig_785e4b1d50e1"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.56,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-12T17:30:57Z",
+      "latestAt": "2026-06-12T17:30:57Z"
+    },
+    {
       "id": "clu_d0a362dbd6b6",
       "title": "Introduction to the experience of rendering Arabic typography&its technical debt",
       "leadId": "sig_a9d380e85d2b",
@@ -1969,28 +1912,28 @@
       ],
       "size": 1,
       "importance": 0.55,
-      "novelty": 1,
+      "novelty": 0.92,
       "firstSeenAt": "2026-06-13T12:40:16Z",
       "latestAt": "2026-06-13T12:40:16Z"
     },
     {
-      "id": "clu_c866119956b6",
-      "title": "Lattice Triangles Are Rare",
-      "leadId": "sig_5d00d6b5ffc6",
+      "id": "clu_bf55ac4f127c",
+      "title": "Asciline – real-time ASCII video rendering engine",
+      "leadId": "sig_d3fae07f84d0",
       "memberIds": [
-        "sig_5d00d6b5ffc6"
+        "sig_d3fae07f84d0"
       ],
       "tags": [
-        "ai-papers"
+        "browser"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.55,
+      "importance": 0.54,
       "novelty": 1,
-      "firstSeenAt": "2026-06-11T00:13:12Z",
-      "latestAt": "2026-06-11T00:13:12Z"
+      "firstSeenAt": "2026-06-12T04:39:46Z",
+      "latestAt": "2026-06-12T04:39:46Z"
     },
     {
       "id": "clu_cce22005f9bb",
@@ -2022,7 +1965,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-06-13T00:00:00.000Z",
       "latestAt": "2026-06-13T00:00:00.000Z"
     },
@@ -2110,6 +2053,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-12T15:15:24Z",
       "latestAt": "2026-06-12T15:15:24Z"
+    },
+    {
+      "id": "clu_cba31a8d4ef8",
+      "title": "Curl will not accept vulnerability reports during July 2026",
+      "leadId": "sig_e4ae4e6dc9b8",
+      "memberIds": [
+        "sig_e4ae4e6dc9b8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-15T06:02:57Z",
+      "latestAt": "2026-06-15T06:02:57Z"
     },
     {
       "id": "clu_60ced7802ac3",
@@ -2245,16 +2205,16 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-06-12T22:08:03Z",
       "latestAt": "2026-06-12T22:08:03Z"
     },
     {
-      "id": "clu_cba31a8d4ef8",
-      "title": "Curl will not accept vulnerability reports during July 2026",
-      "leadId": "sig_e4ae4e6dc9b8",
+      "id": "clu_9663abe7bcbb",
+      "title": "What the Fuck Happened to Nerds",
+      "leadId": "sig_fea9b244676d",
       "memberIds": [
-        "sig_e4ae4e6dc9b8"
+        "sig_fea9b244676d"
       ],
       "tags": [],
       "sources": [
@@ -2262,9 +2222,9 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-15T06:02:57Z",
-      "latestAt": "2026-06-15T06:02:57Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-06-15T08:23:52Z",
+      "latestAt": "2026-06-15T08:23:52Z"
     },
     {
       "id": "clu_37e76e12075e",
@@ -2436,6 +2396,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-11T20:24:18Z",
       "latestAt": "2026-06-11T20:24:18Z"
+    },
+    {
+      "id": "clu_2a057cc0de0b",
+      "title": "Apple Foundation Models",
+      "leadId": "sig_b5a7c312ddd8",
+      "memberIds": [
+        "sig_b5a7c312ddd8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-06-15T04:55:34Z",
+      "latestAt": "2026-06-15T04:55:34Z"
     },
     {
       "id": "clu_38851d4bcc4b",
@@ -2761,57 +2738,6 @@
       "latestAt": "2026-06-11T14:43:11Z"
     },
     {
-      "id": "clu_7ac316005b7c",
-      "title": "H.R. 6028 would fundamentally change the U.S. Copyright Office",
-      "leadId": "sig_703a3431ffd8",
-      "memberIds": [
-        "sig_703a3431ffd8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T00:00:42Z",
-      "latestAt": "2026-06-11T00:00:42Z"
-    },
-    {
-      "id": "clu_9663abe7bcbb",
-      "title": "What the Fuck Happened to Nerds",
-      "leadId": "sig_fea9b244676d",
-      "memberIds": [
-        "sig_fea9b244676d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-15T08:23:52Z",
-      "latestAt": "2026-06-15T08:23:52Z"
-    },
-    {
-      "id": "clu_2a057cc0de0b",
-      "title": "Apple Foundation Models",
-      "leadId": "sig_b5a7c312ddd8",
-      "memberIds": [
-        "sig_b5a7c312ddd8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-06-15T04:55:34Z",
-      "latestAt": "2026-06-15T04:55:34Z"
-    },
-    {
       "id": "clu_1245533a9ebe",
       "title": "Swiss voters reject proposal to cap population at ten million",
       "leadId": "sig_0563c243fc6d",
@@ -2963,6 +2889,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T14:34:46Z",
       "latestAt": "2026-06-11T14:34:46Z"
+    },
+    {
+      "id": "clu_072f49cfa99e",
+      "title": "Anthropic's Safety Superpower",
+      "leadId": "sig_ec675e4da9b4",
+      "memberIds": [
+        "sig_ec675e4da9b4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-06-15T10:06:35Z",
+      "latestAt": "2026-06-15T10:06:35Z"
+    },
+    {
+      "id": "clu_354bbda107c9",
+      "title": "Openrouter Fusion API",
+      "leadId": "sig_28e6cc52c019",
+      "memberIds": [
+        "sig_28e6cc52c019"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-15T07:10:57Z",
+      "latestAt": "2026-06-15T07:10:57Z"
     },
     {
       "id": "clu_381b5eaaaf6d",
@@ -3611,6 +3571,23 @@
       "latestAt": "2026-06-12T11:59:40Z"
     },
     {
+      "id": "clu_7609a0666947",
+      "title": "Foreign business owners are scrambling to raise capital to stay in Japan",
+      "leadId": "sig_74693d42a262",
+      "memberIds": [
+        "sig_74693d42a262"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-12T04:24:53Z",
+      "latestAt": "2026-06-12T04:24:53Z"
+    },
+    {
       "id": "clu_75b1dc14944d",
       "title": "500-year-old monasteries outperform at digital transformation (U. of Zurich)",
       "leadId": "sig_bd9f288b88df",
@@ -3628,6 +3605,23 @@
       "latestAt": "2026-06-12T02:58:17Z"
     },
     {
+      "id": "clu_a2328374af34",
+      "title": "There Is(Ǝ) – Such That (∋)",
+      "leadId": "sig_c47dde15aff0",
+      "memberIds": [
+        "sig_c47dde15aff0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-11T14:13:03Z",
+      "latestAt": "2026-06-11T14:13:03Z"
+    },
+    {
       "id": "clu_e17d1ec9ddd1",
       "title": "Not mine, but it's a website where you can use a segment display",
       "leadId": "sig_0d368cf93506",
@@ -3643,6 +3637,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T12:50:29Z",
       "latestAt": "2026-06-11T12:50:29Z"
+    },
+    {
+      "id": "clu_8c32c8f4d39f",
+      "title": "Salesforce to Acquire Fin (formerly Intercom) for $3.6BN",
+      "leadId": "sig_1236876ccd76",
+      "memberIds": [
+        "sig_1236876ccd76"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-15T12:08:59Z",
+      "latestAt": "2026-06-15T12:08:59Z"
+    },
+    {
+      "id": "clu_b1d602c25fd9",
+      "title": "Show HN: I wrote a C++ ray tracer from scratch without AI",
+      "leadId": "sig_e2d6ea22ae2e",
+      "memberIds": [
+        "sig_e2d6ea22ae2e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-06-15T09:34:10Z",
+      "latestAt": "2026-06-15T09:34:10Z"
     },
     {
       "id": "clu_972078c7424d",
@@ -3832,6 +3860,40 @@
       "latestAt": "2026-06-13T16:58:52Z"
     },
     {
+      "id": "clu_1da9fe27a54f",
+      "title": "Being an old school web-based sports sim dev in the era of vibe coded games",
+      "leadId": "sig_2990b9c653d9",
+      "memberIds": [
+        "sig_2990b9c653d9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-12T18:52:44Z",
+      "latestAt": "2026-06-12T18:52:44Z"
+    },
+    {
+      "id": "clu_15383efe054d",
+      "title": "Exploring building a tiny FUSE filesystem",
+      "leadId": "sig_1743b782a621",
+      "memberIds": [
+        "sig_1743b782a621"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-12T16:38:10Z",
+      "latestAt": "2026-06-12T16:38:10Z"
+    },
+    {
       "id": "clu_c3fa93e8bad0",
       "title": "Prove you're human by winning a claw machine",
       "leadId": "sig_9d9bf0b1c9f4",
@@ -3883,23 +3945,6 @@
       "latestAt": "2026-06-11T16:14:55Z"
     },
     {
-      "id": "clu_a2328374af34",
-      "title": "There Is(Ǝ) – Such That (∋)",
-      "leadId": "sig_c47dde15aff0",
-      "memberIds": [
-        "sig_c47dde15aff0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T14:13:03Z",
-      "latestAt": "2026-06-11T14:13:03Z"
-    },
-    {
       "id": "clu_9d5762582db6",
       "title": "USB Power Delivery: Plugging into the Benefits",
       "leadId": "sig_09f522d64929",
@@ -3917,28 +3962,11 @@
       "latestAt": "2026-06-11T12:15:22Z"
     },
     {
-      "id": "clu_c330b4025f0c",
-      "title": "A short history of Cerro Torre, the most controversial mountain (2012)",
-      "leadId": "sig_0de28f9be04f",
+      "id": "clu_71889343073d",
+      "title": "Successful Psilocybin Treatment of Alzheimer",
+      "leadId": "sig_efa174499cc7",
       "memberIds": [
-        "sig_0de28f9be04f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T00:25:05Z",
-      "latestAt": "2026-06-11T00:25:05Z"
-    },
-    {
-      "id": "clu_354bbda107c9",
-      "title": "Openrouter Fusion API",
-      "leadId": "sig_28e6cc52c019",
-      "memberIds": [
-        "sig_28e6cc52c019"
+        "sig_efa174499cc7"
       ],
       "tags": [],
       "sources": [
@@ -3947,8 +3975,8 @@
       "size": 1,
       "importance": 0.28,
       "novelty": 1,
-      "firstSeenAt": "2026-06-15T07:10:57Z",
-      "latestAt": "2026-06-15T07:10:57Z"
+      "firstSeenAt": "2026-06-15T06:52:21Z",
+      "latestAt": "2026-06-15T06:52:21Z"
     },
     {
       "id": "clu_2879edbdcf1d",
@@ -4082,26 +4110,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 1,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-12T10:02:21Z",
       "latestAt": "2026-06-12T10:02:21Z"
-    },
-    {
-      "id": "clu_7609a0666947",
-      "title": "Foreign business owners are scrambling to raise capital to stay in Japan",
-      "leadId": "sig_74693d42a262",
-      "memberIds": [
-        "sig_74693d42a262"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-12T04:24:53Z",
-      "latestAt": "2026-06-12T04:24:53Z"
     },
     {
       "id": "clu_a96f40ad5168",
@@ -4133,7 +4144,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T15:46:27Z",
       "latestAt": "2026-06-11T15:46:27Z"
     },
@@ -4189,40 +4200,6 @@
       "latestAt": "2026-06-14T22:53:17Z"
     },
     {
-      "id": "clu_1da9fe27a54f",
-      "title": "Being an old school web-based sports sim dev in the era of vibe coded games",
-      "leadId": "sig_2990b9c653d9",
-      "memberIds": [
-        "sig_2990b9c653d9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-12T18:52:44Z",
-      "latestAt": "2026-06-12T18:52:44Z"
-    },
-    {
-      "id": "clu_15383efe054d",
-      "title": "Exploring building a tiny FUSE filesystem",
-      "leadId": "sig_1743b782a621",
-      "memberIds": [
-        "sig_1743b782a621"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-12T16:38:10Z",
-      "latestAt": "2026-06-12T16:38:10Z"
-    },
-    {
       "id": "clu_a0a2453e33c8",
       "title": "Raress96/Dolby-Atmos-encoder: PoC Dolby Atmos encoder",
       "leadId": "sig_2064c97681b3",
@@ -4274,21 +4251,21 @@
       "latestAt": "2026-06-11T10:23:59Z"
     },
     {
-      "id": "clu_4411201edd56",
-      "title": "The Alchemist of Flesh: The Man Who Turned Humans into Stone(2025)",
-      "leadId": "sig_da913eb3124d",
+      "id": "clu_96d668b95f0f",
+      "title": "Fox to Buy Roku Streaming Service in $22B Deal",
+      "leadId": "sig_097928231844",
       "memberIds": [
-        "sig_da913eb3124d"
+        "sig_097928231844"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T00:06:36Z",
-      "latestAt": "2026-06-11T00:06:36Z"
+      "importance": 0.26,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-15T12:50:03Z",
+      "latestAt": "2026-06-15T12:50:03Z"
     },
     {
       "id": "clu_c26db5eabddb",
@@ -4357,6 +4334,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T11:50:45Z",
       "latestAt": "2026-06-11T11:50:45Z"
+    },
+    {
+      "id": "clu_4dc9278f94c6",
+      "title": "Tesla presented misleading 'Full Self-Driving' safety data to European regulator",
+      "leadId": "sig_a3d32556b691",
+      "memberIds": [
+        "sig_a3d32556b691"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-15T12:44:16Z",
+      "latestAt": "2026-06-15T12:44:16Z"
     },
     {
       "id": "clu_477c26ea43ff",
