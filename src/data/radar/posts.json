@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-06-15T11:18:13.297Z",
+  "updatedAt": "2026-06-15T15:33:00.652Z",
   "items": [
+    {
+      "id": "post_45ccffd25801",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-15",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Auth0 joins the Vercel Marketplace",
+          "url": "https://vercel.com/changelog/auth0-joins-the-vercel-marketplace",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Vite v8.1.0-beta.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.0-beta.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Vite plugin-legacy@8.1.0-beta.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.1.0-beta.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model",
+          "url": "https://github.com/nex-agi/Nex-N2/issues/4",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Why Is Claude Turning into an a**Hole?",
+          "url": "https://bramcohen.com/p/why-is-claude-turning-into-an-asshole",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Increased Blob store limit for Hobby users",
+          "url": "https://vercel.com/changelog/increased-blob-store-limit-for-hobby-users",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "react",
+        "agents",
+        "dev-productivity",
+        "browser",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 51 signals from 3 sources in the last 24 hours. The strongest activity sits on the Developer productivity, LLMs, React beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Auth0 joins the Vercel Marketplace — 1 source, importance 0.93, on the React, AI agents beat.",
+            "Vite v8.1.0-beta.0 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Vite plugin-legacy@8.1.0-beta.0 — 1 source, importance 0.67, on the Developer productivity beat.",
+            "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model — 1 source, importance 0.65, on the LLMs beat.",
+            "Why Is Claude Turning into an a**Hole? — 1 source, importance 0.61, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Auth0 joins the Vercel Marketplace",
+              "url": "https://vercel.com/changelog/auth0-joins-the-vercel-marketplace",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Vite v8.1.0-beta.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.0-beta.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Vite plugin-legacy@8.1.0-beta.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.1.0-beta.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model",
+              "url": "https://github.com/nex-agi/Nex-N2/issues/4",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Why Is Claude Turning into an a**Hole?",
+              "url": "https://bramcohen.com/p/why-is-claude-turning-into-an-asshole",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Increased Blob store limit for Hobby users",
+              "url": "https://vercel.com/changelog/increased-blob-store-limit-for-hobby-users",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-15",
+      "createdAt": "2026-06-15T15:33:00.651Z",
+      "publishedAt": "2026-06-15T15:33:00.652Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ef8d51758eda",
       "type": "signal",
