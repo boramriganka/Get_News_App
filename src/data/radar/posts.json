@@ -1,6 +1,111 @@
 {
-  "updatedAt": "2026-06-15T15:33:00.652Z",
+  "updatedAt": "2026-06-15T18:44:03.832Z",
   "items": [
+    {
+      "id": "post_871ef9a66fe1",
+      "type": "signal",
+      "title": "Vercel Functions can now run up to 30 minutes",
+      "dek": "Signal note · 1 source · importance 0.71 · generated draft",
+      "sources": [
+        {
+          "title": "Vercel Functions can now run up to 30 minutes",
+          "url": "https://vercel.com/changelog/vercel-functions-can-now-run-up-to-30-minutes",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Vercel Functions can now run up to 30 minutes”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vercel Functions can now run up to 30 minutes",
+              "url": "https://vercel.com/changelog/vercel-functions-can-now-run-up-to-30-minutes",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4d03efdb36bf",
+      "createdAt": "2026-06-15T18:44:03.831Z",
+      "publishedAt": "2026-06-15T18:44:03.832Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9bfd8bf2b348",
+      "type": "signal",
+      "title": "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+          "url": "https://news.ycombinator.com/item?id=48542100",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?”. The radar grouped this as a single-source story from Hacker News on the Frontend performance, LLMs beat. It is drawing attention on Hacker News (59 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+              "url": "https://news.ycombinator.com/item?id=48542100",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d65f9764b924",
+      "createdAt": "2026-06-15T18:44:03.827Z",
+      "publishedAt": "2026-06-15T18:44:03.828Z",
+      "autoPublished": true
+    },
     {
       "id": "post_45ccffd25801",
       "type": "briefing",
