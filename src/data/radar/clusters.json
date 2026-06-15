@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-15T15:26:03.576Z",
+  "updatedAt": "2026-06-15T17:27:22.664Z",
   "items": [
     {
       "id": "clu_854447e4ce9b",
@@ -448,7 +448,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-06-11T17:59:52.000Z",
       "latestAt": "2026-06-11T17:59:52.000Z"
     },
@@ -488,7 +488,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T17:58:36.000Z",
       "latestAt": "2026-06-11T17:58:36.000Z"
     },
@@ -529,7 +529,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T17:58:33.000Z",
       "latestAt": "2026-06-11T17:58:33.000Z"
     },
@@ -550,7 +550,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T17:56:36.000Z",
       "latestAt": "2026-06-11T17:56:36.000Z"
     },
@@ -658,86 +658,6 @@
       "latestAt": "2026-06-11T17:44:15.000Z"
     },
     {
-      "id": "clu_64dea6e5cb5a",
-      "title": "Valid Inference with Synthetic Data via Task Exchangeability",
-      "leadId": "sig_fc5d184ffd8b",
-      "memberIds": [
-        "sig_fc5d184ffd8b"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T17:41:09.000Z",
-      "latestAt": "2026-06-11T17:41:09.000Z"
-    },
-    {
-      "id": "clu_122582ec38ed",
-      "title": "Beyond Uniform Tokens: Adaptive Compression for Time Series Language Models",
-      "leadId": "sig_2b24a913f38a",
-      "memberIds": [
-        "sig_2b24a913f38a"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-06-11T17:39:26.000Z",
-      "latestAt": "2026-06-11T17:39:26.000Z"
-    },
-    {
-      "id": "clu_c4a841731e3e",
-      "title": "Beyond Runtime Enforcement: Shield Synthesis as Defensibility Analysis for Adversarial Networks",
-      "leadId": "sig_c295c626581a",
-      "memberIds": [
-        "sig_c295c626581a"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T17:35:40.000Z",
-      "latestAt": "2026-06-11T17:35:40.000Z"
-    },
-    {
-      "id": "clu_9f175131b00e",
-      "title": "One Polluted Page Is Enough: Evaluating Web Content Pollution in Generative Recommenders",
-      "leadId": "sig_858b503220fb",
-      "memberIds": [
-        "sig_858b503220fb"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T17:24:14.000Z",
-      "latestAt": "2026-06-11T17:24:14.000Z"
-    },
-    {
       "id": "clu_2cee2ded0408",
       "title": "How to setup a local coding agent on macOS",
       "leadId": "sig_525a5570de9b",
@@ -758,6 +678,26 @@
       "latestAt": "2026-06-12T17:34:55Z"
     },
     {
+      "id": "clu_d65f9764b924",
+      "title": "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+      "leadId": "sig_610268223423",
+      "memberIds": [
+        "sig_610268223423"
+      ],
+      "tags": [
+        "performance",
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.8,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-06-15T14:46:53Z",
+      "latestAt": "2026-06-15T14:46:53Z"
+    },
+    {
       "id": "clu_2a6999fefdbf",
       "title": "Claude Fable 5 access suspended on AI Gateway",
       "leadId": "sig_edf578dc6833",
@@ -775,6 +715,25 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-06-12T07:01:00.000Z",
       "latestAt": "2026-06-12T07:01:00.000Z"
+    },
+    {
+      "id": "clu_4d03efdb36bf",
+      "title": "Vercel Functions can now run up to 30 minutes",
+      "leadId": "sig_3fb1e7993dab",
+      "memberIds": [
+        "sig_3fb1e7993dab"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.71,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-15T14:00:00.000Z",
+      "latestAt": "2026-06-15T14:00:00.000Z"
     },
     {
       "id": "clu_83e5a5e32b61",
@@ -1190,7 +1149,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-12T16:25:58.000Z",
       "latestAt": "2026-06-12T16:25:58.000Z"
     },
@@ -1285,7 +1244,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-12T15:58:19.000Z",
       "latestAt": "2026-06-12T15:58:19.000Z"
     },
@@ -1323,7 +1282,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-12T15:46:35.000Z",
       "latestAt": "2026-06-12T15:46:35.000Z"
     },
@@ -1418,7 +1377,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T17:58:56.000Z",
       "latestAt": "2026-06-11T17:58:56.000Z"
     },
@@ -1513,47 +1472,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-06-11T17:41:18.000Z",
       "latestAt": "2026-06-11T17:41:18.000Z"
-    },
-    {
-      "id": "clu_dc1226bd08b8",
-      "title": "Generative Modeling of Bach-Style Symbolic Music: A Comparative Study of Autoregressive, Latent-Variable, and Adversarial Approaches",
-      "leadId": "sig_a77667f5b12f",
-      "memberIds": [
-        "sig_a77667f5b12f"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-06-11T17:39:55.000Z",
-      "latestAt": "2026-06-11T17:39:55.000Z"
-    },
-    {
-      "id": "clu_ee4e0e2dad61",
-      "title": "Majority-of-Three is Optimal",
-      "leadId": "sig_085bf0e90752",
-      "memberIds": [
-        "sig_085bf0e90752"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T17:26:13.000Z",
-      "latestAt": "2026-06-11T17:26:13.000Z"
     },
     {
       "id": "clu_4616c35a63aa",
@@ -1646,7 +1567,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-06-14T06:07:09Z",
       "latestAt": "2026-06-14T06:07:09Z"
     },
@@ -1860,6 +1781,25 @@
       "latestAt": "2026-06-12T17:30:57Z"
     },
     {
+      "id": "clu_bf55ac4f127c",
+      "title": "Asciline – real-time ASCII video rendering engine",
+      "leadId": "sig_d3fae07f84d0",
+      "memberIds": [
+        "sig_d3fae07f84d0"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.56,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-12T04:39:46Z",
+      "latestAt": "2026-06-12T04:39:46Z"
+    },
+    {
       "id": "clu_d0a362dbd6b6",
       "title": "Introduction to the experience of rendering Arabic typography&its technical debt",
       "leadId": "sig_a9d380e85d2b",
@@ -1877,25 +1817,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-06-13T12:40:16Z",
       "latestAt": "2026-06-13T12:40:16Z"
-    },
-    {
-      "id": "clu_bf55ac4f127c",
-      "title": "Asciline – real-time ASCII video rendering engine",
-      "leadId": "sig_d3fae07f84d0",
-      "memberIds": [
-        "sig_d3fae07f84d0"
-      ],
-      "tags": [
-        "browser"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.55,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-12T04:39:46Z",
-      "latestAt": "2026-06-12T04:39:46Z"
     },
     {
       "id": "clu_cce22005f9bb",
@@ -1944,9 +1865,26 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-06-12T00:00:00.000Z",
       "latestAt": "2026-06-12T00:00:00.000Z"
+    },
+    {
+      "id": "clu_60ced7802ac3",
+      "title": "Your ePub Is Fine. Kobo Disagrees. Blame Adobe",
+      "leadId": "sig_65c95f2a6c8a",
+      "memberIds": [
+        "sig_65c95f2a6c8a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-14T22:54:55Z",
+      "latestAt": "2026-06-14T22:54:55Z"
     },
     {
       "id": "clu_d76cb68a80f6",
@@ -2032,23 +1970,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-06-15T06:02:57Z",
       "latestAt": "2026-06-15T06:02:57Z"
-    },
-    {
-      "id": "clu_60ced7802ac3",
-      "title": "Your ePub Is Fine. Kobo Disagrees. Blame Adobe",
-      "leadId": "sig_65c95f2a6c8a",
-      "memberIds": [
-        "sig_65c95f2a6c8a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-14T22:54:55Z",
-      "latestAt": "2026-06-14T22:54:55Z"
     },
     {
       "id": "clu_1fe69fabbad4",
@@ -2170,6 +2091,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-12T22:08:03Z",
       "latestAt": "2026-06-12T22:08:03Z"
+    },
+    {
+      "id": "clu_90426b348162",
+      "title": "Iroh 1.0",
+      "leadId": "sig_75a0ca685b0a",
+      "memberIds": [
+        "sig_75a0ca685b0a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-15T15:13:06Z",
+      "latestAt": "2026-06-15T15:13:06Z"
+    },
+    {
+      "id": "clu_d7d240164dcd",
+      "title": "CrankGPT",
+      "leadId": "sig_ddb216f696e2",
+      "memberIds": [
+        "sig_ddb216f696e2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-15T13:20:13Z",
+      "latestAt": "2026-06-15T13:20:13Z"
     },
     {
       "id": "clu_9663abe7bcbb",
@@ -2377,11 +2332,11 @@
       "latestAt": "2026-06-11T20:24:18Z"
     },
     {
-      "id": "clu_d7d240164dcd",
-      "title": "CrankGPT",
-      "leadId": "sig_ddb216f696e2",
+      "id": "clu_8c32c8f4d39f",
+      "title": "Salesforce to Acquire Fin (formerly Intercom) for $3.6BN",
+      "leadId": "sig_1236876ccd76",
       "memberIds": [
-        "sig_ddb216f696e2"
+        "sig_1236876ccd76"
       ],
       "tags": [],
       "sources": [
@@ -2390,8 +2345,8 @@
       "size": 1,
       "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-06-15T13:20:13Z",
-      "latestAt": "2026-06-15T13:20:13Z"
+      "firstSeenAt": "2026-06-15T12:08:59Z",
+      "latestAt": "2026-06-15T12:08:59Z"
     },
     {
       "id": "clu_38851d4bcc4b",
@@ -2474,7 +2429,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-13T23:22:05Z",
       "latestAt": "2026-06-13T23:22:05Z"
     },
@@ -2627,7 +2582,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-12T17:36:10Z",
       "latestAt": "2026-06-12T17:36:10Z"
     },
@@ -2700,28 +2655,11 @@
       "latestAt": "2026-06-11T20:56:30Z"
     },
     {
-      "id": "clu_5b2a5d12cde4",
-      "title": "Lisp's Influence on Ruby",
-      "leadId": "sig_c6238c8837af",
+      "id": "clu_96d668b95f0f",
+      "title": "Fox to Buy Roku Streaming Service in $22B Deal",
+      "leadId": "sig_097928231844",
       "memberIds": [
-        "sig_c6238c8837af"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T14:43:11Z",
-      "latestAt": "2026-06-11T14:43:11Z"
-    },
-    {
-      "id": "clu_8c32c8f4d39f",
-      "title": "Salesforce to Acquire Fin (formerly Intercom) for $3.6BN",
-      "leadId": "sig_1236876ccd76",
-      "memberIds": [
-        "sig_1236876ccd76"
+        "sig_097928231844"
       ],
       "tags": [],
       "sources": [
@@ -2729,9 +2667,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-15T12:08:59Z",
-      "latestAt": "2026-06-15T12:08:59Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-15T12:50:03Z",
+      "latestAt": "2026-06-15T12:50:03Z"
     },
     {
       "id": "clu_072f49cfa99e",
@@ -2766,6 +2704,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-15T07:10:57Z",
       "latestAt": "2026-06-15T07:10:57Z"
+    },
+    {
+      "id": "clu_71889343073d",
+      "title": "Successful Psilocybin Treatment of Alzheimer",
+      "leadId": "sig_efa174499cc7",
+      "memberIds": [
+        "sig_efa174499cc7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-15T06:52:21Z",
+      "latestAt": "2026-06-15T06:52:21Z"
     },
     {
       "id": "clu_1245533a9ebe",
@@ -2887,21 +2842,38 @@
       "latestAt": "2026-06-13T05:44:46Z"
     },
     {
-      "id": "clu_a2a7920ccd8c",
-      "title": "The only scalable delete in Postgres is DROP TABLE",
-      "leadId": "sig_d736ce9617a4",
+      "id": "clu_b26643a839c2",
+      "title": "Copper transport drug restores memory and clears toxic Alzheimer's proteins",
+      "leadId": "sig_faab532a2a8d",
       "memberIds": [
-        "sig_d736ce9617a4"
+        "sig_faab532a2a8d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T16:48:49Z",
-      "latestAt": "2026-06-11T16:48:49Z"
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-15T14:48:47Z",
+      "latestAt": "2026-06-15T14:48:47Z"
+    },
+    {
+      "id": "clu_4f2f784574ec",
+      "title": "Google Flight Simulator",
+      "leadId": "sig_e33f617c84ab",
+      "memberIds": [
+        "sig_e33f617c84ab"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-15T13:26:08Z",
+      "latestAt": "2026-06-15T13:26:08Z"
     },
     {
       "id": "clu_b1d602c25fd9",
@@ -2919,23 +2891,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-06-15T09:34:10Z",
       "latestAt": "2026-06-15T09:34:10Z"
-    },
-    {
-      "id": "clu_71889343073d",
-      "title": "Successful Psilocybin Treatment of Alzheimer",
-      "leadId": "sig_efa174499cc7",
-      "memberIds": [
-        "sig_efa174499cc7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-15T06:52:21Z",
-      "latestAt": "2026-06-15T06:52:21Z"
     },
     {
       "id": "clu_381b5eaaaf6d",
@@ -3261,6 +3216,23 @@
       "latestAt": "2026-06-13T01:58:11Z"
     },
     {
+      "id": "clu_3ddeb5be5656",
+      "title": "TinyWind: A pixel pirate sailing game with real wind physics (380k+ kms sailed)",
+      "leadId": "sig_f85d45a346d1",
+      "memberIds": [
+        "sig_f85d45a346d1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-15T16:15:53Z",
+      "latestAt": "2026-06-15T16:15:53Z"
+    },
+    {
       "id": "clu_2c6c2d2530b4",
       "title": "Hetzner increased dedicated server prices 3-4x",
       "leadId": "sig_54c6f8beb52d",
@@ -3273,26 +3245,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.88,
       "firstSeenAt": "2026-06-15T14:44:02Z",
       "latestAt": "2026-06-15T14:44:02Z"
-    },
-    {
-      "id": "clu_4f2f784574ec",
-      "title": "Google Flight Simulator",
-      "leadId": "sig_e33f617c84ab",
-      "memberIds": [
-        "sig_e33f617c84ab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-15T13:26:08Z",
-      "latestAt": "2026-06-15T13:26:08Z"
     },
     {
       "id": "clu_6c14efd4f6ed",
@@ -3477,7 +3432,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-06-14T02:45:38Z",
       "latestAt": "2026-06-14T02:45:38Z"
     },
@@ -3579,7 +3534,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-06-13T04:37:08Z",
       "latestAt": "2026-06-13T04:37:08Z"
     },
@@ -3669,6 +3624,40 @@
       "latestAt": "2026-06-12T02:58:17Z"
     },
     {
+      "id": "clu_88e7c09e3afb",
+      "title": "My Homelab AI Dev Platform",
+      "leadId": "sig_77f105a7b827",
+      "memberIds": [
+        "sig_77f105a7b827"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-06-15T15:09:40Z",
+      "latestAt": "2026-06-15T15:09:40Z"
+    },
+    {
+      "id": "clu_f2e41c44ab79",
+      "title": "Hetzner Price Adjustment",
+      "leadId": "sig_f3869f401d86",
+      "memberIds": [
+        "sig_f3869f401d86"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-15T13:19:39Z",
+      "latestAt": "2026-06-15T13:19:39Z"
+    },
+    {
       "id": "clu_2a5af7888828",
       "title": "Applying Brevity and Language Efficiency in Prompt Engineering",
       "leadId": "sig_1ab883fdaa81",
@@ -3752,6 +3741,23 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-06-14T16:31:27Z",
       "latestAt": "2026-06-14T16:31:27Z"
+    },
+    {
+      "id": "clu_c0cb29ab7620",
+      "title": "Making glass-to-metal seals for home­made vacuum tubes",
+      "leadId": "sig_a179a240ff9b",
+      "memberIds": [
+        "sig_a179a240ff9b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-06-14T15:52:09Z",
+      "latestAt": "2026-06-14T15:52:09Z"
     },
     {
       "id": "clu_80662776ee43",
@@ -3902,7 +3908,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-12T13:23:48Z",
       "latestAt": "2026-06-12T13:23:48Z"
     },
@@ -3922,23 +3928,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-11T18:14:58Z",
       "latestAt": "2026-06-11T18:14:58Z"
-    },
-    {
-      "id": "clu_bbe584906437",
-      "title": "Windows 1.0 and the WinAPI, 40 Years Later",
-      "leadId": "sig_645bfba72d45",
-      "memberIds": [
-        "sig_645bfba72d45"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T16:14:55Z",
-      "latestAt": "2026-06-11T16:14:55Z"
     },
     {
       "id": "clu_1264973dc4cc",
@@ -4111,38 +4100,38 @@
       "latestAt": "2026-06-11T18:05:52Z"
     },
     {
-      "id": "clu_bd9ef3688822",
-      "title": "Resurrecting a Soaked, corroded, and damaged Commodore SX‑64 (2025)",
-      "leadId": "sig_ca9f440a5bbd",
+      "id": "clu_6ffb03d743c8",
+      "title": "Memory safety CVEs differ between Rust and C/C++",
+      "leadId": "sig_494e167cfa1b",
       "memberIds": [
-        "sig_ca9f440a5bbd"
+        "sig_494e167cfa1b"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T15:46:27Z",
-      "latestAt": "2026-06-11T15:46:27Z"
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-15T16:11:02Z",
+      "latestAt": "2026-06-15T16:11:02Z"
     },
     {
-      "id": "clu_12c3872f135a",
-      "title": "(Re//Verse 2026) Taxonomy and Deobfuscation of a Real World Binary Obfuscator [pdf]",
-      "leadId": "sig_65f2868c01c3",
+      "id": "clu_f0a83fb04319",
+      "title": "Show HN: Exploiting Slack's video embeds to achieve E2EE communication",
+      "leadId": "sig_09a9cb996679",
       "memberIds": [
-        "sig_65f2868c01c3"
+        "sig_09a9cb996679"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T15:06:28Z",
-      "latestAt": "2026-06-11T15:06:28Z"
+      "importance": 0.27,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-06-15T15:43:17Z",
+      "latestAt": "2026-06-15T15:43:17Z"
     },
     {
       "id": "clu_863a5f0278ca",
@@ -4230,11 +4219,11 @@
       "latestAt": "2026-06-11T20:43:32Z"
     },
     {
-      "id": "clu_96d668b95f0f",
-      "title": "Fox to Buy Roku Streaming Service in $22B Deal",
-      "leadId": "sig_097928231844",
+      "id": "clu_eb67443f59ac",
+      "title": "Launch HN: Drafted (YC P26) – Models for residential architecture",
+      "leadId": "sig_3c37fb7ff035",
       "memberIds": [
-        "sig_097928231844"
+        "sig_3c37fb7ff035"
       ],
       "tags": [],
       "sources": [
@@ -4242,9 +4231,26 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-06-15T12:50:03Z",
-      "latestAt": "2026-06-15T12:50:03Z"
+      "novelty": 0.77,
+      "firstSeenAt": "2026-06-15T16:47:21Z",
+      "latestAt": "2026-06-15T16:47:21Z"
+    },
+    {
+      "id": "clu_dccdf796bc22",
+      "title": "Show HN: machine0 – Persistent NixOS VMs You Control from the CLI",
+      "leadId": "sig_4ff9379199bf",
+      "memberIds": [
+        "sig_4ff9379199bf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-06-15T16:01:43Z",
+      "latestAt": "2026-06-15T16:01:43Z"
     },
     {
       "id": "clu_c26db5eabddb",
@@ -4298,28 +4304,11 @@
       "latestAt": "2026-06-11T19:14:23Z"
     },
     {
-      "id": "clu_e0daf36ce953",
-      "title": "Why Your CPU Is Fast but Your Program Is Slow: Understanding the Memory Wall",
-      "leadId": "sig_e149b27ce208",
+      "id": "clu_a8200a31bb1d",
+      "title": "Boot Naked Linux",
+      "leadId": "sig_771b8381ff46",
       "memberIds": [
-        "sig_e149b27ce208"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-11T15:34:05Z",
-      "latestAt": "2026-06-11T15:34:05Z"
-    },
-    {
-      "id": "clu_90426b348162",
-      "title": "Iroh 1.0",
-      "leadId": "sig_75a0ca685b0a",
-      "memberIds": [
-        "sig_75a0ca685b0a"
+        "sig_771b8381ff46"
       ],
       "tags": [],
       "sources": [
@@ -4327,9 +4316,9 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-06-15T15:13:06Z",
-      "latestAt": "2026-06-15T15:13:06Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-06-15T16:03:26Z",
+      "latestAt": "2026-06-15T16:03:26Z"
     },
     {
       "id": "clu_4dc9278f94c6",
@@ -4417,11 +4406,11 @@
       "latestAt": "2026-06-13T17:43:52Z"
     },
     {
-      "id": "clu_792467847deb",
-      "title": "Rust-like compiler pipeline to resolve Matlab language semantics",
-      "leadId": "sig_4f6bac8e77e2",
+      "id": "clu_46c3603c793e",
+      "title": "How to build a virtual cell and biology scaling laws",
+      "leadId": "sig_ce08e595ff17",
       "memberIds": [
-        "sig_4f6bac8e77e2"
+        "sig_ce08e595ff17"
       ],
       "tags": [],
       "sources": [
@@ -4430,8 +4419,8 @@
       "size": 1,
       "importance": 0.25,
       "novelty": 1,
-      "firstSeenAt": "2026-06-11T17:39:00Z",
-      "latestAt": "2026-06-11T17:39:00Z"
+      "firstSeenAt": "2026-06-13T17:07:37Z",
+      "latestAt": "2026-06-13T17:07:37Z"
     },
     {
       "id": "clu_7b14c18edc29",
