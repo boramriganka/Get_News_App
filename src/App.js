@@ -92,6 +92,16 @@ const Copyright = styled.p`
   border-top: 1px solid ${({ theme }) => theme.border};
 `;
 
+const AuthorLink = styled.a`
+  color: ${({ theme }) => theme.text};
+  font-weight: 700;
+  transition: color 0.2s;
+
+  &:hover {
+    color: ${({ theme }) => theme.accent};
+  }
+`;
+
 // Re-runs the route-enter animation on every navigation. Keying on pathname
 // remounts the wrapper, which restarts the CSS animation, a lightweight
 // stand-in for the View Transitions API that works in every browser.
@@ -135,9 +145,17 @@ const App = () => {
                   <Link to="/news">News</Link>
                   <Link to="/blog">Personal blog</Link>
                   <Link to="/about">About</Link>
+                  <a href="https://mrigankabora.com" target="_blank" rel="noopener noreferrer">
+                    mrigankabora.com
+                  </a>
                 </FooterNav>
                 <Copyright>
-                  <span>Journal · © 2026 Mriganka Bora</span>
+                  <span>
+                    Journal · © {new Date().getFullYear()}{' '}
+                    <AuthorLink href="https://mrigankabora.com" target="_blank" rel="noopener noreferrer">
+                      Mriganka Bora
+                    </AuthorLink>
+                  </span>
                   <span>Explainers, news, and essays on the web and AI</span>
                 </Copyright>
               </FooterInner>
