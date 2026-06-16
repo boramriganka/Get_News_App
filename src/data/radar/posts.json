@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-06-15T20:18:21.952Z",
+  "updatedAt": "2026-06-16T01:29:03.845Z",
   "items": [
+    {
+      "id": "post_fbba834c8a02",
+      "type": "signal",
+      "title": "Claude Corps",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Corps",
+          "url": "https://www.anthropic.com/news/claude-corps",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Corps",
+          "url": "https://news.ycombinator.com/item?id=48544637",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Corps”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (66 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Corps",
+              "url": "https://www.anthropic.com/news/claude-corps",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Corps",
+              "url": "https://news.ycombinator.com/item?id=48544637",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_188a3e82089b",
+      "createdAt": "2026-06-16T01:29:03.841Z",
+      "publishedAt": "2026-06-16T01:29:03.842Z",
+      "autoPublished": true
+    },
     {
       "id": "post_770839a3ad80",
       "type": "signal",
