@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-06-16T14:52:29.522Z",
+  "updatedAt": "2026-06-16T15:22:41.542Z",
   "items": [
+    {
+      "id": "post_b6ead018e8cc",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-16",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Context-Aware RL for Agentic and Multimodal LLMs",
+          "url": "https://arxiv.org/abs/2606.17053v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Hierarchical Advantage Weighting for Online RL Fine-Tuning of VLAs from Sparse Episode Outcomes",
+          "url": "https://arxiv.org/abs/2606.17043v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Benchmarking LLM Agents on Meta-Analysis Articles from Nature Portfolio",
+          "url": "https://arxiv.org/abs/2606.17041v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Your Privacy My Cloak: Backdoor Attacks on Differentially Private Federated Learning",
+          "url": "https://arxiv.org/abs/2606.17035v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "DEEPRUBRIC: Evidence-Tree Rubric Supervision for Efficient Reinforcement Learning of Deep Research Agents",
+          "url": "https://arxiv.org/abs/2606.17029v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "ExpRL: Exploratory RL for LLM Mid-Training",
+          "url": "https://arxiv.org/abs/2606.17024v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 97 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Context-Aware RL for Agentic and Multimodal LLMs — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Hierarchical Advantage Weighting for Online RL Fine-Tuning of VLAs from Sparse Episode Outcomes — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Benchmarking LLM Agents on Meta-Analysis Articles from Nature Portfolio — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Your Privacy My Cloak: Backdoor Attacks on Differentially Private Federated Learning — 1 source, importance 0.9, on the AI papers, Web platform beat.",
+            "DEEPRUBRIC: Evidence-Tree Rubric Supervision for Efficient Reinforcement Learning of Deep Research Agents — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Context-Aware RL for Agentic and Multimodal LLMs",
+              "url": "https://arxiv.org/abs/2606.17053v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Hierarchical Advantage Weighting for Online RL Fine-Tuning of VLAs from Sparse Episode Outcomes",
+              "url": "https://arxiv.org/abs/2606.17043v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Benchmarking LLM Agents on Meta-Analysis Articles from Nature Portfolio",
+              "url": "https://arxiv.org/abs/2606.17041v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Your Privacy My Cloak: Backdoor Attacks on Differentially Private Federated Learning",
+              "url": "https://arxiv.org/abs/2606.17035v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "DEEPRUBRIC: Evidence-Tree Rubric Supervision for Efficient Reinforcement Learning of Deep Research Agents",
+              "url": "https://arxiv.org/abs/2606.17029v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "ExpRL: Exploratory RL for LLM Mid-Training",
+              "url": "https://arxiv.org/abs/2606.17024v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-16",
+      "createdAt": "2026-06-16T15:22:41.540Z",
+      "publishedAt": "2026-06-16T15:22:41.542Z",
+      "autoPublished": true
+    },
     {
       "id": "post_064c1672772b",
       "type": "signal",
