@@ -15,6 +15,14 @@ import colorSystems from './posts/colorSystems';
 import colorPaletteCaseStudy from './posts/colorPaletteCaseStudy';
 import vueMigration from './posts/vueMigration';
 import portfolioProjects from './posts/portfolioProjects';
+import expensiveSecretToWinning from './posts/expensiveSecretToWinning';
+import aiAgentDevopsReality from './posts/aiAgentDevopsReality';
+import neuralNetworkPipeline from './posts/neuralNetworkPipeline';
+import mlpCharacterLanguageModel from './posts/mlpCharacterLanguageModel';
+import engineOfLearning from './posts/engineOfLearning';
+import backpropNinjaManual from './posts/backpropNinjaManual';
+import javascriptThisKeyword from './posts/javascriptThisKeyword';
+import figmaCanvasArchitecture from './posts/figmaCanvasArchitecture';
 
 const allExplainers = [
   howChatGPTWorks,
@@ -32,6 +40,14 @@ const allExplainers = [
   colorPaletteCaseStudy,
   vueMigration,
   portfolioProjects,
+  expensiveSecretToWinning,
+  aiAgentDevopsReality,
+  neuralNetworkPipeline,
+  mlpCharacterLanguageModel,
+  engineOfLearning,
+  backpropNinjaManual,
+  javascriptThisKeyword,
+  figmaCanvasArchitecture,
 ].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;
