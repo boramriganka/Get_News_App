@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-06-17T14:20:25.767Z",
+  "updatedAt": "2026-06-17T14:39:52.957Z",
   "items": [
+    {
+      "id": "post_773b76994af6",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-17",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement",
+          "url": "https://arxiv.org/abs/2606.18247v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Variable-Width Transformers",
+          "url": "https://arxiv.org/abs/2606.18246v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "ReproRepo: Scaling Reproducibility Audits with GitHub Repository Issues",
+          "url": "https://arxiv.org/abs/2606.18237v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "EvolveNav: Proactive Preflection and Self-Evolving Memory for Zero-Shot Object Goal Navigation",
+          "url": "https://arxiv.org/abs/2606.18235v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Learning Red Agent Policy from Observations for Neurosymbolic Autonomous Cyber Agents",
+          "url": "https://arxiv.org/abs/2606.18223v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers",
+          "url": "https://arxiv.org/abs/2606.18206v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 84 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Variable-Width Transformers — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "ReproRepo: Scaling Reproducibility Audits with GitHub Repository Issues — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "EvolveNav: Proactive Preflection and Self-Evolving Memory for Zero-Shot Object Goal Navigation — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Learning Red Agent Policy from Observations for Neurosymbolic Autonomous Cyber Agents — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement",
+              "url": "https://arxiv.org/abs/2606.18247v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Variable-Width Transformers",
+              "url": "https://arxiv.org/abs/2606.18246v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "ReproRepo: Scaling Reproducibility Audits with GitHub Repository Issues",
+              "url": "https://arxiv.org/abs/2606.18237v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "EvolveNav: Proactive Preflection and Self-Evolving Memory for Zero-Shot Object Goal Navigation",
+              "url": "https://arxiv.org/abs/2606.18235v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Learning Red Agent Policy from Observations for Neurosymbolic Autonomous Cyber Agents",
+              "url": "https://arxiv.org/abs/2606.18223v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers",
+              "url": "https://arxiv.org/abs/2606.18206v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-17",
+      "createdAt": "2026-06-17T14:39:52.955Z",
+      "publishedAt": "2026-06-17T14:39:52.957Z",
+      "autoPublished": true
+    },
     {
       "id": "post_61a3a4a12dfc",
       "type": "signal",
