@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-06-18T15:16:21.140Z",
+  "updatedAt": "2026-06-18T17:16:00.774Z",
   "items": [
+    {
+      "id": "post_6ebd978086aa",
+      "type": "signal",
+      "title": "Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States",
+          "url": "https://arxiv.org/abs/2606.19334v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States",
+              "url": "https://arxiv.org/abs/2606.19334v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fe3d5fac6825",
+      "createdAt": "2026-06-18T17:16:00.774Z",
+      "publishedAt": "2026-06-18T17:16:00.774Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b42c0027963f",
+      "type": "signal",
+      "title": "Show HN: 10x better performance from the Coding Harnesses with LLM-wiki",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: 10x better performance from the Coding Harnesses with LLM-wiki",
+          "url": "https://llm-wiki.net/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: 10x better performance from the Coding Harnesses with LLM-wiki",
+          "url": "https://news.ycombinator.com/item?id=48586811",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: 10x better performance from the Coding Harnesses with LLM-wiki”. The radar grouped this as a single-source story from Hacker News on the Frontend performance, LLMs beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: 10x better performance from the Coding Harnesses with LLM-wiki",
+              "url": "https://llm-wiki.net/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: 10x better performance from the Coding Harnesses with LLM-wiki",
+              "url": "https://news.ycombinator.com/item?id=48586811",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7917bffe4ffb",
+      "createdAt": "2026-06-18T17:16:00.773Z",
+      "publishedAt": "2026-06-18T17:16:00.773Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_84baf2611b6b",
+      "type": "signal",
+      "title": "Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps",
+          "url": "https://tester.army/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps",
+          "url": "https://news.ycombinator.com/item?id=48586299",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps”. The radar grouped this as a single-source story from Hacker News on the AI agents, Developer productivity beat. It is drawing attention on Hacker News (38 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps",
+              "url": "https://tester.army/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Launch HN: TesterArmy (YC P26) – Agents that test web and mobile apps",
+              "url": "https://news.ycombinator.com/item?id=48586299",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d2d6421145c7",
+      "createdAt": "2026-06-18T17:16:00.768Z",
+      "publishedAt": "2026-06-18T17:16:00.770Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b54a4cab438d",
       "type": "signal",
@@ -6568,172 +6747,6 @@
       "clusterId": "clu_854447e4ce9b",
       "createdAt": "2026-06-15T11:18:13.293Z",
       "publishedAt": "2026-06-15T11:18:13.294Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8fdff366b3f8",
-      "type": "signal",
-      "title": "Why does paper fold so well?",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Why does paper fold so well?",
-          "url": "https://www.bbc.co.uk/programmes/w3ct8k70",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Why does paper fold so well?",
-          "url": "https://news.ycombinator.com/item?id=48520596",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Why does paper fold so well?”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Why does paper fold so well?",
-              "url": "https://www.bbc.co.uk/programmes/w3ct8k70",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Why does paper fold so well?",
-              "url": "https://news.ycombinator.com/item?id=48520596",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_16a4c9553d62",
-      "createdAt": "2026-06-15T08:26:17.014Z",
-      "publishedAt": "2026-06-15T08:26:17.015Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a9415905b5b4",
-      "type": "signal",
-      "title": "Vite plugin-legacy@8.1.0-beta.0",
-      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
-      "sources": [
-        {
-          "title": "Vite plugin-legacy@8.1.0-beta.0",
-          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.1.0-beta.0",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite plugin-legacy@8.1.0-beta.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite plugin-legacy@8.1.0-beta.0",
-              "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.1.0-beta.0",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f1f9ae80af1b",
-      "createdAt": "2026-06-15T06:02:42.642Z",
-      "publishedAt": "2026-06-15T06:02:42.642Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2d9bf555bafe",
-      "type": "signal",
-      "title": "Vite v8.1.0-beta.0",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.1.0-beta.0",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.0-beta.0",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.1.0-beta.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.1.0-beta.0",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.0-beta.0",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a7a19dc0c958",
-      "createdAt": "2026-06-15T06:02:42.637Z",
-      "publishedAt": "2026-06-15T06:02:42.638Z",
       "autoPublished": true
     }
   ]
