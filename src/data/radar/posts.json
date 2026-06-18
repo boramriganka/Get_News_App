@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-06-18T05:49:25.799Z",
+  "updatedAt": "2026-06-18T08:00:36.871Z",
   "items": [
+    {
+      "id": "post_dd3409de0adb",
+      "type": "signal",
+      "title": "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2606.19297v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models",
+              "url": "https://arxiv.org/abs/2606.19297v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e374043d8abf",
+      "createdAt": "2026-06-18T08:00:36.870Z",
+      "publishedAt": "2026-06-18T08:00:36.870Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ca85115f08f1",
+      "type": "signal",
+      "title": "Trade-offs in Medical LLM Adaptation: An Empirical Study in French QA",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Trade-offs in Medical LLM Adaptation: An Empirical Study in French QA",
+          "url": "https://arxiv.org/abs/2606.19266v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Trade-offs in Medical LLM Adaptation: An Empirical Study in French QA”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Trade-offs in Medical LLM Adaptation: An Empirical Study in French QA",
+              "url": "https://arxiv.org/abs/2606.19266v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3f53471a51ba",
+      "createdAt": "2026-06-18T08:00:36.870Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_6613fbc4d9f4",
+      "type": "signal",
+      "title": "Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play",
+          "url": "https://arxiv.org/abs/2606.19308v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play",
+              "url": "https://arxiv.org/abs/2606.19308v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_51426af1617c",
+      "createdAt": "2026-06-18T08:00:36.864Z",
+      "publishedAt": "2026-06-18T08:00:36.865Z",
+      "autoPublished": true
+    },
     {
       "id": "post_abf8dcef0e41",
       "type": "signal",
@@ -6639,169 +6806,6 @@
       "clusterId": "clu_c061d7201326",
       "createdAt": "2026-06-13T18:41:53.288Z",
       "publishedAt": "2026-06-13T18:41:53.288Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_90a377efc002",
-      "type": "signal",
-      "title": "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
-          "url": "https://github.com/Paca-AI/paca",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
-          "url": "https://news.ycombinator.com/item?id=48515385",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Paca – Lightweight Jira alternative for human-AI collaboration”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (101 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
-              "url": "https://github.com/Paca-AI/paca",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Paca – Lightweight Jira alternative for human-AI collaboration",
-              "url": "https://news.ycombinator.com/item?id=48515385",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e932523d7797",
-      "createdAt": "2026-06-13T18:41:53.288Z",
-      "publishedAt": "2026-06-13T18:41:53.289Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ecb54fa35ea6",
-      "type": "signal",
-      "title": "Kimi K2.7 Code now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.69 · generated draft",
-      "sources": [
-        {
-          "title": "Kimi K2.7 Code now available on AI Gateway",
-          "url": "https://vercel.com/changelog/kimi-k2-7-code-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Kimi K2.7 Code now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Kimi K2.7 Code now available on AI Gateway",
-              "url": "https://vercel.com/changelog/kimi-k2-7-code-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4616c35a63aa",
-      "createdAt": "2026-06-13T18:41:53.284Z",
-      "publishedAt": "2026-06-13T18:41:53.284Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ebaa68752aed",
-      "type": "signal",
-      "title": "SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation",
-          "url": "https://arxiv.org/abs/2606.13647v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation",
-              "url": "https://arxiv.org/abs/2606.13647v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_44a669871da2",
-      "createdAt": "2026-06-13T17:41:20.921Z",
-      "publishedAt": "2026-06-13T17:41:20.922Z",
       "autoPublished": true
     }
   ]
