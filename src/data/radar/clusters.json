@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-18T10:37:54.293Z",
+  "updatedAt": "2026-06-18T12:02:31.134Z",
   "items": [
     {
       "id": "clu_10bc0ce01066",
@@ -199,7 +199,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-06-17T16:30:26.000Z",
       "latestAt": "2026-06-17T16:30:26.000Z"
     },
@@ -726,50 +726,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-15T17:59:28.000Z",
       "latestAt": "2026-06-15T17:59:28.000Z"
-    },
-    {
-      "id": "clu_26b5706eb411",
-      "title": "Hierarchical Advantage Weighting for Online RL Fine-Tuning of VLAs from Sparse Episode Outcomes",
-      "leadId": "sig_4a969dde7b02",
-      "memberIds": [
-        "sig_4a969dde7b02"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-15T17:57:14.000Z",
-      "latestAt": "2026-06-15T17:57:14.000Z"
-    },
-    {
-      "id": "clu_5de102b76549",
-      "title": "Benchmarking LLM Agents on Meta-Analysis Articles from Nature Portfolio",
-      "leadId": "sig_465714cbe71e",
-      "memberIds": [
-        "sig_465714cbe71e"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-15T17:56:41.000Z",
-      "latestAt": "2026-06-15T17:56:41.000Z"
     },
     {
       "id": "clu_1a8fc974a1bd",
@@ -1892,7 +1851,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-17T16:14:04Z",
       "latestAt": "2026-06-17T16:14:04Z"
     },
@@ -2188,9 +2147,27 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-16T00:00:00.000Z",
       "latestAt": "2026-06-16T00:00:00.000Z"
+    },
+    {
+      "id": "clu_477d1eab2b65",
+      "title": "Midjourney Medical",
+      "leadId": "sig_5257e833aa19",
+      "memberIds": [
+        "sig_1b4f9b2ab28c",
+        "sig_5257e833aa19"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 2,
+      "importance": 0.36,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-18T01:59:51Z",
+      "latestAt": "2026-06-18T01:59:51Z"
     },
     {
       "id": "clu_71ce8d910c82",
@@ -2310,24 +2287,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-15T20:00:57Z",
       "latestAt": "2026-06-15T20:00:57Z"
-    },
-    {
-      "id": "clu_477d1eab2b65",
-      "title": "Midjourney Medical",
-      "leadId": "sig_5257e833aa19",
-      "memberIds": [
-        "sig_1b4f9b2ab28c",
-        "sig_5257e833aa19"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.35,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-06-18T01:59:51Z",
-      "latestAt": "2026-06-18T01:59:51Z"
     },
     {
       "id": "clu_1abdac870d4d",
@@ -2819,7 +2778,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-17T07:04:42Z",
       "latestAt": "2026-06-17T07:04:42Z"
     },
@@ -2924,6 +2883,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-06-15T20:12:37Z",
       "latestAt": "2026-06-15T20:12:37Z"
+    },
+    {
+      "id": "clu_a65e006d5e92",
+      "title": "AMD silently removes memory encryption from consumer Ryzen CPUs",
+      "leadId": "sig_4e09a61c1912",
+      "memberIds": [
+        "sig_4e09a61c1912"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-18T08:08:00Z",
+      "latestAt": "2026-06-18T08:08:00Z"
     },
     {
       "id": "clu_ceaefa76f33c",
@@ -3198,23 +3174,6 @@
       "latestAt": "2026-06-15T20:28:24Z"
     },
     {
-      "id": "clu_a65e006d5e92",
-      "title": "AMD silently removes memory encryption from consumer Ryzen CPUs",
-      "leadId": "sig_4e09a61c1912",
-      "memberIds": [
-        "sig_4e09a61c1912"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-06-18T08:08:00Z",
-      "latestAt": "2026-06-18T08:08:00Z"
-    },
-    {
       "id": "clu_1c1023955790",
       "title": "The Australian Government to Require SMS/MMS Sender ID Registraion",
       "leadId": "sig_35fedc6564f4",
@@ -3230,6 +3189,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-06-18T06:23:24Z",
       "latestAt": "2026-06-18T06:23:24Z"
+    },
+    {
+      "id": "clu_c04b5938a8e0",
+      "title": "I Hate Compilers",
+      "leadId": "sig_c808b4bd3025",
+      "memberIds": [
+        "sig_c808b4bd3025"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-18T05:10:28Z",
+      "latestAt": "2026-06-18T05:10:28Z"
     },
     {
       "id": "clu_b76575e40094",
@@ -3504,11 +3480,28 @@
       "latestAt": "2026-06-16T00:28:14Z"
     },
     {
-      "id": "clu_c04b5938a8e0",
-      "title": "I Hate Compilers",
-      "leadId": "sig_c808b4bd3025",
+      "id": "clu_bfa4adb8ff29",
+      "title": "Show HN: We built an 8-bit CPU as 2nd year EE students",
+      "leadId": "sig_472907edcec8",
       "memberIds": [
-        "sig_c808b4bd3025"
+        "sig_472907edcec8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-15T20:22:48Z",
+      "latestAt": "2026-06-15T20:22:48Z"
+    },
+    {
+      "id": "clu_27243ebfbda2",
+      "title": "I need your clothes, your boots, and your motorcycle",
+      "leadId": "sig_0d7480987753",
+      "memberIds": [
+        "sig_0d7480987753"
       ],
       "tags": [],
       "sources": [
@@ -3517,8 +3510,25 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-06-18T05:10:28Z",
-      "latestAt": "2026-06-18T05:10:28Z"
+      "firstSeenAt": "2026-06-18T08:28:04Z",
+      "latestAt": "2026-06-18T08:28:04Z"
+    },
+    {
+      "id": "clu_fad6fac97ff4",
+      "title": "Nim Conf 2026 (Online, Sat June 20)",
+      "leadId": "sig_470910b94512",
+      "memberIds": [
+        "sig_470910b94512"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-18T03:38:31Z",
+      "latestAt": "2026-06-18T03:38:31Z"
     },
     {
       "id": "clu_a255b038cbdc",
@@ -3742,23 +3752,6 @@
       "latestAt": "2026-06-16T00:13:34Z"
     },
     {
-      "id": "clu_bfa4adb8ff29",
-      "title": "Show HN: We built an 8-bit CPU as 2nd year EE students",
-      "leadId": "sig_472907edcec8",
-      "memberIds": [
-        "sig_472907edcec8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.87,
-      "firstSeenAt": "2026-06-15T20:22:48Z",
-      "latestAt": "2026-06-15T20:22:48Z"
-    },
-    {
       "id": "clu_c61cdd6e653a",
       "title": "US Air Force B-52 bomber crashes after takeoff, Edwards Air Force Base says",
       "leadId": "sig_7de027470c69",
@@ -3776,28 +3769,11 @@
       "latestAt": "2026-06-15T20:02:02Z"
     },
     {
-      "id": "clu_ea20ef29a8c7",
-      "title": "Show HN: Vet turned founder, AI lawn diagnosis",
-      "leadId": "sig_562e39e6c9f8",
+      "id": "clu_951040b93ee5",
+      "title": "Hospitals and universities repurposing drugs at 90% lower cost",
+      "leadId": "sig_e1eaf4889fc9",
       "memberIds": [
-        "sig_562e39e6c9f8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-15T17:56:00Z",
-      "latestAt": "2026-06-15T17:56:00Z"
-    },
-    {
-      "id": "clu_27243ebfbda2",
-      "title": "I need your clothes, your boots, and your motorcycle",
-      "leadId": "sig_0d7480987753",
-      "memberIds": [
-        "sig_0d7480987753"
+        "sig_e1eaf4889fc9"
       ],
       "tags": [],
       "sources": [
@@ -3806,15 +3782,15 @@
       "size": 1,
       "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-06-18T08:28:04Z",
-      "latestAt": "2026-06-18T08:28:04Z"
+      "firstSeenAt": "2026-06-18T10:33:22Z",
+      "latestAt": "2026-06-18T10:33:22Z"
     },
     {
-      "id": "clu_fad6fac97ff4",
-      "title": "Nim Conf 2026 (Online, Sat June 20)",
-      "leadId": "sig_470910b94512",
+      "id": "clu_9f4d0f64063f",
+      "title": "The Forge We Deserve",
+      "leadId": "sig_819b429a88e3",
       "memberIds": [
-        "sig_470910b94512"
+        "sig_819b429a88e3"
       ],
       "tags": [],
       "sources": [
@@ -3822,9 +3798,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-18T03:38:31Z",
-      "latestAt": "2026-06-18T03:38:31Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-06-18T07:46:55Z",
+      "latestAt": "2026-06-18T07:46:55Z"
     },
     {
       "id": "clu_537417f287ba",
@@ -4009,9 +3985,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.8,
+      "novelty": 0.82,
       "firstSeenAt": "2026-06-16T12:16:11Z",
       "latestAt": "2026-06-16T12:16:11Z"
+    },
+    {
+      "id": "clu_23ea5c0e61a5",
+      "title": "The 2-Year Apartment Rule",
+      "leadId": "sig_a62f3bccb6b4",
+      "memberIds": [
+        "sig_a62f3bccb6b4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-16T12:00:48Z",
+      "latestAt": "2026-06-16T12:00:48Z"
     },
     {
       "id": "clu_1d1396428f9a",
@@ -4082,23 +4075,6 @@
       "latestAt": "2026-06-15T21:30:41Z"
     },
     {
-      "id": "clu_9f4d0f64063f",
-      "title": "The Forge We Deserve",
-      "leadId": "sig_819b429a88e3",
-      "memberIds": [
-        "sig_819b429a88e3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-18T07:46:55Z",
-      "latestAt": "2026-06-18T07:46:55Z"
-    },
-    {
       "id": "clu_9e3468096865",
       "title": "Why Can't Walnut Creek Build 3 Bedroom Apartments with a Playground?",
       "leadId": "sig_417762ea5e30",
@@ -4167,23 +4143,6 @@
       "latestAt": "2026-06-16T17:15:02Z"
     },
     {
-      "id": "clu_23ea5c0e61a5",
-      "title": "The 2-Year Apartment Rule",
-      "leadId": "sig_a62f3bccb6b4",
-      "memberIds": [
-        "sig_a62f3bccb6b4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-06-16T12:00:48Z",
-      "latestAt": "2026-06-16T12:00:48Z"
-    },
-    {
       "id": "clu_539ae6b048a6",
       "title": "US Government Reportedly Allowing Federal Data Center Rules to Expire",
       "leadId": "sig_a912d67997d8",
@@ -4199,6 +4158,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-15T20:06:49Z",
       "latestAt": "2026-06-15T20:06:49Z"
+    },
+    {
+      "id": "clu_81f0a3a32426",
+      "title": "About ASCII art and Jgs font (2023)",
+      "leadId": "sig_5ce4c45e0d9f",
+      "memberIds": [
+        "sig_5ce4c45e0d9f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-06-16T10:51:14Z",
+      "latestAt": "2026-06-16T10:51:14Z"
     },
     {
       "id": "clu_7238330a330f",
@@ -4230,7 +4206,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-06-15T19:21:17Z",
       "latestAt": "2026-06-15T19:21:17Z"
     },
@@ -4267,6 +4243,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-15T18:34:14Z",
       "latestAt": "2026-06-15T18:34:14Z"
+    },
+    {
+      "id": "clu_1f85a29682c3",
+      "title": "Challenging the Narrative of European Decline",
+      "leadId": "sig_4db0d7412f08",
+      "memberIds": [
+        "sig_4db0d7412f08"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-18T11:34:41Z",
+      "latestAt": "2026-06-18T11:34:41Z"
     },
     {
       "id": "clu_a61e4d8320dc",
@@ -4354,21 +4347,21 @@
       "latestAt": "2026-06-16T15:30:26Z"
     },
     {
-      "id": "clu_81f0a3a32426",
-      "title": "About ASCII art and Jgs font (2023)",
-      "leadId": "sig_5ce4c45e0d9f",
+      "id": "clu_ad3892fde288",
+      "title": "Seven Perfect Shuffles Randomize a Deck of Cards. But How Many Sloppy Ones?",
+      "leadId": "sig_f204cdb6ad7f",
       "memberIds": [
-        "sig_5ce4c45e0d9f"
+        "sig_f204cdb6ad7f"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.26,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-06-16T10:51:14Z",
-      "latestAt": "2026-06-16T10:51:14Z"
+      "importance": 0.25,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-06-18T09:08:04Z",
+      "latestAt": "2026-06-18T09:08:04Z"
     },
     {
       "id": "clu_4327fce0eec0",
