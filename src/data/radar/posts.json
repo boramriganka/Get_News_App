@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-06-18T13:27:18.892Z",
+  "updatedAt": "2026-06-18T14:35:14.636Z",
   "items": [
+    {
+      "id": "post_bbb8dccd4b42",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-18",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Learning User Simulators with Turing Rewards",
+          "url": "https://arxiv.org/abs/2606.19336v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Data Intelligence Agents: Interpreting, Modeling, and Querying Enterprise Data via Autonomous Coding Agents",
+          "url": "https://arxiv.org/abs/2606.19319v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation",
+          "url": "https://arxiv.org/abs/2606.19315v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play",
+          "url": "https://arxiv.org/abs/2606.19308v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2606.19297v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Trade-offs in Medical LLM Adaptation: An Empirical Study in French QA",
+          "url": "https://arxiv.org/abs/2606.19266v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 101 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Learning User Simulators with Turing Rewards — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Data Intelligence Agents: Interpreting, Modeling, and Querying Enterprise Data via Autonomous Coding Agents — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
+            "Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Learning User Simulators with Turing Rewards",
+              "url": "https://arxiv.org/abs/2606.19336v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Data Intelligence Agents: Interpreting, Modeling, and Querying Enterprise Data via Autonomous Coding Agents",
+              "url": "https://arxiv.org/abs/2606.19319v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation",
+              "url": "https://arxiv.org/abs/2606.19315v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play",
+              "url": "https://arxiv.org/abs/2606.19308v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models",
+              "url": "https://arxiv.org/abs/2606.19297v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Trade-offs in Medical LLM Adaptation: An Empirical Study in French QA",
+              "url": "https://arxiv.org/abs/2606.19266v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-18",
+      "createdAt": "2026-06-18T14:35:14.634Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_2d19d48ab933",
       "type": "signal",
@@ -6625,67 +6741,6 @@
       "clusterId": "clu_166128452986",
       "createdAt": "2026-06-14T16:43:07.436Z",
       "publishedAt": "2026-06-14T16:43:07.437Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b3c005622d9f",
-      "type": "signal",
-      "title": "Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
-          "url": "https://twitter.com/zenmagnets/status/2065796012820848699",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
-          "url": "https://news.ycombinator.com/item?id=48527634",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
-              "url": "https://twitter.com/zenmagnets/status/2065796012820848699",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Rio de Janeiro's city government model Rio3.5 beats Qwen3.7 in recent benchmarks",
-              "url": "https://news.ycombinator.com/item?id=48527634",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a8ae10f2274d",
-      "createdAt": "2026-06-14T15:45:48.561Z",
-      "publishedAt": "2026-06-14T15:45:48.562Z",
       "autoPublished": true
     }
   ]
