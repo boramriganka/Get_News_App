@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-06-19T14:14:42.279Z",
+  "updatedAt": "2026-06-19T14:32:21.733Z",
   "items": [
+    {
+      "id": "post_32cbc7b05642",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-19",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "How Transparent is DiffusionGemma?",
+          "url": "https://arxiv.org/abs/2606.20560v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Multi-Task Bayesian In-Context Learning",
+          "url": "https://arxiv.org/abs/2606.20538v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Execution-State Capsules: Graph-Bound Execution-State Checkpoint and Restore for Low-Latency, Small-Batch, On-Device Physical-AI Serving",
+          "url": "https://arxiv.org/abs/2606.20537v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "LedgerAgent: Structured State for Policy-Adherent Tool-Calling Agents",
+          "url": "https://arxiv.org/abs/2606.20529v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "StylisticBias: A Few Human Visual Cues Drive Most Social Biases in MLLMs",
+          "url": "https://arxiv.org/abs/2606.20527v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "DeepSWIP: Quotient-WMC Counterfactuals for Neural Probabilistic Logic Programs",
+          "url": "https://arxiv.org/abs/2606.20526v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "dev-productivity",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 80 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "How Transparent is DiffusionGemma? — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Multi-Task Bayesian In-Context Learning — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Execution-State Capsules: Graph-Bound Execution-State Checkpoint and Restore for Low-Latency, Small-Batch, On-Device… — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "LedgerAgent: Structured State for Policy-Adherent Tool-Calling Agents — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "StylisticBias: A Few Human Visual Cues Drive Most Social Biases in MLLMs — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How Transparent is DiffusionGemma?",
+              "url": "https://arxiv.org/abs/2606.20560v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Multi-Task Bayesian In-Context Learning",
+              "url": "https://arxiv.org/abs/2606.20538v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Execution-State Capsules: Graph-Bound Execution-State Checkpoint and Restore for Low-Latency, Small-Batch, On-Device Physical-AI Serving",
+              "url": "https://arxiv.org/abs/2606.20537v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "LedgerAgent: Structured State for Policy-Adherent Tool-Calling Agents",
+              "url": "https://arxiv.org/abs/2606.20529v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "StylisticBias: A Few Human Visual Cues Drive Most Social Biases in MLLMs",
+              "url": "https://arxiv.org/abs/2606.20527v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "DeepSWIP: Quotient-WMC Counterfactuals for Neural Probabilistic Logic Programs",
+              "url": "https://arxiv.org/abs/2606.20526v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-19",
+      "createdAt": "2026-06-19T14:32:21.731Z",
+      "publishedAt": "2026-06-19T14:32:21.733Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e5af0a5002a7",
       "type": "signal",
@@ -6539,57 +6653,6 @@
       "clusterId": "clu_da78a822b56e",
       "createdAt": "2026-06-16T22:50:07.621Z",
       "publishedAt": "2026-06-16T22:50:07.622Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1e8528d8dc14",
-      "type": "signal",
-      "title": "ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning",
-          "url": "https://arxiv.org/abs/2606.17011v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning",
-              "url": "https://arxiv.org/abs/2606.17011v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_75e1362966e6",
-      "createdAt": "2026-06-16T22:00:20.757Z",
-      "publishedAt": "2026-06-16T22:00:20.758Z",
       "autoPublished": true
     }
   ]
