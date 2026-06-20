@@ -9,6 +9,8 @@ import ImageWithFallback from './ImageWithFallback';
 import { estimateFeedReadTime } from '../utils/readingTime';
 import { addToQueue, removeFromQueue } from '../store/readQueueSlice';
 import { muteSource } from '../store/muteFiltersSlice';
+import { toggleFollowPublication, selectFollowedPublications } from '../store/followSlice';
+import { publicationId, publicationName } from '../utils/publication';
 import { showToast } from '../store/toastSlice';
 import KeywordMuteDialog from './news/KeywordMuteDialog';
 import { matchSignalTopics } from '../utils/matchSignalTopics';
@@ -245,6 +247,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
   const dispatch = useDispatch();
   const bookmarks = useSelector(state => state.Bookmarks.bookmarks);
   const queueItems = useSelector(state => state.ReadQueue.items);
+  const followedPubs = useSelector(selectFollowedPublications);
 
   const [menuAnchor, setMenuAnchor] = useState(null);
   const [keywordDialogOpen, setKeywordDialogOpen] = useState(false);
@@ -253,6 +256,8 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
 
   const isBookmarked = bookmarks.some(b => b.title === article.title);
   const isInQueue = queueItems.some(item => item.url === article.url);
+  const pubId = publicationId(article.source);
+  const isFollowingPub = pubId ? followedPubs.includes(pubId) : false;
 
   const readingTime = estimateFeedReadTime(article);
   const radarTopics = FEATURES.radarBridge ? matchSignalTopics(article, 2) : [];
@@ -315,6 +320,19 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
     e.stopPropagation();
     handleMenuClose();
     setKeywordDialogOpen(true);
+  };
+
+  const handleFollowSource = (e) => {
+    e.stopPropagation();
+    handleMenuClose();
+    if (!pubId) return;
+    dispatch(toggleFollowPublication(pubId));
+    const name = publicationName(article.source) || 'this source';
+    dispatch(showToast({
+      message: isFollowingPub
+        ? `Unfollowed ${name}`
+        : `Following ${name} — updates appear in “Since your last visit”`,
+    }));
   };
 
   return (
@@ -420,6 +438,9 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
         MenuListProps={{ role: 'menu', 'aria-label': 'Article actions' }}
         PaperProps={{ sx: { minWidth: 200, borderRadius: '8px' } }}
       >
+        <MenuItem role="menuitem" onClick={handleFollowSource} disabled={!pubId}>
+          {isFollowingPub ? 'Unfollow this source' : 'Follow this source'}
+        </MenuItem>
         <MenuItem role="menuitem" onClick={handleMuteSource} disabled={!article.source?.name}>
           Mute this source
         </MenuItem>

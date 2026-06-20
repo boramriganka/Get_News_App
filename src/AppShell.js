@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import styled from 'styled-components';
 import { Link, useLocation } from 'react-router-dom';
 import { Provider } from 'react-redux';
+import { markVisitNow } from './utils/lastVisit';
 
 import Store from './store/store';
 import AppRoutes from './routes';
@@ -119,6 +120,13 @@ const RouteTransition = ({ children }) => {
 const AppShell = () => {
   const [theme, themeToggler] = useDarkMode();
   const themeMode = theme === 'light' ? lightTheme : darkTheme;
+
+  // Record this visit once on mount; the previous timestamp powers
+  // "Since your last visit" (PRD §9.6). Runs after child effects, which read
+  // the previous value first — order-independent thanks to the cached anchor.
+  useEffect(() => {
+    markVisitNow();
+  }, []);
 
   return (
     <Provider store={Store}>

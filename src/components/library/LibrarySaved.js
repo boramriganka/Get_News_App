@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { useSelector, useDispatch } from 'react-redux';
 import { deriveArticleId } from '../../utils/articleId';
 import LibraryLayout from './LibraryLayout';
+import SinceYourLastVisit from '../retention/SinceYourLastVisit';
 
 const EmptyMsg = styled.p`
   font-family: var(--font-read);
@@ -69,6 +70,7 @@ const LibrarySaved = () => {
 
   return (
     <LibraryLayout>
+      <SinceYourLastVisit />
       {bookmarks.length === 0 ? (
         <EmptyMsg>No saved stories yet. Bookmark articles from the Newsroom to find them here.</EmptyMsg>
       ) : (

@@ -16,6 +16,8 @@ import { selectHighlightsForArticle } from '../store/highlightsSlice';
 import { deriveArticleId } from '../utils/articleId';
 import NotePanel from './news/NotePanel';
 import HighlightTooltip from './news/HighlightTooltip';
+import FollowButton from './follow/FollowButton';
+import { publicationId, publicationName } from '../utils/publication';
 import { FEATURES } from '../config/features';
 
 // ─── Layout ──────────────────────────────────────────────────────────────────
@@ -313,6 +315,15 @@ const ArticleBody = styled.div`
 
 // ─── Footer ──────────────────────────────────────────────────────────────────
 
+const FromRow = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+`;
+
 const FromLabel = styled.p`
   font-family: var(--font-mono);
   font-size: var(--text-xs);
@@ -320,7 +331,7 @@ const FromLabel = styled.p`
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: ${({ theme }) => theme.textMuted};
-  margin-bottom: 0.5rem;
+  margin: 0;
 `;
 
 const ReadOriginalCTA = styled.a`
@@ -717,8 +728,18 @@ const ArticleDetail = () => {
         )}
       </Breadcrumb>
 
-      {/* FROM [PUBLICATION] (PRD §6.2) */}
-      <FromLabel>From {activeArticle.source?.name || 'source'}</FromLabel>
+      {/* FROM [PUBLICATION] (PRD §6.2) + Follow publication (PRD §9.5) */}
+      <FromRow>
+        <FromLabel>From {activeArticle.source?.name || 'source'}</FromLabel>
+        {activeArticle.source?.name && (
+          <FollowButton
+            kind="publication"
+            id={publicationId(activeArticle.source)}
+            label={publicationName(activeArticle.source)}
+            size="sm"
+          />
+        )}
+      </FromRow>
 
       {/* Source + bias chips */}
       <ChipRow>

@@ -7,6 +7,7 @@ import allExplainers, { getFeatured } from '../../explainers/index';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { fetchAggregatedNews } from '../../actions/fetch_aggregated_news';
 import { usePageMeta } from '../../hooks/usePageMeta';
+import SinceYourLastVisit from '../retention/SinceYourLastVisit';
 
 // ── Page ─────────────────────────────────────────────────────────────────────
 
@@ -614,6 +615,9 @@ const ExplainHome = () => {
           <SecondaryBtn to="/news">Open Newsroom</SecondaryBtn>
         </HeroActions>
       </Hero>
+
+      {/* Since your last visit — PRD §9.6 (returning readers only) */}
+      <SinceYourLastVisit />
 
       {/* Today in Technology — PRD §3.4 */}
       {leadStory && (
