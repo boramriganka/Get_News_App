@@ -56,6 +56,29 @@ const Meta = styled.span`
   color: ${({ theme }) => theme.textFaint};
   white-space: nowrap;
   letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+`;
+
+// Thin reading-progress indicator for Continue Reading items (PRD §9.3, §9.7).
+const Progress = styled.span`
+  display: inline-block;
+  width: 52px;
+  height: 3px;
+  border-radius: 2px;
+  background: ${({ theme }) => theme.border};
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: ${({ $ratio }) => Math.min(100, Math.max(0, Math.round($ratio * 100)))}%;
+    background: ${({ theme }) => theme.accent};
+  }
 `;
 
 const ClearBtn = styled.button`
@@ -94,13 +117,34 @@ const LibraryHistory = () => {
   const history = useSelector(selectReadingHistory);
   const dispatch = useDispatch();
 
-  const { recent, older } = useMemo(() => {
-    const cutoff = Date.now() - 7 * 24 * 3600 * 1000;
-    return {
-      recent: history.filter((h) => new Date(h.readAt) >= cutoff),
-      older: history.filter((h) => new Date(h.readAt) < cutoff),
-    };
+  // Three sections per PRD §9.3, mutually exclusive: Continue Reading
+  // (in progress, 10–90%), Completed (read to the end), and Recently viewed
+  // (everything else, most recent first — history is already readAt-desc).
+  const { inProgress, completed, recent } = useMemo(() => {
+    const ip = [];
+    const done = [];
+    const rest = [];
+    for (const h of history) {
+      if (h.completed) done.push(h);
+      else if (typeof h.scrollRatio === 'number' && h.scrollRatio >= 0.1) ip.push(h);
+      else rest.push(h);
+    }
+    return { inProgress: ip, completed: done, recent: rest };
   }, [history]);
+
+  const renderRow = (h, extraMeta = null) => (
+    <Item key={h._id}>
+      <Row>
+        <ArticleLink to={`/news/article/${encodeURIComponent(h.title)}`}>
+          {h.title}
+        </ArticleLink>
+        <Meta>
+          {extraMeta}
+          <span>{[h.source?.name, formatReadAt(h.readAt)].filter(Boolean).join(' · ')}</span>
+        </Meta>
+      </Row>
+    </Item>
+  );
 
   return (
     <LibraryLayout>
@@ -108,38 +152,26 @@ const LibraryHistory = () => {
         <EmptyMsg>No reading history yet. Articles you open will appear here.</EmptyMsg>
       ) : (
         <>
-          {recent.length > 0 && (
+          {inProgress.length > 0 && (
             <>
-              <SectionLabel>Recently viewed</SectionLabel>
+              <SectionLabel>Continue reading</SectionLabel>
               <List>
-                {recent.map((h) => (
-                  <Item key={h._id}>
-                    <Row>
-                      <ArticleLink to={`/news/article/${encodeURIComponent(h.title)}`}>
-                        {h.title}
-                      </ArticleLink>
-                      <Meta>{h.source?.name} · {formatReadAt(h.readAt)}</Meta>
-                    </Row>
-                  </Item>
-                ))}
+                {inProgress.map((h) =>
+                  renderRow(h, <Progress $ratio={h.scrollRatio} aria-hidden="true" />)
+                )}
               </List>
             </>
           )}
-          {older.length > 0 && (
+          {recent.length > 0 && (
             <>
-              <SectionLabel>Earlier</SectionLabel>
-              <List>
-                {older.map((h) => (
-                  <Item key={h._id}>
-                    <Row>
-                      <ArticleLink to={`/news/article/${encodeURIComponent(h.title)}`}>
-                        {h.title}
-                      </ArticleLink>
-                      <Meta>{h.source?.name} · {formatReadAt(h.readAt)}</Meta>
-                    </Row>
-                  </Item>
-                ))}
-              </List>
+              <SectionLabel>Recently viewed</SectionLabel>
+              <List>{recent.map((h) => renderRow(h))}</List>
+            </>
+          )}
+          {completed.length > 0 && (
+            <>
+              <SectionLabel>Completed</SectionLabel>
+              <List>{completed.map((h) => renderRow(h))}</List>
             </>
           )}
           <ClearBtn onClick={() => { if (window.confirm('Clear all reading history?')) dispatch(clearHistory()); }}>

@@ -8,7 +8,7 @@ import ImageWithFallback from './ImageWithFallback';
 import { BIAS_MAP } from '../data/sourceBias';
 import ArticleCard from './ArticleCard';
 import { cleanArticleContent } from '../utils/cleanContent';
-import { markRead } from '../store/readingHistorySlice';
+import { markRead, saveScrollPosition, markCompleted, selectReadingHistory } from '../store/readingHistorySlice';
 import { matchExplainers } from '../utils/matchExplainers';
 import { STOPWORDS } from '../utils/stopwords';
 import { selectNoteForArticle } from '../store/notesSlice';
@@ -499,6 +499,12 @@ const ArticleDetail = () => {
   const existingNote = useSelector(activeArticleId ? selectNoteForArticle(activeArticleId) : () => null);
   const articleHighlights = useSelector(activeArticleId ? selectHighlightsForArticle(activeArticleId) : () => []);
 
+  // Continue Reading (PRD §9.7) — refs hold per-article tracking state.
+  const historyItems = useSelector(selectReadingHistory);
+  const restoreRatioRef = useRef(null);   // position to restore on open
+  const lastSavedRatioRef = useRef(0);    // throttle persistence churn
+  const didRestoreRef = useRef(false);    // restore at most once per article
+
   // Full article content — fetched server-side on page open
   const [fullContent, setFullContent] = useState(null);
   const [contentStatus, setContentStatus] = useState('loading');
@@ -525,6 +531,72 @@ const ArticleDetail = () => {
     if (activeArticle?.title) dispatch(markRead(activeArticle));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activeArticle?.url, activeArticle?.title, dispatch]);
+
+  // Continue Reading (PRD §9.7): capture the saved scroll position once when the
+  // article changes, before any live updates overwrite it. Completed articles
+  // restart from the top.
+  useEffect(() => {
+    didRestoreRef.current = false;
+    lastSavedRatioRef.current = 0;
+    const entry = historyItems.find((it) => it._id === activeArticleId);
+    restoreRatioRef.current = entry && !entry.completed ? (entry.scrollRatio ?? null) : null;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeArticleId]);
+
+  // Continue Reading (PRD §9.7): once the full body is laid out, restore the
+  // prior position, then track progress. Save approximate scrollRatio past 10%;
+  // mark complete (clearing position) at 90%+.
+  useEffect(() => {
+    if (contentStatus !== 'ready' || !activeArticleId) return;
+    const el = bodyRef.current;
+    if (!el || typeof window === 'undefined') return;
+
+    const bodyRatio = () => {
+      const bodyTop = el.getBoundingClientRect().top + window.scrollY;
+      const bodyHeight = el.offsetHeight || 1;
+      const viewportBottom = window.scrollY + window.innerHeight;
+      return Math.min(1, Math.max(0, (viewportBottom - bodyTop) / bodyHeight));
+    };
+
+    // Restore previous reading position (instant — avoids a jarring animation).
+    if (!didRestoreRef.current) {
+      didRestoreRef.current = true;
+      const target = restoreRatioRef.current;
+      if (typeof target === 'number' && target > 0.05 && target < 0.9) {
+        const bodyTop = el.getBoundingClientRect().top + window.scrollY;
+        const bodyHeight = el.offsetHeight || 1;
+        window.scrollTo(0, Math.max(0, bodyTop + target * bodyHeight - window.innerHeight));
+        lastSavedRatioRef.current = target;
+      }
+    }
+
+    let raf = 0;
+    const onScroll = () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        const ratio = bodyRatio();
+        if (ratio >= 0.9) {
+          if (lastSavedRatioRef.current !== 1) {
+            lastSavedRatioRef.current = 1;
+            dispatch(markCompleted(activeArticleId));
+          }
+          return;
+        }
+        if (ratio >= 0.1 && Math.abs(ratio - lastSavedRatioRef.current) >= 0.02) {
+          lastSavedRatioRef.current = ratio;
+          dispatch(saveScrollPosition({ id: activeArticleId, scrollRatio: ratio }));
+        }
+      });
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [contentStatus, activeArticleId, dispatch]);
 
   const relatedExplainers = useMemo(
     () => (activeArticle ? matchExplainers(activeArticle) : []),
