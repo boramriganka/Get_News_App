@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-06-20T20:39:33.743Z",
+  "updatedAt": "2026-06-20T21:38:45.440Z",
   "items": [
+    {
+      "id": "post_3938d5c10496",
+      "type": "signal",
+      "title": "Show HN: Make PDFs look scanned (CLI or in the browser via WASM)",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Make PDFs look scanned (CLI or in the browser via WASM)",
+          "url": "https://github.com/overflowy/make-look-scanned",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Make PDFs look scanned (CLI or in the browser via WASM)",
+          "url": "https://news.ycombinator.com/item?id=48611513",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Make PDFs look scanned (CLI or in the browser via WASM)”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (48 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Make PDFs look scanned (CLI or in the browser via WASM)",
+              "url": "https://github.com/overflowy/make-look-scanned",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Make PDFs look scanned (CLI or in the browser via WASM)",
+              "url": "https://news.ycombinator.com/item?id=48611513",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2602521db037",
+      "createdAt": "2026-06-20T21:38:45.435Z",
+      "publishedAt": "2026-06-20T21:38:45.436Z",
+      "autoPublished": true
+    },
     {
       "id": "post_464b8e9b2591",
       "type": "signal",
@@ -6694,67 +6755,6 @@
       "clusterId": "clu_7874dba6d7a1",
       "createdAt": "2026-06-17T23:43:41.827Z",
       "publishedAt": "2026-06-17T23:43:41.828Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7c53a11f5668",
-      "type": "signal",
-      "title": "A Robot Is Sprinting Towards You: Do You Want It Running on Claude or Grok?",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "A Robot Is Sprinting Towards You: Do You Want It Running on Claude or Grok?",
-          "url": "https://openrouter.ai/blog/insights/royale-last-agent-standing",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: A Robot Is Sprinting Towards You: Do You Want It Running on Claude or Grok?",
-          "url": "https://news.ycombinator.com/item?id=48576824",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “A Robot Is Sprinting Towards You: Do You Want It Running on Claude or Grok?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (139 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Robot Is Sprinting Towards You: Do You Want It Running on Claude or Grok?",
-              "url": "https://openrouter.ai/blog/insights/royale-last-agent-standing",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: A Robot Is Sprinting Towards You: Do You Want It Running on Claude or Grok?",
-              "url": "https://news.ycombinator.com/item?id=48576824",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d956dd5b06e6",
-      "createdAt": "2026-06-17T23:43:41.822Z",
-      "publishedAt": "2026-06-17T23:43:41.823Z",
       "autoPublished": true
     }
   ]
