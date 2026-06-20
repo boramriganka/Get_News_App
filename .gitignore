@@ -13,6 +13,11 @@
 /.vercel
 .react-router/
 
+# self-hosted fonts — downloaded at build time by scripts/download-fonts.mjs
+/public/fonts/*.woff2
+/public/fonts/*.woff
+/public/fonts/*.ttf
+
 # misc
 .DS_Store
 .env.local

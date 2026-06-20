@@ -1,11 +1,43 @@
 import { createGlobalStyle } from "styled-components";
 
 export const GlobalStyles = createGlobalStyle`
-  /* Fonts are currently served from Google Fonts via the <link> in
-     public/index.html (Fraunces, Newsreader, JetBrains Mono). Self-hosting
-     with local woff2 files is a Phase 11 task — the @font-face block was
-     removed because it referenced /fonts/*.woff2 files that do not exist
-     yet and 404'd on every load. */
+  /* ── Self-hosted fonts (PRD §1.8) ─────────────────────────────────────
+     Font files are downloaded to /public/fonts/ by scripts/download-fonts.mjs
+     during the prebuild step. If they are absent, the browser falls back to
+     the Google Fonts <link> in root.jsx. The @font-face rule below takes
+     priority over the network stylesheet when the local file is present.     */
+
+  @font-face {
+    font-family: 'Fraunces';
+    src: url('/fonts/fraunces-variable.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal oblique 0deg 20deg;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Newsreader';
+    src: url('/fonts/newsreader-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'Newsreader';
+    src: url('/fonts/newsreader-400-italic.woff2') format('woff2');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'JetBrains Mono';
+    src: url('/fonts/jetbrains-mono-400.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
 
   /* ── Design tokens ──────────────────────────────────────────────────── */
   :root {

@@ -14,6 +14,13 @@ export function links() {
     { rel: 'manifest', href: '/site.webmanifest' },
     { rel: 'alternate', type: 'application/rss+xml', title: 'Journal Blog', href: '/rss.xml' },
     { rel: 'alternate', type: 'application/atom+xml', title: 'Journal Blog', href: '/atom.xml' },
+    // Preload the two above-fold fonts (PRD §1.8). The woff2 files are
+    // downloaded by scripts/download-fonts.mjs at build time. The @font-face
+    // blocks in globalstyles.js take priority; the Google Fonts stylesheet
+    // below acts as a CDN fallback if the local files aren't present.
+    { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/fraunces-variable.woff2', crossOrigin: 'anonymous' },
+    { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/newsreader-400.woff2', crossOrigin: 'anonymous' },
+    // Google Fonts CDN fallback — browser ignores this if local @font-face resolves first.
     { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
     { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossOrigin: 'anonymous' },
     {

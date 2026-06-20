@@ -197,7 +197,7 @@ const GlobalSearchResults = ({ query, onClose }) => {
   let runningIndex = -1;
 
   return (
-    <Results ref={containerRef} aria-label="Search results">
+    <Results id="search-results" ref={containerRef} aria-label="Search results">
       {ordered.groups.map(({ key, items }) => {
         if (items.length === 0) {
           if (key === 'news' && isLoading) {

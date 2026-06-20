@@ -461,11 +461,14 @@ const Header = ({ theme, toggleTheme }) => {
         </SearchHeader>
         <SearchContent>
           <SearchInputLarge
+            type="search"
             placeholder="Type to search..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             autoFocus={showSearch}
             aria-label="Search Journal"
+            aria-controls="search-results"
+            aria-expanded={showSearch}
           />
           {showSearch && <GlobalSearchResults query={query} onClose={closeSearch} />}
         </SearchContent>
