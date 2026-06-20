@@ -67,13 +67,13 @@ const TocLink = styled.a.withConfig({
   font-weight: ${({ $active }) => ($active ? 600 : 400)};
   line-height: 1.45;
   padding: 0.4rem 0 0.4rem 1rem;
-  border-left: 1px solid
+  border-left: 2px solid
     ${({ theme, $active }) => ($active ? theme.accent : theme.border)};
-  color: ${({ theme, $active }) => ($active ? theme.text : theme.textSecondary)};
-  transition: all 0.2s;
+  color: ${({ theme, $active }) => ($active ? theme.accent : theme.textSecondary)};
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 
   &:hover {
-    color: ${({ theme }) => theme.text};
+    color: ${({ theme }) => theme.accent};
     border-left-color: ${({ theme }) => theme.accent};
   }
 `;
