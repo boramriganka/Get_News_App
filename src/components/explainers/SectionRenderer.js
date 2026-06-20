@@ -172,13 +172,12 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
     <>
       {sections.map((section, i) => {
         if (section.type === 'visual') {
+          if (!Interactive) return null;
           return (
             <VisualWrapper key={i}>
-              {Interactive ? (
-                <Suspense fallback={<SuspenseFallback>Loading interactive...</SuspenseFallback>}>
-                  <Interactive />
-                </Suspense>
-              ) : null}
+              <Suspense fallback={<SuspenseFallback>Loading interactive...</SuspenseFallback>}>
+                <Interactive />
+              </Suspense>
             </VisualWrapper>
           );
         }
