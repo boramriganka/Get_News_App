@@ -207,9 +207,12 @@ const TopicLink = styled(Link)`
     transform: translateX(4px);
   }
 
-  @media (max-width: 600px) {
+  /* On narrow screens the rigid three-column row collapses badly, so stack:
+     name + arrow on the first line, blurb beneath, count last. */
+  @media (max-width: 640px) {
     flex-wrap: wrap;
-    gap: 0.25rem;
+    align-items: center;
+    gap: 0.4rem 1rem;
   }
 `;
 
@@ -220,12 +223,26 @@ const TopicName = styled.span`
   color: ${({ theme }) => theme.ink};
   flex: 0 0 auto;
   min-width: 12ch;
+
+  @media (max-width: 640px) {
+    order: 1;
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: var(--text-lg);
+  }
 `;
 
 const TopicBlurb = styled.span`
   font-size: var(--text-base);
   color: ${({ theme }) => theme.textMuted};
   flex: 1;
+
+  @media (max-width: 640px) {
+    order: 3;
+    flex: 1 1 100%;
+    font-size: var(--text-sm);
+    line-height: 1.45;
+  }
 `;
 
 const TopicCount = styled.span`
@@ -233,6 +250,11 @@ const TopicCount = styled.span`
   font-size: var(--text-xs);
   color: ${({ theme }) => theme.textFaint};
   white-space: nowrap;
+
+  @media (max-width: 640px) {
+    order: 4;
+    flex: 1 1 100%;
+  }
 `;
 
 const TopicArrow = styled.span`
@@ -240,6 +262,11 @@ const TopicArrow = styled.span`
   color: ${({ theme }) => theme.textMuted};
   transition: transform var(--dur-fast) var(--ease-out);
   flex-shrink: 0;
+
+  @media (max-width: 640px) {
+    order: 2;
+    margin-left: auto;
+  }
 `;
 
 // ── Featured (kept from original) ───────────────────────────────────────────
