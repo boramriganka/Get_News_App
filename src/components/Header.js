@@ -264,6 +264,8 @@ const Header = ({ theme, toggleTheme }) => {
   const queueCount = useSelector(state => state.ReadQueue.items.length);
   const menuCloseRef = useRef(null);
   const menuButtonRef = useRef(null);
+  const searchButtonRef = useRef(null);
+  const searchOverlayRef = useRef(null);
   const navRef = useRef(null);
   const hasFocusRef = useRef(false);
   const scrollStateRef = useRef({ lastY: 0, deltaAccum: 0 });
@@ -324,9 +326,13 @@ const Header = ({ theme, toggleTheme }) => {
     if (!anyOpen) return undefined;
     const onKeyDown = (e) => {
       if (e.key === 'Escape') {
-        setShowMenu(false);
-        setShowSearch(false);
-        menuButtonRef.current?.focus();
+        if (showSearch) {
+          setShowSearch(false);
+          searchButtonRef.current?.focus();
+        } else {
+          setShowMenu(false);
+          menuButtonRef.current?.focus();
+        }
       }
     };
     window.addEventListener('keydown', onKeyDown);
@@ -339,6 +345,29 @@ const Header = ({ theme, toggleTheme }) => {
   useEffect(() => {
     if (showMenu) menuCloseRef.current?.focus();
   }, [showMenu]);
+
+  // Focus trap for search overlay (PRD §2.7, §12.4)
+  useEffect(() => {
+    if (!showSearch) return;
+    const overlay = searchOverlayRef.current;
+    if (!overlay) return;
+    const onKeyDown = (e) => {
+      if (e.key !== 'Tab') return;
+      const focusable = Array.from(
+        overlay.querySelectorAll('a[href],button:not([disabled]),input,textarea,[tabindex]:not([tabindex="-1"])')
+      ).filter((el) => !el.closest('[hidden]'));
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey) {
+        if (document.activeElement === first) { e.preventDefault(); last.focus(); }
+      } else {
+        if (document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    };
+    overlay.addEventListener('keydown', onKeyDown);
+    return () => overlay.removeEventListener('keydown', onKeyDown);
+  }, [showSearch]);
 
   // Reset the query each time the search overlay is dismissed so the next open
   // starts clean. Enter handling now lives in GlobalSearchResults, which knows
@@ -402,7 +431,7 @@ const Header = ({ theme, toggleTheme }) => {
           </NavLinks>
 
           <ActionGroup>
-            <HeaderIconButton onClick={() => setShowSearch(true)} aria-label="Open search">
+            <HeaderIconButton ref={searchButtonRef} onClick={() => setShowSearch(true)} aria-label="Open search">
               <SearchIcon sx={{ fontSize: 22 }} />
             </HeaderIconButton>
             <HeaderIconButton as={Link} to="/library/saved" $active={isSavedPage} aria-label="Library">
@@ -453,7 +482,7 @@ const Header = ({ theme, toggleTheme }) => {
         </MenuList>
       </Overlay>
 
-      <SearchOverlay role="dialog" aria-modal="true" aria-label="Search" $visible={showSearch}>
+      <SearchOverlay ref={searchOverlayRef} role="dialog" aria-modal="true" aria-label="Search" $visible={showSearch}>
         <SearchHeader>
           <HeaderIconButton onClick={() => setShowSearch(false)} aria-label="Close search">
             <CloseIcon sx={{ fontSize: 32 }} />

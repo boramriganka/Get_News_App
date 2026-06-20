@@ -332,6 +332,47 @@ const PostNavLink = styled(Link).withConfig({
   }
 `;
 
+const BlogNewsletterBox = styled.div`
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: ${({ theme }) => theme.paperSoft};
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 4px;
+  text-align: center;
+
+  h4 {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: ${({ theme }) => theme.ink};
+    margin: 0 0 0.4rem;
+  }
+  p {
+    font-family: var(--font-read);
+    font-size: 0.9rem;
+    color: ${({ theme }) => theme.textMuted};
+    margin: 0 0 0.75rem;
+    line-height: 1.55;
+  }
+`;
+
+const BlogRssLinks = styled.div`
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+`;
+
+const BlogRssLink = styled.a`
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: ${({ theme }) => theme.textSecondary};
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+
+  &:hover { color: ${({ theme }) => theme.accent}; }
+`;
+
 const NotFound = styled.div`
   text-align: center;
   padding: 6rem 0;
@@ -376,10 +417,32 @@ const BlogPost = () => {
     ? post.content.filter((b) => b.type === 'h2').map((b) => b.text)
     : [];
 
+  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://journalofficial.com';
   usePageMeta(post ? {
     title: `${post.title} — Mriganka Bora`,
     description: post.excerpt,
-    canonical: `${typeof window !== 'undefined' ? window.location.origin : ''}/blog/${slug}`,
+    canonical: `${origin}/blog/${slug}`,
+    structuredData: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: post.title,
+        description: post.excerpt,
+        author: { '@type': 'Person', name: AUTHOR.name },
+        datePublished: post.date,
+        dateModified: post.updatedAt || post.date,
+        publisher: { '@type': 'Organization', name: 'Journal' },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': `${origin}/blog/${slug}` },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Blog', item: `${origin}/blog` },
+          { '@type': 'ListItem', position: 2, name: post.title, item: `${origin}/blog/${slug}` },
+        ],
+      },
+    ],
   } : {});
 
   useEffect(() => {
@@ -498,6 +561,15 @@ const BlogPost = () => {
           </PostNav>
 
           <RelatedPosts currentPost={post} />
+
+          <BlogNewsletterBox aria-label="Stay updated">
+            <h4>Enjoyed this essay?</h4>
+            <p>New essays on software engineering and technology.</p>
+            <BlogRssLinks>
+              <BlogRssLink href="/rss.xml" type="application/rss+xml">RSS feed</BlogRssLink>
+              <BlogRssLink href="/atom.xml" type="application/atom+xml">Atom feed</BlogRssLink>
+            </BlogRssLinks>
+          </BlogNewsletterBox>
         </PageContainer>
       </Layout>
     </>

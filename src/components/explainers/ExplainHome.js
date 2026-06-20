@@ -581,10 +581,24 @@ const ExplainHome = () => {
     if (allNews.length === 0) dispatch(fetchAggregatedNews());
   }, [dispatch, allNews.length]);
 
+  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://journalofficial.com';
   usePageMeta({
     title: 'Journal — Technology, explained',
     description: 'Original explainers and a focused Newsroom for the ideas changing software.',
-    canonical: `${typeof window !== 'undefined' ? window.location.origin : ''}/`,
+    canonical: `${origin}/`,
+    structuredData: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: 'Journal',
+        url: origin,
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: { '@type': 'EntryPoint', urlTemplate: `${origin}/news/search?q={search_term_string}` },
+          'query-input': 'required name=search_term_string',
+        },
+      },
+    ],
   });
 
   const techNews = allNews

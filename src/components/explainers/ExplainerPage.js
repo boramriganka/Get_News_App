@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import styled from 'styled-components';
 import { Link, useParams, Navigate, useSearchParams } from 'react-router-dom';
-import { getBySlug, explainerCategory } from '../../explainers/index';
+import allExplainers, { getBySlug, explainerCategory } from '../../explainers/index';
 import SectionRenderer from './SectionRenderer';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import ContextBridge from '../contextBridge/ContextBridge';
@@ -170,6 +170,250 @@ const BackLink = styled(Link)`
   &:hover { color: ${({ theme }) => theme.accent}; }
 `;
 
+// ── Explainer ending (PRD §7.3) ──────────────────────────────────────────────
+
+const EndingRule = styled.hr`
+  border: none;
+  border-top: 1px solid ${({ theme }) => theme.border};
+  margin: 3rem 0;
+`;
+
+const EndingLabel = styled.p`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.accent};
+  margin-bottom: 0.75rem;
+`;
+
+const TakeawayBox = styled.div`
+  background: ${({ theme }) => theme.paperSoft};
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  font-family: var(--font-read);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: ${({ theme }) => theme.ink};
+  margin-bottom: 1rem;
+`;
+
+const SourcesRow = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+`;
+
+const SourceLink = styled.a`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: ${({ theme }) => theme.accent};
+  letter-spacing: 0.04em;
+
+  &:hover { text-decoration: underline; }
+`;
+
+const FeedbackRow = styled.div`
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 0.5rem;
+`;
+
+const FeedbackPrompt = styled.p`
+  font-family: var(--font-read);
+  font-size: var(--text-sm);
+  color: ${({ theme }) => theme.textMuted};
+  margin-bottom: 0.75rem;
+`;
+
+const FeedbackBtn = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$selected'].includes(p),
+})`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid ${({ theme, $selected }) => $selected ? theme.success : theme.border};
+  background: ${({ theme, $selected }) => $selected ? theme.success + '18' : 'transparent'};
+  color: ${({ theme, $selected }) => $selected ? theme.success : theme.textSecondary};
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out),
+              background var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
+
+  &:hover {
+    border-color: ${({ theme }) => theme.success};
+    color: ${({ theme }) => theme.success};
+  }
+`;
+
+const ContinueGrid = styled.div`
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1px;
+  background: ${({ theme }) => theme.border};
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 4px;
+  overflow: hidden;
+`;
+
+const ContinueCard = styled(Link)`
+  display: block;
+  padding: 1rem 1.25rem;
+  background: ${({ theme }) => theme.body};
+  transition: background var(--dur-fast) var(--ease-out);
+
+  &:hover { background: ${({ theme }) => theme.surface}; }
+`;
+
+const ContinueCardCat = styled.span`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.accent};
+  display: block;
+  margin-bottom: 0.3rem;
+`;
+
+const ContinueCardTitle = styled.p`
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  color: ${({ theme }) => theme.ink};
+  line-height: 1.3;
+  margin: 0;
+`;
+
+const PrevNextRow = styled.div`
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+`;
+
+const PrevNextLink = styled(Link).withConfig({
+  shouldForwardProp: (p) => !['$align'].includes(p),
+})`
+  display: block;
+  padding: 0.85rem 1rem;
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 4px;
+  text-align: ${({ $align }) => $align};
+  transition: border-color var(--dur-fast) var(--ease-out);
+
+  small {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
+    color: ${({ theme }) => theme.textFaint};
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+
+  strong {
+    font-family: var(--font-serif);
+    font-size: var(--text-base);
+    color: ${({ theme }) => theme.ink};
+    font-weight: 500;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  &:hover {
+    border-color: ${({ theme }) => theme.borderStrong};
+  }
+`;
+
+const AuthorBlock = styled.div`
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+`;
+
+const AuthorMonogram = styled.div`
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: ${({ theme }) => theme.accent};
+  color: ${({ theme }) => theme.textInverse};
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+`;
+
+const AuthorText = styled.div`
+  h4 {
+    font-family: var(--font-serif);
+    font-size: var(--text-base);
+    font-weight: 500;
+    color: ${({ theme }) => theme.ink};
+    margin: 0 0 0.3rem;
+  }
+  p {
+    font-family: var(--font-read);
+    font-size: var(--text-sm);
+    color: ${({ theme }) => theme.textMuted};
+    line-height: 1.55;
+    margin: 0;
+  }
+`;
+
+const NewsletterBox = styled.div`
+  background: ${({ theme }) => theme.paperSoft};
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 4px;
+  padding: 1.5rem;
+  text-align: center;
+
+  h4 {
+    font-family: var(--font-serif);
+    font-size: var(--text-lg);
+    font-weight: 500;
+    color: ${({ theme }) => theme.ink};
+    margin: 0 0 0.5rem;
+  }
+  p {
+    font-family: var(--font-read);
+    font-size: var(--text-sm);
+    color: ${({ theme }) => theme.textMuted};
+    margin: 0 0 1rem;
+    line-height: 1.55;
+  }
+`;
+
+const RssLinks = styled.div`
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+`;
+
+const RssLink = styled.a`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  color: ${({ theme }) => theme.textSecondary};
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+
+  &:hover { color: ${({ theme }) => theme.accent}; }
+`;
+
 const BackToTop = styled.button.withConfig({
   shouldForwardProp: (p) => !['$visible'].includes(p),
 })`
@@ -200,10 +444,55 @@ const BackToTop = styled.button.withConfig({
   }
 `;
 
+// Inline feedback component (PRD §7.3: Yes / Partly / Not really)
+const ExplainerFeedback = ({ slug }) => {
+  const STORAGE_KEY_FB = `explainer_fb_${slug}`;
+  const [choice, setChoice] = useState(() => {
+    if (typeof localStorage === 'undefined') return null;
+    try { return localStorage.getItem(STORAGE_KEY_FB) || null; } catch { return null; }
+  });
+
+  const handleChoice = (value) => {
+    setChoice(value);
+    try { localStorage.setItem(STORAGE_KEY_FB, value); } catch {}
+  };
+
+  return (
+    <section aria-labelledby="feedback-label">
+      <EndingRule />
+      <EndingLabel id="feedback-label">Was this useful?</EndingLabel>
+      <FeedbackPrompt>Did this explainer help you understand the topic?</FeedbackPrompt>
+      <FeedbackRow role="group" aria-label="Usefulness feedback">
+        {[
+          { value: 'yes', label: 'Yes' },
+          { value: 'partly', label: 'Partly' },
+          { value: 'no', label: 'Not really' },
+        ].map(({ value, label }) => (
+          <FeedbackBtn
+            key={value}
+            type="button"
+            $selected={choice === value}
+            aria-pressed={choice === value}
+            onClick={() => handleChoice(value)}
+          >
+            {label}
+          </FeedbackBtn>
+        ))}
+      </FeedbackRow>
+      {choice && (
+        <p style={{ fontFamily: 'var(--font-read)', fontSize: 'var(--text-sm)', color: 'var(--color-text-muted)', marginTop: '0.5rem' }}>
+          {choice === 'yes' ? 'Glad it helped.' : choice === 'partly' ? 'Thanks — I\'ll keep refining it.' : 'Appreciated. I\'ll work on making this clearer.'}
+        </p>
+      )}
+    </section>
+  );
+};
+
 const ExplainerPage = () => {
   const { slug } = useParams();
   const [searchParams] = useSearchParams();
   const explainer = getBySlug(slug);
+  const cat = explainer ? explainerCategory(explainer) : null;
 
   const [mode, setMode] = useState(() => {
     const urlLevel = searchParams.get('level');
@@ -217,10 +506,33 @@ const ExplainerPage = () => {
 
   useDocumentTitle(explainer ? explainer.title : null);
 
+  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://journalofficial.com';
   usePageMeta(explainer ? {
     title: `${explainer.title} — Journal`,
     description: explainer.promise,
-    canonical: `${typeof window !== 'undefined' ? window.location.origin : ''}/explained/${slug}`,
+    canonical: `${origin}/explained/${slug}`,
+    structuredData: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: explainer.title,
+        description: explainer.promise,
+        author: { '@type': 'Person', name: 'Mriganka Bora' },
+        datePublished: explainer.publishedAt,
+        dateModified: explainer.updatedAt || explainer.publishedAt,
+        publisher: { '@type': 'Organization', name: 'Journal' },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': `${origin}/explained/${slug}` },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Explainers', item: `${origin}/` },
+          ...(cat ? [{ '@type': 'ListItem', position: 2, name: cat.short, item: `${origin}/topic/${cat.id}` }] : []),
+          { '@type': 'ListItem', position: cat ? 3 : 2, name: explainer.title, item: `${origin}/explained/${slug}` },
+        ],
+      },
+    ],
   } : {});
 
   useEffect(() => {
@@ -273,9 +585,30 @@ const ExplainerPage = () => {
 
   if (!explainer) return <Navigate to="/" replace />;
 
-  const cat = explainerCategory(explainer);
   const activeMode = MODES.find((m) => m.id === mode) ?? MODES[0];
   const bridges = getBridgesForExplainer(slug);
+
+  // Key takeaways — from takeaway section types
+  const takeawaySections = explainer.sections.filter((s) => s.type === 'takeaway');
+  const takeawayContent = takeawaySections.map((s) =>
+    typeof s.content === 'string' ? s.content : (s.content[mode] || s.content.simple || '')
+  ).filter(Boolean);
+
+  // Sources — from deeperDive section links
+  const sourcesLinks = explainer.sections
+    .filter((s) => s.type === 'deeperDive' && s.links?.length)
+    .flatMap((s) => s.links);
+
+  // Previous / Next in same category (from sorted allExplainers)
+  const catExplainers = cat
+    ? allExplainers.filter((e) => e.category === cat.id)
+    : allExplainers;
+  const idx = catExplainers.findIndex((e) => e.slug === slug);
+  const prevExp = catExplainers[idx + 1] ?? null;
+  const nextExp = catExplainers[idx - 1] ?? null;
+
+  // Related explainers (same category, excluding current, max 3)
+  const related = catExplainers.filter((e) => e.slug !== slug).slice(0, 3);
 
   return (
     <>
@@ -325,15 +658,106 @@ const ExplainerPage = () => {
           />
         </article>
 
-        {/* Context Bridge — relevant news stories (PRD §5.1) */}
+        {/* ── Explainer ending (PRD §7.3) ── */}
+
+        {/* Key takeaways */}
+        {takeawayContent.length > 0 && (
+          <section aria-labelledby="takeaway-label">
+            <EndingRule />
+            <EndingLabel id="takeaway-label">Key takeaway</EndingLabel>
+            {takeawayContent.map((text, i) => (
+              <TakeawayBox key={i}>{text}</TakeawayBox>
+            ))}
+          </section>
+        )}
+
+        {/* Sources and further reading */}
+        {sourcesLinks.length > 0 && (
+          <section aria-labelledby="sources-label">
+            <EndingRule />
+            <EndingLabel id="sources-label">Sources and further reading</EndingLabel>
+            <SourcesRow>
+              {sourcesLinks.map((link) => (
+                <SourceLink key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">
+                  {link.label} ↗
+                </SourceLink>
+              ))}
+            </SourcesRow>
+          </section>
+        )}
+
+        {/* Feedback (PRD §7.3: Yes / Partly / Not really) */}
+        <ExplainerFeedback slug={slug} />
+
+        {/* Relevant current stories (Context Bridge — PRD §5.1) */}
         {bridges.length > 0 && (
-          <section aria-label="Relevant current stories">
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--color-text-faint, currentColor)', opacity: 0.6, marginTop: '3rem', marginBottom: '0.25rem' }}>
-              Related coverage
-            </div>
+          <section aria-labelledby="bridge-label">
+            <EndingRule />
+            <EndingLabel id="bridge-label">Relevant current stories</EndingLabel>
             {bridges.map((b) => <ContextBridge key={b.id} bridge={b} />)}
           </section>
         )}
+
+        {/* Continue learning */}
+        {related.length > 0 && (
+          <section aria-labelledby="continue-label">
+            <EndingRule />
+            <EndingLabel id="continue-label">Continue learning</EndingLabel>
+            <ContinueGrid>
+              {related.map((e) => {
+                const relCat = explainerCategory(e);
+                return (
+                  <ContinueCard key={e.slug} to={`/explained/${e.slug}`}>
+                    {relCat && <ContinueCardCat>{relCat.short}</ContinueCardCat>}
+                    <ContinueCardTitle>{e.title}</ContinueCardTitle>
+                  </ContinueCard>
+                );
+              })}
+            </ContinueGrid>
+          </section>
+        )}
+
+        {/* Previous / Next in topic */}
+        {(prevExp || nextExp) && (
+          <section aria-label="Navigate explainers">
+            <EndingRule />
+            <PrevNextRow>
+              {prevExp ? (
+                <PrevNextLink to={`/explained/${prevExp.slug}`} $align="left">
+                  <small>← Previous</small>
+                  <strong>{prevExp.title}</strong>
+                </PrevNextLink>
+              ) : <span />}
+              {nextExp ? (
+                <PrevNextLink to={`/explained/${nextExp.slug}`} $align="right">
+                  <small>Next →</small>
+                  <strong>{nextExp.title}</strong>
+                </PrevNextLink>
+              ) : <span />}
+            </PrevNextRow>
+          </section>
+        )}
+
+        {/* Author block */}
+        <EndingRule />
+        <AuthorBlock>
+          <AuthorMonogram aria-hidden="true">M</AuthorMonogram>
+          <AuthorText>
+            <h4>Mriganka Bora</h4>
+            <p>Software engineer and technical writer. I write explainers that help developers understand technology more deeply — from attention mechanisms to CSS architecture.</p>
+          </AuthorText>
+        </AuthorBlock>
+
+        {/* Newsletter / RSS */}
+        <EndingRule />
+        <NewsletterBox aria-label="Stay updated">
+          <h4>Stay updated</h4>
+          <p>New explainers and essays on technology and software engineering.</p>
+          <RssLinks>
+            <RssLink href="/rss.xml" type="application/rss+xml">RSS feed</RssLink>
+            <RssLink href="/atom.xml" type="application/atom+xml">Atom feed</RssLink>
+          </RssLinks>
+        </NewsletterBox>
 
         <BackLink to="/">Back to all explainers</BackLink>
       </Layout>
