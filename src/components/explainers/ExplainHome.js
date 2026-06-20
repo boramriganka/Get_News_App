@@ -7,6 +7,7 @@ import allExplainers, { getFeatured } from '../../explainers/index';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { fetchAggregatedNews } from '../../actions/fetch_aggregated_news';
+import { usePageMeta } from '../../hooks/usePageMeta';
 
 useDocumentTitle.displayName = 'useDocumentTitle';
 
@@ -581,6 +582,12 @@ const ExplainHome = () => {
   useEffect(() => {
     if (allNews.length === 0) dispatch(fetchAggregatedNews());
   }, [dispatch, allNews.length]);
+
+  usePageMeta({
+    title: 'Journal — Technology, explained',
+    description: 'Original explainers and a focused Newsroom for the ideas changing software.',
+    canonical: `${typeof window !== 'undefined' ? window.location.origin : ''}/`,
+  });
 
   const techNews = allNews
     .filter((a) => a.category === 'technology' && a.title && a.url)

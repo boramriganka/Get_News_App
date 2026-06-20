@@ -4,6 +4,9 @@ import { Link, useParams, Navigate, useSearchParams } from 'react-router-dom';
 import { getBySlug, explainerCategory } from '../../explainers/index';
 import SectionRenderer from './SectionRenderer';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
+import ContextBridge from '../contextBridge/ContextBridge';
+import { getBridgesForExplainer } from '../../data/contextBridges';
+import { usePageMeta } from '../../hooks/usePageMeta';
 
 const MODES = [
   { id: 'simple',    label: 'Simple',        hint: 'Plain language, no jargon.' },
@@ -213,6 +216,12 @@ const ExplainerPage = () => {
 
   useDocumentTitle(explainer ? explainer.title : null);
 
+  usePageMeta(explainer ? {
+    title: `${explainer.title} — Journal`,
+    description: explainer.promise,
+    canonical: `${typeof window !== 'undefined' ? window.location.origin : ''}/explained/${slug}`,
+  } : {});
+
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
@@ -265,6 +274,7 @@ const ExplainerPage = () => {
 
   const cat = explainerCategory(explainer);
   const activeMode = MODES.find((m) => m.id === mode) ?? MODES[0];
+  const bridges = getBridgesForExplainer(slug);
 
   return (
     <>
@@ -313,6 +323,16 @@ const ExplainerPage = () => {
             mode={mode}
           />
         </article>
+
+        {/* Context Bridge — relevant news stories (PRD §5.1) */}
+        {bridges.length > 0 && (
+          <section aria-label="Relevant current stories">
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--color-text-faint, currentColor)', opacity: 0.6, marginTop: '3rem', marginBottom: '0.25rem' }}>
+              Related coverage
+            </div>
+            {bridges.map((b) => <ContextBridge key={b.id} bridge={b} />)}
+          </section>
+        )}
 
         <BackLink to="/">Back to all explainers</BackLink>
       </Layout>
