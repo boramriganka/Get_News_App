@@ -23,6 +23,10 @@ import engineOfLearning from './posts/engineOfLearning';
 import backpropNinjaManual from './posts/backpropNinjaManual';
 import javascriptThisKeyword from './posts/javascriptThisKeyword';
 import figmaCanvasArchitecture from './posts/figmaCanvasArchitecture';
+import rustNoviceToConsultant from './posts/rustNoviceToConsultant';
+import pavlovianHack from './posts/pavlovianHack';
+import frontendArchitecturesAI from './posts/frontendArchitecturesAI';
+import greatDecoupling from './posts/greatDecoupling';
 
 const allExplainers = [
   howChatGPTWorks,
@@ -48,6 +52,10 @@ const allExplainers = [
   backpropNinjaManual,
   javascriptThisKeyword,
   figmaCanvasArchitecture,
+  rustNoviceToConsultant,
+  pavlovianHack,
+  frontendArchitecturesAI,
+  greatDecoupling,
 ].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;
