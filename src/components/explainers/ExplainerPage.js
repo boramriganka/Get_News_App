@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import styled from 'styled-components';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { getBySlug, explainerCategory } from '../../explainers/index';
@@ -167,6 +167,36 @@ const BackLink = styled(Link)`
   &:hover { color: ${({ theme }) => theme.accent}; }
 `;
 
+const BackToTop = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$visible'].includes(p),
+})`
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid ${({ theme }) => theme.border};
+  background: ${({ theme }) => theme.surface};
+  color: ${({ theme }) => theme.textSecondary};
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  opacity: ${({ $visible }) => ($visible ? 1 : 0)};
+  pointer-events: ${({ $visible }) => ($visible ? 'auto' : 'none')};
+  transition: opacity var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
+  z-index: 100;
+
+  &:hover {
+    color: ${({ theme }) => theme.accent};
+    border-color: ${({ theme }) => theme.accent};
+  }
+`;
+
 const ExplainerPage = () => {
   const { slug } = useParams();
   const explainer = getBySlug(slug);
@@ -174,13 +204,20 @@ const ExplainerPage = () => {
     try { return localStorage.getItem(STORAGE_KEY) || 'simple'; } catch { return 'simple'; }
   });
   const [progress, setProgress] = useState(0);
+  const [showTop, setShowTop] = useState(false);
   const articleRef = useRef(null);
 
   useDocumentTitle(explainer ? explainer.title : null);
 
   useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [slug]);
+
+  useEffect(() => {
     try { localStorage.setItem(STORAGE_KEY, mode); } catch {}
   }, [mode]);
+
+  const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), []);
 
   // Reading progress bar (PRD §2.6)
   useEffect(() => {
@@ -192,6 +229,7 @@ const ExplainerPage = () => {
       const scrolled = Math.max(0, viewH - top);
       const pct = Math.min(100, Math.round((scrolled / (height + viewH)) * 100));
       setProgress(pct);
+      setShowTop(window.scrollY > 300);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -205,6 +243,7 @@ const ExplainerPage = () => {
   return (
     <>
       <ProgressBar style={{ width: `${progress}%` }} aria-hidden="true" />
+      <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
       <Layout>
         <Breadcrumb>
           <Link to="/">Explainers</Link>
