@@ -3,7 +3,7 @@
 // Pipeline: direct fetch → Wayback Machine fallback → title+description fallback.
 // Summarisation: TF-IDF-style sentence scoring (frequency + title-boost + position).
 
-const { fetchHtml, extractText, isPaywalled, fetchWayback, extractParagraphs } = require('./_helpers');
+import { fetchHtml, extractText, isPaywalled, fetchWayback, extractParagraphs } from './_helpers.js';
 
 const STOPWORDS = new Set([
   'a','an','the','and','or','but','in','on','at','to','for','of','with',
@@ -64,7 +64,7 @@ function summarise(text, title = '') {
     .join('\n');
 }
 
-module.exports = async (req, res) => {
+export default async (req, res) => {
   const { url, title, description } = req.query;
 
   if (!url) {

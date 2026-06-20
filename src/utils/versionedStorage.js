@@ -49,6 +49,8 @@ export function createVersionedStorage({
   debounceMs = 300,
 }) {
   function load() {
+    // No localStorage during SSR — return the default silently.
+    if (typeof localStorage === 'undefined') return safeClone(fallback);
     try {
       const raw = localStorage.getItem(key);
       if (!raw) return safeClone(fallback);
