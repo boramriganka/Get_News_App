@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-06-20T11:47:23.581Z",
+  "updatedAt": "2026-06-20T14:26:00.491Z",
   "items": [
+    {
+      "id": "post_88138781d211",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-20",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Hide Secrets from AI Agents and NPM install using Airgap",
+          "url": "https://sauleau.com/notes/airgap-security-for-the-modern-ai-age.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+          "url": "https://arrowtsx.dev/bigger-models",
+          "source": "Hacker News"
+        },
+        {
+          "title": "LLMs Are Complicated Now",
+          "url": "https://ianbarber.blog/2026/06/19/llms-are-complicated-now",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Google workspace threatening to block Firefox access",
+          "url": "https://tales.fromprod.com/2026/169/google-workspace-threatening-to-block-firefox.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Hyundai buys Boston Dynamics, Atlas humanoid to be used at vehicle plant by 2028",
+          "url": "https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Norway imposes near ban on AI in elementary school",
+          "url": "https://www.reuters.com/technology/norway-imposes-near-ban-ai-elementary-school-2026-06-19",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "agents",
+        "llm",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 42 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, JavaScript, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Hide Secrets from AI Agents and NPM install using Airgap — 1 source, importance 0.74, on the JavaScript, AI agents beat.",
+            "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2 — 1 source, importance 0.65, on the LLMs beat.",
+            "LLMs Are Complicated Now — 1 source, importance 0.62, on the LLMs beat.",
+            "Google workspace threatening to block Firefox access — 1 source, importance 0.61, on the Browser internals beat.",
+            "Hyundai buys Boston Dynamics, Atlas humanoid to be used at vehicle plant by 2028 — 1 source, importance 0.36, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Hide Secrets from AI Agents and NPM install using Airgap",
+              "url": "https://sauleau.com/notes/airgap-security-for-the-modern-ai-age.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+              "url": "https://arrowtsx.dev/bigger-models",
+              "source": "Hacker News"
+            },
+            {
+              "title": "LLMs Are Complicated Now",
+              "url": "https://ianbarber.blog/2026/06/19/llms-are-complicated-now",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Google workspace threatening to block Firefox access",
+              "url": "https://tales.fromprod.com/2026/169/google-workspace-threatening-to-block-firefox.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Hyundai buys Boston Dynamics, Atlas humanoid to be used at vehicle plant by 2028",
+              "url": "https://startupfortune.com/hyundai-takes-full-control-of-boston-dynamics-as-softbank-exits-for-325-million",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Norway imposes near ban on AI in elementary school",
+              "url": "https://www.reuters.com/technology/norway-imposes-near-ban-ai-elementary-school-2026-06-19",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-20",
+      "createdAt": "2026-06-20T14:26:00.490Z",
+      "publishedAt": "2026-06-20T14:26:00.491Z",
+      "autoPublished": true
+    },
     {
       "id": "post_593f4034d941",
       "type": "signal",
@@ -6619,67 +6733,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_cf6902b44dd3",
-      "createdAt": "2026-06-17T21:48:15.410Z",
-      "publishedAt": "2026-06-17T21:48:15.410Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d81a7e7c77b5",
-      "type": "signal",
-      "title": "GPT‑NL: a sovereign language model for the Netherlands",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "GPT‑NL: a sovereign language model for the Netherlands",
-          "url": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GPT‑NL: a sovereign language model for the Netherlands",
-          "url": "https://news.ycombinator.com/item?id=48559188",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “GPT‑NL: a sovereign language model for the Netherlands”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (236 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT‑NL: a sovereign language model for the Netherlands",
-              "url": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GPT‑NL: a sovereign language model for the Netherlands",
-              "url": "https://news.ycombinator.com/item?id=48559188",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fa8cb6444333",
       "createdAt": "2026-06-17T21:48:15.410Z",
       "publishedAt": "2026-06-17T21:48:15.410Z",
       "autoPublished": true
