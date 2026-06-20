@@ -12,9 +12,9 @@ const handler = createRequestHandler(build, 'production');
 const INDEXABLE = [
   { route: '/', label: 'Homepage' },
   { route: '/blog', label: 'Blog home' },
-  // Individual slugs are dynamic; spot-check one.
-  { route: '/explained/how-does-chatgpt-work', label: 'Explainer (slug)' },
-  { route: '/blog/color-palette-tool', label: 'Blog post (slug)' },
+  // Individual slugs are dynamic; spot-check one known-good slug.
+  { route: '/explained/how-chatgpt-works', label: 'Explainer (slug)' },
+  { route: '/blog/custom-color-palette-a-local-first-color-tool', label: 'Blog post (slug)' },
 ];
 
 // Routes that should NOT be indexed (library, search, noindex).
