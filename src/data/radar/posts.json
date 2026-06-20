@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-06-20T07:35:30.754Z",
+  "updatedAt": "2026-06-20T09:16:44.238Z",
   "items": [
+    {
+      "id": "post_de841cf78153",
+      "type": "signal",
+      "title": "Google workspace threatening to block Firefox access",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Google workspace threatening to block Firefox access",
+          "url": "https://tales.fromprod.com/2026/169/google-workspace-threatening-to-block-firefox.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Google workspace threatening to block Firefox access",
+          "url": "https://news.ycombinator.com/item?id=48600345",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Google workspace threatening to block Firefox access”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (434 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Google workspace threatening to block Firefox access",
+              "url": "https://tales.fromprod.com/2026/169/google-workspace-threatening-to-block-firefox.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Google workspace threatening to block Firefox access",
+              "url": "https://news.ycombinator.com/item?id=48600345",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5ca8352616d8",
+      "createdAt": "2026-06-20T09:16:44.238Z",
+      "publishedAt": "2026-06-20T09:16:44.238Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_5565f5f9fa07",
+      "type": "signal",
+      "title": "Datasette Apps: Host custom HTML applications inside Datasette",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Datasette Apps: Host custom HTML applications inside Datasette",
+          "url": "https://simonwillison.net/2026/Jun/18/datasette-apps",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Datasette Apps: Host custom HTML applications inside Datasette",
+          "url": "https://news.ycombinator.com/item?id=48593731",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Datasette Apps: Host custom HTML applications inside Datasette”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (122 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Datasette Apps: Host custom HTML applications inside Datasette",
+              "url": "https://simonwillison.net/2026/Jun/18/datasette-apps",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Datasette Apps: Host custom HTML applications inside Datasette",
+              "url": "https://news.ycombinator.com/item?id=48593731",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ded97ae76597",
+      "createdAt": "2026-06-20T09:16:44.238Z",
+      "publishedAt": "2026-06-20T09:16:44.238Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_360153dbea3e",
+      "type": "signal",
+      "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+          "url": "https://arrowtsx.dev/bigger-models",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+          "url": "https://news.ycombinator.com/item?id=48600167",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (103 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+              "url": "https://arrowtsx.dev/bigger-models",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
+              "url": "https://news.ycombinator.com/item?id=48600167",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ee1090768ad5",
+      "createdAt": "2026-06-20T09:16:44.233Z",
+      "publishedAt": "2026-06-20T09:16:44.234Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b7766c1b352f",
       "type": "signal",
@@ -6449,162 +6632,6 @@
       "clusterId": "clu_f25b22d88903",
       "createdAt": "2026-06-17T19:52:09.011Z",
       "publishedAt": "2026-06-17T19:52:09.011Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9d8f724ec28b",
-      "type": "signal",
-      "title": "Rethinking Dataset Distillation for Classification: Do Distilled Sets Outperform Coresets?",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Rethinking Dataset Distillation for Classification: Do Distilled Sets Outperform Coresets?",
-          "url": "https://arxiv.org/abs/2606.18209v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Rethinking Dataset Distillation for Classification: Do Distilled Sets Outperform Coresets?”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Rethinking Dataset Distillation for Classification: Do Distilled Sets Outperform Coresets?",
-              "url": "https://arxiv.org/abs/2606.18209v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2cb31ec2af44",
-      "createdAt": "2026-06-17T19:52:09.011Z",
-      "publishedAt": "2026-06-17T19:52:09.012Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fa095e84783d",
-      "type": "signal",
-      "title": "CLI deployment limits removed",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "CLI deployment limits removed",
-          "url": "https://vercel.com/changelog/cli-deployment-limits-removed",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “CLI deployment limits removed”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CLI deployment limits removed",
-              "url": "https://vercel.com/changelog/cli-deployment-limits-removed",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_10bc0ce01066",
-      "createdAt": "2026-06-17T19:52:09.007Z",
-      "publishedAt": "2026-06-17T19:52:09.008Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e924dff8edaf",
-      "type": "signal",
-      "title": "Finite-Time Queue Peak Laws in Stochastic Networks: Logarithmic Scaling After Geometric Thresholds",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Finite-Time Queue Peak Laws in Stochastic Networks: Logarithmic Scaling After Geometric Thresholds",
-          "url": "https://arxiv.org/abs/2606.18218v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Finite-Time Queue Peak Laws in Stochastic Networks: Logarithmic Scaling After Geometric Thresholds”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Finite-Time Queue Peak Laws in Stochastic Networks: Logarithmic Scaling After Geometric Thresholds",
-              "url": "https://arxiv.org/abs/2606.18218v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_03f3c91d703a",
-      "createdAt": "2026-06-17T19:05:40.856Z",
-      "publishedAt": "2026-06-17T19:05:40.856Z",
       "autoPublished": true
     }
   ]
