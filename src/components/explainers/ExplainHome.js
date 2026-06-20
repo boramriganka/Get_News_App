@@ -129,7 +129,7 @@ const DemoLevels = styled.div`
   flex-wrap: wrap;
 `;
 
-const DemoLevelLabel = styled.label.withConfig({
+const DemoLevelBtn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
   font-family: var(--font-sans);
@@ -142,7 +142,10 @@ const DemoLevelLabel = styled.label.withConfig({
   cursor: pointer;
   transition: all var(--dur-fast) var(--ease-out);
 
-  input { position: absolute; opacity: 0; width: 0; height: 0; }
+  &:hover:not([aria-pressed="true"]) {
+    border-color: ${({ theme }) => theme.textMuted};
+    color: ${({ theme }) => theme.ink};
+  }
 `;
 
 const DemoContent = styled.p`
@@ -165,9 +168,9 @@ const DEMO_LEVELS = [
     content: 'A transformer-based language model trained with RLHF; at inference, it samples token distributions conditioned on a prompt, constrained by a system message and a safety classifier.',
   },
   {
-    id: 'interview',
-    label: 'Interview Prep',
-    content: 'ChatGPT uses a decoder-only transformer fine-tuned via reinforcement learning from human feedback (RLHF). Key trade-off: alignment improves safety but can reduce factual diversity.',
+    id: 'diagram',
+    label: 'Diagram',
+    content: 'Diagram mode puts the interactive visual first — minimal text, just the key steps. Every section is trimmed to two sentences so the concept lands quickly.',
   },
 ];
 
@@ -278,7 +281,7 @@ const FeaturedSection = styled.section`
 
 const FeaturedGrid = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 1px;
   background: ${({ theme }) => theme.border};
   border: 1px solid ${({ theme }) => theme.border};
@@ -645,6 +648,7 @@ const ExplainHome = () => {
                 src={leadStory.urlToImage}
                 alt=""
                 loading="eager"
+                fetchpriority="high"
                 width="1200"
                 height="525"
               />
@@ -718,18 +722,17 @@ const ExplainHome = () => {
         <DemoLabel>See how explanations work</DemoLabel>
         <DemoFieldset>
           <legend>Explanation level</legend>
-          <DemoLevels>
+          <DemoLevels role="group" aria-label="Explanation level">
             {DEMO_LEVELS.map((l) => (
-              <DemoLevelLabel key={l.id} $active={demoLevel === l.id}>
-                <input
-                  type="radio"
-                  name="demo-level"
-                  value={l.id}
-                  checked={demoLevel === l.id}
-                  onChange={() => setDemoLevel(l.id)}
-                />
+              <DemoLevelBtn
+                key={l.id}
+                type="button"
+                $active={demoLevel === l.id}
+                aria-pressed={demoLevel === l.id}
+                onClick={() => setDemoLevel(l.id)}
+              >
                 {l.label}
-              </DemoLevelLabel>
+              </DemoLevelBtn>
             ))}
           </DemoLevels>
         </DemoFieldset>

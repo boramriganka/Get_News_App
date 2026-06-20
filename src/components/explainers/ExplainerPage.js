@@ -9,9 +9,9 @@ import { getBridgesForExplainer } from '../../data/contextBridges';
 import { usePageMeta } from '../../hooks/usePageMeta';
 
 const MODES = [
-  { id: 'simple',    label: 'Simple',        hint: 'Plain language, no jargon.' },
-  { id: 'dev',       label: 'Technical',     hint: 'Accurate detail for developers.' },
-  { id: 'interview', label: 'Interview Prep', hint: 'Structured for technical interviews.' },
+  { id: 'simple',  label: 'Simple',    hint: 'Plain language, no jargon.' },
+  { id: 'dev',     label: 'Technical', hint: 'Accurate detail for developers.' },
+  { id: 'diagram', label: 'Diagram',   hint: 'Visual overview — minimal text, maximum clarity.' },
 ];
 
 const STORAGE_KEY = 'journal_reader_mode';
@@ -101,20 +101,18 @@ const Meta = styled.div`
   flex-wrap: wrap;
 `;
 
-const LevelFieldset = styled.fieldset`
-  border: none;
-  padding: 0;
+const LevelSelector = styled.div`
   margin: 0 0 2.5rem;
+`;
 
-  legend {
-    font-family: var(--font-mono);
-    font-size: var(--text-xs);
-    font-weight: 500;
-    letter-spacing: 0.10em;
-    text-transform: uppercase;
-    color: ${({ theme }) => theme.textSecondary};
-    margin-bottom: 0.75rem;
-  }
+const LevelLegend = styled.p`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-bottom: 0.75rem;
 `;
 
 const LevelOptions = styled.div`
@@ -123,13 +121,13 @@ const LevelOptions = styled.div`
   flex-wrap: wrap;
 `;
 
-const LevelLabel = styled.label.withConfig({
+const LevelBtn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   letter-spacing: 0.06em;
-  padding: 0.35rem 0.75rem;
+  padding: 0.35rem 0.85rem;
   border-radius: 999px;
   border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
   background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
@@ -139,11 +137,9 @@ const LevelLabel = styled.label.withConfig({
               background var(--dur-fast) var(--ease-out),
               color var(--dur-fast) var(--ease-out);
 
-  input[type="radio"] {
-    position: absolute;
-    opacity: 0;
-    width: 0;
-    height: 0;
+  &:hover:not([aria-pressed="true"]) {
+    border-color: ${({ theme }) => theme.borderStrong};
+    color: ${({ theme }) => theme.ink};
   }
 `;
 
@@ -631,24 +627,23 @@ const ExplainerPage = () => {
           <span>{new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
         </Meta>
 
-        <LevelFieldset>
-          <legend>Explanation level</legend>
+        <LevelSelector role="group" aria-label="Explanation level">
+          <LevelLegend>Explanation level</LevelLegend>
           <LevelOptions>
             {MODES.map((m) => (
-              <LevelLabel key={m.id} $active={mode === m.id}>
-                <input
-                  type="radio"
-                  name="level"
-                  value={m.id}
-                  checked={mode === m.id}
-                  onChange={() => setMode(m.id)}
-                />
+              <LevelBtn
+                key={m.id}
+                type="button"
+                $active={mode === m.id}
+                aria-pressed={mode === m.id}
+                onClick={() => setMode(m.id)}
+              >
                 {m.label}
-              </LevelLabel>
+              </LevelBtn>
             ))}
           </LevelOptions>
           <LevelHint>{activeMode.hint}</LevelHint>
-        </LevelFieldset>
+        </LevelSelector>
 
         <article ref={articleRef}>
           <SectionRenderer

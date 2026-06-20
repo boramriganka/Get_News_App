@@ -8,6 +8,16 @@ const resolveContent = (content, mode) => {
   return content[mode] || content.dev || content.simple || '';
 };
 
+// For diagram mode: take first N complete sentences from text
+const firstSentences = (text, n) => {
+  if (!text) return '';
+  const matches = text.match(/[^.!?]*[.!?]+/g);
+  if (!matches) return text;
+  return matches.slice(0, n).join(' ').trim();
+};
+
+const DIAGRAM_SKIP = new Set(['confusion', 'why', 'example', 'deeperDive']);
+
 const STEP_REGEXES = [
   /\(\d+\)\s*/g,
   /Step\s+\d+[:.]\s*/gi,
@@ -167,11 +177,26 @@ const SECTION_LABELS = {
 
 const SectionRenderer = ({ sections, interactiveId, mode }) => {
   const Interactive = interactiveId ? INTERACTIVES[interactiveId] : null;
+  const isDiagram = mode === 'diagram';
 
   return (
     <>
+      {/* Diagram mode: show interactive prominently first */}
+      {isDiagram && Interactive && (
+        <VisualWrapper>
+          <Suspense fallback={<SuspenseFallback>Loading interactive...</SuspenseFallback>}>
+            <Interactive />
+          </Suspense>
+        </VisualWrapper>
+      )}
+
       {sections.map((section, i) => {
+        // Diagram mode skips verbose prose sections
+        if (isDiagram && DIAGRAM_SKIP.has(section.type)) return null;
+
         if (section.type === 'visual') {
+          // Diagram mode already rendered the interactive above
+          if (isDiagram) return null;
           if (!Interactive) return null;
           return (
             <VisualWrapper key={i}>
@@ -183,6 +208,7 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
         }
 
         if (section.type === 'deeperDive') {
+          if (isDiagram) return null;
           return (
             <DeepDiveWrapper key={i}>
               <summary>+ Deeper dive</summary>
@@ -202,10 +228,13 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
           );
         }
 
-        const content = resolveContent(section.content, mode);
-        if (!content) return null;
+        // Diagram mode: use simple variant, truncated to 2 sentences
+        const resolvedMode = isDiagram ? 'simple' : mode;
+        const rawContent = resolveContent(section.content, resolvedMode);
+        if (!rawContent) return null;
+        const content = isDiagram ? firstSentences(rawContent, 2) : rawContent;
         const label = SECTION_LABELS[section.type];
-        const parsed = parseSteps(content);
+        const parsed = isDiagram ? null : parseSteps(content);
 
         return (
           <SectionBlock key={i}>

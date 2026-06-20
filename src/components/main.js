@@ -216,10 +216,13 @@ const Main = () => {
   useEffect(() => {
     let active = true;
     setLoading(true);
+    // Safety: force-clear loading after 12s in case fetch chain hangs
+    const safety = setTimeout(() => { if (active) setLoading(false); }, 12000);
     dispatch(fetchAggregatedNews()).finally(() => {
+      clearTimeout(safety);
       if (active) setLoading(false);
     });
-    return () => { active = false; };
+    return () => { active = false; clearTimeout(safety); };
   }, [dispatch]);
 
   const rawArticles = customNewsSelector.customNews;

@@ -20,12 +20,18 @@ function dedupeByUrl(articles) {
   return out;
 }
 
+const fetchWithTimeout = (url, ms = 8000) => {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  return fetch(url, { signal: ctrl.signal }).finally(() => clearTimeout(timer));
+};
+
 // Fetches all categories concurrently, merges, dedupes, assigns stable _id, and
 // shuffles once so no single source dominates the top of the feed. Resolves to
 // the aggregated article array (also dispatched into the CustomSearch slice).
 export const fetchAggregatedNews = () => async (dispatch) => {
   const requests = CATEGORIES.map((category) =>
-    fetch(`/api/news?endpoint=top-headlines&country=us&category=${category}&pageSize=100`)
+    fetchWithTimeout(`/api/news?endpoint=top-headlines&country=us&category=${category}&pageSize=100`)
       .then((res) => res.json())
       .then((data) => (data.status === 'ok' && Array.isArray(data.articles)
         ? data.articles.map((a) => ({ ...a, category }))

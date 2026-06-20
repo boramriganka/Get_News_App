@@ -795,7 +795,13 @@ const ArticleDetail = () => {
       {/* Hero image */}
       {activeArticle.urlToImage && (
         <HeroImg>
-          <ImageWithFallback src={activeArticle.urlToImage} alt="" />
+          <ImageWithFallback
+            src={activeArticle.urlToImage}
+            alt=""
+            priority
+            width={1200}
+            height={675}
+          />
         </HeroImg>
       )}
 

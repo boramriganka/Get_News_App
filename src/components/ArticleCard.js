@@ -343,6 +343,9 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
             src={article.urlToImage}
             alt=""
             className="card-image"
+            priority={variant === 'hero'}
+            width={variant === 'hero' ? 800 : 400}
+            height={variant === 'hero' ? 533 : 250}
           />
         </ImageContainer>
         <Content variant={variant}>
