@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useCallback } from 'react';
 import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
 import blogPosts, { AUTHOR, getPostBySlug, formatPostDate, postReadingTime } from '../../data/blogPosts';
@@ -18,6 +18,34 @@ const ProgressBar = styled.div.withConfig({
   background: ${({ theme }) => theme.accent};
   z-index: 2001;
   transition: width 0.1s linear;
+`;
+
+const BackToTop = styled.button.withConfig({
+  shouldForwardProp: (p) => !['$visible'].includes(p),
+})`
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  border: 1px solid ${({ theme }) => theme.border};
+  background: ${({ theme }) => theme.surface};
+  color: ${({ theme }) => theme.textSecondary};
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  opacity: ${({ $visible }) => ($visible ? 1 : 0)};
+  pointer-events: ${({ $visible }) => ($visible ? 'auto' : 'none')};
+  transition: opacity 0.2s, color 0.2s, border-color 0.2s;
+  z-index: 100;
+
+  &:hover {
+    color: ${({ theme }) => theme.accent};
+    border-color: ${({ theme }) => theme.accent};
+  }
 `;
 
 const Layout = styled.div`
@@ -341,6 +369,7 @@ const BlogPost = () => {
   const post = getPostBySlug(slug);
   const [progress, setProgress] = useState(0);
   const [activeHeading, setActiveHeading] = useState('');
+  const [showTop, setShowTop] = useState(false);
 
   const headings = post
     ? post.content.filter((b) => b.type === 'h2').map((b) => b.text)
@@ -354,10 +383,13 @@ const BlogPost = () => {
     const onScroll = () => {
       const total = document.documentElement.scrollHeight - window.innerHeight;
       setProgress(total > 0 ? Math.min(100, (window.scrollY / total) * 100) : 0);
+      setShowTop(window.scrollY > 300);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), []);
 
   // Highlight the section currently in view in the table of contents
   useEffect(() => {
@@ -398,6 +430,7 @@ const BlogPost = () => {
   return (
     <>
       <ProgressBar $progress={progress} />
+      <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
       <Layout>
         <TocAside>
           {headings.length > 0 && (
