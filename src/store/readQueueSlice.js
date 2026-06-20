@@ -1,7 +1,8 @@
 import { createSlice } from '@reduxjs/toolkit';
+import { safeGetJSON } from '../utils/versionedStorage';
 
 const initialState = {
-  items: JSON.parse(localStorage.getItem('journal_read_queue')) || [],
+  items: safeGetJSON('journal_read_queue', []) || [],
 };
 
 const readQueueSlice = createSlice({
