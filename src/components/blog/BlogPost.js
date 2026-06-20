@@ -3,6 +3,7 @@ import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
 import blogPosts, { AUTHOR, getPostBySlug, formatPostDate, postReadingTime } from '../../data/blogPosts';
 import RelatedPosts from './RelatedPosts';
+import { usePageMeta } from '../../hooks/usePageMeta';
 
 export const headingId = (text) =>
   text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -374,6 +375,12 @@ const BlogPost = () => {
   const headings = post
     ? post.content.filter((b) => b.type === 'h2').map((b) => b.text)
     : [];
+
+  usePageMeta(post ? {
+    title: `${post.title} — Mriganka Bora`,
+    description: post.excerpt,
+    canonical: `${typeof window !== 'undefined' ? window.location.origin : ''}/blog/${slug}`,
+  } : {});
 
   useEffect(() => {
     window.scrollTo(0, 0);

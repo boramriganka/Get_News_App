@@ -5,11 +5,8 @@ import { useSelector, useDispatch } from 'react-redux';
 import { CATEGORIES } from '../../explainers/categories';
 import allExplainers, { getFeatured } from '../../explainers/index';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
-import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { fetchAggregatedNews } from '../../actions/fetch_aggregated_news';
 import { usePageMeta } from '../../hooks/usePageMeta';
-
-useDocumentTitle.displayName = 'useDocumentTitle';
 
 // ── Page ─────────────────────────────────────────────────────────────────────
 

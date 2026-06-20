@@ -2,6 +2,7 @@ import { Menu, MenuItem, IconButton, Tooltip } from './ui/primitives';
 import { BookmarkBorderIcon, BookmarkIcon, WatchLaterOutlinedIcon, WatchLaterIcon, MoreVertIcon } from './ui/icons';
 import React, { useState } from 'react';
 import styled from 'styled-components';
+import SourceIcon from './SourceIcon';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import ImageWithFallback from './ImageWithFallback';
@@ -328,6 +329,11 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
         </ImageContainer>
         <Content variant={variant}>
           <Meta>
+            <SourceIcon
+              name={article.source?.name}
+              id={article.source?.id}
+              size={14}
+            />
             <span>{article.source?.name || 'News'}</span>
             <span className="dot" />
             <span>{readingTime} min read</span>
