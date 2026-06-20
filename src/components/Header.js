@@ -1,14 +1,10 @@
+import { Badge } from './ui/primitives';
+import { SearchIcon, BookmarkBorderIcon, BookmarkIcon, CloseIcon, MenuIcon } from './ui/icons';
 import React, { useEffect, useRef, useState } from 'react';
 import styled from 'styled-components';
 import { Link, useLocation } from 'react-router-dom';
 import Toggle from './Toggler';
-import SearchIcon from '@mui/icons-material/Search';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
-import BookmarkIcon from '@mui/icons-material/Bookmark';
-import CloseIcon from '@mui/icons-material/Close';
-import MenuIcon from '@mui/icons-material/Menu';
 import { useSelector } from 'react-redux';
-import Badge from '@mui/material/Badge';
 import GlobalSearchResults from './GlobalSearchResults';
 
 const NavContainer = styled.nav.withConfig({

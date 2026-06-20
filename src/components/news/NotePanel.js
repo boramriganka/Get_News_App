@@ -1,7 +1,7 @@
+import { CloseIcon } from '../ui/icons';
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import styled from 'styled-components';
 import { useDispatch, useSelector } from 'react-redux';
-import CloseIcon from '@mui/icons-material/Close';
 import { saveNote, selectNoteForArticle } from '../../store/notesSlice';
 import { deriveArticleId } from '../../utils/articleId';
 

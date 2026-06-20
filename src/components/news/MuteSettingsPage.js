@@ -1,7 +1,7 @@
+import { RemoveCircleOutlineIcon } from '../ui/icons';
 import React from 'react';
 import styled from 'styled-components';
 import { useSelector, useDispatch } from 'react-redux';
-import RemoveCircleOutlineIcon from '@mui/icons-material/RemoveCircleOutline';
 import { selectMuteItems, unmute, clearAllMutes } from '../../store/muteFiltersSlice';
 import { showToast } from '../../store/toastSlice';
 

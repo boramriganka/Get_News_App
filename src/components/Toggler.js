@@ -1,7 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import Brightness4Icon from '@mui/icons-material/Brightness4';
-import Brightness7Icon from '@mui/icons-material/Brightness7';
+import { Brightness4Icon, Brightness7Icon } from './ui/icons';
 
 const ToggleContainer = styled.button`
   background: transparent;

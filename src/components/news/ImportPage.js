@@ -1,7 +1,7 @@
+import { UploadFileIcon } from '../ui/icons';
 import React, { useState, useRef } from 'react';
 import styled from 'styled-components';
 import { useDispatch } from 'react-redux';
-import UploadFileIcon from '@mui/icons-material/UploadFile';
 import { parseArchive } from '../../utils/importArchive';
 import { addToQueue } from '../../store/readQueueSlice';
 import { saveNote } from '../../store/notesSlice';

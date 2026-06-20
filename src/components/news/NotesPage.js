@@ -1,12 +1,9 @@
+import { Menu, MenuItem, Button } from '../ui/primitives';
+import { FileDownloadIcon, DeleteOutlineIcon } from '../ui/icons';
 import React, { useState, useMemo } from 'react';
 import styled from 'styled-components';
 import { useSelector, useDispatch } from 'react-redux';
 import { Link } from 'react-router-dom';
-import Menu from '@mui/material/Menu';
-import MenuItem from '@mui/material/MenuItem';
-import Button from '@mui/material/Button';
-import FileDownloadIcon from '@mui/icons-material/FileDownload';
-import DeleteOutlineIcon from '@mui/icons-material/DeleteOutline';
 import { selectNotes, deleteNote } from '../../store/notesSlice';
 import { selectHighlights, deleteHighlight } from '../../store/highlightsSlice';
 import { showToast } from '../../store/toastSlice';

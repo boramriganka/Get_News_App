@@ -1,7 +1,7 @@
+import { BookmarkBorderIcon } from './ui/icons';
 import React from 'react';
 import styled from 'styled-components';
 import { useNavigate } from 'react-router-dom';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
 
 const Container = styled.div`
   display: flex;

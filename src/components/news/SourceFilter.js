@@ -1,7 +1,7 @@
+import { Popover } from '../ui/primitives';
+import { FilterListIcon } from '../ui/icons';
 import React, { useState, useMemo } from 'react';
 import styled from 'styled-components';
-import Popover from '@mui/material/Popover';
-import FilterListIcon from '@mui/icons-material/FilterList';
 
 const TriggerBtn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),

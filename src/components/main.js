@@ -1,3 +1,5 @@
+import { Popover, Typography } from './ui/primitives';
+import { InfoIcon, AccessTimeIcon, SortIcon } from './ui/icons';
 import React, { useState, useEffect, useMemo } from 'react';
 import { useSelector, useDispatch } from "react-redux";
 import { fetchAggregatedNews } from "../actions/fetch_aggregated_news";
@@ -12,11 +14,6 @@ import styled from 'styled-components';
 import ArticleCard from './ArticleCard';
 import SkeletonCard from './SkeletonCard';
 import SourceFilter from './news/SourceFilter';
-import InfoIcon from '@mui/icons-material/Info';
-import AccessTimeIcon from '@mui/icons-material/AccessTime';
-import SortIcon from '@mui/icons-material/Sort';
-import Popover from '@mui/material/Popover';
-import Typography from '@mui/material/Typography';
 import { Link } from 'react-router-dom';
 
 const BATCH = 24; // articles rendered per lazy-load increment

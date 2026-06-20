@@ -1,6 +1,6 @@
+import { Popover } from '../ui/primitives';
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import Popover from '@mui/material/Popover';
 import { BIAS_MAP } from '../../data/sourceBias';
 import { FEATURES } from '../../config/features';
 

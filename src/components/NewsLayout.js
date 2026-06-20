@@ -1,8 +1,8 @@
+import { Badge } from './ui/primitives';
 import React from 'react';
 import styled from 'styled-components';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useSelector } from 'react-redux';
-import Badge from '@mui/material/Badge';
 import { FEATURES } from '../config/features';
 
 const SectionBar = styled.div`

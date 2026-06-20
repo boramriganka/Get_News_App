@@ -1,16 +1,9 @@
+import { Menu, MenuItem, IconButton, Tooltip } from './ui/primitives';
+import { BookmarkBorderIcon, BookmarkIcon, WatchLaterOutlinedIcon, WatchLaterIcon, MoreVertIcon } from './ui/icons';
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
-import BookmarkIcon from '@mui/icons-material/Bookmark';
-import WatchLaterOutlinedIcon from '@mui/icons-material/WatchLaterOutlined';
-import WatchLaterIcon from '@mui/icons-material/WatchLater';
-import MoreVertIcon from '@mui/icons-material/MoreVert';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import Menu from '@mui/material/Menu';
-import MenuItem from '@mui/material/MenuItem';
-import IconButton from '@mui/material/IconButton';
-import Tooltip from '@mui/material/Tooltip';
 import ImageWithFallback from './ImageWithFallback';
 import { estimateFeedReadTime } from '../utils/readingTime';
 import { addToQueue, removeFromQueue } from '../store/readQueueSlice';

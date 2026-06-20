@@ -1,11 +1,8 @@
+import { BookmarkBorderIcon, BookmarkIcon, ShareIcon, EditNoteIcon } from './ui/icons';
 import React, { useEffect, useState, useMemo, useRef } from 'react';
 import styled, { keyframes, css } from 'styled-components';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
-import BookmarkIcon from '@mui/icons-material/Bookmark';
-import ShareIcon from '@mui/icons-material/Share';
-import EditNoteIcon from '@mui/icons-material/EditNote';
 import { Link } from 'react-router-dom';
 import ImageWithFallback from './ImageWithFallback';
 import { BIAS_MAP } from '../data/sourceBias';

@@ -1,7 +1,7 @@
+import { FormatQuoteIcon } from '../ui/icons';
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import styled from 'styled-components';
 import { useDispatch } from 'react-redux';
-import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
 import { addHighlight } from '../../store/highlightsSlice';
 import { showToast } from '../../store/toastSlice';
 
