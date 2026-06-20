@@ -8,12 +8,61 @@ const resolveContent = (content, mode) => {
   return content[mode] || content.dev || content.simple || '';
 };
 
+const STEP_REGEXES = [
+  /\(\d+\)\s*/g,
+  /Step\s+\d+[:.]\s*/gi,
+  /Stage\s+\d+[:.]\s*/gi,
+  /Rule\s+\d+\s*[-:.]\s*/gi,
+  /Phase\s+\d+[:.]\s*/gi,
+];
+
+const parseSteps = (text) => {
+  for (const regex of STEP_REGEXES) {
+    regex.lastIndex = 0;
+    const matches = [...text.matchAll(regex)];
+    if (matches.length < 2) continue;
+    regex.lastIndex = 0;
+    const parts = text.split(regex).map((s) => s.trim()).filter((s) => s.length > 0);
+    if (parts.length < 2) continue;
+    const firstMatchIndex = matches[0].index;
+    const hasIntro = firstMatchIndex > 0;
+    const intro = hasIntro ? parts[0] : null;
+    const items = hasIntro ? parts.slice(1) : parts;
+    if (items.length >= 2) return { intro, items };
+  }
+  return null;
+};
+
 const Prose = styled.p`
   font-family: var(--font-read);
   font-size: 1.05rem;
   line-height: 1.75;
   color: ${({ theme }) => theme.text};
   margin: 0;
+`;
+
+const ProseIntro = styled.p`
+  font-family: var(--font-read);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: ${({ theme }) => theme.text};
+  margin: 0 0 0.75rem;
+`;
+
+const StepList = styled.ol`
+  font-family: var(--font-read);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: ${({ theme }) => theme.text};
+  margin: 0;
+  padding-left: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+`;
+
+const StepItem = styled.li`
+  padding-left: 0.25rem;
 `;
 
 const SectionBlock = styled.div`
@@ -123,13 +172,12 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
     <>
       {sections.map((section, i) => {
         if (section.type === 'visual') {
+          if (!Interactive) return null;
           return (
             <VisualWrapper key={i}>
-              {Interactive ? (
-                <Suspense fallback={<SuspenseFallback>Loading interactive...</SuspenseFallback>}>
-                  <Interactive />
-                </Suspense>
-              ) : null}
+              <Suspense fallback={<SuspenseFallback>Loading interactive...</SuspenseFallback>}>
+                <Interactive />
+              </Suspense>
             </VisualWrapper>
           );
         }
@@ -157,11 +205,21 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
         const content = resolveContent(section.content, mode);
         if (!content) return null;
         const label = SECTION_LABELS[section.type];
+        const parsed = parseSteps(content);
 
         return (
           <SectionBlock key={i}>
             {label && <SectionLabel>{label}</SectionLabel>}
-            <Prose>{content}</Prose>
+            {parsed ? (
+              <>
+                {parsed.intro && <ProseIntro>{parsed.intro}</ProseIntro>}
+                <StepList>
+                  {parsed.items.map((item, j) => <StepItem key={j}>{item}</StepItem>)}
+                </StepList>
+              </>
+            ) : (
+              <Prose>{content}</Prose>
+            )}
           </SectionBlock>
         );
       })}
