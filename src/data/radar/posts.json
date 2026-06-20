@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-06-20T14:55:15.308Z",
+  "updatedAt": "2026-06-20T15:45:13.980Z",
   "items": [
+    {
+      "id": "post_0908424a24db",
+      "type": "signal",
+      "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-20/ubisoft-co-founder-claude-guillemot-dies-in-air-crash-at-age-69",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Ubisoft co-founder Claude Guillemot has died in a plane crash",
+          "url": "https://news.ycombinator.com/item?id=48609373",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ubisoft co-founder Claude Guillemot has died in a plane crash”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (17 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
+              "url": "https://www.bloomberg.com/news/articles/2026-06-20/ubisoft-co-founder-claude-guillemot-dies-in-air-crash-at-age-69",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Ubisoft co-founder Claude Guillemot has died in a plane crash",
+              "url": "https://news.ycombinator.com/item?id=48609373",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_32e3ad932147",
+      "createdAt": "2026-06-20T15:45:13.975Z",
+      "publishedAt": "2026-06-20T15:45:13.977Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3afc82f8490c",
       "type": "signal",
@@ -6684,67 +6745,6 @@
       "clusterId": "clu_8dcd3816a175",
       "createdAt": "2026-06-17T22:44:50.929Z",
       "publishedAt": "2026-06-17T22:44:50.930Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6e02a5371ed5",
-      "type": "signal",
-      "title": "SpaceX Is Buying Cursor",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "SpaceX Is Buying Cursor",
-          "url": "https://www.bbc.com/news/articles/cvgd5g7d7gyo",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: SpaceX Is Buying Cursor",
-          "url": "https://news.ycombinator.com/item?id=48554215",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “SpaceX Is Buying Cursor”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (219 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SpaceX Is Buying Cursor",
-              "url": "https://www.bbc.com/news/articles/cvgd5g7d7gyo",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: SpaceX Is Buying Cursor",
-              "url": "https://news.ycombinator.com/item?id=48554215",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_44e4d5028f09",
-      "createdAt": "2026-06-17T22:44:50.925Z",
-      "publishedAt": "2026-06-17T22:44:50.925Z",
       "autoPublished": true
     }
   ]
