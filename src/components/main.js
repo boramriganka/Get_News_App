@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { useSelector, useDispatch } from "react-redux";
 import { fetchAggregatedNews } from "../actions/fetch_aggregated_news";
 import { applyMuteFilters } from '../utils/applyMuteFilters';
@@ -138,15 +138,33 @@ const LengthBtn = styled(SortBtn)`
   font-size: 0.68rem;
 `;
 
-const Sentinel = styled.div`
-  height: 1px;
+const LoadMoreBtn = styled.button`
+  display: block;
+  margin: 3rem auto 0;
+  padding: 0.75rem 2.5rem;
+  background: transparent;
+  border: 1px solid ${({ theme }) => theme.border};
+  color: ${({ theme }) => theme.text};
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-out),
+              background var(--dur-fast) var(--ease-out);
+
+  &:hover {
+    border-color: ${({ theme }) => theme.text};
+    background: ${({ theme }) => theme.surface};
+  }
 `;
 
-const LoadingMore = styled.div`
+const CaughtUp = styled.p`
   text-align: center;
   padding: 2.5rem 0;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
@@ -189,7 +207,6 @@ const Main = () => {
   const [anchorEl, setAnchorEl] = useState(null);
   const [selectedSources, setSelectedSources] = useState(new Set());
   const [visibleCount, setVisibleCount] = useState(BATCH);
-  const sentinelRef = useRef(null);
 
   const open = Boolean(anchorEl);
 
@@ -252,22 +269,6 @@ const Main = () => {
   );
   const hasMore = visibleCount < articles.length;
 
-  // Infinite scroll: grow the window as the sentinel enters the viewport.
-  useEffect(() => {
-    if (!hasMore) return undefined;
-    const el = sentinelRef.current;
-    if (!el) return undefined;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting) {
-          setVisibleCount((c) => c + BATCH);
-        }
-      },
-      { rootMargin: '600px' }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [hasMore, visibleArticles.length]);
 
   return (
     <PageContainer>
@@ -351,11 +352,12 @@ const Main = () => {
               />
             ))}
           </Grid>
-          {hasMore && (
-            <>
-              <Sentinel ref={sentinelRef} />
-              <LoadingMore>Loading more stories…</LoadingMore>
-            </>
+          {hasMore ? (
+            <LoadMoreBtn type="button" onClick={() => setVisibleCount((c) => c + BATCH)}>
+              Load more stories
+            </LoadMoreBtn>
+          ) : (
+            articles.length > 0 && <CaughtUp>You're caught up</CaughtUp>
           )}
         </>
       ) : rawArticles.length > 0 ? (

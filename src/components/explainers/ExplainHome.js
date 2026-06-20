@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
 import { CATEGORIES } from '../../explainers/categories';
@@ -8,108 +8,241 @@ import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 
 useDocumentTitle.displayName = 'useDocumentTitle';
 
+// ── Page ─────────────────────────────────────────────────────────────────────
+
 const Page = styled.div`
   max-width: 1200px;
   margin: 0 auto;
-  padding: 3rem 1.5rem 5rem;
+  padding: 0 1.5rem 5rem;
 `;
 
-const Hero = styled.div`
-  padding: 2rem 0 3.5rem;
+// ── Hero (PRD §3.2) ──────────────────────────────────────────────────────────
+
+const Hero = styled.section`
+  padding: 4rem 0 3.5rem;
   border-bottom: 1px solid ${({ theme }) => theme.border};
   margin-bottom: 3.5rem;
 `;
 
-const HeroEyebrow = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.accent};
-  margin-bottom: 1rem;
-`;
-
 const HeroTitle = styled.h1`
   font-family: var(--font-serif);
-  font-size: clamp(2.4rem, 6vw, 4.5rem);
-  font-weight: 460;
-  letter-spacing: -0.03em;
-  line-height: 1.04;
-  color: ${({ theme }) => theme.text};
-  max-width: 16ch;
+  font-size: var(--text-4xl);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  color: ${({ theme }) => theme.ink};
+  max-width: 18ch;
   margin: 0 0 1.5rem;
-
-  em {
-    font-style: italic;
-    color: ${({ theme }) => theme.accent};
-  }
 `;
 
 const HeroSub = styled.p`
   font-family: var(--font-read);
-  font-size: 1.1rem;
-  color: ${({ theme }) => theme.textSecondary};
-  line-height: 1.65;
+  font-size: var(--text-lg);
+  font-style: italic;
+  color: ${({ theme }) => theme.textMuted};
+  line-height: 1.6;
   max-width: 52ch;
+  margin: 0 0 2.5rem;
 `;
+
+const HeroActions = styled.div`
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+`;
+
+const PrimaryBtn = styled(Link)`
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  background: ${({ theme }) => theme.ink};
+  color: ${({ theme }) => theme.textInverse};
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 2px solid ${({ theme }) => theme.ink};
+  transition: background var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
+
+  &:hover, &:focus-visible {
+    background: transparent;
+    color: ${({ theme }) => theme.ink};
+  }
+`;
+
+const SecondaryBtn = styled(Link)`
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  background: transparent;
+  color: ${({ theme }) => theme.ink};
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 2px solid ${({ theme }) => theme.ink};
+  transition: background var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
+
+  &:hover, &:focus-visible {
+    background: ${({ theme }) => theme.ink};
+    color: ${({ theme }) => theme.textInverse};
+  }
+`;
+
+// ── Level demo (PRD §3.3) ────────────────────────────────────────────────────
+
+const DemoSection = styled.section`
+  margin-bottom: 4rem;
+  padding: 2rem;
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 8px;
+  background: ${({ theme }) => theme.paperSoft};
+`;
+
+const DemoLabel = styled.p`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textMuted};
+  margin-bottom: 1rem;
+`;
+
+const DemoFieldset = styled.fieldset`
+  border: none;
+  padding: 0;
+  margin: 0 0 1rem;
+
+  legend {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden; clip: rect(0,0,0,0);
+    white-space: nowrap;
+  }
+`;
+
+const DemoLevels = styled.div`
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+`;
+
+const DemoLevelLabel = styled.label.withConfig({
+  shouldForwardProp: (p) => !['$active'].includes(p),
+})`
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
+  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  color: ${({ theme, $active }) => $active ? theme.body : theme.textSecondary};
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease-out);
+
+  input { position: absolute; opacity: 0; width: 0; height: 0; }
+`;
+
+const DemoContent = styled.p`
+  font-family: var(--font-read);
+  font-size: var(--text-lg);
+  line-height: 1.65;
+  color: ${({ theme }) => theme.ink};
+  transition: opacity var(--dur-fast) var(--ease-out);
+`;
+
+const DEMO_LEVELS = [
+  {
+    id: 'simple',
+    label: 'Simple',
+    content: 'ChatGPT is a very convincing autocomplete engine — it predicts the next word so well that the result reads like human writing.',
+  },
+  {
+    id: 'technical',
+    label: 'Technical',
+    content: 'A transformer-based language model trained with RLHF; at inference, it samples token distributions conditioned on a prompt, constrained by a system message and a safety classifier.',
+  },
+  {
+    id: 'interview',
+    label: 'Interview Prep',
+    content: 'ChatGPT uses a decoder-only transformer fine-tuned via reinforcement learning from human feedback (RLHF). Key trade-off: alignment improves safety but can reduce factual diversity.',
+  },
+];
+
+// ── Browse topics (PRD §3.5) ─────────────────────────────────────────────────
 
 const SectionLabel = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: var(--text-xs);
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.5rem;
 `;
 
-const CategoryGrid = styled.div`
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 1px;
-  background: ${({ theme }) => theme.border};
-  border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 12px;
-  overflow: hidden;
-  margin-bottom: 4rem;
+const TopicList = styled.ul`
+  list-style: none;
+  padding: 0;
+  margin: 0 0 4rem;
 `;
 
-const CategoryCard = styled(Link)`
+const TopicRow = styled.li`
+  border-top: 1px solid ${({ theme }) => theme.border};
+
+  &:last-child { border-bottom: 1px solid ${({ theme }) => theme.border}; }
+`;
+
+const TopicLink = styled(Link)`
   display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: 1.25rem 1.5rem;
-  background: ${({ theme }) => theme.body};
-  transition: background 0.2s;
+  align-items: baseline;
+  gap: 2rem;
+  padding: var(--sp-4) 0;
+  text-decoration: none;
+  color: inherit;
 
-  &:hover {
-    background: ${({ theme }) => theme.surface};
+  &:hover .topic-arrow,
+  &:focus-visible .topic-arrow {
+    transform: translateX(4px);
+  }
+
+  @media (max-width: 600px) {
+    flex-wrap: wrap;
+    gap: 0.25rem;
   }
 `;
 
-const CategoryName = styled.h2`
+const TopicName = styled.span`
   font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-size: var(--text-xl);
   font-weight: 500;
-  letter-spacing: -0.01em;
-  color: ${({ theme }) => theme.text};
-  margin: 0;
+  color: ${({ theme }) => theme.ink};
+  flex: 0 0 auto;
+  min-width: 12ch;
 `;
 
-const CategoryCount = styled.span`
+const TopicBlurb = styled.span`
+  font-size: var(--text-base);
+  color: ${({ theme }) => theme.textMuted};
+  flex: 1;
+`;
+
+const TopicCount = styled.span`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: ${({ theme }) => theme.accent};
-  letter-spacing: 0.06em;
+  font-size: var(--text-xs);
+  color: ${({ theme }) => theme.textFaint};
+  white-space: nowrap;
 `;
 
-const CategoryBlurb = styled.p`
-  font-size: 0.88rem;
-  color: ${({ theme }) => theme.textSecondary};
-  line-height: 1.5;
-  margin: 0;
+const TopicArrow = styled.span`
+  font-size: 1.1rem;
+  color: ${({ theme }) => theme.textMuted};
+  transition: transform var(--dur-fast) var(--ease-out);
+  flex-shrink: 0;
 `;
+
+// ── Featured (kept from original) ───────────────────────────────────────────
 
 const FeaturedSection = styled.section`
   margin-bottom: 4rem;
@@ -121,7 +254,7 @@ const FeaturedGrid = styled.div`
   gap: 1px;
   background: ${({ theme }) => theme.border};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 12px;
+  border-radius: 8px;
   overflow: hidden;
 `;
 
@@ -129,18 +262,16 @@ const FeaturedCard = styled(Link)`
   display: block;
   padding: 1.5rem;
   background: ${({ theme }) => theme.body};
-  transition: background 0.2s;
+  transition: background var(--dur-fast) var(--ease-out);
 
-  &:hover {
-    background: ${({ theme }) => theme.surface};
-  }
+  &:hover { background: ${({ theme }) => theme.surface}; }
 `;
 
 const CardCategory = styled.span`
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: var(--text-xs);
   font-weight: 500;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.10em;
   text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   display: block;
@@ -149,7 +280,7 @@ const CardCategory = styled.span`
 
 const CardTitle = styled.h3`
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: var(--text-xl);
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.2;
@@ -158,21 +289,21 @@ const CardTitle = styled.h3`
 `;
 
 const CardMeta = styled.div`
-  display: flex;
-  gap: 0.75rem;
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.06em;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 0.6rem;
 `;
 
 const CardPromise = styled.p`
-  font-size: 0.88rem;
+  font-size: var(--text-sm);
   color: ${({ theme }) => theme.textSecondary};
   line-height: 1.5;
   margin: 0;
 `;
+
+// ── All explainers list ──────────────────────────────────────────────────────
 
 const AllSection = styled.section``;
 
@@ -181,7 +312,7 @@ const AllGrid = styled.div`
   gap: 1px;
   background: ${({ theme }) => theme.border};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 12px;
+  border-radius: 8px;
   overflow: hidden;
 `;
 
@@ -191,16 +322,23 @@ const AllCard = styled(Link)`
   gap: 1.5rem;
   padding: 1rem 1.5rem;
   background: ${({ theme }) => theme.body};
-  transition: background 0.2s;
+  transition: background var(--dur-fast) var(--ease-out);
 
-  &:hover {
-    background: ${({ theme }) => theme.surface};
-  }
+  &:hover { background: ${({ theme }) => theme.surface}; }
 
   @media (max-width: 480px) {
     flex-direction: column;
     gap: 0.35rem;
   }
+`;
+
+const AllCat = styled.span`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.accent};
+  min-width: 80px;
 `;
 
 const AllTitle = styled.span`
@@ -210,59 +348,97 @@ const AllTitle = styled.span`
   flex: 1;
 `;
 
-const AllCat = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.accent};
-  min-width: 80px;
-`;
-
 const AllMeta = styled.span`
   font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-size: var(--text-xs);
   color: ${({ theme }) => theme.textSecondary};
   white-space: nowrap;
 `;
 
+// ── Helpers ──────────────────────────────────────────────────────────────────
+
 const getCategoryCount = (catId) => allExplainers.filter((e) => e.category === catId).length;
 const getCategoryName = (catId) => CATEGORIES.find((c) => c.id === catId)?.short || catId;
 
+// ── Component ────────────────────────────────────────────────────────────────
+
 const ExplainHome = () => {
   const featured = getFeatured();
-  const heroRef = useScrollReveal();
   const featuredRef = useScrollReveal();
   const allRef = useScrollReveal();
+  const [demoLevel, setDemoLevel] = useState('simple');
+  const activeDemo = DEMO_LEVELS.find((l) => l.id === demoLevel) ?? DEMO_LEVELS[0];
 
   return (
     <Page>
+      {/* Hero — PRD §3.2 */}
       <Hero>
-        <HeroEyebrow>Journal</HeroEyebrow>
         <HeroTitle>
-          Technology explained in <em>plain English.</em>
+          {'Understand technology. Follow what matters.'.split(' ').map((word, i) => (
+            <span
+              key={i}
+              className="kinetic-letter"
+              style={{ animationDelay: `${i * 60}ms` }}
+            >
+              {word}{' '}
+            </span>
+          ))}
         </HeroTitle>
         <HeroSub>
-          Every explainer is 3 to 5 minutes, has an interactive visual, and comes in three modes: ELI5, Developer, and Interview. Pick the one that fits where you are right now.
+          Original explainers and a focused Newsroom for the ideas changing software.
         </HeroSub>
+        <HeroActions>
+          <PrimaryBtn to="/explained/how-chatgpt-works">Explore Explainers</PrimaryBtn>
+          <SecondaryBtn to="/news">Open Newsroom</SecondaryBtn>
+        </HeroActions>
       </Hero>
 
-      <SectionLabel>Browse by topic</SectionLabel>
-      <CategoryGrid ref={heroRef}>
-        {CATEGORIES.map((cat) => {
-          const count = getCategoryCount(cat.id);
-          return (
-            <CategoryCard key={cat.id} to={`/topic/${cat.id}`}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
-                <CategoryName>{cat.label}</CategoryName>
-                {count > 0 && <CategoryCount>{count} explainer{count !== 1 ? 's' : ''}</CategoryCount>}
-              </div>
-              <CategoryBlurb>{cat.blurb}</CategoryBlurb>
-            </CategoryCard>
-          );
-        })}
-      </CategoryGrid>
+      {/* Explanation-level demo — PRD §3.3 */}
+      <DemoSection aria-label="Explanation level preview">
+        <DemoLabel>See how explanations work</DemoLabel>
+        <DemoFieldset>
+          <legend>Explanation level</legend>
+          <DemoLevels>
+            {DEMO_LEVELS.map((l) => (
+              <DemoLevelLabel key={l.id} $active={demoLevel === l.id}>
+                <input
+                  type="radio"
+                  name="demo-level"
+                  value={l.id}
+                  checked={demoLevel === l.id}
+                  onChange={() => setDemoLevel(l.id)}
+                />
+                {l.label}
+              </DemoLevelLabel>
+            ))}
+          </DemoLevels>
+        </DemoFieldset>
+        <DemoContent aria-live="polite">{activeDemo.content}</DemoContent>
+      </DemoSection>
 
+      {/* Browse topics — PRD §3.5 */}
+      <section aria-label="Browse topics">
+        <SectionLabel>Browse by topic</SectionLabel>
+        <TopicList>
+          {CATEGORIES.map((cat) => {
+            const count = getCategoryCount(cat.id);
+            return (
+              <TopicRow key={cat.id}>
+                <TopicLink to={`/topic/${cat.id}`}>
+                  <TopicName>{cat.label}</TopicName>
+                  <TopicBlurb>{cat.blurb}</TopicBlurb>
+                  {count > 0 && (
+                    <TopicCount>{count} article{count !== 1 ? 's' : ''}</TopicCount>
+                  )}
+                  <TopicArrow className="topic-arrow" aria-hidden="true">→</TopicArrow>
+                </TopicLink>
+              </TopicRow>
+            );
+          })}
+        </TopicList>
+      </section>
+
+      {/* Featured explainers */}
       <FeaturedSection>
         <SectionLabel>Featured</SectionLabel>
         <FeaturedGrid ref={featuredRef}>
@@ -270,15 +446,14 @@ const ExplainHome = () => {
             <FeaturedCard key={e.slug} to={`/explained/${e.slug}`}>
               <CardCategory>{getCategoryName(e.category)}</CardCategory>
               <CardTitle>{e.title}</CardTitle>
-              <CardMeta>
-                <span>{e.readingTime} min read</span>
-              </CardMeta>
+              <CardMeta>{e.readingTime} min read</CardMeta>
               <CardPromise>{e.promise}</CardPromise>
             </FeaturedCard>
           ))}
         </FeaturedGrid>
       </FeaturedSection>
 
+      {/* All explainers */}
       <AllSection>
         <SectionLabel>All explainers</SectionLabel>
         <AllGrid ref={allRef}>
