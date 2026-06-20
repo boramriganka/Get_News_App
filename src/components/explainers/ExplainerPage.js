@@ -208,6 +208,7 @@ const ExplainerPage = () => {
   const [mode, setMode] = useState(() => {
     const urlLevel = searchParams.get('level');
     if (urlLevel && MODES.some((m) => m.id === urlLevel)) return urlLevel;
+    if (typeof localStorage === 'undefined') return 'simple';
     try { return localStorage.getItem(STORAGE_KEY) || 'simple'; } catch { return 'simple'; }
   });
   const [progress, setProgress] = useState(0);

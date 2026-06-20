@@ -2,21 +2,35 @@ import { ServerRouter } from 'react-router';
 import { renderToString } from 'react-dom/server';
 import { ServerStyleSheet, StyleSheetManager } from 'styled-components';
 
+// Ensure any unhandled module-level or async crash surfaces in Vercel's function
+// logs rather than silently causing FUNCTION_INVOCATION_FAILED with no context.
+if (typeof process !== 'undefined') {
+  process.on('uncaughtException', (err) => {
+    console.error('[entry.server] uncaughtException:', err?.stack ?? String(err));
+  });
+  process.on('unhandledRejection', (reason) => {
+    console.error('[entry.server] unhandledRejection:', reason?.stack ?? String(reason));
+  });
+}
+
+console.log('[entry.server] module loaded');
+
 // styled-components SSR. The app is rendered with a StyleSheetManager bound to
-// the server sheet so styles are part of React's render pass (ARCHITECTURE
-// §2.6). Collected styles are injected before </head>.
+// the server sheet so styles are part of React's render pass. Collected styles
+// are injected before </head>.
 //
-// The render is wrapped so that if styled-components SSR collection throws, we
-// retry once without it (degraded styles, but a working page) rather than
-// crashing the serverless function. Any hard failure is logged with a full
-// stack (visible in the platform's runtime logs) and surfaced in the response
-// body instead of an opaque FUNCTION_INVOCATION_FAILED.
+// If styled-components SSR collection throws we retry once without it (degraded
+// styles, but a working page) rather than crashing the serverless function. Any
+// hard failure is logged with a full stack (visible in runtime logs) and surfaced
+// in the response body instead of an opaque FUNCTION_INVOCATION_FAILED.
 export default function handleRequest(
   request,
   responseStatusCode,
   responseHeaders,
   routerContext
 ) {
+  console.log('[entry.server] handleRequest', request.url);
+
   const app = <ServerRouter context={routerContext} url={request.url} />;
 
   let markup;
@@ -32,16 +46,17 @@ export default function handleRequest(
     // page still ships (client hydration restores full styling).
     console.error(
       '[entry.server] styled-components SSR failed; rendering without it:',
-      styleErr && styleErr.stack ? styleErr.stack : String(styleErr)
+      styleErr?.stack ?? String(styleErr)
     );
     try {
       markup = renderToString(app);
     } catch (fatalErr) {
+      sealSheet(sheet);
       return renderError(fatalErr);
     }
-  } finally {
-    sheet.seal();
   }
+
+  sealSheet(sheet);
 
   if (styleTags) markup = markup.replace('</head>', `${styleTags}</head>`);
 
@@ -50,6 +65,17 @@ export default function handleRequest(
     status: responseStatusCode,
     headers: responseHeaders,
   });
+}
+
+// Seal the styled-components sheet in a try-catch so a failure here never
+// escapes as an unhandled exception (a throw inside finally would override any
+// earlier return or caught error).
+function sealSheet(sheet) {
+  try {
+    sheet.seal();
+  } catch (e) {
+    console.warn('[entry.server] sheet.seal() threw (non-fatal):', e?.message ?? String(e));
+  }
 }
 
 function renderError(err) {
