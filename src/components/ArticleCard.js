@@ -261,7 +261,6 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
   const isInQueue = queueItems.some(item => item.url === article.url);
 
   const readingTime = estimateFeedReadTime(article);
-  const sourceId = article.source?.id || article.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
   const radarTopics = FEATURES.radarBridge ? matchSignalTopics(article, 2) : [];
   const cluster = FEATURES.storyClustering ? article._cluster : null;
 
