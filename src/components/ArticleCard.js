@@ -14,7 +14,6 @@ import Tooltip from '@mui/material/Tooltip';
 import ImageWithFallback from './ImageWithFallback';
 import { estimateFeedReadTime } from '../utils/readingTime';
 import { addToQueue, removeFromQueue } from '../store/readQueueSlice';
-import BiasLabel from './BiasLabel';
 import { muteSource } from '../store/muteFiltersSlice';
 import { showToast } from '../store/toastSlice';
 import KeywordMuteDialog from './news/KeywordMuteDialog';
@@ -331,14 +330,13 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
         <ImageContainer variant={variant}>
           <ImageWithFallback
             src={article.urlToImage}
-            alt={article.title}
+            alt=""
             className="card-image"
           />
         </ImageContainer>
         <Content variant={variant}>
           <Meta>
             <span>{article.source?.name || 'News'}</span>
-            <BiasLabel sourceId={sourceId} sourceName={article.source?.name} />
             <span className="dot" />
             <span>{readingTime} min read</span>
             {article.publishedAt && (
@@ -376,6 +374,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
                   onClick={toggleQueue}
                   $isBookmarked={isInQueue}
                   aria-label={isInQueue ? "Remove from queue" : "Read later"}
+                  aria-pressed={isInQueue}
                 >
                   {isInQueue ? (
                     <WatchLaterIcon sx={{ fontSize: 22 }} />
@@ -389,6 +388,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
                   onClick={toggleBookmark}
                   $isBookmarked={isBookmarked}
                   aria-label={isBookmarked ? "Remove bookmark" : "Save article"}
+                  aria-pressed={isBookmarked}
                 >
                   {isBookmarked ? (
                     <BookmarkIcon sx={{ fontSize: 22 }} />

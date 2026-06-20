@@ -604,6 +604,7 @@ const ArticleDetail = () => {
 
   return (
     <PageWrapper>
+      <article>
       {/* Breadcrumb */}
       <Breadcrumb>
         <BreadcrumbBtn onClick={() => navigate(-1)}>← News</BreadcrumbBtn>
@@ -647,6 +648,7 @@ const ArticleDetail = () => {
             onClick={() => dispatch({ type: 'TOGGLE_BOOKMARK', payload: activeArticle })}
             $active={isBookmarked}
             aria-label={isBookmarked ? 'Remove bookmark' : 'Save story'}
+            aria-pressed={isBookmarked}
           >
             {isBookmarked
               ? <BookmarkIcon sx={{ fontSize: 15 }} />
@@ -668,7 +670,7 @@ const ArticleDetail = () => {
       {/* Hero image */}
       {activeArticle.urlToImage && (
         <HeroImg>
-          <ImageWithFallback src={activeArticle.urlToImage} alt={activeArticle.title} />
+          <ImageWithFallback src={activeArticle.urlToImage} alt="" />
         </HeroImg>
       )}
 
@@ -783,6 +785,7 @@ const ArticleDetail = () => {
           onClose={() => setNotePanelOpen(false)}
         />
       )}
+      </article>
     </PageWrapper>
   );
 };
