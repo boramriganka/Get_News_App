@@ -57,7 +57,7 @@ const EmptyState = ({ title, message, icon: Icon = BookmarkBorderIcon }) => {
   const navigate = useNavigate();
   return (
     <Container>
-      <IconWrapper>
+      <IconWrapper aria-hidden="true">
         <Icon sx={{ fontSize: 40 }} />
       </IconWrapper>
       <Title>{title}</Title>

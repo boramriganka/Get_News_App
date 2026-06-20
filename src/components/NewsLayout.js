@@ -36,18 +36,20 @@ const SectionTag = styled.span`
 const SectionLink = styled(Link).withConfig({
   shouldForwardProp: (prop) => !['$active'].includes(prop),
 })`
-  font-size: 0.8rem;
-  font-weight: 800;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.10em;
   white-space: nowrap;
-  color: ${({ theme, $active }) => ($active ? theme.text : theme.textSecondary)};
+  color: ${({ theme, $active }) => ($active ? theme.ink : theme.textSecondary)};
   padding: 1rem 0;
-  border-bottom: 2px solid ${({ theme, $active }) => ($active ? theme.accent : 'transparent')};
-  transition: all 0.2s;
+  border-bottom: 2px solid ${({ theme, $active }) => ($active ? theme.ink : 'transparent')};
+  transition: color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
 
   &:hover {
-    color: ${({ theme }) => theme.text};
+    color: ${({ theme }) => theme.ink};
   }
 `;
 
@@ -76,11 +78,20 @@ const NewsLayout = () => {
         <SectionInner>
           <SectionTag>News</SectionTag>
           {links.map(({ to, label }) => (
-            <SectionLink key={to} to={to} $active={location.pathname === to}>
+            <SectionLink
+              key={to}
+              to={to}
+              $active={location.pathname === to}
+              aria-current={location.pathname === to ? 'page' : undefined}
+            >
               {label}
             </SectionLink>
           ))}
-          <SectionLink to="/news/queue" $active={location.pathname === '/news/queue'}>
+          <SectionLink
+            to="/news/queue"
+            $active={location.pathname === '/news/queue'}
+            aria-current={location.pathname === '/news/queue' ? 'page' : undefined}
+          >
             Queue
             {queueCount > 0 && (
               <Badge

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import styled from 'styled-components';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { getBySlug, explainerCategory } from '../../explainers/index';
@@ -6,12 +6,24 @@ import SectionRenderer from './SectionRenderer';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 
 const MODES = [
-  { id: 'simple', label: 'ELI5' },
-  { id: 'dev', label: 'Developer' },
-  { id: 'interview', label: 'Interview' },
+  { id: 'simple',    label: 'Simple',        hint: 'Plain language, no jargon.' },
+  { id: 'dev',       label: 'Technical',     hint: 'Accurate detail for developers.' },
+  { id: 'interview', label: 'Interview Prep', hint: 'Structured for technical interviews.' },
 ];
 
 const STORAGE_KEY = 'journal_reader_mode';
+
+// Reading progress bar — 2px fixed top, driven by scroll position (PRD §2.6)
+const ProgressBar = styled.div`
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: ${({ theme }) => theme.accent};
+  z-index: 500;
+  pointer-events: none;
+  will-change: width;
+`;
 
 const Layout = styled.div`
   max-width: 720px;
@@ -86,43 +98,58 @@ const Meta = styled.div`
   flex-wrap: wrap;
 `;
 
-const ModeBar = styled.div`
+const LevelFieldset = styled.fieldset`
+  border: none;
+  padding: 0;
+  margin: 0 0 2.5rem;
+
+  legend {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: 500;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: ${({ theme }) => theme.textSecondary};
+    margin-bottom: 0.75rem;
+  }
+`;
+
+const LevelOptions = styled.div`
   display: flex;
   gap: 0.4rem;
-  align-items: center;
-  margin-bottom: 2.5rem;
   flex-wrap: wrap;
 `;
 
-const ModeLabel = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-right: 0.25rem;
-`;
-
-const ModeBtn = styled.button.withConfig({
+const LevelLabel = styled.label.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: ${({ $active }) => $active ? 600 : 400};
+  font-size: var(--text-xs);
   letter-spacing: 0.06em;
   padding: 0.35rem 0.75rem;
-  border-radius: 6px;
+  border-radius: 999px;
   border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
   background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
-  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
+  color: ${({ theme, $active }) => $active ? theme.body : theme.textSecondary};
   cursor: pointer;
-  transition: all 0.15s;
+  transition: border-color var(--dur-fast) var(--ease-out),
+              background var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
 
-  &:hover:not(:disabled) {
-    border-color: ${({ theme }) => theme.accent};
-    color: ${({ theme, $active }) => $active ? '#fff' : theme.accent};
+  input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
   }
+`;
+
+const LevelHint = styled.p`
+  font-family: var(--font-read);
+  font-size: var(--text-sm);
+  font-style: italic;
+  color: ${({ theme }) => theme.textSecondary};
+  margin-top: 0.5rem;
 `;
 
 const BackLink = styled(Link)`
@@ -146,6 +173,8 @@ const ExplainerPage = () => {
   const [mode, setMode] = useState(() => {
     try { return localStorage.getItem(STORAGE_KEY) || 'simple'; } catch { return 'simple'; }
   });
+  const [progress, setProgress] = useState(0);
+  const articleRef = useRef(null);
 
   useDocumentTitle(explainer ? explainer.title : null);
 
@@ -153,45 +182,76 @@ const ExplainerPage = () => {
     try { localStorage.setItem(STORAGE_KEY, mode); } catch {}
   }, [mode]);
 
+  // Reading progress bar (PRD §2.6)
+  useEffect(() => {
+    const onScroll = () => {
+      const el = articleRef.current;
+      if (!el) return;
+      const { top, height } = el.getBoundingClientRect();
+      const viewH = window.innerHeight;
+      const scrolled = Math.max(0, viewH - top);
+      const pct = Math.min(100, Math.round((scrolled / (height + viewH)) * 100));
+      setProgress(pct);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   if (!explainer) return <Navigate to="/" replace />;
 
   const cat = explainerCategory(explainer);
+  const activeMode = MODES.find((m) => m.id === mode) ?? MODES[0];
 
   return (
-    <Layout>
-      <Breadcrumb>
-        <Link to="/">Explainers</Link>
-        <span>/</span>
-        {cat && <Link to={`/topic/${cat.id}`}>{cat.short}</Link>}
-      </Breadcrumb>
+    <>
+      <ProgressBar style={{ width: `${progress}%` }} aria-hidden="true" />
+      <Layout>
+        <Breadcrumb>
+          <Link to="/">Explainers</Link>
+          <span>/</span>
+          {cat && <Link to={`/topic/${cat.id}`}>{cat.short}</Link>}
+        </Breadcrumb>
 
-      {cat && <CategoryChip to={`/topic/${cat.id}`}>{cat.short}</CategoryChip>}
+        {cat && <CategoryChip to={`/topic/${cat.id}`}>{cat.short}</CategoryChip>}
 
-      <Title>{explainer.title}</Title>
-      <Promise>{explainer.promise}</Promise>
+        <Title>{explainer.title}</Title>
+        <Promise>{explainer.promise}</Promise>
 
-      <Meta>
-        <span>{explainer.readingTime} min read</span>
-        <span>{new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
-      </Meta>
+        <Meta>
+          <span>{explainer.readingTime} min read</span>
+          <span>{new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+        </Meta>
 
-      <ModeBar>
-        <ModeLabel>Mode</ModeLabel>
-        {MODES.map((m) => (
-          <ModeBtn key={m.id} $active={mode === m.id} onClick={() => setMode(m.id)}>
-            {m.label}
-          </ModeBtn>
-        ))}
-      </ModeBar>
+        <LevelFieldset>
+          <legend>Explanation level</legend>
+          <LevelOptions>
+            {MODES.map((m) => (
+              <LevelLabel key={m.id} $active={mode === m.id}>
+                <input
+                  type="radio"
+                  name="level"
+                  value={m.id}
+                  checked={mode === m.id}
+                  onChange={() => setMode(m.id)}
+                />
+                {m.label}
+              </LevelLabel>
+            ))}
+          </LevelOptions>
+          <LevelHint>{activeMode.hint}</LevelHint>
+        </LevelFieldset>
 
-      <SectionRenderer
-        sections={explainer.sections}
-        interactiveId={explainer.interactiveId}
-        mode={mode}
-      />
+        <article ref={articleRef}>
+          <SectionRenderer
+            sections={explainer.sections}
+            interactiveId={explainer.interactiveId}
+            mode={mode}
+          />
+        </article>
 
-      <BackLink to="/">Back to all explainers</BackLink>
-    </Layout>
+        <BackLink to="/">Back to all explainers</BackLink>
+      </Layout>
+    </>
   );
 };
 

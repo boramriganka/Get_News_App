@@ -123,13 +123,14 @@ const App = () => {
       <ThemeProvider theme={themeMode}>
         <BrowserRouter>
           <GlobalStyles />
+          <a className="skip-link" href="#main-content">Skip to content</a>
           <Grain />
           <StorageWarningBanner />
           <ToastStack />
           <AppContainer>
             <Header theme={theme} toggleTheme={themeToggler} />
 
-            <MainContent>
+            <MainContent id="main-content">
               <RouteTransition>
                 <AppRoutes />
               </RouteTransition>

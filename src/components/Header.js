@@ -11,18 +11,19 @@ import { useSelector } from 'react-redux';
 import Badge from '@mui/material/Badge';
 import GlobalSearchResults from './GlobalSearchResults';
 
-const NavContainer = styled.nav`
+const NavContainer = styled.nav.withConfig({
+  shouldForwardProp: (prop) => prop !== '$scrolled',
+})`
   position: sticky;
   top: 0;
-  z-index: 1000;
-  background: ${({ theme }) => theme.body};
-  border-bottom: 1px solid ${({ theme }) => theme.border};
+  z-index: 400;
+  background-color: ${({ theme }) => theme.headerBg};
+  border-bottom: 1px solid ${({ theme, $scrolled }) => $scrolled ? theme.border : 'transparent'};
   padding: 0 1.5rem;
-  height: 70px;
+  height: 64px;
   display: flex;
   align-items: center;
-  backdrop-filter: blur(12px);
-  background: ${({ theme }) => theme.body}ee;
+  transition: border-color var(--dur-fast) var(--ease-out);
 `;
 
 const NavInner = styled.div`
@@ -75,17 +76,18 @@ const NavLink = styled(Link).withConfig({
   shouldForwardProp: (prop) => !['$active'].includes(prop),
 })`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: var(--text-xs);
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: ${({ theme, $active }) => $active ? theme.text : theme.textSecondary};
+  color: ${({ theme, $active }) => $active ? theme.ink : theme.textSecondary};
   padding: 1.5rem 0;
-  border-bottom: 1px solid ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
-  transition: all 0.2s;
+  border-bottom: 2px solid ${({ theme, $active }) => $active ? theme.ink : 'transparent'};
+  transition: color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
 
   &:hover {
-    color: ${({ theme }) => theme.text};
+    color: ${({ theme }) => theme.ink};
   }
 `;
 
@@ -248,14 +250,39 @@ const SECONDARY_ITEMS = [
   { to: '/about', label: 'About', isActive: (p) => p === '/about' },
 ];
 
+const EDITABLE = new Set(['INPUT', 'TEXTAREA', 'SELECT']);
+
 const Header = ({ theme, toggleTheme }) => {
   const [showSearch, setShowSearch] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const [query, setQuery] = useState('');
   const location = useLocation();
   const queueCount = useSelector(state => state.ReadQueue.items.length);
   const menuCloseRef = useRef(null);
   const menuButtonRef = useRef(null);
+
+  // Border-bottom appears after user scrolls past the header (PRD §2.1)
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  // `/` opens search (PRD §2.7) — ignore inside editable elements and with modifiers
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key !== '/') return;
+      if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      if (e.isComposing) return;
+      const tag = document.activeElement?.tagName ?? '';
+      if (EDITABLE.has(tag) || document.activeElement?.isContentEditable) return;
+      e.preventDefault();
+      setShowSearch(true);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   // Close any overlay when the route changes (a menu link was followed).
   useEffect(() => {
@@ -299,7 +326,7 @@ const Header = ({ theme, toggleTheme }) => {
 
   return (
     <>
-      <NavContainer>
+      <NavContainer $scrolled={scrolled}>
         <NavInner>
           <Logo to="/" aria-label="Journal — home">
             JOURNAL<span>.</span>
@@ -307,7 +334,12 @@ const Header = ({ theme, toggleTheme }) => {
 
           <NavLinks aria-label="Primary">
             {PRIMARY_ITEMS.map((item) => (
-              <NavLink key={item.to} to={item.to} $active={item.isActive(location.pathname)}>
+              <NavLink
+                key={item.to}
+                to={item.to}
+                $active={item.isActive(location.pathname)}
+                aria-current={item.isActive(location.pathname) ? 'page' : undefined}
+              >
                 {item.label}
                 {item.to === '/news' && queueCount > 0 && (
                   <Badge
