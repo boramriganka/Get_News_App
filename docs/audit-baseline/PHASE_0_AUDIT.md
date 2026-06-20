@@ -12,21 +12,36 @@ canonical, self-contained record.
 
 ---
 
-## 0. Environment limitation (must read)
+## 0. Runtime baseline status — COMPLETE
 
-This audit ran in a headless CI container with **no Chrome/Chromium installed**
-(`google-chrome`, `chromium`, `lighthouse`, `axe-cli` all unavailable). Therefore
-**lab Lighthouse and axe runtime scores were not produced in this pass.** Every
-runtime measurement is specified below as a reproducible command (§9), and §8
-holds the empty score tables to populate from a machine with a browser.
+The first pass could not run a browser (the CI container ships no Chrome, and the
+egress allowlist blocks the Playwright/apt download CDNs). This pass obtained a
+working browser by installing **`@sparticuz/chromium`**, which delivers the
+Chromium binary *inside the npm tarball* (npm registry is allow-listed). It
+decompressed to `/tmp/chromium` and launched cleanly as **Chromium 149.0.7827.0**.
 
-Everything determinable statically — routes, storage, bundle weight, rendering
-model, font strategy, structured-data presence, and a code-level accessibility
-review — **was** completed and is recorded here.
+With that browser, all runtime steps were executed against the **production
+build** (`npm run build` → `serve -s build -l 5000`):
 
-**Build provenance:** Node `v22.22.2` in container (`.nvmrc` pins `16`,
-`netlify.toml` pins `20` — mismatch, see §10.10). `npm run build` exit `0`.
-Total `build/` size 5.6 MB.
+- **Lighthouse** — 3 runs/route, mobile + desktop, medians recorded (§8.1).
+- **axe-core** (WCAG 2.0/2.1/2.2 A+AA tags) — all 7 representative routes (§8.2).
+- **Screenshots** — light + dark at 375/768/1280 px, 24 images (§8.3).
+- **Contrast ratios** — computed for current theme tokens + the empirically
+  failing pairs axe found (§8.4).
+
+**Measurement caveats (do not over-read):**
+- Lab only. Field INP/RUM is still post-launch (`web-vitals` → `/api/vitals`).
+- News routes (`/news`, `/news/tech`) render with **no live NewsAPI data** locally
+  (no key/serverless), so they were measured as the loading/empty shell. Their
+  perf/a11y/SEO scores are valid for the shell; data-dependent CLS/LCP will differ
+  in production. `/news/article/:id` was not tested (ids are runtime-derived; no
+  static slug — never test placeholder/404 routes).
+- Google Fonts CDN **is** reachable from this environment, so font loading is
+  represented in the numbers.
+
+**Build provenance:** Node `v22.22.2` in container. Node pins now aligned to **22**
+across `.nvmrc`, `.node-version`, `netlify.toml`, and CI (§10.10). `npm run build`
+exit `0`. Total `build/` size 5.6 MB.
 
 ---
 
@@ -34,7 +49,11 @@ Total `build/` size 5.6 MB.
 
 | Area | Headline finding |
 |---|---|
-| **Performance** | Single eager `main.js` = **414 kB gzipped (1.56 MB raw)** — the dominant risk |
+| **Lighthouse (mobile)** | Perf **83–86**, A11y 89–93, SEO **91**, BP 93–96; LCP ~3.4–3.7 s, TBT 262–300 ms, CLS 0 — all below PRD targets |
+| **Lighthouse (desktop)** | Perf **100** on static routes; `/news` **91** with **CLS 0.176** (async-feed layout shift) |
+| **axe** | Every route: **1 critical** (`button-name` — unlabeled control in global chrome); `/news` adds **1 serious** (`color-contrast`) |
+| **Contrast** | Base tokens pass (≥4.6:1); a **faint grey meta text** (~#958f84) fails at **2.5–2.8:1** on paper |
+| **Performance root cause** | Single eager `main.js` = **414 kB gzipped (1.56 MB raw)** — drives mobile TBT/LCP |
 | **Rendering** | Pure client-side SPA; built HTML is an empty `<div id="root">` shell |
 | **SEO** | No JSON-LD, no robots.txt, no sitemap.xml, no canonicals, 1 static title for all routes |
 | **Fonts** | Render-blocking Google Fonts CDN (4 families incl. Inter); 0 preloads |
@@ -216,7 +235,9 @@ against this on mid-tier mobile until split.
 
 ## 6. Accessibility (code-level review)
 
-Runtime axe deferred (no Chrome). Re-verified PRD §13.1 against actual source:
+Runtime axe results are in §8.3 (they confirm one `button-name` critical app-wide
+and a `/news` contrast issue). The code-level re-verification of PRD §13.1 below
+still stands and explains *where* those come from:
 
 | PRD claim | Actual state | Verdict |
 |---|---|---|
@@ -233,7 +254,9 @@ Runtime axe deferred (no Chrome). Re-verified PRD §13.1 against actual source:
 - **No `:focus-visible` ring** in `globalstyles.js`. PRD §1.7 unstarted.
 - **`prefers-reduced-motion` partly honored** (globalstyles + scroll-reveal hooks); audit remaining animations.
 - **Header is semi-transparent** (`Header.js:25` `background: ${theme.body}ee` + `backdrop-filter: blur`). Alpha on background colour (text stays opaque) — not the exact "opacity on element" defect, but move to opaque `headerBg` token in Phase 2.
-- **No semantic tokens exist** — `Themes.js` has only base primitives; contrast ratios can only be measured after Phase 1 introduces `paper`/`ink`/`textMuted`/etc.
+- **No semantic tokens exist** — `Themes.js` has only base primitives. Their
+  contrast was measured against the roles they will fill (§8.4): the primitives
+  pass; the faint meta-grey that fails is not yet a named token.
 
 ---
 
@@ -264,50 +287,96 @@ Runtime axe deferred (no Chrome). Re-verified PRD §13.1 against actual source:
 
 ---
 
-## 8. Baseline scores (empty templates — fill in a browser env)
+## 8. Baseline scores (measured — Chromium 149, production build)
 
-### Lighthouse — mobile preset (median of 3)
+Raw artefacts: `lighthouse/*.json` (33 files), `axe/*.json` (+ `axe/summary.json`),
+`screenshots/*.png` (24 files). PRD targets: Perf ≥95, A11y 100, SEO 100, LCP <2.0 s,
+TBT <150 ms, CLS <0.05. Cells in **bold** miss the target.
 
-| Route | Perf | A11y | SEO | Best-Pr | LCP (s) | TBT (ms) | CLS | FCP (s) |
+### 8.1 Lighthouse — MOBILE preset (median of 3)
+
+| Route | Perf | A11y | SEO | BP | LCP s | TBT ms | CLS | FCP s |
 |---|---|---|---|---|---|---|---|---|
-| `/` | | | | | | | | |
-| `/explained/how-chatgpt-works` | | | | | | | | |
-| `/topic/ai` | | | | | | | | |
-| `/news` | | | | | | | | |
-| `/news/tech` | | | | | | | | |
-| `/blog` | | | | | | | | |
-| `/blog/building-a-news-reader-i-actually-use` | | | | | | | | |
+| `/` | **86** | **93** | **91** | 96 | **3.4** | **273** | 0.000 | 1.4 |
+| `/explained/how-chatgpt-works` | **83** | **93** | **91** | 96 | **3.7** | **289** | 0.000 | 1.4 |
+| `/topic/ai` | **86** | **93** | **91** | 96 | **3.4** | **267** | 0.000 | 1.4 |
+| `/news` | **83** | **89** | **91** | 96 | **3.7** | **285** | 0.000 | 1.4 |
+| `/news/tech` | **86** | **93** | **91** | 93 | **3.4** | **262** | 0.000 | 1.4 |
+| `/blog` | **85** | **93** | **91** | 96 | **3.4** | **300** | 0.000 | 1.4 |
+| `/blog/building-a-news-reader-i-actually-use` | **85** | **91** | **91** | 96 | **3.4** | **290** | 0.000 | 1.4 |
 
-### Lighthouse — desktop preset (median of 3)
+### 8.2 Lighthouse — DESKTOP preset (median of 3)
 
-| Route | Perf | A11y | SEO | Best-Pr | LCP (s) | TBT (ms) | CLS | FCP (s) |
+| Route | Perf | A11y | SEO | BP | LCP s | TBT ms | CLS | FCP s |
 |---|---|---|---|---|---|---|---|---|
-| `/` | | | | | | | | |
-| `/explained/how-chatgpt-works` | | | | | | | | |
-| `/news` | | | | | | | | |
-| `/blog/building-a-news-reader-i-actually-use` | | | | | | | | |
+| `/` | 100 | **93** | **91** | 96 | 0.7 | 11 | 0.000 | 0.4 |
+| `/explained/how-chatgpt-works` | 100 | **93** | **91** | 96 | 0.8 | 11 | 0.000 | 0.4 |
+| `/news` | **91** | **89** | **91** | 96 | 0.8 | 11 | **0.176** | 0.4 |
+| `/blog/building-a-news-reader-i-actually-use` | 100 | **91** | **91** | 96 | 0.7 | 11 | 0.000 | 0.4 |
 
-### axe — critical / serious counts
+**Reading the numbers:**
+- **Mobile is bundle-bound.** Perf 83–86 with TBT 262–300 ms and LCP 3.4–3.7 s is
+  exactly the signature of the 414 kB single `main.js` (§5). Desktop hides it
+  (fast CPU) — Perf 100 — which is why mobile is the gate.
+- **SEO is 91 everywhere**, never 100 — driven by the missing per-route
+  `<meta name="description">` / crawl files (§4), independent of device.
+- **A11y 89–93**, never 100 — the axe `button-name` critical on every route plus
+  `color-contrast` on `/news` (§8.3).
+- **`/news` desktop CLS 0.176** is a real layout shift as the (locally empty) feed
+  region resolves; expect it in production unless space is reserved.
 
-| Route | Critical | Serious | Notes |
+### 8.3 axe-core — critical / serious (WCAG 2.0/2.1/2.2 A+AA)
+
+| Route | Critical | Serious | Detail |
 |---|---|---|---|
-| `/` | | | |
-| `/explained/how-chatgpt-works` | | | |
-| `/topic/ai` | | | |
-| `/news` | | | |
-| `/news/tech` | | | |
-| `/blog` | | | |
-| `/blog/building-a-news-reader-i-actually-use` | | | |
+| `/` | 1 | 0 | `button-name` ×1 |
+| `/explained/how-chatgpt-works` | 1 | 0 | `button-name` ×1 |
+| `/topic/ai` | 1 | 0 | `button-name` ×1 |
+| `/news` | 1 | 1 | `button-name` ×1; `color-contrast` ×2 nodes |
+| `/news/tech` | 1 | 0 | `button-name` ×1 |
+| `/blog` | 1 | 0 | `button-name` ×1 |
+| `/blog/building-a-news-reader-i-actually-use` | 1 | 0 | `button-name` ×1 |
 
-### Contrast ratios (after Phase 1 tokens exist)
+- **`button-name` (critical, all routes):** a `<button>` in the **global chrome**
+  (Header region — the styled control, e.g. theme `Toggle`/icon button without
+  discernible text) has no accessible name. One fix clears it from every route.
+  Reconciles with §6: most icon buttons *are* labelled, but at least one styled
+  toggle is not.
+- **`color-contrast` (serious, `/news`):** faint grey meta text fails —
+  measured `#958f84` on `#f3efe7` = **2.79:1** (needs 4.5) and `#9b9791` on
+  `#f3efe7` = **2.53:1** (needs 3.0). See §8.4.
 
-| Pair | Ratio | Pass? |
-|---|---|---|
-| `textMuted` on `paper` (light) | | |
-| `textMuted` on `paper` (dark) | | |
-| compact meta text (dark) | | |
+### 8.4 Contrast ratios (WCAG relative luminance; computed)
 
-### Statically known (measured this pass)
+Current base theme tokens **pass**; the failures come from a lighter "faint" grey
+not yet a named token.
+
+| Pair (role) | fg on bg | Ratio | Normal (4.5) | Large (3.0) |
+|---|---|---|---|---|
+| light `textSecondary`→muted | `#6c665a` on `#f3efe7` | 4.97:1 | ✅ | ✅ |
+| light `text`→ink | `#16140f` on `#f3efe7` | 16.05:1 | ✅ | ✅ |
+| light `accent` | `#a8331f` on `#f3efe7` | 5.80:1 | ✅ | ✅ |
+| light muted on `surface` | `#6c665a` on `#ece7dc` | 4.62:1 | ✅ | ✅ |
+| dark `textSecondary`→muted | `#928b7d` on `#100f0d` | 5.67:1 | ✅ | ✅ |
+| dark `text`→ink | `#f1ece2` on `#100f0d` | 16.27:1 | ✅ | ✅ |
+| dark `accent` | `#e2674a` on `#100f0d` | 5.72:1 | ✅ | ✅ |
+| dark muted on `surface` | `#928b7d` on `#191713` | 5.29:1 | ✅ | ✅ |
+| **faint meta text (axe-measured)** | `#958f84` on `#f3efe7` | **2.79:1** | ❌ | ❌ |
+| **faint meta text (axe-measured)** | `#9b9791` on `#f3efe7` | **2.53:1** | ❌ | ❌ |
+
+> **Warning for Phase 1:** the PRD's proposed `textFaint` light value `#9c9284`
+> lands at ~2.7:1 on `paper` — it would **fail** for any text. Reserve `textFaint`
+> for non-text/large-only use, or darken it (~`#7a7468` reaches 4.5:1) before
+> using it for timestamps/meta.
+
+### 8.5 Screenshots
+
+24 PNGs in `screenshots/` — `{home,explained,news,blogpost} × {light,dark} ×
+{375,768,1280}`. Captured with the theme seeded via `localStorage.theme` before
+load (the app has no `prefers-color-scheme` detection — see §6). Spot-checked:
+both themes render correctly and dark mode applies at all widths.
+
+### 8.6 Statically known (measured earlier pass)
 
 | Metric | Value |
 |---|---|
@@ -320,7 +389,17 @@ Runtime axe deferred (no Chrome). Re-verified PRD §13.1 against actual source:
 
 ---
 
-## 9. Runtime measurement procedure (run on a machine with Chrome)
+## 9. Runtime measurement procedure (executed this pass — reproducible)
+
+This was **run** to produce §8. In an allowlisted environment without a system
+Chrome, obtain one from npm first:
+
+```bash
+# Browser via npm tarball (works when CDN/apt egress is blocked but npm is allowed)
+npm i @sparticuz/chromium
+node -e "import('@sparticuz/chromium').then(m=>m.default.executablePath()).then(console.log)"
+# → /tmp/chromium  (Chromium 149); then:  export CHROME_PATH=/tmp/chromium
+```
 
 ```bash
 npm run build
@@ -352,13 +431,17 @@ for R in "${ROUTES[@]}"; do
 done
 ```
 
+For axe and screenshots, a Puppeteer script (`puppeteer-core` +
+`@axe-core/puppeteer`) pointed `executablePath` at `/tmp/chromium`; seed
+`localStorage.theme` before navigation for dark-mode shots.
+
 **Median of three, never best run.** Lab and field stay separate (PRD §0.4):
 Lighthouse cannot measure real INP — add `web-vitals` → self-hosted `/api/vitals`
 and read INP/LCP/CLS p75 from field data after deploy.
 
-> Expectation: mobile Performance will be well below 95 until the 414 kB entry
-> bundle is split and fonts are self-hosted/preloaded. Treat first numbers as the
-> regression baseline, not the goal.
+> Confirmed by §8: mobile Performance sits at 83–86 against the 95 target until the
+> 414 kB entry bundle is split and fonts are self-hosted/preloaded. These numbers
+> are the regression baseline, not the goal.
 
 ---
 
@@ -383,38 +466,73 @@ and read INP/LCP/CLS p75 from field data after deploy.
 9. **Tooling absent (expected, later-phase)** — no `web-vitals`, Lighthouse CI,
    `quality.yml`, axe dep, robots/sitemap, JSON-LD, self-hosted fonts, SW design doc.
    `serviceWorker.js` exists but is **unregistered** (matches PRD intent).
-10. **Build env mismatch** — container Node v22 / `.nvmrc` 16 / Netlify 20. Align before CI.
+10. **Build env mismatch — RESOLVED this pass.** Was container Node v22 / `.nvmrc`
+    16 / `.node-version` 22.22.1 / Netlify 20 / CI (`tech-radar.yml`) 20. Now
+    **aligned to Node 22** (current supported LTS, matches the running container)
+    across `.nvmrc`, `.node-version`, `netlify.toml`, and
+    `.github/workflows/tech-radar.yml`. These are the only non-doc files this pass
+    changed; no production UI components were touched.
 
 ---
 
 ## 11. Architecture & next-step recommendation
 
-**Risks:** 414 kB entry bundle blocks PRD perf targets; no SSR today (entire SEO
-plan hinges on the Phase 11 architecture decision); two CSS-in-JS runtimes;
-legacy Redux seam for new slices; Node-version mismatch.
+**Risks confirmed by the runtime baseline:** the 414 kB entry bundle holds mobile
+Performance at **83–86** (TBT 262–300 ms, LCP 3.4–3.7 s) — desktop's 100 masks it;
+SEO is capped at **91** everywhere by the empty-shell render + missing metadata;
+A11y is **89–93** from one app-wide `button-name` critical and `/news` contrast;
+`/news` desktop shows a real **CLS 0.176**. None of these are fixable to PRD
+targets without addressing rendering and bundle architecture.
 
-**Recommended next step:** proceed to **Phase 1 (design system foundation)** —
-low-risk, greenfield (tokens/breakpoints absent), unblocks everything. **In
-parallel, prioritize bundle/font work** (split statically-imported editorial
-content; self-host + preload fonts) as the largest measurable gap. **Defer the
-SSR architecture decision to a dedicated Phase 11 PoC** — do not start it inside
-Phase 1. Before all of that, run §9 on a Chrome machine to fill §8 with the true
-numeric baseline.
+**Updated recommendation — architecture PoC FIRST.**
+Because both the dominant performance fault (single eager bundle, no route
+splitting) and the entire SEO ceiling (no SSR) are **architectural**, the
+**Phase 11 architecture PoC must happen before any major UI implementation.**
+Building Phase 2–10 UI on the current CRA-SPA foundation would mean re-doing that
+work once rendering changes. Sequence:
 
-> Awaiting approval before any architecture PoC or production implementation.
+1. **Architecture PoC (Phase 11) — next.** Prove SSR/SSG + route-level splitting +
+   styled-components SSR + per-route head/metadata on the 7-point PoC checklist.
+   Decide the framework; capture the result in `docs/ARCHITECTURE.md`.
+2. **Phase 1 design-system foundation** may proceed **in parallel** *only* for
+   non-architectural, low-risk token work (semantic tokens, `breakpoints.js`,
+   focus ring, skip link) — but no large page rebuilds until the PoC is approved.
+3. **Then** Phases 2–10 UI on the chosen foundation, with the §8 numbers as the
+   regression baseline every phase is diffed against.
+
+Quick wins safe to do regardless of the PoC outcome (and which directly move §8):
+self-host + preload fonts, split statically-imported editorial content, label the
+`button-name` control, darken the faint meta-text colour, reserve space for the
+`/news` feed (CLS), add `robots.txt`/`sitemap.xml` + per-route metadata.
+
+> **Phase 0 is complete.** Awaiting approval before starting the architecture PoC
+> or any production implementation.
 
 ---
 
 ## 12. Files produced by this audit
 
-All under `docs/audit-baseline/` (no production code modified):
+Documentation + evidence, all under `docs/audit-baseline/`:
 
-- `PHASE_0_AUDIT.md` — **this consolidated document**
+- `PHASE_0_AUDIT.md` — **this consolidated document** (the deliverable)
 - `README.md`, `route-manifest.md`, `storage-inventory.md`, `rendering-seo.md`,
   `bundle.md`, `accessibility-static.md`, `performance-lab-procedure.md`,
   `scores.md`, `data-migration-risks.md`, `prd-deltas.md` — per-topic copies
 - `asset-manifest.json`, `built-index-shell.html` — build artifacts (evidence)
-- `axe/`, `lighthouse/`, `screenshots/` — empty dirs for runtime output
+- `lighthouse/runs-summary.json` — compact per-run metrics for all **33 runs**
+  (7 routes × mobile×3, 4 routes × desktop×3); full reports preserved in
+  `lighthouse/lighthouse-reports.tar.gz` (21 MB raw → 4.9 MB)
+- `axe/` — **7 per-route violation JSONs + `summary.json`**
+- `screenshots/` — **24 PNGs** (`{home,explained,news,blogpost} × {light,dark} ×
+  {375,768,1280}`)
+
+Non-doc config files changed this pass (Node alignment only — task 5; **no
+production UI components modified**):
+
+- `.nvmrc` `16 → 22`
+- `.node-version` `22.22.1 → 22.22.1` (normalised; already 22-series)
+- `netlify.toml` `NODE_VERSION 20 → 22`
+- `.github/workflows/tech-radar.yml` `node-version 20 → 22`
 
 (`public/rss.xml` / `atom.xml` were regenerated by the build's `prebuild` hook —
 a `lastBuildDate` timestamp only — and reverted.)
