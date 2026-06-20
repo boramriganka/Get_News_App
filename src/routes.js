@@ -18,6 +18,12 @@ import BlogPost from "./components/blog/BlogPost";
 import TagPage from "./components/blog/TagPage";
 import About from "./components/blog/About";
 
+// Library section (PRD §9)
+import LibrarySaved from "./components/library/LibrarySaved";
+import LibraryReadLater from "./components/library/LibraryReadLater";
+import LibraryHistory from "./components/library/LibraryHistory";
+import LibraryNotes from "./components/library/LibraryNotes";
+
 // News section
 import NewsLayout from "./components/NewsLayout";
 import Main from "./components/main";
@@ -86,6 +92,14 @@ const AppRoutes = () => (
       <Route path="import" element={<ImportPage />} />
       <Route path="article/:id" element={<ArticleDetail />} />
     </Route>
+
+    {/* Library (PRD §9) — noindex, nofollow routes */}
+    <Route path="/library/saved" element={<LibrarySaved />} />
+    <Route path="/library/read-later" element={<LibraryReadLater />} />
+    <Route path="/library/history" element={<LibraryHistory />} />
+    <Route path="/library/notes" element={<LibraryNotes />} />
+    {/* Redirect legacy news/saved etc. to library equivalents */}
+    <Route path="/news/saved" element={<Navigate to="/library/saved" replace />} />
 
     {/* Legacy news routes */}
     <Route path="/tech" element={<Navigate to="/news/tech" replace />} />

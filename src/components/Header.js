@@ -8,7 +8,7 @@ import { useSelector } from 'react-redux';
 import GlobalSearchResults from './GlobalSearchResults';
 
 const NavContainer = styled.nav.withConfig({
-  shouldForwardProp: (prop) => prop !== '$scrolled',
+  shouldForwardProp: (prop) => !['$scrolled', '$hidden'].includes(prop),
 })`
   position: sticky;
   top: 0;
@@ -19,7 +19,9 @@ const NavContainer = styled.nav.withConfig({
   height: 64px;
   display: flex;
   align-items: center;
-  transition: border-color var(--dur-fast) var(--ease-out);
+  transition: border-color var(--dur-fast) var(--ease-out),
+              transform var(--dur-base) var(--ease-out);
+  transform: translateY(${({ $hidden }) => $hidden ? '-100%' : '0'});
 `;
 
 const NavInner = styled.div`
@@ -242,28 +244,57 @@ const PRIMARY_ITEMS = [
 ];
 
 const SECONDARY_ITEMS = [
+  { to: '/library/saved', label: 'Library', isActive: (p) => p.startsWith('/library') },
   { to: '/blog', label: 'Blog', isActive: (p) => p.startsWith('/blog') },
   { to: '/about', label: 'About', isActive: (p) => p === '/about' },
 ];
 
 const EDITABLE = new Set(['INPUT', 'TEXTAREA', 'SELECT']);
 
+const HIDE_AFTER_PX = 200;
+const HIDE_DELTA_PX = 80;
+
 const Header = ({ theme, toggleTheme }) => {
   const [showSearch, setShowSearch] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const [query, setQuery] = useState('');
   const location = useLocation();
   const queueCount = useSelector(state => state.ReadQueue.items.length);
   const menuCloseRef = useRef(null);
   const menuButtonRef = useRef(null);
+  const navRef = useRef(null);
+  const hasFocusRef = useRef(false);
+  const scrollStateRef = useRef({ lastY: 0, deltaAccum: 0 });
 
-  // Border-bottom appears after user scrolls past the header (PRD §2.1)
+  // Border-bottom and hide/show with hysteresis (PRD §2.2)
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
+    const onScroll = () => {
+      const y = window.scrollY;
+      const { lastY, deltaAccum } = scrollStateRef.current;
+      const delta = y - lastY;
+      scrollStateRef.current.lastY = y;
+
+      setScrolled(y > 8);
+
+      if (showMenu || showSearch || hasFocusRef.current) return;
+      if (y < HIDE_AFTER_PX) {
+        scrollStateRef.current.deltaAccum = 0;
+        setHidden(false);
+        return;
+      }
+      if (delta > 0) {
+        scrollStateRef.current.deltaAccum = deltaAccum + delta;
+        if (scrollStateRef.current.deltaAccum >= HIDE_DELTA_PX) setHidden(true);
+      } else {
+        scrollStateRef.current.deltaAccum = 0;
+        setHidden(false);
+      }
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  }, [showMenu, showSearch]);
 
   // `/` opens search (PRD §2.7) — ignore inside editable elements and with modifiers
   useEffect(() => {
@@ -316,13 +347,35 @@ const Header = ({ theme, toggleTheme }) => {
     if (!showSearch) setQuery('');
   }, [showSearch]);
 
+  // Ensure header never hides while it contains focus.
+  useEffect(() => {
+    const nav = navRef.current;
+    if (!nav) return;
+    const onFocusIn = () => { hasFocusRef.current = true; setHidden(false); };
+    const onFocusOut = () => { hasFocusRef.current = false; };
+    nav.addEventListener('focusin', onFocusIn);
+    nav.addEventListener('focusout', onFocusOut);
+    return () => {
+      nav.removeEventListener('focusin', onFocusIn);
+      nav.removeEventListener('focusout', onFocusOut);
+    };
+  }, []);
+
+  // Show header when menu or search opens.
+  useEffect(() => {
+    if (showMenu || showSearch) {
+      setHidden(false);
+      scrollStateRef.current.deltaAccum = 0;
+    }
+  }, [showMenu, showSearch]);
+
   const closeSearch = () => setShowSearch(false);
 
-  const isSavedPage = location.pathname === '/news/saved';
+  const isSavedPage = location.pathname.startsWith('/library');
 
   return (
     <>
-      <NavContainer $scrolled={scrolled}>
+      <NavContainer ref={navRef} $scrolled={scrolled} $hidden={hidden}>
         <NavInner>
           <Logo to="/" aria-label="Journal — home">
             JOURNAL<span>.</span>
@@ -352,7 +405,7 @@ const Header = ({ theme, toggleTheme }) => {
             <HeaderIconButton onClick={() => setShowSearch(true)} aria-label="Open search">
               <SearchIcon sx={{ fontSize: 22 }} />
             </HeaderIconButton>
-            <HeaderIconButton as={Link} to="/news/saved" $active={isSavedPage} aria-label="Saved articles">
+            <HeaderIconButton as={Link} to="/library/saved" $active={isSavedPage} aria-label="Library">
               {isSavedPage ? <BookmarkIcon sx={{ fontSize: 24 }} /> : <BookmarkBorderIcon sx={{ fontSize: 24 }} />}
             </HeaderIconButton>
             <Toggle theme={theme} toggleTheme={toggleTheme} />

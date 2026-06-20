@@ -313,6 +313,38 @@ const ArticleBody = styled.div`
 
 // ─── Footer ──────────────────────────────────────────────────────────────────
 
+const FromLabel = styled.p`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textMuted};
+  margin-bottom: 0.5rem;
+`;
+
+const ReadOriginalCTA = styled.a`
+  display: block;
+  width: 100%;
+  margin: 2rem 0;
+  padding: 1rem 1.5rem;
+  background: ${({ theme }) => theme.ink};
+  color: ${({ theme }) => theme.textInverse};
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: center;
+  border: 2px solid ${({ theme }) => theme.ink};
+  transition: background var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
+
+  &:hover, &:focus-visible {
+    background: transparent;
+    color: ${({ theme }) => theme.ink};
+  }
+`;
+
 const ViewOriginalLink = styled.a`
   display: inline-flex;
   align-items: center;
@@ -613,6 +645,9 @@ const ArticleDetail = () => {
         )}
       </Breadcrumb>
 
+      {/* FROM [PUBLICATION] (PRD §6.2) */}
+      <FromLabel>From {activeArticle.source?.name || 'source'}</FromLabel>
+
       {/* Source + bias chips */}
       <ChipRow>
         <SourceChip>{activeArticle.source?.name || 'News'}</SourceChip>
@@ -709,6 +744,15 @@ const ArticleDetail = () => {
           </ul>
         </SummaryBox>
       )}
+
+      {/* Prominent primary CTA — PRD §6.2 */}
+      <ReadOriginalCTA
+        href={activeArticle.url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Read the complete article at {activeArticle.source?.name || 'source'} ↗
+      </ReadOriginalCTA>
 
       {/* Article body */}
       {contentStatus === 'loading' && (

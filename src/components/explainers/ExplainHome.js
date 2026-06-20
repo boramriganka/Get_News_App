@@ -1,10 +1,12 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
+import { useSelector, useDispatch } from 'react-redux';
 import { CATEGORIES } from '../../explainers/categories';
 import allExplainers, { getFeatured } from '../../explainers/index';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
+import { fetchAggregatedNews } from '../../actions/fetch_aggregated_news';
 
 useDocumentTitle.displayName = 'useDocumentTitle';
 
@@ -382,6 +384,183 @@ const AllMeta = styled.span`
   white-space: nowrap;
 `;
 
+// ── Today in Technology (PRD §3.4) ──────────────────────────────────────────
+
+const TodaySection = styled.section`
+  margin-bottom: 4rem;
+  padding-bottom: 3.5rem;
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+`;
+
+const TodayLead = styled.a`
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+
+  &:hover .today-lead-title { color: ${({ theme }) => theme.accent}; }
+`;
+
+const TodayLeadImg = styled.img`
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  background: ${({ theme }) => theme.surface};
+`;
+
+const TodayLeadTitle = styled.h2`
+  font-family: var(--font-serif);
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: ${({ theme }) => theme.ink};
+  margin: 0 0 0.5rem;
+  transition: color var(--dur-fast) var(--ease-out);
+`;
+
+const TodayLeadDesc = styled.p`
+  font-size: var(--text-base);
+  color: ${({ theme }) => theme.textMuted};
+  line-height: 1.55;
+  margin: 0 0 0.5rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+`;
+
+const TodayMeta = styled.span`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: ${({ theme }) => theme.textFaint};
+  letter-spacing: 0.04em;
+`;
+
+const TodaySecondaryGrid = styled.div`
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+`;
+
+const TodaySecondaryCard = styled.a`
+  display: grid;
+  grid-template-columns: 1fr 88px;
+  gap: 0.75rem;
+  align-items: start;
+  text-decoration: none;
+  color: inherit;
+
+  &:hover .today-sec-title { color: ${({ theme }) => theme.accent}; }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr 72px;
+  }
+`;
+
+const TodaySecImg = styled.img`
+  width: 88px;
+  height: 66px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: ${({ theme }) => theme.surface};
+
+  @media (max-width: 480px) {
+    width: 72px;
+    height: 54px;
+  }
+`;
+
+const TodaySecTitle = styled.h3`
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: ${({ theme }) => theme.ink};
+  margin: 0 0 0.35rem;
+  transition: color var(--dur-fast) var(--ease-out);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+`;
+
+const TodayCompactList = styled.ul`
+  list-style: none;
+  padding: 0;
+  margin: 0;
+`;
+
+const TodayCompactItem = styled.li`
+  border-top: 1px solid ${({ theme }) => theme.border};
+
+  &:last-child { border-bottom: 1px solid ${({ theme }) => theme.border}; }
+`;
+
+const TodayCompactLink = styled.a`
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  text-decoration: none;
+  color: inherit;
+
+  &:hover .today-compact-title { color: ${({ theme }) => theme.accent}; }
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+`;
+
+const TodayCompactTitle = styled.span`
+  font-size: var(--text-base);
+  color: ${({ theme }) => theme.ink};
+  flex: 1;
+  transition: color var(--dur-fast) var(--ease-out);
+  line-height: 1.4;
+`;
+
+const TodayCompactMeta = styled.span`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: ${({ theme }) => theme.textFaint};
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+`;
+
+const TodaySeeAll = styled(Link)`
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textSecondary};
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+  transition: color var(--dur-fast) var(--ease-out);
+
+  &:hover { color: ${({ theme }) => theme.ink}; }
+`;
+
+function timeAgo(dateStr) {
+  if (!dateStr) return '';
+  const diff = (Date.now() - new Date(dateStr).getTime()) / 1000;
+  if (diff < 3600) return `${Math.round(diff / 60)}m`;
+  if (diff < 86400) return `${Math.round(diff / 3600)}h`;
+  return `${Math.round(diff / 86400)}d`;
+}
+
 // ── Helpers ──────────────────────────────────────────────────────────────────
 
 const getCategoryCount = (catId) => allExplainers.filter((e) => e.category === catId).length;
@@ -395,6 +574,18 @@ const ExplainHome = () => {
   const allRef = useScrollReveal();
   const [demoLevel, setDemoLevel] = useState('simple');
   const activeDemo = DEMO_LEVELS.find((l) => l.id === demoLevel) ?? DEMO_LEVELS[0];
+
+  const dispatch = useDispatch();
+  const allNews = useSelector((s) => s.CustomSearch.customNews);
+
+  useEffect(() => {
+    if (allNews.length === 0) dispatch(fetchAggregatedNews());
+  }, [dispatch, allNews.length]);
+
+  const techNews = allNews
+    .filter((a) => a.category === 'technology' && a.title && a.url)
+    .slice(0, 7);
+  const [leadStory, sec1, sec2, ...compact] = techNews;
 
   return (
     <Page>
@@ -419,6 +610,86 @@ const ExplainHome = () => {
           <SecondaryBtn to="/news">Open Newsroom</SecondaryBtn>
         </HeroActions>
       </Hero>
+
+      {/* Today in Technology — PRD §3.4 */}
+      {leadStory && (
+        <TodaySection aria-label="Today in Technology">
+          <SectionLabel>Today in Technology</SectionLabel>
+
+          {/* Lead story */}
+          <TodayLead href={leadStory.url} target="_blank" rel="noopener noreferrer">
+            {leadStory.urlToImage && (
+              <TodayLeadImg
+                src={leadStory.urlToImage}
+                alt=""
+                loading="eager"
+                width="1200"
+                height="525"
+              />
+            )}
+            <TodayLeadTitle className="today-lead-title">{leadStory.title}</TodayLeadTitle>
+            {leadStory.description && (
+              <TodayLeadDesc>{leadStory.description}</TodayLeadDesc>
+            )}
+            <TodayMeta>
+              {leadStory.source?.name}
+              {leadStory.publishedAt ? ` · ${timeAgo(leadStory.publishedAt)}` : ''}
+            </TodayMeta>
+          </TodayLead>
+
+          {/* Two secondary stories */}
+          {(sec1 || sec2) && (
+            <TodaySecondaryGrid>
+              {[sec1, sec2].filter(Boolean).map((story) => (
+                <TodaySecondaryCard
+                  key={story._id || story.url}
+                  href={story.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div>
+                    <TodaySecTitle className="today-sec-title">{story.title}</TodaySecTitle>
+                    <TodayMeta>
+                      {story.source?.name}
+                      {story.publishedAt ? ` · ${timeAgo(story.publishedAt)}` : ''}
+                    </TodayMeta>
+                  </div>
+                  {story.urlToImage && (
+                    <TodaySecImg
+                      src={story.urlToImage}
+                      alt=""
+                      loading="lazy"
+                      width="88"
+                      height="66"
+                    />
+                  )}
+                </TodaySecondaryCard>
+              ))}
+            </TodaySecondaryGrid>
+          )}
+
+          {/* Compact list */}
+          {compact.length > 0 && (
+            <TodayCompactList>
+              {compact.map((story) => (
+                <TodayCompactItem key={story._id || story.url}>
+                  <TodayCompactLink href={story.url} target="_blank" rel="noopener noreferrer">
+                    <TodayCompactTitle className="today-compact-title">
+                      {story.title}
+                    </TodayCompactTitle>
+                    <TodayCompactMeta>
+                      {story.source?.name}
+                      {story.publishedAt ? ` · ${timeAgo(story.publishedAt)}` : ''}
+                    </TodayCompactMeta>
+                  </TodayCompactLink>
+                </TodayCompactItem>
+              ))}
+            </TodayCompactList>
+          )}
+
+          <TodaySeeAll to="/news">Open Newsroom →</TodaySeeAll>
+        </TodaySection>
+      )}
 
       {/* Explanation-level demo — PRD §3.3 */}
       <DemoSection aria-label="Explanation level preview">

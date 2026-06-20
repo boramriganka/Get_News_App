@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import styled from 'styled-components';
-import { Link, useParams, Navigate } from 'react-router-dom';
+import { Link, useParams, Navigate, useSearchParams } from 'react-router-dom';
 import { getBySlug, explainerCategory } from '../../explainers/index';
 import SectionRenderer from './SectionRenderer';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
@@ -199,8 +199,12 @@ const BackToTop = styled.button.withConfig({
 
 const ExplainerPage = () => {
   const { slug } = useParams();
+  const [searchParams] = useSearchParams();
   const explainer = getBySlug(slug);
+
   const [mode, setMode] = useState(() => {
+    const urlLevel = searchParams.get('level');
+    if (urlLevel && MODES.some((m) => m.id === urlLevel)) return urlLevel;
     try { return localStorage.getItem(STORAGE_KEY) || 'simple'; } catch { return 'simple'; }
   });
   const [progress, setProgress] = useState(0);
@@ -213,9 +217,31 @@ const ExplainerPage = () => {
     window.scrollTo(0, 0);
   }, [slug]);
 
+  // Sync level to URL with replaceState (not pushState — back button stays clean)
+  // and persist to localStorage.
   useEffect(() => {
     try { localStorage.setItem(STORAGE_KEY, mode); } catch {}
+    const url = new URL(window.location.href);
+    if (mode === 'simple') {
+      url.searchParams.delete('level');
+    } else {
+      url.searchParams.set('level', mode);
+    }
+    window.history.replaceState(null, '', url.pathname + (url.search || ''));
   }, [mode]);
+
+  // Inject canonical link — level variants share the base slug canonical.
+  useEffect(() => {
+    const canonical = `${window.location.origin}/explained/${slug}`;
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.rel = 'canonical';
+      document.head.appendChild(link);
+    }
+    link.href = canonical;
+    return () => { if (link.parentNode) link.parentNode.removeChild(link); };
+  }, [slug]);
 
   const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), []);
 
