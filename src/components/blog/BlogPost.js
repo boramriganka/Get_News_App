@@ -207,19 +207,30 @@ const Body = styled.div`
     margin: 2.5rem 0 1rem;
   }
 
-  ul {
-    list-style: none;
+  ul, ol {
     margin: 0 0 1.75rem;
     max-width: 64ch;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  ol {
+    list-style: decimal;
+    padding-left: 1.5rem;
   }
 
   li {
     font-size: 1.15rem;
     line-height: 1.65;
-    padding: 0.65rem 0 0.65rem 1.5rem;
+    padding: 0.65rem 0;
     position: relative;
     border-bottom: 1px solid ${({ theme }) => theme.border};
+  }
 
+  ul li {
+    padding-left: 1.5rem;
     &::before {
       content: '';
       position: absolute;
@@ -229,6 +240,10 @@ const Body = styled.div`
       height: 6px;
       background: ${({ theme }) => theme.accent};
     }
+  }
+
+  ol li {
+    padding-left: 0.5rem;
   }
 
   blockquote {
@@ -358,6 +373,12 @@ const renderBlock = (block, i) => {
         <ul key={i}>
           {block.items.map((item, j) => <li key={j}>{item}</li>)}
         </ul>
+      );
+    case 'ol':
+      return (
+        <ol key={i}>
+          {block.items.map((item, j) => <li key={j}>{item}</li>)}
+        </ol>
       );
     default:
       return <p key={i}>{block.text}</p>;

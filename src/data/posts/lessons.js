@@ -79,7 +79,7 @@ const lessonsPosts = [
       { type: 'h2', text: 'The 100-Way Pivot: Mapping Mistakes to Action' },
       { type: 'p', text: 'As the night enters its final two hours, your focus must shift from the "what" to the "how." This is the 20% solution sprint. You might feel "written out" by this point, but that is exactly why the target is 100. The first twenty solutions are easy and obvious. The next eighty are where you find the granular, life-changing adjustments your conscious mind usually ignores.' },
       { type: 'p', text: 'The Two-Step Adaptation Process:' },
-      { type: 'ul', items: [
+      { type: 'ol', items: [
         'Identify the Lesson: Isolate a specific mistake or failure from your audit.',
         'Write the Change: Document a direct, practical way to adapt your behavior immediately.'
       ] },

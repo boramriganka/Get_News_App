@@ -28,6 +28,7 @@ try {
     '../src/data/posts/colorPalette.js',
     '../src/data/posts/craft.js',
     '../src/data/posts/newsApp.js',
+    '../src/data/posts/lessons.js',
   ];
 
   for (const file of postFiles) {
@@ -65,6 +66,7 @@ function flattenBlocks(blocks) {
         case 'h3': return text;
         case 'quote': return `"${text}"`;
         case 'ul':
+        case 'ol':
         case 'list': return (block.items ?? []).join('. ');
         case 'code': return text;
         default: return text;
