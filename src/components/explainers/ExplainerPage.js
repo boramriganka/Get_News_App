@@ -468,15 +468,18 @@ const BackToTop = styled.button.withConfig({
 
 // Inline feedback component (PRD §7.3: Yes / Partly / Not really)
 const ExplainerFeedback = ({ slug }) => {
-  const STORAGE_KEY_FB = `explainer_fb_${slug}`;
-  const [choice, setChoice] = useState(() => {
-    if (typeof localStorage === 'undefined') return null;
-    try { return localStorage.getItem(STORAGE_KEY_FB) || null; } catch { return null; }
-  });
+  const [choice, setChoice] = useState(null); // SSR-safe; localStorage applied below
+
+  useEffect(() => {
+    try {
+      const stored = localStorage.getItem(`explainer_fb_${slug}`);
+      if (stored) setChoice(stored);
+    } catch {}
+  }, [slug]);
 
   const handleChoice = (value) => {
     setChoice(value);
-    try { localStorage.setItem(STORAGE_KEY_FB, value); } catch {}
+    try { localStorage.setItem(`explainer_fb_${slug}`, value); } catch {}
   };
 
   return (
@@ -516,11 +519,13 @@ const ExplainerPage = () => {
   const explainer = getBySlug(slug);
   const cat = explainer ? explainerCategory(explainer) : null;
 
+  // SSR-safe init: only use the URL param (deterministic); localStorage is
+  // applied in useEffect below so server and client render identically on
+  // first paint, avoiding React hydration mismatches.
   const [mode, setMode] = useState(() => {
     const urlLevel = searchParams.get('level');
     if (urlLevel && MODES.some((m) => m.id === urlLevel)) return urlLevel;
-    if (typeof localStorage === 'undefined') return 'simple';
-    try { return localStorage.getItem(STORAGE_KEY) || 'simple'; } catch { return 'simple'; }
+    return 'simple';
   });
   const [progress, setProgress] = useState(0);
   const [showTop, setShowTop] = useState(false);
@@ -560,6 +565,18 @@ const ExplainerPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
+
+  // Restore persisted level once, client-only, after SSR hydration is done.
+  // Only applies when the URL has no ?level param so URL always wins.
+  useEffect(() => {
+    const urlLevel = new URLSearchParams(window.location.search).get('level');
+    if (urlLevel) return;
+    try {
+      const stored = localStorage.getItem(STORAGE_KEY);
+      if (stored && MODES.some((m) => m.id === stored)) setMode(stored);
+    } catch {}
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [slug]); // re-run when navigating between explainers
 
   // Sync level to URL with replaceState (not pushState — back button stays clean)
   // and persist to localStorage.

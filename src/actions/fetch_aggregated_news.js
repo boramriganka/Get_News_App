@@ -20,16 +20,24 @@ function dedupeByUrl(articles) {
   return out;
 }
 
-const fetchWithTimeout = (url, ms = 8000) => {
+const fetchWithTimeout = (url, ms = 5000) => {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), ms);
   return fetch(url, { signal: ctrl.signal }).finally(() => clearTimeout(timer));
 };
 
-// Fetches all categories concurrently, merges, dedupes, assigns stable _id, and
-// shuffles once so no single source dominates the top of the feed. Resolves to
-// the aggregated article array (also dispatched into the CustomSearch slice).
+function normalise(articles, category) {
+  return dedupeByUrl(articles)
+    .filter((a) => a && a.title && a.title !== '[Removed]' && a.url)
+    .map((a) => ({ ...a, category, _id: deriveArticleId(a) }));
+}
+
+// Fetches all categories concurrently. Dispatches partial results as each
+// category resolves so the feed appears progressively. Final dispatch sends the
+// full merged + shuffled set. Resolves to the final article array.
 export const fetchAggregatedNews = () => async (dispatch) => {
+  const accumulated = [];
+
   const requests = CATEGORIES.map((category) =>
     fetchWithTimeout(`/api/news?endpoint=top-headlines&country=us&category=${category}&pageSize=100`)
       .then((res) => res.json())
@@ -37,14 +45,21 @@ export const fetchAggregatedNews = () => async (dispatch) => {
         ? data.articles.map((a) => ({ ...a, category }))
         : []))
       .catch(() => [])
+      .then((batch) => {
+        const normed = normalise(batch, category);
+        accumulated.push(...normed);
+        // Progressive dispatch: show what we have so far (deduped)
+        if (accumulated.length > 0) {
+          dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: dedupeByUrl(accumulated) });
+        }
+        return normed;
+      })
   );
 
-  const batches = await Promise.all(requests);
-  const merged = dedupeByUrl(batches.flat())
-    .filter((a) => a && a.title && a.title !== '[Removed]' && a.url)
-    .map((a) => ({ ...a, _id: deriveArticleId(a) }));
+  await Promise.all(requests);
 
-  const shuffled = shuffle(merged);
-  dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: shuffled });
-  return shuffled;
+  // Final authoritative dispatch: full merged + shuffled set
+  const final = shuffle(dedupeByUrl(accumulated));
+  dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: final });
+  return final;
 };

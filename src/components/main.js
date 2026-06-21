@@ -201,6 +201,7 @@ const LoadingGrid = () => (
 
 const Main = () => {
   const [loading, setLoading] = useState(true);
+  const [retryKey, setRetryKey] = useState(0);
   const [anchorEl, setAnchorEl] = useState(null);
   const [selectedSources, setSelectedSources] = useState(new Set());
   const [visibleCount, setVisibleCount] = useState(BATCH);
@@ -212,18 +213,18 @@ const Main = () => {
   const { feedSort, feedLength, dedupe } = useSelector(selectUserPrefs);
   const dispatch = useDispatch();
 
-  // Aggregate every category from all sources on first visit, once.
+  // Aggregate every category from all sources. Re-runs when retryKey bumps.
   useEffect(() => {
     let active = true;
     setLoading(true);
-    // Safety: force-clear loading after 12s in case fetch chain hangs
-    const safety = setTimeout(() => { if (active) setLoading(false); }, 12000);
+    // Safety: force-clear loading after 6s in case fetch chain hangs
+    const safety = setTimeout(() => { if (active) setLoading(false); }, 6000);
     dispatch(fetchAggregatedNews()).finally(() => {
       clearTimeout(safety);
       if (active) setLoading(false);
     });
     return () => { active = false; clearTimeout(safety); };
-  }, [dispatch]);
+  }, [dispatch, retryKey]);
 
   const rawArticles = customNewsSelector.customNews;
 
@@ -339,7 +340,7 @@ const Main = () => {
         </Controls>
       </HeaderSection>
 
-      {loading ? (
+      {loading && rawArticles.length === 0 ? (
         <LoadingGrid />
       ) : visibleArticles.length > 0 ? (
         <>
@@ -379,9 +380,27 @@ const Main = () => {
         </EmptyMuted>
       ) : (
         <div style={{ textAlign: 'center', padding: '6rem 0' }}>
-          <p style={{ fontSize: '1.5rem', opacity: 0.4, fontFamily: 'var(--font-serif)', fontStyle: 'italic' }}>
-            Couldn't load stories right now. Please try again shortly.
+          <p style={{ fontSize: '1.5rem', opacity: 0.4, fontFamily: 'var(--font-serif)', fontStyle: 'italic', marginBottom: '1.5rem' }}>
+            Couldn't load stories right now.
           </p>
+          <button
+            type="button"
+            onClick={() => setRetryKey((k) => k + 1)}
+            style={{
+              fontFamily: 'var(--font-mono)',
+              fontSize: '0.75rem',
+              fontWeight: 700,
+              letterSpacing: '0.10em',
+              textTransform: 'uppercase',
+              background: 'none',
+              border: '1px solid currentColor',
+              padding: '0.6rem 1.5rem',
+              cursor: 'pointer',
+              opacity: 0.6,
+            }}
+          >
+            Try again
+          </button>
         </div>
       )}
     </PageContainer>
