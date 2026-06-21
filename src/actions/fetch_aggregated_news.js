@@ -39,7 +39,7 @@ export const fetchAggregatedNews = () => async (dispatch) => {
   const accumulated = [];
 
   const requests = CATEGORIES.map((category) =>
-    fetchWithTimeout(`/api/news?endpoint=top-headlines&country=us&category=${category}&pageSize=100`)
+    fetchWithTimeout(`/api/rss?category=${category}`)
       .then((res) => res.json())
       .then((data) => (data.status === 'ok' && Array.isArray(data.articles)
         ? data.articles.map((a) => ({ ...a, category }))
