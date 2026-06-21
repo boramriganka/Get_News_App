@@ -10,6 +10,7 @@ import engineeringPosts2 from './posts/engineering2';
 import designPosts1 from './posts/design1';
 import designPosts2 from './posts/design2';
 import craftPosts from './posts/craft';
+import lessonsPosts from './posts/lessons';
 import { estimateReadingTime } from '../utils/readingTime';
 
 export const AUTHOR = {
@@ -26,6 +27,7 @@ const blogPosts = [
   ...designPosts1,
   ...designPosts2,
   ...craftPosts,
+  ...lessonsPosts,
 ].sort((a, b) => b.date.localeCompare(a.date));
 
 export const getPostBySlug = (slug) => blogPosts.find((p) => p.slug === slug);
