@@ -132,6 +132,24 @@ describe('ExplainerPage', () => {
       expect(screen.getByText(/no jargon/i)).toBeInTheDocument();
     });
 
+    it('shows the mode banner for the active level', () => {
+      renderAt(FIRST_EXPLAINER.slug);
+      // Simple mode banner text
+      expect(screen.getByText(/viewing simple explanation/i)).toBeInTheDocument();
+    });
+
+    it('mode banner changes when Technical is selected', () => {
+      renderAt(FIRST_EXPLAINER.slug);
+      fireEvent.click(screen.getByRole('button', { name: /technical/i }));
+      expect(screen.getByText(/viewing technical explanation/i)).toBeInTheDocument();
+    });
+
+    it('mode banner changes when Diagram is selected', () => {
+      renderAt(FIRST_EXPLAINER.slug);
+      fireEvent.click(screen.getByRole('button', { name: /diagram/i }));
+      expect(screen.getByText(/viewing diagram overview/i)).toBeInTheDocument();
+    });
+
     it('hint text changes when Diagram is selected', () => {
       renderAt(FIRST_EXPLAINER.slug);
       fireEvent.click(screen.getByRole('button', { name: /diagram/i }));

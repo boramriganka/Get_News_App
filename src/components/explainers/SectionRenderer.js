@@ -16,7 +16,8 @@ const firstSentences = (text, n) => {
   return matches.slice(0, n).join(' ').trim();
 };
 
-const DIAGRAM_SKIP = new Set(['confusion', 'why', 'example', 'deeperDive']);
+// Diagram mode shows only the key "what" + "howItWorks" + visual — skip the rest
+const DIAGRAM_SKIP = new Set(['confusion', 'why', 'example', 'deeperDive', 'analogy', 'takeaway']);
 
 const STEP_REGEXES = [
   /\(\d+\)\s*/g,

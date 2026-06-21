@@ -154,11 +154,23 @@ describe('SectionRenderer', () => {
       expect(screen.queryByText(/Third sentence/)).not.toBeInTheDocument();
     });
 
-    it('uses the simple variant of multi-mode sections', () => {
-      const sections = [multiModeSection('analogy', 'Simple short. Done.', 'Dev long version is much more complex.')];
+    it('uses the simple variant of multi-mode sections for non-skipped types', () => {
+      const sections = [multiModeSection('what', 'Simple short. Done.', 'Dev long version is much more complex.')];
       renderSections(sections, diagramProps);
       expect(screen.getByText(/Simple short\./)).toBeInTheDocument();
       expect(screen.queryByText(/Dev long/)).not.toBeInTheDocument();
+    });
+
+    it('skips the analogy section', () => {
+      const sections = [multiModeSection('analogy', 'An analogy.', 'Dev analogy.')];
+      renderSections(sections, diagramProps);
+      expect(screen.queryByText('An analogy.')).not.toBeInTheDocument();
+    });
+
+    it('skips the takeaway section', () => {
+      const sections = [makeSection('takeaway', 'Key takeaway text.')];
+      renderSections(sections, diagramProps);
+      expect(screen.queryByText('Key takeaway text.')).not.toBeInTheDocument();
     });
 
     it('does not parse step content into ordered lists in diagram mode', () => {

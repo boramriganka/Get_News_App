@@ -151,6 +151,32 @@ const LevelHint = styled.p`
   margin-top: 0.5rem;
 `;
 
+const ModeBanner = styled.div.withConfig({
+  shouldForwardProp: (p) => !['$mode'].includes(p),
+})`
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.07em;
+  background: ${({ theme, $mode }) =>
+    $mode === 'dev' ? theme.accent + '15' :
+    $mode === 'diagram' ? theme.success + '15' :
+    theme.border + '80'};
+  border: 1px solid ${({ theme, $mode }) =>
+    $mode === 'dev' ? theme.accent + '40' :
+    $mode === 'diagram' ? theme.success + '40' :
+    theme.border};
+  color: ${({ theme, $mode }) =>
+    $mode === 'dev' ? theme.accent :
+    $mode === 'diagram' ? theme.success :
+    theme.textSecondary};
+`;
+
 const BackLink = styled(Link)`
   display: inline-flex;
   align-items: center;
@@ -644,6 +670,12 @@ const ExplainerPage = () => {
           </LevelOptions>
           <LevelHint>{activeMode.hint}</LevelHint>
         </LevelSelector>
+
+        <ModeBanner $mode={mode} aria-live="polite" aria-atomic="true">
+          {mode === 'simple' && 'Viewing simple explanation'}
+          {mode === 'dev' && 'Viewing technical explanation'}
+          {mode === 'diagram' && 'Viewing diagram overview — key steps only'}
+        </ModeBanner>
 
         <article ref={articleRef}>
           <SectionRenderer
