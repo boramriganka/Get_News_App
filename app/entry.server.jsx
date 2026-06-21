@@ -1,9 +1,9 @@
+import { PassThrough } from 'node:stream';
 import { ServerRouter } from 'react-router';
-import { renderToString } from 'react-dom/server';
+import { renderToPipeableStream } from 'react-dom/server';
 import { ServerStyleSheet, StyleSheetManager } from 'styled-components';
 
-// Ensure any unhandled module-level or async crash surfaces in Vercel's function
-// logs rather than silently causing FUNCTION_INVOCATION_FAILED with no context.
+// Surface unhandled errors in Vercel function logs.
 if (typeof process !== 'undefined') {
   process.on('uncaughtException', (err) => {
     console.error('[entry.server] uncaughtException:', err?.stack ?? String(err));
@@ -15,61 +15,92 @@ if (typeof process !== 'undefined') {
 
 console.log('[entry.server] module loaded');
 
-// styled-components SSR. The app is rendered with a StyleSheetManager bound to
-// the server sheet so styles are part of React's render pass. Collected styles
-// are injected before </head>.
+// Abort server render after this many ms if Suspense hasn't resolved.
+const ABORT_DELAY = 10_000;
+
+// Switches from renderToString to renderToPipeableStream so that React Router
+// v7's internal <Suspense> boundary is handled correctly. renderToString emits
+// <!--$!--> error markers outside </html>, which prevents hydrateRoot from
+// attaching React fiber references to DOM elements — making all onClick /
+// onChange handlers permanently dead. renderToPipeableStream resolves Suspense
+// properly so no such markers appear.
 //
-// If styled-components SSR collection throws we retry once without it (degraded
-// styles, but a working page) rather than crashing the serverless function. Any
-// hard failure is logged with a full stack (visible in runtime logs) and surfaced
-// in the response body instead of an opaque FUNCTION_INVOCATION_FAILED.
+// We wait for onAllReady (all Suspense resolved) and buffer the stream into a
+// string so we can inject the styled-components SSR style tags before <head>
+// closes. This is intentionally non-streaming; the app has no loaders and all
+// routes render synchronously, so there is nothing to gain from onShellReady
+// here.
 export default function handleRequest(
   request,
   responseStatusCode,
   responseHeaders,
-  routerContext
+  routerContext,
 ) {
   console.log('[entry.server] handleRequest', request.url);
 
-  const app = <ServerRouter context={routerContext} url={request.url} />;
-
-  let markup;
-  let styleTags = '';
   const sheet = new ServerStyleSheet();
-  try {
-    markup = renderToString(
-      <StyleSheetManager sheet={sheet.instance}>{app}</StyleSheetManager>
-    );
-    styleTags = sheet.getStyleTags();
-  } catch (styleErr) {
-    // styled-components collection failed — render once more without it so the
-    // page still ships (client hydration restores full styling).
-    console.error(
-      '[entry.server] styled-components SSR failed; rendering without it:',
-      styleErr?.stack ?? String(styleErr)
-    );
-    try {
-      markup = renderToString(app);
-    } catch (fatalErr) {
+
+  return new Promise((resolve) => {
+    const chunks = [];
+    const collector = new PassThrough();
+    collector.on('data', (chunk) => chunks.push(chunk));
+    collector.on('end', () => {
+      let markup = Buffer.concat(chunks).toString('utf-8');
+
+      // Inject SSR styles so styled-components classes are defined on first
+      // paint and hydrateRoot sees matching class names on server and client.
+      try {
+        const styleTags = sheet.getStyleTags();
+        if (styleTags) markup = markup.replace('</head>', `${styleTags}</head>`);
+      } catch (e) {
+        console.warn('[entry.server] getStyleTags failed:', e?.message);
+      } finally {
+        sealSheet(sheet);
+      }
+
+      responseHeaders.set('Content-Type', 'text/html');
+      resolve(
+        new Response('<!DOCTYPE html>' + markup, {
+          status: responseStatusCode,
+          headers: responseHeaders,
+        }),
+      );
+    });
+    collector.on('error', (err) => {
       sealSheet(sheet);
-      return renderError(fatalErr);
-    }
-  }
+      resolve(renderError(err));
+    });
 
-  sealSheet(sheet);
+    const { pipe, abort } = renderToPipeableStream(
+      <StyleSheetManager sheet={sheet.instance}>
+        <ServerRouter context={routerContext} url={request.url} />
+      </StyleSheetManager>,
+      {
+        onAllReady() {
+          // All Suspense boundaries resolved — pipe the complete document.
+          pipe(collector);
+        },
+        onShellError(error) {
+          sealSheet(sheet);
+          console.error('[entry.server] shell error:', error?.stack ?? String(error));
+          resolve(renderError(error));
+        },
+        onError(error) {
+          responseStatusCode = 500;
+          console.error('[entry.server] render error:', error?.stack ?? String(error));
+        },
+      },
+    );
 
-  if (styleTags) markup = markup.replace('</head>', `${styleTags}</head>`);
-
-  responseHeaders.set('Content-Type', 'text/html');
-  return new Response('<!DOCTYPE html>' + markup, {
-    status: responseStatusCode,
-    headers: responseHeaders,
+    // Safety valve: abort if Suspense takes too long (e.g. a lazy route that
+    // never resolves). onShellError fires after abort.
+    setTimeout(() => {
+      abort();
+      sealSheet(sheet);
+    }, ABORT_DELAY);
   });
 }
 
-// Seal the styled-components sheet in a try-catch so a failure here never
-// escapes as an unhandled exception (a throw inside finally would override any
-// earlier return or caught error).
 function sealSheet(sheet) {
   try {
     sheet.seal();
@@ -88,6 +119,6 @@ function renderError(err) {
       'SSR render failed:\n\n' +
       safe +
       '</pre>',
-    { status: 500, headers: { 'Content-Type': 'text/html' } }
+    { status: 500, headers: { 'Content-Type': 'text/html' } },
   );
 }
