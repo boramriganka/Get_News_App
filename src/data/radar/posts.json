@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-06-22T11:08:40.471Z",
+  "updatedAt": "2026-06-22T15:28:11.014Z",
   "items": [
+    {
+      "id": "post_f20c50d114ac",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-22",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Sakana Fugu Ultra now available on AI Gateway",
+          "url": "https://vercel.com/changelog/sakana-fugu-ultra-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Good results fine tuning a local LLM like Qwen 3:0.6B to categorize questions",
+          "url": "https://www.teachmecoolstuff.com/viewarticle/fine-tuning-a-local-llm-to-categorize-questions",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Deno Desktop",
+          "url": "https://docs.deno.com/runtime/desktop",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: DebugBrief – turn debugging sessions into reports, no AI",
+          "url": "https://github.com/harihkk/Debug-Brief",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Did my old job only exist because of fraud?",
+          "url": "https://david.newgas.net/did-my-old-job-only-exist-because-of-fraud",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Danish privacy activist Lars Andersen raided by police",
+          "url": "https://twitter.com/LarsAnders1620/status/2068208864747540516",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "llm",
+        "javascript",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 47 signals from 2 sources in the last 24 hours. The strongest activity sits on the JavaScript, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Sakana Fugu Ultra now available on AI Gateway — 1 source, importance 0.74, on the AI agents beat.",
+            "Good results fine tuning a local LLM like Qwen 3:0.6B to categorize questions — 1 source, importance 0.64, on the LLMs beat.",
+            "Deno Desktop — 1 source, importance 0.63, on the JavaScript beat.",
+            "Show HN: DebugBrief – turn debugging sessions into reports, no AI — 1 source, importance 0.46, on the Developer productivity beat.",
+            "Did my old job only exist because of fraud? — 1 source, importance 0.35, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sakana Fugu Ultra now available on AI Gateway",
+              "url": "https://vercel.com/changelog/sakana-fugu-ultra-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Good results fine tuning a local LLM like Qwen 3:0.6B to categorize questions",
+              "url": "https://www.teachmecoolstuff.com/viewarticle/fine-tuning-a-local-llm-to-categorize-questions",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Deno Desktop",
+              "url": "https://docs.deno.com/runtime/desktop",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: DebugBrief – turn debugging sessions into reports, no AI",
+              "url": "https://github.com/harihkk/Debug-Brief",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Did my old job only exist because of fraud?",
+              "url": "https://david.newgas.net/did-my-old-job-only-exist-because-of-fraud",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Danish privacy activist Lars Andersen raided by police",
+              "url": "https://twitter.com/LarsAnders1620/status/2068208864747540516",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-22",
+      "createdAt": "2026-06-22T15:28:11.013Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"fraud\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_13d9e42c1315",
       "type": "signal",
@@ -6779,60 +6895,6 @@
       "clusterId": "clu_5b61a36da094",
       "createdAt": "2026-06-18T05:49:25.798Z",
       "publishedAt": "2026-06-18T05:49:25.798Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6a2681d40b0a",
-      "type": "signal",
-      "title": "Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation",
-          "url": "https://arxiv.org/abs/2606.19315v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation",
-              "url": "https://arxiv.org/abs/2606.19315v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bb26df88a002",
-      "createdAt": "2026-06-18T05:49:25.798Z",
-      "publishedAt": "2026-06-18T05:49:25.799Z",
       "autoPublished": true
     }
   ]
