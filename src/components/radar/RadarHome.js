@@ -18,6 +18,7 @@ import {
   sourceName,
   timeAgo,
 } from '../../radar/radarData';
+import { useRobotsMeta } from '../../hooks/useRobotsMeta';
 
 const Page = styled.div`
   max-width: 1200px;
@@ -248,6 +249,7 @@ const SideNote = styled.p`
 `;
 
 const RadarHome = () => {
+  useRobotsMeta('noindex, nofollow');
   const [activeTopic, setActiveTopic] = useState(null);
   const [activeSource, setActiveSource] = useState('all');
 

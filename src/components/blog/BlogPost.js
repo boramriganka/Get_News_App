@@ -8,17 +8,15 @@ import { usePageMeta } from '../../hooks/usePageMeta';
 export const headingId = (text) =>
   text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-const ProgressBar = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['$progress'].includes(prop),
-})`
+const ProgressBar = styled.div`
   position: fixed;
   top: 0;
   left: 0;
   height: 2px;
-  width: ${({ $progress }) => $progress}%;
   background: ${({ theme }) => theme.accent};
-  z-index: 2001;
-  transition: width 0.1s linear;
+  z-index: 500;
+  pointer-events: none;
+  will-change: width;
 `;
 
 const BackToTop = styled.button.withConfig({
@@ -499,7 +497,7 @@ const BlogPost = () => {
 
   return (
     <>
-      <ProgressBar $progress={progress} />
+      <ProgressBar style={{ width: `${progress}%` }} aria-hidden="true" />
       <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
       <Layout>
         <TocAside>

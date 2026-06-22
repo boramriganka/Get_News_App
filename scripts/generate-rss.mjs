@@ -82,7 +82,7 @@ function formatIso8601(dateStr) {
   return new Date(dateStr + 'T12:00:00Z').toISOString();
 }
 
-const SITE_URL = 'https://boramriganka.github.io/get_news_app';
+const SITE_URL = process.env.SITE_URL || 'https://journalofficial.com';
 const BLOG_URL = `${SITE_URL}/blog`;
 const FEED_TITLE = 'Journal Blog';
 const FEED_DESCRIPTION = 'Essays on engineering, design, and the craft of building for the web.';

@@ -19,6 +19,7 @@ import HighlightTooltip from './news/HighlightTooltip';
 import FollowButton from './follow/FollowButton';
 import { publicationId, publicationName } from '../utils/publication';
 import { FEATURES } from '../config/features';
+import { useRobotsMeta } from '../hooks/useRobotsMeta';
 
 // ─── Layout ──────────────────────────────────────────────────────────────────
 
@@ -450,6 +451,7 @@ const summaryCache = new Map();
 // ─── Component ───────────────────────────────────────────────────────────────
 
 const ArticleDetail = () => {
+  useRobotsMeta('noindex, follow');
   const { state } = useLocation();
   const { id } = useParams();
   const navigate = useNavigate();
