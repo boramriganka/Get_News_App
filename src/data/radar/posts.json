@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-06-22T18:31:25.674Z",
+  "updatedAt": "2026-06-23T01:13:03.650Z",
   "items": [
+    {
+      "id": "post_da2dccfa7dd2",
+      "type": "signal",
+      "title": "Deploy from Claude Design to Vercel",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Deploy from Claude Design to Vercel",
+          "url": "https://vercel.com/changelog/claude-design-and-vercel",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Deploy from Claude Design to Vercel”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Deploy from Claude Design to Vercel",
+              "url": "https://vercel.com/changelog/claude-design-and-vercel",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b7195cef508c",
+      "createdAt": "2026-06-23T01:13:03.646Z",
+      "publishedAt": "2026-06-23T01:13:03.647Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7a6f7353ca95",
       "type": "signal",
@@ -6861,60 +6912,6 @@
       "clusterId": "clu_9c18db2a6917",
       "createdAt": "2026-06-18T09:43:11.580Z",
       "publishedAt": "2026-06-18T09:43:11.580Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4fc96c664a85",
-      "type": "signal",
-      "title": "X+Slides: Benchmarking Audience-Conditioned Slide Generation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "X+Slides: Benchmarking Audience-Conditioned Slide Generation",
-          "url": "https://arxiv.org/abs/2606.19256v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “X+Slides: Benchmarking Audience-Conditioned Slide Generation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "X+Slides: Benchmarking Audience-Conditioned Slide Generation",
-              "url": "https://arxiv.org/abs/2606.19256v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8c9f2ab11f01",
-      "createdAt": "2026-06-18T09:43:11.580Z",
-      "publishedAt": "2026-06-18T09:43:11.581Z",
       "autoPublished": true
     }
   ]
