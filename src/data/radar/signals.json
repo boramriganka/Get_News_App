@@ -1,7 +1,30 @@
 {
-  "updatedAt": "2026-06-23T22:48:23.308Z",
+  "updatedAt": "2026-06-23T23:30:09.213Z",
   "seeded": false,
   "items": [
+    {
+      "id": "sig_ec32ab9ea16a",
+      "title": "Node.js 2026-06-23, Version 24.18.0 'Krypton' (LTS), @richardlau prepared by @sxa",
+      "source": "rel-node",
+      "sourceName": "Node.js releases",
+      "url": "https://github.com/nodejs/node/releases/tag/v24.18.0",
+      "discussionUrl": null,
+      "author": "richardlau",
+      "publishedAt": "2026-06-23T23:11:37.000Z",
+      "summary": "Notable Changes [ e07e7a31e1 ] - crypto : update root certificates to NSS 3.123.1 (Node.js GitHub Bot) #63527 [ 44c8ebcbd6 ] - http : avoid stream listeners on idle agent sockets (Matteo Collina) #64004 [ d3ef4122ee ] - (SEMVER-MINOR)…",
+      "tags": [
+        "javascript",
+        "agents"
+      ],
+      "rawSnippet": "Notable Changes [ e07e7a31e1 ] - crypto : update root certificates to NSS 3.123.1 (Node.js GitHub Bot) #63527 [ 44c8ebcbd6 ] - http : avoid stream listeners on idle agent sockets (Matteo Collina) #64004 [ d3ef4122ee ] - (SEMVER-MINOR)…",
+      "importanceScore": 0.98,
+      "noveltyScore": 0.67,
+      "sourceCredibility": 0.95,
+      "clusterId": "clu_172d78395d00",
+      "status": "scored",
+      "externalScore": null,
+      "fetchedAt": "2026-06-23T23:30:09.131Z"
+    },
     {
       "id": "sig_5cdb6a9c3b03",
       "title": "California AB 2047 makes 3d printers off-limits to students, educators, business",
@@ -14,12 +37,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.3,
+      "importanceScore": 0.32,
       "noveltyScore": 0.93,
       "sourceCredibility": 0.6,
       "clusterId": "clu_ef6ce71ba274",
       "status": "scored",
-      "externalScore": 66,
+      "externalScore": 169,
       "fetchedAt": "2026-06-23T22:48:23.040Z"
     },
     {
@@ -39,7 +62,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_dc1f7cd0e069",
       "status": "scored",
-      "externalScore": 50,
+      "externalScore": 78,
       "fetchedAt": "2026-06-23T22:48:23.040Z"
     },
     {
@@ -74,12 +97,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.26,
+      "importanceScore": 0.27,
       "noveltyScore": 0.89,
       "sourceCredibility": 0.6,
       "clusterId": "clu_155460ebe4d4",
       "status": "scored",
-      "externalScore": 8,
+      "externalScore": 14,
       "fetchedAt": "2026-06-23T22:48:23.042Z"
     },
     {
@@ -119,7 +142,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_24860e131905",
       "status": "scored",
-      "externalScore": 105,
+      "externalScore": 122,
       "fetchedAt": "2026-06-23T22:48:23.039Z"
     },
     {
@@ -179,7 +202,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_b34da82474a4",
       "status": "scored",
-      "externalScore": 97,
+      "externalScore": 113,
       "fetchedAt": "2026-06-23T21:40:01.860Z"
     },
     {
@@ -219,7 +242,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_52dca2138a73",
       "status": "scored",
-      "externalScore": 117,
+      "externalScore": 124,
       "fetchedAt": "2026-06-23T20:52:21.422Z"
     },
     {
@@ -239,7 +262,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_86b2c2930287",
       "status": "scored",
-      "externalScore": 270,
+      "externalScore": 275,
       "fetchedAt": "2026-06-23T18:53:25.537Z"
     },
     {
@@ -257,7 +280,7 @@
       ],
       "rawSnippet": "",
       "importanceScore": 0.58,
-      "noveltyScore": 0.93,
+      "noveltyScore": 0.94,
       "sourceCredibility": 0.6,
       "clusterId": "clu_53eb865a2ec7",
       "status": "scored",
@@ -288,6 +311,29 @@
       "fetchedAt": "2026-06-23T19:43:12.462Z"
     },
     {
+      "id": "sig_14e7d9c79904",
+      "title": "Show HN: RLM-based local debugger for AI agent traces",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://github.com/context-labs/halo",
+      "discussionUrl": "https://news.ycombinator.com/item?id=48649137",
+      "author": "mikepollard_dev",
+      "publishedAt": "2026-06-23T18:21:52Z",
+      "summary": "We built HALO (Hierarchal Agent Loop Optimizer), an open-source tool for debugging and optimizing AI agents using their execution traces. It’s a loop. Run your agent, feed the traces to HALO, get the report, apply the fixes, then re-run…",
+      "tags": [
+        "agents",
+        "dev-productivity"
+      ],
+      "rawSnippet": "We built HALO (Hierarchal Agent Loop Optimizer), an open-source tool for debugging and optimizing AI agents using their execution traces. It’s a loop. Run your agent, feed the traces to HALO, get the report, apply the fixes, then re-run…",
+      "importanceScore": 0.74,
+      "noveltyScore": 0.77,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_4041e6797e6d",
+      "status": "scored",
+      "externalScore": 3,
+      "fetchedAt": "2026-06-23T23:30:08.954Z"
+    },
+    {
       "id": "sig_a3ed94f62ba7",
       "title": "Fired by Google for creating the Google workspace CLI",
       "source": "hn",
@@ -304,7 +350,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_aee9ec6ab1d6",
       "status": "scored",
-      "externalScore": 169,
+      "externalScore": 198,
       "fetchedAt": "2026-06-23T19:43:12.461Z"
     },
     {
@@ -319,12 +365,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.29,
+      "importanceScore": 0.3,
       "noveltyScore": 0.91,
       "sourceCredibility": 0.6,
       "clusterId": "clu_7b6235a8449f",
       "status": "scored",
-      "externalScore": 31,
+      "externalScore": 55,
       "fetchedAt": "2026-06-23T22:48:23.040Z"
     },
     {
@@ -364,7 +410,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_3ed39a9a42ca",
       "status": "scored",
-      "externalScore": 148,
+      "externalScore": 153,
       "fetchedAt": "2026-06-23T18:53:25.537Z"
     },
     {
@@ -384,7 +430,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_344e379e8cb5",
       "status": "scored",
-      "externalScore": 169,
+      "externalScore": 185,
       "fetchedAt": "2026-06-23T20:52:21.421Z"
     },
     {
@@ -426,7 +472,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_d83d42426caa",
       "status": "drafted",
-      "externalScore": 219,
+      "externalScore": 224,
       "fetchedAt": "2026-06-23T17:42:05.343Z"
     },
     {
@@ -446,7 +492,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_ad7f19888cb1",
       "status": "scored",
-      "externalScore": 136,
+      "externalScore": 137,
       "fetchedAt": "2026-06-23T17:42:05.344Z"
     },
     {
@@ -466,7 +512,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_df1e10ad24b1",
       "status": "scored",
-      "externalScore": 578,
+      "externalScore": 593,
       "fetchedAt": "2026-06-23T17:42:05.343Z"
     },
     {
@@ -508,7 +554,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_531ef8209653",
       "status": "scored",
-      "externalScore": 150,
+      "externalScore": 163,
       "fetchedAt": "2026-06-23T19:43:12.462Z"
     },
     {
@@ -528,7 +574,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_063538c76bf5",
       "status": "scored",
-      "externalScore": 151,
+      "externalScore": 161,
       "fetchedAt": "2026-06-23T16:57:33.093Z"
     },
     {
@@ -590,7 +636,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_7f44bc2240b7",
       "status": "scored",
-      "externalScore": 207,
+      "externalScore": 233,
       "fetchedAt": "2026-06-23T15:40:44.871Z"
     },
     {
@@ -630,7 +676,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_2af8641bfe53",
       "status": "scored",
-      "externalScore": 101,
+      "externalScore": 103,
       "fetchedAt": "2026-06-23T15:40:44.871Z"
     },
     {
@@ -652,7 +698,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_489162fb9f81",
       "status": "drafted",
-      "externalScore": 292,
+      "externalScore": 301,
       "fetchedAt": "2026-06-23T15:40:44.870Z"
     },
     {
@@ -900,7 +946,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_3e1da51ca3ec",
       "status": "scored",
-      "externalScore": 421,
+      "externalScore": 426,
       "fetchedAt": "2026-06-23T12:05:16.485Z"
     },
     {
@@ -985,7 +1031,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_e5445bed6416",
       "status": "scored",
-      "externalScore": 275,
+      "externalScore": 286,
       "fetchedAt": "2026-06-23T13:20:41.901Z"
     },
     {
@@ -1000,12 +1046,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.3,
+      "importanceScore": 0.31,
       "noveltyScore": 0.85,
       "sourceCredibility": 0.6,
       "clusterId": "clu_7bf79c3f1bd9",
       "status": "scored",
-      "externalScore": 54,
+      "externalScore": 92,
       "fetchedAt": "2026-06-23T13:20:41.902Z"
     },
     {
@@ -1804,7 +1850,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_92edcb37bb63",
       "status": "scored",
-      "externalScore": 94,
+      "externalScore": 98,
       "fetchedAt": "2026-06-23T16:57:33.093Z"
     },
     {
@@ -2157,7 +2203,7 @@
       ],
       "rawSnippet": "We consider the problem of sequentially approximating functions of each element in a slowly-varying sequence, i.e. one where the magnitude $α_i$ of the difference between the elements at positions $i$ and $i-1$ is small. Recent work on…",
       "importanceScore": 0.7,
-      "noveltyScore": 0.93,
+      "noveltyScore": 1,
       "sourceCredibility": 0.8,
       "clusterId": "clu_ee9d4085e3c1",
       "status": "drafted",
@@ -2670,7 +2716,7 @@
       "tags": [],
       "rawSnippet": "Hi HN, I&#x27;m Ahmad from the Intuned ( https:&#x2F;&#x2F;intunedhq.com ) team. Today, we&#x27;re releasing and open-sourcing Selector Forge ( https:&#x2F;&#x2F;selectorforge.ai&#x2F; ), a browser extension that generates reliable…",
       "importanceScore": 0.28,
-      "noveltyScore": 0.81,
+      "noveltyScore": 0.85,
       "sourceCredibility": 0.6,
       "clusterId": "clu_f4d0b503dece",
       "status": "scored",
@@ -3091,12 +3137,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.24,
+      "importanceScore": 0.25,
       "noveltyScore": 0.92,
       "sourceCredibility": 0.6,
       "clusterId": "clu_8bf22ad729ad",
       "status": "scored",
-      "externalScore": 4,
+      "externalScore": 5,
       "fetchedAt": "2026-06-23T22:48:23.042Z"
     },
     {
@@ -3120,6 +3166,26 @@
       "status": "drafted",
       "externalScore": 1054,
       "fetchedAt": "2026-06-22T08:31:38.370Z"
+    },
+    {
+      "id": "sig_4e8c155b41e3",
+      "title": "2004 Huygens probe to Saturn's Titan: still our only outer Solar System lander",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://spacedaily.com/t-no-spacecraft-has-ever-landed-in-the-outer-solar-system-except-one-the-huygens-probe-which-parachuted-through-titans-orange-haze-in-2005-and-touched-down-more-than-a-billion-kilometres-fr",
+      "discussionUrl": "https://news.ycombinator.com/item?id=48626071",
+      "author": "Gaishan",
+      "publishedAt": "2026-06-22T05:31:22Z",
+      "summary": "",
+      "tags": [],
+      "rawSnippet": "",
+      "importanceScore": 0.25,
+      "noveltyScore": 0.95,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_05563e4ae277",
+      "status": "scored",
+      "externalScore": 5,
+      "fetchedAt": "2026-06-23T23:30:08.953Z"
     },
     {
       "id": "sig_b41df4d0fd9f",
@@ -3298,7 +3364,7 @@
       "tags": [],
       "rawSnippet": "You can now generate signed URLs for Vercel Blob directly from the Vercel CLI. A signed URL is a scoped URL with a set expiration time that lets you perform a single operation on a specific object. Each URL is scoped to one operation ( get…",
       "importanceScore": 0.43,
-      "noveltyScore": 0.93,
+      "noveltyScore": 1,
       "sourceCredibility": 0.85,
       "clusterId": "clu_0c22d5b03f75",
       "status": "scored",
@@ -3404,7 +3470,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_013c00704642",
       "status": "scored",
-      "externalScore": 341,
+      "externalScore": 360,
       "fetchedAt": "2026-06-21T23:36:37.961Z"
     },
     {
@@ -3520,7 +3586,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.32,
-      "noveltyScore": 0.94,
+      "noveltyScore": 0.95,
       "sourceCredibility": 0.6,
       "clusterId": "clu_ca556df02a49",
       "status": "scored",
@@ -3560,7 +3626,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.32,
-      "noveltyScore": 0.91,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_725df835edb8",
       "status": "scored",
@@ -3644,7 +3710,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_c8bdfee5cac6",
       "status": "scored",
-      "externalScore": 14,
+      "externalScore": 18,
       "fetchedAt": "2026-06-23T21:40:01.862Z"
     },
     {
@@ -3948,7 +4014,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_9ccfff9400f0",
       "status": "scored",
-      "externalScore": 36,
+      "externalScore": 37,
       "fetchedAt": "2026-06-23T18:53:25.537Z"
     },
     {
@@ -4048,7 +4114,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_dd944286efd2",
       "status": "scored",
-      "externalScore": 102,
+      "externalScore": 124,
       "fetchedAt": "2026-06-23T20:52:21.422Z"
     },
     {
@@ -4548,7 +4614,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.32,
-      "noveltyScore": 0.92,
+      "noveltyScore": 0.93,
       "sourceCredibility": 0.6,
       "clusterId": "clu_5100e27ab959",
       "status": "scored",
@@ -4708,7 +4774,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.3,
-      "noveltyScore": 0.92,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_72a05e3549b1",
       "status": "scored",
@@ -5013,7 +5079,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.31,
-      "noveltyScore": 0.95,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_6351247d1886",
       "status": "scored",
@@ -5033,7 +5099,7 @@
       "tags": [],
       "rawSnippet": "I posted my portfolio here about a year ago ( https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=45154609 ) and while there was a big response, it was very mixed! It&#x27;ll probably be similar this time, but regardless of your thoughts…",
       "importanceScore": 0.3,
-      "noveltyScore": 0.89,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_ba278e42b301",
       "status": "scored",
@@ -5081,68 +5147,6 @@
       "status": "drafted",
       "externalScore": 94,
       "fetchedAt": "2026-06-20T19:37:52.451Z"
-    },
-    {
-      "id": "sig_7b49847f029d",
-      "title": "Show HN: Tiny – An interpeted dynamic langauge with inline Go native functions",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://github.com/confh/Tiny",
-      "discussionUrl": "https://news.ycombinator.com/item?id=48611857",
-      "author": "confis",
-      "publishedAt": "2026-06-20T18:53:46Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.29,
-      "noveltyScore": 0.89,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_b8d4931bb34f",
-      "status": "scored",
-      "externalScore": 33,
-      "fetchedAt": "2026-06-20T19:37:52.451Z"
-    },
-    {
-      "id": "sig_a6f696a5da9e",
-      "title": "Show HN: Make PDFs look scanned (CLI or in the browser via WASM)",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://github.com/overflowy/make-look-scanned",
-      "discussionUrl": "https://news.ycombinator.com/item?id=48611513",
-      "author": "overflowy",
-      "publishedAt": "2026-06-20T18:17:58Z",
-      "summary": "",
-      "tags": [
-        "browser"
-      ],
-      "rawSnippet": "",
-      "importanceScore": 0.58,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_2602521db037",
-      "status": "drafted",
-      "externalScore": 106,
-      "fetchedAt": "2026-06-20T19:37:52.450Z"
-    },
-    {
-      "id": "sig_6f673fe96a7a",
-      "title": "Agency stole bestselling author's book, used AI to relaunch as their own",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://waxy.org/2026/06/the-wholesale-plagiarism-of-obscure-sorrows",
-      "discussionUrl": "https://news.ycombinator.com/item?id=48611411",
-      "author": "ridesisapis",
-      "publishedAt": "2026-06-20T18:05:31Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.34,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_d7e254ffe5ef",
-      "status": "scored",
-      "externalScore": 341,
-      "fetchedAt": "2026-06-20T18:51:56.161Z"
     }
   ]
 }
