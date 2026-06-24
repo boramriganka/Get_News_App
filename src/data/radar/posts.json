@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-06-24T13:53:06.151Z",
+  "updatedAt": "2026-06-24T14:29:23.626Z",
   "items": [
+    {
+      "id": "post_02bf43aca643",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-24",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Node.js 2026-06-23, Version 24.18.0 'Krypton' (LTS), @richardlau prepared by @sxa",
+          "url": "https://github.com/nodejs/node/releases/tag/v24.18.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
+          "url": "https://arxiv.org/abs/2606.24855v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "IV-CoT: Implicit Visual Chain-of-Thought for Structure-Aware Text-to-Image Generation",
+          "url": "https://arxiv.org/abs/2606.24849v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "World Models in Pieces: Structural Certification for General Agents",
+          "url": "https://arxiv.org/abs/2606.24842v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Matching Tasks to Objectives: Fine-Tuning and Prompt-Tuning Strategies for Encoder-Decoder Pre-trained Language Models",
+          "url": "https://arxiv.org/abs/2606.24841v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Grading the Grader: Lessons from Evaluating an Agentic Data Analysis System",
+          "url": "https://arxiv.org/abs/2606.24839v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "agents",
+        "ai-papers",
+        "llm",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 85 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Node.js 2026-06-23, Version 24.18.0 'Krypton' (LTS), @richardlau prepared by @sxa — 1 source, importance 0.98, on the JavaScript, AI agents beat.",
+            "OpenThoughts-Agent: Data Recipes for Agentic Models — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "IV-CoT: Implicit Visual Chain-of-Thought for Structure-Aware Text-to-Image Generation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "World Models in Pieces: Structural Certification for General Agents — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Matching Tasks to Objectives: Fine-Tuning and Prompt-Tuning Strategies for Encoder-Decoder Pre-trained Language Models — 1 source, importance 0.9, on the AI papers, Frontend performance beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-06-23, Version 24.18.0 'Krypton' (LTS), @richardlau prepared by @sxa",
+              "url": "https://github.com/nodejs/node/releases/tag/v24.18.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
+              "url": "https://arxiv.org/abs/2606.24855v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "IV-CoT: Implicit Visual Chain-of-Thought for Structure-Aware Text-to-Image Generation",
+              "url": "https://arxiv.org/abs/2606.24849v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "World Models in Pieces: Structural Certification for General Agents",
+              "url": "https://arxiv.org/abs/2606.24842v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Matching Tasks to Objectives: Fine-Tuning and Prompt-Tuning Strategies for Encoder-Decoder Pre-trained Language Models",
+              "url": "https://arxiv.org/abs/2606.24841v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Grading the Grader: Lessons from Evaluating an Agentic Data Analysis System",
+              "url": "https://arxiv.org/abs/2606.24839v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-24",
+      "createdAt": "2026-06-24T14:29:23.624Z",
+      "publishedAt": "2026-06-24T14:29:23.626Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1ec49fee5718",
       "type": "signal",
@@ -6928,57 +7043,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_64f692c5027e",
-      "createdAt": "2026-06-19T20:42:16.497Z",
-      "publishedAt": "2026-06-19T20:42:16.497Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3b7bc2ef4839",
-      "type": "signal",
-      "title": "FreeStyle: Free Control of Style-Content Dual-Reference Generation from Community LoRA Mining",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "FreeStyle: Free Control of Style-Content Dual-Reference Generation from Community LoRA Mining",
-          "url": "https://arxiv.org/abs/2606.20506v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “FreeStyle: Free Control of Style-Content Dual-Reference Generation from Community LoRA Mining”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "FreeStyle: Free Control of Style-Content Dual-Reference Generation from Community LoRA Mining",
-              "url": "https://arxiv.org/abs/2606.20506v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6918fe363196",
       "createdAt": "2026-06-19T20:42:16.497Z",
       "publishedAt": "2026-06-19T20:42:16.497Z",
       "autoPublished": true
