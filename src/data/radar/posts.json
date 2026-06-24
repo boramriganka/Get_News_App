@@ -1,6 +1,204 @@
 {
-  "updatedAt": "2026-06-24T13:02:27.237Z",
+  "updatedAt": "2026-06-24T13:53:06.151Z",
   "items": [
+    {
+      "id": "post_1ec49fee5718",
+      "type": "signal",
+      "title": "InSight: Self-Guided Skill Acquisition via Steerable VLAs",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "InSight: Self-Guided Skill Acquisition via Steerable VLAs",
+          "url": "https://arxiv.org/abs/2606.24884v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “InSight: Self-Guided Skill Acquisition via Steerable VLAs”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "InSight: Self-Guided Skill Acquisition via Steerable VLAs",
+              "url": "https://arxiv.org/abs/2606.24884v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a6943b261a7d",
+      "createdAt": "2026-06-24T13:53:06.151Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"acquisition\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_7c8529c4f58d",
+      "type": "signal",
+      "title": "Chat SDK adds Novu support",
+      "dek": "Signal note · 4 sources · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Chat SDK adds Kapso support",
+          "url": "https://vercel.com/changelog/chat-sdk-adds-kapso-support",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Chat SDK adds Novu support",
+          "url": "https://vercel.com/changelog/chat-sdk-adds-novu-support",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Chat SDK adds Sendblue support",
+          "url": "https://vercel.com/changelog/chat-sdk-adds-sendblue-support",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Chat SDK adds Linq support",
+          "url": "https://vercel.com/changelog/chat-sdk-adds-linq-support",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Chat SDK adds Novu support”. The radar grouped this as 4 related items across 1 source on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Chat SDK adds Kapso support",
+              "url": "https://vercel.com/changelog/chat-sdk-adds-kapso-support",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Chat SDK adds Novu support",
+              "url": "https://vercel.com/changelog/chat-sdk-adds-novu-support",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Chat SDK adds Sendblue support",
+              "url": "https://vercel.com/changelog/chat-sdk-adds-sendblue-support",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Chat SDK adds Linq support",
+              "url": "https://vercel.com/changelog/chat-sdk-adds-linq-support",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d1a7f0976136",
+      "createdAt": "2026-06-24T13:53:06.150Z",
+      "publishedAt": "2026-06-24T13:53:06.151Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_0c2e49727594",
+      "type": "signal",
+      "title": "Haystack: Open-Source AI Framework for Production Ready Agents, RAG",
+      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
+      "sources": [
+        {
+          "title": "Haystack: Open-Source AI Framework for Production Ready Agents, RAG",
+          "url": "https://haystack.deepset.ai/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Haystack: Open-Source AI Framework for Production Ready Agents, RAG",
+          "url": "https://news.ycombinator.com/item?id=48658095",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Haystack: Open-Source AI Framework for Production Ready Agents, RAG”. The radar grouped this as a single-source story from Hacker News on the AI agents, AI papers beat. It is drawing attention on Hacker News (18 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Haystack: Open-Source AI Framework for Production Ready Agents, RAG",
+              "url": "https://haystack.deepset.ai/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Haystack: Open-Source AI Framework for Production Ready Agents, RAG",
+              "url": "https://news.ycombinator.com/item?id=48658095",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_574cd03561cf",
+      "createdAt": "2026-06-24T13:53:06.145Z",
+      "publishedAt": "2026-06-24T13:53:06.146Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4c93e9d25103",
       "type": "signal",
@@ -6783,159 +6981,6 @@
       "clusterId": "clu_6918fe363196",
       "createdAt": "2026-06-19T20:42:16.497Z",
       "publishedAt": "2026-06-19T20:42:16.497Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d73f4ae359b3",
-      "type": "signal",
-      "title": "SARLO-80: Worldwide Slant SAR Language Optic Dataset 80cm",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "SARLO-80: Worldwide Slant SAR Language Optic Dataset 80cm",
-          "url": "https://arxiv.org/abs/2606.20523v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SARLO-80: Worldwide Slant SAR Language Optic Dataset 80cm”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SARLO-80: Worldwide Slant SAR Language Optic Dataset 80cm",
-              "url": "https://arxiv.org/abs/2606.20523v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7b86d36ca2b6",
-      "createdAt": "2026-06-19T20:42:16.492Z",
-      "publishedAt": "2026-06-19T20:42:16.493Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5d6824215865",
-      "type": "signal",
-      "title": "Toward Calibrated Mixture-of-Experts Under Distribution Shift",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Toward Calibrated Mixture-of-Experts Under Distribution Shift",
-          "url": "https://arxiv.org/abs/2606.20544v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Toward Calibrated Mixture-of-Experts Under Distribution Shift”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Toward Calibrated Mixture-of-Experts Under Distribution Shift",
-              "url": "https://arxiv.org/abs/2606.20544v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c5b0f177f321",
-      "createdAt": "2026-06-19T19:45:36.675Z",
-      "publishedAt": "2026-06-19T19:45:36.675Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_eee2022b941c",
-      "type": "signal",
-      "title": "How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech",
-          "url": "https://arxiv.org/abs/2606.20532v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech",
-              "url": "https://arxiv.org/abs/2606.20532v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_df14670bcff5",
-      "createdAt": "2026-06-19T19:45:36.675Z",
-      "publishedAt": "2026-06-19T19:45:36.676Z",
       "autoPublished": true
     }
   ]
