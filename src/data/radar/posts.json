@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-06-25T07:28:28.788Z",
+  "updatedAt": "2026-06-25T09:18:53.742Z",
   "items": [
+    {
+      "id": "post_27cd85065f9b",
+      "type": "signal",
+      "title": "FORCE: Efficient VLA Reinforcement Fine-Tuning via Value-Calibrated Warm-up and Self-Distillation",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "FORCE: Efficient VLA Reinforcement Fine-Tuning via Value-Calibrated Warm-up and Self-Distillation",
+          "url": "https://arxiv.org/abs/2606.26006v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “FORCE: Efficient VLA Reinforcement Fine-Tuning via Value-Calibrated Warm-up and Self-Distillation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "FORCE: Efficient VLA Reinforcement Fine-Tuning via Value-Calibrated Warm-up and Self-Distillation",
+              "url": "https://arxiv.org/abs/2606.26006v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a05d8cc6abcf",
+      "createdAt": "2026-06-25T09:18:53.741Z",
+      "publishedAt": "2026-06-25T09:18:53.741Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3df9f4c16918",
+      "type": "signal",
+      "title": "Learning Action Priors for Cross-embodiment Robot Manipulation",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Learning Action Priors for Cross-embodiment Robot Manipulation",
+          "url": "https://arxiv.org/abs/2606.26095v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Learning Action Priors for Cross-embodiment Robot Manipulation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Learning Action Priors for Cross-embodiment Robot Manipulation",
+              "url": "https://arxiv.org/abs/2606.26095v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_260300144987",
+      "createdAt": "2026-06-25T09:18:53.741Z",
+      "publishedAt": "2026-06-25T09:18:53.741Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_7d8602704ddb",
+      "type": "signal",
+      "title": "Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It",
+          "url": "https://arxiv.org/abs/2606.26027v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It",
+              "url": "https://arxiv.org/abs/2606.26027v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bca003a6ae13",
+      "createdAt": "2026-06-25T09:18:53.736Z",
+      "publishedAt": "2026-06-25T09:18:53.737Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4b7693b9e1ae",
       "type": "signal",
@@ -6794,189 +6956,6 @@
       "clusterId": "clu_2602521db037",
       "createdAt": "2026-06-20T21:38:45.435Z",
       "publishedAt": "2026-06-20T21:38:45.436Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_464b8e9b2591",
-      "type": "signal",
-      "title": "PostgresBench: A Reproducible Benchmark for Postgres Services",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "PostgresBench: A Reproducible Benchmark for Postgres Services",
-          "url": "https://clickhouse.com/blog/postgresbench",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: PostgresBench: A Reproducible Benchmark for Postgres Services",
-          "url": "https://news.ycombinator.com/item?id=48611942",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “PostgresBench: A Reproducible Benchmark for Postgres Services”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "PostgresBench: A Reproducible Benchmark for Postgres Services",
-              "url": "https://clickhouse.com/blog/postgresbench",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: PostgresBench: A Reproducible Benchmark for Postgres Services",
-              "url": "https://news.ycombinator.com/item?id=48611942",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ed144591d7ea",
-      "createdAt": "2026-06-20T20:39:33.738Z",
-      "publishedAt": "2026-06-20T20:39:33.739Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_800c9eef30b3",
-      "type": "signal",
-      "title": "Bun has an open PR adding shared-memory threads to JavaScriptCore",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Bun has an open PR adding shared-memory threads to JavaScriptCore",
-          "url": "https://github.com/oven-sh/WebKit/pull/249",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Bun has an open PR adding shared-memory threads to JavaScriptCore",
-          "url": "https://news.ycombinator.com/item?id=48610841",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Bun has an open PR adding shared-memory threads to JavaScriptCore”. The radar grouped this as a single-source story from Hacker News on the JavaScript beat. It is drawing attention on Hacker News (38 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Bun has an open PR adding shared-memory threads to JavaScriptCore",
-              "url": "https://github.com/oven-sh/WebKit/pull/249",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Bun has an open PR adding shared-memory threads to JavaScriptCore",
-              "url": "https://news.ycombinator.com/item?id=48610841",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0e0ece7ca764",
-      "createdAt": "2026-06-20T19:44:07.255Z",
-      "publishedAt": "2026-06-20T19:44:07.255Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0908424a24db",
-      "type": "signal",
-      "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
-          "url": "https://www.bloomberg.com/news/articles/2026-06-20/ubisoft-co-founder-claude-guillemot-dies-in-air-crash-at-age-69",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Ubisoft co-founder Claude Guillemot has died in a plane crash",
-          "url": "https://news.ycombinator.com/item?id=48609373",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Ubisoft co-founder Claude Guillemot has died in a plane crash”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (17 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Ubisoft co-founder Claude Guillemot has died in a plane crash",
-              "url": "https://www.bloomberg.com/news/articles/2026-06-20/ubisoft-co-founder-claude-guillemot-dies-in-air-crash-at-age-69",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Ubisoft co-founder Claude Guillemot has died in a plane crash",
-              "url": "https://news.ycombinator.com/item?id=48609373",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_32e3ad932147",
-      "createdAt": "2026-06-20T15:45:13.975Z",
-      "publishedAt": "2026-06-20T15:45:13.977Z",
       "autoPublished": true
     }
   ]
