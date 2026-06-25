@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-06-24T21:41:09.999Z",
+  "updatedAt": "2026-06-25T01:15:20.350Z",
   "items": [
+    {
+      "id": "post_39eeebe6ba7d",
+      "type": "signal",
+      "title": "Node.js 2026-06-24, Version 26.4.0 (Current), @aduh95",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-06-24, Version 26.4.0 (Current), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.4.0",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-06-24, Version 26.4.0 (Current), @aduh95”. The radar grouped this as a single-source story from Node.js releases on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-06-24, Version 26.4.0 (Current), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v26.4.0",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e6b199d52fc2",
+      "createdAt": "2026-06-25T01:15:20.345Z",
+      "publishedAt": "2026-06-25T01:15:20.347Z",
+      "autoPublished": true
+    },
     {
       "id": "post_c59642c1548e",
       "type": "signal",
@@ -7033,67 +7084,6 @@
       "clusterId": "clu_ded97ae76597",
       "createdAt": "2026-06-20T09:16:44.238Z",
       "publishedAt": "2026-06-20T09:16:44.238Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_360153dbea3e",
-      "type": "signal",
-      "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
-          "url": "https://arrowtsx.dev/bigger-models",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
-          "url": "https://news.ycombinator.com/item?id=48600167",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (103 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
-              "url": "https://arrowtsx.dev/bigger-models",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GPT-5.5 hallucinates 3x more than MIT-licensed GLM-5.2",
-              "url": "https://news.ycombinator.com/item?id=48600167",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ee1090768ad5",
-      "createdAt": "2026-06-20T09:16:44.233Z",
-      "publishedAt": "2026-06-20T09:16:44.234Z",
       "autoPublished": true
     }
   ]
