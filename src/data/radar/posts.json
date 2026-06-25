@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-06-25T18:56:31.368Z",
+  "updatedAt": "2026-06-25T19:46:35.854Z",
   "items": [
+    {
+      "id": "post_e0d6d86c8cc8",
+      "type": "signal",
+      "title": "Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
+          "url": "https://github.com/inkeep/open-knowledge",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
+          "url": "https://news.ycombinator.com/item?id=48675435",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
+              "url": "https://github.com/inkeep/open-knowledge",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
+              "url": "https://news.ycombinator.com/item?id=48675435",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f260ac5dfb04",
+      "createdAt": "2026-06-25T19:46:35.847Z",
+      "publishedAt": "2026-06-25T19:46:35.848Z",
+      "autoPublished": true
+    },
     {
       "id": "post_11b916d886bf",
       "type": "signal",
@@ -6767,60 +6831,6 @@
       "clusterId": "clu_e2f73f503a27",
       "createdAt": "2026-06-23T09:23:31.678Z",
       "publishedAt": "2026-06-23T09:23:31.679Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_51d5ddee1da7",
-      "type": "signal",
-      "title": "On the Limits of Prompt-Conditioned Language Models as General-Purpose Learners",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "On the Limits of Prompt-Conditioned Language Models as General-Purpose Learners",
-          "url": "https://arxiv.org/abs/2606.23668v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “On the Limits of Prompt-Conditioned Language Models as General-Purpose Learners”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "On the Limits of Prompt-Conditioned Language Models as General-Purpose Learners",
-              "url": "https://arxiv.org/abs/2606.23668v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6a1b16048316",
-      "createdAt": "2026-06-23T09:23:31.674Z",
-      "publishedAt": "2026-06-23T09:23:31.675Z",
       "autoPublished": true
     }
   ]
