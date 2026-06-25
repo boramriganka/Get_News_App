@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-06-25T17:55:06.990Z",
+  "updatedAt": "2026-06-25T18:56:31.368Z",
   "items": [
+    {
+      "id": "post_11b916d886bf",
+      "type": "signal",
+      "title": "Ask HN: Where is our profession (programmer) going?",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: Where is our profession (programmer) going?",
+          "url": "https://news.ycombinator.com/item?id=48668199",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: Where is our profession (programmer) going?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (15 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: Where is our profession (programmer) going?",
+              "url": "https://news.ycombinator.com/item?id=48668199",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d57865ef2525",
+      "createdAt": "2026-06-25T18:56:31.365Z",
+      "publishedAt": "2026-06-25T18:56:31.365Z",
+      "autoPublished": true
+    },
     {
       "id": "post_53745a599480",
       "type": "signal",
@@ -6770,60 +6821,6 @@
       "clusterId": "clu_6a1b16048316",
       "createdAt": "2026-06-23T09:23:31.674Z",
       "publishedAt": "2026-06-23T09:23:31.675Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c558bcd09df0",
-      "type": "signal",
-      "title": "Tapered Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Tapered Language Models",
-          "url": "https://arxiv.org/abs/2606.23670v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Tapered Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Tapered Language Models",
-              "url": "https://arxiv.org/abs/2606.23670v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bbe0b9ca14bd",
-      "createdAt": "2026-06-23T07:31:17.153Z",
-      "publishedAt": "2026-06-23T07:31:17.153Z",
       "autoPublished": true
     }
   ]
