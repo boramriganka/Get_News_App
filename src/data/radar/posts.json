@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-06-25T13:51:35.764Z",
+  "updatedAt": "2026-06-25T14:29:49.075Z",
   "items": [
+    {
+      "id": "post_5bc3c523b55e",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-25",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "AI SDK 7 is now available",
+          "url": "https://vercel.com/changelog/ai-sdk-7",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Real-Time Voice AI Hears but Does Not Listen",
+          "url": "https://arxiv.org/abs/2606.26083v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents",
+          "url": "https://arxiv.org/abs/2606.26080v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Same Evidence, Different Answer: Auditing Order Sensitivity in Multimodal Large Language Models",
+          "url": "https://arxiv.org/abs/2606.26079v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "A cross-process welding penetration status prediction algorithm based on unsupervised domain adaptation in laser and TIG welding",
+          "url": "https://arxiv.org/abs/2606.26078v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems",
+          "url": "https://arxiv.org/abs/2606.26057v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "typescript",
+        "agents",
+        "ai-papers",
+        "llm",
+        "web-platform",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 80 signals from 6 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI SDK 7 is now available — 2 sources, importance 0.93, on the TypeScript, AI agents beat.",
+            "Real-Time Voice AI Hears but Does Not Listen — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Same Evidence, Different Answer: Auditing Order Sensitivity in Multimodal Large Language Models — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "A cross-process welding penetration status prediction algorithm based on unsupervised domain adaptation in laser and… — 1 source, importance 0.9, on the AI papers, Frontend performance beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI SDK 7 is now available",
+              "url": "https://vercel.com/changelog/ai-sdk-7",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Real-Time Voice AI Hears but Does Not Listen",
+              "url": "https://arxiv.org/abs/2606.26083v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents",
+              "url": "https://arxiv.org/abs/2606.26080v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Same Evidence, Different Answer: Auditing Order Sensitivity in Multimodal Large Language Models",
+              "url": "https://arxiv.org/abs/2606.26079v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "A cross-process welding penetration status prediction algorithm based on unsupervised domain adaptation in laser and TIG welding",
+              "url": "https://arxiv.org/abs/2606.26078v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems",
+              "url": "https://arxiv.org/abs/2606.26057v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-25",
+      "createdAt": "2026-06-25T14:29:49.073Z",
+      "publishedAt": "2026-06-25T14:29:49.075Z",
+      "autoPublished": true
+    },
     {
       "id": "post_98f271414407",
       "type": "signal",
@@ -6693,67 +6809,6 @@
       "clusterId": "clu_2e62e27f7755",
       "createdAt": "2026-06-22T18:31:25.667Z",
       "publishedAt": "2026-06-22T18:31:25.668Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cc46e6425fde",
-      "type": "signal",
-      "title": "Moebius: 0.2B image inpainting model with 10B-level performance",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Moebius: 0.2B image inpainting model with 10B-level performance",
-          "url": "https://hustvl.github.io/Moebius",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Moebius: 0.2B image inpainting model with 10B-level performance",
-          "url": "https://news.ycombinator.com/item?id=48630171",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Moebius: 0.2B image inpainting model with 10B-level performance”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (69 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Moebius: 0.2B image inpainting model with 10B-level performance",
-              "url": "https://hustvl.github.io/Moebius",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Moebius: 0.2B image inpainting model with 10B-level performance",
-              "url": "https://news.ycombinator.com/item?id=48630171",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_039b248d5a85",
-      "createdAt": "2026-06-22T16:48:38.193Z",
-      "publishedAt": "2026-06-22T16:48:38.193Z",
       "autoPublished": true
     }
   ]
