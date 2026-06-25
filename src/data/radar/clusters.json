@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-25T16:33:10.048Z",
+  "updatedAt": "2026-06-25T17:24:55.299Z",
   "items": [
     {
       "id": "clu_172d78395d00",
@@ -799,7 +799,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-24T17:59:46.000Z",
       "latestAt": "2026-06-24T17:59:46.000Z"
     },
@@ -1407,7 +1407,7 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-06-23T03:23:28Z",
       "latestAt": "2026-06-23T03:23:28Z"
     },
@@ -1697,6 +1697,25 @@
       "latestAt": "2026-06-23T04:40:08Z"
     },
     {
+      "id": "clu_33275c79d10a",
+      "title": "Deno 2.9",
+      "leadId": "sig_c2c2a901992d",
+      "memberIds": [
+        "sig_c2c2a901992d"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-25T16:22:55Z",
+      "latestAt": "2026-06-25T16:22:55Z"
+    },
+    {
       "id": "clu_584bd0f77663",
       "title": "What I'm Finding About LLM Code Style and Token Costs",
       "leadId": "sig_74099616a3de",
@@ -1825,7 +1844,7 @@
       ],
       "size": 1,
       "importance": 0.58,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-06-23T11:07:05Z",
       "latestAt": "2026-06-23T11:07:05Z"
     },
@@ -1995,40 +2014,6 @@
       "latestAt": "2026-06-23T00:00:00.000Z"
     },
     {
-      "id": "clu_adae1c3b7b7a",
-      "title": "Custom OIDC Token Audiences",
-      "leadId": "sig_47d734e75eda",
-      "memberIds": [
-        "sig_47d734e75eda"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-23T00:00:00.000Z",
-      "latestAt": "2026-06-23T00:00:00.000Z"
-    },
-    {
-      "id": "clu_c5a7877faf8e",
-      "title": "Preserve local environment variables when linking with the Vercel CLI",
-      "leadId": "sig_0a873f85f7da",
-      "memberIds": [
-        "sig_0a873f85f7da"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-23T00:00:00.000Z",
-      "latestAt": "2026-06-23T00:00:00.000Z"
-    },
-    {
       "id": "clu_bb974dfc34dc",
       "title": "We're making Bunny DNS free: because a faster internet won't build itself",
       "leadId": "sig_f452558f3ad1",
@@ -2044,6 +2029,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-24T08:50:41Z",
       "latestAt": "2026-06-24T08:50:41Z"
+    },
+    {
+      "id": "clu_cec149c19e35",
+      "title": "Ford rehires 350 engineers after AI fails to preserve expertise or train juniors",
+      "leadId": "sig_4ede2fa5226b",
+      "memberIds": [
+        "sig_4ede2fa5226b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-06-25T14:58:50Z",
+      "latestAt": "2026-06-25T14:58:50Z"
     },
     {
       "id": "clu_40ef50839267",
@@ -2109,7 +2111,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-06-23T18:13:40Z",
       "latestAt": "2026-06-23T18:13:40Z"
     },
@@ -2182,21 +2184,38 @@
       "latestAt": "2026-06-23T14:04:43Z"
     },
     {
-      "id": "clu_8ffe8b7e0278",
-      "title": "Unsloth GLM-5.2 – How to Run Locally",
-      "leadId": "sig_6ea2d494b254",
+      "id": "clu_3e04003f24bb",
+      "title": "Show HN: I made Google Trends for Hacker News by indexing 18 years of comments",
+      "leadId": "sig_0412a18e649b",
       "memberIds": [
-        "sig_6ea2d494b254"
+        "sig_0412a18e649b"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-22T21:21:01Z",
-      "latestAt": "2026-06-22T21:21:01Z"
+      "importance": 0.34,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-06-25T14:08:55Z",
+      "latestAt": "2026-06-25T14:08:55Z"
+    },
+    {
+      "id": "clu_376d95bbf4ef",
+      "title": "LastPass notifies users of yet another data breach",
+      "leadId": "sig_c5769bc963a4",
+      "memberIds": [
+        "sig_c5769bc963a4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-25T10:28:16Z",
+      "latestAt": "2026-06-25T10:28:16Z"
     },
     {
       "id": "clu_d02dcc496f0f",
@@ -2369,55 +2388,22 @@
       "latestAt": "2026-06-23T10:04:04Z"
     },
     {
-      "id": "clu_cec149c19e35",
-      "title": "Ford rehires 350 engineers after AI fails to preserve expertise or train juniors",
-      "leadId": "sig_4ede2fa5226b",
+      "id": "clu_2f6d89cd1d8d",
+      "title": "Apple announces significant price increases for MacBooks, iPads, more",
+      "leadId": "sig_3c1a5bf7120c",
       "memberIds": [
-        "sig_4ede2fa5226b"
+        "sig_65af0a8b6d52",
+        "sig_3c1a5bf7120c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-06-25T14:58:50Z",
-      "latestAt": "2026-06-25T14:58:50Z"
-    },
-    {
-      "id": "clu_3e04003f24bb",
-      "title": "Show HN: I made Google Trends for Hacker News by indexing 18 years of comments",
-      "leadId": "sig_0412a18e649b",
-      "memberIds": [
-        "sig_0412a18e649b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-06-25T14:08:55Z",
-      "latestAt": "2026-06-25T14:08:55Z"
-    },
-    {
-      "id": "clu_376d95bbf4ef",
-      "title": "LastPass notifies users of yet another data breach",
-      "leadId": "sig_c5769bc963a4",
-      "memberIds": [
-        "sig_c5769bc963a4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
+      "size": 2,
       "importance": 0.33,
       "novelty": 0.91,
-      "firstSeenAt": "2026-06-25T10:28:16Z",
-      "latestAt": "2026-06-25T10:28:16Z"
+      "firstSeenAt": "2026-06-25T13:02:56Z",
+      "latestAt": "2026-06-25T13:02:56Z"
     },
     {
       "id": "clu_74d7080d1bda",
@@ -2726,23 +2712,6 @@
       "latestAt": "2026-06-25T13:07:07Z"
     },
     {
-      "id": "clu_2f6d89cd1d8d",
-      "title": "Apple announces significant price increases for MacBooks, iPads, more",
-      "leadId": "sig_65af0a8b6d52",
-      "memberIds": [
-        "sig_65af0a8b6d52"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-25T13:02:56Z",
-      "latestAt": "2026-06-25T13:02:56Z"
-    },
-    {
       "id": "clu_4f23e7fd5e0a",
       "title": "Dolphin Emulator Progress Release 2606",
       "leadId": "sig_60f5f2a25c85",
@@ -2840,7 +2809,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-24T19:40:11Z",
       "latestAt": "2026-06-24T19:40:11Z"
     },
@@ -2942,7 +2911,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-24T02:23:39Z",
       "latestAt": "2026-06-24T02:23:39Z"
     },
@@ -3117,21 +3086,21 @@
       "latestAt": "2026-06-23T00:47:32Z"
     },
     {
-      "id": "clu_d47f3931dfc8",
-      "title": "Bohemia Interactive: Cold War Assault Remastered Source Code on GitHub",
-      "leadId": "sig_b5bf5cd6e658",
+      "id": "clu_c772b35400e6",
+      "title": "Zig's New BitCast Semantics and LLVM Back End Improvements",
+      "leadId": "sig_d0de783404b9",
       "memberIds": [
-        "sig_b5bf5cd6e658"
+        "sig_d0de783404b9"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-22T21:52:54Z",
-      "latestAt": "2026-06-22T21:52:54Z"
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-25T14:19:28Z",
+      "latestAt": "2026-06-25T14:19:28Z"
     },
     {
       "id": "clu_7315ea27f9f5",
@@ -3299,7 +3268,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-24T10:59:59Z",
       "latestAt": "2026-06-24T10:59:59Z"
     },
@@ -3423,45 +3392,11 @@
       "latestAt": "2026-06-23T01:52:20Z"
     },
     {
-      "id": "clu_b019b28735c5",
-      "title": "Why eval startups fail (2025)",
-      "leadId": "sig_ea7781591fbf",
+      "id": "clu_fa6b6e29d2c9",
+      "title": "Besimple AI (YC P25) Is Hiring",
+      "leadId": "sig_a47250c8fe6f",
       "memberIds": [
-        "sig_ea7781591fbf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-22T23:20:53Z",
-      "latestAt": "2026-06-22T23:20:53Z"
-    },
-    {
-      "id": "clu_cb9ec80f37a7",
-      "title": "ytr: YouTube Radio for Emacs",
-      "leadId": "sig_841bddffb8c8",
-      "memberIds": [
-        "sig_841bddffb8c8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-22T21:21:08Z",
-      "latestAt": "2026-06-22T21:21:08Z"
-    },
-    {
-      "id": "clu_c772b35400e6",
-      "title": "Zig's New BitCast Semantics and LLVM Back End Improvements",
-      "leadId": "sig_d0de783404b9",
-      "memberIds": [
-        "sig_d0de783404b9"
+        "sig_a47250c8fe6f"
       ],
       "tags": [],
       "sources": [
@@ -3469,9 +3404,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-25T14:19:28Z",
-      "latestAt": "2026-06-25T14:19:28Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-06-25T17:00:00Z",
+      "latestAt": "2026-06-25T17:00:00Z"
     },
     {
       "id": "clu_beb2236310a6",
@@ -3639,7 +3574,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.83,
+      "novelty": 0.91,
       "firstSeenAt": "2026-06-24T07:01:21Z",
       "latestAt": "2026-06-24T07:01:21Z"
     },
@@ -3656,7 +3591,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-06-23T21:19:44Z",
       "latestAt": "2026-06-23T21:19:44Z"
     },
@@ -3673,7 +3608,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-23T21:14:08Z",
       "latestAt": "2026-06-23T21:14:08Z"
     },
@@ -3729,21 +3664,38 @@
       "latestAt": "2026-06-23T01:30:59Z"
     },
     {
-      "id": "clu_bbcaeeadfbdf",
-      "title": "Kyber (YC W23) Is Hiring a Head of Engineering",
-      "leadId": "sig_d38f640d28a4",
+      "id": "clu_15eda8c3ae5f",
+      "title": "Windows 10 quietly gets one more year of support and updates",
+      "leadId": "sig_99c2791f1b0f",
       "memberIds": [
-        "sig_d38f640d28a4"
+        "sig_99c2791f1b0f"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-22T21:00:51Z",
-      "latestAt": "2026-06-22T21:00:51Z"
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-25T15:59:54Z",
+      "latestAt": "2026-06-25T15:59:54Z"
+    },
+    {
+      "id": "clu_3bba745e3da8",
+      "title": "SoftBank 2026 AGM [pdf]",
+      "leadId": "sig_db17f2052a0d",
+      "memberIds": [
+        "sig_db17f2052a0d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-25T12:42:55Z",
+      "latestAt": "2026-06-25T12:42:55Z"
     },
     {
       "id": "clu_39ae23f5afc7",
@@ -3916,21 +3868,55 @@
       "latestAt": "2026-06-23T02:28:00Z"
     },
     {
-      "id": "clu_df0e5e31b272",
-      "title": "Vector Graphics in Lil",
-      "leadId": "sig_8c130b637197",
+      "id": "clu_84370beb32bd",
+      "title": "A Herculaneum scroll has been read for the first time",
+      "leadId": "sig_7157eeceef54",
       "memberIds": [
-        "sig_8c130b637197"
+        "sig_7157eeceef54"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-25T15:48:07Z",
+      "latestAt": "2026-06-25T15:48:07Z"
+    },
+    {
+      "id": "clu_d5e27a75de7d",
+      "title": "IBM Debuts First Sub-1 Nanometer Chip Technology",
+      "leadId": "sig_801476e6fa11",
+      "memberIds": [
+        "sig_801476e6fa11"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-06-25T15:33:37Z",
+      "latestAt": "2026-06-25T15:33:37Z"
+    },
+    {
+      "id": "clu_07a0a55509f4",
+      "title": "OS9Map",
+      "leadId": "sig_e231ff93d25b",
+      "memberIds": [
+        "sig_e231ff93d25b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
       "novelty": 1,
-      "firstSeenAt": "2026-06-22T21:05:44Z",
-      "latestAt": "2026-06-22T21:05:44Z"
+      "firstSeenAt": "2026-06-25T15:01:06Z",
+      "latestAt": "2026-06-25T15:01:06Z"
     },
     {
       "id": "clu_a2330e9244a0",
@@ -3950,11 +3936,11 @@
       "latestAt": "2026-06-25T14:17:26Z"
     },
     {
-      "id": "clu_3bba745e3da8",
-      "title": "SoftBank 2026 AGM [pdf]",
-      "leadId": "sig_db17f2052a0d",
+      "id": "clu_dee9a0ba446c",
+      "title": "Political bias in AI: Where the AI models stand",
+      "leadId": "sig_f537a45d94dc",
       "memberIds": [
-        "sig_db17f2052a0d"
+        "sig_f537a45d94dc"
       ],
       "tags": [],
       "sources": [
@@ -3962,9 +3948,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-06-25T12:42:55Z",
-      "latestAt": "2026-06-25T12:42:55Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-06-25T13:08:31Z",
+      "latestAt": "2026-06-25T13:08:31Z"
+    },
+    {
+      "id": "clu_2b87ce77d215",
+      "title": "Show HN: Secs-man, a secrets manager you can (not) rely on",
+      "leadId": "sig_90715cd51382",
+      "memberIds": [
+        "sig_90715cd51382"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-06-25T12:30:36Z",
+      "latestAt": "2026-06-25T12:30:36Z"
     },
     {
       "id": "clu_de33c86f224f",
@@ -4171,28 +4174,11 @@
       "latestAt": "2026-06-23T05:29:54Z"
     },
     {
-      "id": "clu_8613f8d083c5",
-      "title": "Tacky men with ridiculous glasses want you to wear them too",
-      "leadId": "sig_c6ad79e45455",
+      "id": "clu_22667b5bd5cd",
+      "title": "Physicists Track and Trap the Elusive Neutrino",
+      "leadId": "sig_a58add146917",
       "memberIds": [
-        "sig_c6ad79e45455"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-22T20:59:15Z",
-      "latestAt": "2026-06-22T20:59:15Z"
-    },
-    {
-      "id": "clu_2b87ce77d215",
-      "title": "Show HN: Secs-man, a secrets manager you can (not) rely on",
-      "leadId": "sig_90715cd51382",
-      "memberIds": [
-        "sig_90715cd51382"
+        "sig_a58add146917"
       ],
       "tags": [],
       "sources": [
@@ -4200,9 +4186,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-06-25T12:30:36Z",
-      "latestAt": "2026-06-25T12:30:36Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-25T15:11:48Z",
+      "latestAt": "2026-06-25T15:11:48Z"
     },
     {
       "id": "clu_c2f5c8ca6adf",
@@ -4217,7 +4203,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-06-25T12:23:05Z",
       "latestAt": "2026-06-25T12:23:05Z"
     },
