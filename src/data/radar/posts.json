@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-06-27T05:29:03.932Z",
+  "updatedAt": "2026-06-27T10:48:42.460Z",
   "items": [
+    {
+      "id": "post_473ddcbdde81",
+      "type": "signal",
+      "title": "DeepSeek open-sources inference optimizations with 60–85% faster generation [pdf]",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "DeepSeek open-sources inference optimizations with 60–85% faster generation [pdf]",
+          "url": "https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: DeepSeek open-sources inference optimizations with 60–85% faster generation…",
+          "url": "https://news.ycombinator.com/item?id=48696585",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “DeepSeek open-sources inference optimizations with 60–85% faster generation [pdf]”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (80 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "DeepSeek open-sources inference optimizations with 60–85% faster generation [pdf]",
+              "url": "https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: DeepSeek open-sources inference optimizations with 60–85% faster generation…",
+              "url": "https://news.ycombinator.com/item?id=48696585",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5b3c568abf06",
+      "createdAt": "2026-06-27T10:48:42.455Z",
+      "publishedAt": "2026-06-27T10:48:42.456Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0026ac945943",
       "type": "signal",
@@ -6583,59 +6644,6 @@
       "createdAt": "2026-06-24T15:59:25.684Z",
       "publishedAt": "2026-06-24T15:59:25.684Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_82c83ee9f7ef",
-      "type": "signal",
-      "title": "Less is More: Quality-Aware Training Data Selection for Scientific Summarization",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Less is More: Quality-Aware Training Data Selection for Scientific Summarization",
-          "url": "https://arxiv.org/abs/2606.24828v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Less is More: Quality-Aware Training Data Selection for Scientific Summarization”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Less is More: Quality-Aware Training Data Selection for Scientific Summarization",
-              "url": "https://arxiv.org/abs/2606.24828v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cb3650b0876e",
-      "createdAt": "2026-06-24T15:59:25.684Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"election\" — claims like this need human verification"
-      ]
     }
   ]
 }
