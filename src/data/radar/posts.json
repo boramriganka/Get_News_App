@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-06-27T10:48:42.460Z",
+  "updatedAt": "2026-06-27T14:13:45.393Z",
   "items": [
+    {
+      "id": "post_ea1c8e816db8",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-27",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: Smart model routing directly in Claude, Codex and Cursor",
+          "url": "https://github.com/workweave/router",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Vercel Ship 2026 recap",
+          "url": "https://vercel.com/blog/vercel-ship-2026-recap",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "U.S. government will decide who gets to use GPT-5.6",
+          "url": "https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Previewing GPT‑5.6 Sol: a next-generation model",
+          "url": "https://openai.com/index/previewing-gpt-5-6-sol",
+          "source": "Hacker News"
+        },
+        {
+          "title": "DeepSeek open-sources inference optimizations with 60–85% faster generation [pdf]",
+          "url": "https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The gap between open weights LLMs and closed source LLMs",
+          "url": "https://blog.doubleword.ai/frontier-os-llm",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents",
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 49 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Design systems beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: Smart model routing directly in Claude, Codex and Cursor — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
+            "Vercel Ship 2026 recap — 2 sources, importance 0.74, on the JavaScript, AI agents beat.",
+            "U.S. government will decide who gets to use GPT-5.6 — 1 source, importance 0.67, on the LLMs beat.",
+            "Previewing GPT‑5.6 Sol: a next-generation model — 1 source, importance 0.67, on the LLMs beat.",
+            "DeepSeek open-sources inference optimizations with 60–85% faster generation [pdf] — 1 source, importance 0.66, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Smart model routing directly in Claude, Codex and Cursor",
+              "url": "https://github.com/workweave/router",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Vercel Ship 2026 recap",
+              "url": "https://vercel.com/blog/vercel-ship-2026-recap",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "U.S. government will decide who gets to use GPT-5.6",
+              "url": "https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Previewing GPT‑5.6 Sol: a next-generation model",
+              "url": "https://openai.com/index/previewing-gpt-5-6-sol",
+              "source": "Hacker News"
+            },
+            {
+              "title": "DeepSeek open-sources inference optimizations with 60–85% faster generation [pdf]",
+              "url": "https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The gap between open weights LLMs and closed source LLMs",
+              "url": "https://blog.doubleword.ai/frontier-os-llm",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-27",
+      "createdAt": "2026-06-27T14:13:45.391Z",
+      "publishedAt": "2026-06-27T14:13:45.393Z",
+      "autoPublished": true
+    },
     {
       "id": "post_473ddcbdde81",
       "type": "signal",
@@ -6592,57 +6706,6 @@
       "clusterId": "clu_bea85e49bcb0",
       "createdAt": "2026-06-24T16:54:46.526Z",
       "publishedAt": "2026-06-24T16:54:46.527Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f7707c261fa3",
-      "type": "signal",
-      "title": "Difference-Making without Making a Difference",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Difference-Making without Making a Difference",
-          "url": "https://arxiv.org/abs/2606.24832v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Difference-Making without Making a Difference”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Difference-Making without Making a Difference",
-              "url": "https://arxiv.org/abs/2606.24832v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ea13c6a79dcb",
-      "createdAt": "2026-06-24T15:59:25.684Z",
-      "publishedAt": "2026-06-24T15:59:25.684Z",
       "autoPublished": true
     }
   ]
