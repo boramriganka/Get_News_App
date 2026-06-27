@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-06-27T03:20:30.529Z",
+  "updatedAt": "2026-06-27T05:29:03.932Z",
   "items": [
+    {
+      "id": "post_0026ac945943",
+      "type": "signal",
+      "title": "Ask HN: MacBook vs. Dedicated GPU for LLM",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: MacBook vs. Dedicated GPU for LLM",
+          "url": "https://news.ycombinator.com/item?id=48694802",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: MacBook vs. Dedicated GPU for LLM”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (15 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: MacBook vs. Dedicated GPU for LLM",
+              "url": "https://news.ycombinator.com/item?id=48694802",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_92075327aa40",
+      "createdAt": "2026-06-27T05:29:03.927Z",
+      "publishedAt": "2026-06-27T05:29:03.928Z",
+      "autoPublished": true
+    },
     {
       "id": "post_788f0822fbc2",
       "type": "signal",
@@ -6585,57 +6636,6 @@
       "reviewReasons": [
         "mentions \"election\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_fbb306a2d76d",
-      "type": "signal",
-      "title": "Real vs. Complex Spectral Bases for Neural Operators: The Role of Green's Function Alignment",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Real vs. Complex Spectral Bases for Neural Operators: The Role of Green's Function Alignment",
-          "url": "https://arxiv.org/abs/2606.24851v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Real vs. Complex Spectral Bases for Neural Operators: The Role of Green's Function Alignment”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Real vs. Complex Spectral Bases for Neural Operators: The Role of Green's Function Alignment",
-              "url": "https://arxiv.org/abs/2606.24851v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cd11bcc3418f",
-      "createdAt": "2026-06-24T15:59:25.679Z",
-      "publishedAt": "2026-06-24T15:59:25.680Z",
-      "autoPublished": true
     }
   ]
 }
