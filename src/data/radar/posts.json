@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-06-27T21:33:26.621Z",
+  "updatedAt": "2026-06-28T07:36:19.499Z",
   "items": [
+    {
+      "id": "post_d7e816cc54b6",
+      "type": "signal",
+      "title": "Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+          "url": "https://github.com/itsthelore/wayfinder-router",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+          "url": "https://news.ycombinator.com/item?id=48704373",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Wayfinder Router: deterministic routing of queries between local and hosted LLM”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (40 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+              "url": "https://github.com/itsthelore/wayfinder-router",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+              "url": "https://news.ycombinator.com/item?id=48704373",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_29c1431ba23c",
+      "createdAt": "2026-06-28T07:36:19.495Z",
+      "publishedAt": "2026-06-28T07:36:19.496Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8d7962e4713b",
       "type": "signal",
@@ -6663,57 +6724,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_a51661e10db0",
-      "createdAt": "2026-06-24T16:54:46.532Z",
-      "publishedAt": "2026-06-24T16:54:46.532Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9037b8d47205",
-      "type": "signal",
-      "title": "Large-Language-Model Discovery of Quantum LDPC Codes through Structured Concept Evolution",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Large-Language-Model Discovery of Quantum LDPC Codes through Structured Concept Evolution",
-          "url": "https://arxiv.org/abs/2606.24808v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Large-Language-Model Discovery of Quantum LDPC Codes through Structured Concept Evolution”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Large-Language-Model Discovery of Quantum LDPC Codes through Structured Concept Evolution",
-              "url": "https://arxiv.org/abs/2606.24808v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7ce2d4352f1f",
       "createdAt": "2026-06-24T16:54:46.532Z",
       "publishedAt": "2026-06-24T16:54:46.532Z",
       "autoPublished": true
