@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-06-28T07:36:19.499Z",
+  "updatedAt": "2026-06-28T14:18:43.754Z",
   "items": [
+    {
+      "id": "post_a7cd69efee40",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-06-28",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+          "url": "https://github.com/itsthelore/wayfinder-router",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Adrafinil – keep a lid-closed Mac awake only while agents work",
+          "url": "https://github.com/kageroumado/adrafinil",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Anonymous GitHub account mass-dropping undisclosed 0-days",
+          "url": "https://github.com/bikini/exploitarium",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Zuckerberg's Increasingly Bizarre War on Whistleblowers",
+          "url": "https://pluralistic.net/2026/06/27/zuckerstreisand-2",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Marfa Public Radio Puts You to Sleep",
+          "url": "https://www.marfapublicradio.org/podcast/marfa-public-radio-puts-you-to-sleep",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Response to AI slop is from Robin Williams",
+          "url": "https://jayacunzo.com/blog/your-move-chief",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 45 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Wayfinder Router: deterministic routing of queries between local and hosted LLM — 1 source, importance 0.62, on the LLMs beat.",
+            "Show HN: Adrafinil – keep a lid-closed Mac awake only while agents work — 1 source, importance 0.62, on the AI agents beat.",
+            "Anonymous GitHub account mass-dropping undisclosed 0-days — 1 source, importance 0.36, on the engineering beat.",
+            "Zuckerberg's Increasingly Bizarre War on Whistleblowers — 1 source, importance 0.35, on the engineering beat.",
+            "Marfa Public Radio Puts You to Sleep — 1 source, importance 0.33, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Wayfinder Router: deterministic routing of queries between local and hosted LLM",
+              "url": "https://github.com/itsthelore/wayfinder-router",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Adrafinil – keep a lid-closed Mac awake only while agents work",
+              "url": "https://github.com/kageroumado/adrafinil",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anonymous GitHub account mass-dropping undisclosed 0-days",
+              "url": "https://github.com/bikini/exploitarium",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Zuckerberg's Increasingly Bizarre War on Whistleblowers",
+              "url": "https://pluralistic.net/2026/06/27/zuckerstreisand-2",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Marfa Public Radio Puts You to Sleep",
+              "url": "https://www.marfapublicradio.org/podcast/marfa-public-radio-puts-you-to-sleep",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Response to AI slop is from Robin Williams",
+              "url": "https://jayacunzo.com/blog/your-move-chief",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-06-28",
+      "createdAt": "2026-06-28T14:18:43.753Z",
+      "publishedAt": "2026-06-28T14:18:43.754Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d7e816cc54b6",
       "type": "signal",
@@ -6675,57 +6786,6 @@
       "clusterId": "clu_3af95040b3f5",
       "createdAt": "2026-06-24T17:46:53.793Z",
       "publishedAt": "2026-06-24T17:46:53.794Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_44b010135e66",
-      "type": "signal",
-      "title": "Solving Inverse Problems of Chaotic Systems with Bidirectional Conditional Flow Matching",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Solving Inverse Problems of Chaotic Systems with Bidirectional Conditional Flow Matching",
-          "url": "https://arxiv.org/abs/2606.24824v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Solving Inverse Problems of Chaotic Systems with Bidirectional Conditional Flow Matching”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Solving Inverse Problems of Chaotic Systems with Bidirectional Conditional Flow Matching",
-              "url": "https://arxiv.org/abs/2606.24824v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a51661e10db0",
-      "createdAt": "2026-06-24T16:54:46.532Z",
-      "publishedAt": "2026-06-24T16:54:46.532Z",
       "autoPublished": true
     }
   ]
