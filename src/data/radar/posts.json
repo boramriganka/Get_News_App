@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-06-28T16:36:48.167Z",
+  "updatedAt": "2026-06-28T17:35:58.695Z",
   "items": [
+    {
+      "id": "post_21b8f910cf71",
+      "type": "signal",
+      "title": "I used Claude Code to get a second opinion on my MRI",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "I used Claude Code to get a second opinion on my MRI",
+          "url": "https://antoine.fi/mri-analysis-using-claude-code-opus",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: I used Claude Code to get a second opinion on my MRI",
+          "url": "https://news.ycombinator.com/item?id=48708941",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “I used Claude Code to get a second opinion on my MRI”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I used Claude Code to get a second opinion on my MRI",
+              "url": "https://antoine.fi/mri-analysis-using-claude-code-opus",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: I used Claude Code to get a second opinion on my MRI",
+              "url": "https://news.ycombinator.com/item?id=48708941",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3efe820594c7",
+      "createdAt": "2026-06-28T17:35:58.690Z",
+      "publishedAt": "2026-06-28T17:35:58.691Z",
+      "autoPublished": true
+    },
     {
       "id": "post_175e8ae17244",
       "type": "signal",
@@ -6745,57 +6809,6 @@
       "clusterId": "clu_32a863ef318f",
       "createdAt": "2026-06-24T18:47:21.637Z",
       "publishedAt": "2026-06-24T18:47:21.638Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_df479a5bc223",
-      "type": "signal",
-      "title": "BluTrain: A C++/CUDA Framework for AI Systems",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "BluTrain: A C++/CUDA Framework for AI Systems",
-          "url": "https://arxiv.org/abs/2606.24780v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “BluTrain: A C++/CUDA Framework for AI Systems”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "BluTrain: A C++/CUDA Framework for AI Systems",
-              "url": "https://arxiv.org/abs/2606.24780v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_19560772a75f",
-      "createdAt": "2026-06-24T17:46:53.798Z",
-      "publishedAt": "2026-06-24T17:46:53.798Z",
       "autoPublished": true
     }
   ]
