@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-06-28T20:36:55.312Z",
+  "updatedAt": "2026-06-28T21:32:51.264Z",
   "items": [
+    {
+      "id": "post_625eb0765791",
+      "type": "signal",
+      "title": "Do LLMs pass the mirror test?",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Do LLMs pass the mirror test?",
+          "url": "https://blog.pascalschuster.de/article/do-llms-pass-the-mirror-test",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Do LLMs pass the mirror test?",
+          "url": "https://news.ycombinator.com/item?id=48710414",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Do LLMs pass the mirror test?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Do LLMs pass the mirror test?",
+              "url": "https://blog.pascalschuster.de/article/do-llms-pass-the-mirror-test",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Do LLMs pass the mirror test?",
+              "url": "https://news.ycombinator.com/item?id=48710414",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_11c256cadbaf",
+      "createdAt": "2026-06-28T21:32:51.258Z",
+      "publishedAt": "2026-06-28T21:32:51.261Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8c7787e68fab",
       "type": "signal",
@@ -6751,67 +6812,6 @@
       "clusterId": "clu_ef348e331526",
       "createdAt": "2026-06-24T19:44:53.410Z",
       "publishedAt": "2026-06-24T19:44:53.411Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b66db2e74fe1",
-      "type": "signal",
-      "title": "Computer use in Gemini 3.5 Flash",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Computer use in Gemini 3.5 Flash",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Computer use in Gemini 3.5 Flash",
-          "url": "https://news.ycombinator.com/item?id=48662999",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Computer use in Gemini 3.5 Flash”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (49 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Computer use in Gemini 3.5 Flash",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Computer use in Gemini 3.5 Flash",
-              "url": "https://news.ycombinator.com/item?id=48662999",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3fe7f4ba1280",
-      "createdAt": "2026-06-24T19:44:53.405Z",
-      "publishedAt": "2026-06-24T19:44:53.406Z",
       "autoPublished": true
     }
   ]
