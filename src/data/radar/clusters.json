@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-28T23:04:15.285Z",
+  "updatedAt": "2026-06-28T23:44:18.229Z",
   "items": [
     {
       "id": "clu_843a27232b98",
@@ -400,7 +400,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-06-25T15:11:02.000Z",
       "latestAt": "2026-06-25T15:11:02.000Z"
     },
@@ -425,6 +425,26 @@
       "latestAt": "2026-06-25T14:43:42.000Z"
     },
     {
+      "id": "clu_5af3d80b33e8",
+      "title": "Semgrep: GLM 5.2 beats Claude in our Cyber Benchmarks",
+      "leadId": "sig_6c80d7901ac0",
+      "memberIds": [
+        "sig_6c80d7901ac0"
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.84,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-06-28T17:50:47Z",
+      "latestAt": "2026-06-28T17:50:47Z"
+    },
+    {
       "id": "clu_f260ac5dfb04",
       "title": "Show HN: OpenKnowledge – open source AI-first alternative to Obsidian/Notion",
       "leadId": "sig_3345b33384a9",
@@ -440,29 +460,9 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.89,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-25T16:04:46Z",
       "latestAt": "2026-06-25T16:04:46Z"
-    },
-    {
-      "id": "clu_5af3d80b33e8",
-      "title": "Semgrep: GLM 5.2 beats Claude in our Cyber Benchmarks",
-      "leadId": "sig_6c80d7901ac0",
-      "memberIds": [
-        "sig_6c80d7901ac0"
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.83,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-06-28T17:50:47Z",
-      "latestAt": "2026-06-28T17:50:47Z"
     },
     {
       "id": "clu_3efe820594c7",
@@ -520,7 +520,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.76,
+      "importance": 0.77,
       "novelty": 0.79,
       "firstSeenAt": "2026-06-28T22:32:04Z",
       "latestAt": "2026-06-28T22:32:04Z"
@@ -1305,25 +1305,6 @@
       "latestAt": "2026-06-26T07:44:11Z"
     },
     {
-      "id": "clu_08d1c5b54ec5",
-      "title": "Federal agents track down woman, demand she remove Instagram post about ICE",
-      "leadId": "sig_1b71d200ff01",
-      "memberIds": [
-        "sig_1b71d200ff01"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-25T14:16:17Z",
-      "latestAt": "2026-06-25T14:16:17Z"
-    },
-    {
       "id": "clu_35a4d95e31d3",
       "title": "US Govt to individually approve who gets GPT 5.6",
       "leadId": "sig_1f3c1784acfd",
@@ -1664,23 +1645,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-25T14:58:50Z",
       "latestAt": "2026-06-25T14:58:50Z"
-    },
-    {
-      "id": "clu_3e04003f24bb",
-      "title": "Show HN: I made Google Trends for Hacker News by indexing 18 years of comments",
-      "leadId": "sig_0412a18e649b",
-      "memberIds": [
-        "sig_0412a18e649b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-25T14:08:55Z",
-      "latestAt": "2026-06-25T14:08:55Z"
     },
     {
       "id": "clu_6e15012232ba",
@@ -2704,6 +2668,23 @@
       "latestAt": "2026-06-28T18:32:53Z"
     },
     {
+      "id": "clu_31434ee1f5c2",
+      "title": "The Cost Yagni Was Never About – By Kent Beck",
+      "leadId": "sig_91ccea1e1a12",
+      "memberIds": [
+        "sig_91ccea1e1a12"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-28T18:31:54Z",
+      "latestAt": "2026-06-28T18:31:54Z"
+    },
+    {
       "id": "clu_e68373644eba",
       "title": "Working around dragons with the Lemote Yeeloong laptop and OpenBSD",
       "leadId": "sig_28424cf185b1",
@@ -2753,6 +2734,23 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-06-28T16:24:10Z",
       "latestAt": "2026-06-28T16:24:10Z"
+    },
+    {
+      "id": "clu_c835ad0bc0fa",
+      "title": "Examining circuit boards from the Space Shuttle's I/O Processor",
+      "leadId": "sig_2f9dff1ea974",
+      "memberIds": [
+        "sig_2f9dff1ea974"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-06-28T16:16:07Z",
+      "latestAt": "2026-06-28T16:16:07Z"
     },
     {
       "id": "clu_06d21071d507",
@@ -2903,7 +2901,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.75,
+      "novelty": 0.85,
       "firstSeenAt": "2026-06-27T00:43:39Z",
       "latestAt": "2026-06-27T00:43:39Z"
     },
@@ -3078,11 +3076,11 @@
       "latestAt": "2026-06-25T14:30:01Z"
     },
     {
-      "id": "clu_31434ee1f5c2",
-      "title": "The Cost Yagni Was Never About – By Kent Beck",
-      "leadId": "sig_91ccea1e1a12",
+      "id": "clu_f416501da69f",
+      "title": "TOP500 at ISC'26: We Have a New Number 1 – By George Cozma",
+      "leadId": "sig_07e679af6797",
       "memberIds": [
-        "sig_91ccea1e1a12"
+        "sig_07e679af6797"
       ],
       "tags": [],
       "sources": [
@@ -3090,9 +3088,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-28T18:31:54Z",
-      "latestAt": "2026-06-28T18:31:54Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-06-28T19:38:00Z",
+      "latestAt": "2026-06-28T19:38:00Z"
     },
     {
       "id": "clu_fabfa50bfe5c",
@@ -3127,23 +3125,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-06-28T16:17:38Z",
       "latestAt": "2026-06-28T16:17:38Z"
-    },
-    {
-      "id": "clu_c835ad0bc0fa",
-      "title": "Examining circuit boards from the Space Shuttle's I/O Processor",
-      "leadId": "sig_2f9dff1ea974",
-      "memberIds": [
-        "sig_2f9dff1ea974"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-06-28T16:16:07Z",
-      "latestAt": "2026-06-28T16:16:07Z"
     },
     {
       "id": "clu_3ecc8845cefc",
@@ -3469,23 +3450,6 @@
       "latestAt": "2026-06-25T17:00:00Z"
     },
     {
-      "id": "clu_f416501da69f",
-      "title": "TOP500 at ISC'26: We Have a New Number 1 – By George Cozma",
-      "leadId": "sig_07e679af6797",
-      "memberIds": [
-        "sig_07e679af6797"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-06-28T19:38:00Z",
-      "latestAt": "2026-06-28T19:38:00Z"
-    },
-    {
       "id": "clu_7933a0b10971",
       "title": "Programmable Probabilistic Computer with 1M p-bits",
       "leadId": "sig_199f4267e862",
@@ -3549,7 +3513,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-27T23:05:33Z",
       "latestAt": "2026-06-27T23:05:33Z"
     },
@@ -3651,7 +3615,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-26T18:53:40Z",
       "latestAt": "2026-06-26T18:53:40Z"
     },
@@ -3753,9 +3717,43 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-06-25T15:11:48Z",
       "latestAt": "2026-06-25T15:11:48Z"
+    },
+    {
+      "id": "clu_85ae5f0ca2c3",
+      "title": "Xonaly – Canada's Independent Search Engine",
+      "leadId": "sig_503158e1a9cf",
+      "memberIds": [
+        "sig_503158e1a9cf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-28T22:20:56Z",
+      "latestAt": "2026-06-28T22:20:56Z"
+    },
+    {
+      "id": "clu_e94a4e2b1984",
+      "title": "POSIX Is Not a Shell",
+      "leadId": "sig_992106250efd",
+      "memberIds": [
+        "sig_992106250efd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-28T20:39:50Z",
+      "latestAt": "2026-06-28T20:39:50Z"
     },
     {
       "id": "clu_f3604ab538e8",
@@ -3974,9 +3972,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-06-25T14:17:26Z",
       "latestAt": "2026-06-25T14:17:26Z"
+    },
+    {
+      "id": "clu_566683250a94",
+      "title": "A QNX-inspired operating system with selectable kernels",
+      "leadId": "sig_347146406d22",
+      "memberIds": [
+        "sig_347146406d22"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-06-28T22:21:51Z",
+      "latestAt": "2026-06-28T22:21:51Z"
     },
     {
       "id": "clu_125473f34ff3",
@@ -4059,7 +4074,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-06-26T13:57:50Z",
       "latestAt": "2026-06-26T13:57:50Z"
     },
@@ -4113,23 +4128,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-25T19:51:33Z",
       "latestAt": "2026-06-25T19:51:33Z"
-    },
-    {
-      "id": "clu_e94a4e2b1984",
-      "title": "POSIX Is Not a Shell",
-      "leadId": "sig_992106250efd",
-      "memberIds": [
-        "sig_992106250efd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-28T20:39:50Z",
-      "latestAt": "2026-06-28T20:39:50Z"
     },
     {
       "id": "clu_96ae40ee1e19",
@@ -4302,6 +4300,23 @@
       "latestAt": "2026-06-26T13:42:31Z"
     },
     {
+      "id": "clu_94c031c57b51",
+      "title": "The food science behind designing an ice cream",
+      "leadId": "sig_67a633ed3a47",
+      "memberIds": [
+        "sig_67a633ed3a47"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-26T06:52:59Z",
+      "latestAt": "2026-06-26T06:52:59Z"
+    },
+    {
       "id": "clu_e7ef1f44e24c",
       "title": "Show HN: Appaca – AI Workspace for Operators",
       "leadId": "sig_4440ba9f87fc",
@@ -4368,23 +4383,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-06-26T14:32:57Z",
       "latestAt": "2026-06-26T14:32:57Z"
-    },
-    {
-      "id": "clu_566683250a94",
-      "title": "A QNX-inspired operating system with selectable kernels",
-      "leadId": "sig_347146406d22",
-      "memberIds": [
-        "sig_347146406d22"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-06-28T22:21:51Z",
-      "latestAt": "2026-06-28T22:21:51Z"
     },
     {
       "id": "clu_125a73512c08",
