@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-06-28T14:18:43.754Z",
+  "updatedAt": "2026-06-28T14:45:31.480Z",
   "items": [
+    {
+      "id": "post_e5f61e07b52d",
+      "type": "signal",
+      "title": "Google limits Meta's use of its Gemini AI models",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "Google limits Meta's use of its Gemini AI models",
+          "url": "https://www.cnbc.com/2026/06/28/google-limits-metas-use-of-its-gemini-ai-models-ft-reports.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Google limits Meta's use of its Gemini AI models",
+          "url": "https://news.ycombinator.com/item?id=48707103",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Google limits Meta's use of its Gemini AI models”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (21 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Google limits Meta's use of its Gemini AI models",
+              "url": "https://www.cnbc.com/2026/06/28/google-limits-metas-use-of-its-gemini-ai-models-ft-reports.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Google limits Meta's use of its Gemini AI models",
+              "url": "https://news.ycombinator.com/item?id=48707103",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fb57c360db71",
+      "createdAt": "2026-06-28T14:45:31.476Z",
+      "publishedAt": "2026-06-28T14:45:31.477Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a7cd69efee40",
       "type": "briefing",
@@ -6735,57 +6796,6 @@
       "clusterId": "clu_dfbcfbd17612",
       "createdAt": "2026-06-24T17:46:53.798Z",
       "publishedAt": "2026-06-24T17:46:53.799Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ed40fb7930f4",
-      "type": "signal",
-      "title": "OrbitForge: Text-to-3D Scene Generation via Reconstruction-Anchored Video Synthesis",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "OrbitForge: Text-to-3D Scene Generation via Reconstruction-Anchored Video Synthesis",
-          "url": "https://arxiv.org/abs/2606.24799v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “OrbitForge: Text-to-3D Scene Generation via Reconstruction-Anchored Video Synthesis”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OrbitForge: Text-to-3D Scene Generation via Reconstruction-Anchored Video Synthesis",
-              "url": "https://arxiv.org/abs/2606.24799v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3af95040b3f5",
-      "createdAt": "2026-06-24T17:46:53.793Z",
-      "publishedAt": "2026-06-24T17:46:53.794Z",
       "autoPublished": true
     }
   ]
