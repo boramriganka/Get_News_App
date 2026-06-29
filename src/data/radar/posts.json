@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-06-29T21:41:30.650Z",
+  "updatedAt": "2026-06-29T22:33:35.031Z",
   "items": [
+    {
+      "id": "post_59cbee60306a",
+      "type": "signal",
+      "title": "You really shouldn't copy-paste errors into Claude Code",
+      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
+      "sources": [
+        {
+          "title": "You really shouldn't copy-paste errors into Claude Code",
+          "url": "https://home.robusta.dev/blog/you-really-shouldnt-copy-paste-errors-into-claude-code",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: You really shouldn't copy-paste errors into Claude Code",
+          "url": "https://news.ycombinator.com/item?id=48725359",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “You really shouldn't copy-paste errors into Claude Code”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "You really shouldn't copy-paste errors into Claude Code",
+              "url": "https://home.robusta.dev/blog/you-really-shouldnt-copy-paste-errors-into-claude-code",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: You really shouldn't copy-paste errors into Claude Code",
+              "url": "https://news.ycombinator.com/item?id=48725359",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_41dd842130cf",
+      "createdAt": "2026-06-29T22:33:35.027Z",
+      "publishedAt": "2026-06-29T22:33:35.028Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b8a800889699",
       "type": "signal",
@@ -6847,60 +6911,6 @@
       "clusterId": "clu_9e9a1e2929a9",
       "createdAt": "2026-06-25T07:28:28.787Z",
       "publishedAt": "2026-06-25T07:28:28.788Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9555ed9de0df",
-      "type": "signal",
-      "title": "Detect, Unlearn, Restore: Defending Text Summarization Models Against Data Poisoning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Detect, Unlearn, Restore: Defending Text Summarization Models Against Data Poisoning",
-          "url": "https://arxiv.org/abs/2606.26036v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Detect, Unlearn, Restore: Defending Text Summarization Models Against Data Poisoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Detect, Unlearn, Restore: Defending Text Summarization Models Against Data Poisoning",
-              "url": "https://arxiv.org/abs/2606.26036v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_43df3552e89d",
-      "createdAt": "2026-06-25T07:28:28.783Z",
-      "publishedAt": "2026-06-25T07:28:28.784Z",
       "autoPublished": true
     }
   ]
