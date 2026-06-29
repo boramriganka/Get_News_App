@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-29T05:16:19.126Z",
+  "updatedAt": "2026-06-29T07:02:50.948Z",
   "items": [
     {
       "id": "clu_666d24e5e01a",
@@ -97,7 +97,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.87,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-26T16:35:48.000Z",
       "latestAt": "2026-06-26T16:35:48.000Z"
     },
@@ -425,26 +425,6 @@
       "latestAt": "2026-06-25T16:57:50.000Z"
     },
     {
-      "id": "clu_8e390d8f88a4",
-      "title": "Ask, Don't Judge: Binary Questions for Interpretable LLM Evaluation and Self-Improvement",
-      "leadId": "sig_4d2c0a0e061e",
-      "memberIds": [
-        "sig_4d2c0a0e061e"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-25T16:14:50.000Z",
-      "latestAt": "2026-06-25T16:14:50.000Z"
-    },
-    {
       "id": "clu_5af3d80b33e8",
       "title": "Semgrep: GLM 5.2 beats Claude in our Cyber Benchmarks",
       "leadId": "sig_6c80d7901ac0",
@@ -520,10 +500,30 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.8,
+      "importance": 0.81,
       "novelty": 0.79,
       "firstSeenAt": "2026-06-28T22:32:04Z",
       "latestAt": "2026-06-28T22:32:04Z"
+    },
+    {
+      "id": "clu_9dab8ec9f15f",
+      "title": "Lore – give your coding agent the decisions your team made",
+      "leadId": "sig_8e6b7dbfc4d8",
+      "memberIds": [
+        "sig_8e6b7dbfc4d8"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.77,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-29T04:40:35Z",
+      "latestAt": "2026-06-29T04:40:35Z"
     },
     {
       "id": "clu_e28eff627b44",
@@ -635,7 +635,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-26T17:52:39.000Z",
       "latestAt": "2026-06-26T17:52:39.000Z"
     },
@@ -977,7 +977,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-06-25T17:34:39.000Z",
       "latestAt": "2026-06-25T17:34:39.000Z"
     },
@@ -1113,25 +1113,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-25T17:02:08.000Z",
       "latestAt": "2026-06-25T17:02:08.000Z"
-    },
-    {
-      "id": "clu_ede58718cfa0",
-      "title": "Hierarchical Muon: Tiled Newton-Schulz Updates for Efficient Muon Optimization",
-      "leadId": "sig_c590a37cac82",
-      "memberIds": [
-        "sig_c590a37cac82"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-25T16:05:55.000Z",
-      "latestAt": "2026-06-25T16:05:55.000Z"
     },
     {
       "id": "clu_5b3c568abf06",
@@ -1319,9 +1300,28 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-26T07:44:11Z",
       "latestAt": "2026-06-26T07:44:11Z"
+    },
+    {
+      "id": "clu_950d9b7ae5f6",
+      "title": "Show HN: Bash4LLM+ – A lightweight, dependency-free Bash wrapper for LLM APIs",
+      "leadId": "sig_77e625f953f8",
+      "memberIds": [
+        "sig_77e625f953f8"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-06-28T19:43:10Z",
+      "latestAt": "2026-06-28T19:43:10Z"
     },
     {
       "id": "clu_be0b755f8056",
@@ -1362,23 +1362,23 @@
       "latestAt": "2026-06-26T06:24:39Z"
     },
     {
-      "id": "clu_950d9b7ae5f6",
-      "title": "Show HN: Bash4LLM+ – A lightweight, dependency-free Bash wrapper for LLM APIs",
-      "leadId": "sig_77e625f953f8",
+      "id": "clu_d08db0c3c972",
+      "title": "Herdr: Agent multiplexer that lives in your terminal",
+      "leadId": "sig_de7af40a60b1",
       "memberIds": [
-        "sig_77e625f953f8"
+        "sig_de7af40a60b1"
       ],
       "tags": [
-        "llm"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-06-28T19:43:10Z",
-      "latestAt": "2026-06-28T19:43:10Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-29T04:27:46Z",
+      "latestAt": "2026-06-29T04:27:46Z"
     },
     {
       "id": "clu_11c256cadbaf",
@@ -1855,6 +1855,40 @@
       "latestAt": "2026-06-26T02:29:23Z"
     },
     {
+      "id": "clu_d5355efcd073",
+      "title": "Age verification is just a precursor to automated attribution of speech",
+      "leadId": "sig_0787665b022b",
+      "memberIds": [
+        "sig_0787665b022b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-06-29T03:42:07Z",
+      "latestAt": "2026-06-29T03:42:07Z"
+    },
+    {
+      "id": "clu_7380e3545fdd",
+      "title": "HackerRank open sourced its ATS. My resume scored 90/100. Oh wait 74. No – 88",
+      "leadId": "sig_71ddddd6ba39",
+      "memberIds": [
+        "sig_71ddddd6ba39"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-29T01:44:40Z",
+      "latestAt": "2026-06-29T01:44:40Z"
+    },
+    {
       "id": "clu_10af09d43f8b",
       "title": "Historical memory prices 1960-2026",
       "leadId": "sig_6de97cbaf7b7",
@@ -2244,23 +2278,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-25T17:38:44Z",
       "latestAt": "2026-06-25T17:38:44Z"
-    },
-    {
-      "id": "clu_d5355efcd073",
-      "title": "Age verification is just a precursor to automated attribution of speech",
-      "leadId": "sig_0787665b022b",
-      "memberIds": [
-        "sig_0787665b022b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-06-29T03:42:07Z",
-      "latestAt": "2026-06-29T03:42:07Z"
     },
     {
       "id": "clu_44307362dcbb",
@@ -3352,6 +3369,23 @@
       "latestAt": "2026-06-26T12:06:17Z"
     },
     {
+      "id": "clu_3fa2b725e618",
+      "title": "The Baffling World of Masayoshi Son's Presentations",
+      "leadId": "sig_8d4f5f3d4718",
+      "memberIds": [
+        "sig_8d4f5f3d4718"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-06-26T09:17:44Z",
+      "latestAt": "2026-06-26T09:17:44Z"
+    },
+    {
       "id": "clu_adb57f955183",
       "title": "Faster KNN search in Manticore: 2-pass HNSW, batched distances, and AVX-512",
       "leadId": "sig_56168b5cfdd2",
@@ -3418,23 +3452,6 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-06-29T01:52:55Z",
       "latestAt": "2026-06-29T01:52:55Z"
-    },
-    {
-      "id": "clu_7380e3545fdd",
-      "title": "HackerRank open sourced its ATS. My resume scored 90/100. Oh wait 74. No – 88",
-      "leadId": "sig_71ddddd6ba39",
-      "memberIds": [
-        "sig_71ddddd6ba39"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-06-29T01:44:40Z",
-      "latestAt": "2026-06-29T01:44:40Z"
     },
     {
       "id": "clu_566683250a94",
@@ -3692,40 +3709,6 @@
       "latestAt": "2026-06-26T15:02:43Z"
     },
     {
-      "id": "clu_3fa2b725e618",
-      "title": "The Baffling World of Masayoshi Son's Presentations",
-      "leadId": "sig_8d4f5f3d4718",
-      "memberIds": [
-        "sig_8d4f5f3d4718"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-06-26T09:17:44Z",
-      "latestAt": "2026-06-26T09:17:44Z"
-    },
-    {
-      "id": "clu_2fe4b32d4deb",
-      "title": "European Commission lines up Amazon and Microsoft for cloud gatekeeper status",
-      "leadId": "sig_4bb446889bd3",
-      "memberIds": [
-        "sig_4bb446889bd3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-25T16:22:45Z",
-      "latestAt": "2026-06-25T16:22:45Z"
-    },
-    {
       "id": "clu_a4dda9579372",
       "title": "Better Images of AI",
       "leadId": "sig_28b565641d0d",
@@ -3775,6 +3758,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-28T18:56:46Z",
       "latestAt": "2026-06-28T18:56:46Z"
+    },
+    {
+      "id": "clu_832abe02ece6",
+      "title": "Dissecting Apple's Sparse Image Format (ASIF)",
+      "leadId": "sig_2930831056f8",
+      "memberIds": [
+        "sig_2930831056f8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-28T16:10:50Z",
+      "latestAt": "2026-06-28T16:10:50Z"
     },
     {
       "id": "clu_9c9272a9d7c2",
@@ -3996,6 +3996,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-06-27T18:00:46Z",
       "latestAt": "2026-06-27T18:00:46Z"
+    },
+    {
+      "id": "clu_c101fd3ab75c",
+      "title": "A glitch in February of the year 0",
+      "leadId": "sig_8adf38bd03e3",
+      "memberIds": [
+        "sig_8adf38bd03e3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-26T16:08:54Z",
+      "latestAt": "2026-06-26T16:08:54Z"
     },
     {
       "id": "clu_dc135423a70e",
@@ -4353,23 +4370,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-06-27T22:24:35Z",
       "latestAt": "2026-06-27T22:24:35Z"
-    },
-    {
-      "id": "clu_c101fd3ab75c",
-      "title": "A glitch in February of the year 0",
-      "leadId": "sig_8adf38bd03e3",
-      "memberIds": [
-        "sig_8adf38bd03e3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-26T16:08:54Z",
-      "latestAt": "2026-06-26T16:08:54Z"
     },
     {
       "id": "clu_482ba046dbdb",
