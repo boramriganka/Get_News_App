@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-06-29T20:46:34.706Z",
+  "updatedAt": "2026-06-29T21:41:30.650Z",
   "items": [
+    {
+      "id": "post_b8a800889699",
+      "type": "signal",
+      "title": "Apple Neural Engine: Architecture, Programming, and Performance",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Apple Neural Engine: Architecture, Programming, and Performance",
+          "url": "https://arxiv.org/abs/2606.22283",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Apple Neural Engine: Architecture, Programming, and Performance",
+          "url": "https://news.ycombinator.com/item?id=48702825",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Apple Neural Engine: Architecture, Programming, and Performance”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (56 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Apple Neural Engine: Architecture, Programming, and Performance",
+              "url": "https://arxiv.org/abs/2606.22283",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Apple Neural Engine: Architecture, Programming, and Performance",
+              "url": "https://news.ycombinator.com/item?id=48702825",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9a9a4886a0fd",
+      "createdAt": "2026-06-29T21:41:30.648Z",
+      "publishedAt": "2026-06-29T21:41:30.650Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_aa8888f6972f",
+      "type": "signal",
+      "title": "Ornith-1.0: Self-scaffolding LLMs for agentic coding",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Ornith-1.0: Self-scaffolding LLMs for agentic coding",
+          "url": "https://deep-reinforce.com/ornith_1_0.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Ornith-1.0: Self-scaffolding LLMs for agentic coding",
+          "url": "https://news.ycombinator.com/item?id=48709744",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ornith-1.0: Self-scaffolding LLMs for agentic coding”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (39 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ornith-1.0: Self-scaffolding LLMs for agentic coding",
+              "url": "https://deep-reinforce.com/ornith_1_0.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Ornith-1.0: Self-scaffolding LLMs for agentic coding",
+              "url": "https://news.ycombinator.com/item?id=48709744",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cc1c8b392263",
+      "createdAt": "2026-06-29T21:41:30.645Z",
+      "publishedAt": "2026-06-29T21:41:30.645Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f7553eb0d465",
       "type": "signal",
@@ -6776,114 +6901,6 @@
       "clusterId": "clu_43df3552e89d",
       "createdAt": "2026-06-25T07:28:28.783Z",
       "publishedAt": "2026-06-25T07:28:28.784Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4e9b4d651688",
-      "type": "signal",
-      "title": "The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems",
-          "url": "https://arxiv.org/abs/2606.26057v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI Systems",
-              "url": "https://arxiv.org/abs/2606.26057v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_47fa75a3773b",
-      "createdAt": "2026-06-25T05:32:45.645Z",
-      "publishedAt": "2026-06-25T05:32:45.645Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cc203c11e7a5",
-      "type": "signal",
-      "title": "How Robust is OCR-Reasoning? Evaluating OCR-Reasoning Robustness of Vision-Language Models under Visual Perturbations",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "How Robust is OCR-Reasoning? Evaluating OCR-Reasoning Robustness of Vision-Language Models under Visual Perturbations",
-          "url": "https://arxiv.org/abs/2606.26041v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “How Robust is OCR-Reasoning? Evaluating OCR-Reasoning Robustness of Vision-Language Models under Visual Perturbations”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How Robust is OCR-Reasoning? Evaluating OCR-Reasoning Robustness of Vision-Language Models under Visual Perturbations",
-              "url": "https://arxiv.org/abs/2606.26041v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_49ef245a435a",
-      "createdAt": "2026-06-25T05:32:45.645Z",
-      "publishedAt": "2026-06-25T05:32:45.645Z",
       "autoPublished": true
     }
   ]
