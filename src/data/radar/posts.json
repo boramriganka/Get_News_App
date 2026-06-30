@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-06-30T05:35:13.842Z",
+  "updatedAt": "2026-06-30T07:35:23.367Z",
   "items": [
+    {
+      "id": "post_f1ec64129066",
+      "type": "signal",
+      "title": "C$^{2}$R: Cross-sample Consistency Regularization Mitigates Feature Splitting and Absorption in Sparse Autoencoders",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "C$^{2}$R: Cross-sample Consistency Regularization Mitigates Feature Splitting and Absorption in Sparse Autoencoders",
+          "url": "https://arxiv.org/abs/2606.30609v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “C$^{2}$R: Cross-sample Consistency Regularization Mitigates Feature Splitting and Absorption in Sparse Autoencoders”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "C$^{2}$R: Cross-sample Consistency Regularization Mitigates Feature Splitting and Absorption in Sparse Autoencoders",
+              "url": "https://arxiv.org/abs/2606.30609v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_13731f7660db",
+      "createdAt": "2026-06-30T07:35:23.367Z",
+      "publishedAt": "2026-06-30T07:35:23.367Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_053da9540bfd",
+      "type": "signal",
+      "title": "Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent",
+          "url": "https://arxiv.org/abs/2606.30616v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent",
+              "url": "https://arxiv.org/abs/2606.30616v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ec9b8e67c465",
+      "createdAt": "2026-06-30T07:35:23.366Z",
+      "publishedAt": "2026-06-30T07:35:23.366Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_72cb5b55eb8d",
+      "type": "signal",
+      "title": "DOPD: Dual On-policy Distillation",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "DOPD: Dual On-policy Distillation",
+          "url": "https://arxiv.org/abs/2606.30626v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “DOPD: Dual On-policy Distillation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "DOPD: Dual On-policy Distillation",
+              "url": "https://arxiv.org/abs/2606.30626v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7a6fcabe7893",
+      "createdAt": "2026-06-30T07:35:23.361Z",
+      "publishedAt": "2026-06-30T07:35:23.362Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d1961680e042",
       "type": "signal",
@@ -6764,159 +6929,6 @@
       "clusterId": "clu_913367c307c7",
       "createdAt": "2026-06-25T12:03:25.447Z",
       "publishedAt": "2026-06-25T12:03:25.447Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1b4fb558ca5c",
-      "type": "signal",
-      "title": "Model Forensics: Investigating Whether Concerning Behavior Reflects Misalignment",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Model Forensics: Investigating Whether Concerning Behavior Reflects Misalignment",
-          "url": "https://arxiv.org/abs/2606.26071v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Model Forensics: Investigating Whether Concerning Behavior Reflects Misalignment”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Model Forensics: Investigating Whether Concerning Behavior Reflects Misalignment",
-              "url": "https://arxiv.org/abs/2606.26071v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c00e2b217ab2",
-      "createdAt": "2026-06-25T12:03:25.443Z",
-      "publishedAt": "2026-06-25T12:03:25.444Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_32687e7c2819",
-      "type": "signal",
-      "title": "On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity",
-          "url": "https://arxiv.org/abs/2606.26091v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity",
-              "url": "https://arxiv.org/abs/2606.26091v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4b50bf1be4af",
-      "createdAt": "2026-06-25T11:08:03.132Z",
-      "publishedAt": "2026-06-25T11:08:03.132Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7b7c36086722",
-      "type": "signal",
-      "title": "RevengeBench: Reverse Engineering Code-Space Policies from Behavioral Experiments",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "RevengeBench: Reverse Engineering Code-Space Policies from Behavioral Experiments",
-          "url": "https://arxiv.org/abs/2606.26094v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “RevengeBench: Reverse Engineering Code-Space Policies from Behavioral Experiments”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "RevengeBench: Reverse Engineering Code-Space Policies from Behavioral Experiments",
-              "url": "https://arxiv.org/abs/2606.26094v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_37d21c4dd755",
-      "createdAt": "2026-06-25T11:08:03.131Z",
-      "publishedAt": "2026-06-25T11:08:03.132Z",
       "autoPublished": true
     }
   ]
