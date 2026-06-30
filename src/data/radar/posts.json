@@ -1,6 +1,177 @@
 {
-  "updatedAt": "2026-06-30T09:21:20.007Z",
+  "updatedAt": "2026-06-30T11:13:44.374Z",
   "items": [
+    {
+      "id": "post_81e2467fd10d",
+      "type": "signal",
+      "title": "Forensic Trajectory Signatures for Agent Memory Poisoning Detection",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Forensic Trajectory Signatures for Agent Memory Poisoning Detection",
+          "url": "https://arxiv.org/abs/2606.30566v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Forensic Trajectory Signatures for Agent Memory Poisoning Detection”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Forensic Trajectory Signatures for Agent Memory Poisoning Detection",
+              "url": "https://arxiv.org/abs/2606.30566v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_80cad9eb8a4f",
+      "createdAt": "2026-06-30T11:13:44.374Z",
+      "publishedAt": "2026-06-30T11:13:44.374Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6eb014e73301",
+      "type": "signal",
+      "title": "Attractor States Emerge in Multi-Turn LLM Conversations",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Attractor States Emerge in Multi-Turn LLM Conversations",
+          "url": "https://arxiv.org/abs/2606.30571v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Attractor States Emerge in Multi-Turn LLM Conversations”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Attractor States Emerge in Multi-Turn LLM Conversations",
+              "url": "https://arxiv.org/abs/2606.30571v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f2df7b2b1e4b",
+      "createdAt": "2026-06-30T11:13:44.373Z",
+      "publishedAt": "2026-06-30T11:13:44.373Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_84d0987cd496",
+      "type": "signal",
+      "title": "SWE-INTERACT: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "SWE-INTERACT: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions",
+          "url": "https://arxiv.org/abs/2606.30573v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “SWE-INTERACT: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "SWE-INTERACT: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions",
+              "url": "https://arxiv.org/abs/2606.30573v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_099f5c1807a9",
+      "createdAt": "2026-06-30T11:13:44.368Z",
+      "publishedAt": "2026-06-30T11:13:44.369Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e71609d77429",
       "type": "signal",
@@ -6774,172 +6945,6 @@
       "clusterId": "clu_451248cdb760",
       "createdAt": "2026-06-25T13:51:35.763Z",
       "publishedAt": "2026-06-25T13:51:35.764Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8c9d435e0fdf",
-      "type": "signal",
-      "title": "AI SDK 7 is now available",
-      "dek": "Signal note · 2 sources · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "AI SDK 7 is now available",
-          "url": "https://vercel.com/changelog/ai-sdk-7",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "AI SDK 7",
-          "url": "https://vercel.com/blog/ai-sdk-7",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "typescript",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “AI SDK 7 is now available”. The radar grouped this as 2 related items across 1 source on the TypeScript, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI SDK 7 is now available",
-              "url": "https://vercel.com/changelog/ai-sdk-7",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "AI SDK 7",
-              "url": "https://vercel.com/blog/ai-sdk-7",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_41e99eac815e",
-      "createdAt": "2026-06-25T13:51:35.759Z",
-      "publishedAt": "2026-06-25T13:51:35.760Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1ab73dfcfc82",
-      "type": "signal",
-      "title": "Natural Ungrokking: Asymmetric Control of Which Rules Survive Pretraining",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Natural Ungrokking: Asymmetric Control of Which Rules Survive Pretraining",
-          "url": "https://arxiv.org/abs/2606.26050v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Natural Ungrokking: Asymmetric Control of Which Rules Survive Pretraining”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Natural Ungrokking: Asymmetric Control of Which Rules Survive Pretraining",
-              "url": "https://arxiv.org/abs/2606.26050v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8b6e2b929b96",
-      "createdAt": "2026-06-25T13:01:59.577Z",
-      "publishedAt": "2026-06-25T13:01:59.577Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e48343eb2c5d",
-      "type": "signal",
-      "title": "AI translation of literary texts is \"fine\", but readers still prefer human translations",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "AI translation of literary texts is \"fine\", but readers still prefer human translations",
-          "url": "https://arxiv.org/abs/2606.26040v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “AI translation of literary texts is \"fine\", but readers still prefer human translations”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI translation of literary texts is \"fine\", but readers still prefer human translations",
-              "url": "https://arxiv.org/abs/2606.26040v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4ece195d0b8b",
-      "createdAt": "2026-06-25T13:01:59.577Z",
-      "publishedAt": "2026-06-25T13:01:59.577Z",
       "autoPublished": true
     }
   ]
