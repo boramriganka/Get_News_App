@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-01T06:50:28.182Z",
+  "updatedAt": "2026-07-01T08:30:50.662Z",
   "items": [
     {
       "id": "clu_a787a01a1e15",
@@ -57,7 +57,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.6,
+      "novelty": 0.8,
       "firstSeenAt": "2026-06-30T00:00:00.000Z",
       "latestAt": "2026-06-30T00:00:00.000Z"
     },
@@ -1074,7 +1074,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-29T13:06:48.000Z",
       "latestAt": "2026-06-29T13:06:48.000Z"
     },
@@ -1291,7 +1291,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.82,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-30T00:00:00.000Z",
       "latestAt": "2026-06-30T00:00:00.000Z"
     },
@@ -1329,28 +1329,9 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.56,
+      "novelty": 0.93,
       "firstSeenAt": "2026-06-29T07:00:00.000Z",
       "latestAt": "2026-06-29T07:00:00.000Z"
-    },
-    {
-      "id": "clu_f9f3fa76c415",
-      "title": "Realtime voice, speech, and transcription now supported on AI Gateway",
-      "leadId": "sig_a156e8d0a85b",
-      "memberIds": [
-        "sig_a156e8d0a85b"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-06-29T00:00:00.000Z",
-      "latestAt": "2026-06-29T00:00:00.000Z"
     },
     {
       "id": "clu_428218c6b368",
@@ -2298,7 +2279,7 @@
       ],
       "size": 1,
       "importance": 0.69,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-29T08:00:00.000Z",
       "latestAt": "2026-06-29T08:00:00.000Z"
     },
@@ -2493,6 +2474,25 @@
       "latestAt": "2026-06-29T18:03:26Z"
     },
     {
+      "id": "clu_b12c67c67e59",
+      "title": "ArXiv's Next Chapter",
+      "leadId": "sig_4af0ae5ff2dd",
+      "memberIds": [
+        "sig_4af0ae5ff2dd"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-01T02:51:36Z",
+      "latestAt": "2026-07-01T02:51:36Z"
+    },
+    {
       "id": "clu_30d6f9a22411",
       "title": "Anthropic restoring access to Claude Fable 5 and Mythos 5 from tomorrow",
       "leadId": "sig_e154b849fdb1",
@@ -2510,25 +2510,6 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-06-30T23:59:17Z",
       "latestAt": "2026-06-30T23:59:17Z"
-    },
-    {
-      "id": "clu_b12c67c67e59",
-      "title": "ArXiv's Next Chapter",
-      "leadId": "sig_4af0ae5ff2dd",
-      "memberIds": [
-        "sig_4af0ae5ff2dd"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T02:51:36Z",
-      "latestAt": "2026-07-01T02:51:36Z"
     },
     {
       "id": "clu_92d55b2d2c0c",
@@ -2621,7 +2602,7 @@
       ],
       "size": 1,
       "importance": 0.53,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-06-29T00:48:17Z",
       "latestAt": "2026-06-29T00:48:17Z"
     },
@@ -2740,7 +2721,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-06-30T00:00:00.000Z",
       "latestAt": "2026-06-30T00:00:00.000Z"
     },
@@ -2777,23 +2758,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-29T01:00:00.000Z",
       "latestAt": "2026-06-29T01:00:00.000Z"
-    },
-    {
-      "id": "clu_95b721fe9938",
-      "title": "xAI Grok audio models now available on Vercel AI Gateway",
-      "leadId": "sig_36ea04f686a2",
-      "memberIds": [
-        "sig_36ea04f686a2"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-29T00:00:00.000Z",
-      "latestAt": "2026-06-29T00:00:00.000Z"
     },
     {
       "id": "clu_284e0c235ea9",
@@ -3085,6 +3049,23 @@
       "latestAt": "2026-06-30T20:48:36Z"
     },
     {
+      "id": "clu_cbfb67e63fcc",
+      "title": "Leanstral 1.5",
+      "leadId": "sig_5d84170704bf",
+      "memberIds": [
+        "sig_5d84170704bf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-30T20:44:56Z",
+      "latestAt": "2026-06-30T20:44:56Z"
+    },
+    {
       "id": "clu_7f9d0488ab33",
       "title": "We Are the Last People Who Know How It Works",
       "leadId": "sig_c3611c11d42b",
@@ -3153,6 +3134,23 @@
       "latestAt": "2026-06-29T22:21:00Z"
     },
     {
+      "id": "clu_611372415e59",
+      "title": "CERN bids farewell to the LHC and enters Long Shutdown 3",
+      "leadId": "sig_5855a1253f6f",
+      "memberIds": [
+        "sig_5855a1253f6f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-29T18:52:25Z",
+      "latestAt": "2026-06-29T18:52:25Z"
+    },
+    {
       "id": "clu_883dee8a6fee",
       "title": "Instagram is incorporating users' photos in ads for Meta Glasses",
       "leadId": "sig_44b4736092b9",
@@ -3199,7 +3197,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.8,
+      "novelty": 0.88,
       "firstSeenAt": "2026-06-29T13:09:03Z",
       "latestAt": "2026-06-29T13:09:03Z"
     },
@@ -3238,11 +3236,11 @@
       "latestAt": "2026-06-30T21:29:13Z"
     },
     {
-      "id": "clu_cbfb67e63fcc",
-      "title": "Leanstral 1.5",
-      "leadId": "sig_5d84170704bf",
+      "id": "clu_6284ef181ad4",
+      "title": "Tokyo has only two barley tea makers, we visited one to see how mugicha is made",
+      "leadId": "sig_3c6e0d6bf4a6",
       "memberIds": [
-        "sig_5d84170704bf"
+        "sig_3c6e0d6bf4a6"
       ],
       "tags": [],
       "sources": [
@@ -3250,9 +3248,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-30T20:44:56Z",
-      "latestAt": "2026-06-30T20:44:56Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-06-30T19:47:24Z",
+      "latestAt": "2026-06-30T19:47:24Z"
     },
     {
       "id": "clu_fa5e68db7405",
@@ -3459,23 +3457,6 @@
       "latestAt": "2026-06-30T00:38:19Z"
     },
     {
-      "id": "clu_611372415e59",
-      "title": "CERN bids farewell to the LHC and enters Long Shutdown 3",
-      "leadId": "sig_5855a1253f6f",
-      "memberIds": [
-        "sig_5855a1253f6f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-29T18:52:25Z",
-      "latestAt": "2026-06-29T18:52:25Z"
-    },
-    {
       "id": "clu_bdd064737286",
       "title": "Linux for the Sega MegaDrive",
       "leadId": "sig_0dd227489fa5",
@@ -3561,11 +3542,11 @@
       "latestAt": "2026-06-29T10:20:25Z"
     },
     {
-      "id": "clu_6284ef181ad4",
-      "title": "Tokyo has only two barley tea makers, we visited one to see how mugicha is made",
-      "leadId": "sig_3c6e0d6bf4a6",
+      "id": "clu_fb6e18429e56",
+      "title": "The first early human eggs from stem cells",
+      "leadId": "sig_ec41b76d86c8",
       "memberIds": [
-        "sig_3c6e0d6bf4a6"
+        "sig_ec41b76d86c8"
       ],
       "tags": [],
       "sources": [
@@ -3573,9 +3554,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-06-30T19:47:24Z",
-      "latestAt": "2026-06-30T19:47:24Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-01T05:09:30Z",
+      "latestAt": "2026-07-01T05:09:30Z"
     },
     {
       "id": "clu_0c03a1d53b04",
@@ -3783,23 +3764,6 @@
       "latestAt": "2026-06-29T11:34:36Z"
     },
     {
-      "id": "clu_fb6e18429e56",
-      "title": "The first early human eggs from stem cells",
-      "leadId": "sig_ec41b76d86c8",
-      "memberIds": [
-        "sig_ec41b76d86c8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-01T05:09:30Z",
-      "latestAt": "2026-07-01T05:09:30Z"
-    },
-    {
       "id": "clu_f5c66138cc35",
       "title": "Redeploying Fable 5",
       "leadId": "sig_ff1300aa6cce",
@@ -3965,26 +3929,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.94,
       "firstSeenAt": "2026-06-29T01:25:04Z",
       "latestAt": "2026-06-29T01:25:04Z"
-    },
-    {
-      "id": "clu_1dc13f4c240a",
-      "title": "We need tech news sources which exclude AI",
-      "leadId": "sig_d293c6fdc79f",
-      "memberIds": [
-        "sig_d293c6fdc79f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-28T23:49:50Z",
-      "latestAt": "2026-06-28T23:49:50Z"
     },
     {
       "id": "clu_6f22b08ec10e",
@@ -4106,6 +4053,23 @@
       "latestAt": "2026-06-30T04:51:12Z"
     },
     {
+      "id": "clu_3d512ad86d7f",
+      "title": "Google's New reCAPTCHA Wants Your Camera Access and 21 Points of Your Hand",
+      "leadId": "sig_5a600eafd0c9",
+      "memberIds": [
+        "sig_5a600eafd0c9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-06-29T20:46:42Z",
+      "latestAt": "2026-06-29T20:46:42Z"
+    },
+    {
       "id": "clu_722c755190e1",
       "title": ".garden TLD's change to a bad neighborhood",
       "leadId": "sig_cd50890b6a9c",
@@ -4174,6 +4138,40 @@
       "latestAt": "2026-06-29T01:52:55Z"
     },
     {
+      "id": "clu_6281d6576a2c",
+      "title": "Matrix Orthogonalization Improves Memory in Recurrent Models",
+      "leadId": "sig_f27879411774",
+      "memberIds": [
+        "sig_f27879411774"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-01T05:13:22Z",
+      "latestAt": "2026-07-01T05:13:22Z"
+    },
+    {
+      "id": "clu_d004a0bf388f",
+      "title": "Single header Parser Combinators for C",
+      "leadId": "sig_b6478117440c",
+      "memberIds": [
+        "sig_b6478117440c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-01T03:52:55Z",
+      "latestAt": "2026-07-01T03:52:55Z"
+    },
+    {
       "id": "clu_98139c06a270",
       "title": "From Julia to Rust: a differentiable tensor stack for scientific computing",
       "leadId": "sig_d72202cd2935",
@@ -4225,28 +4223,11 @@
       "latestAt": "2026-06-29T11:29:14Z"
     },
     {
-      "id": "clu_a4dda9579372",
-      "title": "Better Images of AI",
-      "leadId": "sig_28b565641d0d",
+      "id": "clu_80853d345ef6",
+      "title": "Godot will no longer accept AI-authored code contributions",
+      "leadId": "sig_fd9b9a3da8ea",
       "memberIds": [
-        "sig_28b565641d0d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-06-28T23:50:58Z",
-      "latestAt": "2026-06-28T23:50:58Z"
-    },
-    {
-      "id": "clu_6281d6576a2c",
-      "title": "Matrix Orthogonalization Improves Memory in Recurrent Models",
-      "leadId": "sig_f27879411774",
-      "memberIds": [
-        "sig_f27879411774"
+        "sig_fd9b9a3da8ea"
       ],
       "tags": [],
       "sources": [
@@ -4254,9 +4235,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-01T05:13:22Z",
-      "latestAt": "2026-07-01T05:13:22Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-01T07:43:22Z",
+      "latestAt": "2026-07-01T07:43:22Z"
     },
     {
       "id": "clu_d02b670672a8",
@@ -4458,7 +4439,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-29T01:23:38Z",
       "latestAt": "2026-06-29T01:23:38Z"
     },
@@ -4546,6 +4527,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-30T21:58:49Z",
       "latestAt": "2026-06-30T21:58:49Z"
+    },
+    {
+      "id": "clu_a9fab5eb775a",
+      "title": "Homemade Transistor from Cadmium Sulfide Photocell (2009)",
+      "leadId": "sig_23be43b746bc",
+      "memberIds": [
+        "sig_23be43b746bc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-29T16:47:40Z",
+      "latestAt": "2026-06-29T16:47:40Z"
     },
     {
       "id": "clu_8c3f95849887",
