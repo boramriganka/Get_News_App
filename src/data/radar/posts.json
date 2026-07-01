@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-01T13:11:08.857Z",
+  "updatedAt": "2026-07-01T14:29:40.430Z",
   "items": [
+    {
+      "id": "post_442eee106aa8",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-01",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.1.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.2",
+          "source": "Vite releases"
+        },
+        {
+          "title": "QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents",
+          "url": "https://arxiv.org/abs/2606.32034v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
+          "url": "https://arxiv.org/abs/2606.32032v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
+          "url": "https://arxiv.org/abs/2606.32029v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Generative Skill Composition for LLM Agents",
+          "url": "https://arxiv.org/abs/2606.32025v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
+          "url": "https://arxiv.org/abs/2606.32018v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "ai-papers",
+        "llm",
+        "agents",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 85 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.1.2 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Generative Skill Composition for LLM Agents — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.1.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.2",
+              "source": "Vite releases"
+            },
+            {
+              "title": "QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents",
+              "url": "https://arxiv.org/abs/2606.32034v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
+              "url": "https://arxiv.org/abs/2606.32032v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
+              "url": "https://arxiv.org/abs/2606.32029v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Generative Skill Composition for LLM Agents",
+              "url": "https://arxiv.org/abs/2606.32025v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
+              "url": "https://arxiv.org/abs/2606.32018v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-01",
+      "createdAt": "2026-07-01T14:29:40.429Z",
+      "publishedAt": "2026-07-01T14:29:40.430Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3a028db2cd4f",
       "type": "signal",
@@ -6863,57 +6979,6 @@
       "clusterId": "clu_e352f105ac7f",
       "createdAt": "2026-06-26T19:44:54.641Z",
       "publishedAt": "2026-06-26T19:44:54.641Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7c5bc19ba3a7",
-      "type": "signal",
-      "title": "Graph Neural Networks Applications Across Domains: All Insights You Need",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Graph Neural Networks Applications Across Domains: All Insights You Need",
-          "url": "https://arxiv.org/abs/2606.27202v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Graph Neural Networks Applications Across Domains: All Insights You Need”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Graph Neural Networks Applications Across Domains: All Insights You Need",
-              "url": "https://arxiv.org/abs/2606.27202v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e873583036e2",
-      "createdAt": "2026-06-26T19:44:54.641Z",
-      "publishedAt": "2026-06-26T19:44:54.642Z",
       "autoPublished": true
     }
   ]
