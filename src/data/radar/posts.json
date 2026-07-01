@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-07-01T01:20:48.598Z",
+  "updatedAt": "2026-07-01T03:22:33.586Z",
   "items": [
+    {
+      "id": "post_054a13914324",
+      "type": "signal",
+      "title": "A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems",
+          "url": "https://arxiv.org/abs/2606.31639v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems",
+              "url": "https://arxiv.org/abs/2606.31639v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a0683c7fd34d",
+      "createdAt": "2026-07-01T03:22:33.585Z",
+      "publishedAt": "2026-07-01T03:22:33.585Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_2e2e63bf0f65",
+      "type": "signal",
+      "title": "A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents",
+          "url": "https://arxiv.org/abs/2606.31635v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents",
+              "url": "https://arxiv.org/abs/2606.31635v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e76ba046cdbe",
+      "createdAt": "2026-07-01T03:22:33.585Z",
+      "publishedAt": "2026-07-01T03:22:33.585Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_bde6f926e44d",
+      "type": "signal",
+      "title": "Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues",
+          "url": "https://arxiv.org/abs/2606.31644v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues",
+              "url": "https://arxiv.org/abs/2606.31644v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_955c9365f9ba",
+      "createdAt": "2026-07-01T03:22:33.579Z",
+      "publishedAt": "2026-07-01T03:22:33.581Z",
+      "autoPublished": true
+    },
     {
       "id": "post_09d5ee8f5ee7",
       "type": "signal",
@@ -6706,222 +6874,6 @@
       "clusterId": "clu_6bdfe08e5dd0",
       "createdAt": "2026-06-26T15:04:59.373Z",
       "publishedAt": "2026-06-26T15:04:59.373Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e74669f74a0d",
-      "type": "signal",
-      "title": "Mapping Political-Elite Networks in Europe with a Multilingual Joint Entity-Relation Extraction Pipeline",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Mapping Political-Elite Networks in Europe with a Multilingual Joint Entity-Relation Extraction Pipeline",
-          "url": "https://arxiv.org/abs/2606.27347v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Mapping Political-Elite Networks in Europe with a Multilingual Joint Entity-Relation Extraction Pipeline”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mapping Political-Elite Networks in Europe with a Multilingual Joint Entity-Relation Extraction Pipeline",
-              "url": "https://arxiv.org/abs/2606.27347v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4c5aa1cf0c84",
-      "createdAt": "2026-06-26T15:04:59.368Z",
-      "publishedAt": "2026-06-26T15:04:59.369Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_af120ed41701",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-06-26",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Reinforcement Learning without Ground-Truth Solutions can Improve LLMs",
-          "url": "https://arxiv.org/abs/2606.27369v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "When are likely answers right? On Sequence Probability and Correctness in LLMs",
-          "url": "https://arxiv.org/abs/2606.27359v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Empowering GUI Agents via Autonomous Experience Exploration and Hindsight Experience Utilization for Task Planning",
-          "url": "https://arxiv.org/abs/2606.27330v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "LLM-Based Examination of Eligibility Criteria from Securities Prospectuses at the German Central Bank",
-          "url": "https://arxiv.org/abs/2606.27316v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Beyond Surface Forms: A Comprehensive, Mechanism-Oriented Taxonomy of Indirect Linguistic Encoding for LLM-Based Coded Language Detection",
-          "url": "https://arxiv.org/abs/2606.27314v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "AI Healthcare Chatbots as Information Infrastructure: A Large-Scale Study of User-Reported Breakdowns",
-          "url": "https://arxiv.org/abs/2606.27302v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 86 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Reinforcement Learning without Ground-Truth Solutions can Improve LLMs — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "When are likely answers right? On Sequence Probability and Correctness in LLMs — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Empowering GUI Agents via Autonomous Experience Exploration and Hindsight Experience Utilization for Task Planning — 1 source, importance 0.9, on the AI papers, AI agents beat.",
-            "LLM-Based Examination of Eligibility Criteria from Securities Prospectuses at the German Central Bank — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Beyond Surface Forms: A Comprehensive, Mechanism-Oriented Taxonomy of Indirect Linguistic Encoding for LLM-Based Coded… — 1 source, importance 0.9, on the AI papers, LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Reinforcement Learning without Ground-Truth Solutions can Improve LLMs",
-              "url": "https://arxiv.org/abs/2606.27369v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "When are likely answers right? On Sequence Probability and Correctness in LLMs",
-              "url": "https://arxiv.org/abs/2606.27359v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Empowering GUI Agents via Autonomous Experience Exploration and Hindsight Experience Utilization for Task Planning",
-              "url": "https://arxiv.org/abs/2606.27330v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "LLM-Based Examination of Eligibility Criteria from Securities Prospectuses at the German Central Bank",
-              "url": "https://arxiv.org/abs/2606.27316v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Beyond Surface Forms: A Comprehensive, Mechanism-Oriented Taxonomy of Indirect Linguistic Encoding for LLM-Based Coded Language Detection",
-              "url": "https://arxiv.org/abs/2606.27314v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "AI Healthcare Chatbots as Information Infrastructure: A Large-Scale Study of User-Reported Breakdowns",
-              "url": "https://arxiv.org/abs/2606.27302v1",
-              "source": "arXiv AI"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-06-26",
-      "createdAt": "2026-06-26T14:28:41.687Z",
-      "publishedAt": "2026-06-26T14:28:41.689Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d34d5683f420",
-      "type": "signal",
-      "title": "Autoregressive Boltzmann Generators",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Autoregressive Boltzmann Generators",
-          "url": "https://arxiv.org/abs/2606.27361v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Autoregressive Boltzmann Generators”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Autoregressive Boltzmann Generators",
-              "url": "https://arxiv.org/abs/2606.27361v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a6a6b72fcc0a",
-      "createdAt": "2026-06-26T13:50:45.839Z",
-      "publishedAt": "2026-06-26T13:50:45.839Z",
       "autoPublished": true
     }
   ]
