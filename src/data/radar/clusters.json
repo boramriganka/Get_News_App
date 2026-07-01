@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-01T03:35:35.286Z",
+  "updatedAt": "2026-07-01T05:11:55.947Z",
   "items": [
     {
       "id": "clu_a787a01a1e15",
@@ -442,7 +442,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-06-29T17:45:31.000Z",
       "latestAt": "2026-06-29T17:45:31.000Z"
     },
@@ -1926,7 +1926,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.65,
+      "importance": 0.66,
       "novelty": 0.89,
       "firstSeenAt": "2026-06-30T23:55:12Z",
       "latestAt": "2026-06-30T23:55:12Z"
@@ -2726,7 +2726,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-06-28T18:48:53Z",
       "latestAt": "2026-06-28T18:48:53Z"
     },
@@ -2763,6 +2763,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-06-28T16:41:12Z",
       "latestAt": "2026-06-28T16:41:12Z"
+    },
+    {
+      "id": "clu_08605a55c50c",
+      "title": "I ported Kubernetes to the browser",
+      "leadId": "sig_3e6579549c6a",
+      "memberIds": [
+        "sig_3e6579549c6a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-30T20:48:36Z",
+      "latestAt": "2026-06-30T20:48:36Z"
     },
     {
       "id": "clu_7f9d0488ab33",
@@ -2884,11 +2901,45 @@
       "latestAt": "2026-06-29T13:09:03Z"
     },
     {
-      "id": "clu_08605a55c50c",
-      "title": "I ported Kubernetes to the browser",
-      "leadId": "sig_3e6579549c6a",
+      "id": "clu_111f02582260",
+      "title": "Google copybara: moving code between repositories",
+      "leadId": "sig_6ae24dea82c4",
       "memberIds": [
-        "sig_3e6579549c6a"
+        "sig_6ae24dea82c4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-06-30T23:45:39Z",
+      "latestAt": "2026-06-30T23:45:39Z"
+    },
+    {
+      "id": "clu_de82a32eddb6",
+      "title": "Meta's brain-scanning system reads sentences non-invasively, code open source",
+      "leadId": "sig_8f939ab7a062",
+      "memberIds": [
+        "sig_8f939ab7a062"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-06-30T21:29:13Z",
+      "latestAt": "2026-06-30T21:29:13Z"
+    },
+    {
+      "id": "clu_cbfb67e63fcc",
+      "title": "Leanstral 1.5",
+      "leadId": "sig_5d84170704bf",
+      "memberIds": [
+        "sig_5d84170704bf"
       ],
       "tags": [],
       "sources": [
@@ -2897,8 +2948,8 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-06-30T20:48:36Z",
-      "latestAt": "2026-06-30T20:48:36Z"
+      "firstSeenAt": "2026-06-30T20:44:56Z",
+      "latestAt": "2026-06-30T20:44:56Z"
     },
     {
       "id": "clu_fa5e68db7405",
@@ -3207,6 +3258,23 @@
       "latestAt": "2026-06-29T10:20:25Z"
     },
     {
+      "id": "clu_afaa15673c81",
+      "title": "How does a pull-back car work? Illustrated teardown",
+      "leadId": "sig_28736e326f2d",
+      "memberIds": [
+        "sig_28736e326f2d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-28T22:16:20Z",
+      "latestAt": "2026-06-28T22:16:20Z"
+    },
+    {
       "id": "clu_e68373644eba",
       "title": "Working around dragons with the Lemote Yeeloong laptop and OpenBSD",
       "leadId": "sig_28424cf185b1",
@@ -3256,74 +3324,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-06-28T16:24:10Z",
       "latestAt": "2026-06-28T16:24:10Z"
-    },
-    {
-      "id": "clu_832abe02ece6",
-      "title": "Dissecting Apple's Sparse Image Format (ASIF)",
-      "leadId": "sig_2930831056f8",
-      "memberIds": [
-        "sig_2930831056f8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-28T16:10:50Z",
-      "latestAt": "2026-06-28T16:10:50Z"
-    },
-    {
-      "id": "clu_111f02582260",
-      "title": "Google copybara: moving code between repositories",
-      "leadId": "sig_6ae24dea82c4",
-      "memberIds": [
-        "sig_6ae24dea82c4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-06-30T23:45:39Z",
-      "latestAt": "2026-06-30T23:45:39Z"
-    },
-    {
-      "id": "clu_de82a32eddb6",
-      "title": "Meta's brain-scanning system reads sentences non-invasively, code open source",
-      "leadId": "sig_8f939ab7a062",
-      "memberIds": [
-        "sig_8f939ab7a062"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-06-30T21:29:13Z",
-      "latestAt": "2026-06-30T21:29:13Z"
-    },
-    {
-      "id": "clu_cbfb67e63fcc",
-      "title": "Leanstral 1.5",
-      "leadId": "sig_5d84170704bf",
-      "memberIds": [
-        "sig_5d84170704bf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-30T20:44:56Z",
-      "latestAt": "2026-06-30T20:44:56Z"
     },
     {
       "id": "clu_6284ef181ad4",
@@ -3543,26 +3543,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-06-29T11:34:36Z",
       "latestAt": "2026-06-29T11:34:36Z"
-    },
-    {
-      "id": "clu_afaa15673c81",
-      "title": "How does a pull-back car work? Illustrated teardown",
-      "leadId": "sig_28736e326f2d",
-      "memberIds": [
-        "sig_28736e326f2d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-28T22:16:20Z",
-      "latestAt": "2026-06-28T22:16:20Z"
     },
     {
       "id": "clu_f416501da69f",
@@ -3650,21 +3633,21 @@
       "latestAt": "2026-06-28T16:58:56Z"
     },
     {
-      "id": "clu_c835ad0bc0fa",
-      "title": "Examining circuit boards from the Space Shuttle's I/O Processor",
-      "leadId": "sig_2f9dff1ea974",
+      "id": "clu_f5c66138cc35",
+      "title": "Redeploying Fable 5",
+      "leadId": "sig_ff1300aa6cce",
       "memberIds": [
-        "sig_2f9dff1ea974"
+        "sig_ff1300aa6cce"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-28T16:16:07Z",
-      "latestAt": "2026-06-28T16:16:07Z"
+      "importance": 0.3,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-01T03:11:40Z",
+      "latestAt": "2026-07-01T03:11:40Z"
     },
     {
       "id": "clu_e4c5e63e73cd",
@@ -3682,6 +3665,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-01T00:27:56Z",
       "latestAt": "2026-07-01T00:27:56Z"
+    },
+    {
+      "id": "clu_2a5c833a502b",
+      "title": "TabFM: A zero-shot foundation model for tabular data",
+      "leadId": "sig_85db14fb2b0c",
+      "memberIds": [
+        "sig_85db14fb2b0c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-06-30T22:08:38Z",
+      "latestAt": "2026-06-30T22:08:38Z"
     },
     {
       "id": "clu_60c8786305fa",
@@ -3837,6 +3837,23 @@
       "latestAt": "2026-06-28T16:17:38Z"
     },
     {
+      "id": "clu_8f1d302fb801",
+      "title": "Forestiere Underground Gardens",
+      "leadId": "sig_39fc692d41cd",
+      "memberIds": [
+        "sig_39fc692d41cd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-01T01:23:09Z",
+      "latestAt": "2026-07-01T01:23:09Z"
+    },
+    {
       "id": "clu_73c26c16e36e",
       "title": "Hatari – Online Atari ST/STE/TT/Falcon Emulator",
       "leadId": "sig_13741da72f61",
@@ -3852,23 +3869,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-06-30T22:34:23Z",
       "latestAt": "2026-06-30T22:34:23Z"
-    },
-    {
-      "id": "clu_2a5c833a502b",
-      "title": "TabFM: A zero-shot foundation model for tabular data",
-      "leadId": "sig_85db14fb2b0c",
-      "memberIds": [
-        "sig_85db14fb2b0c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-06-30T22:08:38Z",
-      "latestAt": "2026-06-30T22:08:38Z"
     },
     {
       "id": "clu_f4c607405cc6",
@@ -4109,40 +4109,6 @@
       "latestAt": "2026-06-28T18:56:46Z"
     },
     {
-      "id": "clu_7933a0b10971",
-      "title": "Programmable Probabilistic Computer with 1M p-bits",
-      "leadId": "sig_199f4267e862",
-      "memberIds": [
-        "sig_199f4267e862"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-28T15:55:31Z",
-      "latestAt": "2026-06-28T15:55:31Z"
-    },
-    {
-      "id": "clu_8f1d302fb801",
-      "title": "Forestiere Underground Gardens",
-      "leadId": "sig_39fc692d41cd",
-      "memberIds": [
-        "sig_39fc692d41cd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T01:23:09Z",
-      "latestAt": "2026-07-01T01:23:09Z"
-    },
-    {
       "id": "clu_98139c06a270",
       "title": "From Julia to Rust: a differentiable tensor stack for scientific computing",
       "leadId": "sig_d72202cd2935",
@@ -4330,6 +4296,23 @@
       "latestAt": "2026-06-29T21:18:46Z"
     },
     {
+      "id": "clu_bdcde43af62c",
+      "title": "Structural Correctness",
+      "leadId": "sig_383b8ecd8e53",
+      "memberIds": [
+        "sig_383b8ecd8e53"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-06-29T17:52:39Z",
+      "latestAt": "2026-06-29T17:52:39Z"
+    },
+    {
       "id": "clu_7c59d31f291a",
       "title": "HamsterOS: A graphical desktop OS that fits on a 1.44MB floppy",
       "leadId": "sig_3bcf3ba0562a",
@@ -4415,6 +4398,23 @@
       "latestAt": "2026-06-30T21:29:15Z"
     },
     {
+      "id": "clu_4cfa343a2eb4",
+      "title": "Segmenting Robot Video into Actionable Subtasks",
+      "leadId": "sig_a9b3301fa9c9",
+      "memberIds": [
+        "sig_a9b3301fa9c9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-06-29T19:52:51Z",
+      "latestAt": "2026-06-29T19:52:51Z"
+    },
+    {
       "id": "clu_1d6adc4d1e20",
       "title": "The 80% Problem: The Last 20% Is Where the Engineer Used to Live",
       "leadId": "sig_d4178f8b19bb",
@@ -4430,23 +4430,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-06-29T18:35:23Z",
       "latestAt": "2026-06-29T18:35:23Z"
-    },
-    {
-      "id": "clu_bdcde43af62c",
-      "title": "Structural Correctness",
-      "leadId": "sig_383b8ecd8e53",
-      "memberIds": [
-        "sig_383b8ecd8e53"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-06-29T17:52:39Z",
-      "latestAt": "2026-06-29T17:52:39Z"
     },
     {
       "id": "clu_1662b28a4d76",
@@ -4498,6 +4481,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-06-30T21:58:49Z",
       "latestAt": "2026-06-30T21:58:49Z"
+    },
+    {
+      "id": "clu_6f22b08ec10e",
+      "title": "Firms that adopt AI grow headcount 10% over the two years following adoption",
+      "leadId": "sig_5bf84466fa71",
+      "memberIds": [
+        "sig_5bf84466fa71"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-01T04:14:11Z",
+      "latestAt": "2026-07-01T04:14:11Z"
     },
     {
       "id": "clu_8c3f95849887",
