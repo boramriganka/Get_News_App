@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-07-02T03:19:47.987Z",
+  "updatedAt": "2026-07-02T07:39:17.866Z",
   "items": [
+    {
+      "id": "post_eecdb69e6735",
+      "type": "signal",
+      "title": "Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training",
+          "url": "https://arxiv.org/abs/2607.01232v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Is One Layer Enough? Training A Single Transformer Layer Can Match Full-Parameter RL Training",
+              "url": "https://arxiv.org/abs/2607.01232v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fb06dd3711a0",
+      "createdAt": "2026-07-02T07:39:17.866Z",
+      "publishedAt": "2026-07-02T07:39:17.866Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_551bccbe5156",
+      "type": "signal",
+      "title": "Measuring the Gap Between Human and LLM Research Ideas",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Measuring the Gap Between Human and LLM Research Ideas",
+          "url": "https://arxiv.org/abs/2607.01233v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Measuring the Gap Between Human and LLM Research Ideas”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Measuring the Gap Between Human and LLM Research Ideas",
+              "url": "https://arxiv.org/abs/2607.01233v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7a6c1f010b24",
+      "createdAt": "2026-07-02T07:39:17.865Z",
+      "publishedAt": "2026-07-02T07:39:17.866Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6cced4ad5ff9",
+      "type": "signal",
+      "title": "Vite v8.1.3",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Vite v8.1.3",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.3",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite v8.1.3”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.1.3",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.3",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7bfacc8c75aa",
+      "createdAt": "2026-07-02T07:39:17.860Z",
+      "publishedAt": "2026-07-02T07:39:17.861Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e3365419f057",
       "type": "signal",
@@ -6522,192 +6684,6 @@
       "digestDate": "2026-06-29",
       "createdAt": "2026-06-29T14:52:45.541Z",
       "publishedAt": "2026-06-29T14:52:45.542Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_83385a0a4c46",
-      "type": "signal",
-      "title": "Why did this journal retract two 1940s papers by Max Planck?",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Why did this journal retract two 1940s papers by Max Planck?",
-          "url": "https://arstechnica.com/science/2026/06/why-did-this-journal-retract-two-1940s-papers-by-max-planck",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Why did this journal retract two 1940s papers by Max Planck?",
-          "url": "https://news.ycombinator.com/item?id=48716634",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Why did this journal retract two 1940s papers by Max Planck?”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (135 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Why did this journal retract two 1940s papers by Max Planck?",
-              "url": "https://arstechnica.com/science/2026/06/why-did-this-journal-retract-two-1940s-papers-by-max-planck",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Why did this journal retract two 1940s papers by Max Planck?",
-              "url": "https://news.ycombinator.com/item?id=48716634",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_eb683b1016f9",
-      "createdAt": "2026-06-29T11:49:54.486Z",
-      "publishedAt": "2026-06-29T11:49:54.487Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e717b779dbef",
-      "type": "signal",
-      "title": "Herdr: Agent multiplexer that lives in your terminal",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "Herdr: Agent multiplexer that lives in your terminal",
-          "url": "https://github.com/ogulcancelik/herdr",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Herdr: Agent multiplexer that lives in your terminal",
-          "url": "https://news.ycombinator.com/item?id=48714802",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Herdr: Agent multiplexer that lives in your terminal”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (31 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Herdr: Agent multiplexer that lives in your terminal",
-              "url": "https://github.com/ogulcancelik/herdr",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Herdr: Agent multiplexer that lives in your terminal",
-              "url": "https://news.ycombinator.com/item?id=48714802",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d08db0c3c972",
-      "createdAt": "2026-06-29T08:06:28.945Z",
-      "publishedAt": "2026-06-29T08:06:28.945Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c8e8c95848b2",
-      "type": "signal",
-      "title": "Lore – give your coding agent the decisions your team made",
-      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
-      "sources": [
-        {
-          "title": "Lore – give your coding agent the decisions your team made",
-          "url": "https://github.com/itsthelore/rac-core",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Lore – give your coding agent the decisions your team made",
-          "url": "https://news.ycombinator.com/item?id=48714880",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Lore – give your coding agent the decisions your team made”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Lore – give your coding agent the decisions your team made",
-              "url": "https://github.com/itsthelore/rac-core",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Lore – give your coding agent the decisions your team made",
-              "url": "https://news.ycombinator.com/item?id=48714880",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9dab8ec9f15f",
-      "createdAt": "2026-06-29T08:06:28.938Z",
-      "publishedAt": "2026-06-29T08:06:28.939Z",
       "autoPublished": true
     }
   ]
