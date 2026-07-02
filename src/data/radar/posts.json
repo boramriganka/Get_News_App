@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-07-02T17:59:38.934Z",
+  "updatedAt": "2026-07-02T19:45:54.299Z",
   "items": [
+    {
+      "id": "post_3cdd024cdddc",
+      "type": "signal",
+      "title": "Language-Critique Imitation Learning from Suboptimal Demonstrations",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Language-Critique Imitation Learning from Suboptimal Demonstrations",
+          "url": "https://arxiv.org/abs/2607.01225v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Language-Critique Imitation Learning from Suboptimal Demonstrations”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Language-Critique Imitation Learning from Suboptimal Demonstrations",
+              "url": "https://arxiv.org/abs/2607.01225v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_13be48197573",
+      "createdAt": "2026-07-02T19:45:54.299Z",
+      "publishedAt": "2026-07-02T19:45:54.299Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a54d37e8499e",
+      "type": "signal",
+      "title": "Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline",
+          "url": "https://github.com/emson/claudoro",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline",
+          "url": "https://news.ycombinator.com/item?id=48745590",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (36 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline",
+              "url": "https://github.com/emson/claudoro",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Claudoro, Pomodoro timer embedded in the Claude Code statusline",
+              "url": "https://news.ycombinator.com/item?id=48745590",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d5400318ae44",
+      "createdAt": "2026-07-02T19:45:54.298Z",
+      "publishedAt": "2026-07-02T19:45:54.299Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_709f7a9ff6f6",
+      "type": "signal",
+      "title": "Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers",
+      "dek": "Signal note · 1 source · importance 0.82 · generated draft",
+      "sources": [
+        {
+          "title": "Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers",
+          "url": "https://senior-swe-bench.snorkel.ai/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers",
+          "url": "https://news.ycombinator.com/item?id=48755928",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers”. The radar grouped this as a single-source story from Hacker News on the AI agents, AI papers beat. It is drawing attention on Hacker News (145 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers",
+              "url": "https://senior-swe-bench.snorkel.ai/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers",
+              "url": "https://news.ycombinator.com/item?id=48755928",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e029619cd59e",
+      "createdAt": "2026-07-02T19:45:54.294Z",
+      "publishedAt": "2026-07-02T19:45:54.295Z",
+      "autoPublished": true
+    },
     {
       "id": "post_bb08ad23bdd5",
       "type": "signal",
@@ -6481,171 +6660,6 @@
       "clusterId": "clu_7a6fcabe7893",
       "createdAt": "2026-06-30T07:35:23.361Z",
       "publishedAt": "2026-06-30T07:35:23.362Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d1961680e042",
-      "type": "signal",
-      "title": "One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining",
-          "url": "https://arxiv.org/abs/2606.30634v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "One-Step Gradient Delay is Not a Barrier for Large-Scale Asynchronous Pipeline Parallel LLM Pretraining",
-              "url": "https://arxiv.org/abs/2606.30634v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_95781fda70fc",
-      "createdAt": "2026-06-30T05:35:13.842Z",
-      "publishedAt": "2026-06-30T05:35:13.842Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_97eb5fdd23c1",
-      "type": "signal",
-      "title": "GROW$^2$: Grounding Which and Where for Robot Tool Use",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "GROW$^2$: Grounding Which and Where for Robot Tool Use",
-          "url": "https://arxiv.org/abs/2606.30632v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “GROW$^2$: Grounding Which and Where for Robot Tool Use”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GROW$^2$: Grounding Which and Where for Robot Tool Use",
-              "url": "https://arxiv.org/abs/2606.30632v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_188f49442cfc",
-      "createdAt": "2026-06-30T05:35:13.842Z",
-      "publishedAt": "2026-06-30T05:35:13.842Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_808171fd4d52",
-      "type": "signal",
-      "title": "Self-Evolving World Models for LLM Agent Planning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Self-Evolving World Models for LLM Agent Planning",
-          "url": "https://arxiv.org/abs/2606.30639v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Self-Evolving World Models for LLM Agent Planning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Self-Evolving World Models for LLM Agent Planning",
-              "url": "https://arxiv.org/abs/2606.30639v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5a0a9df8693b",
-      "createdAt": "2026-06-30T05:35:13.837Z",
-      "publishedAt": "2026-06-30T05:35:13.839Z",
       "autoPublished": true
     }
   ]
