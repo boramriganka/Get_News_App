@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-07-02T10:50:08.815Z",
+  "updatedAt": "2026-07-02T13:04:02.403Z",
   "items": [
+    {
+      "id": "post_c21995d64748",
+      "type": "signal",
+      "title": "Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation",
+          "url": "https://arxiv.org/abs/2607.01208v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation",
+              "url": "https://arxiv.org/abs/2607.01208v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0742f53b6815",
+      "createdAt": "2026-07-02T13:04:02.402Z",
+      "publishedAt": "2026-07-02T13:04:02.402Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e4784d863736",
+      "type": "signal",
+      "title": "Quantum vs. Classical Machine Learning: A Unified Empirical Comparison",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Quantum vs. Classical Machine Learning: A Unified Empirical Comparison",
+          "url": "https://arxiv.org/abs/2607.01197v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Quantum vs. Classical Machine Learning: A Unified Empirical Comparison”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Quantum vs. Classical Machine Learning: A Unified Empirical Comparison",
+              "url": "https://arxiv.org/abs/2607.01197v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_57fe29e3960c",
+      "createdAt": "2026-07-02T13:04:02.402Z",
+      "publishedAt": "2026-07-02T13:04:02.403Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c5f091ec3d13",
+      "type": "signal",
+      "title": "Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?",
+          "url": "https://arxiv.org/abs/2607.01211v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "ai-coding",
+        "agents",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?",
+              "url": "https://arxiv.org/abs/2607.01211v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ae0df921ea3a",
+      "createdAt": "2026-07-02T13:04:02.397Z",
+      "publishedAt": "2026-07-02T13:04:02.398Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d287193fb473",
       "type": "signal",
@@ -6456,179 +6623,6 @@
       "clusterId": "clu_ff1776cfd01b",
       "createdAt": "2026-06-29T20:46:34.703Z",
       "publishedAt": "2026-06-29T20:46:34.704Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d96e686a6685",
-      "type": "signal",
-      "title": "Ornith-1.0: self-improving open-source models for agentic coding",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Ornith-1.0: self-improving open-source models for agentic coding",
-          "url": "https://github.com/deepreinforce-ai/Ornith-1",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Ornith-1.0: self-improving open-source models for agentic coding",
-          "url": "https://news.ycombinator.com/item?id=48722052",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Ornith-1.0: self-improving open-source models for agentic coding”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Ornith-1.0: self-improving open-source models for agentic coding",
-              "url": "https://github.com/deepreinforce-ai/Ornith-1",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Ornith-1.0: self-improving open-source models for agentic coding",
-              "url": "https://news.ycombinator.com/item?id=48722052",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_468fd6a7f6e8",
-      "createdAt": "2026-06-29T18:53:19.019Z",
-      "publishedAt": "2026-06-29T18:53:19.020Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fb81a088f3ed",
-      "type": "signal",
-      "title": "WATaBoy: JIT-Ing Game Boy Instructions to WASM Beats a Native Interpreter",
-      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
-      "sources": [
-        {
-          "title": "WATaBoy: JIT-Ing Game Boy Instructions to WASM Beats a Native Interpreter",
-          "url": "https://humphri.es/blog/WATaBoy",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: WATaBoy: JIT-Ing Game Boy Instructions to WASM Beats a Native Interpreter",
-          "url": "https://news.ycombinator.com/item?id=48720190",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “WATaBoy: JIT-Ing Game Boy Instructions to WASM Beats a Native Interpreter”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (34 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "WATaBoy: JIT-Ing Game Boy Instructions to WASM Beats a Native Interpreter",
-              "url": "https://humphri.es/blog/WATaBoy",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: WATaBoy: JIT-Ing Game Boy Instructions to WASM Beats a Native Interpreter",
-              "url": "https://news.ycombinator.com/item?id=48720190",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fcdaa5c8f1d7",
-      "createdAt": "2026-06-29T17:10:46.133Z",
-      "publishedAt": "2026-06-29T17:10:46.134Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_08dbf090df9d",
-      "type": "signal",
-      "title": "Realtime voice, speech, and transcription now supported on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Realtime voice, speech, and transcription now supported on AI Gateway",
-          "url": "https://vercel.com/changelog/realtime-voice-speech-and-transcription-now-supported-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Realtime voice, speech, and transcription now supported on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Realtime voice, speech, and transcription now supported on AI Gateway",
-              "url": "https://vercel.com/changelog/realtime-voice-speech-and-transcription-now-supported-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f9f3fa76c415",
-      "createdAt": "2026-06-29T17:10:46.132Z",
-      "publishedAt": "2026-06-29T17:10:46.133Z",
       "autoPublished": true
     }
   ]
