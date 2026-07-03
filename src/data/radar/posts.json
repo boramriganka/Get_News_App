@@ -1,6 +1,188 @@
 {
-  "updatedAt": "2026-07-03T15:35:14.255Z",
+  "updatedAt": "2026-07-03T17:42:33.285Z",
   "items": [
+    {
+      "id": "post_85b22b7f24e6",
+      "type": "signal",
+      "title": "Show HN: CLI that helps AI agents avoid vulnerable dependencies",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: CLI that helps AI agents avoid vulnerable dependencies",
+          "url": "https://github.com/clidey/deptrust",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: CLI that helps AI agents avoid vulnerable dependencies",
+          "url": "https://news.ycombinator.com/item?id=48752948",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: CLI that helps AI agents avoid vulnerable dependencies”. The radar grouped this as a single-source story from Hacker News on the JavaScript, AI agents beat. It is drawing attention on Hacker News (9 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: CLI that helps AI agents avoid vulnerable dependencies",
+              "url": "https://github.com/clidey/deptrust",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: CLI that helps AI agents avoid vulnerable dependencies",
+              "url": "https://news.ycombinator.com/item?id=48752948",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5cac9681fa7e",
+      "createdAt": "2026-07-03T17:42:33.285Z",
+      "publishedAt": "2026-07-03T17:42:33.285Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ba6177713874",
+      "type": "signal",
+      "title": "Ask HN: Is anyone experimenting with different ways of using LLMs for coding?",
+      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: Is anyone experimenting with different ways of using LLMs for coding?",
+          "url": "https://news.ycombinator.com/item?id=48771515",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: Is anyone experimenting with different ways of using LLMs for coding?”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: Is anyone experimenting with different ways of using LLMs for coding?",
+              "url": "https://news.ycombinator.com/item?id=48771515",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_87e0112cbf8a",
+      "createdAt": "2026-07-03T17:42:33.283Z",
+      "publishedAt": "2026-07-03T17:42:33.285Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_616e9f1dc640",
+      "type": "signal",
+      "title": "The Safari MCP server for web developers",
+      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
+      "sources": [
+        {
+          "title": "The Safari MCP server for web developers",
+          "url": "https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The Safari MCP server for web developers",
+          "url": "https://news.ycombinator.com/item?id=48769639",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The Safari MCP server for web developers”. The radar grouped this as a single-source story from Hacker News on the Browser internals, AI agents beat. It is drawing attention on Hacker News (202 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Safari MCP server for web developers",
+              "url": "https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The Safari MCP server for web developers",
+              "url": "https://news.ycombinator.com/item?id=48769639",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_60be6bd8d32a",
+      "createdAt": "2026-07-03T17:42:33.280Z",
+      "publishedAt": "2026-07-03T17:42:33.280Z",
+      "autoPublished": true
+    },
     {
       "id": "post_795ae018c252",
       "type": "briefing",
@@ -6469,168 +6651,6 @@
       "clusterId": "clu_a787a01a1e15",
       "createdAt": "2026-06-30T17:46:20.040Z",
       "publishedAt": "2026-06-30T17:46:20.042Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_77587c99fe22",
-      "type": "signal",
-      "title": "Comparing Human and Automatic Recognition of Dutch Dysarthric Continuous Speech: A Case Study",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Comparing Human and Automatic Recognition of Dutch Dysarthric Continuous Speech: A Case Study",
-          "url": "https://arxiv.org/abs/2606.30237v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Comparing Human and Automatic Recognition of Dutch Dysarthric Continuous Speech: A Case Study”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Comparing Human and Automatic Recognition of Dutch Dysarthric Continuous Speech: A Case Study",
-              "url": "https://arxiv.org/abs/2606.30237v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ce0b9c238b95",
-      "createdAt": "2026-06-30T16:53:16.317Z",
-      "publishedAt": "2026-06-30T16:53:16.317Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d2f32a3fe94d",
-      "type": "signal",
-      "title": "Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration",
-          "url": "https://arxiv.org/abs/2606.30246v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Clarus: Coordinating Autonomous Research Agents toward Web-Scale Scientific Collaboration",
-              "url": "https://arxiv.org/abs/2606.30246v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3d4a3673e86c",
-      "createdAt": "2026-06-30T16:53:16.316Z",
-      "publishedAt": "2026-06-30T16:53:16.317Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_95d740e1862d",
-      "type": "signal",
-      "title": "Grounding LLM Reasoning under Incomplete Graph Evidence",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Grounding LLM Reasoning under Incomplete Graph Evidence",
-          "url": "https://arxiv.org/abs/2606.30247v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Grounding LLM Reasoning under Incomplete Graph Evidence”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Grounding LLM Reasoning under Incomplete Graph Evidence",
-              "url": "https://arxiv.org/abs/2606.30247v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a95cfc78e2b0",
-      "createdAt": "2026-06-30T16:53:16.312Z",
-      "publishedAt": "2026-06-30T16:53:16.312Z",
       "autoPublished": true
     }
   ]
