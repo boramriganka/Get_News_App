@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-07-04T14:51:06.011Z",
+  "updatedAt": "2026-07-04T16:13:07.016Z",
   "items": [
+    {
+      "id": "post_baeb55b591d8",
+      "type": "signal",
+      "title": "Dispersion loss counteracts embedding condensation in small language models",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Dispersion loss counteracts embedding condensation in small language models",
+          "url": "https://chenliu-1996.github.io/projects/LM-Dispersion",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Dispersion loss counteracts embedding condensation in small language models",
+          "url": "https://news.ycombinator.com/item?id=48780826",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Dispersion loss counteracts embedding condensation in small language models”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (26 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Dispersion loss counteracts embedding condensation in small language models",
+              "url": "https://chenliu-1996.github.io/projects/LM-Dispersion",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Dispersion loss counteracts embedding condensation in small language models",
+              "url": "https://news.ycombinator.com/item?id=48780826",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ad9e2ad0a340",
+      "createdAt": "2026-07-04T16:13:07.015Z",
+      "publishedAt": "2026-07-04T16:13:07.016Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_5e1aac9969d7",
+      "type": "signal",
+      "title": "Show HN: QUALITY.md – open format/specification, agent skill, and CLI",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: QUALITY.md – open format/specification, agent skill, and CLI",
+          "url": "https://getquality.md/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: QUALITY.md – open format/specification, agent skill, and CLI",
+          "url": "https://news.ycombinator.com/item?id=48763963",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: QUALITY.md – open format/specification, agent skill, and CLI”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: QUALITY.md – open format/specification, agent skill, and CLI",
+              "url": "https://getquality.md/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: QUALITY.md – open format/specification, agent skill, and CLI",
+              "url": "https://news.ycombinator.com/item?id=48763963",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d56ce524ee57",
+      "createdAt": "2026-07-04T16:13:07.014Z",
+      "publishedAt": "2026-07-04T16:13:07.015Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_7b0417ec1c62",
+      "type": "signal",
+      "title": "Claude's AskUserQuestion: \"No response after 60s – continued without an answer\"",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "Claude's AskUserQuestion: \"No response after 60s – continued without an answer\"",
+          "url": "https://github.com/anthropics/claude-code/issues/73125",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude's AskUserQuestion: \"No response after 60s – continued without an answer\"",
+          "url": "https://news.ycombinator.com/item?id=48765630",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude's AskUserQuestion: \"No response after 60s – continued without an answer\"”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude's AskUserQuestion: \"No response after 60s – continued without an answer\"",
+              "url": "https://github.com/anthropics/claude-code/issues/73125",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude's AskUserQuestion: \"No response after 60s – continued without an answer\"",
+              "url": "https://news.ycombinator.com/item?id=48765630",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b289068f7140",
+      "createdAt": "2026-07-04T16:13:07.010Z",
+      "publishedAt": "2026-07-04T16:13:07.011Z",
+      "autoPublished": true
+    },
     {
       "id": "post_160b375f44f0",
       "type": "briefing",
@@ -6605,174 +6788,6 @@
       "clusterId": "clu_96360f8b7bc8",
       "createdAt": "2026-07-01T05:44:43.892Z",
       "publishedAt": "2026-07-01T05:44:43.893Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_914d0869afe5",
-      "type": "signal",
-      "title": "Automating Cause-Effect Specification with Knowledge Graphs and Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Automating Cause-Effect Specification with Knowledge Graphs and Large Language Models",
-          "url": "https://arxiv.org/abs/2606.31614v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Automating Cause-Effect Specification with Knowledge Graphs and Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Automating Cause-Effect Specification with Knowledge Graphs and Large Language Models",
-              "url": "https://arxiv.org/abs/2606.31614v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_661eb04453a2",
-      "createdAt": "2026-07-01T05:44:43.887Z",
-      "publishedAt": "2026-07-01T05:44:43.888Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_054a13914324",
-      "type": "signal",
-      "title": "A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems",
-          "url": "https://arxiv.org/abs/2606.31639v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems",
-              "url": "https://arxiv.org/abs/2606.31639v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a0683c7fd34d",
-      "createdAt": "2026-07-01T03:22:33.585Z",
-      "publishedAt": "2026-07-01T03:22:33.585Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2e2e63bf0f65",
-      "type": "signal",
-      "title": "A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents",
-          "url": "https://arxiv.org/abs/2606.31635v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Tutorial on Autonomous Fault-Tolerant Control Using Knowledge-Grounded LLM Agents",
-              "url": "https://arxiv.org/abs/2606.31635v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e76ba046cdbe",
-      "createdAt": "2026-07-01T03:22:33.585Z",
-      "publishedAt": "2026-07-01T03:22:33.585Z",
       "autoPublished": true
     }
   ]
