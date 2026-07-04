@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-07-04T07:11:46.536Z",
+  "updatedAt": "2026-07-04T10:22:03.546Z",
   "items": [
+    {
+      "id": "post_d0180ddaeb02",
+      "type": "signal",
+      "title": "Agentic coding notes from Galapagos Island",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Agentic coding notes from Galapagos Island",
+          "url": "https://danluu.com/ai-coding",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Agentic coding notes from Galapagos Island",
+          "url": "https://news.ycombinator.com/item?id=48782671",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Agentic coding notes from Galapagos Island”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (85 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Agentic coding notes from Galapagos Island",
+              "url": "https://danluu.com/ai-coding",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Agentic coding notes from Galapagos Island",
+              "url": "https://news.ycombinator.com/item?id=48782671",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_eea26fd36467",
+      "createdAt": "2026-07-04T10:22:03.546Z",
+      "publishedAt": "2026-07-04T10:22:03.546Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c9eea2ca3463",
+      "type": "signal",
+      "title": "Claude-real-video － any LLM can watch a video",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Claude-real-video － any LLM can watch a video",
+          "url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude-real-video － any LLM can watch a video",
+          "url": "https://news.ycombinator.com/item?id=48766005",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude-real-video － any LLM can watch a video”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (141 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude-real-video － any LLM can watch a video",
+              "url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude-real-video － any LLM can watch a video",
+              "url": "https://news.ycombinator.com/item?id=48766005",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_55ad9b45f901",
+      "createdAt": "2026-07-04T10:22:03.545Z",
+      "publishedAt": "2026-07-04T10:22:03.546Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e18e4287e0c6",
+      "type": "signal",
+      "title": "The Short Leash AI Coding Method for Beating Fable",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "The Short Leash AI Coding Method for Beating Fable",
+          "url": "https://blog.okturtles.org/2026/07/short-leash-ai-method",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The Short Leash AI Coding Method for Beating Fable",
+          "url": "https://news.ycombinator.com/item?id=48766026",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The Short Leash AI Coding Method for Beating Fable”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (148 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Short Leash AI Coding Method for Beating Fable",
+              "url": "https://blog.okturtles.org/2026/07/short-leash-ai-method",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The Short Leash AI Coding Method for Beating Fable",
+              "url": "https://news.ycombinator.com/item?id=48766026",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ca835f0a6b6a",
+      "createdAt": "2026-07-04T10:22:03.541Z",
+      "publishedAt": "2026-07-04T10:22:03.542Z",
+      "autoPublished": true
+    },
     {
       "id": "post_fb3621ade008",
       "type": "signal",
@@ -6483,161 +6666,6 @@
       "clusterId": "clu_e1fae9ee1138",
       "createdAt": "2026-06-30T23:37:30.694Z",
       "publishedAt": "2026-06-30T23:37:30.695Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_eded1ab792f9",
-      "type": "signal",
-      "title": "Beyond 2D Matching: A Unified Single-Stage Framework for Geometry-Aware Cross-View Object Geo-Localization",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Beyond 2D Matching: A Unified Single-Stage Framework for Geometry-Aware Cross-View Object Geo-Localization",
-          "url": "https://arxiv.org/abs/2606.30576v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Beyond 2D Matching: A Unified Single-Stage Framework for Geometry-Aware Cross-View Object Geo-Localization”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Beyond 2D Matching: A Unified Single-Stage Framework for Geometry-Aware Cross-View Object Geo-Localization",
-              "url": "https://arxiv.org/abs/2606.30576v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c19a4c6711b5",
-      "createdAt": "2026-06-30T22:38:17.776Z",
-      "publishedAt": "2026-06-30T22:38:17.776Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2483e44f8530",
-      "type": "signal",
-      "title": "A Hybrid Framework For Crypto-Ransomware Detection In Enterprise Shared Storage",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "A Hybrid Framework For Crypto-Ransomware Detection In Enterprise Shared Storage",
-          "url": "https://arxiv.org/abs/2606.30586v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Hybrid Framework For Crypto-Ransomware Detection In Enterprise Shared Storage”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Hybrid Framework For Crypto-Ransomware Detection In Enterprise Shared Storage",
-              "url": "https://arxiv.org/abs/2606.30586v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_944c8c96a713",
-      "createdAt": "2026-06-30T22:38:17.775Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"ransomware\" — claims like this need human verification"
-      ]
-    },
-    {
-      "id": "post_70a6e4fc2895",
-      "type": "signal",
-      "title": "Vercel Ship 2026 recap",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel Ship 2026 recap",
-          "url": "https://vercel.com/blog/vercel-ship-2026-recap",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel Ship 2026 recap”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel Ship 2026 recap",
-              "url": "https://vercel.com/blog/vercel-ship-2026-recap",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e28eff627b44",
-      "createdAt": "2026-06-30T22:38:17.771Z",
-      "publishedAt": "2026-06-30T22:38:17.772Z",
       "autoPublished": true
     }
   ]
