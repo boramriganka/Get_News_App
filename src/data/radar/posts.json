@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-07-04T14:43:36.148Z",
+  "updatedAt": "2026-07-04T14:51:06.011Z",
   "items": [
+    {
+      "id": "post_160b375f44f0",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-04",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Jamesob's guide to running SOTA LLMs locally",
+          "url": "https://github.com/jamesob/local-llm",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Agentic coding notes from Galapagos Island",
+          "url": "https://danluu.com/ai-coding",
+          "source": "Hacker News"
+        },
+        {
+          "title": "New serious vulnerabilities spiked around release of Claude Mythos Preview",
+          "url": "https://epoch.ai/data-insights/cve-severity-spike",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude, please stop trying to memorize random crap",
+          "url": "https://12gramsofcarbon.com/p/agentics-memorizing-session-transcripts",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Mcpsnoop – Wireshark for MCP (transparent proxy and live TUI)",
+          "url": "https://github.com/kerlenton/mcpsnoop",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Dispersion loss counteracts embedding condensation in small language models",
+          "url": "https://chenliu-1996.github.io/projects/LM-Dispersion",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 58 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Jamesob's guide to running SOTA LLMs locally — 1 source, importance 0.65, on the LLMs beat.",
+            "Agentic coding notes from Galapagos Island — 1 source, importance 0.63, on the AI agents beat.",
+            "New serious vulnerabilities spiked around release of Claude Mythos Preview — 1 source, importance 0.63, on the LLMs beat.",
+            "Claude, please stop trying to memorize random crap — 1 source, importance 0.62, on the LLMs beat.",
+            "Show HN: Mcpsnoop – Wireshark for MCP (transparent proxy and live TUI) — 1 source, importance 0.61, on the AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Jamesob's guide to running SOTA LLMs locally",
+              "url": "https://github.com/jamesob/local-llm",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Agentic coding notes from Galapagos Island",
+              "url": "https://danluu.com/ai-coding",
+              "source": "Hacker News"
+            },
+            {
+              "title": "New serious vulnerabilities spiked around release of Claude Mythos Preview",
+              "url": "https://epoch.ai/data-insights/cve-severity-spike",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude, please stop trying to memorize random crap",
+              "url": "https://12gramsofcarbon.com/p/agentics-memorizing-session-transcripts",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Mcpsnoop – Wireshark for MCP (transparent proxy and live TUI)",
+              "url": "https://github.com/kerlenton/mcpsnoop",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Dispersion loss counteracts embedding condensation in small language models",
+              "url": "https://chenliu-1996.github.io/projects/LM-Dispersion",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-04",
+      "createdAt": "2026-07-04T14:51:06.010Z",
+      "publishedAt": "2026-07-04T14:51:06.011Z",
+      "autoPublished": true
+    },
     {
       "id": "post_690c7396a1e5",
       "type": "signal",
@@ -6660,60 +6773,6 @@
       "clusterId": "clu_e76ba046cdbe",
       "createdAt": "2026-07-01T03:22:33.585Z",
       "publishedAt": "2026-07-01T03:22:33.585Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_bde6f926e44d",
-      "type": "signal",
-      "title": "Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues",
-          "url": "https://arxiv.org/abs/2606.31644v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Moral Safety in LLMs: Exposing Performative Compliance with Puzzled Cues",
-              "url": "https://arxiv.org/abs/2606.31644v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_955c9365f9ba",
-      "createdAt": "2026-07-01T03:22:33.579Z",
-      "publishedAt": "2026-07-01T03:22:33.581Z",
       "autoPublished": true
     }
   ]
