@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-03T23:42:18.995Z",
+  "updatedAt": "2026-07-04T03:50:26.865Z",
   "items": [
     {
       "id": "clu_c02c02566eeb",
@@ -588,7 +588,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-01T16:44:19.000Z",
       "latestAt": "2026-07-01T16:44:19.000Z"
     },
@@ -1191,6 +1191,25 @@
       "latestAt": "2026-07-01T16:27:17.000Z"
     },
     {
+      "id": "clu_0b9863e60c90",
+      "title": "Jamesob's guide to running SOTA LLMs locally",
+      "leadId": "sig_24e2bdc66332",
+      "memberIds": [
+        "sig_24e2bdc66332"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.65,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-03T15:03:43Z",
+      "latestAt": "2026-07-03T15:03:43Z"
+    },
+    {
       "id": "clu_83ac4b65abd2",
       "title": "Kimi K2.7 Code is generally available in GitHub Copilot",
       "leadId": "sig_f7b1eaa8826e",
@@ -1208,25 +1227,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-02T04:32:41Z",
       "latestAt": "2026-07-02T04:32:41Z"
-    },
-    {
-      "id": "clu_0b9863e60c90",
-      "title": "Jamesob's guide to running SOTA LLMs locally",
-      "leadId": "sig_24e2bdc66332",
-      "memberIds": [
-        "sig_24e2bdc66332"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-03T15:03:43Z",
-      "latestAt": "2026-07-03T15:03:43Z"
     },
     {
       "id": "clu_ca835f0a6b6a",
@@ -1300,9 +1300,28 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.73,
+      "novelty": 0.78,
       "firstSeenAt": "2026-07-02T15:11:20Z",
       "latestAt": "2026-07-02T15:11:20Z"
+    },
+    {
+      "id": "clu_44847cc533c6",
+      "title": "New serious vulnerabilities spiked around release of Claude Mythos Preview",
+      "leadId": "sig_616f8e70b9f8",
+      "memberIds": [
+        "sig_616f8e70b9f8"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-03T21:16:16Z",
+      "latestAt": "2026-07-03T21:16:16Z"
     },
     {
       "id": "clu_529b60c1bb58",
@@ -1381,25 +1400,6 @@
       "latestAt": "2026-07-01T19:31:46Z"
     },
     {
-      "id": "clu_17c0566da01a",
-      "title": "Launch HN: Parsewise (YC P25) – Reason Across Documents with an API",
-      "leadId": "sig_f6b061967bce",
-      "memberIds": [
-        "sig_f6b061967bce"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-01T13:48:44Z",
-      "latestAt": "2026-07-01T13:48:44Z"
-    },
-    {
       "id": "clu_b66d7b24d2a2",
       "title": "14× faster embeddings: how we rebuilt the ONNX path in Manticore",
       "leadId": "sig_1daed5cb6820",
@@ -1457,25 +1457,6 @@
       "latestAt": "2026-07-02T13:29:09Z"
     },
     {
-      "id": "clu_44847cc533c6",
-      "title": "New serious vulnerabilities spiked around release of Claude Mythos Preview",
-      "leadId": "sig_616f8e70b9f8",
-      "memberIds": [
-        "sig_616f8e70b9f8"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-03T21:16:16Z",
-      "latestAt": "2026-07-03T21:16:16Z"
-    },
-    {
       "id": "clu_b289068f7140",
       "title": "Claude's AskUserQuestion: \"No response after 60s – continued without an answer\"",
       "leadId": "sig_47caf98b4a82",
@@ -1531,6 +1512,25 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-07-02T13:19:56Z",
       "latestAt": "2026-07-02T13:19:56Z"
+    },
+    {
+      "id": "clu_ad9e2ad0a340",
+      "title": "Dispersion loss counteracts embedding condensation in small language models",
+      "leadId": "sig_9445c5563bad",
+      "memberIds": [
+        "sig_9445c5563bad"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-03T22:35:47Z",
+      "latestAt": "2026-07-03T22:35:47Z"
     },
     {
       "id": "clu_0d7131575a3e",
@@ -1645,25 +1645,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-01T15:12:08Z",
       "latestAt": "2026-07-01T15:12:08Z"
-    },
-    {
-      "id": "clu_ad9e2ad0a340",
-      "title": "Dispersion loss counteracts embedding condensation in small language models",
-      "leadId": "sig_9445c5563bad",
-      "memberIds": [
-        "sig_9445c5563bad"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.56,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-07-03T22:35:47Z",
-      "latestAt": "2026-07-03T22:35:47Z"
     },
     {
       "id": "clu_ba11d3900b20",
@@ -1959,21 +1940,21 @@
       "latestAt": "2026-07-02T11:17:45Z"
     },
     {
-      "id": "clu_03e5fcd4c324",
-      "title": "Why I Stopped Arguing with People",
-      "leadId": "sig_e2764ebfda67",
+      "id": "clu_381c483fa47f",
+      "title": "Costco is the anti-Amazon",
+      "leadId": "sig_fe6ae1f607d8",
       "memberIds": [
-        "sig_e2764ebfda67"
+        "sig_fe6ae1f607d8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
+      "importance": 0.34,
       "novelty": 1,
-      "firstSeenAt": "2026-07-01T13:29:29Z",
-      "latestAt": "2026-07-01T13:29:29Z"
+      "firstSeenAt": "2026-07-03T15:14:55Z",
+      "latestAt": "2026-07-03T15:14:55Z"
     },
     {
       "id": "clu_14b04ca1d2ae",
@@ -2107,7 +2088,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-07-02T13:19:22Z",
       "latestAt": "2026-07-02T13:19:22Z"
     },
@@ -2282,11 +2263,11 @@
       "latestAt": "2026-07-03T15:50:49Z"
     },
     {
-      "id": "clu_381c483fa47f",
-      "title": "Costco is the anti-Amazon",
-      "leadId": "sig_fe6ae1f607d8",
+      "id": "clu_d644483109b1",
+      "title": "Factories Are Just Rooms",
+      "leadId": "sig_8a2652912cd0",
       "memberIds": [
-        "sig_fe6ae1f607d8"
+        "sig_8a2652912cd0"
       ],
       "tags": [],
       "sources": [
@@ -2294,9 +2275,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T15:14:55Z",
-      "latestAt": "2026-07-03T15:14:55Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-03T15:13:43Z",
+      "latestAt": "2026-07-03T15:13:43Z"
     },
     {
       "id": "clu_7987b1abd196",
@@ -2345,7 +2326,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-02T11:41:27Z",
       "latestAt": "2026-07-02T11:41:27Z"
     },
@@ -2413,7 +2394,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-01T22:27:47Z",
       "latestAt": "2026-07-01T22:27:47Z"
     },
@@ -2466,9 +2447,77 @@
       ],
       "size": 2,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-01T15:01:21Z",
       "latestAt": "2026-07-01T15:01:21Z"
+    },
+    {
+      "id": "clu_4875b46105c6",
+      "title": "Giant trees have no trouble pumping water to top branches",
+      "leadId": "sig_374bcce2a56f",
+      "memberIds": [
+        "sig_374bcce2a56f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-03T22:40:29Z",
+      "latestAt": "2026-07-03T22:40:29Z"
+    },
+    {
+      "id": "clu_c1636f6517b3",
+      "title": "GLM5.2 on AMD MI355X at 2626 tok/s/node at over 2x lower cost than Blackwell",
+      "leadId": "sig_b7e86ff92336",
+      "memberIds": [
+        "sig_b7e86ff92336"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-03T21:49:06Z",
+      "latestAt": "2026-07-03T21:49:06Z"
+    },
+    {
+      "id": "clu_20b23dade1e3",
+      "title": "Africans Are Turning to Starlink",
+      "leadId": "sig_49f762ec6dbf",
+      "memberIds": [
+        "sig_49f762ec6dbf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-03T21:08:37Z",
+      "latestAt": "2026-07-03T21:08:37Z"
+    },
+    {
+      "id": "clu_bdeeeeb23567",
+      "title": "SearXNG: A free internet metasearch engine",
+      "leadId": "sig_e92d92b88d89",
+      "memberIds": [
+        "sig_e92d92b88d89"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-03T20:15:49Z",
+      "latestAt": "2026-07-03T20:15:49Z"
     },
     {
       "id": "clu_ff2f8a44d8e8",
@@ -2505,6 +2554,23 @@
       "latestAt": "2026-07-03T17:46:10Z"
     },
     {
+      "id": "clu_0752e8f0df99",
+      "title": "International chess federation sanctions Kramnik",
+      "leadId": "sig_fb209e2912f4",
+      "memberIds": [
+        "sig_fb209e2912f4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-03T17:04:08Z",
+      "latestAt": "2026-07-03T17:04:08Z"
+    },
+    {
       "id": "clu_54e5f5fb6355",
       "title": "Markets are competitive if and only if P = NP",
       "leadId": "sig_bb4c89c1a49e",
@@ -2520,23 +2586,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-03T15:41:44Z",
       "latestAt": "2026-07-03T15:41:44Z"
-    },
-    {
-      "id": "clu_d644483109b1",
-      "title": "Factories Are Just Rooms",
-      "leadId": "sig_8a2652912cd0",
-      "memberIds": [
-        "sig_8a2652912cd0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-03T15:13:43Z",
-      "latestAt": "2026-07-03T15:13:43Z"
     },
     {
       "id": "clu_f02d41e4dcf9",
@@ -2710,11 +2759,11 @@
       "latestAt": "2026-07-01T15:30:35Z"
     },
     {
-      "id": "clu_bdeeeeb23567",
-      "title": "SearXNG: A free internet metasearch engine",
-      "leadId": "sig_e92d92b88d89",
+      "id": "clu_f13e2ecc2b21",
+      "title": "Steam Controller Auto-Charge – pilot to magnetic charging puck using CV",
+      "leadId": "sig_16578d75350b",
       "memberIds": [
-        "sig_e92d92b88d89"
+        "sig_16578d75350b"
       ],
       "tags": [],
       "sources": [
@@ -2722,9 +2771,43 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-07-03T20:15:49Z",
-      "latestAt": "2026-07-03T20:15:49Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-03T22:39:50Z",
+      "latestAt": "2026-07-03T22:39:50Z"
+    },
+    {
+      "id": "clu_8ebc768766d1",
+      "title": "Leanstral 1.5: Proof Abundance for All",
+      "leadId": "sig_5fa8133bc14c",
+      "memberIds": [
+        "sig_5fa8133bc14c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-03T22:33:10Z",
+      "latestAt": "2026-07-03T22:33:10Z"
+    },
+    {
+      "id": "clu_a4a3169558d5",
+      "title": "FreeBSD ate my RAM",
+      "leadId": "sig_ad88c9bf5a6b",
+      "memberIds": [
+        "sig_ad88c9bf5a6b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-03T19:08:31Z",
+      "latestAt": "2026-07-03T19:08:31Z"
     },
     {
       "id": "clu_6e6e0a50aae8",
@@ -2742,23 +2825,6 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-07-03T18:11:32Z",
       "latestAt": "2026-07-03T18:11:32Z"
-    },
-    {
-      "id": "clu_0752e8f0df99",
-      "title": "International chess federation sanctions Kramnik",
-      "leadId": "sig_fb209e2912f4",
-      "memberIds": [
-        "sig_fb209e2912f4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T17:04:08Z",
-      "latestAt": "2026-07-03T17:04:08Z"
     },
     {
       "id": "clu_b828a936f8c2",
@@ -3101,11 +3167,11 @@
       "latestAt": "2026-07-01T15:40:56Z"
     },
     {
-      "id": "clu_20b23dade1e3",
-      "title": "Africans Are Turning to Starlink",
-      "leadId": "sig_49f762ec6dbf",
+      "id": "clu_d6235599236d",
+      "title": "Odin, Wikipedia and engagement farming",
+      "leadId": "sig_4ac3ff90f760",
       "memberIds": [
-        "sig_49f762ec6dbf"
+        "sig_4ac3ff90f760"
       ],
       "tags": [],
       "sources": [
@@ -3114,8 +3180,59 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-07-03T21:08:37Z",
-      "latestAt": "2026-07-03T21:08:37Z"
+      "firstSeenAt": "2026-07-03T23:24:35Z",
+      "latestAt": "2026-07-03T23:24:35Z"
+    },
+    {
+      "id": "clu_fb0144366ab4",
+      "title": "The circuit that lets your brain think and see",
+      "leadId": "sig_f88b059f5b49",
+      "memberIds": [
+        "sig_f88b059f5b49"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-03T22:56:17Z",
+      "latestAt": "2026-07-03T22:56:17Z"
+    },
+    {
+      "id": "clu_ebf2931d6b1a",
+      "title": "Amsterdam invented the fire department",
+      "leadId": "sig_30ac56cabc02",
+      "memberIds": [
+        "sig_30ac56cabc02"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-03T22:46:18Z",
+      "latestAt": "2026-07-03T22:46:18Z"
+    },
+    {
+      "id": "clu_c614605ffe77",
+      "title": "Software, from First Principles",
+      "leadId": "sig_9eec21d51471",
+      "memberIds": [
+        "sig_9eec21d51471"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-03T21:28:55Z",
+      "latestAt": "2026-07-03T21:28:55Z"
     },
     {
       "id": "clu_fdc79f775f86",
@@ -3135,11 +3252,11 @@
       "latestAt": "2026-07-03T21:00:50Z"
     },
     {
-      "id": "clu_a4a3169558d5",
-      "title": "FreeBSD ate my RAM",
-      "leadId": "sig_ad88c9bf5a6b",
+      "id": "clu_e60a1c2a6984",
+      "title": "Applied Category Theory Course (2018)",
+      "leadId": "sig_fe7159305ed7",
       "memberIds": [
-        "sig_ad88c9bf5a6b"
+        "sig_fe7159305ed7"
       ],
       "tags": [],
       "sources": [
@@ -3147,9 +3264,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-03T19:08:31Z",
-      "latestAt": "2026-07-03T19:08:31Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-03T20:42:00Z",
+      "latestAt": "2026-07-03T20:42:00Z"
     },
     {
       "id": "clu_c7452335929e",
@@ -3198,7 +3315,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-03T14:49:44Z",
       "latestAt": "2026-07-03T14:49:44Z"
     },
@@ -3351,7 +3468,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.63,
+      "novelty": 0.88,
       "firstSeenAt": "2026-07-01T21:00:14Z",
       "latestAt": "2026-07-01T21:00:14Z"
     },
@@ -3424,45 +3541,11 @@
       "latestAt": "2026-07-01T14:47:06Z"
     },
     {
-      "id": "clu_0b1b012fdcb1",
-      "title": "Your Kids' School Bus Is About to Become a Roaming Surveillance Vehicle",
-      "leadId": "sig_808811b188eb",
+      "id": "clu_9ad5d3dff2f2",
+      "title": "MSI Center – How to gain SYSTEM privileges in seconds",
+      "leadId": "sig_19a27582a15e",
       "memberIds": [
-        "sig_808811b188eb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T13:54:25Z",
-      "latestAt": "2026-07-01T13:54:25Z"
-    },
-    {
-      "id": "clu_72ab0d7ca838",
-      "title": "Manufact (YC S25) Is Hiring a Developer Advocate in SF",
-      "leadId": "sig_ad5450fdd737",
-      "memberIds": [
-        "sig_ad5450fdd737"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T13:22:24Z",
-      "latestAt": "2026-07-01T13:22:24Z"
-    },
-    {
-      "id": "clu_e60a1c2a6984",
-      "title": "Applied Category Theory Course (2018)",
-      "leadId": "sig_fe7159305ed7",
-      "memberIds": [
-        "sig_fe7159305ed7"
+        "sig_19a27582a15e"
       ],
       "tags": [],
       "sources": [
@@ -3470,9 +3553,43 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-07-03T20:42:00Z",
-      "latestAt": "2026-07-03T20:42:00Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-04T00:57:44Z",
+      "latestAt": "2026-07-04T00:57:44Z"
+    },
+    {
+      "id": "clu_8173b6a71e58",
+      "title": "Soatok's Informal Guide to Threat Models",
+      "leadId": "sig_54da0db44c92",
+      "memberIds": [
+        "sig_54da0db44c92"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-04T00:35:49Z",
+      "latestAt": "2026-07-04T00:35:49Z"
+    },
+    {
+      "id": "clu_5a74152b2705",
+      "title": "GitFut – Your GitHub stats turned into a World-Cup-style player card",
+      "leadId": "sig_78a0009a79a1",
+      "memberIds": [
+        "sig_78a0009a79a1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-03T22:34:16Z",
+      "latestAt": "2026-07-03T22:34:16Z"
     },
     {
       "id": "clu_e45d4af768f4",
@@ -3679,74 +3796,6 @@
       "latestAt": "2026-07-01T14:27:48Z"
     },
     {
-      "id": "clu_4875b46105c6",
-      "title": "Giant trees have no trouble pumping water to top branches",
-      "leadId": "sig_374bcce2a56f",
-      "memberIds": [
-        "sig_374bcce2a56f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-07-03T22:40:29Z",
-      "latestAt": "2026-07-03T22:40:29Z"
-    },
-    {
-      "id": "clu_f13e2ecc2b21",
-      "title": "Steam Controller Auto-Charge – pilot to magnetic charging puck using CV",
-      "leadId": "sig_16578d75350b",
-      "memberIds": [
-        "sig_16578d75350b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-07-03T22:39:50Z",
-      "latestAt": "2026-07-03T22:39:50Z"
-    },
-    {
-      "id": "clu_8ebc768766d1",
-      "title": "Leanstral 1.5: Proof Abundance for All",
-      "leadId": "sig_5fa8133bc14c",
-      "memberIds": [
-        "sig_5fa8133bc14c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-03T22:33:10Z",
-      "latestAt": "2026-07-03T22:33:10Z"
-    },
-    {
-      "id": "clu_c1636f6517b3",
-      "title": "GLM5.2 on AMD MI355X at 2626 tok/s/node at over 2x lower cost than Blackwell",
-      "leadId": "sig_b7e86ff92336",
-      "memberIds": [
-        "sig_b7e86ff92336"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-07-03T21:49:06Z",
-      "latestAt": "2026-07-03T21:49:06Z"
-    },
-    {
       "id": "clu_63fce3ddc260",
       "title": "Anatomy of Persistent Memory's 3 Layers: Comparing ContextNest, Mem0 and Zep",
       "leadId": "sig_2e89ed19a21b",
@@ -3934,11 +3983,11 @@
       "latestAt": "2026-07-01T14:06:55Z"
     },
     {
-      "id": "clu_ebf2931d6b1a",
-      "title": "Amsterdam invented the fire department",
-      "leadId": "sig_30ac56cabc02",
+      "id": "clu_95dba5401639",
+      "title": "Scientists discover guidance system for migratory songbirds",
+      "leadId": "sig_bc1da29aad0f",
       "memberIds": [
-        "sig_30ac56cabc02"
+        "sig_bc1da29aad0f"
       ],
       "tags": [],
       "sources": [
@@ -3946,9 +3995,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T22:46:18Z",
-      "latestAt": "2026-07-03T22:46:18Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-03T23:36:46Z",
+      "latestAt": "2026-07-03T23:36:46Z"
     },
     {
       "id": "clu_9dc02641e248",
@@ -3966,23 +4015,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-03T21:42:19Z",
       "latestAt": "2026-07-03T21:42:19Z"
-    },
-    {
-      "id": "clu_c614605ffe77",
-      "title": "Software, from First Principles",
-      "leadId": "sig_9eec21d51471",
-      "memberIds": [
-        "sig_9eec21d51471"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-03T21:28:55Z",
-      "latestAt": "2026-07-03T21:28:55Z"
     },
     {
       "id": "clu_d94212efcbbf",
@@ -4087,28 +4119,11 @@
       "latestAt": "2026-07-01T14:00:29Z"
     },
     {
-      "id": "clu_0213cdb6e158",
-      "title": "What's wrong with EU age verification? (Nothing)",
-      "leadId": "sig_6f6e6287d083",
+      "id": "clu_8e9ad3ca1f22",
+      "title": "Synthesis is harder than analysis",
+      "leadId": "sig_51dbf86003ea",
       "memberIds": [
-        "sig_6f6e6287d083"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T13:27:07Z",
-      "latestAt": "2026-07-01T13:27:07Z"
-    },
-    {
-      "id": "clu_fb0144366ab4",
-      "title": "The circuit that lets your brain think and see",
-      "leadId": "sig_f88b059f5b49",
-      "memberIds": [
-        "sig_f88b059f5b49"
+        "sig_51dbf86003ea"
       ],
       "tags": [],
       "sources": [
@@ -4116,9 +4131,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T22:56:17Z",
-      "latestAt": "2026-07-03T22:56:17Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-04T02:45:24Z",
+      "latestAt": "2026-07-04T02:45:24Z"
     },
     {
       "id": "clu_5308a151634f",
@@ -4184,7 +4199,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-01T19:34:00Z",
       "latestAt": "2026-07-01T19:34:00Z"
     },
@@ -4272,23 +4287,6 @@
       "novelty": 0.6,
       "firstSeenAt": "2026-07-03T19:49:56Z",
       "latestAt": "2026-07-03T19:49:56Z"
-    },
-    {
-      "id": "clu_5a74152b2705",
-      "title": "GitFut – Your GitHub stats turned into a World-Cup-style player card",
-      "leadId": "sig_78a0009a79a1",
-      "memberIds": [
-        "sig_78a0009a79a1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-03T22:34:16Z",
-      "latestAt": "2026-07-03T22:34:16Z"
     },
     {
       "id": "clu_fc631d196a97",
