@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-07-05T11:09:52.286Z",
+  "updatedAt": "2026-07-05T14:02:26.884Z",
   "items": [
+    {
+      "id": "post_0a52b4900caf",
+      "type": "signal",
+      "title": "Claude Design System Prompt",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Design System Prompt",
+          "url": "https://github.com/Trystan-SA/claude-design-system-prompt",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Design System Prompt",
+          "url": "https://news.ycombinator.com/item?id=48792399",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "design-systems",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Design System Prompt”. The radar grouped this as a single-source story from Hacker News on the Design systems, LLMs beat. It is drawing attention on Hacker News (40 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check the accessibility and theming implications before rolling into a shared component library.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Design System Prompt",
+              "url": "https://github.com/Trystan-SA/claude-design-system-prompt",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Design System Prompt",
+              "url": "https://news.ycombinator.com/item?id=48792399",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_30190954c807",
+      "createdAt": "2026-07-05T14:02:26.880Z",
+      "publishedAt": "2026-07-05T14:02:26.881Z",
+      "autoPublished": true
+    },
     {
       "id": "post_782e7f982903",
       "type": "signal",
@@ -6784,60 +6848,6 @@
       "clusterId": "clu_509cc8fe43b7",
       "createdAt": "2026-07-01T11:16:37.682Z",
       "publishedAt": "2026-07-01T11:16:37.683Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2a064c206cff",
-      "type": "signal",
-      "title": "TRIAGE: Role-Typed Credit Assignment for Agentic Reinforcement Learning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "TRIAGE: Role-Typed Credit Assignment for Agentic Reinforcement Learning",
-          "url": "https://arxiv.org/abs/2606.32017v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “TRIAGE: Role-Typed Credit Assignment for Agentic Reinforcement Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TRIAGE: Role-Typed Credit Assignment for Agentic Reinforcement Learning",
-              "url": "https://arxiv.org/abs/2606.32017v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9ab6da3c9eae",
-      "createdAt": "2026-07-01T09:22:17.583Z",
-      "publishedAt": "2026-07-01T09:22:17.583Z",
       "autoPublished": true
     }
   ]
