@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-05T08:10:32.824Z",
+  "updatedAt": "2026-07-05T11:09:52.286Z",
   "items": [
+    {
+      "id": "post_782e7f982903",
+      "type": "signal",
+      "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+          "url": "https://simonwillison.net/2026/Jul/5/sqlite-utils-fable",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+          "url": "https://news.ycombinator.com/item?id=48791708",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (40 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+              "url": "https://simonwillison.net/2026/Jul/5/sqlite-utils-fable",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+              "url": "https://news.ycombinator.com/item?id=48791708",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7ace01b2309d",
+      "createdAt": "2026-07-05T11:09:52.281Z",
+      "publishedAt": "2026-07-05T11:09:52.282Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f41517b57961",
       "type": "signal",
@@ -6777,60 +6838,6 @@
       "clusterId": "clu_9ab6da3c9eae",
       "createdAt": "2026-07-01T09:22:17.583Z",
       "publishedAt": "2026-07-01T09:22:17.583Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_eb0172447041",
-      "type": "signal",
-      "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
-          "url": "https://arxiv.org/abs/2606.32018v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Automated Background Swapping for Robustness against Spurious Backgrounds”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
-              "url": "https://arxiv.org/abs/2606.32018v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ea38bd52d3fb",
-      "createdAt": "2026-07-01T09:22:17.582Z",
-      "publishedAt": "2026-07-01T09:22:17.582Z",
       "autoPublished": true
     }
   ]
