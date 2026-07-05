@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-07-04T23:11:06.163Z",
+  "updatedAt": "2026-07-05T08:10:32.824Z",
   "items": [
+    {
+      "id": "post_f41517b57961",
+      "type": "signal",
+      "title": "Mapping with In-Memory Layers to Reduce LLM Overload",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Mapping with In-Memory Layers to Reduce LLM Overload",
+          "url": "https://ridgetext.com/blog/mapbox-llm-composition",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Mapping with In-Memory Layers to Reduce LLM Overload",
+          "url": "https://news.ycombinator.com/item?id=48789986",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Mapping with In-Memory Layers to Reduce LLM Overload”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mapping with In-Memory Layers to Reduce LLM Overload",
+              "url": "https://ridgetext.com/blog/mapbox-llm-composition",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Mapping with In-Memory Layers to Reduce LLM Overload",
+              "url": "https://news.ycombinator.com/item?id=48789986",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_49974a046cd4",
+      "createdAt": "2026-07-05T08:10:32.824Z",
+      "publishedAt": "2026-07-05T08:10:32.824Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ced08469e00b",
+      "type": "signal",
+      "title": "The Log Is the Agent",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "The Log Is the Agent",
+          "url": "https://arxiv.org/abs/2605.21997",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The Log Is the Agent",
+          "url": "https://news.ycombinator.com/item?id=48790912",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The Log Is the Agent”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Log Is the Agent",
+              "url": "https://arxiv.org/abs/2605.21997",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The Log Is the Agent",
+              "url": "https://news.ycombinator.com/item?id=48790912",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6201f5db3c30",
+      "createdAt": "2026-07-05T08:10:32.823Z",
+      "publishedAt": "2026-07-05T08:10:32.823Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1700d0f81ea3",
+      "type": "signal",
+      "title": "Mouse: Precision Editing Tools for AI Coding Agents",
+      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
+      "sources": [
+        {
+          "title": "Mouse: Precision Editing Tools for AI Coding Agents",
+          "url": "https://hic-ai.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Mouse: Precision Editing Tools for AI Coding Agents",
+          "url": "https://news.ycombinator.com/item?id=48791380",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Mouse: Precision Editing Tools for AI Coding Agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mouse: Precision Editing Tools for AI Coding Agents",
+              "url": "https://hic-ai.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Mouse: Precision Editing Tools for AI Coding Agents",
+              "url": "https://news.ycombinator.com/item?id=48791380",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b94ad2eee504",
+      "createdAt": "2026-07-05T08:10:32.821Z",
+      "publishedAt": "2026-07-05T08:10:32.822Z",
+      "autoPublished": true
+    },
     {
       "id": "post_55f7645bc99b",
       "type": "signal",
@@ -6645,171 +6831,6 @@
       "clusterId": "clu_ea38bd52d3fb",
       "createdAt": "2026-07-01T09:22:17.582Z",
       "publishedAt": "2026-07-01T09:22:17.582Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_73c688d7c822",
-      "type": "signal",
-      "title": "Generative Skill Composition for LLM Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Generative Skill Composition for LLM Agents",
-          "url": "https://arxiv.org/abs/2606.32025v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Generative Skill Composition for LLM Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Generative Skill Composition for LLM Agents",
-              "url": "https://arxiv.org/abs/2606.32025v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bad65fc8a8eb",
-      "createdAt": "2026-07-01T09:22:17.577Z",
-      "publishedAt": "2026-07-01T09:22:17.578Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fd24b911bfab",
-      "type": "signal",
-      "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
-          "url": "https://arxiv.org/abs/2606.32032v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
-              "url": "https://arxiv.org/abs/2606.32032v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_82138255f8a8",
-      "createdAt": "2026-07-01T07:47:44.300Z",
-      "publishedAt": "2026-07-01T07:47:44.300Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_58bdacd9a2f5",
-      "type": "signal",
-      "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
-          "url": "https://arxiv.org/abs/2606.32029v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
-              "url": "https://arxiv.org/abs/2606.32029v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b0edbc1fb409",
-      "createdAt": "2026-07-01T07:47:44.300Z",
-      "publishedAt": "2026-07-01T07:47:44.301Z",
       "autoPublished": true
     }
   ]
