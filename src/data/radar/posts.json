@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-05T14:02:26.884Z",
+  "updatedAt": "2026-07-05T15:00:05.003Z",
   "items": [
+    {
+      "id": "post_aba51269b693",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-05",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance",
+          "url": "https://github.com/openai/codex/issues/30364",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude Design System Prompt",
+          "url": "https://github.com/Trystan-SA/claude-design-system-prompt",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Mouse: Precision Editing Tools for AI Coding Agents",
+          "url": "https://hic-ai.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The Log Is the Agent",
+          "url": "https://arxiv.org/abs/2605.21997",
+          "source": "Hacker News"
+        },
+        {
+          "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+          "url": "https://simonwillison.net/2026/Jul/5/sqlite-utils-fable",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Mapping with In-Memory Layers to Reduce LLM Overload",
+          "url": "https://ridgetext.com/blog/mapbox-llm-composition",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance",
+        "llm",
+        "ai-papers",
+        "design-systems",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 68 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance — 1 source, importance 0.83, on the Frontend performance, LLMs beat.",
+            "Claude Design System Prompt — 1 source, importance 0.81, on the Design systems, LLMs beat.",
+            "Mouse: Precision Editing Tools for AI Coding Agents — 1 source, importance 0.79, on the AI coding tools, AI agents beat.",
+            "The Log Is the Agent — 1 source, importance 0.62, on the AI agents beat.",
+            "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25) — 1 source, importance 0.61, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance",
+              "url": "https://github.com/openai/codex/issues/30364",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude Design System Prompt",
+              "url": "https://github.com/Trystan-SA/claude-design-system-prompt",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Mouse: Precision Editing Tools for AI Coding Agents",
+              "url": "https://hic-ai.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The Log Is the Agent",
+              "url": "https://arxiv.org/abs/2605.21997",
+              "source": "Hacker News"
+            },
+            {
+              "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+              "url": "https://simonwillison.net/2026/Jul/5/sqlite-utils-fable",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Mapping with In-Memory Layers to Reduce LLM Overload",
+              "url": "https://ridgetext.com/blog/mapbox-llm-composition",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-05",
+      "createdAt": "2026-07-05T15:00:05.002Z",
+      "publishedAt": "2026-07-05T15:00:05.003Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0a52b4900caf",
       "type": "signal",
@@ -6794,60 +6910,6 @@
       "clusterId": "clu_5de568025e94",
       "createdAt": "2026-07-01T11:16:37.689Z",
       "publishedAt": "2026-07-01T11:16:37.689Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_301247d9648a",
-      "type": "signal",
-      "title": "Surrogate Fidelity: When Can Open LLMs Explain Closed Ones?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Surrogate Fidelity: When Can Open LLMs Explain Closed Ones?",
-          "url": "https://arxiv.org/abs/2606.32008v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Surrogate Fidelity: When Can Open LLMs Explain Closed Ones?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Surrogate Fidelity: When Can Open LLMs Explain Closed Ones?",
-              "url": "https://arxiv.org/abs/2606.32008v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_509cc8fe43b7",
-      "createdAt": "2026-07-01T11:16:37.682Z",
-      "publishedAt": "2026-07-01T11:16:37.683Z",
       "autoPublished": true
     }
   ]
