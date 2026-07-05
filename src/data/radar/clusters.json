@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-05T05:47:14.787Z",
+  "updatedAt": "2026-07-05T09:16:53.977Z",
   "items": [
     {
       "id": "clu_c02c02566eeb",
@@ -19,7 +19,7 @@
       ],
       "size": 2,
       "importance": 0.93,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-07-03T00:00:00.000Z",
       "latestAt": "2026-07-03T00:00:00.000Z"
     },
@@ -323,7 +323,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-02T17:10:13.000Z",
       "latestAt": "2026-07-02T17:10:13.000Z"
     },
@@ -449,26 +449,6 @@
       "latestAt": "2026-07-02T15:58:32Z"
     },
     {
-      "id": "clu_5cac9681fa7e",
-      "title": "Show HN: CLI that helps AI agents avoid vulnerable dependencies",
-      "leadId": "sig_c1c198c0f3c9",
-      "memberIds": [
-        "sig_c1c198c0f3c9"
-      ],
-      "tags": [
-        "javascript",
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.76,
-      "novelty": 0.87,
-      "firstSeenAt": "2026-07-01T20:51:47Z",
-      "latestAt": "2026-07-01T20:51:47Z"
-    },
-    {
       "id": "clu_b94ad2eee504",
       "title": "Mouse: Precision Editing Tools for AI Coding Agents",
       "leadId": "sig_cfcbed36fbf0",
@@ -504,7 +484,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.76,
+      "novelty": 0.83,
       "firstSeenAt": "2026-07-03T14:27:26Z",
       "latestAt": "2026-07-03T14:27:26Z"
     },
@@ -884,7 +864,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.78,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-02T15:11:20Z",
       "latestAt": "2026-07-02T15:11:20Z"
     },
@@ -946,6 +926,44 @@
       "latestAt": "2026-07-02T14:17:23Z"
     },
     {
+      "id": "clu_7ace01b2309d",
+      "title": "sqlite-utils 4.0rc2, mostly written by Claude Fable (for about $149.25)",
+      "leadId": "sig_f2aca3c59c5e",
+      "memberIds": [
+        "sig_f2aca3c59c5e"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-05T06:19:34Z",
+      "latestAt": "2026-07-05T06:19:34Z"
+    },
+    {
+      "id": "clu_6201f5db3c30",
+      "title": "The Log Is the Agent",
+      "leadId": "sig_1ff584407ad8",
+      "memberIds": [
+        "sig_1ff584407ad8"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-05T02:57:38Z",
+      "latestAt": "2026-07-05T02:57:38Z"
+    },
+    {
       "id": "clu_b66d7b24d2a2",
       "title": "14× faster embeddings: how we rebuilt the ONNX path in Manticore",
       "leadId": "sig_1daed5cb6820",
@@ -979,7 +997,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.81,
+      "novelty": 0.86,
       "firstSeenAt": "2026-07-02T14:19:24Z",
       "latestAt": "2026-07-02T14:19:24Z"
     },
@@ -998,7 +1016,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.87,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-02T13:29:09Z",
       "latestAt": "2026-07-02T13:29:09Z"
     },
@@ -1055,28 +1073,9 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-02T13:19:56Z",
       "latestAt": "2026-07-02T13:19:56Z"
-    },
-    {
-      "id": "clu_6201f5db3c30",
-      "title": "The Log Is the Agent",
-      "leadId": "sig_1ff584407ad8",
-      "memberIds": [
-        "sig_1ff584407ad8"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-05T02:57:38Z",
-      "latestAt": "2026-07-05T02:57:38Z"
     },
     {
       "id": "clu_49974a046cd4",
@@ -1115,25 +1114,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-07-03T22:35:47Z",
       "latestAt": "2026-07-03T22:35:47Z"
-    },
-    {
-      "id": "clu_0d7131575a3e",
-      "title": "Fable open sourced NanoClaw's agent factory. It cost $800",
-      "leadId": "sig_7bce8e5fea97",
-      "memberIds": [
-        "sig_7bce8e5fea97"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-01T21:41:06Z",
-      "latestAt": "2026-07-01T21:41:06Z"
     },
     {
       "id": "clu_e867fe4b5f6a",
@@ -1193,25 +1173,6 @@
       "latestAt": "2026-07-01T23:56:15Z"
     },
     {
-      "id": "clu_d93c74dac588",
-      "title": "OpenWiki: CLI that writes and maintains agent documentation for your codebase",
-      "leadId": "sig_5c17addc3db0",
-      "memberIds": [
-        "sig_5c17addc3db0"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-01T20:51:52Z",
-      "latestAt": "2026-07-01T20:51:52Z"
-    },
-    {
       "id": "clu_f785a8ad4051",
       "title": "Vercel Sandbox now supports FUSE-based filesystems",
       "leadId": "sig_22614fd30785",
@@ -1241,7 +1202,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-03T00:00:00.000Z",
       "latestAt": "2026-07-03T00:00:00.000Z"
     },
@@ -1258,7 +1219,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-02T00:00:00.000Z",
       "latestAt": "2026-07-02T00:00:00.000Z"
     },
@@ -1312,6 +1273,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-02T03:00:15Z",
       "latestAt": "2026-07-02T03:00:15Z"
+    },
+    {
+      "id": "clu_d26072fc383c",
+      "title": "Command and Conquer Generals natively ported to macOS, iPhone, iPad using Fable",
+      "leadId": "sig_5a11ba3a74e7",
+      "memberIds": [
+        "sig_5a11ba3a74e7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-04T19:41:10Z",
+      "latestAt": "2026-07-04T19:41:10Z"
     },
     {
       "id": "clu_fcb1472f00b2",
@@ -1394,7 +1372,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-02T15:25:16Z",
       "latestAt": "2026-07-02T15:25:16Z"
     },
@@ -1411,7 +1389,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-02T15:02:26Z",
       "latestAt": "2026-07-02T15:02:26Z"
     },
@@ -1465,23 +1443,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-02T11:17:45Z",
       "latestAt": "2026-07-02T11:17:45Z"
-    },
-    {
-      "id": "clu_d26072fc383c",
-      "title": "Command and Conquer Generals natively ported to macOS, iPhone, iPad using Fable",
-      "leadId": "sig_5a11ba3a74e7",
-      "memberIds": [
-        "sig_5a11ba3a74e7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-04T19:41:10Z",
-      "latestAt": "2026-07-04T19:41:10Z"
     },
     {
       "id": "clu_70296daf7cfd",
@@ -1790,23 +1751,6 @@
       "latestAt": "2026-07-01T22:03:36Z"
     },
     {
-      "id": "clu_25a1c1bf0931",
-      "title": "Show HN: Searchable directory of 22k+ products from worker-owned co-ops",
-      "leadId": "sig_1f0da95f2ef7",
-      "memberIds": [
-        "sig_1f0da95f2ef7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T20:47:41Z",
-      "latestAt": "2026-07-01T20:47:41Z"
-    },
-    {
       "id": "clu_95a16cda9e0f",
       "title": "Potential session/cache leakage between workspace instances or consumer accounts",
       "leadId": "sig_84bc51127f94",
@@ -1887,7 +1831,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-03T15:50:49Z",
       "latestAt": "2026-07-03T15:50:49Z"
     },
@@ -2028,6 +1972,23 @@
       "latestAt": "2026-07-01T22:27:47Z"
     },
     {
+      "id": "clu_53a1f9db006f",
+      "title": "If you're a button, you have one job",
+      "leadId": "sig_a0d4d8593102",
+      "memberIds": [
+        "sig_a0d4d8593102"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-05T02:01:03Z",
+      "latestAt": "2026-07-05T02:01:03Z"
+    },
+    {
       "id": "clu_3ea4c9d5c88f",
       "title": "Better Models: Worse Tools",
       "leadId": "sig_5feaf1f73281",
@@ -2060,6 +2021,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-04T17:52:36Z",
       "latestAt": "2026-07-04T17:52:36Z"
+    },
+    {
+      "id": "clu_67842016c065",
+      "title": "No more than 100 000 faint satellites should orbit Earth",
+      "leadId": "sig_5f09d23ce6db",
+      "memberIds": [
+        "sig_5f09d23ce6db"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-04T17:17:28Z",
+      "latestAt": "2026-07-04T17:17:28Z"
     },
     {
       "id": "clu_e2e389264d20",
@@ -2381,7 +2359,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-02T12:46:31Z",
       "latestAt": "2026-07-02T12:46:31Z"
     },
@@ -2437,11 +2415,11 @@
       "latestAt": "2026-07-02T05:19:34Z"
     },
     {
-      "id": "clu_53a1f9db006f",
-      "title": "If you're a button, you have one job",
-      "leadId": "sig_a0d4d8593102",
+      "id": "clu_3d136ae76f9f",
+      "title": "Shadcn/UI now defaults to Base UI instead of Radix",
+      "leadId": "sig_0f695aeeca1c",
       "memberIds": [
-        "sig_a0d4d8593102"
+        "sig_0f695aeeca1c"
       ],
       "tags": [],
       "sources": [
@@ -2450,8 +2428,8 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 0.92,
-      "firstSeenAt": "2026-07-05T02:01:03Z",
-      "latestAt": "2026-07-05T02:01:03Z"
+      "firstSeenAt": "2026-07-05T04:46:08Z",
+      "latestAt": "2026-07-05T04:46:08Z"
     },
     {
       "id": "clu_dd018c48744d",
@@ -2520,23 +2498,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-07-04T18:42:24Z",
       "latestAt": "2026-07-04T18:42:24Z"
-    },
-    {
-      "id": "clu_67842016c065",
-      "title": "No more than 100 000 faint satellites should orbit Earth",
-      "leadId": "sig_5f09d23ce6db",
-      "memberIds": [
-        "sig_5f09d23ce6db"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-04T17:17:28Z",
-      "latestAt": "2026-07-04T17:17:28Z"
     },
     {
       "id": "clu_497c2ae08903",
@@ -2874,7 +2835,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.83,
+      "novelty": 0.85,
       "firstSeenAt": "2026-07-02T13:41:11Z",
       "latestAt": "2026-07-02T13:41:11Z"
     },
@@ -2908,7 +2869,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-01T22:48:56Z",
       "latestAt": "2026-07-01T22:48:56Z"
     },
@@ -2930,38 +2891,21 @@
       "latestAt": "2026-07-01T22:39:15Z"
     },
     {
-      "id": "clu_9844025783a0",
-      "title": "Chip Off the Old Block",
-      "leadId": "sig_dae876dc198c",
+      "id": "clu_e2dfe5def1ec",
+      "title": "Return of the Nigerian Prince Redux: Beware Book Club and Book Review Scams",
+      "leadId": "sig_bbfae2555944",
       "memberIds": [
-        "sig_dae876dc198c"
+        "sig_bbfae2555944"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T21:42:57Z",
-      "latestAt": "2026-07-01T21:42:57Z"
-    },
-    {
-      "id": "clu_19bd0608bf5d",
-      "title": "Qualcomm Linux 2.0",
-      "leadId": "sig_dbe97bdff0b5",
-      "memberIds": [
-        "sig_dbe97bdff0b5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T21:01:42Z",
-      "latestAt": "2026-07-01T21:01:42Z"
+      "importance": 0.3,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-05T00:22:25Z",
+      "latestAt": "2026-07-05T00:22:25Z"
     },
     {
       "id": "clu_3c0fef054dfa",
@@ -3044,7 +2988,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.82,
+      "novelty": 0.87,
       "firstSeenAt": "2026-07-03T21:00:50Z",
       "latestAt": "2026-07-03T21:00:50Z"
     },
@@ -3117,6 +3061,23 @@
       "latestAt": "2026-07-03T13:19:46Z"
     },
     {
+      "id": "clu_fea08662b228",
+      "title": "Pandoc Lua Filters",
+      "leadId": "sig_f3cabd08d333",
+      "memberIds": [
+        "sig_f3cabd08d333"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-03T09:52:51Z",
+      "latestAt": "2026-07-03T09:52:51Z"
+    },
+    {
       "id": "clu_36b653bf9436",
       "title": "Commodore 64 Basic for PostgreSQL",
       "leadId": "sig_cbe407f40b4e",
@@ -3132,6 +3093,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-03T09:08:14Z",
       "latestAt": "2026-07-03T09:08:14Z"
+    },
+    {
+      "id": "clu_521cb55f0a4a",
+      "title": "Atomic Force Microscope high-speed video, stainless etching, bacteria, and more",
+      "leadId": "sig_9a4e580b5549",
+      "memberIds": [
+        "sig_9a4e580b5549"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-02T19:03:54Z",
+      "latestAt": "2026-07-02T19:03:54Z"
     },
     {
       "id": "clu_28e3e2d9660f",
@@ -3197,7 +3175,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-07-02T13:14:57Z",
       "latestAt": "2026-07-02T13:14:57Z"
     },
@@ -3219,38 +3197,38 @@
       "latestAt": "2026-07-02T01:00:31Z"
     },
     {
-      "id": "clu_117c16fcd6db",
-      "title": "I Left Harry's All-Night Hamburgers",
-      "leadId": "sig_c36765df8e37",
+      "id": "clu_91e9e1bc145f",
+      "title": "EV Batteries Are Defying Expectations After Miles",
+      "leadId": "sig_bfc47b487d20",
       "memberIds": [
-        "sig_c36765df8e37"
+        "sig_bfc47b487d20"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T21:15:41Z",
-      "latestAt": "2026-07-01T21:15:41Z"
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-05T06:30:40Z",
+      "latestAt": "2026-07-05T06:30:40Z"
     },
     {
-      "id": "clu_f75a79ee8393",
-      "title": "Proliferate (YC S25) Is Hiring",
-      "leadId": "sig_243bfc3d22d1",
+      "id": "clu_2dbfbc4bf67f",
+      "title": "Moby Dick Workout",
+      "leadId": "sig_5921638d354a",
       "memberIds": [
-        "sig_243bfc3d22d1"
+        "sig_5921638d354a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-07-01T21:00:14Z",
-      "latestAt": "2026-07-01T21:00:14Z"
+      "firstSeenAt": "2026-07-05T04:30:33Z",
+      "latestAt": "2026-07-05T04:30:33Z"
     },
     {
       "id": "clu_5dce5cd74d95",
@@ -3287,11 +3265,11 @@
       "latestAt": "2026-07-05T02:57:52Z"
     },
     {
-      "id": "clu_e2dfe5def1ec",
-      "title": "Return of the Nigerian Prince Redux: Beware Book Club and Book Review Scams",
-      "leadId": "sig_bbfae2555944",
+      "id": "clu_0074a2911844",
+      "title": "Record-breaking solo rower Kelsey Pfendler arrives in Hawaii",
+      "leadId": "sig_be47e52e9798",
       "memberIds": [
-        "sig_bbfae2555944"
+        "sig_be47e52e9798"
       ],
       "tags": [],
       "sources": [
@@ -3299,9 +3277,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-05T00:22:25Z",
-      "latestAt": "2026-07-05T00:22:25Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-07-05T01:23:11Z",
+      "latestAt": "2026-07-05T01:23:11Z"
     },
     {
       "id": "clu_fbd03c6d520c",
@@ -3406,23 +3384,6 @@
       "latestAt": "2026-07-03T11:14:54Z"
     },
     {
-      "id": "clu_521cb55f0a4a",
-      "title": "Atomic Force Microscope high-speed video, stainless etching, bacteria, and more",
-      "leadId": "sig_9a4e580b5549",
-      "memberIds": [
-        "sig_9a4e580b5549"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-02T19:03:54Z",
-      "latestAt": "2026-07-02T19:03:54Z"
-    },
-    {
       "id": "clu_a9d367ca7f7e",
       "title": "JEP 539: Strict Field Initialization in the JVM moved to preview",
       "leadId": "sig_2dc084fc0f5f",
@@ -3486,50 +3447,16 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-07-01T23:58:48Z",
       "latestAt": "2026-07-01T23:58:48Z"
     },
     {
-      "id": "clu_ba209a4542cf",
-      "title": "Japan has 41% of the 100-year companies – secrets of 1,447-year survival",
-      "leadId": "sig_9887987cb240",
+      "id": "clu_75973032e8a8",
+      "title": "Is The Economist Always Wrong?",
+      "leadId": "sig_4fed514e6094",
       "memberIds": [
-        "sig_9887987cb240"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T21:25:49Z",
-      "latestAt": "2026-07-01T21:25:49Z"
-    },
-    {
-      "id": "clu_9f9d4cad87e9",
-      "title": "Neural Render Proxies for Interactive and Differentiable Lighting",
-      "leadId": "sig_8eb493094e70",
-      "memberIds": [
-        "sig_8eb493094e70"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-01T21:10:16Z",
-      "latestAt": "2026-07-01T21:10:16Z"
-    },
-    {
-      "id": "clu_3d136ae76f9f",
-      "title": "Shadcn/UI now defaults to Base UI instead of Radix",
-      "leadId": "sig_0f695aeeca1c",
-      "memberIds": [
-        "sig_0f695aeeca1c"
+        "sig_4fed514e6094"
       ],
       "tags": [],
       "sources": [
@@ -3537,9 +3464,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-05T04:46:08Z",
-      "latestAt": "2026-07-05T04:46:08Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-05T06:40:05Z",
+      "latestAt": "2026-07-05T06:40:05Z"
+    },
+    {
+      "id": "clu_5250666c3ed8",
+      "title": "Megawatts by Microwave",
+      "leadId": "sig_078a857ec76a",
+      "memberIds": [
+        "sig_078a857ec76a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-05T05:56:03Z",
+      "latestAt": "2026-07-05T05:56:03Z"
     },
     {
       "id": "clu_85d4a2bb052e",
@@ -3557,23 +3501,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-07-05T01:39:05Z",
       "latestAt": "2026-07-05T01:39:05Z"
-    },
-    {
-      "id": "clu_0074a2911844",
-      "title": "Record-breaking solo rower Kelsey Pfendler arrives in Hawaii",
-      "leadId": "sig_be47e52e9798",
-      "memberIds": [
-        "sig_be47e52e9798"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-05T01:23:11Z",
-      "latestAt": "2026-07-05T01:23:11Z"
     },
     {
       "id": "clu_40a2dacb0e46",
@@ -3814,6 +3741,40 @@
       "latestAt": "2026-07-02T12:58:55Z"
     },
     {
+      "id": "clu_f319a14aa9cd",
+      "title": "My ASN Journey series (2024)",
+      "leadId": "sig_b77cfe72c02c",
+      "memberIds": [
+        "sig_b77cfe72c02c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-05T04:29:05Z",
+      "latestAt": "2026-07-05T04:29:05Z"
+    },
+    {
+      "id": "clu_d85dcc5e8fb1",
+      "title": "The Preemptive Draw and Preemptive Grip in the Cash-in-Transit Sector",
+      "leadId": "sig_443d9be5bc46",
+      "memberIds": [
+        "sig_443d9be5bc46"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-05T03:20:46Z",
+      "latestAt": "2026-07-05T03:20:46Z"
+    },
+    {
       "id": "clu_c9618e5f2ad6",
       "title": "California Bans 'Sell by' Labels, Hoping to Cut Food Waste",
       "leadId": "sig_6ebe76b1c1e1",
@@ -3899,11 +3860,11 @@
       "latestAt": "2026-07-02T10:41:33Z"
     },
     {
-      "id": "clu_2dbfbc4bf67f",
-      "title": "Moby Dick Workout",
-      "leadId": "sig_5921638d354a",
+      "id": "clu_f238737579f5",
+      "title": "Apocketlypse",
+      "leadId": "sig_2fa045341c56",
       "memberIds": [
-        "sig_5921638d354a"
+        "sig_2fa045341c56"
       ],
       "tags": [],
       "sources": [
@@ -3912,8 +3873,8 @@
       "size": 1,
       "importance": 0.26,
       "novelty": 1,
-      "firstSeenAt": "2026-07-05T04:30:33Z",
-      "latestAt": "2026-07-05T04:30:33Z"
+      "firstSeenAt": "2026-07-05T08:32:09Z",
+      "latestAt": "2026-07-05T08:32:09Z"
     },
     {
       "id": "clu_0cdc3b3a61ed",
@@ -4086,11 +4047,28 @@
       "latestAt": "2026-07-02T21:19:20Z"
     },
     {
-      "id": "clu_f319a14aa9cd",
-      "title": "My ASN Journey series (2024)",
-      "leadId": "sig_b77cfe72c02c",
+      "id": "clu_b56c80347e6e",
+      "title": "Width vs. Depth: Speculating on the Margin",
+      "leadId": "sig_1fd1b309b44a",
       "memberIds": [
-        "sig_b77cfe72c02c"
+        "sig_1fd1b309b44a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-02T14:52:31Z",
+      "latestAt": "2026-07-02T14:52:31Z"
+    },
+    {
+      "id": "clu_69e08913ddd8",
+      "title": "Web-based cryptography is always snake oil",
+      "leadId": "sig_88e2e5f18e68",
+      "memberIds": [
+        "sig_88e2e5f18e68"
       ],
       "tags": [],
       "sources": [
@@ -4098,9 +4076,26 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-05T04:29:05Z",
-      "latestAt": "2026-07-05T04:29:05Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-05T08:01:29Z",
+      "latestAt": "2026-07-05T08:01:29Z"
+    },
+    {
+      "id": "clu_7135a5429cb4",
+      "title": "Binary Coverage the Wrong Way",
+      "leadId": "sig_95c556c3bdd3",
+      "memberIds": [
+        "sig_95c556c3bdd3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-05T04:39:53Z",
+      "latestAt": "2026-07-05T04:39:53Z"
     },
     {
       "id": "clu_d9705d6f1e57",
@@ -4222,11 +4217,11 @@
       "latestAt": "2026-07-02T08:36:15Z"
     },
     {
-      "id": "clu_7135a5429cb4",
-      "title": "Binary Coverage the Wrong Way",
-      "leadId": "sig_95c556c3bdd3",
+      "id": "clu_feaaf694c0be",
+      "title": "Reducing Assumptions, Exploding Your Code",
+      "leadId": "sig_63d08968f9cc",
       "memberIds": [
-        "sig_95c556c3bdd3"
+        "sig_63d08968f9cc"
       ],
       "tags": [],
       "sources": [
@@ -4234,9 +4229,9 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-05T04:39:53Z",
-      "latestAt": "2026-07-05T04:39:53Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-05T07:22:08Z",
+      "latestAt": "2026-07-05T07:22:08Z"
     },
     {
       "id": "clu_0df8de4632cd",
@@ -4254,23 +4249,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-07-05T04:18:54Z",
       "latestAt": "2026-07-05T04:18:54Z"
-    },
-    {
-      "id": "clu_d85dcc5e8fb1",
-      "title": "The Preemptive Draw and Preemptive Grip in the Cash-in-Transit Sector",
-      "leadId": "sig_443d9be5bc46",
-      "memberIds": [
-        "sig_443d9be5bc46"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-05T03:20:46Z",
-      "latestAt": "2026-07-05T03:20:46Z"
     },
     {
       "id": "clu_fc631d196a97",
@@ -4339,6 +4317,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-03T18:45:28Z",
       "latestAt": "2026-07-03T18:45:28Z"
+    },
+    {
+      "id": "clu_2887669040b6",
+      "title": "A Summer of Solar Cooking (2023)",
+      "leadId": "sig_a8993d64f9b5",
+      "memberIds": [
+        "sig_a8993d64f9b5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-03T18:26:05Z",
+      "latestAt": "2026-07-03T18:26:05Z"
     },
     {
       "id": "clu_147cc2f2ceb5",
