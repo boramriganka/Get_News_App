@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-06T12:57:33.948Z",
+  "updatedAt": "2026-07-06T16:28:03.311Z",
   "items": [
+    {
+      "id": "post_b030e7c4b6cf",
+      "type": "signal",
+      "title": "Google Chrome Installed a 4GB AI Model on Your PC",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "Google Chrome Installed a 4GB AI Model on Your PC",
+          "url": "https://oztalking.com/en/issues/hidden-4gb-ai-model",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Google Chrome Installed a 4GB AI Model on Your PC",
+          "url": "https://news.ycombinator.com/item?id=48805627",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Google Chrome Installed a 4GB AI Model on Your PC”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (27 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Google Chrome Installed a 4GB AI Model on Your PC",
+              "url": "https://oztalking.com/en/issues/hidden-4gb-ai-model",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Google Chrome Installed a 4GB AI Model on Your PC",
+              "url": "https://news.ycombinator.com/item?id=48805627",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8604c5b7ceb4",
+      "createdAt": "2026-07-06T16:28:03.307Z",
+      "publishedAt": "2026-07-06T16:28:03.308Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b50ba916067e",
       "type": "signal",
@@ -6853,60 +6914,6 @@
       "clusterId": "clu_7b51b6dcb9f8",
       "createdAt": "2026-07-01T16:57:21.058Z",
       "publishedAt": "2026-07-01T16:57:21.059Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ce4433bf32c4",
-      "type": "signal",
-      "title": "DPPE: Rethinking Camera-Based Positional Encoding for Scaling Multi-View Transformers",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "DPPE: Rethinking Camera-Based Positional Encoding for Scaling Multi-View Transformers",
-          "url": "https://arxiv.org/abs/2606.31585v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “DPPE: Rethinking Camera-Based Positional Encoding for Scaling Multi-View Transformers”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DPPE: Rethinking Camera-Based Positional Encoding for Scaling Multi-View Transformers",
-              "url": "https://arxiv.org/abs/2606.31585v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4a5b8bc87aa2",
-      "createdAt": "2026-07-01T15:09:39.703Z",
-      "publishedAt": "2026-07-01T15:09:39.703Z",
       "autoPublished": true
     }
   ]
