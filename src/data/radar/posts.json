@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-07-05T23:13:28.921Z",
+  "updatedAt": "2026-07-06T04:23:58.438Z",
   "items": [
+    {
+      "id": "post_2d1054ca6032",
+      "type": "signal",
+      "title": "GPT-5.6 Sol Ultra will be in Codex",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-5.6 Sol Ultra will be in Codex",
+          "url": "https://twitter.com/thsottiaux/status/2073933490513752151",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-5.6 Sol Ultra will be in Codex",
+          "url": "https://news.ycombinator.com/item?id=48799614",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-5.6 Sol Ultra will be in Codex”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (132 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-5.6 Sol Ultra will be in Codex",
+              "url": "https://twitter.com/thsottiaux/status/2073933490513752151",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-5.6 Sol Ultra will be in Codex",
+              "url": "https://news.ycombinator.com/item?id=48799614",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1c16acd83e85",
+      "createdAt": "2026-07-06T04:23:58.438Z",
+      "publishedAt": "2026-07-06T04:23:58.438Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_09a5a9421f16",
+      "type": "signal",
+      "title": "Does Code Cleanliness Affect Coding Agents?",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Does Code Cleanliness Affect Coding Agents?",
+          "url": "https://arxiv.org/abs/2605.20049",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Does Code Cleanliness Affect Coding Agents?",
+          "url": "https://news.ycombinator.com/item?id=48798815",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Does Code Cleanliness Affect Coding Agents?”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (55 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Does Code Cleanliness Affect Coding Agents?",
+              "url": "https://arxiv.org/abs/2605.20049",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Does Code Cleanliness Affect Coding Agents?",
+              "url": "https://news.ycombinator.com/item?id=48798815",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_782663d32d64",
+      "createdAt": "2026-07-06T04:23:58.434Z",
+      "publishedAt": "2026-07-06T04:23:58.435Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d886afaff399",
       "type": "signal",
@@ -6772,176 +6897,6 @@
       "clusterId": "clu_66e572c08095",
       "createdAt": "2026-07-01T15:09:39.703Z",
       "publishedAt": "2026-07-01T15:09:39.703Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7441cdc312a8",
-      "type": "signal",
-      "title": "ZEBRA: Zero-Shot Entropy-Regularized Prompt Learning for Base-to-Novel Generalization in Audio-Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "ZEBRA: Zero-Shot Entropy-Regularized Prompt Learning for Base-to-Novel Generalization in Audio-Language Models",
-          "url": "https://arxiv.org/abs/2606.31587v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ZEBRA: Zero-Shot Entropy-Regularized Prompt Learning for Base-to-Novel Generalization in Audio-Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ZEBRA: Zero-Shot Entropy-Regularized Prompt Learning for Base-to-Novel Generalization in Audio-Language Models",
-              "url": "https://arxiv.org/abs/2606.31587v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5fdb27f72e43",
-      "createdAt": "2026-07-01T15:09:39.698Z",
-      "publishedAt": "2026-07-01T15:09:39.699Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_442eee106aa8",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-07-01",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vite v8.1.2",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.2",
-          "source": "Vite releases"
-        },
-        {
-          "title": "QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents",
-          "url": "https://arxiv.org/abs/2606.32034v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
-          "url": "https://arxiv.org/abs/2606.32032v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
-          "url": "https://arxiv.org/abs/2606.32029v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Generative Skill Composition for LLM Agents",
-          "url": "https://arxiv.org/abs/2606.32025v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
-          "url": "https://arxiv.org/abs/2606.32018v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "ai-papers",
-        "llm",
-        "agents",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 85 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vite v8.1.2 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Generative Skill Composition for LLM Agents — 1 source, importance 0.9, on the AI papers, LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.1.2",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.2",
-              "source": "Vite releases"
-            },
-            {
-              "title": "QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents",
-              "url": "https://arxiv.org/abs/2606.32034v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs",
-              "url": "https://arxiv.org/abs/2606.32032v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors",
-              "url": "https://arxiv.org/abs/2606.32029v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Generative Skill Composition for LLM Agents",
-              "url": "https://arxiv.org/abs/2606.32025v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Automated Background Swapping for Robustness against Spurious Backgrounds",
-              "url": "https://arxiv.org/abs/2606.32018v1",
-              "source": "arXiv AI"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-07-01",
-      "createdAt": "2026-07-01T14:29:40.429Z",
-      "publishedAt": "2026-07-01T14:29:40.430Z",
       "autoPublished": true
     }
   ]
