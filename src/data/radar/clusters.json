@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-06T20:33:16.250Z",
+  "updatedAt": "2026-07-06T22:06:09.336Z",
   "items": [
     {
       "id": "clu_1b39d7571829",
@@ -18,7 +18,7 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-04T21:51:09Z",
       "latestAt": "2026-07-04T21:51:09Z"
     },
@@ -117,7 +117,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-07-05T21:03:06Z",
       "latestAt": "2026-07-05T21:03:06Z"
     },
@@ -198,6 +198,25 @@
       "latestAt": "2026-07-03T21:16:16Z"
     },
     {
+      "id": "clu_032419180738",
+      "title": "OfficeCLI: Office suite for AI agents to read and edit Microsoft Office files",
+      "leadId": "sig_f99d93502f25",
+      "memberIds": [
+        "sig_f99d93502f25"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-06T16:47:44Z",
+      "latestAt": "2026-07-06T16:47:44Z"
+    },
+    {
       "id": "clu_346546f13292",
       "title": "Mark Zuckerberg tells staff that AI agents haven't progressed enough",
       "leadId": "sig_b97dfb6a3918",
@@ -253,25 +272,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-03T15:32:51Z",
       "latestAt": "2026-07-03T15:32:51Z"
-    },
-    {
-      "id": "clu_032419180738",
-      "title": "OfficeCLI: Office suite for AI agents to read and edit Microsoft Office files",
-      "leadId": "sig_f99d93502f25",
-      "memberIds": [
-        "sig_f99d93502f25"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-06T16:47:44Z",
-      "latestAt": "2026-07-06T16:47:44Z"
     },
     {
       "id": "clu_df2e8a220707",
@@ -364,7 +364,7 @@
       ],
       "size": 1,
       "importance": 0.58,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-04T23:25:53Z",
       "latestAt": "2026-07-04T23:25:53Z"
     },
@@ -386,6 +386,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-03T22:35:47Z",
       "latestAt": "2026-07-03T22:35:47Z"
+    },
+    {
+      "id": "clu_4d830dcee999",
+      "title": "Show HN: Pulpie – Models for Cleaning the Web",
+      "leadId": "sig_226974ecd870",
+      "memberIds": [
+        "sig_226974ecd870"
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-06T16:04:27Z",
+      "latestAt": "2026-07-06T16:04:27Z"
     },
     {
       "id": "clu_554b079f925b",
@@ -426,25 +445,6 @@
       "latestAt": "2026-07-03T20:05:27Z"
     },
     {
-      "id": "clu_4d830dcee999",
-      "title": "Show HN: Pulpie – Models for Cleaning the Web",
-      "leadId": "sig_226974ecd870",
-      "memberIds": [
-        "sig_226974ecd870"
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.56,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-07-06T16:04:27Z",
-      "latestAt": "2026-07-06T16:04:27Z"
-    },
-    {
       "id": "clu_15101b2be0a1",
       "title": "Spain's cadastre API is SOAP from 2003, so I built a JSON wrapper (+MCP)",
       "leadId": "sig_52dd18aa3174",
@@ -462,6 +462,25 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-07-05T11:30:14Z",
       "latestAt": "2026-07-05T11:30:14Z"
+    },
+    {
+      "id": "clu_05657a175d80",
+      "title": "Pruning RAG context down to what the answer actually needs",
+      "leadId": "sig_b7aafd694a45",
+      "memberIds": [
+        "sig_b7aafd694a45"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.55,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-06T19:28:24Z",
+      "latestAt": "2026-07-06T19:28:24Z"
     },
     {
       "id": "clu_8604c5b7ceb4",
@@ -587,23 +606,6 @@
       "latestAt": "2026-07-04T06:32:28Z"
     },
     {
-      "id": "clu_68ca550a5378",
-      "title": "Valve open source the Steam Machine e-ink screen so you can make your own",
-      "leadId": "sig_c97e80e2cf93",
-      "memberIds": [
-        "sig_c97e80e2cf93"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T13:01:49Z",
-      "latestAt": "2026-07-03T13:01:49Z"
-    },
-    {
       "id": "clu_2ac744c71d62",
       "title": "Resetting Xbox",
       "leadId": "sig_e571d8d48050",
@@ -667,7 +669,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-05T18:22:00Z",
       "latestAt": "2026-07-05T18:22:00Z"
     },
@@ -806,6 +808,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-03T15:14:55Z",
       "latestAt": "2026-07-03T15:14:55Z"
+    },
+    {
+      "id": "clu_e51173730fc4",
+      "title": "OpenWrt One – Open Hardware Router",
+      "leadId": "sig_d8fcc4a1be8a",
+      "memberIds": [
+        "sig_d8fcc4a1be8a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-06T18:23:12Z",
+      "latestAt": "2026-07-06T18:23:12Z"
     },
     {
       "id": "clu_662eb9478a67",
@@ -1097,11 +1116,11 @@
       "latestAt": "2026-07-03T15:13:43Z"
     },
     {
-      "id": "clu_e51173730fc4",
-      "title": "OpenWrt One – Open Hardware Router",
-      "leadId": "sig_d8fcc4a1be8a",
+      "id": "clu_46a526a8e4b0",
+      "title": "CoMaps – FOSS Offline Maps",
+      "leadId": "sig_71c9d77bcb80",
       "memberIds": [
-        "sig_d8fcc4a1be8a"
+        "sig_71c9d77bcb80"
       ],
       "tags": [],
       "sources": [
@@ -1109,9 +1128,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-06T18:23:12Z",
-      "latestAt": "2026-07-06T18:23:12Z"
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-06T18:55:07Z",
+      "latestAt": "2026-07-06T18:55:07Z"
+    },
+    {
+      "id": "clu_546b795a81b9",
+      "title": "A global workspace in language models",
+      "leadId": "sig_22b32121ee2a",
+      "memberIds": [
+        "sig_22b32121ee2a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-06T17:44:08Z",
+      "latestAt": "2026-07-06T17:44:08Z"
     },
     {
       "id": "clu_d34dcf374d74",
@@ -1398,7 +1434,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-03T22:39:50Z",
       "latestAt": "2026-07-03T22:39:50Z"
     },
@@ -1522,45 +1558,11 @@
       "latestAt": "2026-07-03T15:41:44Z"
     },
     {
-      "id": "clu_f02d41e4dcf9",
-      "title": "PostgreSQL and the OOM Killer: Why We Use Strict Memory Overcommit",
-      "leadId": "sig_895401670e98",
+      "id": "clu_67ea98fa0c6f",
+      "title": "Price per 1M tokens is meaningless",
+      "leadId": "sig_78d2d8e11417",
       "memberIds": [
-        "sig_895401670e98"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T13:00:31Z",
-      "latestAt": "2026-07-03T13:00:31Z"
-    },
-    {
-      "id": "clu_5d478ad9d5d1",
-      "title": "The Fall and Rise of Screwworm",
-      "leadId": "sig_3692d70ce4d8",
-      "memberIds": [
-        "sig_3692d70ce4d8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T12:58:47Z",
-      "latestAt": "2026-07-03T12:58:47Z"
-    },
-    {
-      "id": "clu_546b795a81b9",
-      "title": "A global workspace in language models",
-      "leadId": "sig_22b32121ee2a",
-      "memberIds": [
-        "sig_22b32121ee2a"
+        "sig_78d2d8e11417"
       ],
       "tags": [],
       "sources": [
@@ -1568,9 +1570,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-06T17:44:08Z",
-      "latestAt": "2026-07-06T17:44:08Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-07-06T19:43:36Z",
+      "latestAt": "2026-07-06T19:43:36Z"
+    },
+    {
+      "id": "clu_dd2841073a6e",
+      "title": "Linux on the Atari Jaguar. No, really.",
+      "leadId": "sig_44155cf28255",
+      "memberIds": [
+        "sig_44155cf28255"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-06T18:35:54Z",
+      "latestAt": "2026-07-06T18:35:54Z"
     },
     {
       "id": "clu_528502239b13",
@@ -1588,6 +1607,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-07-06T15:53:24Z",
       "latestAt": "2026-07-06T15:53:24Z"
+    },
+    {
+      "id": "clu_cb50dfc7e5fc",
+      "title": "CS2 Fog Of War: Server-sided anti-wallhack occlusion culling for CS2 servers",
+      "leadId": "sig_60b277f204c4",
+      "memberIds": [
+        "sig_60b277f204c4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-06T15:23:34Z",
+      "latestAt": "2026-07-06T15:23:34Z"
     },
     {
       "id": "clu_3da0969662c9",
@@ -1891,7 +1927,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-04T16:54:02Z",
       "latestAt": "2026-07-04T16:54:02Z"
     },
@@ -2049,28 +2085,11 @@
       "latestAt": "2026-07-03T15:08:56Z"
     },
     {
-      "id": "clu_e343e3999750",
-      "title": "Zuckerberg 'Admits' Meta's Layoffs Were Ineffective",
-      "leadId": "sig_ed1f58744348",
+      "id": "clu_7e263759eb1c",
+      "title": "Learning to code is still worthwhile",
+      "leadId": "sig_7caf8d4da7da",
       "memberIds": [
-        "sig_ed1f58744348"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T12:54:53Z",
-      "latestAt": "2026-07-03T12:54:53Z"
-    },
-    {
-      "id": "clu_46a526a8e4b0",
-      "title": "CoMaps – FOSS Offline Maps",
-      "leadId": "sig_71c9d77bcb80",
-      "memberIds": [
-        "sig_71c9d77bcb80"
+        "sig_7caf8d4da7da"
       ],
       "tags": [],
       "sources": [
@@ -2078,9 +2097,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-06T18:55:07Z",
-      "latestAt": "2026-07-06T18:55:07Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-06T20:59:54Z",
+      "latestAt": "2026-07-06T20:59:54Z"
+    },
+    {
+      "id": "clu_13518041cbac",
+      "title": "Python 3.14 compiled to metal – no interpreter",
+      "leadId": "sig_1d520b46d00e",
+      "memberIds": [
+        "sig_1d520b46d00e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-06T19:40:22Z",
+      "latestAt": "2026-07-06T19:40:22Z"
     },
     {
       "id": "clu_cf2abd500bd1",
@@ -2098,6 +2134,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-07-06T18:24:34Z",
       "latestAt": "2026-07-06T18:24:34Z"
+    },
+    {
+      "id": "clu_57dda0a468ee",
+      "title": "Januscape: Guest-to-Host Escape in KVM/x86 [CVE-2026-53359]",
+      "leadId": "sig_623c62e0edc4",
+      "memberIds": [
+        "sig_623c62e0edc4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-06T17:35:03Z",
+      "latestAt": "2026-07-06T17:35:03Z"
     },
     {
       "id": "clu_e30f25b7c2dc",
@@ -2149,23 +2202,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-07-06T15:30:08Z",
       "latestAt": "2026-07-06T15:30:08Z"
-    },
-    {
-      "id": "clu_cb50dfc7e5fc",
-      "title": "CS2 Fog Of War: Server-sided anti-wallhack occlusion culling for CS2 servers",
-      "leadId": "sig_60b277f204c4",
-      "memberIds": [
-        "sig_60b277f204c4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-06T15:23:34Z",
-      "latestAt": "2026-07-06T15:23:34Z"
     },
     {
       "id": "clu_ca590c04c3a6",
@@ -2299,7 +2335,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-07-05T16:11:08Z",
       "latestAt": "2026-07-05T16:11:08Z"
     },
@@ -2593,74 +2629,6 @@
       "latestAt": "2026-07-03T14:49:44Z"
     },
     {
-      "id": "clu_17af822bcad1",
-      "title": "Behind the scenes with the Midjourney scanner [video]",
-      "leadId": "sig_6f2390c0c00c",
-      "memberIds": [
-        "sig_6f2390c0c00c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T13:21:33Z",
-      "latestAt": "2026-07-03T13:21:33Z"
-    },
-    {
-      "id": "clu_9146206db1ce",
-      "title": "Hackers shoveled snow for company, were rewarded with network admin access",
-      "leadId": "sig_e7204fa6406b",
-      "memberIds": [
-        "sig_e7204fa6406b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-03T13:19:46Z",
-      "latestAt": "2026-07-03T13:19:46Z"
-    },
-    {
-      "id": "clu_dd2841073a6e",
-      "title": "Linux on the Atari Jaguar. No, really.",
-      "leadId": "sig_44155cf28255",
-      "memberIds": [
-        "sig_44155cf28255"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-06T18:35:54Z",
-      "latestAt": "2026-07-06T18:35:54Z"
-    },
-    {
-      "id": "clu_57dda0a468ee",
-      "title": "Januscape: Guest-to-Host Escape in KVM/x86 [CVE-2026-53359]",
-      "leadId": "sig_623c62e0edc4",
-      "memberIds": [
-        "sig_623c62e0edc4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-06T17:35:03Z",
-      "latestAt": "2026-07-06T17:35:03Z"
-    },
-    {
       "id": "clu_9c8ef78a54b2",
       "title": "Big Tech Has Suddenly Flipped on the AI Jobs Wipeout Scenario",
       "leadId": "sig_dda37a3b26bc",
@@ -2775,7 +2743,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-05T20:24:31Z",
       "latestAt": "2026-07-05T20:24:31Z"
     },
@@ -2965,40 +2933,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-07-03T14:28:33Z",
       "latestAt": "2026-07-03T14:28:33Z"
-    },
-    {
-      "id": "clu_67ea98fa0c6f",
-      "title": "Price per 1M tokens is meaningless",
-      "leadId": "sig_78d2d8e11417",
-      "memberIds": [
-        "sig_78d2d8e11417"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-06T19:43:36Z",
-      "latestAt": "2026-07-06T19:43:36Z"
-    },
-    {
-      "id": "clu_13518041cbac",
-      "title": "Python 3.14 compiled to metal – no interpreter",
-      "leadId": "sig_1d520b46d00e",
-      "memberIds": [
-        "sig_1d520b46d00e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-06T19:40:22Z",
-      "latestAt": "2026-07-06T19:40:22Z"
     },
     {
       "id": "clu_6f641fa0eadd",
@@ -3370,7 +3304,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-07-04T16:37:05Z",
       "latestAt": "2026-07-04T16:37:05Z"
     },
@@ -3387,7 +3321,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-07-04T14:02:59Z",
       "latestAt": "2026-07-04T14:02:59Z"
     },
@@ -3424,23 +3358,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-04T11:39:01Z",
       "latestAt": "2026-07-04T11:39:01Z"
-    },
-    {
-      "id": "clu_63fce3ddc260",
-      "title": "Anatomy of Persistent Memory's 3 Layers: Comparing ContextNest, Mem0 and Zep",
-      "leadId": "sig_2e89ed19a21b",
-      "memberIds": [
-        "sig_2e89ed19a21b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-03T14:27:21Z",
-      "latestAt": "2026-07-03T14:27:21Z"
     },
     {
       "id": "clu_903cc1bea32d",
@@ -3645,6 +3562,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-03T19:28:10Z",
       "latestAt": "2026-07-03T19:28:10Z"
+    },
+    {
+      "id": "clu_7a99bd85af17",
+      "title": "DOGE Shrank the Payroll, Not the Deficit",
+      "leadId": "sig_1b9716d7b344",
+      "memberIds": [
+        "sig_1b9716d7b344"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-06T21:01:51Z",
+      "latestAt": "2026-07-06T21:01:51Z"
     },
     {
       "id": "clu_0cf358c4514d",
@@ -3885,23 +3819,6 @@
       "latestAt": "2026-07-03T16:37:26Z"
     },
     {
-      "id": "clu_a824531dcd8e",
-      "title": "Heuristics for lab robotics, and where its future may go",
-      "leadId": "sig_49ed3d046d7f",
-      "memberIds": [
-        "sig_49ed3d046d7f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-03T14:20:39Z",
-      "latestAt": "2026-07-03T14:20:39Z"
-    },
-    {
       "id": "clu_ff70d80c0d2a",
       "title": "Study: ultra-black coating could reduce satellite light pollution",
       "leadId": "sig_6cb112401777",
@@ -4038,6 +3955,23 @@
       "latestAt": "2026-07-04T18:51:13Z"
     },
     {
+      "id": "clu_af8ca77dbffa",
+      "title": "The LLVM Compiler Infrastructure",
+      "leadId": "sig_e3c239bd0c69",
+      "memberIds": [
+        "sig_e3c239bd0c69"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-04T06:43:29Z",
+      "latestAt": "2026-07-04T06:43:29Z"
+    },
+    {
       "id": "clu_ea94eae99197",
       "title": "Disputing the Declaration of Independence",
       "leadId": "sig_c6f63a8bc7eb",
@@ -4104,6 +4038,74 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-07-03T19:49:56Z",
       "latestAt": "2026-07-03T19:49:56Z"
+    },
+    {
+      "id": "clu_2a6bf77f6980",
+      "title": "Titan's Resources and Their Utilization",
+      "leadId": "sig_a8fefbfaf063",
+      "memberIds": [
+        "sig_a8fefbfaf063"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-06T21:39:04Z",
+      "latestAt": "2026-07-06T21:39:04Z"
+    },
+    {
+      "id": "clu_d3e49c715fbd",
+      "title": "AI: The ROI Runway Could Be Long Outside the Tech Sector",
+      "leadId": "sig_17011e8826fc",
+      "memberIds": [
+        "sig_17011e8826fc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-06T21:09:23Z",
+      "latestAt": "2026-07-06T21:09:23Z"
+    },
+    {
+      "id": "clu_f99c049136bc",
+      "title": "Taiganet.com, Home of the WS4000 Simulator",
+      "leadId": "sig_16d6a5606f4e",
+      "memberIds": [
+        "sig_16d6a5606f4e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-06T21:06:24Z",
+      "latestAt": "2026-07-06T21:06:24Z"
+    },
+    {
+      "id": "clu_4660614d32c7",
+      "title": "GLM 5.2 and the coming AI margin collapse",
+      "leadId": "sig_3008d8a91638",
+      "memberIds": [
+        "sig_3008d8a91638"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-06T20:14:55Z",
+      "latestAt": "2026-07-06T20:14:55Z"
     },
     {
       "id": "clu_1ceaf2540331",
