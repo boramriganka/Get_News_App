@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-07-06T22:22:43.518Z",
+  "updatedAt": "2026-07-07T00:17:16.218Z",
   "items": [
+    {
+      "id": "post_3249e94795a7",
+      "type": "signal",
+      "title": "Ternlight – 7 MB embedding model that runs in browser (WASM)",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Ternlight – 7 MB embedding model that runs in browser (WASM)",
+          "url": "https://ternlight-demo.vercel.app/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Ternlight – 7 MB embedding model that runs in browser (WASM)",
+          "url": "https://news.ycombinator.com/item?id=48811644",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ternlight – 7 MB embedding model that runs in browser (WASM)”. The radar grouped this as a single-source story from Hacker News on the Browser internals, AI papers beat. It is drawing attention on Hacker News (7 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ternlight – 7 MB embedding model that runs in browser (WASM)",
+              "url": "https://ternlight-demo.vercel.app/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Ternlight – 7 MB embedding model that runs in browser (WASM)",
+              "url": "https://news.ycombinator.com/item?id=48811644",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b483fff4e5b5",
+      "createdAt": "2026-07-07T00:17:16.214Z",
+      "publishedAt": "2026-07-07T00:17:16.215Z",
+      "autoPublished": true
+    },
     {
       "id": "post_49f302a625f0",
       "type": "signal",
@@ -6954,57 +7018,6 @@
       "clusterId": "clu_34fb6430b2c0",
       "createdAt": "2026-07-01T17:46:22.533Z",
       "publishedAt": "2026-07-01T17:46:22.533Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_025669f577f3",
-      "type": "signal",
-      "title": "FedLAB: Traceable Semantic Codebooks for Federated Multimodal Graph Foundation Learning",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "FedLAB: Traceable Semantic Codebooks for Federated Multimodal Graph Foundation Learning",
-          "url": "https://arxiv.org/abs/2606.32016v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “FedLAB: Traceable Semantic Codebooks for Federated Multimodal Graph Foundation Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "FedLAB: Traceable Semantic Codebooks for Federated Multimodal Graph Foundation Learning",
-              "url": "https://arxiv.org/abs/2606.32016v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_563dd65c7b24",
-      "createdAt": "2026-07-01T17:46:22.533Z",
-      "publishedAt": "2026-07-01T17:46:22.534Z",
       "autoPublished": true
     }
   ]
