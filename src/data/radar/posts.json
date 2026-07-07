@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-07-07T15:10:27.155Z",
+  "updatedAt": "2026-07-07T16:05:39.504Z",
   "items": [
+    {
+      "id": "post_fe86773cf1ac",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-07",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "LLM-as-a-Verifier: A General-Purpose Verification Framework",
+          "url": "https://arxiv.org/abs/2607.05391v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation",
+          "url": "https://arxiv.org/abs/2607.05382v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents",
+          "url": "https://arxiv.org/abs/2607.05378v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation",
+          "url": "https://arxiv.org/abs/2607.05377v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks",
+          "url": "https://arxiv.org/abs/2607.05369v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "REDDIT: Correcting Model-Generated Timestamp Drift in ASR without Forgetting via Replay-Based Distribution Editing",
+          "url": "https://arxiv.org/abs/2607.05364v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 79 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "LLM-as-a-Verifier: A General-Purpose Verification Framework — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LLM-as-a-Verifier: A General-Purpose Verification Framework",
+              "url": "https://arxiv.org/abs/2607.05391v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation",
+              "url": "https://arxiv.org/abs/2607.05382v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "CompactionRL: Reinforcement Learning with Context Compaction for Long-Horizon Agents",
+              "url": "https://arxiv.org/abs/2607.05378v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Cortex: A Bidirectionally Aligned Embodied Agent Framework for Long-horizon Manipulation",
+              "url": "https://arxiv.org/abs/2607.05377v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks",
+              "url": "https://arxiv.org/abs/2607.05369v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "REDDIT: Correcting Model-Generated Timestamp Drift in ASR without Forgetting via Replay-Based Distribution Editing",
+              "url": "https://arxiv.org/abs/2607.05364v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-07",
+      "createdAt": "2026-07-07T16:05:39.502Z",
+      "publishedAt": "2026-07-07T16:05:39.504Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5a0ca6ba3ef9",
       "type": "signal",
@@ -6975,57 +7088,6 @@
       "clusterId": "clu_0c25cc197caf",
       "createdAt": "2026-07-01T21:43:08.351Z",
       "publishedAt": "2026-07-01T21:43:08.352Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c3c733838651",
-      "type": "signal",
-      "title": "Claude Fable 5 access restored on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Claude Fable 5 access restored on AI Gateway",
-          "url": "https://vercel.com/changelog/claude-fable-5-access-restored-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Claude Fable 5 access restored on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude Fable 5 access restored on AI Gateway",
-              "url": "https://vercel.com/changelog/claude-fable-5-access-restored-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e1bfe1e86a7a",
-      "createdAt": "2026-07-01T20:46:04.067Z",
-      "publishedAt": "2026-07-01T20:46:04.067Z",
       "autoPublished": true
     }
   ]
