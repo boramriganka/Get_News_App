@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-08T14:35:33.390Z",
+  "updatedAt": "2026-07-08T15:52:17.639Z",
   "items": [
+    {
+      "id": "post_3467c32ab74a",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-08",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion",
+          "url": "https://arxiv.org/abs/2607.06546v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs",
+          "url": "https://arxiv.org/abs/2607.06540v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "The Large Cancer Assistant (LCA): A Model-Agnostic Orchestration Framework for Scalable Clinical Decision Support in Oncology",
+          "url": "https://arxiv.org/abs/2607.06531v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "RSF-GLLM: Bridging the Semantic Gap in Multi-Hop Knowledge Graph QA via Recurrent Soft-Flow and Decoupled LLM Generation",
+          "url": "https://arxiv.org/abs/2607.06527v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "DepthWeave-KV: Token-Adaptive Cross-Layer Residual Factorization for Long-Context KV Cache Compression",
+          "url": "https://arxiv.org/abs/2607.06523v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "FreqDepthKV: Frequency-Guided Depth Sharing for Robust KV Cache Compression in Long-Context LLM Inference",
+          "url": "https://arxiv.org/abs/2607.06519v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "performance",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 81 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "The Large Cancer Assistant (LCA): A Model-Agnostic Orchestration Framework for Scalable Clinical Decision Support in… — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "RSF-GLLM: Bridging the Semantic Gap in Multi-Hop Knowledge Graph QA via Recurrent Soft-Flow and Decoupled LLM Generation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "DepthWeave-KV: Token-Adaptive Cross-Layer Residual Factorization for Long-Context KV Cache Compression — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion",
+              "url": "https://arxiv.org/abs/2607.06546v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Hierarchical Acoustic-Semantic Modeling: Modality Separation and Semantic Coherence for Full-Duplex SLMs",
+              "url": "https://arxiv.org/abs/2607.06540v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "The Large Cancer Assistant (LCA): A Model-Agnostic Orchestration Framework for Scalable Clinical Decision Support in Oncology",
+              "url": "https://arxiv.org/abs/2607.06531v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "RSF-GLLM: Bridging the Semantic Gap in Multi-Hop Knowledge Graph QA via Recurrent Soft-Flow and Decoupled LLM Generation",
+              "url": "https://arxiv.org/abs/2607.06527v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "DepthWeave-KV: Token-Adaptive Cross-Layer Residual Factorization for Long-Context KV Cache Compression",
+              "url": "https://arxiv.org/abs/2607.06523v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "FreqDepthKV: Frequency-Guided Depth Sharing for Robust KV Cache Compression in Long-Context LLM Inference",
+              "url": "https://arxiv.org/abs/2607.06519v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-08",
+      "createdAt": "2026-07-08T15:52:17.637Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"clinical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_7e85cbd91471",
       "type": "signal",
@@ -7006,60 +7122,6 @@
       "clusterId": "clu_e8f8878ce08e",
       "createdAt": "2026-07-02T17:59:38.928Z",
       "publishedAt": "2026-07-02T17:59:38.929Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c04405c1d864",
-      "type": "signal",
-      "title": "Right in the Right Way: LM Training with Verifiable Rewards and Human Demonstrations",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Right in the Right Way: LM Training with Verifiable Rewards and Human Demonstrations",
-          "url": "https://arxiv.org/abs/2607.01181v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Right in the Right Way: LM Training with Verifiable Rewards and Human Demonstrations”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Right in the Right Way: LM Training with Verifiable Rewards and Human Demonstrations",
-              "url": "https://arxiv.org/abs/2607.01181v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ea02c54133d6",
-      "createdAt": "2026-07-02T15:27:25.506Z",
-      "publishedAt": "2026-07-02T15:27:25.506Z",
       "autoPublished": true
     }
   ]
