@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-09T16:08:10.057Z",
+  "updatedAt": "2026-07-09T16:12:57.931Z",
   "items": [
+    {
+      "id": "post_a60ee82b7d25",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-09",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.1.4",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.4",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Automating cross-repo documentation with GitHub Agentic Workflows",
+          "url": "https://github.blog/ai-and-ml/github-copilot/automating-cross-repo-documentation-with-github-agentic-workflows",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "The Key to Going Linear: Analysis-Driven Transformer Linearization",
+          "url": "https://arxiv.org/abs/2607.07706v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "From Noisy Traces to Root Causes: Structural Trajectory Analysis and Causal Extraction for Agent Optimization",
+          "url": "https://arxiv.org/abs/2607.07702v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Breaking Database Lock-in: Agentic Regeneration of High Performance Storage Readers for Database Bypass",
+          "url": "https://arxiv.org/abs/2607.07696v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Institutional Red-Teaming: Deployment Rules, Not Just Models, Causally Shape Multi-Agent AI Safety",
+          "url": "https://arxiv.org/abs/2607.07695v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "agents",
+        "ai-papers",
+        "llm",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 75 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.1.4 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Automating cross-repo documentation with GitHub Agentic Workflows — 1 source, importance 0.93, on the Developer productivity, AI agents beat.",
+            "The Key to Going Linear: Analysis-Driven Transformer Linearization — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "From Noisy Traces to Root Causes: Structural Trajectory Analysis and Causal Extraction for Agent Optimization — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Breaking Database Lock-in: Agentic Regeneration of High Performance Storage Readers for Database Bypass — 1 source, importance 0.9, on the AI papers, Frontend performance beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.1.4",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.4",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Automating cross-repo documentation with GitHub Agentic Workflows",
+              "url": "https://github.blog/ai-and-ml/github-copilot/automating-cross-repo-documentation-with-github-agentic-workflows",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "The Key to Going Linear: Analysis-Driven Transformer Linearization",
+              "url": "https://arxiv.org/abs/2607.07706v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "From Noisy Traces to Root Causes: Structural Trajectory Analysis and Causal Extraction for Agent Optimization",
+              "url": "https://arxiv.org/abs/2607.07702v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Breaking Database Lock-in: Agentic Regeneration of High Performance Storage Readers for Database Bypass",
+              "url": "https://arxiv.org/abs/2607.07696v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Institutional Red-Teaming: Deployment Rules, Not Just Models, Causally Shape Multi-Agent AI Safety",
+              "url": "https://arxiv.org/abs/2607.07695v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-09",
+      "createdAt": "2026-07-09T16:12:57.929Z",
+      "publishedAt": "2026-07-09T16:12:57.931Z",
+      "autoPublished": true
+    },
     {
       "id": "post_51b8b64a0e7d",
       "type": "signal",
@@ -7008,120 +7124,6 @@
       "clusterId": "clu_60be6bd8d32a",
       "createdAt": "2026-07-03T17:42:33.280Z",
       "publishedAt": "2026-07-03T17:42:33.280Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_795ae018c252",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-07-03",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
-          "url": "https://arxiv.org/abs/2607.02512v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Distributed Attacks in Persistent-State AI Control",
-          "url": "https://arxiv.org/abs/2607.02514v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning",
-          "url": "https://arxiv.org/abs/2607.02513v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Online Safety Monitoring for LLMs",
-          "url": "https://arxiv.org/abs/2607.02510v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "ReContext: Recursive Evidence Replay as LLM Harness for Long-Context Reasoning",
-          "url": "https://arxiv.org/abs/2607.02509v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates",
-          "url": "https://arxiv.org/abs/2607.02507v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 72 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Program-as-Weights: A Programming Paradigm for Fuzzy Functions — 2 sources, importance 0.9, on the AI papers, LLMs beat.",
-            "Distributed Attacks in Persistent-State AI Control — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
-            "LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Online Safety Monitoring for LLMs — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "ReContext: Recursive Evidence Replay as LLM Harness for Long-Context Reasoning — 1 source, importance 0.9, on the AI papers, LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
-              "url": "https://arxiv.org/abs/2607.02512v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Distributed Attacks in Persistent-State AI Control",
-              "url": "https://arxiv.org/abs/2607.02514v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning",
-              "url": "https://arxiv.org/abs/2607.02513v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Online Safety Monitoring for LLMs",
-              "url": "https://arxiv.org/abs/2607.02510v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "ReContext: Recursive Evidence Replay as LLM Harness for Long-Context Reasoning",
-              "url": "https://arxiv.org/abs/2607.02509v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates",
-              "url": "https://arxiv.org/abs/2607.02507v1",
-              "source": "arXiv AI"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-07-03",
-      "createdAt": "2026-07-03T15:35:14.253Z",
-      "publishedAt": "2026-07-03T15:35:14.255Z",
       "autoPublished": true
     }
   ]
