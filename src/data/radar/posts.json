@@ -1,6 +1,208 @@
 {
-  "updatedAt": "2026-07-09T18:06:57.931Z",
+  "updatedAt": "2026-07-09T20:01:08.861Z",
   "items": [
+    {
+      "id": "post_f18330b87634",
+      "type": "signal",
+      "title": "GPT 5.6 Sol, Luna, and Terra now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "GPT 5.6 Sol, Luna, and Terra now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gpt-5-6-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “GPT 5.6 Sol, Luna, and Terra now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT 5.6 Sol, Luna, and Terra now available on AI Gateway",
+              "url": "https://vercel.com/changelog/gpt-5-6-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bc08270a1576",
+      "createdAt": "2026-07-09T20:01:08.861Z",
+      "publishedAt": "2026-07-09T20:01:08.861Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e37aafe3ef53",
+      "type": "signal",
+      "title": "Selective Timestep Weighting and Advantage-Based Replay for Sample-Efficient Diffusion RLHF",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Selective Timestep Weighting and Advantage-Based Replay for Sample-Efficient Diffusion RLHF",
+          "url": "https://arxiv.org/abs/2607.07693v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Selective Timestep Weighting and Advantage-Based Replay for Sample-Efficient Diffusion RLHF”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Selective Timestep Weighting and Advantage-Based Replay for Sample-Efficient Diffusion RLHF",
+              "url": "https://arxiv.org/abs/2607.07693v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_68b56b6a0b25",
+      "createdAt": "2026-07-09T20:01:08.861Z",
+      "publishedAt": "2026-07-09T20:01:08.861Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a2fc9a4e02f0",
+      "type": "signal",
+      "title": "Muse Spark 1.1 is now available on AI Gateway",
+      "dek": "Signal note · 3 sources · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Muse Spark 1.1 is now available on AI Gateway",
+          "url": "https://vercel.com/changelog/muse-spark-1-1-is-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Introducing Muse Spark 1.1",
+          "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/?_fb_noscript=1",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Introducing Muse Spark 1.1",
+          "url": "https://news.ycombinator.com/item?id=48846184",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Muse Spark 1.1",
+          "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Muse Spark 1.1",
+          "url": "https://news.ycombinator.com/item?id=48846184",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Muse Spark 1.1 is now available on AI Gateway”. The radar grouped this as 3 related items across 2 sources on the LLMs, AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Muse Spark 1.1 is now available on AI Gateway",
+              "url": "https://vercel.com/changelog/muse-spark-1-1-is-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Introducing Muse Spark 1.1",
+              "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/?_fb_noscript=1",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Introducing Muse Spark 1.1",
+              "url": "https://news.ycombinator.com/item?id=48846184",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Muse Spark 1.1",
+              "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Muse Spark 1.1",
+              "url": "https://news.ycombinator.com/item?id=48846184",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fbf5d0aa1457",
+      "createdAt": "2026-07-09T20:01:08.855Z",
+      "publishedAt": "2026-07-09T20:01:08.857Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ea7ea3e8b5e2",
       "type": "signal",
@@ -6923,191 +7125,6 @@
       "clusterId": "clu_4d198ffdff80",
       "createdAt": "2026-07-03T21:19:48.894Z",
       "publishedAt": "2026-07-03T21:19:48.895Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b5167e22414f",
-      "type": "signal",
-      "title": "Show HN: TaskPeace – a task queue my AI coding agents pull work from over MCP",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: TaskPeace – a task queue my AI coding agents pull work from over MCP",
-          "url": "https://taskpeace.com/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: TaskPeace – a task queue my AI coding agents pull work from over MCP",
-          "url": "https://news.ycombinator.com/item?id=48775484",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: TaskPeace – a task queue my AI coding agents pull work from over MCP”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (3 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: TaskPeace – a task queue my AI coding agents pull work from over MCP",
-              "url": "https://taskpeace.com/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: TaskPeace – a task queue my AI coding agents pull work from over MCP",
-              "url": "https://news.ycombinator.com/item?id=48775484",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_305733a1886d",
-      "createdAt": "2026-07-03T19:43:41.433Z",
-      "publishedAt": "2026-07-03T19:43:41.433Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f0cce05d4d66",
-      "type": "signal",
-      "title": "Show HN: ctx – Search the coding agent history already on your machine",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: ctx – Search the coding agent history already on your machine",
-          "url": "https://github.com/ctxrs/ctx",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: ctx – Search the coding agent history already on your machine",
-          "url": "https://news.ycombinator.com/item?id=48763462",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: ctx – Search the coding agent history already on your machine”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (37 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: ctx – Search the coding agent history already on your machine",
-              "url": "https://github.com/ctxrs/ctx",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: ctx – Search the coding agent history already on your machine",
-              "url": "https://news.ycombinator.com/item?id=48763462",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_29fa9f9887b4",
-      "createdAt": "2026-07-03T19:43:41.432Z",
-      "publishedAt": "2026-07-03T19:43:41.432Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_30789cfcc33f",
-      "type": "signal",
-      "title": "eve Agent Runs now available in the Vercel MCP and CLI",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "eve Agent Runs now available in the Vercel MCP and CLI",
-          "url": "https://vercel.com/changelog/eve-agent-runs-vercel-mcp-cli",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “eve Agent Runs now available in the Vercel MCP and CLI”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "eve Agent Runs now available in the Vercel MCP and CLI",
-              "url": "https://vercel.com/changelog/eve-agent-runs-vercel-mcp-cli",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c02c02566eeb",
-      "createdAt": "2026-07-03T19:43:41.427Z",
-      "publishedAt": "2026-07-03T19:43:41.428Z",
       "autoPublished": true
     }
   ]
