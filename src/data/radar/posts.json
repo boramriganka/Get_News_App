@@ -1,6 +1,188 @@
 {
-  "updatedAt": "2026-07-10T15:59:59.633Z",
+  "updatedAt": "2026-07-10T17:04:11.971Z",
   "items": [
+    {
+      "id": "post_7923c65b2e96",
+      "type": "signal",
+      "title": "Resample or Reroute? Budget-Aware Test-Time Model Selection for Large Language Models",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Resample or Reroute? Budget-Aware Test-Time Model Selection for Large Language Models",
+          "url": "https://arxiv.org/abs/2607.08665v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Resample or Reroute? Budget-Aware Test-Time Model Selection for Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Resample or Reroute? Budget-Aware Test-Time Model Selection for Large Language Models",
+              "url": "https://arxiv.org/abs/2607.08665v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1cb0d6544803",
+      "createdAt": "2026-07-10T17:04:11.970Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"election\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_d0180ddaeb02",
+      "type": "signal",
+      "title": "Agentic test processes, LLM benchmarks, and other notes on agentic coding fr",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Agentic test processes, LLM benchmarks, and other notes on agentic coding fr",
+          "url": "https://danluu.com/ai-coding",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Agentic test processes, LLM benchmarks, and other notes on agentic coding fr",
+          "url": "https://news.ycombinator.com/item?id=48836951",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Agentic test processes, LLM benchmarks, and other notes on agentic coding fr”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents, AI papers beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Agentic test processes, LLM benchmarks, and other notes on agentic coding fr",
+              "url": "https://danluu.com/ai-coding",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Agentic test processes, LLM benchmarks, and other notes on agentic coding fr",
+              "url": "https://news.ycombinator.com/item?id=48836951",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_eea26fd36467",
+      "createdAt": "2026-07-10T17:04:11.970Z",
+      "publishedAt": "2026-07-10T17:04:11.971Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_22855041c166",
+      "type": "signal",
+      "title": "Better tools made Copilot code review worse. Here’s how we actually improved it.",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Better tools made Copilot code review worse. Here’s how we actually improved it.",
+          "url": "https://github.blog/ai-and-ml/github-copilot/better-tools-made-copilot-code-review-worse-heres-how-we-actually-improved-it",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “Better tools made Copilot code review worse. Here’s how we actually improved it.”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Better tools made Copilot code review worse. Here’s how we actually improved it.",
+              "url": "https://github.blog/ai-and-ml/github-copilot/better-tools-made-copilot-code-review-worse-heres-how-we-actually-improved-it",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_deaccfdc56a5",
+      "createdAt": "2026-07-10T17:04:11.964Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"Better tools made Copilot code review worse. Here’s how we actually improved it.\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_03baeae35707",
       "type": "briefing",
@@ -6979,241 +7161,6 @@
       "clusterId": "clu_b289068f7140",
       "createdAt": "2026-07-04T16:13:07.010Z",
       "publishedAt": "2026-07-04T16:13:07.011Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_160b375f44f0",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-07-04",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Jamesob's guide to running SOTA LLMs locally",
-          "url": "https://github.com/jamesob/local-llm",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Agentic coding notes from Galapagos Island",
-          "url": "https://danluu.com/ai-coding",
-          "source": "Hacker News"
-        },
-        {
-          "title": "New serious vulnerabilities spiked around release of Claude Mythos Preview",
-          "url": "https://epoch.ai/data-insights/cve-severity-spike",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Claude, please stop trying to memorize random crap",
-          "url": "https://12gramsofcarbon.com/p/agentics-memorizing-session-transcripts",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Mcpsnoop – Wireshark for MCP (transparent proxy and live TUI)",
-          "url": "https://github.com/kerlenton/mcpsnoop",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Dispersion loss counteracts embedding condensation in small language models",
-          "url": "https://chenliu-1996.github.io/projects/LM-Dispersion",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 58 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Jamesob's guide to running SOTA LLMs locally — 1 source, importance 0.65, on the LLMs beat.",
-            "Agentic coding notes from Galapagos Island — 1 source, importance 0.63, on the AI agents beat.",
-            "New serious vulnerabilities spiked around release of Claude Mythos Preview — 1 source, importance 0.63, on the LLMs beat.",
-            "Claude, please stop trying to memorize random crap — 1 source, importance 0.62, on the LLMs beat.",
-            "Show HN: Mcpsnoop – Wireshark for MCP (transparent proxy and live TUI) — 1 source, importance 0.61, on the AI agents beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Jamesob's guide to running SOTA LLMs locally",
-              "url": "https://github.com/jamesob/local-llm",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Agentic coding notes from Galapagos Island",
-              "url": "https://danluu.com/ai-coding",
-              "source": "Hacker News"
-            },
-            {
-              "title": "New serious vulnerabilities spiked around release of Claude Mythos Preview",
-              "url": "https://epoch.ai/data-insights/cve-severity-spike",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Claude, please stop trying to memorize random crap",
-              "url": "https://12gramsofcarbon.com/p/agentics-memorizing-session-transcripts",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Mcpsnoop – Wireshark for MCP (transparent proxy and live TUI)",
-              "url": "https://github.com/kerlenton/mcpsnoop",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Dispersion loss counteracts embedding condensation in small language models",
-              "url": "https://chenliu-1996.github.io/projects/LM-Dispersion",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-07-04",
-      "createdAt": "2026-07-04T14:51:06.010Z",
-      "publishedAt": "2026-07-04T14:51:06.011Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_690c7396a1e5",
-      "type": "signal",
-      "title": "14× faster embeddings: how we rebuilt the ONNX path in Manticore",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "14× faster embeddings: how we rebuilt the ONNX path in Manticore",
-          "url": "https://manticoresearch.com/blog/onnx-embeddings-speedup",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: 14× faster embeddings: how we rebuilt the ONNX path in Manticore",
-          "url": "https://news.ycombinator.com/item?id=48770477",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “14× faster embeddings: how we rebuilt the ONNX path in Manticore”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (65 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "14× faster embeddings: how we rebuilt the ONNX path in Manticore",
-              "url": "https://manticoresearch.com/blog/onnx-embeddings-speedup",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: 14× faster embeddings: how we rebuilt the ONNX path in Manticore",
-              "url": "https://news.ycombinator.com/item?id=48770477",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b66d7b24d2a2",
-      "createdAt": "2026-07-04T14:43:36.147Z",
-      "publishedAt": "2026-07-04T14:43:36.148Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2aaeee09f5ca",
-      "type": "signal",
-      "title": "Gemini Code Assist will be shut down on July 17",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Gemini Code Assist will be shut down on July 17",
-          "url": "https://docs.cloud.google.com/gemini/docs/code-review/review-repo-code",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Gemini Code Assist will be shut down on July 17",
-          "url": "https://news.ycombinator.com/item?id=48774429",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Gemini Code Assist will be shut down on July 17”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (49 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Gemini Code Assist will be shut down on July 17",
-              "url": "https://docs.cloud.google.com/gemini/docs/code-review/review-repo-code",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Gemini Code Assist will be shut down on July 17",
-              "url": "https://news.ycombinator.com/item?id=48774429",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1b1cab00cb02",
-      "createdAt": "2026-07-04T14:43:36.146Z",
-      "publishedAt": "2026-07-04T14:43:36.147Z",
       "autoPublished": true
     }
   ]
