@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-11T19:51:25.417Z",
+  "updatedAt": "2026-07-11T20:59:14.944Z",
   "items": [
     {
       "id": "clu_deaccfdc56a5",
@@ -529,7 +529,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-07-08T17:24:43.000Z",
       "latestAt": "2026-07-08T17:24:43.000Z"
     },
@@ -593,6 +593,26 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-07-08T21:30:09Z",
       "latestAt": "2026-07-08T21:30:09Z"
+    },
+    {
+      "id": "clu_3bda1281e499",
+      "title": "Show HN: Ant – A JavaScript runtime and ecosystem",
+      "leadId": "sig_3f6ee80c8fb4",
+      "memberIds": [
+        "sig_3f6ee80c8fb4"
+      ],
+      "tags": [
+        "javascript",
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-11T20:07:18Z",
+      "latestAt": "2026-07-11T20:07:18Z"
     },
     {
       "id": "clu_34ad1b314ae0",
@@ -1345,25 +1365,6 @@
       "latestAt": "2026-07-08T17:46:12Z"
     },
     {
-      "id": "clu_c712ee5466fd",
-      "title": "Mistral's Robostral Navigate: a state of the art robotics navigation model",
-      "leadId": "sig_9f661bf376d1",
-      "memberIds": [
-        "sig_9f661bf376d1"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.65,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-08T14:09:17Z",
-      "latestAt": "2026-07-08T14:09:17Z"
-    },
-    {
       "id": "clu_64c99c53348c",
       "title": "SWE-1.7 Reach Near GPT 5.5 and Opus Intelligence",
       "leadId": "sig_1c2e0b9ec777",
@@ -1548,10 +1549,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.6,
+      "importance": 0.61,
       "novelty": 0.88,
       "firstSeenAt": "2026-07-11T18:02:33Z",
       "latestAt": "2026-07-11T18:02:33Z"
+    },
+    {
+      "id": "clu_9d848a28bc49",
+      "title": "Show HN: Reame – a CPU inference server that gets faster as it runs",
+      "leadId": "sig_3c6c9fa72df5",
+      "memberIds": [
+        "sig_3c6c9fa72df5"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-11T16:27:44Z",
+      "latestAt": "2026-07-11T16:27:44Z"
     },
     {
       "id": "clu_1d587b405bef",
@@ -1628,25 +1648,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-07-08T15:25:09Z",
       "latestAt": "2026-07-08T15:25:09Z"
-    },
-    {
-      "id": "clu_9d848a28bc49",
-      "title": "Show HN: Reame – a CPU inference server that gets faster as it runs",
-      "leadId": "sig_3c6c9fa72df5",
-      "memberIds": [
-        "sig_3c6c9fa72df5"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-07-11T16:27:44Z",
-      "latestAt": "2026-07-11T16:27:44Z"
     },
     {
       "id": "clu_3ef7f096e303",
@@ -2408,21 +2409,72 @@
       "latestAt": "2026-07-08T21:03:51Z"
     },
     {
-      "id": "clu_59f59818dff7",
-      "title": "OpenBSD has a use-after-free allowing local privilege escalation to root",
-      "leadId": "sig_7f4c5f9ef711",
+      "id": "clu_0f68627b9b16",
+      "title": "Prefer Strict Tables in SQLite",
+      "leadId": "sig_cd84ae7390b0",
       "memberIds": [
-        "sig_7f4c5f9ef711"
+        "sig_cd84ae7390b0"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
+      "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-07-08T13:24:52Z",
-      "latestAt": "2026-07-08T13:24:52Z"
+      "firstSeenAt": "2026-07-11T17:33:55Z",
+      "latestAt": "2026-07-11T17:33:55Z"
+    },
+    {
+      "id": "clu_df8145e7557a",
+      "title": "Leaded Gas Was a Known Poison the Day It Was Invented (2016)",
+      "leadId": "sig_6c013556019d",
+      "memberIds": [
+        "sig_6c013556019d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-11T17:27:55Z",
+      "latestAt": "2026-07-11T17:27:55Z"
+    },
+    {
+      "id": "clu_b8bce93ba565",
+      "title": "Female US rower completes historic solo journey from California to Hawaii",
+      "leadId": "sig_ce9a2604ed79",
+      "memberIds": [
+        "sig_ce9a2604ed79"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-11T17:03:23Z",
+      "latestAt": "2026-07-11T17:03:23Z"
+    },
+    {
+      "id": "clu_73c12c110f05",
+      "title": "Modern Decor May Be Straining People's Brains",
+      "leadId": "sig_f603ae61e5e5",
+      "memberIds": [
+        "sig_f603ae61e5e5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-11T16:28:48Z",
+      "latestAt": "2026-07-11T16:28:48Z"
     },
     {
       "id": "clu_02b131a45f26",
@@ -2709,7 +2761,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.9,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-08T20:41:33Z",
       "latestAt": "2026-07-08T20:41:33Z"
     },
@@ -2777,16 +2829,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 0.95,
       "firstSeenAt": "2026-07-08T17:43:37Z",
       "latestAt": "2026-07-08T17:43:37Z"
     },
     {
-      "id": "clu_0f68627b9b16",
-      "title": "Prefer Strict Tables in SQLite",
-      "leadId": "sig_cd84ae7390b0",
+      "id": "clu_f86adae4f463",
+      "title": "AI 2040 and the Cult of Intelligence",
+      "leadId": "sig_b5d19d55b601",
       "memberIds": [
-        "sig_cd84ae7390b0"
+        "sig_b5d19d55b601"
       ],
       "tags": [],
       "sources": [
@@ -2794,60 +2846,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-11T17:33:55Z",
-      "latestAt": "2026-07-11T17:33:55Z"
-    },
-    {
-      "id": "clu_df8145e7557a",
-      "title": "Leaded Gas Was a Known Poison the Day It Was Invented (2016)",
-      "leadId": "sig_6c013556019d",
-      "memberIds": [
-        "sig_6c013556019d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-11T17:27:55Z",
-      "latestAt": "2026-07-11T17:27:55Z"
-    },
-    {
-      "id": "clu_b8bce93ba565",
-      "title": "Female US rower completes historic solo journey from California to Hawaii",
-      "leadId": "sig_ce9a2604ed79",
-      "memberIds": [
-        "sig_ce9a2604ed79"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-11T17:03:23Z",
-      "latestAt": "2026-07-11T17:03:23Z"
-    },
-    {
-      "id": "clu_73c12c110f05",
-      "title": "Modern Decor May Be Straining People's Brains",
-      "leadId": "sig_f603ae61e5e5",
-      "memberIds": [
-        "sig_f603ae61e5e5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-11T16:28:48Z",
-      "latestAt": "2026-07-11T16:28:48Z"
+      "novelty": 0.6,
+      "firstSeenAt": "2026-07-11T18:04:01Z",
+      "latestAt": "2026-07-11T18:04:01Z"
     },
     {
       "id": "clu_04aa692613a7",
@@ -2970,6 +2971,23 @@
       "latestAt": "2026-07-09T05:46:50Z"
     },
     {
+      "id": "clu_f8e339500cd2",
+      "title": "Book: RISC-V System-on-Chip Design",
+      "leadId": "sig_eb6f90cf4487",
+      "memberIds": [
+        "sig_eb6f90cf4487"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-09T05:28:42Z",
+      "latestAt": "2026-07-09T05:28:42Z"
+    },
+    {
       "id": "clu_03934b91e834",
       "title": "Remote Attestation",
       "leadId": "sig_146d6c312fa6",
@@ -3021,21 +3039,21 @@
       "latestAt": "2026-07-08T18:21:53Z"
     },
     {
-      "id": "clu_eb063317aed6",
-      "title": "A bug which affected only left handed users",
-      "leadId": "sig_ed7d7ab061a1",
+      "id": "clu_52c79bb6be8f",
+      "title": "How to Hide from Killer Drones",
+      "leadId": "sig_4225792232b9",
       "memberIds": [
-        "sig_ed7d7ab061a1"
+        "sig_4225792232b9"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-08T13:20:05Z",
-      "latestAt": "2026-07-08T13:20:05Z"
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-11T18:22:02Z",
+      "latestAt": "2026-07-11T18:22:02Z"
     },
     {
       "id": "clu_784857a45c21",
@@ -3053,6 +3071,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-07-11T17:23:52Z",
       "latestAt": "2026-07-11T17:23:52Z"
+    },
+    {
+      "id": "clu_5a393d11de67",
+      "title": "Nvidia, CoreWeave, and Nebius: Inside the Circular Financing of the GPU Boom",
+      "leadId": "sig_e40fb10169fa",
+      "memberIds": [
+        "sig_e40fb10169fa"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-11T17:21:49Z",
+      "latestAt": "2026-07-11T17:21:49Z"
     },
     {
       "id": "clu_c08be4381f89",
@@ -3378,62 +3413,11 @@
       "latestAt": "2026-07-09T05:34:44Z"
     },
     {
-      "id": "clu_f8e339500cd2",
-      "title": "Book: RISC-V System-on-Chip Design",
-      "leadId": "sig_eb6f90cf4487",
+      "id": "clu_dc52656ebcbf",
+      "title": "UPI: Anatomy of a Payment Transaction",
+      "leadId": "sig_56dc6d6ec22b",
       "memberIds": [
-        "sig_eb6f90cf4487"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-09T05:28:42Z",
-      "latestAt": "2026-07-09T05:28:42Z"
-    },
-    {
-      "id": "clu_4632865c4543",
-      "title": "US Food and Drug Administration rejects petition to set PFAS limits in food",
-      "leadId": "sig_cc7f16c87f2f",
-      "memberIds": [
-        "sig_cc7f16c87f2f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-08T13:35:59Z",
-      "latestAt": "2026-07-08T13:35:59Z"
-    },
-    {
-      "id": "clu_52c79bb6be8f",
-      "title": "How to Hide from Killer Drones",
-      "leadId": "sig_4225792232b9",
-      "memberIds": [
-        "sig_4225792232b9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-11T18:22:02Z",
-      "latestAt": "2026-07-11T18:22:02Z"
-    },
-    {
-      "id": "clu_5a393d11de67",
-      "title": "Nvidia, CoreWeave, and Nebius: Inside the Circular Financing of the GPU Boom",
-      "leadId": "sig_e40fb10169fa",
-      "memberIds": [
-        "sig_e40fb10169fa"
+        "sig_56dc6d6ec22b"
       ],
       "tags": [],
       "sources": [
@@ -3442,8 +3426,8 @@
       "size": 1,
       "importance": 0.29,
       "novelty": 0.92,
-      "firstSeenAt": "2026-07-11T17:21:49Z",
-      "latestAt": "2026-07-11T17:21:49Z"
+      "firstSeenAt": "2026-07-11T16:33:42Z",
+      "latestAt": "2026-07-11T16:33:42Z"
     },
     {
       "id": "clu_a0a7a4538359",
@@ -3478,6 +3462,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-07-11T14:46:38Z",
       "latestAt": "2026-07-11T14:46:38Z"
+    },
+    {
+      "id": "clu_36749666f99e",
+      "title": "AI Can't Recreate the Thrust Game (But It Can Help You Understand It)",
+      "leadId": "sig_932ce016dcf4",
+      "memberIds": [
+        "sig_932ce016dcf4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-10T22:04:45Z",
+      "latestAt": "2026-07-10T22:04:45Z"
     },
     {
       "id": "clu_91226a95b6d7",
@@ -3633,21 +3634,21 @@
       "latestAt": "2026-07-08T16:16:12Z"
     },
     {
-      "id": "clu_e209b9c30596",
-      "title": "Preemption is GC for memory reordering (2019)",
-      "leadId": "sig_cfb5aa0dd86a",
+      "id": "clu_43c35d8b9a43",
+      "title": "The Chinese Voice Actor Forced to Prove He's Human",
+      "leadId": "sig_7a4d9eccdc76",
       "memberIds": [
-        "sig_cfb5aa0dd86a"
+        "sig_7a4d9eccdc76"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-08T13:38:04Z",
-      "latestAt": "2026-07-08T13:38:04Z"
+      "importance": 0.28,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-11T19:46:00Z",
+      "latestAt": "2026-07-11T19:46:00Z"
     },
     {
       "id": "clu_c2bde74671ab",
@@ -3684,11 +3685,11 @@
       "latestAt": "2026-07-11T17:24:15Z"
     },
     {
-      "id": "clu_dc52656ebcbf",
-      "title": "UPI: Anatomy of a Payment Transaction",
-      "leadId": "sig_56dc6d6ec22b",
+      "id": "clu_10f462a68218",
+      "title": "Show HN: Orbit – AR satellite tracker, watch 15k+ objects",
+      "leadId": "sig_bb0ecf0e9719",
       "memberIds": [
-        "sig_56dc6d6ec22b"
+        "sig_bb0ecf0e9719"
       ],
       "tags": [],
       "sources": [
@@ -3696,9 +3697,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-11T16:33:42Z",
-      "latestAt": "2026-07-11T16:33:42Z"
+      "novelty": 0.7,
+      "firstSeenAt": "2026-07-11T16:39:02Z",
+      "latestAt": "2026-07-11T16:39:02Z"
     },
     {
       "id": "clu_87728044970b",
@@ -3733,23 +3734,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-11T00:03:00Z",
       "latestAt": "2026-07-11T00:03:00Z"
-    },
-    {
-      "id": "clu_36749666f99e",
-      "title": "AI Can't Recreate the Thrust Game (But It Can Help You Understand It)",
-      "leadId": "sig_932ce016dcf4",
-      "memberIds": [
-        "sig_932ce016dcf4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-10T22:04:45Z",
-      "latestAt": "2026-07-10T22:04:45Z"
     },
     {
       "id": "clu_10389d3ebad9",
@@ -3917,7 +3901,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.94,
+      "novelty": 0.89,
       "firstSeenAt": "2026-07-09T14:16:17Z",
       "latestAt": "2026-07-09T14:16:17Z"
     },
@@ -3939,11 +3923,11 @@
       "latestAt": "2026-07-08T23:11:28Z"
     },
     {
-      "id": "clu_f86adae4f463",
-      "title": "AI 2040 and the Cult of Intelligence",
-      "leadId": "sig_b5d19d55b601",
+      "id": "clu_66473e03e01c",
+      "title": "Show HN: Earth Game – An offline CLI for turning life goals into quests",
+      "leadId": "sig_5d526f68d576",
       "memberIds": [
-        "sig_b5d19d55b601"
+        "sig_5d526f68d576"
       ],
       "tags": [],
       "sources": [
@@ -3951,26 +3935,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.6,
-      "firstSeenAt": "2026-07-11T18:04:01Z",
-      "latestAt": "2026-07-11T18:04:01Z"
-    },
-    {
-      "id": "clu_10f462a68218",
-      "title": "Show HN: Orbit – AR satellite tracker, watch 15k+ objects",
-      "leadId": "sig_bb0ecf0e9719",
-      "memberIds": [
-        "sig_bb0ecf0e9719"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.7,
-      "firstSeenAt": "2026-07-11T16:39:02Z",
-      "latestAt": "2026-07-11T16:39:02Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-11T16:37:02Z",
+      "latestAt": "2026-07-11T16:37:02Z"
     },
     {
       "id": "clu_cffdafa18a66",
@@ -4143,11 +4110,28 @@
       "latestAt": "2026-07-09T13:27:05Z"
     },
     {
-      "id": "clu_66473e03e01c",
-      "title": "Show HN: Earth Game – An offline CLI for turning life goals into quests",
-      "leadId": "sig_5d526f68d576",
+      "id": "clu_1390228f4166",
+      "title": "Taiwan's Lost 8-Bit Computer [video]",
+      "leadId": "sig_799aa2e10e5d",
       "memberIds": [
-        "sig_5d526f68d576"
+        "sig_799aa2e10e5d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-08T14:15:16Z",
+      "latestAt": "2026-07-08T14:15:16Z"
+    },
+    {
+      "id": "clu_111f46de8a88",
+      "title": "OpenAI Forked Git on GitHub",
+      "leadId": "sig_81ee1d033a9d",
+      "memberIds": [
+        "sig_81ee1d033a9d"
       ],
       "tags": [],
       "sources": [
@@ -4155,9 +4139,26 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-07-11T16:37:02Z",
-      "latestAt": "2026-07-11T16:37:02Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-11T20:49:14Z",
+      "latestAt": "2026-07-11T20:49:14Z"
+    },
+    {
+      "id": "clu_5de71b83fb31",
+      "title": "ZeroFS vs. Amazon S3 Files",
+      "leadId": "sig_5cba544df162",
+      "memberIds": [
+        "sig_5cba544df162"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-11T18:15:35Z",
+      "latestAt": "2026-07-11T18:15:35Z"
     },
     {
       "id": "clu_f5724c55f3e4",
