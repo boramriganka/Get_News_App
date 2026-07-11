@@ -395,47 +395,6 @@ const AuthorText = styled.div`
   }
 `;
 
-const NewsletterBox = styled.div`
-  background: ${({ theme }) => theme.paperSoft};
-  border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 4px;
-  padding: 1.5rem;
-  text-align: center;
-
-  h4 {
-    font-family: var(--font-serif);
-    font-size: var(--text-lg);
-    font-weight: 500;
-    color: ${({ theme }) => theme.ink};
-    margin: 0 0 0.5rem;
-  }
-  p {
-    font-family: var(--font-read);
-    font-size: var(--text-sm);
-    color: ${({ theme }) => theme.textMuted};
-    margin: 0 0 1rem;
-    line-height: 1.55;
-  }
-`;
-
-const RssLinks = styled.div`
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  margin-top: 0.5rem;
-`;
-
-const RssLink = styled.a`
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.08em;
-  color: ${({ theme }) => theme.textSecondary};
-  border-bottom: 1px solid currentColor;
-  padding-bottom: 1px;
-
-  &:hover { color: ${({ theme }) => theme.accent}; }
-`;
-
 const BackToTop = styled.button.withConfig({
   shouldForwardProp: (p) => !['$visible'].includes(p),
 })`
@@ -791,17 +750,6 @@ const ExplainerPage = () => {
             <p>Software engineer and technical writer. I write explainers that help developers understand technology more deeply — from attention mechanisms to CSS architecture.</p>
           </AuthorText>
         </AuthorBlock>
-
-        {/* Newsletter / RSS */}
-        <EndingRule />
-        <NewsletterBox aria-label="Stay updated">
-          <h4>Stay updated</h4>
-          <p>New explainers and essays on technology and software engineering.</p>
-          <RssLinks>
-            <RssLink href="/rss.xml" type="application/rss+xml">RSS feed</RssLink>
-            <RssLink href="/atom.xml" type="application/atom+xml">Atom feed</RssLink>
-          </RssLinks>
-        </NewsletterBox>
 
         <BackLink to="/">Back to all explainers</BackLink>
       </Layout>

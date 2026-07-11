@@ -186,6 +186,15 @@ const SectionLabel = styled.p`
   margin-bottom: 0.5rem;
 `;
 
+// Header row: a section label on the left, a "see all" link on the right.
+const TodayHead = styled.div`
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+`;
+
 const TopicList = styled.ul`
   list-style: none;
   padding: 0;
@@ -628,7 +637,7 @@ const ExplainHome = () => {
           Original explainers and a focused Newsroom for the ideas changing software.
         </HeroSub>
         <HeroActions>
-          <PrimaryBtn to="/explained/how-chatgpt-works">Explore Explainers</PrimaryBtn>
+          <PrimaryBtn to="/explained">Explore Explainers</PrimaryBtn>
           <SecondaryBtn to="/news">Open Newsroom</SecondaryBtn>
         </HeroActions>
       </Hero>
@@ -778,7 +787,10 @@ const ExplainHome = () => {
 
       {/* All explainers */}
       <AllSection>
-        <SectionLabel>All explainers</SectionLabel>
+        <TodayHead>
+          <SectionLabel>All explainers</SectionLabel>
+          <TodaySeeAll to="/explained">Filter &amp; sort all →</TodaySeeAll>
+        </TodayHead>
         <AllGrid ref={allRef}>
           {allExplainers.map((e) => (
             <AllCard key={e.slug} to={`/explained/${e.slug}`}>

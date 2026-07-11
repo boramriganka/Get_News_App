@@ -150,9 +150,9 @@ test.describe('Explainer ending sections', () => {
     await expect(page.getByText(/mriganka bora/i)).toBeVisible();
   });
 
-  test('RSS and Atom feed links are present', async ({ page }) => {
-    await expect(page.getByRole('link', { name: /rss feed/i })).toBeVisible();
-    await expect(page.getByRole('link', { name: /atom feed/i })).toBeVisible();
+  test('blog-only RSS and Atom feed links are not shown on explainer pages', async ({ page }) => {
+    await expect(page.getByRole('link', { name: /rss feed/i })).toHaveCount(0);
+    await expect(page.getByRole('link', { name: /atom feed/i })).toHaveCount(0);
   });
 
   test('"Back to all explainers" link navigates to /', async ({ page }) => {

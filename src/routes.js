@@ -4,6 +4,7 @@ import { Routes, Route, Navigate, useParams, useLocation } from "react-router-do
 // Explainer platform (public homepage)
 import ExplainHome from "./components/explainers/ExplainHome";
 import ExplainerPage from "./components/explainers/ExplainerPage";
+import AllExplainers from "./components/explainers/AllExplainers";
 import TopicPage from "./components/explainers/TopicPage";
 
 // Tech Radar (internal studio, unlinked from main nav)
@@ -58,6 +59,7 @@ const AppRoutes = () => (
   <Routes>
     {/* Explainer platform — the Journal homepage */}
     <Route path="/" element={<ExplainHome />} />
+    <Route path="/explained" element={<AllExplainers />} />
     <Route path="/explained/:slug" element={<ExplainerPage />} />
     <Route path="/topic/:categoryId" element={<TopicPage />} />
 

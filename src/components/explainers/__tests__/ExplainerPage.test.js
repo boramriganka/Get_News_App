@@ -211,16 +211,10 @@ describe('ExplainerPage', () => {
   });
 
   describe('RSS and newsletter', () => {
-    it('renders an RSS feed link', () => {
+    it('does not render blog-only RSS/Atom feed links on explainer pages', () => {
       renderAt(FIRST_EXPLAINER.slug);
-      const rssLink = screen.getByRole('link', { name: /rss feed/i });
-      expect(rssLink).toHaveAttribute('href', '/rss.xml');
-    });
-
-    it('renders an Atom feed link', () => {
-      renderAt(FIRST_EXPLAINER.slug);
-      const atomLink = screen.getByRole('link', { name: /atom feed/i });
-      expect(atomLink).toHaveAttribute('href', '/atom.xml');
+      expect(screen.queryByRole('link', { name: /rss feed/i })).not.toBeInTheDocument();
+      expect(screen.queryByRole('link', { name: /atom feed/i })).not.toBeInTheDocument();
     });
   });
 });
