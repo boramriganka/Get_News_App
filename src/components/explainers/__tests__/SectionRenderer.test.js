@@ -181,4 +181,87 @@ describe('SectionRenderer', () => {
       expect(screen.queryByRole('list')).not.toBeInTheDocument();
     });
   });
+
+  // When an explainer has no bespoke interactive, diagram mode builds a flow
+  // diagram from the content so every article still shows a visual.
+  describe('diagram mode — generated flow diagram (no interactive)', () => {
+    const howItWorks = makeSection(
+      'howItWorks',
+      'The system runs four chained stages: Fetch the data. Clean the records. Rank the results. Render the page. Each stage depends on the previous one.'
+    );
+
+    it('renders a "Flow" diagram when no interactiveId is provided', () => {
+      renderSections([howItWorks], { mode: 'diagram' });
+      expect(screen.getByText(/^Flow$/)).toBeInTheDocument();
+    });
+
+    it('renders each announced stage as a numbered node', () => {
+      renderSections([howItWorks], { mode: 'diagram' });
+      expect(screen.getByText('Fetch the data.')).toBeInTheDocument();
+      expect(screen.getByText('Clean the records.')).toBeInTheDocument();
+      expect(screen.getByText('Rank the results.')).toBeInTheDocument();
+      expect(screen.getByText('Render the page.')).toBeInTheDocument();
+    });
+
+    it('caps nodes to the announced count and shows the remainder as a caption', () => {
+      renderSections([howItWorks], { mode: 'diagram' });
+      // "four ... stages" → exactly four nodes; the trailing sentence is a caption.
+      expect(screen.getByText(/Each stage depends on the previous one\./)).toBeInTheDocument();
+      const diagram = screen.getByRole('img', { name: /flow diagram/i });
+      expect(diagram).toBeInTheDocument();
+    });
+
+    it('does NOT render the generated diagram when a real interactive exists', () => {
+      const sections = [howItWorks, { type: 'visual' }];
+      render(
+        <SectionRenderer sections={sections} interactiveId="TestInteractive" mode="diagram" />,
+        { wrapper: Wrapper }
+      );
+      expect(screen.getByTestId('test-interactive')).toBeInTheDocument();
+      expect(screen.queryByText(/^Flow$/)).not.toBeInTheDocument();
+    });
+
+    it('does not force flowing prose into a fake flow (no announced steps)', () => {
+      // A single "how it works" paragraph with no enumeration must not become a flow.
+      const prose = makeSection(
+        'howItWorks',
+        'The scheduler picks the next task and runs it. When it finishes, the loop repeats.'
+      );
+      renderSections([prose], { mode: 'diagram' });
+      expect(screen.queryByText(/^Flow$/)).not.toBeInTheDocument();
+    });
+
+    it('renders no diagram (and does not crash) when there is only one section', () => {
+      const sections = [makeSection('what', 'A single sentence with nothing to enumerate.')];
+      renderSections(sections, { mode: 'diagram' });
+      expect(screen.queryByText(/^Flow$/)).not.toBeInTheDocument();
+      expect(screen.queryByText(/^Overview$/)).not.toBeInTheDocument();
+      // The truncated prose still renders.
+      expect(screen.getByText(/A single sentence/)).toBeInTheDocument();
+    });
+  });
+
+  // When there are no enumerated steps, diagram mode still shows a compact
+  // section map so every explainer gets a visual overview.
+  describe('diagram mode — generated section map (no interactive, no steps)', () => {
+    const sections = [
+      makeSection('what', 'It is a caching layer. It sits in front of the database.'),
+      makeSection('why', 'Reads get much faster. Load on the database drops.'),
+      makeSection('takeaway', 'Use it for read-heavy workloads. Avoid it for write-heavy ones.'),
+    ];
+
+    it('renders an "Overview" map when howItWorks has no enumerated steps', () => {
+      renderSections(sections, { mode: 'diagram' });
+      expect(screen.getByText(/^Overview$/)).toBeInTheDocument();
+      expect(screen.getByRole('img', { name: /structure of this explainer/i })).toBeInTheDocument();
+    });
+
+    it('uses the first sentence of each section as a node', () => {
+      renderSections(sections, { mode: 'diagram' });
+      expect(screen.getByText('It is a caching layer.')).toBeInTheDocument();
+      expect(screen.getByText('Reads get much faster.')).toBeInTheDocument();
+      // Takeaway prose is skipped in diagram mode, but the map still surfaces it.
+      expect(screen.getByText('Use it for read-heavy workloads.')).toBeInTheDocument();
+    });
+  });
 });

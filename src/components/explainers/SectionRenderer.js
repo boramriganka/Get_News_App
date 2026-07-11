@@ -1,6 +1,7 @@
 import React, { Suspense } from 'react';
 import styled from 'styled-components';
 import { INTERACTIVES } from './interactives/index';
+import GeneratedDiagram from './GeneratedDiagram';
 
 const resolveContent = (content, mode) => {
   if (!content) return null;
@@ -190,6 +191,11 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
           </Suspense>
         </VisualWrapper>
       )}
+
+      {/* Diagram mode without a bespoke interactive: build a flow diagram
+          from the explainer's own content so every article has a visual.
+          GeneratedDiagram wraps itself and renders null when it can't. */}
+      {isDiagram && !Interactive && <GeneratedDiagram sections={sections} />}
 
       {sections.map((section, i) => {
         // Diagram mode skips verbose prose sections
