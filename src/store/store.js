@@ -7,6 +7,7 @@ import { persistUserPrefs } from './userPrefsSlice';
 import { persistReadingHistory } from './readingHistorySlice';
 import { persistNotes } from './notesSlice';
 import { persistHighlights } from './highlightsSlice';
+import { persistFollows } from './followSlice';
 
 // One-time migration: add _id to pre-Phase-0 saved articles.
 // Runs before createStore so the store initialises with migrated data.
@@ -54,6 +55,7 @@ store.subscribe(() => {
   persistReadingHistory(state.ReadingHistory);
   persistNotes(state.Notes);
   persistHighlights(state.Highlights);
+  persistFollows(state.Follow);
 });
 
 export default store;

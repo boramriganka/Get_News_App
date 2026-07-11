@@ -1,0 +1,62 @@
+name: Quality gates
+
+on:
+  push:
+    branches: [main, 'claude/**']
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Build
+        run: npm run build
+        env:
+          NODE_ENV: production
+
+      - name: Verify build output
+        run: |
+          test -d build/server || (echo "build/server missing" && exit 1)
+          test -d build/client || (echo "build/client missing" && exit 1)
+          echo "Build output OK"
+
+      - name: Bundle size audit
+        run: node scripts/check-bundle-sizes.mjs
+
+      - name: SSR smoke test
+        run: node scripts/check-ssr-content.mjs
+        env:
+          NODE_ENV: production
+
+      - name: SSR content check (no-JS)
+        run: node scripts/check-ssr-content.mjs
+
+      - name: Metadata presence check
+        run: node scripts/validate-metadata.mjs
+
+      - name: RSS feed validation
+        run: node scripts/check-rss.mjs
+
+      - name: Upload build artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-${{ github.sha }}
+          path: build/
+          retention-days: 7

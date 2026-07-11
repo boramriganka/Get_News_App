@@ -1,7 +1,7 @@
+import { Popover } from '../ui/primitives';
+import { FilterListIcon } from '../ui/icons';
 import React, { useState, useMemo } from 'react';
 import styled from 'styled-components';
-import Popover from '@mui/material/Popover';
-import FilterListIcon from '@mui/icons-material/FilterList';
 
 const TriggerBtn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
@@ -31,6 +31,12 @@ const Panel = styled.div`
   max-width: 90vw;
   display: flex;
   flex-direction: column;
+  /* The MUI Paper defaults to white; give the panel its own themed
+     background so source names stay legible in dark mode. */
+  background: ${({ theme }) => theme.body};
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 10px;
+  overflow: hidden;
 `;
 
 const PanelHead = styled.div`
@@ -146,7 +152,7 @@ const SourceFilter = ({ sources, selected, onChange }) => {
         onClose={() => setAnchor(null)}
         anchorOrigin={{ vertical: 'bottom', horizontal: 'left' }}
         transformOrigin={{ vertical: 'top', horizontal: 'left' }}
-        PaperProps={{ sx: { borderRadius: '10px', mt: 0.5, boxShadow: '0 10px 40px rgba(0,0,0,0.18)' } }}
+        PaperProps={{ sx: { borderRadius: '10px', mt: 0.5, boxShadow: '0 10px 40px rgba(0,0,0,0.18)', backgroundColor: 'transparent', backgroundImage: 'none' } }}
       >
         <Panel>
           <PanelHead>

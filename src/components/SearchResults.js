@@ -7,6 +7,7 @@ import ArticleCard from './ArticleCard';
 import SkeletonCard from './SkeletonCard';
 import { applyMuteFilters } from '../utils/applyMuteFilters';
 import { selectMuteItems } from '../store/muteFiltersSlice';
+import { useRobotsMeta } from '../hooks/useRobotsMeta';
 
 const PageContainer = styled.div`
   padding: 2rem 1.5rem;
@@ -51,6 +52,7 @@ const Grid = styled.div`
 `;
 
 const SearchResults = () => {
+    useRobotsMeta('noindex, follow');
     const [searchParams] = useSearchParams();
     const query = searchParams.get('q');
     const dispatch = useDispatch();

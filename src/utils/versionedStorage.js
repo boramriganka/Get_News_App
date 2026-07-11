@@ -1,3 +1,18 @@
+// SSR-safe localStorage read. Returns `fallback` when localStorage is absent
+// (server render) or the value is missing/corrupt. Used by slices that read at
+// module-load time, which runs during SSR.
+export function safeGetJSON(key, fallback) {
+  try {
+    if (typeof localStorage === 'undefined') return fallback;
+    const raw = localStorage.getItem(key);
+    if (!raw) return fallback;
+    const parsed = JSON.parse(raw);
+    return parsed ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
 function makeDebounce(fn, ms) {
   let timer;
   return (...args) => {
@@ -34,6 +49,8 @@ export function createVersionedStorage({
   debounceMs = 300,
 }) {
   function load() {
+    // No localStorage during SSR — return the default silently.
+    if (typeof localStorage === 'undefined') return safeClone(fallback);
     try {
       const raw = localStorage.getItem(key);
       if (!raw) return safeClone(fallback);

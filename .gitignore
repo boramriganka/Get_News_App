@@ -10,6 +10,13 @@
 
 # production
 /build
+/.vercel
+.react-router/
+
+# self-hosted fonts — downloaded at build time by scripts/download-fonts.mjs
+/public/fonts/*.woff2
+/public/fonts/*.woff
+/public/fonts/*.ttf
 
 # misc
 .DS_Store
@@ -21,3 +28,7 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# PoC sandbox — build artifacts and deps only, no source to track
+poc/rr7/node_modules
+poc/rr7/build

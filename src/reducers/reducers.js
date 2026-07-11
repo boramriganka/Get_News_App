@@ -11,6 +11,7 @@ import toastReducer from "../store/toastSlice";
 import readingHistoryReducer from "../store/readingHistorySlice";
 import notesReducer from "../store/notesSlice";
 import highlightsReducer from "../store/highlightsSlice";
+import followReducer from "../store/followSlice";
 
 const reducers = combineReducers({
   FetchTech: fetchTech,
@@ -25,6 +26,7 @@ const reducers = combineReducers({
   ReadingHistory: readingHistoryReducer,
   Notes: notesReducer,
   Highlights: highlightsReducer,
+  Follow: followReducer,
 });
 
 export default reducers;

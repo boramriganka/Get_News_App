@@ -1,4 +1,4 @@
-module.exports = async (req, res) => {
+export default async (req, res) => {
   const { endpoint, ...params } = req.query;
   // Use NEWS_API_KEY (backend) or REACT_APP_KEY_NEWS (fallback/local)
   const apiKey = process.env.NEWS_API_KEY || process.env.REACT_APP_KEY_NEWS;

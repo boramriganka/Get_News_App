@@ -1,12 +1,24 @@
 import React, { Suspense } from 'react';
 import styled from 'styled-components';
 import { INTERACTIVES } from './interactives/index';
+import GeneratedDiagram from './GeneratedDiagram';
 
 const resolveContent = (content, mode) => {
   if (!content) return null;
   if (typeof content === 'string') return content;
   return content[mode] || content.dev || content.simple || '';
 };
+
+// For diagram mode: take first N complete sentences from text
+const firstSentences = (text, n) => {
+  if (!text) return '';
+  const matches = text.match(/[^.!?]*[.!?]+/g);
+  if (!matches) return text;
+  return matches.slice(0, n).join(' ').trim();
+};
+
+// Diagram mode shows only the key "what" + "howItWorks" + visual — skip the rest
+const DIAGRAM_SKIP = new Set(['confusion', 'why', 'example', 'deeperDive', 'analogy', 'takeaway']);
 
 const STEP_REGEXES = [
   /\(\d+\)\s*/g,
@@ -167,11 +179,31 @@ const SECTION_LABELS = {
 
 const SectionRenderer = ({ sections, interactiveId, mode }) => {
   const Interactive = interactiveId ? INTERACTIVES[interactiveId] : null;
+  const isDiagram = mode === 'diagram';
 
   return (
     <>
+      {/* Diagram mode: show interactive prominently first */}
+      {isDiagram && Interactive && (
+        <VisualWrapper>
+          <Suspense fallback={<SuspenseFallback>Loading interactive...</SuspenseFallback>}>
+            <Interactive />
+          </Suspense>
+        </VisualWrapper>
+      )}
+
+      {/* Diagram mode without a bespoke interactive: build a flow diagram
+          from the explainer's own content so every article has a visual.
+          GeneratedDiagram wraps itself and renders null when it can't. */}
+      {isDiagram && !Interactive && <GeneratedDiagram sections={sections} />}
+
       {sections.map((section, i) => {
+        // Diagram mode skips verbose prose sections
+        if (isDiagram && DIAGRAM_SKIP.has(section.type)) return null;
+
         if (section.type === 'visual') {
+          // Diagram mode already rendered the interactive above
+          if (isDiagram) return null;
           if (!Interactive) return null;
           return (
             <VisualWrapper key={i}>
@@ -183,6 +215,7 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
         }
 
         if (section.type === 'deeperDive') {
+          if (isDiagram) return null;
           return (
             <DeepDiveWrapper key={i}>
               <summary>+ Deeper dive</summary>
@@ -202,10 +235,13 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
           );
         }
 
-        const content = resolveContent(section.content, mode);
-        if (!content) return null;
+        // Diagram mode: use simple variant, truncated to 2 sentences
+        const resolvedMode = isDiagram ? 'simple' : mode;
+        const rawContent = resolveContent(section.content, resolvedMode);
+        if (!rawContent) return null;
+        const content = isDiagram ? firstSentences(rawContent, 2) : rawContent;
         const label = SECTION_LABELS[section.type];
-        const parsed = parseSteps(content);
+        const parsed = isDiagram ? null : parseSteps(content);
 
         return (
           <SectionBlock key={i}>

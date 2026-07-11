@@ -110,4 +110,4 @@ function extractText(html) {
   return paragraphs.join('\n\n').substring(0, 10000);
 }
 
-module.exports = { fetchHtml, extractParagraphs, extractByline, extractText, isPaywalled, fetchWayback };
+export { fetchHtml, extractParagraphs, extractByline, extractText, isPaywalled, fetchWayback };

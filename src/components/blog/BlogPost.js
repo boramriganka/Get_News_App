@@ -1,23 +1,22 @@
-import React, { useEffect, useState, useCallback } from 'react';
+import React, { useEffect, useState, useCallback, useRef } from 'react';
 import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
 import blogPosts, { AUTHOR, getPostBySlug, formatPostDate, postReadingTime } from '../../data/blogPosts';
 import RelatedPosts from './RelatedPosts';
+import { usePageMeta } from '../../hooks/usePageMeta';
 
 export const headingId = (text) =>
   text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-const ProgressBar = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['$progress'].includes(prop),
-})`
+const ProgressBar = styled.div`
   position: fixed;
   top: 0;
   left: 0;
   height: 2px;
-  width: ${({ $progress }) => $progress}%;
   background: ${({ theme }) => theme.accent};
-  z-index: 2001;
-  transition: width 0.1s linear;
+  z-index: 500;
+  pointer-events: none;
+  will-change: width;
 `;
 
 const BackToTop = styled.button.withConfig({
@@ -95,13 +94,13 @@ const TocLink = styled.a.withConfig({
   font-weight: ${({ $active }) => ($active ? 600 : 400)};
   line-height: 1.45;
   padding: 0.4rem 0 0.4rem 1rem;
-  border-left: 1px solid
+  border-left: 2px solid
     ${({ theme, $active }) => ($active ? theme.accent : theme.border)};
-  color: ${({ theme, $active }) => ($active ? theme.text : theme.textSecondary)};
-  transition: all 0.2s;
+  color: ${({ theme, $active }) => ($active ? theme.accent : theme.textSecondary)};
+  transition: border-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 
   &:hover {
-    color: ${({ theme }) => theme.text};
+    color: ${({ theme }) => theme.accent};
     border-left-color: ${({ theme }) => theme.accent};
   }
 `;
@@ -331,6 +330,47 @@ const PostNavLink = styled(Link).withConfig({
   }
 `;
 
+const BlogNewsletterBox = styled.div`
+  margin-top: 2.5rem;
+  padding: 1.5rem;
+  background: ${({ theme }) => theme.paperSoft};
+  border: 1px solid ${({ theme }) => theme.border};
+  border-radius: 4px;
+  text-align: center;
+
+  h4 {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: ${({ theme }) => theme.ink};
+    margin: 0 0 0.4rem;
+  }
+  p {
+    font-family: var(--font-read);
+    font-size: 0.9rem;
+    color: ${({ theme }) => theme.textMuted};
+    margin: 0 0 0.75rem;
+    line-height: 1.55;
+  }
+`;
+
+const BlogRssLinks = styled.div`
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+`;
+
+const BlogRssLink = styled.a`
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: ${({ theme }) => theme.textSecondary};
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 1px;
+
+  &:hover { color: ${({ theme }) => theme.accent}; }
+`;
+
 const NotFound = styled.div`
   text-align: center;
   padding: 6rem 0;
@@ -367,25 +407,63 @@ const renderBlock = (block, i) => {
 const BlogPost = () => {
   const { slug } = useParams();
   const post = getPostBySlug(slug);
-  const [progress, setProgress] = useState(0);
   const [activeHeading, setActiveHeading] = useState('');
   const [showTop, setShowTop] = useState(false);
+  const progressRef = useRef(null);
 
   const headings = post
     ? post.content.filter((b) => b.type === 'h2').map((b) => b.text)
     : [];
 
+  const origin = typeof window !== 'undefined' ? window.location.origin : 'https://journalofficial.com';
+  usePageMeta(post ? {
+    title: `${post.title} — Mriganka Bora`,
+    description: post.excerpt,
+    canonical: `${origin}/blog/${slug}`,
+    structuredData: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: post.title,
+        description: post.excerpt,
+        author: { '@type': 'Person', name: AUTHOR.name },
+        datePublished: post.date,
+        dateModified: post.updatedAt || post.date,
+        publisher: { '@type': 'Organization', name: 'Journal' },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': `${origin}/blog/${slug}` },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Blog', item: `${origin}/blog` },
+          { '@type': 'ListItem', position: 2, name: post.title, item: `${origin}/blog/${slug}` },
+        ],
+      },
+    ],
+  } : {});
+
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
 
+  // Reading progress bar — rAF-throttled, width written straight to the DOM so
+  // scrolling doesn't re-render the whole post each frame (fixes scroll jank).
   useEffect(() => {
-    const onScroll = () => {
+    let ticking = false;
+    const update = () => {
+      ticking = false;
       const total = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(total > 0 ? Math.min(100, (window.scrollY / total) * 100) : 0);
-      setShowTop(window.scrollY > 300);
+      const pct = total > 0 ? Math.min(100, (window.scrollY / total) * 100) : 0;
+      if (progressRef.current) progressRef.current.style.width = `${pct}%`;
+      const shouldShow = window.scrollY > 300;
+      setShowTop((prev) => (prev === shouldShow ? prev : shouldShow));
+    };
+    const onScroll = () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
     };
     window.addEventListener('scroll', onScroll, { passive: true });
+    update();
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
@@ -429,7 +507,7 @@ const BlogPost = () => {
 
   return (
     <>
-      <ProgressBar $progress={progress} />
+      <ProgressBar ref={progressRef} style={{ width: '0%' }} aria-hidden="true" />
       <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
       <Layout>
         <TocAside>
@@ -491,6 +569,15 @@ const BlogPost = () => {
           </PostNav>
 
           <RelatedPosts currentPost={post} />
+
+          <BlogNewsletterBox aria-label="Stay updated">
+            <h4>Enjoyed this essay?</h4>
+            <p>New essays on software engineering and technology.</p>
+            <BlogRssLinks>
+              <BlogRssLink href="/rss.xml" type="application/rss+xml">RSS feed</BlogRssLink>
+              <BlogRssLink href="/atom.xml" type="application/atom+xml">Atom feed</BlogRssLink>
+            </BlogRssLinks>
+          </BlogNewsletterBox>
         </PageContainer>
       </Layout>
     </>

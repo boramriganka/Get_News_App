@@ -105,7 +105,7 @@ const ToastStack = () => {
   if (toasts.length === 0) return null;
 
   return (
-    <Stack aria-label="Notifications">
+    <Stack role="status" aria-live="polite" aria-label="Notifications">
       {toasts.map((t) => <ToastItem key={t.id} toast={t} />)}
     </Stack>
   );

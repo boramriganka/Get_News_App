@@ -1,5 +1,7 @@
+import { safeGetJSON } from '../utils/versionedStorage';
+
 const initialState = {
-    bookmarks: JSON.parse(localStorage.getItem('journal_bookmarks')) || []
+    bookmarks: safeGetJSON('journal_bookmarks', []) || []
 };
 
 const bookmarksReducer = (state = initialState, action) => {

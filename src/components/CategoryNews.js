@@ -1,3 +1,4 @@
+import { AccessTimeIcon, SortIcon } from './ui/icons';
 import React, { useEffect, useState, useMemo } from 'react';
 import styled from 'styled-components';
 import { useParams, Link } from 'react-router-dom';
@@ -9,8 +10,6 @@ import { applyMuteFilters } from '../utils/applyMuteFilters';
 import { applyLengthFilter } from '../utils/applyLengthFilter';
 import { selectMuteItems } from '../store/muteFiltersSlice';
 import { selectUserPrefs, setFeedSort, setFeedLength } from '../store/userPrefsSlice';
-import AccessTimeIcon from '@mui/icons-material/AccessTime';
-import SortIcon from '@mui/icons-material/Sort';
 
 const PageContainer = styled.div`
   padding: 2rem 1.5rem;

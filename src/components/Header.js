@@ -1,28 +1,27 @@
+import { Badge } from './ui/primitives';
+import { SearchIcon, BookmarkBorderIcon, BookmarkIcon, CloseIcon, MenuIcon } from './ui/icons';
 import React, { useEffect, useRef, useState } from 'react';
 import styled from 'styled-components';
 import { Link, useLocation } from 'react-router-dom';
 import Toggle from './Toggler';
-import SearchIcon from '@mui/icons-material/Search';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
-import BookmarkIcon from '@mui/icons-material/Bookmark';
-import CloseIcon from '@mui/icons-material/Close';
-import MenuIcon from '@mui/icons-material/Menu';
 import { useSelector } from 'react-redux';
-import Badge from '@mui/material/Badge';
 import GlobalSearchResults from './GlobalSearchResults';
 
-const NavContainer = styled.nav`
+const NavContainer = styled.nav.withConfig({
+  shouldForwardProp: (prop) => !['$scrolled', '$hidden'].includes(prop),
+})`
   position: sticky;
   top: 0;
-  z-index: 1000;
-  background: ${({ theme }) => theme.body};
-  border-bottom: 1px solid ${({ theme }) => theme.border};
+  z-index: 400;
+  background-color: ${({ theme }) => theme.headerBg};
+  border-bottom: 1px solid ${({ theme, $scrolled }) => $scrolled ? theme.border : 'transparent'};
   padding: 0 1.5rem;
-  height: 70px;
+  height: 64px;
   display: flex;
   align-items: center;
-  backdrop-filter: blur(12px);
-  background: ${({ theme }) => theme.body}ee;
+  transition: border-color var(--dur-fast) var(--ease-out),
+              transform var(--dur-base) var(--ease-out);
+  transform: translateY(${({ $hidden }) => $hidden ? '-100%' : '0'});
 `;
 
 const NavInner = styled.div`
@@ -75,17 +74,18 @@ const NavLink = styled(Link).withConfig({
   shouldForwardProp: (prop) => !['$active'].includes(prop),
 })`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: var(--text-xs);
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: ${({ theme, $active }) => $active ? theme.text : theme.textSecondary};
+  color: ${({ theme, $active }) => $active ? theme.ink : theme.textSecondary};
   padding: 1.5rem 0;
-  border-bottom: 1px solid ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
-  transition: all 0.2s;
+  border-bottom: 2px solid ${({ theme, $active }) => $active ? theme.ink : 'transparent'};
+  transition: color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out);
 
   &:hover {
-    color: ${({ theme }) => theme.text};
+    color: ${({ theme }) => theme.ink};
   }
 `;
 
@@ -244,18 +244,80 @@ const PRIMARY_ITEMS = [
 ];
 
 const SECONDARY_ITEMS = [
+  { to: '/library/saved', label: 'Library', isActive: (p) => p.startsWith('/library') },
   { to: '/blog', label: 'Blog', isActive: (p) => p.startsWith('/blog') },
   { to: '/about', label: 'About', isActive: (p) => p === '/about' },
 ];
 
+const EDITABLE = new Set(['INPUT', 'TEXTAREA', 'SELECT']);
+
+const HIDE_AFTER_PX = 200;
+const HIDE_DELTA_PX = 80;
+
 const Header = ({ theme, toggleTheme }) => {
   const [showSearch, setShowSearch] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const [query, setQuery] = useState('');
   const location = useLocation();
   const queueCount = useSelector(state => state.ReadQueue.items.length);
   const menuCloseRef = useRef(null);
   const menuButtonRef = useRef(null);
+  const searchButtonRef = useRef(null);
+  const searchOverlayRef = useRef(null);
+  const navRef = useRef(null);
+  const hasFocusRef = useRef(false);
+  const scrollStateRef = useRef({ lastY: 0, deltaAccum: 0 });
+
+  // Border-bottom and hide/show with hysteresis (PRD §2.2). rAF-throttled so at
+  // most one update per frame during fast scrolling.
+  useEffect(() => {
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const y = window.scrollY;
+      const { lastY, deltaAccum } = scrollStateRef.current;
+      const delta = y - lastY;
+      scrollStateRef.current.lastY = y;
+
+      setScrolled(y > 8);
+
+      if (showMenu || showSearch || hasFocusRef.current) return;
+      if (y < HIDE_AFTER_PX) {
+        scrollStateRef.current.deltaAccum = 0;
+        setHidden(false);
+        return;
+      }
+      if (delta > 0) {
+        scrollStateRef.current.deltaAccum = deltaAccum + delta;
+        if (scrollStateRef.current.deltaAccum >= HIDE_DELTA_PX) setHidden(true);
+      } else {
+        scrollStateRef.current.deltaAccum = 0;
+        setHidden(false);
+      }
+    };
+    const onScroll = () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [showMenu, showSearch]);
+
+  // `/` opens search (PRD §2.7) — ignore inside editable elements and with modifiers
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key !== '/') return;
+      if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+      if (e.isComposing) return;
+      const tag = document.activeElement?.tagName ?? '';
+      if (EDITABLE.has(tag) || document.activeElement?.isContentEditable) return;
+      e.preventDefault();
+      setShowSearch(true);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   // Close any overlay when the route changes (a menu link was followed).
   useEffect(() => {
@@ -270,9 +332,13 @@ const Header = ({ theme, toggleTheme }) => {
     if (!anyOpen) return undefined;
     const onKeyDown = (e) => {
       if (e.key === 'Escape') {
-        setShowMenu(false);
-        setShowSearch(false);
-        menuButtonRef.current?.focus();
+        if (showSearch) {
+          setShowSearch(false);
+          searchButtonRef.current?.focus();
+        } else {
+          setShowMenu(false);
+          menuButtonRef.current?.focus();
+        }
       }
     };
     window.addEventListener('keydown', onKeyDown);
@@ -286,6 +352,29 @@ const Header = ({ theme, toggleTheme }) => {
     if (showMenu) menuCloseRef.current?.focus();
   }, [showMenu]);
 
+  // Focus trap for search overlay (PRD §2.7, §12.4)
+  useEffect(() => {
+    if (!showSearch) return;
+    const overlay = searchOverlayRef.current;
+    if (!overlay) return;
+    const onKeyDown = (e) => {
+      if (e.key !== 'Tab') return;
+      const focusable = Array.from(
+        overlay.querySelectorAll('a[href],button:not([disabled]),input,textarea,[tabindex]:not([tabindex="-1"])')
+      ).filter((el) => !el.closest('[hidden]'));
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey) {
+        if (document.activeElement === first) { e.preventDefault(); last.focus(); }
+      } else {
+        if (document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    };
+    overlay.addEventListener('keydown', onKeyDown);
+    return () => overlay.removeEventListener('keydown', onKeyDown);
+  }, [showSearch]);
+
   // Reset the query each time the search overlay is dismissed so the next open
   // starts clean. Enter handling now lives in GlobalSearchResults, which knows
   // whether a result is highlighted.
@@ -293,13 +382,35 @@ const Header = ({ theme, toggleTheme }) => {
     if (!showSearch) setQuery('');
   }, [showSearch]);
 
+  // Ensure header never hides while it contains focus.
+  useEffect(() => {
+    const nav = navRef.current;
+    if (!nav) return;
+    const onFocusIn = () => { hasFocusRef.current = true; setHidden(false); };
+    const onFocusOut = () => { hasFocusRef.current = false; };
+    nav.addEventListener('focusin', onFocusIn);
+    nav.addEventListener('focusout', onFocusOut);
+    return () => {
+      nav.removeEventListener('focusin', onFocusIn);
+      nav.removeEventListener('focusout', onFocusOut);
+    };
+  }, []);
+
+  // Show header when menu or search opens.
+  useEffect(() => {
+    if (showMenu || showSearch) {
+      setHidden(false);
+      scrollStateRef.current.deltaAccum = 0;
+    }
+  }, [showMenu, showSearch]);
+
   const closeSearch = () => setShowSearch(false);
 
-  const isSavedPage = location.pathname === '/news/saved';
+  const isSavedPage = location.pathname.startsWith('/library');
 
   return (
     <>
-      <NavContainer>
+      <NavContainer ref={navRef} $scrolled={scrolled} $hidden={hidden}>
         <NavInner>
           <Logo to="/" aria-label="Journal — home">
             JOURNAL<span>.</span>
@@ -307,7 +418,12 @@ const Header = ({ theme, toggleTheme }) => {
 
           <NavLinks aria-label="Primary">
             {PRIMARY_ITEMS.map((item) => (
-              <NavLink key={item.to} to={item.to} $active={item.isActive(location.pathname)}>
+              <NavLink
+                key={item.to}
+                to={item.to}
+                $active={item.isActive(location.pathname)}
+                aria-current={item.isActive(location.pathname) ? 'page' : undefined}
+              >
                 {item.label}
                 {item.to === '/news' && queueCount > 0 && (
                   <Badge
@@ -321,10 +437,10 @@ const Header = ({ theme, toggleTheme }) => {
           </NavLinks>
 
           <ActionGroup>
-            <HeaderIconButton onClick={() => setShowSearch(true)} aria-label="Open search">
+            <HeaderIconButton ref={searchButtonRef} onClick={() => setShowSearch(true)} aria-label="Open search">
               <SearchIcon sx={{ fontSize: 22 }} />
             </HeaderIconButton>
-            <HeaderIconButton as={Link} to="/news/saved" $active={isSavedPage} aria-label="Saved articles">
+            <HeaderIconButton as={Link} to="/library/saved" $active={isSavedPage} aria-label="Library">
               {isSavedPage ? <BookmarkIcon sx={{ fontSize: 24 }} /> : <BookmarkBorderIcon sx={{ fontSize: 24 }} />}
             </HeaderIconButton>
             <Toggle theme={theme} toggleTheme={toggleTheme} />
@@ -372,7 +488,7 @@ const Header = ({ theme, toggleTheme }) => {
         </MenuList>
       </Overlay>
 
-      <SearchOverlay role="dialog" aria-modal="true" aria-label="Search" $visible={showSearch}>
+      <SearchOverlay ref={searchOverlayRef} role="dialog" aria-modal="true" aria-label="Search" $visible={showSearch}>
         <SearchHeader>
           <HeaderIconButton onClick={() => setShowSearch(false)} aria-label="Close search">
             <CloseIcon sx={{ fontSize: 32 }} />
@@ -380,11 +496,14 @@ const Header = ({ theme, toggleTheme }) => {
         </SearchHeader>
         <SearchContent>
           <SearchInputLarge
+            type="search"
             placeholder="Type to search..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             autoFocus={showSearch}
             aria-label="Search Journal"
+            aria-controls="search-results"
+            aria-expanded={showSearch}
           />
           {showSearch && <GlobalSearchResults query={query} onClose={closeSearch} />}
         </SearchContent>

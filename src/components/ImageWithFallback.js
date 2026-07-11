@@ -41,7 +41,8 @@ const Fallback = styled.div`
   }
 `;
 
-const ImageWithFallback = ({ src, alt, className }) => {
+// priority=true → loading="eager" + fetchpriority="high" (use on the LCP image only)
+const ImageWithFallback = ({ src, alt, className, priority = false, width, height }) => {
   const [error, setError] = useState(false);
   const [loaded, setLoaded] = useState(false);
 
@@ -67,7 +68,10 @@ const ImageWithFallback = ({ src, alt, className }) => {
           $loaded={loaded}
           onLoad={() => setLoaded(true)}
           onError={() => setError(true)}
-          loading="lazy"
+          loading={priority ? 'eager' : 'lazy'}
+          fetchpriority={priority ? 'high' : undefined}
+          width={width}
+          height={height}
         />
       )}
     </Wrapper>

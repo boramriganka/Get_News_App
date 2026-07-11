@@ -1,17 +1,14 @@
+import { BookmarkBorderIcon, BookmarkIcon, ShareIcon, EditNoteIcon } from './ui/icons';
 import React, { useEffect, useState, useMemo, useRef } from 'react';
 import styled, { keyframes, css } from 'styled-components';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
-import BookmarkIcon from '@mui/icons-material/Bookmark';
-import ShareIcon from '@mui/icons-material/Share';
-import EditNoteIcon from '@mui/icons-material/EditNote';
 import { Link } from 'react-router-dom';
 import ImageWithFallback from './ImageWithFallback';
 import { BIAS_MAP } from '../data/sourceBias';
 import ArticleCard from './ArticleCard';
 import { cleanArticleContent } from '../utils/cleanContent';
-import { markRead } from '../store/readingHistorySlice';
+import { markRead, saveScrollPosition, markCompleted, selectReadingHistory } from '../store/readingHistorySlice';
 import { matchExplainers } from '../utils/matchExplainers';
 import { STOPWORDS } from '../utils/stopwords';
 import { selectNoteForArticle } from '../store/notesSlice';
@@ -19,7 +16,10 @@ import { selectHighlightsForArticle } from '../store/highlightsSlice';
 import { deriveArticleId } from '../utils/articleId';
 import NotePanel from './news/NotePanel';
 import HighlightTooltip from './news/HighlightTooltip';
+import FollowButton from './follow/FollowButton';
+import { publicationId, publicationName } from '../utils/publication';
 import { FEATURES } from '../config/features';
+import { useRobotsMeta } from '../hooks/useRobotsMeta';
 
 // ─── Layout ──────────────────────────────────────────────────────────────────
 
@@ -316,6 +316,47 @@ const ArticleBody = styled.div`
 
 // ─── Footer ──────────────────────────────────────────────────────────────────
 
+const FromRow = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+`;
+
+const FromLabel = styled.p`
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.textMuted};
+  margin: 0;
+`;
+
+const ReadOriginalCTA = styled.a`
+  display: block;
+  width: 100%;
+  margin: 2rem 0;
+  padding: 1rem 1.5rem;
+  background: ${({ theme }) => theme.ink};
+  color: ${({ theme }) => theme.textInverse};
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: center;
+  border: 2px solid ${({ theme }) => theme.ink};
+  transition: background var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out);
+
+  &:hover, &:focus-visible {
+    background: transparent;
+    color: ${({ theme }) => theme.ink};
+  }
+`;
+
 const ViewOriginalLink = styled.a`
   display: inline-flex;
   align-items: center;
@@ -410,6 +451,7 @@ const summaryCache = new Map();
 // ─── Component ───────────────────────────────────────────────────────────────
 
 const ArticleDetail = () => {
+  useRobotsMeta('noindex, follow');
   const { state } = useLocation();
   const { id } = useParams();
   const navigate = useNavigate();
@@ -470,6 +512,12 @@ const ArticleDetail = () => {
   const existingNote = useSelector(activeArticleId ? selectNoteForArticle(activeArticleId) : () => null);
   const articleHighlights = useSelector(activeArticleId ? selectHighlightsForArticle(activeArticleId) : () => []);
 
+  // Continue Reading (PRD §9.7) — refs hold per-article tracking state.
+  const historyItems = useSelector(selectReadingHistory);
+  const restoreRatioRef = useRef(null);   // position to restore on open
+  const lastSavedRatioRef = useRef(0);    // throttle persistence churn
+  const didRestoreRef = useRef(false);    // restore at most once per article
+
   // Full article content — fetched server-side on page open
   const [fullContent, setFullContent] = useState(null);
   const [contentStatus, setContentStatus] = useState('loading');
@@ -496,6 +544,72 @@ const ArticleDetail = () => {
     if (activeArticle?.title) dispatch(markRead(activeArticle));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activeArticle?.url, activeArticle?.title, dispatch]);
+
+  // Continue Reading (PRD §9.7): capture the saved scroll position once when the
+  // article changes, before any live updates overwrite it. Completed articles
+  // restart from the top.
+  useEffect(() => {
+    didRestoreRef.current = false;
+    lastSavedRatioRef.current = 0;
+    const entry = historyItems.find((it) => it._id === activeArticleId);
+    restoreRatioRef.current = entry && !entry.completed ? (entry.scrollRatio ?? null) : null;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeArticleId]);
+
+  // Continue Reading (PRD §9.7): once the full body is laid out, restore the
+  // prior position, then track progress. Save approximate scrollRatio past 10%;
+  // mark complete (clearing position) at 90%+.
+  useEffect(() => {
+    if (contentStatus !== 'ready' || !activeArticleId) return;
+    const el = bodyRef.current;
+    if (!el || typeof window === 'undefined') return;
+
+    const bodyRatio = () => {
+      const bodyTop = el.getBoundingClientRect().top + window.scrollY;
+      const bodyHeight = el.offsetHeight || 1;
+      const viewportBottom = window.scrollY + window.innerHeight;
+      return Math.min(1, Math.max(0, (viewportBottom - bodyTop) / bodyHeight));
+    };
+
+    // Restore previous reading position (instant — avoids a jarring animation).
+    if (!didRestoreRef.current) {
+      didRestoreRef.current = true;
+      const target = restoreRatioRef.current;
+      if (typeof target === 'number' && target > 0.05 && target < 0.9) {
+        const bodyTop = el.getBoundingClientRect().top + window.scrollY;
+        const bodyHeight = el.offsetHeight || 1;
+        window.scrollTo(0, Math.max(0, bodyTop + target * bodyHeight - window.innerHeight));
+        lastSavedRatioRef.current = target;
+      }
+    }
+
+    let raf = 0;
+    const onScroll = () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        const ratio = bodyRatio();
+        if (ratio >= 0.9) {
+          if (lastSavedRatioRef.current !== 1) {
+            lastSavedRatioRef.current = 1;
+            dispatch(markCompleted(activeArticleId));
+          }
+          return;
+        }
+        if (ratio >= 0.1 && Math.abs(ratio - lastSavedRatioRef.current) >= 0.02) {
+          lastSavedRatioRef.current = ratio;
+          dispatch(saveScrollPosition({ id: activeArticleId, scrollRatio: ratio }));
+        }
+      });
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [contentStatus, activeArticleId, dispatch]);
 
   const relatedExplainers = useMemo(
     () => (activeArticle ? matchExplainers(activeArticle) : []),
@@ -604,6 +718,7 @@ const ArticleDetail = () => {
 
   return (
     <PageWrapper>
+      <article>
       {/* Breadcrumb */}
       <Breadcrumb>
         <BreadcrumbBtn onClick={() => navigate(-1)}>← News</BreadcrumbBtn>
@@ -614,6 +729,19 @@ const ArticleDetail = () => {
           </>
         )}
       </Breadcrumb>
+
+      {/* FROM [PUBLICATION] (PRD §6.2) + Follow publication (PRD §9.5) */}
+      <FromRow>
+        <FromLabel>From {activeArticle.source?.name || 'source'}</FromLabel>
+        {activeArticle.source?.name && (
+          <FollowButton
+            kind="publication"
+            id={publicationId(activeArticle.source)}
+            label={publicationName(activeArticle.source)}
+            size="sm"
+          />
+        )}
+      </FromRow>
 
       {/* Source + bias chips */}
       <ChipRow>
@@ -647,6 +775,7 @@ const ArticleDetail = () => {
             onClick={() => dispatch({ type: 'TOGGLE_BOOKMARK', payload: activeArticle })}
             $active={isBookmarked}
             aria-label={isBookmarked ? 'Remove bookmark' : 'Save story'}
+            aria-pressed={isBookmarked}
           >
             {isBookmarked
               ? <BookmarkIcon sx={{ fontSize: 15 }} />
@@ -668,7 +797,13 @@ const ArticleDetail = () => {
       {/* Hero image */}
       {activeArticle.urlToImage && (
         <HeroImg>
-          <ImageWithFallback src={activeArticle.urlToImage} alt={activeArticle.title} />
+          <ImageWithFallback
+            src={activeArticle.urlToImage}
+            alt=""
+            priority
+            width={1200}
+            height={675}
+          />
         </HeroImg>
       )}
 
@@ -710,6 +845,15 @@ const ArticleDetail = () => {
           </ul>
         </SummaryBox>
       )}
+
+      {/* Prominent primary CTA — PRD §6.2 */}
+      <ReadOriginalCTA
+        href={activeArticle.url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Read the complete article at {activeArticle.source?.name || 'source'} ↗
+      </ReadOriginalCTA>
 
       {/* Article body */}
       {contentStatus === 'loading' && (
@@ -783,6 +927,7 @@ const ArticleDetail = () => {
           onClose={() => setNotePanelOpen(false)}
         />
       )}
+      </article>
     </PageWrapper>
   );
 };

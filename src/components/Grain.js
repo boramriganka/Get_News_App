@@ -18,6 +18,13 @@ const Overlay = styled.div`
   @media (prefers-color-scheme: dark) {
     mix-blend-mode: screen;
   }
+
+  /* mix-blend-mode on a full-screen fixed layer forces the browser to
+     re-composite the whole viewport on every scroll frame — the main cause of
+     scroll jank on mobile GPUs. Drop the texture entirely on touch devices. */
+  @media (pointer: coarse) {
+    display: none;
+  }
 `;
 
 // Subtle film-grain texture over the whole site, a recurring detail on

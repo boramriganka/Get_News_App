@@ -5,6 +5,7 @@ import { getByCategory } from '../../explainers/index';
 import { getCategory } from '../../explainers/categories';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
+import FollowButton from '../follow/FollowButton';
 
 const Layout = styled.div`
   max-width: 900px;
@@ -28,6 +29,14 @@ const Breadcrumb = styled.div`
 
 const Header = styled.div`
   margin-bottom: 3rem;
+`;
+
+const TitleRow = styled.div`
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 `;
 
 const Title = styled.h1`
@@ -111,7 +120,10 @@ const TopicPage = () => {
       </Breadcrumb>
 
       <Header>
-        <Title>{cat.label}</Title>
+        <TitleRow>
+          <Title>{cat.label}</Title>
+          <FollowButton kind="topic" id={categoryId} label={cat.short} />
+        </TitleRow>
         <Blurb>{cat.blurb}</Blurb>
       </Header>
 

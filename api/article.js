@@ -2,9 +2,9 @@
 // Used by ArticleDetail.js to render the real article inline on our platform.
 // Pipeline: direct fetch → Wayback Machine → empty (caller shows fallback).
 
-const { fetchHtml, extractParagraphs, extractByline, isPaywalled, fetchWayback } = require('./_helpers');
+import { fetchHtml, extractParagraphs, extractByline, isPaywalled, fetchWayback } from './_helpers.js';
 
-module.exports = async (req, res) => {
+export default async (req, res) => {
   const { url } = req.query;
 
   if (!url) {

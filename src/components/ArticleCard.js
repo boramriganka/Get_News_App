@@ -1,21 +1,16 @@
+import { Menu, MenuItem, IconButton, Tooltip } from './ui/primitives';
+import { BookmarkBorderIcon, BookmarkIcon, WatchLaterOutlinedIcon, WatchLaterIcon, MoreVertIcon } from './ui/icons';
 import React, { useState } from 'react';
 import styled from 'styled-components';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
-import BookmarkIcon from '@mui/icons-material/Bookmark';
-import WatchLaterOutlinedIcon from '@mui/icons-material/WatchLaterOutlined';
-import WatchLaterIcon from '@mui/icons-material/WatchLater';
-import MoreVertIcon from '@mui/icons-material/MoreVert';
+import SourceIcon from './SourceIcon';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import Menu from '@mui/material/Menu';
-import MenuItem from '@mui/material/MenuItem';
-import IconButton from '@mui/material/IconButton';
-import Tooltip from '@mui/material/Tooltip';
 import ImageWithFallback from './ImageWithFallback';
 import { estimateFeedReadTime } from '../utils/readingTime';
 import { addToQueue, removeFromQueue } from '../store/readQueueSlice';
-import BiasLabel from './BiasLabel';
 import { muteSource } from '../store/muteFiltersSlice';
+import { toggleFollowPublication, selectFollowedPublications } from '../store/followSlice';
+import { publicationId, publicationName } from '../utils/publication';
 import { showToast } from '../store/toastSlice';
 import KeywordMuteDialog from './news/KeywordMuteDialog';
 import { matchSignalTopics } from '../utils/matchSignalTopics';
@@ -252,6 +247,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
   const dispatch = useDispatch();
   const bookmarks = useSelector(state => state.Bookmarks.bookmarks);
   const queueItems = useSelector(state => state.ReadQueue.items);
+  const followedPubs = useSelector(selectFollowedPublications);
 
   const [menuAnchor, setMenuAnchor] = useState(null);
   const [keywordDialogOpen, setKeywordDialogOpen] = useState(false);
@@ -260,9 +256,10 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
 
   const isBookmarked = bookmarks.some(b => b.title === article.title);
   const isInQueue = queueItems.some(item => item.url === article.url);
+  const pubId = publicationId(article.source);
+  const isFollowingPub = pubId ? followedPubs.includes(pubId) : false;
 
   const readingTime = estimateFeedReadTime(article);
-  const sourceId = article.source?.id || article.source?.name?.toLowerCase()?.replace(/\s+/g, '-');
   const radarTopics = FEATURES.radarBridge ? matchSignalTopics(article, 2) : [];
   const cluster = FEATURES.storyClustering ? article._cluster : null;
 
@@ -325,20 +322,40 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
     setKeywordDialogOpen(true);
   };
 
+  const handleFollowSource = (e) => {
+    e.stopPropagation();
+    handleMenuClose();
+    if (!pubId) return;
+    dispatch(toggleFollowPublication(pubId));
+    const name = publicationName(article.source) || 'this source';
+    dispatch(showToast({
+      message: isFollowingPub
+        ? `Unfollowed ${name}`
+        : `Following ${name} — updates appear in “Since your last visit”`,
+    }));
+  };
+
   return (
     <>
       <Card variant={variant} onClick={handleCardClick}>
         <ImageContainer variant={variant}>
           <ImageWithFallback
             src={article.urlToImage}
-            alt={article.title}
+            alt=""
             className="card-image"
+            priority={variant === 'hero'}
+            width={variant === 'hero' ? 800 : 400}
+            height={variant === 'hero' ? 533 : 250}
           />
         </ImageContainer>
         <Content variant={variant}>
           <Meta>
+            <SourceIcon
+              name={article.source?.name}
+              id={article.source?.id}
+              size={14}
+            />
             <span>{article.source?.name || 'News'}</span>
-            <BiasLabel sourceId={sourceId} sourceName={article.source?.name} />
             <span className="dot" />
             <span>{readingTime} min read</span>
             {article.publishedAt && (
@@ -376,6 +393,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
                   onClick={toggleQueue}
                   $isBookmarked={isInQueue}
                   aria-label={isInQueue ? "Remove from queue" : "Read later"}
+                  aria-pressed={isInQueue}
                 >
                   {isInQueue ? (
                     <WatchLaterIcon sx={{ fontSize: 22 }} />
@@ -389,6 +407,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
                   onClick={toggleBookmark}
                   $isBookmarked={isBookmarked}
                   aria-label={isBookmarked ? "Remove bookmark" : "Save article"}
+                  aria-pressed={isBookmarked}
                 >
                   {isBookmarked ? (
                     <BookmarkIcon sx={{ fontSize: 22 }} />
@@ -422,6 +441,9 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
         MenuListProps={{ role: 'menu', 'aria-label': 'Article actions' }}
         PaperProps={{ sx: { minWidth: 200, borderRadius: '8px' } }}
       >
+        <MenuItem role="menuitem" onClick={handleFollowSource} disabled={!pubId}>
+          {isFollowingPub ? 'Unfollow this source' : 'Follow this source'}
+        </MenuItem>
         <MenuItem role="menuitem" onClick={handleMuteSource} disabled={!article.source?.name}>
           Mute this source
         </MenuItem>
