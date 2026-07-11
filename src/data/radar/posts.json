@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-11T10:22:56.383Z",
+  "updatedAt": "2026-07-11T14:37:22.958Z",
   "items": [
+    {
+      "id": "post_579151e3ebc0",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-11",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Better tools made Copilot code review worse. Here’s how we actually improved it.",
+          "url": "https://github.blog/ai-and-ml/github-copilot/better-tools-made-copilot-code-review-worse-heres-how-we-actually-improved-it",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "GPT-5.6 Sol Ultra produces proof of the Cycle Double Cover Conjecture [pdf]",
+          "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Don't discontinue Gemini 2.5 Flash",
+          "url": "https://discuss.ai.google.dev/t/please-dont-discontinue-gemini-2-5-flash/174246",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Prismata: Confining cross-site prompt injection in web agents",
+          "url": "https://arxiv.org/abs/2607.08147",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: SubjectiveZero, an open-source agentic node editor for creative coding",
+          "url": "https://sxp.studio/apps/subz",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Traces now support Tree and Waterfall views",
+          "url": "https://vercel.com/changelog/traces-now-support-tree-and-waterfall-views",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 39 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Better tools made Copilot code review worse. Here’s how we actually improved it. — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
+            "GPT-5.6 Sol Ultra produces proof of the Cycle Double Cover Conjecture [pdf] — 1 source, importance 0.66, on the LLMs beat.",
+            "Don't discontinue Gemini 2.5 Flash — 1 source, importance 0.62, on the LLMs beat.",
+            "Prismata: Confining cross-site prompt injection in web agents — 1 source, importance 0.57, on the AI agents beat.",
+            "Show HN: SubjectiveZero, an open-source agentic node editor for creative coding — 1 source, importance 0.57, on the AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Better tools made Copilot code review worse. Here’s how we actually improved it.",
+              "url": "https://github.blog/ai-and-ml/github-copilot/better-tools-made-copilot-code-review-worse-heres-how-we-actually-improved-it",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "GPT-5.6 Sol Ultra produces proof of the Cycle Double Cover Conjecture [pdf]",
+              "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Don't discontinue Gemini 2.5 Flash",
+              "url": "https://discuss.ai.google.dev/t/please-dont-discontinue-gemini-2-5-flash/174246",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Prismata: Confining cross-site prompt injection in web agents",
+              "url": "https://arxiv.org/abs/2607.08147",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: SubjectiveZero, an open-source agentic node editor for creative coding",
+              "url": "https://sxp.studio/apps/subz",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Traces now support Tree and Waterfall views",
+              "url": "https://vercel.com/changelog/traces-now-support-tree-and-waterfall-views",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-11",
+      "createdAt": "2026-07-11T14:37:22.956Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"Better tools made Copilot code review worse. Here’s how we actually improved it.\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_19a2a28e7dee",
       "type": "signal",
@@ -6836,67 +6952,6 @@
       "clusterId": "clu_b483fff4e5b5",
       "createdAt": "2026-07-07T00:17:16.214Z",
       "publishedAt": "2026-07-07T00:17:16.215Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_49f302a625f0",
-      "type": "signal",
-      "title": "Pruning RAG context down to what the answer actually needs",
-      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
-      "sources": [
-        {
-          "title": "Pruning RAG context down to what the answer actually needs",
-          "url": "https://www.kapa.ai/blog/how-we-prune-rag-context",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Pruning RAG context down to what the answer actually needs",
-          "url": "https://news.ycombinator.com/item?id=48809354",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Pruning RAG context down to what the answer actually needs”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Pruning RAG context down to what the answer actually needs",
-              "url": "https://www.kapa.ai/blog/how-we-prune-rag-context",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Pruning RAG context down to what the answer actually needs",
-              "url": "https://news.ycombinator.com/item?id=48809354",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_05657a175d80",
-      "createdAt": "2026-07-06T22:22:43.515Z",
-      "publishedAt": "2026-07-06T22:22:43.515Z",
       "autoPublished": true
     }
   ]
