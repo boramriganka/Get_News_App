@@ -2,6 +2,50 @@
 
 const craftPosts = [
   {
+    slug: 'the-room-before-the-mirror',
+    title: 'The Room Before the Mirror',
+    excerpt:
+      'I used to blame willpower for every broken streak. It turned out the desk, not the discipline, was the variable I could actually change.',
+    date: '2026-06-18',
+    tags: ['Craft', 'Habits'],
+    content: [
+      { type: 'p', text: 'For a stretch of last year I could not finish a side-project session without opening a new tab halfway through. Not because the work was hard, the work was usually the easy kind, boilerplate, wiring, the parts I actually enjoy. Something about sitting down to do it produced a small, specific discomfort, and the discomfort resolved itself with a scroll. I called this a focus problem for months before I noticed the pattern underneath it.' },
+      { type: 'h2', text: 'A loop, not a flaw' },
+      { type: 'p', text: 'The pattern has a shape, and once you see it named you cannot unsee it: a trigger, usually some low-grade pressure, a deadline, a bug I could not localize, a design decision I was avoiding; an escape, the tab, the scroll, the sudden urgency of an inbox that was fine ten minutes ago; relief, real and immediate, which is why it works; and then shame, the specific flavor of knowing exactly what you just did and why, which becomes the next trigger. It nets out to zero. You spend the session\'s energy generating and then absorbing your own resistance, and at the end there is no code and no rest, just the loop having run once more.' },
+      { type: 'p', text: 'What broke it for me was not more discipline. I do not have more discipline at nine at night than I had at eight; I have less. What broke it was two changes, neither of which asked anything of my willpower, because I had already learned not to trust that account.' },
+      { type: 'h2', text: 'Log the work, not the mood' },
+      { type: 'p', text: 'I started keeping a one-line log of every session: what I built, and separately, how I felt going in, dreading it, neutral, eager. Weeks of this produced a boring, useful fact: the quality of the output did not track the mood I logged. Sessions I dreaded produced work as solid as sessions I was eager for, sometimes more solid, because dread made me careful. I had been waiting for the right mood to start, as if starting were downstream of feeling ready. It is not. The correlation I assumed existed was not in the data I generated myself, and the data was hard to argue with because I was the one who wrote it.' },
+      { type: 'quote', text: 'Waiting to feel ready is a subscription to a feeling that was never going to arrive on schedule.' },
+      { type: 'h2', text: 'Fix the room, not the resolve' },
+      { type: 'p', text: 'The second change did more work than the first. I stopped trying to out-willpower the open tab and instead made the tab harder to reach: a second browser profile with nothing installed, no saved logins, opened only for the escape itself, so the escape now cost a deliberate extra step instead of a reflex. Signed out of everything on the machine I write code on. Physically moved the phone to another room before a session, not silenced, moved, because silenced is still visible and visible is still a pull. None of this touched my discipline. All of it touched the fifteen seconds of friction between the trigger and the escape, and fifteen seconds turned out to be exactly enough for the escape to lose the argument.' },
+      { type: 'p', text: 'This is not a new idea for anyone who has thought about interface design for five minutes: default settings, entrenched by weeks of comfort, chosen by 95 percent of users. The insight I had been missing was that it applies to the interface of my own desk. I spend real effort making the correct action the path of least resistance for the people who use my software. I had never once done it for the person using my desk.' },
+      { type: 'h2', text: 'The part that actually held' },
+      { type: 'p', text: 'The loop still happens. I do not think it stops for anyone, only that the room stops making it so easy to win. What changed is the aftermath: less shame, because shame was always partly about the belief that I should have simply resisted harder, and I stopped believing that. The failures now look like a phone across two rooms and a browser tab that will not remember my password, not a character flaw, and a problem with a location is a problem I can go fix, tonight, with my hands, instead of a problem I have to feel my way out of at nine at night with nothing left to feel it with.' },
+    ],
+  },
+  {
+    slug: 'the-planning-fallacy-has-a-standup',
+    title: 'The Planning Fallacy Has a Standup',
+    excerpt:
+      'Kahneman spent thirty pages on why estimates are always optimistic. Every sprint retro I have ever sat through is a live demonstration of the same thirty pages.',
+    date: '2026-05-20',
+    tags: ['Craft', 'Engineering'],
+    content: [
+      { type: 'p', text: 'I read Thinking, Fast and Slow the way most engineers seem to: bounced off it once at chapter four, came back a year later, and finished it mostly to see what all the estimation jokes were referencing. What stuck was not the famous chapters on framing or loss aversion. It was a shorter, meaner idea called the planning fallacy, and I have not sat through a sprint planning meeting the same way since.' },
+      { type: 'h2', text: 'The bug that never gets fixed' },
+      { type: 'p', text: 'The planning fallacy is this: people underestimate how long a task will take even when they have a documented history of underestimating that exact kind of task, and knowing the history does not fix it, because the estimate is not built from the history. It is built from a mental simulation of the best-case path, the one where the API behaves, the migration is clean, nobody is out sick. Every team I have worked on ships a retro slide titled something like estimation accuracy, everyone nods, and the next sprint\'s estimates come in exactly as optimistic as the last one\'s. The information does not fail to arrive. It fails to route to the part of the brain doing the estimating.' },
+      { type: 'p', text: 'What finally moved the needle for one team was not a better estimation technique, it was refusing to let anyone estimate their own future task in isolation. We started asking a second, unrelated question before every estimate: not how long will this take, but here is a list of the last ten tickets that looked this size, how long did they actually take. Answering the second question first, with real numbers in front of you, pulls the estimate away from the imagined best case and toward the distribution you have actually lived. It is a crude version of what Kahneman calls the outside view, and crude was enough to matter.' },
+      { type: 'quote', text: 'Nobody estimates from history. Everybody estimates from the best-case simulation and calls it a plan.' },
+      { type: 'h2', text: 'Anchoring shows up in the strangest place: code review' },
+      { type: 'p', text: 'The other bias that stopped being a book chapter and started being a Tuesday was anchoring. The finding is almost insulting in its simplicity: the first number you see distorts every number you produce afterward, even when the first number is arbitrary. I noticed it in myself reviewing pull requests. A PR opened with a description that says this is a small fix gets reviewed differently, faster, more leniently, than the identical diff opened with no description at all. The label is not evidence. It is an anchor, and my read of the diff bends toward it before I have looked at a single line.' },
+      { type: 'p', text: 'The fix was almost too simple to trust: read the diff before reading the description. It feels backward, description exists to give you context, and now I skip it on the first pass. But the diff cannot lie to me about its own size the way a title can, and forming a judgment against the code first means the description arrives as a claim to check rather than a frame to inherit.' },
+      { type: 'h2', text: 'WYSIATI and the incident that looked simple' },
+      { type: 'p', text: 'The idea with the ugly acronym, what you see is all there is, is the one I now bring up in incident reviews specifically. A postmortem written an hour after an outage is confident and often wrong, not because anyone is lying, but because the brain builds a complete, satisfying story out of whatever logs happened to be open, and it does not flag what is missing. The story feels finished. Finished is not the same as complete. The only defense I have found is procedural, not psychological: a mandatory cooling period before a root-cause section gets written, and a standing question in the template, what data would change this conclusion if we had it, forced even when the story already feels done.' },
+      { type: 'h2', text: 'What the book is actually good for' },
+      { type: 'p', text: 'I do not think Thinking, Fast and Slow is a self-help book, whatever the shelf it sits on says. It is closer to a bug list for the only piece of hardware every engineering decision runs on, and unlike most bug lists, none of these bugs get patched by knowing about them. They get patched, a little, by process: outside-view estimates, diff-first reviews, cooling-off periods before conclusions. The brain does not get better at this. The workflow around it can.' },
+    ],
+  },
+  {
     slug: 'a-reading-system-that-actually-sticks',
     title: 'A Reading System That Actually Sticks',
     excerpt:
