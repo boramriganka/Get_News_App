@@ -18,6 +18,13 @@ import { Link } from 'react-router-dom';
 
 const BATCH = 24; // articles rendered per lazy-load increment
 
+// Topic filter — the NewsAPI top-headline categories, in reading order.
+const CATEGORY_ORDER = ['general', 'business', 'technology', 'entertainment', 'sports', 'science', 'health'];
+const CATEGORY_LABELS = {
+  general: 'Top', business: 'Business', technology: 'Technology',
+  entertainment: 'Culture', sports: 'Sports', science: 'Science', health: 'Health',
+};
+
 const PageContainer = styled.div`
   padding: 2rem 1.5rem;
   max-width: 1280px;
@@ -204,7 +211,15 @@ const Main = () => {
   const [retryKey, setRetryKey] = useState(0);
   const [anchorEl, setAnchorEl] = useState(null);
   const [selectedSources, setSelectedSources] = useState(new Set());
+  const [selectedCategory, setSelectedCategory] = useState('all');
   const [visibleCount, setVisibleCount] = useState(BATCH);
+
+  // Switching topic clears publication picks, which may not exist in the new
+  // topic and would otherwise silently empty the feed.
+  const pickCategory = (c) => {
+    setSelectedCategory(c);
+    setSelectedSources(new Set());
+  };
 
   const open = Boolean(anchorEl);
 
@@ -233,11 +248,30 @@ const Main = () => {
     [rawArticles, muteItems]
   );
 
-  const sourceList = useMemo(() => distinctSources(filtered), [filtered]);
+  // Topic/category chips — present categories in the feed, with counts. Built
+  // from the mute-filtered set so the counts stay stable as other filters change.
+  const categoryCounts = useMemo(() => {
+    const counts = new Map();
+    for (const a of filtered) {
+      const c = a.category || 'general';
+      counts.set(c, (counts.get(c) || 0) + 1);
+    }
+    return counts;
+  }, [filtered]);
+
+  const categoryFiltered = useMemo(
+    () =>
+      selectedCategory === 'all'
+        ? filtered
+        : filtered.filter((a) => (a.category || 'general') === selectedCategory),
+    [filtered, selectedCategory]
+  );
+
+  const sourceList = useMemo(() => distinctSources(categoryFiltered), [categoryFiltered]);
 
   const sourceFiltered = useMemo(
-    () => applySourceFilter(filtered, selectedSources),
-    [filtered, selectedSources]
+    () => applySourceFilter(categoryFiltered, selectedSources),
+    [categoryFiltered, selectedSources]
   );
 
   const lengthFiltered = useMemo(
@@ -304,6 +338,28 @@ const Main = () => {
         </Subtitle>
 
         <Controls>
+          <ControlLabel>Topic</ControlLabel>
+          <SortGroup role="group" aria-label="Filter by topic">
+            <LengthBtn
+              $active={selectedCategory === 'all'}
+              onClick={() => pickCategory('all')}
+              aria-pressed={selectedCategory === 'all'}
+            >
+              All topics
+            </LengthBtn>
+            {CATEGORY_ORDER.filter((c) => categoryCounts.get(c) > 0).map((c) => (
+              <LengthBtn
+                key={c}
+                $active={selectedCategory === c}
+                onClick={() => pickCategory(c)}
+                aria-pressed={selectedCategory === c}
+              >
+                {CATEGORY_LABELS[c]} <span style={{ opacity: 0.55 }}>{categoryCounts.get(c)}</span>
+              </LengthBtn>
+            ))}
+          </SortGroup>
+
+          <ControlLabel>Publication</ControlLabel>
           <SourceFilter
             sources={sourceList}
             selected={selectedSources}

@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen, fireEvent, act, waitFor } from '@testing-library/react';
+import { render, screen, fireEvent, act, waitFor, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { Provider } from 'react-redux';
 import { legacy_createStore as createStore, combineReducers, applyMiddleware } from 'redux';
@@ -30,13 +30,13 @@ jest.mock('../ui/icons', () => ({
   SortIcon: () => <svg />,
 }));
 
-const makeArticle = (n) => ({
+const makeArticle = (n, category = 'technology') => ({
   _id: `article_${n}`,
   title: `Article ${n}`,
   url: `https://example.com/${n}`,
   publishedAt: '2026-06-20T00:00:00Z',
   source: { name: 'Example' },
-  category: 'technology',
+  category,
 });
 
 const customSearchReducer = (state = { customNews: [] }, action) => {
@@ -170,6 +170,59 @@ describe('Main (Newsroom)', () => {
     it('renders the Newest sort button', () => {
       renderMain();
       expect(screen.getByRole('button', { name: /newest/i })).toBeInTheDocument();
+    });
+  });
+
+  describe('topic filter controls', () => {
+    const mixedFeed = () => [
+      makeArticle(1, 'technology'),
+      makeArticle(2, 'technology'),
+      makeArticle(3, 'business'),
+      makeArticle(4, 'science'),
+    ];
+
+    it('renders an "All topics" chip and a chip per present category with counts', async () => {
+      renderMain();
+      await act(async () => { mockFetchResolve(mixedFeed()); });
+      const group = screen.getByRole('group', { name: /filter by topic/i });
+      expect(within(group).getByRole('button', { name: /all topics/i })).toBeInTheDocument();
+      expect(within(group).getByRole('button', { name: /technology 2/i })).toBeInTheDocument();
+      expect(within(group).getByRole('button', { name: /business 1/i })).toBeInTheDocument();
+      expect(within(group).getByRole('button', { name: /science 1/i })).toBeInTheDocument();
+      // A category absent from the feed gets no chip.
+      expect(within(group).queryByRole('button', { name: /sports/i })).not.toBeInTheDocument();
+    });
+
+    it('does not render a chip for categories with no articles', async () => {
+      renderMain();
+      await act(async () => { mockFetchResolve([makeArticle(1, 'technology')]); });
+      const group = screen.getByRole('group', { name: /filter by topic/i });
+      expect(within(group).queryByRole('button', { name: /business/i })).not.toBeInTheDocument();
+    });
+
+    it('selecting a topic filters the feed to that category and sets aria-pressed', async () => {
+      renderMain();
+      await act(async () => { mockFetchResolve(mixedFeed()); });
+      expect(screen.getAllByTestId('article-card')).toHaveLength(4);
+
+      const group = screen.getByRole('group', { name: /filter by topic/i });
+      const bizChip = within(group).getByRole('button', { name: /business/i });
+      fireEvent.click(bizChip);
+
+      expect(bizChip).toHaveAttribute('aria-pressed', 'true');
+      expect(within(group).getByRole('button', { name: /all topics/i })).toHaveAttribute('aria-pressed', 'false');
+      expect(screen.getAllByTestId('article-card')).toHaveLength(1);
+      expect(screen.getByText('Article 3')).toBeInTheDocument();
+    });
+
+    it('"All topics" restores the full feed', async () => {
+      renderMain();
+      await act(async () => { mockFetchResolve(mixedFeed()); });
+      const group = screen.getByRole('group', { name: /filter by topic/i });
+      fireEvent.click(within(group).getByRole('button', { name: /science/i }));
+      expect(screen.getAllByTestId('article-card')).toHaveLength(1);
+      fireEvent.click(within(group).getByRole('button', { name: /all topics/i }));
+      expect(screen.getAllByTestId('article-card')).toHaveLength(4);
     });
   });
 
