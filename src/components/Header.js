@@ -270,9 +270,12 @@ const Header = ({ theme, toggleTheme }) => {
   const hasFocusRef = useRef(false);
   const scrollStateRef = useRef({ lastY: 0, deltaAccum: 0 });
 
-  // Border-bottom and hide/show with hysteresis (PRD §2.2)
+  // Border-bottom and hide/show with hysteresis (PRD §2.2). rAF-throttled so at
+  // most one update per frame during fast scrolling.
   useEffect(() => {
-    const onScroll = () => {
+    let ticking = false;
+    const update = () => {
+      ticking = false;
       const y = window.scrollY;
       const { lastY, deltaAccum } = scrollStateRef.current;
       const delta = y - lastY;
@@ -293,6 +296,9 @@ const Header = ({ theme, toggleTheme }) => {
         scrollStateRef.current.deltaAccum = 0;
         setHidden(false);
       }
+    };
+    const onScroll = () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);

@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useCallback } from 'react';
+import React, { useEffect, useState, useCallback, useRef } from 'react';
 import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
 import blogPosts, { AUTHOR, getPostBySlug, formatPostDate, postReadingTime } from '../../data/blogPosts';
@@ -407,9 +407,9 @@ const renderBlock = (block, i) => {
 const BlogPost = () => {
   const { slug } = useParams();
   const post = getPostBySlug(slug);
-  const [progress, setProgress] = useState(0);
   const [activeHeading, setActiveHeading] = useState('');
   const [showTop, setShowTop] = useState(false);
+  const progressRef = useRef(null);
 
   const headings = post
     ? post.content.filter((b) => b.type === 'h2').map((b) => b.text)
@@ -447,13 +447,23 @@ const BlogPost = () => {
     window.scrollTo(0, 0);
   }, [slug]);
 
+  // Reading progress bar — rAF-throttled, width written straight to the DOM so
+  // scrolling doesn't re-render the whole post each frame (fixes scroll jank).
   useEffect(() => {
-    const onScroll = () => {
+    let ticking = false;
+    const update = () => {
+      ticking = false;
       const total = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(total > 0 ? Math.min(100, (window.scrollY / total) * 100) : 0);
-      setShowTop(window.scrollY > 300);
+      const pct = total > 0 ? Math.min(100, (window.scrollY / total) * 100) : 0;
+      if (progressRef.current) progressRef.current.style.width = `${pct}%`;
+      const shouldShow = window.scrollY > 300;
+      setShowTop((prev) => (prev === shouldShow ? prev : shouldShow));
+    };
+    const onScroll = () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
     };
     window.addEventListener('scroll', onScroll, { passive: true });
+    update();
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
@@ -497,7 +507,7 @@ const BlogPost = () => {
 
   return (
     <>
-      <ProgressBar style={{ width: `${progress}%` }} aria-hidden="true" />
+      <ProgressBar ref={progressRef} style={{ width: '0%' }} aria-hidden="true" />
       <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
       <Layout>
         <TocAside>

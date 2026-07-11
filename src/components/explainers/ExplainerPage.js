@@ -486,9 +486,9 @@ const ExplainerPage = () => {
     if (urlLevel && MODES.some((m) => m.id === urlLevel)) return urlLevel;
     return 'simple';
   });
-  const [progress, setProgress] = useState(0);
   const [showTop, setShowTop] = useState(false);
   const articleRef = useRef(null);
+  const progressRef = useRef(null);
 
   useDocumentTitle(explainer ? explainer.title : null);
 
@@ -565,19 +565,28 @@ const ExplainerPage = () => {
 
   const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), []);
 
-  // Reading progress bar (PRD §2.6)
+  // Reading progress bar (PRD §2.6). Throttle to one rAF per frame and write
+  // the width straight to the DOM node — no React re-render on scroll, so the
+  // page doesn't re-render every frame (the previous cause of scroll jank).
   useEffect(() => {
-    const onScroll = () => {
+    let ticking = false;
+    const update = () => {
+      ticking = false;
       const el = articleRef.current;
       if (!el) return;
       const { top, height } = el.getBoundingClientRect();
       const viewH = window.innerHeight;
       const scrolled = Math.max(0, viewH - top);
-      const pct = Math.min(100, Math.round((scrolled / (height + viewH)) * 100));
-      setProgress(pct);
-      setShowTop(window.scrollY > 300);
+      const pct = Math.min(100, Math.max(0, (scrolled / (height + viewH)) * 100));
+      if (progressRef.current) progressRef.current.style.width = `${pct}%`;
+      const shouldShow = window.scrollY > 300;
+      setShowTop((prev) => (prev === shouldShow ? prev : shouldShow));
+    };
+    const onScroll = () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
     };
     window.addEventListener('scroll', onScroll, { passive: true });
+    update();
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
@@ -610,7 +619,7 @@ const ExplainerPage = () => {
 
   return (
     <>
-      <ProgressBar style={{ width: `${progress}%` }} aria-hidden="true" />
+      <ProgressBar ref={progressRef} style={{ width: '0%' }} aria-hidden="true" />
       <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
       <Layout>
         <Breadcrumb>
