@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-07-12T11:21:14.268Z",
+  "updatedAt": "2026-07-12T13:49:39.165Z",
   "items": [
+    {
+      "id": "post_f543c1ca75c0",
+      "type": "signal",
+      "title": "Old and new apps, via modern coding agents by Terry Tao",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "Old and new apps, via modern coding agents by Terry Tao",
+          "url": "https://terrytao.wordpress.com/2026/07/11/old-and-new-apps-via-modern-coding-agents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Old and new apps, via modern coding agents by Terry Tao",
+          "url": "https://news.ycombinator.com/item?id=48880170",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Old and new apps, via modern coding agents by Terry Tao”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Old and new apps, via modern coding agents by Terry Tao",
+              "url": "https://terrytao.wordpress.com/2026/07/11/old-and-new-apps-via-modern-coding-agents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Old and new apps, via modern coding agents by Terry Tao",
+              "url": "https://news.ycombinator.com/item?id=48880170",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a70de04adbaa",
+      "createdAt": "2026-07-12T13:49:39.159Z",
+      "publishedAt": "2026-07-12T13:49:39.160Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7eb77d5f3224",
       "type": "signal",
@@ -6937,60 +7001,6 @@
       "clusterId": "clu_49aeaf86b5c2",
       "createdAt": "2026-07-07T15:10:27.153Z",
       "publishedAt": "2026-07-07T15:10:27.154Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9f6618605d5c",
-      "type": "signal",
-      "title": "SovereignPA-Bench: Evaluating User-Owned Personal Agents under Evolving Intent, Platform Mediation, and Consent Constraints",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SovereignPA-Bench: Evaluating User-Owned Personal Agents under Evolving Intent, Platform Mediation, and Consent Constraints",
-          "url": "https://arxiv.org/abs/2607.05363v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SovereignPA-Bench: Evaluating User-Owned Personal Agents under Evolving Intent, Platform Mediation, and Consent Constraints”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SovereignPA-Bench: Evaluating User-Owned Personal Agents under Evolving Intent, Platform Mediation, and Consent Constraints",
-              "url": "https://arxiv.org/abs/2607.05363v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_755f9c9aac1e",
-      "createdAt": "2026-07-07T15:10:27.149Z",
-      "publishedAt": "2026-07-07T15:10:27.150Z",
       "autoPublished": true
     }
   ]
