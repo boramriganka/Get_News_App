@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-07-12T13:49:39.165Z",
+  "updatedAt": "2026-07-12T14:42:11.020Z",
   "items": [
+    {
+      "id": "post_52c3020b75ae",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-12",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: Ant – A JavaScript runtime and ecosystem",
+          "url": "https://antjs.org/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Old and new apps, via modern coding agents by Terry Tao",
+          "url": "https://terrytao.wordpress.com/2026/07/11/old-and-new-apps-via-modern-coding-agents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Mesh LLM: distributed AI computing on iroh",
+          "url": "https://www.iroh.computer/blog/mesh-llm",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Stop Telling Me to Ask an LLM",
+          "url": "https://blog.yaelwrites.com/stop-telling-me-to-ask-an-llm",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Mindwalk – Replay coding-agent sessions on a 3D map of your codebase",
+          "url": "https://github.com/cosmtrek/mindwalk",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Who manages the agents?",
+          "url": "https://www.off-policy.com/dont-go-quietly-into-the-ai-night",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "browser",
+        "ai-coding",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 56 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: Ant – A JavaScript runtime and ecosystem — 1 source, importance 0.83, on the JavaScript, Browser internals beat.",
+            "Old and new apps, via modern coding agents by Terry Tao — 1 source, importance 0.82, on the AI coding tools, AI agents beat.",
+            "Mesh LLM: distributed AI computing on iroh — 1 source, importance 0.65, on the LLMs beat.",
+            "Stop Telling Me to Ask an LLM — 1 source, importance 0.63, on the LLMs beat.",
+            "Show HN: Mindwalk – Replay coding-agent sessions on a 3D map of your codebase — 1 source, importance 0.62, on the AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Ant – A JavaScript runtime and ecosystem",
+              "url": "https://antjs.org/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Old and new apps, via modern coding agents by Terry Tao",
+              "url": "https://terrytao.wordpress.com/2026/07/11/old-and-new-apps-via-modern-coding-agents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Mesh LLM: distributed AI computing on iroh",
+              "url": "https://www.iroh.computer/blog/mesh-llm",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Stop Telling Me to Ask an LLM",
+              "url": "https://blog.yaelwrites.com/stop-telling-me-to-ask-an-llm",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Mindwalk – Replay coding-agent sessions on a 3D map of your codebase",
+              "url": "https://github.com/cosmtrek/mindwalk",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Who manages the agents?",
+              "url": "https://www.off-policy.com/dont-go-quietly-into-the-ai-night",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-12",
+      "createdAt": "2026-07-12T14:42:11.019Z",
+      "publishedAt": "2026-07-12T14:42:11.020Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f543c1ca75c0",
       "type": "signal",
@@ -6947,60 +7062,6 @@
       "clusterId": "clu_389c77d76516",
       "createdAt": "2026-07-07T15:10:27.154Z",
       "publishedAt": "2026-07-07T15:10:27.155Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0b1acd49050f",
-      "type": "signal",
-      "title": "Selective Disclosure Watermarking for Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Selective Disclosure Watermarking for Large Language Models",
-          "url": "https://arxiv.org/abs/2607.05353v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Selective Disclosure Watermarking for Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Selective Disclosure Watermarking for Large Language Models",
-              "url": "https://arxiv.org/abs/2607.05353v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_49aeaf86b5c2",
-      "createdAt": "2026-07-07T15:10:27.153Z",
-      "publishedAt": "2026-07-07T15:10:27.154Z",
       "autoPublished": true
     }
   ]
