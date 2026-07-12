@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-12T17:12:30.666Z",
+  "updatedAt": "2026-07-12T19:19:40.119Z",
   "items": [
+    {
+      "id": "post_86338e975b41",
+      "type": "signal",
+      "title": "Autoresearch, Claude and Constrained Optimization",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "Autoresearch, Claude and Constrained Optimization",
+          "url": "https://www.elliotcsmith.com/autoresearch-claude-and-constrained-optimization",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Autoresearch, Claude and Constrained Optimization",
+          "url": "https://news.ycombinator.com/item?id=48881498",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Autoresearch, Claude and Constrained Optimization”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (19 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Autoresearch, Claude and Constrained Optimization",
+              "url": "https://www.elliotcsmith.com/autoresearch-claude-and-constrained-optimization",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Autoresearch, Claude and Constrained Optimization",
+              "url": "https://news.ycombinator.com/item?id=48881498",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6841237b653d",
+      "createdAt": "2026-07-12T19:19:40.116Z",
+      "publishedAt": "2026-07-12T19:19:40.116Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e44d3a3beb1c",
       "type": "signal",
@@ -6963,60 +7024,6 @@
       "clusterId": "clu_aa052b8d8b6e",
       "createdAt": "2026-07-07T18:12:12.875Z",
       "publishedAt": "2026-07-07T18:12:12.876Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cfd99c8c7c14",
-      "type": "signal",
-      "title": "Vercel acquires Better Auth to accelerate open source auth",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel acquires Better Auth to accelerate open source auth",
-          "url": "https://vercel.com/blog/vercel-acquires-better-auth",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "javascript",
-        "typescript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel acquires Better Auth to accelerate open source auth”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript, TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on.",
-            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel acquires Better Auth to accelerate open source auth",
-              "url": "https://vercel.com/blog/vercel-acquires-better-auth",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c9f1bf02773d",
-      "createdAt": "2026-07-07T18:12:12.871Z",
-      "publishedAt": "2026-07-07T18:12:12.872Z",
       "autoPublished": true
     }
   ]
