@@ -1,6 +1,195 @@
 {
-  "updatedAt": "2026-07-12T19:19:40.119Z",
+  "updatedAt": "2026-07-12T21:02:16.458Z",
   "items": [
+    {
+      "id": "post_e08d2298e461",
+      "type": "signal",
+      "title": "Migrating a production AI agent to GPT-5.6: 2.2x faster, 27% cheaper",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Migrating a production AI agent to GPT-5.6: 2.2x faster, 27% cheaper",
+          "url": "https://ploy.ai/blog/migrating-a-production-ai-agent-to-gpt-5-6",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Migrating a production AI agent to GPT-5.6: 2.2x faster, 27% cheaper",
+          "url": "https://news.ycombinator.com/item?id=48882716",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Migrating a production AI agent to GPT-5.6: 2.2x faster, 27% cheaper”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (38 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Migrating a production AI agent to GPT-5.6: 2.2x faster, 27% cheaper",
+              "url": "https://ploy.ai/blog/migrating-a-production-ai-agent-to-gpt-5-6",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Migrating a production AI agent to GPT-5.6: 2.2x faster, 27% cheaper",
+              "url": "https://news.ycombinator.com/item?id=48882716",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7822c96ec7d7",
+      "createdAt": "2026-07-12T21:02:16.457Z",
+      "publishedAt": "2026-07-12T21:02:16.457Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_01c38c8c029e",
+      "type": "signal",
+      "title": "I love LLMs, I hate hype",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "I love LLMs, I hate hype",
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/07/12/i-love-llms.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: I love LLMs, I hate hype",
+          "url": "https://news.ycombinator.com/item?id=48883343",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “I love LLMs, I hate hype”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (178 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I love LLMs, I hate hype",
+              "url": "https://geohot.github.io//blog/jekyll/update/2026/07/12/i-love-llms.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: I love LLMs, I hate hype",
+              "url": "https://news.ycombinator.com/item?id=48883343",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4d220a592c6e",
+      "createdAt": "2026-07-12T21:02:16.457Z",
+      "publishedAt": "2026-07-12T21:02:16.457Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c9c49bba6a5a",
+      "type": "signal",
+      "title": "Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+          "url": "https://systima.ai/blog/claude-code-vs-opencode-token-overhead",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+          "url": "https://news.ycombinator.com/item?id=48883275",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (257 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+              "url": "https://systima.ai/blog/claude-code-vs-opencode-token-overhead",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
+              "url": "https://news.ycombinator.com/item?id=48883275",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_aee3331b8707",
+      "createdAt": "2026-07-12T21:02:16.451Z",
+      "publishedAt": "2026-07-12T21:02:16.452Z",
+      "autoPublished": true
+    },
     {
       "id": "post_86338e975b41",
       "type": "signal",
@@ -6865,165 +7054,6 @@
       "clusterId": "clu_a58572375bd0",
       "createdAt": "2026-07-07T20:55:54.608Z",
       "publishedAt": "2026-07-07T20:55:54.609Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c38be301e0fc",
-      "type": "signal",
-      "title": "Give your eve agent GitHub tools",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Give your eve agent GitHub tools",
-          "url": "https://vercel.com/changelog/github-tools-eve",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Give your eve agent GitHub tools”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Give your eve agent GitHub tools",
-              "url": "https://vercel.com/changelog/github-tools-eve",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b9eecd0f08c2",
-      "createdAt": "2026-07-07T20:55:54.602Z",
-      "publishedAt": "2026-07-07T20:55:54.605Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1a1143aba06f",
-      "type": "signal",
-      "title": "How Much is Left? LLMs Linearly Encode Their Remaining Output Length",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "How Much is Left? LLMs Linearly Encode Their Remaining Output Length",
-          "url": "https://arxiv.org/abs/2607.05316v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “How Much is Left? LLMs Linearly Encode Their Remaining Output Length”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How Much is Left? LLMs Linearly Encode Their Remaining Output Length",
-              "url": "https://arxiv.org/abs/2607.05316v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9512be4909aa",
-      "createdAt": "2026-07-07T18:12:12.877Z",
-      "publishedAt": "2026-07-07T18:12:12.877Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a8750c58ed43",
-      "type": "signal",
-      "title": "OptiAgent: End-to-End Optimization Modeling via Multi-Agent Iterative Refinement",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "OptiAgent: End-to-End Optimization Modeling via Multi-Agent Iterative Refinement",
-          "url": "https://arxiv.org/abs/2607.05346v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “OptiAgent: End-to-End Optimization Modeling via Multi-Agent Iterative Refinement”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OptiAgent: End-to-End Optimization Modeling via Multi-Agent Iterative Refinement",
-              "url": "https://arxiv.org/abs/2607.05346v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_aa052b8d8b6e",
-      "createdAt": "2026-07-07T18:12:12.875Z",
-      "publishedAt": "2026-07-07T18:12:12.876Z",
       "autoPublished": true
     }
   ]
