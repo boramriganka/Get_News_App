@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-12T23:02:52.957Z",
+  "updatedAt": "2026-07-13T00:05:55.379Z",
   "items": [
+    {
+      "id": "post_085b8038361d",
+      "type": "signal",
+      "title": "I trained a 113M-parameter earthquake LLM from absolute scratch",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "I trained a 113M-parameter earthquake LLM from absolute scratch",
+          "url": "https://github.com/jiazhe868/nanogpt-seis",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: I trained a 113M-parameter earthquake LLM from absolute scratch",
+          "url": "https://news.ycombinator.com/item?id=48885236",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “I trained a 113M-parameter earthquake LLM from absolute scratch”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (3 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I trained a 113M-parameter earthquake LLM from absolute scratch",
+              "url": "https://github.com/jiazhe868/nanogpt-seis",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: I trained a 113M-parameter earthquake LLM from absolute scratch",
+              "url": "https://news.ycombinator.com/item?id=48885236",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3417fc1caf79",
+      "createdAt": "2026-07-13T00:05:55.375Z",
+      "publishedAt": "2026-07-13T00:05:55.376Z",
+      "autoPublished": true
+    },
     {
       "id": "post_47226afe0c04",
       "type": "signal",
@@ -7043,57 +7104,6 @@
       "clusterId": "clu_47622e8c81b7",
       "createdAt": "2026-07-08T00:08:59.629Z",
       "publishedAt": "2026-07-08T00:08:59.630Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_70f9ffab0aa3",
-      "type": "signal",
-      "title": "TabPack: Efficient Hyperparameter Ensembles for Tabular Deep Learning",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "TabPack: Efficient Hyperparameter Ensembles for Tabular Deep Learning",
-          "url": "https://arxiv.org/abs/2607.05380v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “TabPack: Efficient Hyperparameter Ensembles for Tabular Deep Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TabPack: Efficient Hyperparameter Ensembles for Tabular Deep Learning",
-              "url": "https://arxiv.org/abs/2607.05380v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e0ddfb61b1b6",
-      "createdAt": "2026-07-07T22:19:53.618Z",
-      "publishedAt": "2026-07-07T22:19:53.619Z",
       "autoPublished": true
     }
   ]
