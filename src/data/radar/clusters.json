@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-13T04:05:42.935Z",
+  "updatedAt": "2026-07-13T07:44:57.398Z",
   "items": [
     {
       "id": "clu_deaccfdc56a5",
@@ -220,7 +220,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-10T15:48:15.000Z",
       "latestAt": "2026-07-10T15:48:15.000Z"
     },
@@ -261,7 +261,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-07-09T17:46:24.000Z",
       "latestAt": "2026-07-09T17:46:24.000Z"
     },
@@ -343,7 +343,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-09T17:34:25.000Z",
       "latestAt": "2026-07-09T17:34:25.000Z"
     },
@@ -388,66 +388,6 @@
       "latestAt": "2026-07-09T17:26:28.000Z"
     },
     {
-      "id": "clu_688625bf76f0",
-      "title": "Do You Need a Frontier Model as a Citation Verifier? Benchmarking Rubric LLMs for Deep-Research Source Attribution",
-      "leadId": "sig_cdff93894abe",
-      "memberIds": [
-        "sig_cdff93894abe"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-09T17:01:40.000Z",
-      "latestAt": "2026-07-09T17:01:40.000Z"
-    },
-    {
-      "id": "clu_3a2bde2a4a0c",
-      "title": "ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation",
-      "leadId": "sig_978fc1e21063",
-      "memberIds": [
-        "sig_978fc1e21063"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-09T16:50:54.000Z",
-      "latestAt": "2026-07-09T16:50:54.000Z"
-    },
-    {
-      "id": "clu_5c8c6ea93889",
-      "title": "A Practical Investigation of Training-free Relaxed Speculative Decoding",
-      "leadId": "sig_172c2aee8556",
-      "memberIds": [
-        "sig_172c2aee8556"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-09T16:50:41.000Z",
-      "latestAt": "2026-07-09T16:50:41.000Z"
-    },
-    {
       "id": "clu_aee3331b8707",
       "title": "Claude Code sends 33k tokens before reading the prompt; OpenCode sends 7k",
       "leadId": "sig_065047e21dc3",
@@ -462,7 +402,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.84,
+      "importance": 0.85,
       "novelty": 0.92,
       "firstSeenAt": "2026-07-12T18:25:51Z",
       "latestAt": "2026-07-12T18:25:51Z"
@@ -563,7 +503,7 @@
       ],
       "size": 1,
       "importance": 0.75,
-      "novelty": 0.85,
+      "novelty": 0.88,
       "firstSeenAt": "2026-07-09T17:38:18Z",
       "latestAt": "2026-07-09T17:38:18Z"
     },
@@ -886,7 +826,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-09T17:55:53.000Z",
       "latestAt": "2026-07-09T17:55:53.000Z"
     },
@@ -1000,7 +940,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-09T17:41:49.000Z",
       "latestAt": "2026-07-09T17:41:49.000Z"
     },
@@ -1057,7 +997,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-09T17:22:35.000Z",
       "latestAt": "2026-07-09T17:22:35.000Z"
     },
@@ -1252,6 +1192,25 @@
       "latestAt": "2026-07-11T18:02:33Z"
     },
     {
+      "id": "clu_5d18f6adb540",
+      "title": "Why Vanilla JavaScript",
+      "leadId": "sig_5e9fff5f52ca",
+      "memberIds": [
+        "sig_5e9fff5f52ca"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-12T22:53:51Z",
+      "latestAt": "2026-07-12T22:53:51Z"
+    },
+    {
       "id": "clu_9d848a28bc49",
       "title": "Show HN: Reame – a CPU inference server that gets faster as it runs",
       "leadId": "sig_3c6c9fa72df5",
@@ -1269,25 +1228,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-07-11T16:27:44Z",
       "latestAt": "2026-07-11T16:27:44Z"
-    },
-    {
-      "id": "clu_5d18f6adb540",
-      "title": "Why Vanilla JavaScript",
-      "leadId": "sig_5e9fff5f52ca",
-      "memberIds": [
-        "sig_5e9fff5f52ca"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-12T22:53:51Z",
-      "latestAt": "2026-07-12T22:53:51Z"
     },
     {
       "id": "clu_6841237b653d",
@@ -1475,7 +1415,7 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-07-09T17:36:30Z",
       "latestAt": "2026-07-09T17:36:30Z"
     },
@@ -1512,7 +1452,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.51,
+      "importance": 0.55,
       "novelty": 1,
       "firstSeenAt": "2026-07-09T17:59:13Z",
       "latestAt": "2026-07-09T17:59:13Z"
@@ -1568,6 +1508,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-10T20:47:09Z",
       "latestAt": "2026-07-10T21:20:29Z"
+    },
+    {
+      "id": "clu_d08940fc5f54",
+      "title": "Ask HN: Add flag for AI-generated articles",
+      "leadId": "sig_7b684d5de28d",
+      "memberIds": [
+        "sig_7b684d5de28d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-07-13T01:24:20Z",
+      "latestAt": "2026-07-13T01:24:20Z"
     },
     {
       "id": "clu_e0191b538997",
@@ -1636,6 +1593,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-12T21:12:11Z",
       "latestAt": "2026-07-12T21:12:11Z"
+    },
+    {
+      "id": "clu_73b598ed9943",
+      "title": "How to Read More Books",
+      "leadId": "sig_797920518bac",
+      "memberIds": [
+        "sig_797920518bac"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-12T15:47:16Z",
+      "latestAt": "2026-07-12T15:47:16Z"
     },
     {
       "id": "clu_6e6a3779b3b7",
@@ -1723,11 +1697,11 @@
       "latestAt": "2026-07-09T17:17:16Z"
     },
     {
-      "id": "clu_73b598ed9943",
-      "title": "How to Read More Books",
-      "leadId": "sig_797920518bac",
+      "id": "clu_6b042a76903c",
+      "title": "Count Binface",
+      "leadId": "sig_19f3905498f6",
       "memberIds": [
-        "sig_797920518bac"
+        "sig_19f3905498f6"
       ],
       "tags": [],
       "sources": [
@@ -1735,9 +1709,43 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-12T15:47:16Z",
-      "latestAt": "2026-07-12T15:47:16Z"
+      "novelty": 0.67,
+      "firstSeenAt": "2026-07-13T04:00:54Z",
+      "latestAt": "2026-07-13T04:00:54Z"
+    },
+    {
+      "id": "clu_b13fd583abe2",
+      "title": "Tiny Emulators",
+      "leadId": "sig_a06dbfcb029f",
+      "memberIds": [
+        "sig_a06dbfcb029f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-12T20:23:05Z",
+      "latestAt": "2026-07-12T20:23:05Z"
+    },
+    {
+      "id": "clu_f25668a5c62b",
+      "title": "LARP – Revenue infrastructure for serious founders",
+      "leadId": "sig_00a4d175d110",
+      "memberIds": [
+        "sig_00a4d175d110"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-12T16:56:41Z",
+      "latestAt": "2026-07-12T16:56:41Z"
     },
     {
       "id": "clu_963d3fa24597",
@@ -1840,6 +1848,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-11T15:28:02Z",
       "latestAt": "2026-07-11T15:28:02Z"
+    },
+    {
+      "id": "clu_4e67d1026719",
+      "title": "GhostLock, a stack-UAF that has existed in ALL Linux distributions for 15 years",
+      "leadId": "sig_db926932f891",
+      "memberIds": [
+        "sig_db926932f891"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-10T20:43:02Z",
+      "latestAt": "2026-07-10T20:43:02Z"
     },
     {
       "id": "clu_85752bc6af95",
@@ -2046,28 +2071,11 @@
       "latestAt": "2026-07-09T17:03:53Z"
     },
     {
-      "id": "clu_d08940fc5f54",
-      "title": "Ask HN: Add flag for AI-generated articles",
-      "leadId": "sig_7b684d5de28d",
+      "id": "clu_a66f6a97cf3e",
+      "title": "Cyberpunk Comics, Manga and Graphic Novels",
+      "leadId": "sig_0e15de40289d",
       "memberIds": [
-        "sig_7b684d5de28d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-07-13T01:24:20Z",
-      "latestAt": "2026-07-13T01:24:20Z"
-    },
-    {
-      "id": "clu_b13fd583abe2",
-      "title": "Tiny Emulators",
-      "leadId": "sig_a06dbfcb029f",
-      "memberIds": [
-        "sig_a06dbfcb029f"
+        "sig_0e15de40289d"
       ],
       "tags": [],
       "sources": [
@@ -2076,8 +2084,25 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-07-12T20:23:05Z",
-      "latestAt": "2026-07-12T20:23:05Z"
+      "firstSeenAt": "2026-07-12T22:45:31Z",
+      "latestAt": "2026-07-12T22:45:31Z"
+    },
+    {
+      "id": "clu_5982967e60f9",
+      "title": "Ask HN: What Are You Working On? (July 2026)",
+      "leadId": "sig_3a713b2838fe",
+      "memberIds": [
+        "sig_3a713b2838fe"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-12T21:26:41Z",
+      "latestAt": "2026-07-12T21:26:41Z"
     },
     {
       "id": "clu_c5c3880017e0",
@@ -2097,11 +2122,11 @@
       "latestAt": "2026-07-12T20:16:12Z"
     },
     {
-      "id": "clu_f25668a5c62b",
-      "title": "LARP – Revenue infrastructure for serious founders",
-      "leadId": "sig_00a4d175d110",
+      "id": "clu_1d707b72724b",
+      "title": "I Learned to Read Again",
+      "leadId": "sig_c00fd4c8f633",
       "memberIds": [
-        "sig_00a4d175d110"
+        "sig_c00fd4c8f633"
       ],
       "tags": [],
       "sources": [
@@ -2109,9 +2134,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-12T16:56:41Z",
-      "latestAt": "2026-07-12T16:56:41Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-12T18:22:15Z",
+      "latestAt": "2026-07-12T18:22:15Z"
     },
     {
       "id": "clu_17eeec46d631",
@@ -2195,7 +2220,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-07-12T04:00:14Z",
       "latestAt": "2026-07-12T04:00:14Z"
     },
@@ -2353,23 +2378,6 @@
       "latestAt": "2026-07-11T05:19:41Z"
     },
     {
-      "id": "clu_4e67d1026719",
-      "title": "GhostLock, a stack-UAF that has existed in ALL Linux distributions for 15 years",
-      "leadId": "sig_db926932f891",
-      "memberIds": [
-        "sig_db926932f891"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-10T20:43:02Z",
-      "latestAt": "2026-07-10T20:43:02Z"
-    },
-    {
       "id": "clu_454e836f09a2",
       "title": "Mayor Mamdani Announces Landmark \"Click-to-Cancel\" Consumer Protection Rules",
       "leadId": "sig_1edff711d52c",
@@ -2506,11 +2514,11 @@
       "latestAt": "2026-07-09T18:29:41Z"
     },
     {
-      "id": "clu_a66f6a97cf3e",
-      "title": "Cyberpunk Comics, Manga and Graphic Novels",
-      "leadId": "sig_0e15de40289d",
+      "id": "clu_145c3c594381",
+      "title": "Designing and assembling my first PCB",
+      "leadId": "sig_210858ff8919",
       "memberIds": [
-        "sig_0e15de40289d"
+        "sig_210858ff8919"
       ],
       "tags": [],
       "sources": [
@@ -2518,43 +2526,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-12T22:45:31Z",
-      "latestAt": "2026-07-12T22:45:31Z"
-    },
-    {
-      "id": "clu_5982967e60f9",
-      "title": "Ask HN: What Are You Working On? (July 2026)",
-      "leadId": "sig_3a713b2838fe",
-      "memberIds": [
-        "sig_3a713b2838fe"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-12T21:26:41Z",
-      "latestAt": "2026-07-12T21:26:41Z"
-    },
-    {
-      "id": "clu_1d707b72724b",
-      "title": "I Learned to Read Again",
-      "leadId": "sig_c00fd4c8f633",
-      "memberIds": [
-        "sig_c00fd4c8f633"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-07-12T18:22:15Z",
-      "latestAt": "2026-07-12T18:22:15Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-12T22:56:56Z",
+      "latestAt": "2026-07-12T22:56:56Z"
     },
     {
       "id": "clu_12d09b9ac992",
@@ -2864,11 +2838,11 @@
       "latestAt": "2026-07-09T17:44:20Z"
     },
     {
-      "id": "clu_145c3c594381",
-      "title": "Designing and assembling my first PCB",
-      "leadId": "sig_210858ff8919",
+      "id": "clu_fcd24b3d0d23",
+      "title": "Sam Neill has died",
+      "leadId": "sig_aa37f863e08d",
       "memberIds": [
-        "sig_210858ff8919"
+        "sig_aa37f863e08d"
       ],
       "tags": [],
       "sources": [
@@ -2876,9 +2850,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-12T22:56:56Z",
-      "latestAt": "2026-07-12T22:56:56Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-07-13T06:02:11Z",
+      "latestAt": "2026-07-13T06:02:11Z"
     },
     {
       "id": "clu_7a92b5101178",
@@ -3199,7 +3173,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-07-10T12:00:36Z",
       "latestAt": "2026-07-10T12:00:36Z"
     },
@@ -3238,21 +3212,21 @@
       "latestAt": "2026-07-09T18:27:06Z"
     },
     {
-      "id": "clu_c21545edbfba",
-      "title": "Wildcard (YC W25) Is Hiring a Founding Engineer",
-      "leadId": "sig_c8f43a125bc9",
+      "id": "clu_9f94b5c676ab",
+      "title": "Beavis Ultrasound PnP ISA Sound Card Replica",
+      "leadId": "sig_25949e8eca25",
       "memberIds": [
-        "sig_c8f43a125bc9"
+        "sig_25949e8eca25"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-09T17:00:37Z",
-      "latestAt": "2026-07-09T17:00:37Z"
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-13T05:15:14Z",
+      "latestAt": "2026-07-13T05:15:14Z"
     },
     {
       "id": "clu_8343e2b6a1d4",
@@ -3782,6 +3756,23 @@
       "latestAt": "2026-07-10T13:36:56Z"
     },
     {
+      "id": "clu_47c56e9f369b",
+      "title": "Guy took Jupiter photo with Game Boy Camera, giant telescope, publishes tutorial",
+      "leadId": "sig_6cca6dac3dfd",
+      "memberIds": [
+        "sig_6cca6dac3dfd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-10T13:17:52Z",
+      "latestAt": "2026-07-10T13:17:52Z"
+    },
+    {
       "id": "clu_a79bc4579596",
       "title": "Java 27: What's New?",
       "leadId": "sig_fc6465340ff4",
@@ -3850,21 +3841,21 @@
       "latestAt": "2026-07-09T17:15:47Z"
     },
     {
-      "id": "clu_5a68a49f8ae5",
-      "title": "Show HN: Devthropology – Better Insights for GitHub Repos",
-      "leadId": "sig_f727c9f0ffe4",
+      "id": "clu_cf58f5ab8431",
+      "title": "Backtrack-Free Cursive",
+      "leadId": "sig_7c7f1d2407f0",
       "memberIds": [
-        "sig_f727c9f0ffe4"
+        "sig_7c7f1d2407f0"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
+      "importance": 0.27,
       "novelty": 1,
-      "firstSeenAt": "2026-07-09T16:47:53Z",
-      "latestAt": "2026-07-09T16:47:53Z"
+      "firstSeenAt": "2026-07-13T06:08:12Z",
+      "latestAt": "2026-07-13T06:08:12Z"
     },
     {
       "id": "clu_ed621fd8e6c8",
@@ -3964,7 +3955,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-09T20:47:09Z",
       "latestAt": "2026-07-09T20:47:09Z"
     },
@@ -4185,7 +4176,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-09T17:05:06Z",
       "latestAt": "2026-07-09T17:05:06Z"
     },
@@ -4389,7 +4380,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.82,
+      "novelty": 0.83,
       "firstSeenAt": "2026-07-09T20:46:38Z",
       "latestAt": "2026-07-09T20:46:38Z"
     }
