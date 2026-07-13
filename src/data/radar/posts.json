@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-13T07:32:27.378Z",
+  "updatedAt": "2026-07-13T11:25:50.986Z",
   "items": [
+    {
+      "id": "post_d3d80726be12",
+      "type": "signal",
+      "title": "Quadrupling code performance with a \"useless\" if",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Quadrupling code performance with a \"useless\" if",
+          "url": "https://purplesyringa.moe/blog/quadrupling-code-performance-with-a-useless-if",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Quadrupling code performance with a \"useless\" if",
+          "url": "https://news.ycombinator.com/item?id=48889148",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Quadrupling code performance with a \"useless\" if”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (73 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Quadrupling code performance with a \"useless\" if",
+              "url": "https://purplesyringa.moe/blog/quadrupling-code-performance-with-a-useless-if",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Quadrupling code performance with a \"useless\" if",
+              "url": "https://news.ycombinator.com/item?id=48889148",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_61d8377fa8a6",
+      "createdAt": "2026-07-13T11:25:50.981Z",
+      "publishedAt": "2026-07-13T11:25:50.982Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7d235953889e",
       "type": "signal",
@@ -7063,57 +7124,6 @@
       "clusterId": "clu_f830fe2212d8",
       "createdAt": "2026-07-08T00:08:59.634Z",
       "publishedAt": "2026-07-08T00:08:59.635Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0da80562de28",
-      "type": "signal",
-      "title": "SPEARBench: A Benchmark for Naturalness Evaluation in Streaming Speech-to-Speech Language Models",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "SPEARBench: A Benchmark for Naturalness Evaluation in Streaming Speech-to-Speech Language Models",
-          "url": "https://arxiv.org/abs/2607.05365v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SPEARBench: A Benchmark for Naturalness Evaluation in Streaming Speech-to-Speech Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SPEARBench: A Benchmark for Naturalness Evaluation in Streaming Speech-to-Speech Language Models",
-              "url": "https://arxiv.org/abs/2607.05365v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_abb812563ee5",
-      "createdAt": "2026-07-08T00:08:59.633Z",
-      "publishedAt": "2026-07-08T00:08:59.634Z",
       "autoPublished": true
     }
   ]
