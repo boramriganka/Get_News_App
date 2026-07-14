@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-07-14T15:09:36.842Z",
+  "updatedAt": "2026-07-14T15:42:13.524Z",
   "items": [
+    {
+      "id": "post_9ed4a98372f9",
+      "type": "signal",
+      "title": "Coding agents think ahead of time",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Coding agents think ahead of time",
+          "url": "https://arxiv.org/abs/2607.05188",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Coding agents think ahead of time",
+          "url": "https://news.ycombinator.com/item?id=48905764",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Coding agents think ahead of time”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (36 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Coding agents think ahead of time",
+              "url": "https://arxiv.org/abs/2607.05188",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Coding agents think ahead of time",
+              "url": "https://news.ycombinator.com/item?id=48905764",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0bb2f75b119c",
+      "createdAt": "2026-07-14T15:42:13.523Z",
+      "publishedAt": "2026-07-14T15:42:13.523Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_48a39a2f9744",
+      "type": "signal",
+      "title": "AgentMail joins the Vercel Marketplace",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "AgentMail joins the Vercel Marketplace",
+          "url": "https://vercel.com/changelog/agentmail-vercel-marketplace",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “AgentMail joins the Vercel Marketplace”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AgentMail joins the Vercel Marketplace",
+              "url": "https://vercel.com/changelog/agentmail-vercel-marketplace",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5658d8c6960c",
+      "createdAt": "2026-07-14T15:42:13.523Z",
+      "publishedAt": "2026-07-14T15:42:13.523Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_37a48c3f637e",
+      "type": "signal",
+      "title": "Playful AI in Professional Email: A Field Experiment on Tone and Recipient Engagement",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Playful AI in Professional Email: A Field Experiment on Tone and Recipient Engagement",
+          "url": "https://arxiv.org/abs/2607.11749v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Playful AI in Professional Email: A Field Experiment on Tone and Recipient Engagement”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Playful AI in Professional Email: A Field Experiment on Tone and Recipient Engagement",
+              "url": "https://arxiv.org/abs/2607.11749v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1336277b86e8",
+      "createdAt": "2026-07-14T15:42:13.518Z",
+      "publishedAt": "2026-07-14T15:42:13.519Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a66b5e41f4bb",
       "type": "briefing",
@@ -7052,172 +7221,6 @@
       "clusterId": "clu_9bb234393c42",
       "createdAt": "2026-07-08T22:14:43.662Z",
       "publishedAt": "2026-07-08T22:14:43.663Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_71d8792218d2",
-      "type": "signal",
-      "title": "Show HN: Fortress – a stealth Chromium so your agents stop getting blocked",
-      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Fortress – a stealth Chromium so your agents stop getting blocked",
-          "url": "https://github.com/tiliondev/fortress",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Fortress – a stealth Chromium so your agents stop getting blocked",
-          "url": "https://news.ycombinator.com/item?id=48825745",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Fortress – a stealth Chromium so your agents stop getting blocked”. The radar grouped this as a single-source story from Hacker News on the Browser internals, AI agents beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Fortress – a stealth Chromium so your agents stop getting blocked",
-              "url": "https://github.com/tiliondev/fortress",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Fortress – a stealth Chromium so your agents stop getting blocked",
-              "url": "https://news.ycombinator.com/item?id=48825745",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4ffa1b8de974",
-      "createdAt": "2026-07-08T20:35:32.547Z",
-      "publishedAt": "2026-07-08T20:35:32.547Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d6dcf945c58f",
-      "type": "signal",
-      "title": "Use any Chat SDK adapter with eve",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Use any Chat SDK adapter with eve",
-          "url": "https://vercel.com/changelog/eve-chat-sdk-channel",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Use any Chat SDK adapter with eve”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Use any Chat SDK adapter with eve",
-              "url": "https://vercel.com/changelog/eve-chat-sdk-channel",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_62a76bc27b40",
-      "createdAt": "2026-07-08T20:35:32.547Z",
-      "publishedAt": "2026-07-08T20:35:32.548Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_eca0709a9135",
-      "type": "signal",
-      "title": "Node.js 2026-07-08, Version 26.5.0 (Current), @richardlau",
-      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "Node.js 2026-07-08, Version 26.5.0 (Current), @richardlau",
-          "url": "https://github.com/nodejs/node/releases/tag/v26.5.0",
-          "source": "Node.js releases"
-        }
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Node.js releases published “Node.js 2026-07-08, Version 26.5.0 (Current), @richardlau”. The radar grouped this as a single-source story from Node.js releases on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Node.js 2026-07-08, Version 26.5.0 (Current), @richardlau",
-              "url": "https://github.com/nodejs/node/releases/tag/v26.5.0",
-              "source": "Node.js releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ed6443b02944",
-      "createdAt": "2026-07-08T20:35:32.544Z",
-      "publishedAt": "2026-07-08T20:35:32.545Z",
       "autoPublished": true
     }
   ]
