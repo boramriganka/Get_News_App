@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-07-14T14:07:59.993Z",
+  "updatedAt": "2026-07-14T15:09:36.842Z",
   "items": [
+    {
+      "id": "post_a66b5e41f4bb",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-14",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Metacognition in LLMs: Foundations, Progress, and Opportunities",
+          "url": "https://arxiv.org/abs/2607.11881v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Invariant Learning Dynamics of Transformers in Inductive Reasoning Tasks",
+          "url": "https://arxiv.org/abs/2607.11875v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Inside the Unfair Judge: A Mechanistic Interpretability Account of LLM-as-Judge Bias",
+          "url": "https://arxiv.org/abs/2607.11871v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Evidence-Backed Video Question Answering",
+          "url": "https://arxiv.org/abs/2607.11862v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "AdvancedMathBench: A Benchmark Suite for Advanced Mathematical Proof Generation and Verification",
+          "url": "https://arxiv.org/abs/2607.11849v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Transformer-Guided Swarm Intelligence for Frugal Neural Architecture Search",
+          "url": "https://arxiv.org/abs/2607.11826v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 104 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Metacognition in LLMs: Foundations, Progress, and Opportunities — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Invariant Learning Dynamics of Transformers in Inductive Reasoning Tasks — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Inside the Unfair Judge: A Mechanistic Interpretability Account of LLM-as-Judge Bias — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Evidence-Backed Video Question Answering — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "AdvancedMathBench: A Benchmark Suite for Advanced Mathematical Proof Generation and Verification — 1 source, importance 0.9, on the AI papers, Frontend performance beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Metacognition in LLMs: Foundations, Progress, and Opportunities",
+              "url": "https://arxiv.org/abs/2607.11881v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Invariant Learning Dynamics of Transformers in Inductive Reasoning Tasks",
+              "url": "https://arxiv.org/abs/2607.11875v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Inside the Unfair Judge: A Mechanistic Interpretability Account of LLM-as-Judge Bias",
+              "url": "https://arxiv.org/abs/2607.11871v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Evidence-Backed Video Question Answering",
+              "url": "https://arxiv.org/abs/2607.11862v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "AdvancedMathBench: A Benchmark Suite for Advanced Mathematical Proof Generation and Verification",
+              "url": "https://arxiv.org/abs/2607.11849v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Transformer-Guided Swarm Intelligence for Frugal Neural Architecture Search",
+              "url": "https://arxiv.org/abs/2607.11826v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-14",
+      "createdAt": "2026-07-14T15:09:36.841Z",
+      "publishedAt": "2026-07-14T15:09:36.842Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b06c0b570b7c",
       "type": "signal",
@@ -7105,60 +7218,6 @@
       "clusterId": "clu_ed6443b02944",
       "createdAt": "2026-07-08T20:35:32.544Z",
       "publishedAt": "2026-07-08T20:35:32.545Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5c3ca562601f",
-      "type": "signal",
-      "title": "UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation",
-          "url": "https://arxiv.org/abs/2607.06306v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation",
-              "url": "https://arxiv.org/abs/2607.06306v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3d51ac407815",
-      "createdAt": "2026-07-08T18:39:12.253Z",
-      "publishedAt": "2026-07-08T18:39:12.253Z",
       "autoPublished": true
     }
   ]
