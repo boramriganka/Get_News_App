@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-07-15T00:02:39.073Z",
+  "updatedAt": "2026-07-15T03:25:49.938Z",
   "items": [
+    {
+      "id": "post_fdd612c50109",
+      "type": "signal",
+      "title": "How to stop Claude from saying load-bearing",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "How to stop Claude from saying load-bearing",
+          "url": "https://jola.dev/posts/how-to-stop-claude-from-saying-load-bearing",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How to stop Claude from saying load-bearing",
+          "url": "https://news.ycombinator.com/item?id=48905248",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How to stop Claude from saying load-bearing”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (422 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How to stop Claude from saying load-bearing",
+              "url": "https://jola.dev/posts/how-to-stop-claude-from-saying-load-bearing",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How to stop Claude from saying load-bearing",
+              "url": "https://news.ycombinator.com/item?id=48905248",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_82ef317d83a9",
+      "createdAt": "2026-07-15T03:25:49.937Z",
+      "publishedAt": "2026-07-15T03:25:49.937Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_973feae5d924",
+      "type": "signal",
+      "title": "Codex starts encrypting prompts, uses ciphertext for inference instead",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Codex starts encrypting prompts, uses ciphertext for inference instead",
+          "url": "https://github.com/openai/codex/issues/28058",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Codex starts encrypting prompts, uses ciphertext for inference instead",
+          "url": "https://news.ycombinator.com/item?id=48905028",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Codex starts encrypting prompts, uses ciphertext for inference instead”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (350 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Codex starts encrypting prompts, uses ciphertext for inference instead",
+              "url": "https://github.com/openai/codex/issues/28058",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Codex starts encrypting prompts, uses ciphertext for inference instead",
+              "url": "https://news.ycombinator.com/item?id=48905028",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cf76e7306c40",
+      "createdAt": "2026-07-15T03:25:49.937Z",
+      "publishedAt": "2026-07-15T03:25:49.937Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c7e05a70520e",
+      "type": "signal",
+      "title": "Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
+          "url": "https://prismml.com/news/bonsai-27b",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
+          "url": "https://news.ycombinator.com/item?id=48910545",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (405 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
+              "url": "https://prismml.com/news/bonsai-27b",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
+              "url": "https://news.ycombinator.com/item?id=48910545",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_626447350d26",
+      "createdAt": "2026-07-15T03:25:49.932Z",
+      "publishedAt": "2026-07-15T03:25:49.933Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d39463fbe9f5",
       "type": "signal",
@@ -7025,181 +7208,6 @@
       "digestDate": "2026-07-09",
       "createdAt": "2026-07-09T16:12:57.929Z",
       "publishedAt": "2026-07-09T16:12:57.931Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_51b8b64a0e7d",
-      "type": "signal",
-      "title": "Future Confidence Distillation in Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Future Confidence Distillation in Large Language Models",
-          "url": "https://arxiv.org/abs/2607.07626v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Future Confidence Distillation in Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Future Confidence Distillation in Large Language Models",
-              "url": "https://arxiv.org/abs/2607.07626v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_da47391cc40f",
-      "createdAt": "2026-07-09T16:08:10.056Z",
-      "publishedAt": "2026-07-09T16:08:10.056Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1f77a92f5ab3",
-      "type": "signal",
-      "title": "Benchmarking coding agents on Databricks' multi-million line codebase",
-      "dek": "Signal note · 1 source · importance 0.82 · generated draft",
-      "sources": [
-        {
-          "title": "Benchmarking coding agents on Databricks' multi-million line codebase",
-          "url": "https://www.databricks.com/blog/benchmarking-coding-agents-databricks-multi-million-line-codebase",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Benchmarking coding agents on Databricks' multi-million line codebase",
-          "url": "https://news.ycombinator.com/item?id=48837696",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Benchmarking coding agents on Databricks' multi-million line codebase”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (129 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Benchmarking coding agents on Databricks' multi-million line codebase",
-              "url": "https://www.databricks.com/blog/benchmarking-coding-agents-databricks-multi-million-line-codebase",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Benchmarking coding agents on Databricks' multi-million line codebase",
-              "url": "https://news.ycombinator.com/item?id=48837696",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_251938eb2b44",
-      "createdAt": "2026-07-09T16:08:10.056Z",
-      "publishedAt": "2026-07-09T16:08:10.057Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2e7a833f5381",
-      "type": "signal",
-      "title": "DiaLLM: An Investigation into the Robustness-Generation Gap in English Dialect Adaptation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "DiaLLM: An Investigation into the Robustness-Generation Gap in English Dialect Adaptation",
-          "url": "https://arxiv.org/abs/2607.07669v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “DiaLLM: An Investigation into the Robustness-Generation Gap in English Dialect Adaptation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DiaLLM: An Investigation into the Robustness-Generation Gap in English Dialect Adaptation",
-              "url": "https://arxiv.org/abs/2607.07669v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e058b2330924",
-      "createdAt": "2026-07-09T16:08:10.052Z",
-      "publishedAt": "2026-07-09T16:08:10.053Z",
       "autoPublished": true
     }
   ]
