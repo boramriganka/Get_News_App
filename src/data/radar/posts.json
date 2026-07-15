@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-15T14:04:09.963Z",
+  "updatedAt": "2026-07-15T15:09:34.795Z",
   "items": [
+    {
+      "id": "post_769e81ee4478",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-15",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Do AI Agents Know When a Task Is Simple? Toward Complexity-Aware Reasoning and Execution",
+          "url": "https://arxiv.org/abs/2607.13034v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "The Seriality Gap in Video Diffusion Models",
+          "url": "https://arxiv.org/abs/2607.13031v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale",
+          "url": "https://arxiv.org/abs/2607.13028v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "PalmClaw: A Native On-Device Agent Framework for Mobile Phones",
+          "url": "https://arxiv.org/abs/2607.13027v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation",
+          "url": "https://arxiv.org/abs/2607.12986v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Resist and Update: Counterfactual Report Coordinates for Incentive-Compatible LLMs",
+          "url": "https://arxiv.org/abs/2607.12985v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 84 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Do AI Agents Know When a Task Is Simple? Toward Complexity-Aware Reasoning and Execution — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "The Seriality Gap in Video Diffusion Models — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "PalmClaw: A Native On-Device Agent Framework for Mobile Phones — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Do AI Agents Know When a Task Is Simple? Toward Complexity-Aware Reasoning and Execution",
+              "url": "https://arxiv.org/abs/2607.13034v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "The Seriality Gap in Video Diffusion Models",
+              "url": "https://arxiv.org/abs/2607.13031v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale",
+              "url": "https://arxiv.org/abs/2607.13028v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "PalmClaw: A Native On-Device Agent Framework for Mobile Phones",
+              "url": "https://arxiv.org/abs/2607.13027v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation",
+              "url": "https://arxiv.org/abs/2607.12986v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Resist and Update: Counterfactual Report Coordinates for Incentive-Compatible LLMs",
+              "url": "https://arxiv.org/abs/2607.12985v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-15",
+      "createdAt": "2026-07-15T15:09:34.793Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"exploit\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_5607389c061f",
       "type": "signal",
@@ -7013,57 +7129,6 @@
       "clusterId": "clu_10bbf9b6d86f",
       "createdAt": "2026-07-10T04:08:04.380Z",
       "publishedAt": "2026-07-10T04:08:04.382Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1af51baa1782",
-      "type": "signal",
-      "title": "ECGLight: Compute-Light Framework For Paper ECG Digitization and Myocardial Infarction Screening",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "ECGLight: Compute-Light Framework For Paper ECG Digitization and Myocardial Infarction Screening",
-          "url": "https://arxiv.org/abs/2607.07683v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ECGLight: Compute-Light Framework For Paper ECG Digitization and Myocardial Infarction Screening”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ECGLight: Compute-Light Framework For Paper ECG Digitization and Myocardial Infarction Screening",
-              "url": "https://arxiv.org/abs/2607.07683v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2950a8c01add",
-      "createdAt": "2026-07-09T23:23:24.721Z",
-      "publishedAt": "2026-07-09T23:23:24.721Z",
       "autoPublished": true
     }
   ]
