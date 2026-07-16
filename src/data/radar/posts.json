@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-07-16T14:15:50.470Z",
+  "updatedAt": "2026-07-16T15:18:59.779Z",
   "items": [
+    {
+      "id": "post_551c0a2fe2c4",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-16",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.1.5",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.5",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Hindcast: Replaying Prediction Markets to Evaluate LLM Forecasters",
+          "url": "https://arxiv.org/abs/2607.14051v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Deep Interaction: An Efficient Human-AI Interaction Method for Large Reasoning Models",
+          "url": "https://arxiv.org/abs/2607.14049v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Can an Old Dog Be Taught New Tricks? Taking LLMs Beyond Sentence Level Translation",
+          "url": "https://arxiv.org/abs/2607.14040v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Early Adoption of Agentic Coding Tools by GitHub Projects",
+          "url": "https://arxiv.org/abs/2607.14037v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Transforming Rank: How Architecture Navigates the Spectral Pathologies of Depth",
+          "url": "https://arxiv.org/abs/2607.14018v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 97 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.1.5 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Hindcast: Replaying Prediction Markets to Evaluate LLM Forecasters — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Deep Interaction: An Efficient Human-AI Interaction Method for Large Reasoning Models — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Can an Old Dog Be Taught New Tricks? Taking LLMs Beyond Sentence Level Translation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Early Adoption of Agentic Coding Tools by GitHub Projects — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.1.5",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.5",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Hindcast: Replaying Prediction Markets to Evaluate LLM Forecasters",
+              "url": "https://arxiv.org/abs/2607.14051v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Deep Interaction: An Efficient Human-AI Interaction Method for Large Reasoning Models",
+              "url": "https://arxiv.org/abs/2607.14049v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Can an Old Dog Be Taught New Tricks? Taking LLMs Beyond Sentence Level Translation",
+              "url": "https://arxiv.org/abs/2607.14040v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Early Adoption of Agentic Coding Tools by GitHub Projects",
+              "url": "https://arxiv.org/abs/2607.14037v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Transforming Rank: How Architecture Navigates the Spectral Pathologies of Depth",
+              "url": "https://arxiv.org/abs/2607.14018v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-16",
+      "createdAt": "2026-07-16T15:18:59.777Z",
+      "publishedAt": "2026-07-16T15:18:59.779Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3dbbb8347798",
       "type": "signal",
@@ -6998,67 +7113,6 @@
       "clusterId": "clu_a27b5c6bf741",
       "createdAt": "2026-07-11T08:56:38.526Z",
       "publishedAt": "2026-07-11T08:56:38.527Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_96818d4560b2",
-      "type": "signal",
-      "title": "Don't discontinue Gemini 2.5 Flash",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Don't discontinue Gemini 2.5 Flash",
-          "url": "https://discuss.ai.google.dev/t/please-dont-discontinue-gemini-2-5-flash/174246",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Don't discontinue Gemini 2.5 Flash",
-          "url": "https://news.ycombinator.com/item?id=48864507",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Don't discontinue Gemini 2.5 Flash”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (73 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Don't discontinue Gemini 2.5 Flash",
-              "url": "https://discuss.ai.google.dev/t/please-dont-discontinue-gemini-2-5-flash/174246",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Don't discontinue Gemini 2.5 Flash",
-              "url": "https://news.ycombinator.com/item?id=48864507",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3a433133e6b9",
-      "createdAt": "2026-07-11T06:23:20.346Z",
-      "publishedAt": "2026-07-11T06:23:20.346Z",
       "autoPublished": true
     }
   ]
