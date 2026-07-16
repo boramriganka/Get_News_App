@@ -63,7 +63,7 @@ const Title = styled.h1`
   margin: 0.75rem 0 1rem;
 `;
 
-const Promise = styled.p`
+const Dek = styled.p`
   font-family: var(--font-read);
   font-size: 1.15rem;
   font-style: italic;
@@ -211,7 +211,7 @@ const ExplainerPage = () => {
       {cat && <CategoryChip to={`/topic/${cat.id}`}>{cat.short}</CategoryChip>}
 
       <Title>{explainer.title}</Title>
-      <Promise>{explainer.promise}</Promise>
+      <Dek>{explainer.promise}</Dek>
 
       <Meta>
         <span>{explainer.readingTime} min read</span>
