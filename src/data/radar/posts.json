@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-07-17T15:24:03.563Z",
+  "updatedAt": "2026-07-17T17:20:23.187Z",
   "items": [
+    {
+      "id": "post_ce0209e62a34",
+      "type": "signal",
+      "title": "Chat SDK adds native Slack agent support",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Chat SDK adds native Slack agent support",
+          "url": "https://vercel.com/changelog/chat-sdk-adds-native-slack-agent-support",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Chat SDK adds native Slack agent support”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Chat SDK adds native Slack agent support",
+              "url": "https://vercel.com/changelog/chat-sdk-adds-native-slack-agent-support",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_096893ee799c",
+      "createdAt": "2026-07-17T17:20:23.187Z",
+      "publishedAt": "2026-07-17T17:20:23.187Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e880cad156a2",
+      "type": "signal",
+      "title": "Beyond the Leaderboard: Design Lessons for Trustworthy Multimodal VQA",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Beyond the Leaderboard: Design Lessons for Trustworthy Multimodal VQA",
+          "url": "https://arxiv.org/abs/2607.15241v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Beyond the Leaderboard: Design Lessons for Trustworthy Multimodal VQA”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Beyond the Leaderboard: Design Lessons for Trustworthy Multimodal VQA",
+              "url": "https://arxiv.org/abs/2607.15241v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_11ca7877f353",
+      "createdAt": "2026-07-17T17:20:23.187Z",
+      "publishedAt": "2026-07-17T17:20:23.187Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_10abdae21110",
+      "type": "signal",
+      "title": "Claude Code: Anatomy of a Misfeature",
+      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Code: Anatomy of a Misfeature",
+          "url": "https://www.olafalders.com/2026/07/17/claude-code-anatomy-of-a-misfeature",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Code: Anatomy of a Misfeature",
+          "url": "https://news.ycombinator.com/item?id=48947776",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Code: Anatomy of a Misfeature”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (103 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Code: Anatomy of a Misfeature",
+              "url": "https://www.olafalders.com/2026/07/17/claude-code-anatomy-of-a-misfeature",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Code: Anatomy of a Misfeature",
+              "url": "https://news.ycombinator.com/item?id=48947776",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4026dd351031",
+      "createdAt": "2026-07-17T17:20:23.181Z",
+      "publishedAt": "2026-07-17T17:20:23.182Z",
+      "autoPublished": true
+    },
     {
       "id": "post_82d5d4deac85",
       "type": "signal",
@@ -6548,175 +6714,6 @@
       "clusterId": "clu_fbe4c9d68f72",
       "createdAt": "2026-07-14T06:21:08.969Z",
       "publishedAt": "2026-07-14T06:21:08.969Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e5d0f6a25607",
-      "type": "signal",
-      "title": "Metacognition in LLMs: Foundations, Progress, and Opportunities",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Metacognition in LLMs: Foundations, Progress, and Opportunities",
-          "url": "https://arxiv.org/abs/2607.11881v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Metacognition in LLMs: Foundations, Progress, and Opportunities”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Metacognition in LLMs: Foundations, Progress, and Opportunities",
-              "url": "https://arxiv.org/abs/2607.11881v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9d61b5d8c2ef",
-      "createdAt": "2026-07-14T06:21:08.964Z",
-      "publishedAt": "2026-07-14T06:21:08.965Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fa6250bc31fa",
-      "type": "signal",
-      "title": "Agent Runs now show subagent activity on eve projects",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Agent Runs now show subagent activity on eve projects",
-          "url": "https://vercel.com/changelog/agent-runs-now-show-subagent-activity-on-eve-projects",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Agent Runs now show subagent activity on eve projects”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Agent Runs now show subagent activity on eve projects",
-              "url": "https://vercel.com/changelog/agent-runs-now-show-subagent-activity-on-eve-projects",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8d5bec2f4f0f",
-      "createdAt": "2026-07-14T03:26:20.556Z",
-      "publishedAt": "2026-07-14T03:26:20.556Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6140179927c9",
-      "type": "signal",
-      "title": "A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI",
-      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI",
-          "url": "https://arxiv.org/abs/2607.01418",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI",
-          "url": "https://news.ycombinator.com/item?id=48899321",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI",
-              "url": "https://arxiv.org/abs/2607.01418",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI",
-              "url": "https://news.ycombinator.com/item?id=48899321",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fa2bc3eaf9aa",
-      "createdAt": "2026-07-14T03:26:20.551Z",
-      "publishedAt": "2026-07-14T03:26:20.552Z",
       "autoPublished": true
     }
   ]
