@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-18T19:19:31.693Z",
+  "updatedAt": "2026-07-18T21:01:11.802Z",
   "items": [
+    {
+      "id": "post_7faa138d4750",
+      "type": "signal",
+      "title": "What's the deal with all the random weekly quota resets for agents lately?",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "What's the deal with all the random weekly quota resets for agents lately?",
+          "url": "https://minimaxir.com/2026/07/agent-quota-reset",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: What's the deal with all the random weekly quota resets for agents lately?",
+          "url": "https://news.ycombinator.com/item?id=48961157",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “What's the deal with all the random weekly quota resets for agents lately?”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "What's the deal with all the random weekly quota resets for agents lately?",
+              "url": "https://minimaxir.com/2026/07/agent-quota-reset",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: What's the deal with all the random weekly quota resets for agents lately?",
+              "url": "https://news.ycombinator.com/item?id=48961157",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_22231eaee3f6",
+      "createdAt": "2026-07-18T21:01:11.798Z",
+      "publishedAt": "2026-07-18T21:01:11.799Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f7c594d3ab90",
       "type": "signal",
@@ -6753,67 +6814,6 @@
       "clusterId": "clu_cf76e7306c40",
       "createdAt": "2026-07-15T03:25:49.937Z",
       "publishedAt": "2026-07-15T03:25:49.937Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c7e05a70520e",
-      "type": "signal",
-      "title": "Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
-          "url": "https://prismml.com/news/bonsai-27b",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
-          "url": "https://news.ycombinator.com/item?id=48910545",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (405 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
-              "url": "https://prismml.com/news/bonsai-27b",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Bonsai 27B (1-bit LLM): The First 27B-Class Model to Run on a Phone",
-              "url": "https://news.ycombinator.com/item?id=48910545",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_626447350d26",
-      "createdAt": "2026-07-15T03:25:49.932Z",
-      "publishedAt": "2026-07-15T03:25:49.933Z",
       "autoPublished": true
     }
   ]
