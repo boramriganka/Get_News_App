@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-07-18T14:35:40.586Z",
+  "updatedAt": "2026-07-18T15:07:56.099Z",
   "items": [
+    {
+      "id": "post_5a1fe6a80692",
+      "type": "signal",
+      "title": "Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+          "url": "https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+          "url": "https://news.ycombinator.com/item?id=48956879",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (95 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+              "url": "https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+              "url": "https://news.ycombinator.com/item?id=48956879",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9b0b41f9305f",
+      "createdAt": "2026-07-18T15:07:56.098Z",
+      "publishedAt": "2026-07-18T15:07:56.099Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_137000baddee",
+      "type": "signal",
+      "title": "GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+          "url": "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+          "url": "https://news.ycombinator.com/item?id=48957779",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-5.6 used a prompt to close a 30-year gap in convex optimization”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (163 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+              "url": "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+              "url": "https://news.ycombinator.com/item?id=48957779",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b5190f5aa37c",
+      "createdAt": "2026-07-18T15:07:56.095Z",
+      "publishedAt": "2026-07-18T15:07:56.096Z",
+      "autoPublished": true
+    },
     {
       "id": "post_87f0bab2b3e6",
       "type": "briefing",
@@ -6679,108 +6801,6 @@
       "clusterId": "clu_f4a28955c1bf",
       "createdAt": "2026-07-15T00:02:39.073Z",
       "publishedAt": "2026-07-15T00:02:39.073Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_559327a81315",
-      "type": "signal",
-      "title": "From Global to Factor-Wise Expert Composition in Discrete Diffusion Models",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "From Global to Factor-Wise Expert Composition in Discrete Diffusion Models",
-          "url": "https://arxiv.org/abs/2607.11758v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “From Global to Factor-Wise Expert Composition in Discrete Diffusion Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "From Global to Factor-Wise Expert Composition in Discrete Diffusion Models",
-              "url": "https://arxiv.org/abs/2607.11758v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cbad5659971d",
-      "createdAt": "2026-07-15T00:02:39.072Z",
-      "publishedAt": "2026-07-15T00:02:39.072Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6f3c3baf13f4",
-      "type": "signal",
-      "title": "Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal",
-          "url": "https://arxiv.org/abs/2607.11771v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Evaluating RE Practices for Explainability: Synthesizing Insights from Daimler Truck into an Explainable RE Framework Proposal",
-              "url": "https://arxiv.org/abs/2607.11771v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e0b3108bffae",
-      "createdAt": "2026-07-15T00:02:39.068Z",
-      "publishedAt": "2026-07-15T00:02:39.070Z",
       "autoPublished": true
     }
   ]
