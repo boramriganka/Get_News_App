@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-07-18T10:36:00.351Z",
+  "updatedAt": "2026-07-18T14:35:40.586Z",
   "items": [
+    {
+      "id": "post_87f0bab2b3e6",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-18",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.1",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.1",
+          "source": "Vue releases"
+        },
+        {
+          "title": "The cost of saying yes has changed",
+          "url": "https://github.blog/engineering/the-cost-of-saying-yes-has-changed",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+          "url": "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+          "url": "https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
+          "url": "https://sofar.belfortlabs.cloud/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ask HN: Did Fable disappear from your Claude usage and requires credits now?",
+          "url": "https://news.ycombinator.com/item?id=48950477",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "vue",
+        "dev-productivity",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 44 signals from 3 sources in the last 24 hours. The strongest activity sits on the LLMs, Vue, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vue v3.6.0-rc.1 — 1 source, importance 0.79, on the Vue beat.",
+            "The cost of saying yes has changed — 1 source, importance 0.64, on the Developer productivity beat.",
+            "GPT-5.6 used a prompt to close a 30-year gap in convex optimization — 1 source, importance 0.61, on the LLMs beat.",
+            "Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help? — 1 source, importance 0.61, on the LLMs beat.",
+            "Homomorphically encrypted CIFAR-10 inference in 200ms — 1 source, importance 0.61, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.1",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.1",
+              "source": "Vue releases"
+            },
+            {
+              "title": "The cost of saying yes has changed",
+              "url": "https://github.blog/engineering/the-cost-of-saying-yes-has-changed",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "GPT-5.6 used a prompt to close a 30-year gap in convex optimization",
+              "url": "https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?",
+              "url": "https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
+              "url": "https://sofar.belfortlabs.cloud/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Ask HN: Did Fable disappear from your Claude usage and requires credits now?",
+              "url": "https://news.ycombinator.com/item?id=48950477",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-18",
+      "createdAt": "2026-07-18T14:35:40.584Z",
+      "publishedAt": "2026-07-18T14:35:40.586Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a84369d10bf1",
       "type": "signal",
@@ -6668,57 +6781,6 @@
       "clusterId": "clu_e0b3108bffae",
       "createdAt": "2026-07-15T00:02:39.068Z",
       "publishedAt": "2026-07-15T00:02:39.070Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7e0a1464d324",
-      "type": "signal",
-      "title": "StoryTeller: Training-Free Narrative Grounding for Long-Form Audio Description",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "StoryTeller: Training-Free Narrative Grounding for Long-Form Audio Description",
-          "url": "https://arxiv.org/abs/2607.11798v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “StoryTeller: Training-Free Narrative Grounding for Long-Form Audio Description”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "StoryTeller: Training-Free Narrative Grounding for Long-Form Audio Description",
-              "url": "https://arxiv.org/abs/2607.11798v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f37d10d807ff",
-      "createdAt": "2026-07-14T23:07:10.475Z",
-      "publishedAt": "2026-07-14T23:07:10.475Z",
       "autoPublished": true
     }
   ]
