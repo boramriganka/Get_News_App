@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-07-18T15:07:56.099Z",
+  "updatedAt": "2026-07-18T19:19:31.693Z",
   "items": [
+    {
+      "id": "post_f7c594d3ab90",
+      "type": "signal",
+      "title": "Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
+      "sources": [
+        {
+          "title": "Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+          "url": "https://ykdojo.github.io/claude-controls-mac",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+          "url": "https://news.ycombinator.com/item?id=48959392",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Setting up your spare Mac for Claude Code to control, a step-by-step guide”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (80 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+              "url": "https://ykdojo.github.io/claude-controls-mac",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+              "url": "https://news.ycombinator.com/item?id=48959392",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_25379c98316b",
+      "createdAt": "2026-07-18T19:19:31.689Z",
+      "publishedAt": "2026-07-18T19:19:31.690Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5a1fe6a80692",
       "type": "signal",
@@ -6750,57 +6814,6 @@
       "clusterId": "clu_626447350d26",
       "createdAt": "2026-07-15T03:25:49.932Z",
       "publishedAt": "2026-07-15T03:25:49.933Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d39463fbe9f5",
-      "type": "signal",
-      "title": "Paradoxes of Game Theoretic Equilibria and Price of Anarchy",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Paradoxes of Game Theoretic Equilibria and Price of Anarchy",
-          "url": "https://arxiv.org/abs/2607.11752v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Paradoxes of Game Theoretic Equilibria and Price of Anarchy”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Paradoxes of Game Theoretic Equilibria and Price of Anarchy",
-              "url": "https://arxiv.org/abs/2607.11752v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f4a28955c1bf",
-      "createdAt": "2026-07-15T00:02:39.073Z",
-      "publishedAt": "2026-07-15T00:02:39.073Z",
       "autoPublished": true
     }
   ]
