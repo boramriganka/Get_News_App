@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-07-18T00:02:54.826Z",
+  "updatedAt": "2026-07-18T03:24:06.380Z",
   "items": [
+    {
+      "id": "post_59e7a44adfe9",
+      "type": "signal",
+      "title": "Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
+          "url": "https://www.ycombinator.com/companies/manufact/jobs/Dh6PYP5-senior-infrastructure-engineer",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
+          "url": "https://news.ycombinator.com/item?id=48947100",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
+              "url": "https://www.ycombinator.com/companies/manufact/jobs/Dh6PYP5-senior-infrastructure-engineer",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
+              "url": "https://news.ycombinator.com/item?id=48947100",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cfdf7224f623",
+      "createdAt": "2026-07-18T03:24:06.379Z",
+      "publishedAt": "2026-07-18T03:24:06.379Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_010cb6151979",
+      "type": "signal",
+      "title": "VulnHunter: Capital One's agentic AI code security tool",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "VulnHunter: Capital One's agentic AI code security tool",
+          "url": "https://www.capitalone.com/tech/open-source/announcing-vulnhunter",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: VulnHunter: Capital One's agentic AI code security tool",
+          "url": "https://news.ycombinator.com/item?id=48946692",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “VulnHunter: Capital One's agentic AI code security tool”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (51 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "VulnHunter: Capital One's agentic AI code security tool",
+              "url": "https://www.capitalone.com/tech/open-source/announcing-vulnhunter",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: VulnHunter: Capital One's agentic AI code security tool",
+              "url": "https://news.ycombinator.com/item?id=48946692",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_aa9ecf391a53",
+      "createdAt": "2026-07-18T03:24:06.379Z",
+      "publishedAt": "2026-07-18T03:24:06.380Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_51bdae72a5e0",
+      "type": "signal",
+      "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
+          "url": "https://sofar.belfortlabs.cloud/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Homomorphically encrypted CIFAR-10 inference in 200ms",
+          "url": "https://news.ycombinator.com/item?id=48949240",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Homomorphically encrypted CIFAR-10 inference in 200ms”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (64 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
+              "url": "https://sofar.belfortlabs.cloud/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Homomorphically encrypted CIFAR-10 inference in 200ms",
+              "url": "https://news.ycombinator.com/item?id=48949240",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4209da1b22e2",
+      "createdAt": "2026-07-18T03:24:06.374Z",
+      "publishedAt": "2026-07-18T03:24:06.375Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1586cccb460c",
       "type": "signal",
@@ -6491,172 +6674,6 @@
       "clusterId": "clu_c36b8f84628e",
       "createdAt": "2026-07-14T19:40:02.878Z",
       "publishedAt": "2026-07-14T19:40:02.880Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ca99696914bb",
-      "type": "signal",
-      "title": "A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation",
-          "url": "https://arxiv.org/abs/2607.11874v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation",
-              "url": "https://arxiv.org/abs/2607.11874v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a68113aca0c7",
-      "createdAt": "2026-07-14T17:24:20.493Z",
-      "publishedAt": "2026-07-14T17:24:20.493Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0829cc10e9d4",
-      "type": "signal",
-      "title": "Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data",
-          "url": "https://arxiv.org/abs/2607.11883v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Requential Coding: Pushing the Limits of Model Compression with Self-Generated Training Data",
-              "url": "https://arxiv.org/abs/2607.11883v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_142fa7911c9f",
-      "createdAt": "2026-07-14T17:24:20.492Z",
-      "publishedAt": "2026-07-14T17:24:20.493Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_23cd5304cc15",
-      "type": "signal",
-      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
-      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
-          "url": "https://github.com/juggler-ai/juggler",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
-          "url": "https://news.ycombinator.com/item?id=48883305",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (90 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
-              "url": "https://github.com/juggler-ai/juggler",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
-              "url": "https://news.ycombinator.com/item?id=48883305",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b6b17e687361",
-      "createdAt": "2026-07-14T17:24:20.488Z",
-      "publishedAt": "2026-07-14T17:24:20.489Z",
       "autoPublished": true
     }
   ]
