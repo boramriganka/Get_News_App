@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-19T00:03:53.180Z",
+  "updatedAt": "2026-07-19T06:40:04.624Z",
   "items": [
+    {
+      "id": "post_5aeeb4c90c78",
+      "type": "signal",
+      "title": "LLM-Integrated Multivariable Calculus Course",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "LLM-Integrated Multivariable Calculus Course",
+          "url": "https://calculus.academa.ai/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: LLM-Integrated Multivariable Calculus Course",
+          "url": "https://news.ycombinator.com/item?id=48964585",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “LLM-Integrated Multivariable Calculus Course”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LLM-Integrated Multivariable Calculus Course",
+              "url": "https://calculus.academa.ai/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: LLM-Integrated Multivariable Calculus Course",
+              "url": "https://news.ycombinator.com/item?id=48964585",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d2bbbdb54bbd",
+      "createdAt": "2026-07-19T06:40:04.619Z",
+      "publishedAt": "2026-07-19T06:40:04.621Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ab1303cc84ae",
       "type": "signal",
@@ -6753,67 +6814,6 @@
       "clusterId": "clu_136d5c2f6b8c",
       "createdAt": "2026-07-15T06:24:40.275Z",
       "publishedAt": "2026-07-15T06:24:40.276Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fdd612c50109",
-      "type": "signal",
-      "title": "How to stop Claude from saying load-bearing",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "How to stop Claude from saying load-bearing",
-          "url": "https://jola.dev/posts/how-to-stop-claude-from-saying-load-bearing",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: How to stop Claude from saying load-bearing",
-          "url": "https://news.ycombinator.com/item?id=48905248",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “How to stop Claude from saying load-bearing”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (422 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How to stop Claude from saying load-bearing",
-              "url": "https://jola.dev/posts/how-to-stop-claude-from-saying-load-bearing",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: How to stop Claude from saying load-bearing",
-              "url": "https://news.ycombinator.com/item?id=48905248",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_82ef317d83a9",
-      "createdAt": "2026-07-15T03:25:49.937Z",
-      "publishedAt": "2026-07-15T03:25:49.937Z",
       "autoPublished": true
     }
   ]
