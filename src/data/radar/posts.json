@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-18T21:01:11.802Z",
+  "updatedAt": "2026-07-19T00:03:53.180Z",
   "items": [
+    {
+      "id": "post_ab1303cc84ae",
+      "type": "signal",
+      "title": "Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)",
+          "url": "https://github.com/saineshnakra/automated-data-analyst",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)",
+          "url": "https://news.ycombinator.com/item?id=48962405",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)",
+              "url": "https://github.com/saineshnakra/automated-data-analyst",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)",
+              "url": "https://news.ycombinator.com/item?id=48962405",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2cf3294862ff",
+      "createdAt": "2026-07-19T00:03:53.176Z",
+      "publishedAt": "2026-07-19T00:03:53.177Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7faa138d4750",
       "type": "signal",
@@ -6751,67 +6812,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_82ef317d83a9",
-      "createdAt": "2026-07-15T03:25:49.937Z",
-      "publishedAt": "2026-07-15T03:25:49.937Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_973feae5d924",
-      "type": "signal",
-      "title": "Codex starts encrypting prompts, uses ciphertext for inference instead",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Codex starts encrypting prompts, uses ciphertext for inference instead",
-          "url": "https://github.com/openai/codex/issues/28058",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Codex starts encrypting prompts, uses ciphertext for inference instead",
-          "url": "https://news.ycombinator.com/item?id=48905028",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Codex starts encrypting prompts, uses ciphertext for inference instead”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (350 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Codex starts encrypting prompts, uses ciphertext for inference instead",
-              "url": "https://github.com/openai/codex/issues/28058",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Codex starts encrypting prompts, uses ciphertext for inference instead",
-              "url": "https://news.ycombinator.com/item?id=48905028",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cf76e7306c40",
       "createdAt": "2026-07-15T03:25:49.937Z",
       "publishedAt": "2026-07-15T03:25:49.937Z",
       "autoPublished": true
