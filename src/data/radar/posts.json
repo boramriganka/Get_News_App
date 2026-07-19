@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-07-19T11:19:05.194Z",
+  "updatedAt": "2026-07-19T14:39:32.389Z",
   "items": [
+    {
+      "id": "post_bb011f231d8b",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-19",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+          "url": "https://ykdojo.github.io/claude-controls-mac",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude Code uses Bun written in Rust now",
+          "url": "https://simonwillison.net/2026/Jul/19/claude-code-in-bun-in-rust",
+          "source": "Hacker News"
+        },
+        {
+          "title": "What's the deal with all the random weekly quota resets for agents lately?",
+          "url": "https://minimaxir.com/2026/07/agent-quota-reset",
+          "source": "Hacker News"
+        },
+        {
+          "title": "LLM-Integrated Multivariable Calculus Course",
+          "url": "https://calculus.academa.ai/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)",
+          "url": "https://github.com/saineshnakra/automated-data-analyst",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Transcribe.cpp",
+          "url": "https://workshop.cjpais.com/projects/transcribe-cpp",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "javascript",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 57 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, JavaScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Setting up your spare Mac for Claude Code to control, a step-by-step guide — 1 source, importance 0.83, on the AI coding tools, LLMs beat.",
+            "Claude Code uses Bun written in Rust now — 1 source, importance 0.81, on the JavaScript, AI coding tools beat.",
+            "What's the deal with all the random weekly quota resets for agents lately? — 1 source, importance 0.58, on the AI agents beat.",
+            "LLM-Integrated Multivariable Calculus Course — 1 source, importance 0.56, on the LLMs beat.",
+            "Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more) — 1 source, importance 0.56, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Setting up your spare Mac for Claude Code to control, a step-by-step guide",
+              "url": "https://ykdojo.github.io/claude-controls-mac",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude Code uses Bun written in Rust now",
+              "url": "https://simonwillison.net/2026/Jul/19/claude-code-in-bun-in-rust",
+              "source": "Hacker News"
+            },
+            {
+              "title": "What's the deal with all the random weekly quota resets for agents lately?",
+              "url": "https://minimaxir.com/2026/07/agent-quota-reset",
+              "source": "Hacker News"
+            },
+            {
+              "title": "LLM-Integrated Multivariable Calculus Course",
+              "url": "https://calculus.academa.ai/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Ada: An AI business intelligence software from CSV and Excel(yes LLMs but more)",
+              "url": "https://github.com/saineshnakra/automated-data-analyst",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Transcribe.cpp",
+              "url": "https://workshop.cjpais.com/projects/transcribe-cpp",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-19",
+      "createdAt": "2026-07-19T14:39:32.388Z",
+      "publishedAt": "2026-07-19T14:39:32.389Z",
+      "autoPublished": true
+    },
     {
       "id": "post_306d1b00e5d7",
       "type": "signal",
@@ -6769,60 +6883,6 @@
       "generator": "template",
       "clusterId": "clu_067c548d117b",
       "createdAt": "2026-07-15T06:24:40.281Z",
-      "publishedAt": "2026-07-15T06:24:40.281Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f67c5149bc02",
-      "type": "signal",
-      "title": "The Seriality Gap in Video Diffusion Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "The Seriality Gap in Video Diffusion Models",
-          "url": "https://arxiv.org/abs/2607.13031v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Seriality Gap in Video Diffusion Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Seriality Gap in Video Diffusion Models",
-              "url": "https://arxiv.org/abs/2607.13031v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_18a77477194b",
-      "createdAt": "2026-07-15T06:24:40.280Z",
       "publishedAt": "2026-07-15T06:24:40.281Z",
       "autoPublished": true
     }
