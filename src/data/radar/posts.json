@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-07-20T11:10:27.346Z",
+  "updatedAt": "2026-07-20T15:31:13.061Z",
   "items": [
+    {
+      "id": "post_0d47c8541062",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-20",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Claude Fable produced a counterexample to the Jacobian Conjecture",
+          "url": "https://xcancel.com/__alpoge__/status/2079028340955197566",
+          "source": "Hacker News"
+        },
+        {
+          "title": "LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
+          "url": "https://github.com/Saivineeth147/lora-speedrun",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Firefox Merges Support for Vulkan Video Decoding",
+          "url": "https://github.com/search",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Firefox 153.0 Beta",
+          "url": "https://www.firefox.com/en-US/firefox/153.0beta/releasenotes",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Xiaomi-Robotics-1",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Annoying and alarming things about OpenCode",
+          "url": "https://wren.wtf/shower-thoughts/stop-using-opencode",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 42 signals from 1 source in the last 24 hours. The strongest activity sits on the Browser internals, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Claude Fable produced a counterexample to the Jacobian Conjecture — 1 source, importance 0.65, on the LLMs beat.",
+            "LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques — 1 source, importance 0.63, on the LLMs beat.",
+            "Firefox Merges Support for Vulkan Video Decoding — 1 source, importance 0.55, on the Browser internals beat.",
+            "Firefox 153.0 Beta — 1 source, importance 0.54, on the Browser internals beat.",
+            "Xiaomi-Robotics-1 — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Fable produced a counterexample to the Jacobian Conjecture",
+              "url": "https://xcancel.com/__alpoge__/status/2079028340955197566",
+              "source": "Hacker News"
+            },
+            {
+              "title": "LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
+              "url": "https://github.com/Saivineeth147/lora-speedrun",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Firefox Merges Support for Vulkan Video Decoding",
+              "url": "https://github.com/search",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Firefox 153.0 Beta",
+              "url": "https://www.firefox.com/en-US/firefox/153.0beta/releasenotes",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Xiaomi-Robotics-1",
+              "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Annoying and alarming things about OpenCode",
+              "url": "https://wren.wtf/shower-thoughts/stop-using-opencode",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-20",
+      "createdAt": "2026-07-20T15:31:13.060Z",
+      "publishedAt": "2026-07-20T15:31:13.061Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4bfad753cc0f",
       "type": "signal",
@@ -6842,60 +6953,6 @@
       "reviewReasons": [
         "mentions \"exploit\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_4d098821406c",
-      "type": "signal",
-      "title": "Resist and Update: Counterfactual Report Coordinates for Incentive-Compatible LLMs",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Resist and Update: Counterfactual Report Coordinates for Incentive-Compatible LLMs",
-          "url": "https://arxiv.org/abs/2607.12985v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Resist and Update: Counterfactual Report Coordinates for Incentive-Compatible LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Resist and Update: Counterfactual Report Coordinates for Incentive-Compatible LLMs",
-              "url": "https://arxiv.org/abs/2607.12985v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0fd1de6d917c",
-      "createdAt": "2026-07-15T09:19:02.117Z",
-      "publishedAt": "2026-07-15T09:19:02.117Z",
-      "autoPublished": true
     }
   ]
 }
