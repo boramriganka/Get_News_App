@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-07-20T19:03:22.145Z",
+  "updatedAt": "2026-07-20T20:37:20.999Z",
   "items": [
+    {
+      "id": "post_47a8f34a5ce1",
+      "type": "signal",
+      "title": "An Empirical Study: AI Agent Rules Need Context and Layered Enforcement",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "An Empirical Study: AI Agent Rules Need Context and Layered Enforcement",
+          "url": "https://eunomia.dev/blog/2026/07/15/ebpf-ai-agent-policy-enforcement",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: An Empirical Study: AI Agent Rules Need Context and Layered Enforcement",
+          "url": "https://news.ycombinator.com/item?id=48982583",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “An Empirical Study: AI Agent Rules Need Context and Layered Enforcement”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "An Empirical Study: AI Agent Rules Need Context and Layered Enforcement",
+              "url": "https://eunomia.dev/blog/2026/07/15/ebpf-ai-agent-policy-enforcement",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: An Empirical Study: AI Agent Rules Need Context and Layered Enforcement",
+              "url": "https://news.ycombinator.com/item?id=48982583",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1af143b44418",
+      "createdAt": "2026-07-20T20:37:20.998Z",
+      "publishedAt": "2026-07-20T20:37:20.998Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_34c6f332c8f3",
+      "type": "signal",
+      "title": "I Tracked 997 Chrome Extensions That Changed Their Titles",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "I Tracked 997 Chrome Extensions That Changed Their Titles",
+          "url": "https://extensionranker.com/blog/chrome-extension-title-changes-rankings",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: I Tracked 997 Chrome Extensions That Changed Their Titles",
+          "url": "https://news.ycombinator.com/item?id=48979825",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “I Tracked 997 Chrome Extensions That Changed Their Titles”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I Tracked 997 Chrome Extensions That Changed Their Titles",
+              "url": "https://extensionranker.com/blog/chrome-extension-title-changes-rankings",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: I Tracked 997 Chrome Extensions That Changed Their Titles",
+              "url": "https://news.ycombinator.com/item?id=48979825",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_05a9d1c17ad5",
+      "createdAt": "2026-07-20T20:37:20.998Z",
+      "publishedAt": "2026-07-20T20:37:20.999Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9a4f78bd4b15",
+      "type": "signal",
+      "title": "Agent swarms and the new model economics",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Agent swarms and the new model economics",
+          "url": "https://cursor.com/blog/agent-swarm-model-economics",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Agent swarms and the new model economics",
+          "url": "https://news.ycombinator.com/item?id=48982535",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Agent swarms and the new model economics”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (34 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Agent swarms and the new model economics",
+              "url": "https://cursor.com/blog/agent-swarm-model-economics",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Agent swarms and the new model economics",
+              "url": "https://news.ycombinator.com/item?id=48982535",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c1ddac5aff30",
+      "createdAt": "2026-07-20T20:37:20.993Z",
+      "publishedAt": "2026-07-20T20:37:20.994Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8ed04db1fb3d",
       "type": "signal",
@@ -6823,165 +7006,6 @@
       "reviewReasons": [
         "mentions \"exploit\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_5607389c061f",
-      "type": "signal",
-      "title": "A Shortcut to Statistically Steady-State Turbulence with Flow Matching",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "A Shortcut to Statistically Steady-State Turbulence with Flow Matching",
-          "url": "https://arxiv.org/abs/2607.13022v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Shortcut to Statistically Steady-State Turbulence with Flow Matching”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Shortcut to Statistically Steady-State Turbulence with Flow Matching",
-              "url": "https://arxiv.org/abs/2607.13022v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_53bda809ab8c",
-      "createdAt": "2026-07-15T14:04:09.962Z",
-      "publishedAt": "2026-07-15T14:04:09.962Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_691751c7885b",
-      "type": "signal",
-      "title": "Audio-Native Speech Recognition with a Frozen Discrete-Diffusion Language Model",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Audio-Native Speech Recognition with a Frozen Discrete-Diffusion Language Model",
-          "url": "https://arxiv.org/abs/2607.13013v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Audio-Native Speech Recognition with a Frozen Discrete-Diffusion Language Model”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Audio-Native Speech Recognition with a Frozen Discrete-Diffusion Language Model",
-              "url": "https://arxiv.org/abs/2607.13013v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f652700b945c",
-      "createdAt": "2026-07-15T14:04:09.962Z",
-      "publishedAt": "2026-07-15T14:04:09.963Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0f51b72aa777",
-      "type": "signal",
-      "title": "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
-          "url": "https://arxiv.org/abs/2607.12893v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "MemOps: Benchmarking Lifecycle Memory Operations in Long-Horizon Conversations",
-              "url": "https://arxiv.org/abs/2607.12893v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9829467b6aae",
-      "createdAt": "2026-07-15T14:04:09.957Z",
-      "publishedAt": "2026-07-15T14:04:09.958Z",
-      "autoPublished": true
     }
   ]
 }
