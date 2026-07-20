@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-20T15:31:13.061Z",
+  "updatedAt": "2026-07-20T16:41:11.546Z",
   "items": [
+    {
+      "id": "post_4a7b89e165f7",
+      "type": "signal",
+      "title": "Firefox Merges Support for Vulkan Video Decoding",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "Firefox Merges Support for Vulkan Video Decoding",
+          "url": "https://github.com/search",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Firefox Merges Support for Vulkan Video Decoding",
+          "url": "https://news.ycombinator.com/item?id=48978835",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Firefox Merges Support for Vulkan Video Decoding”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (28 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Firefox Merges Support for Vulkan Video Decoding",
+              "url": "https://github.com/search",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Firefox Merges Support for Vulkan Video Decoding",
+              "url": "https://news.ycombinator.com/item?id=48978835",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_85c1ef0b4613",
+      "createdAt": "2026-07-20T16:41:11.541Z",
+      "publishedAt": "2026-07-20T16:41:11.542Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0d47c8541062",
       "type": "briefing",
@@ -6897,62 +6958,6 @@
       "createdAt": "2026-07-15T11:44:22.588Z",
       "publishedAt": "2026-07-15T11:44:22.589Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_d6c3c5108f2a",
-      "type": "signal",
-      "title": "Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation",
-          "url": "https://arxiv.org/abs/2607.12986v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation",
-              "url": "https://arxiv.org/abs/2607.12986v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4ca57a8399ae",
-      "createdAt": "2026-07-15T09:19:02.117Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"exploit\" — claims like this need human verification"
-      ]
     }
   ]
 }
