@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-07-20T16:41:11.546Z",
+  "updatedAt": "2026-07-20T19:03:22.145Z",
   "items": [
+    {
+      "id": "post_8ed04db1fb3d",
+      "type": "signal",
+      "title": "Jelly UI: Soft-body physics for native HTML form controls",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Jelly UI: Soft-body physics for native HTML form controls",
+          "url": "https://jelly-ui.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Jelly UI: Soft-body physics for native HTML form controls",
+          "url": "https://news.ycombinator.com/item?id=48981620",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Jelly UI: Soft-body physics for native HTML form controls”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (71 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Jelly UI: Soft-body physics for native HTML form controls",
+              "url": "https://jelly-ui.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Jelly UI: Soft-body physics for native HTML form controls",
+              "url": "https://news.ycombinator.com/item?id=48981620",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c304fe9683f9",
+      "createdAt": "2026-07-20T19:03:22.144Z",
+      "publishedAt": "2026-07-20T19:03:22.145Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ef38c5c5e42c",
+      "type": "signal",
+      "title": "Over 30% of new ArXiv submissions now read as AI-written",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Over 30% of new ArXiv submissions now read as AI-written",
+          "url": "https://unslop.run/blog/measuring-ai-writing-on-arxiv",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Over 30% of new ArXiv submissions now read as AI-written",
+          "url": "https://news.ycombinator.com/item?id=48981206",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Over 30% of new ArXiv submissions now read as AI-written”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (122 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Over 30% of new ArXiv submissions now read as AI-written",
+              "url": "https://unslop.run/blog/measuring-ai-writing-on-arxiv",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Over 30% of new ArXiv submissions now read as AI-written",
+              "url": "https://news.ycombinator.com/item?id=48981206",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d01a68282fa8",
+      "createdAt": "2026-07-20T19:03:22.143Z",
+      "publishedAt": "2026-07-20T19:03:22.143Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_70900010371a",
+      "type": "signal",
+      "title": "Controlling Reasoning Effort in LLMs",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Controlling Reasoning Effort in LLMs",
+          "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Controlling Reasoning Effort in LLMs",
+          "url": "https://news.ycombinator.com/item?id=48979475",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Controlling Reasoning Effort in LLMs”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (32 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Controlling Reasoning Effort in LLMs",
+              "url": "https://magazine.sebastianraschka.com/p/controlling-reasoning-effort-in-llms",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Controlling Reasoning Effort in LLMs",
+              "url": "https://news.ycombinator.com/item?id=48979475",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_438f524021c3",
+      "createdAt": "2026-07-20T19:03:22.139Z",
+      "publishedAt": "2026-07-20T19:03:22.140Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4a7b89e165f7",
       "type": "signal",
@@ -6795,168 +6981,6 @@
       "clusterId": "clu_9829467b6aae",
       "createdAt": "2026-07-15T14:04:09.957Z",
       "publishedAt": "2026-07-15T14:04:09.958Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_14d2c7cf1c00",
-      "type": "signal",
-      "title": "Form, Not Content? A Preregistered, Placebo-Controlled Evaluation of Learned Error-Conditioned Self-Repair Through Prompts and Weights in Frozen Small Code Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Form, Not Content? A Preregistered, Placebo-Controlled Evaluation of Learned Error-Conditioned Self-Repair Through Prompts and Weights in Frozen Small Code Models",
-          "url": "https://arxiv.org/abs/2607.12962v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Form, Not Content? A Preregistered, Placebo-Controlled Evaluation of Learned Error-Conditioned Self-Repair Through Prompts and Weights in Frozen Small Code Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Form, Not Content? A Preregistered, Placebo-Controlled Evaluation of Learned Error-Conditioned Self-Repair Through Prompts and Weights in Frozen Small Code Models",
-              "url": "https://arxiv.org/abs/2607.12962v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3715d26fc460",
-      "createdAt": "2026-07-15T11:44:22.594Z",
-      "publishedAt": "2026-07-15T11:44:22.594Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_39af022d81a4",
-      "type": "signal",
-      "title": "The Illusion of Robustness: Aggregate Accuracy Hides Prediction Flips under Task-Irrelevant Context",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "The Illusion of Robustness: Aggregate Accuracy Hides Prediction Flips under Task-Irrelevant Context",
-          "url": "https://arxiv.org/abs/2607.12963v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Illusion of Robustness: Aggregate Accuracy Hides Prediction Flips under Task-Irrelevant Context”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Illusion of Robustness: Aggregate Accuracy Hides Prediction Flips under Task-Irrelevant Context",
-              "url": "https://arxiv.org/abs/2607.12963v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6e4054f2e38e",
-      "createdAt": "2026-07-15T11:44:22.593Z",
-      "publishedAt": "2026-07-15T11:44:22.594Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fb9707276cfc",
-      "type": "signal",
-      "title": "FormalAnalyticGeo: A Neural-Symbolic Based Framework for Multimodal Analytic Geometry Problem Generation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "FormalAnalyticGeo: A Neural-Symbolic Based Framework for Multimodal Analytic Geometry Problem Generation",
-          "url": "https://arxiv.org/abs/2607.12982v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “FormalAnalyticGeo: A Neural-Symbolic Based Framework for Multimodal Analytic Geometry Problem Generation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "FormalAnalyticGeo: A Neural-Symbolic Based Framework for Multimodal Analytic Geometry Problem Generation",
-              "url": "https://arxiv.org/abs/2607.12982v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c090846d52d8",
-      "createdAt": "2026-07-15T11:44:22.588Z",
-      "publishedAt": "2026-07-15T11:44:22.589Z",
       "autoPublished": true
     }
   ]
