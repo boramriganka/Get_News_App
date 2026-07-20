@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-20T07:22:48.949Z",
+  "updatedAt": "2026-07-20T11:10:27.346Z",
   "items": [
+    {
+      "id": "post_4bfad753cc0f",
+      "type": "signal",
+      "title": "LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
+          "url": "https://github.com/Saivineeth147/lora-speedrun",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
+          "url": "https://news.ycombinator.com/item?id=48974325",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (83 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
+              "url": "https://github.com/Saivineeth147/lora-speedrun",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
+              "url": "https://news.ycombinator.com/item?id=48974325",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f70bb6b971f8",
+      "createdAt": "2026-07-20T11:10:27.342Z",
+      "publishedAt": "2026-07-20T11:10:27.343Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f4a8ef37ceac",
       "type": "signal",
@@ -6834,63 +6895,6 @@
       "clusterId": "clu_0fd1de6d917c",
       "createdAt": "2026-07-15T09:19:02.117Z",
       "publishedAt": "2026-07-15T09:19:02.117Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_969cf178c5ef",
-      "type": "signal",
-      "title": "PalmClaw: A Native On-Device Agent Framework for Mobile Phones",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "PalmClaw: A Native On-Device Agent Framework for Mobile Phones",
-          "url": "https://arxiv.org/abs/2607.13027v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “PalmClaw: A Native On-Device Agent Framework for Mobile Phones”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "PalmClaw: A Native On-Device Agent Framework for Mobile Phones",
-              "url": "https://arxiv.org/abs/2607.13027v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_61032a188b44",
-      "createdAt": "2026-07-15T09:19:02.111Z",
-      "publishedAt": "2026-07-15T09:19:02.112Z",
       "autoPublished": true
     }
   ]
