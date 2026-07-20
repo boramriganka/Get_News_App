@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-19T14:39:32.389Z",
+  "updatedAt": "2026-07-20T07:22:48.949Z",
   "items": [
+    {
+      "id": "post_f4a8ef37ceac",
+      "type": "signal",
+      "title": "Claude Fable produced a counterexample to the Jacobian Conjecture",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Fable produced a counterexample to the Jacobian Conjecture",
+          "url": "https://xcancel.com/__alpoge__/status/2079028340955197566",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Fable produced a counterexample to the Jacobian Conjecture",
+          "url": "https://news.ycombinator.com/item?id=48973869",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Fable produced a counterexample to the Jacobian Conjecture”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (64 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Fable produced a counterexample to the Jacobian Conjecture",
+              "url": "https://xcancel.com/__alpoge__/status/2079028340955197566",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Fable produced a counterexample to the Jacobian Conjecture",
+              "url": "https://news.ycombinator.com/item?id=48973869",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_37ee2c1427dd",
+      "createdAt": "2026-07-20T07:22:48.945Z",
+      "publishedAt": "2026-07-20T07:22:48.946Z",
+      "autoPublished": true
+    },
     {
       "id": "post_bb011f231d8b",
       "type": "briefing",
@@ -6830,60 +6891,6 @@
       "clusterId": "clu_61032a188b44",
       "createdAt": "2026-07-15T09:19:02.111Z",
       "publishedAt": "2026-07-15T09:19:02.112Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_798730877a35",
-      "type": "signal",
-      "title": "TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale",
-          "url": "https://arxiv.org/abs/2607.13028v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TerraZero: Procedural Driving Simulation for Zero-Demonstration Self-Play at Scale",
-              "url": "https://arxiv.org/abs/2607.13028v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_067c548d117b",
-      "createdAt": "2026-07-15T06:24:40.281Z",
-      "publishedAt": "2026-07-15T06:24:40.281Z",
       "autoPublished": true
     }
   ]
