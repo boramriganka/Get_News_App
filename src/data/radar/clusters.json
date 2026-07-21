@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-21T13:03:44.295Z",
+  "updatedAt": "2026-07-21T15:19:03.547Z",
   "items": [
     {
       "id": "clu_d8b9df64bece",
@@ -302,7 +302,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-07-17T17:35:23.000Z",
       "latestAt": "2026-07-17T17:35:23.000Z"
     },
@@ -370,46 +370,6 @@
       "latestAt": "2026-07-17T17:00:38.000Z"
     },
     {
-      "id": "clu_23143a94379a",
-      "title": "The Honest Quorum Problem: Epistemic Byzantine Fault Tolerance for Agentic Infrastructure",
-      "leadId": "sig_3b3241b89037",
-      "memberIds": [
-        "sig_3b3241b89037"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T16:43:00.000Z",
-      "latestAt": "2026-07-17T16:43:00.000Z"
-    },
-    {
-      "id": "clu_f2d2b84b0087",
-      "title": "Understanding Reasoning from Pretraining to Post-Training",
-      "leadId": "sig_5515f4f63aca",
-      "memberIds": [
-        "sig_5515f4f63aca"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T16:31:58.000Z",
-      "latestAt": "2026-07-17T16:31:58.000Z"
-    },
-    {
       "id": "clu_58f021b0fe45",
       "title": "Claude Code uses Bun written in Rust now",
       "leadId": "sig_dbd57b2637da",
@@ -466,7 +426,7 @@
       ],
       "size": 1,
       "importance": 0.8,
-      "novelty": 0.86,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-20T14:35:19Z",
       "latestAt": "2026-07-20T14:35:19Z"
     },
@@ -903,47 +863,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-07-17T17:11:22.000Z",
       "latestAt": "2026-07-17T17:11:22.000Z"
-    },
-    {
-      "id": "clu_56e8337e4419",
-      "title": "Rate-Utility Frontiers for Language Encodings: Comparing Tokens, Bytes, and Pixels Under Controlled Linguistic Content",
-      "leadId": "sig_512dc0798b91",
-      "memberIds": [
-        "sig_512dc0798b91"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T16:55:27.000Z",
-      "latestAt": "2026-07-17T16:55:27.000Z"
-    },
-    {
-      "id": "clu_aab6c8df8b8f",
-      "title": "Harmonizing AI Safety Thresholds",
-      "leadId": "sig_9b1ad8f28d4d",
-      "memberIds": [
-        "sig_9b1ad8f28d4d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T16:45:30.000Z",
-      "latestAt": "2026-07-17T16:45:30.000Z"
     },
     {
       "id": "clu_37ee2c1427dd",
@@ -1022,25 +944,6 @@
       "latestAt": "2026-07-18T11:00:29Z"
     },
     {
-      "id": "clu_f0fee3693a05",
-      "title": "The cost of saying yes has changed",
-      "leadId": "sig_d873390f3c1a",
-      "memberIds": [
-        "sig_d873390f3c1a"
-      ],
-      "tags": [
-        "dev-productivity"
-      ],
-      "sources": [
-        "github-eng"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T16:46:47.000Z",
-      "latestAt": "2026-07-17T16:46:47.000Z"
-    },
-    {
       "id": "clu_f70bb6b971f8",
       "title": "LoRA Speedrun – a public wall-clock leaderboard for fine-tuning techniques",
       "leadId": "sig_157f79bd67e3",
@@ -1112,9 +1015,47 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-07-17T18:18:23Z",
       "latestAt": "2026-07-17T18:18:23Z"
+    },
+    {
+      "id": "clu_f590246820e1",
+      "title": "Gemini 3.6 Flash",
+      "leadId": "sig_729dc4288484",
+      "memberIds": [
+        "sig_729dc4288484"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T14:56:15Z",
+      "latestAt": "2026-07-21T14:56:15Z"
+    },
+    {
+      "id": "clu_3ed03848680e",
+      "title": "Claude Is Not a Compiler",
+      "leadId": "sig_204ad590c8d0",
+      "memberIds": [
+        "sig_204ad590c8d0"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-21T14:49:18Z",
+      "latestAt": "2026-07-21T14:49:18Z"
     },
     {
       "id": "clu_85c1ef0b4613",
@@ -1132,7 +1073,7 @@
       ],
       "size": 2,
       "importance": 0.59,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-20T13:47:13Z",
       "latestAt": "2026-07-20T13:47:13Z"
     },
@@ -1227,7 +1168,7 @@
       ],
       "size": 1,
       "importance": 0.55,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-20T15:00:34Z",
       "latestAt": "2026-07-20T15:00:34Z"
     },
@@ -1321,6 +1262,23 @@
       "latestAt": "2026-07-20T14:21:47Z"
     },
     {
+      "id": "clu_4af47ce2ea1e",
+      "title": "Who's Afraid of Chinese Models?",
+      "leadId": "sig_c910c08e6576",
+      "memberIds": [
+        "sig_c910c08e6576"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-20T11:05:58Z",
+      "latestAt": "2026-07-20T11:05:58Z"
+    },
+    {
       "id": "clu_9694902d481e",
       "title": "Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s",
       "leadId": "sig_70389c25f144",
@@ -1404,23 +1362,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-07-20T13:28:33Z",
       "latestAt": "2026-07-20T13:28:33Z"
-    },
-    {
-      "id": "clu_4af47ce2ea1e",
-      "title": "Who's Afraid of Chinese Models?",
-      "leadId": "sig_c910c08e6576",
-      "memberIds": [
-        "sig_c910c08e6576"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-20T11:05:58Z",
-      "latestAt": "2026-07-20T11:05:58Z"
     },
     {
       "id": "clu_e6c4080aa003",
@@ -1537,26 +1478,26 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-17T22:26:30Z",
       "latestAt": "2026-07-17T22:26:30Z"
     },
     {
-      "id": "clu_56ee8c792450",
-      "title": "Thanks HN for 15 years of support and helping me find my life's work",
-      "leadId": "sig_e1ce09da1b56",
+      "id": "clu_35f9dd6444f7",
+      "title": "Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge",
+      "leadId": "sig_8a76849761ae",
       "memberIds": [
-        "sig_e1ce09da1b56"
+        "sig_8a76849761ae"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-07-17T16:57:27Z",
-      "latestAt": "2026-07-17T16:57:27Z"
+      "importance": 0.34,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-21T08:44:23Z",
+      "latestAt": "2026-07-21T08:44:23Z"
     },
     {
       "id": "clu_4b14621080d7",
@@ -1588,9 +1529,26 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-20T19:03:37Z",
       "latestAt": "2026-07-20T19:03:37Z"
+    },
+    {
+      "id": "clu_0abde2ebf1bd",
+      "title": "Nativ: Run frontier open models locally on your Mac",
+      "leadId": "sig_c439de705892",
+      "memberIds": [
+        "sig_c439de705892"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-20T18:16:08Z",
+      "latestAt": "2026-07-20T18:16:08Z"
     },
     {
       "id": "clu_a3de10522245",
@@ -1690,26 +1648,9 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-18T11:12:46Z",
       "latestAt": "2026-07-18T11:12:46Z"
-    },
-    {
-      "id": "clu_35f9dd6444f7",
-      "title": "Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge",
-      "leadId": "sig_8a76849761ae",
-      "memberIds": [
-        "sig_8a76849761ae"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-21T08:44:23Z",
-      "latestAt": "2026-07-21T08:44:23Z"
     },
     {
       "id": "clu_6abbefd352d7",
@@ -1780,23 +1721,6 @@
       "latestAt": "2026-07-20T20:10:44Z"
     },
     {
-      "id": "clu_0abde2ebf1bd",
-      "title": "Nativ: Run frontier open models locally on your Mac",
-      "leadId": "sig_c439de705892",
-      "memberIds": [
-        "sig_c439de705892"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-20T18:16:08Z",
-      "latestAt": "2026-07-20T18:16:08Z"
-    },
-    {
       "id": "clu_36f1a994406d",
       "title": "I Stopped \"Creating Content\"",
       "leadId": "sig_5b7f640f6701",
@@ -1809,7 +1733,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-20T15:47:28Z",
       "latestAt": "2026-07-20T15:47:28Z"
     },
@@ -2081,7 +2005,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-18T17:27:24Z",
       "latestAt": "2026-07-18T17:27:24Z"
     },
@@ -2149,7 +2073,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-18T11:06:50Z",
       "latestAt": "2026-07-18T11:06:50Z"
     },
@@ -2183,7 +2107,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-17T19:41:02Z",
       "latestAt": "2026-07-17T19:41:02Z"
     },
@@ -2203,6 +2127,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-07-17T17:45:41Z",
       "latestAt": "2026-07-17T17:45:41Z"
+    },
+    {
+      "id": "clu_62af7f52fd43",
+      "title": "New US homeownership measure puts people first",
+      "leadId": "sig_5efbf54c6c8e",
+      "memberIds": [
+        "sig_5efbf54c6c8e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-21T12:03:14Z",
+      "latestAt": "2026-07-21T12:03:14Z"
     },
     {
       "id": "clu_463454e4b148",
@@ -2336,7 +2277,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-19T13:29:29Z",
       "latestAt": "2026-07-19T13:29:29Z"
     },
@@ -2495,6 +2436,23 @@
       "latestAt": "2026-07-21T03:54:16Z"
     },
     {
+      "id": "clu_824e1ff8e38e",
+      "title": "VTubing: How a Japanese Phenomenon Is Going Worldwide",
+      "leadId": "sig_41d7e08c015a",
+      "memberIds": [
+        "sig_41d7e08c015a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-21T03:42:47Z",
+      "latestAt": "2026-07-21T03:42:47Z"
+    },
+    {
       "id": "clu_aa6bb237c661",
       "title": "That post never existed. Stop listening to that thing",
       "leadId": "sig_be97b8d18a5f",
@@ -2541,7 +2499,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 0.87,
       "firstSeenAt": "2026-07-20T16:32:10Z",
       "latestAt": "2026-07-20T16:32:10Z"
     },
@@ -2886,11 +2844,11 @@
       "latestAt": "2026-07-21T06:29:22Z"
     },
     {
-      "id": "clu_824e1ff8e38e",
-      "title": "VTubing: How a Japanese Phenomenon Is Going Worldwide",
-      "leadId": "sig_41d7e08c015a",
+      "id": "clu_31a0a0fa6964",
+      "title": "A Koi Pond Mosaic Made from 10 Pounds of 3D Printer Waste",
+      "leadId": "sig_64832d41560f",
       "memberIds": [
-        "sig_41d7e08c015a"
+        "sig_64832d41560f"
       ],
       "tags": [],
       "sources": [
@@ -2898,9 +2856,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-21T03:42:47Z",
-      "latestAt": "2026-07-21T03:42:47Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-21T03:52:05Z",
+      "latestAt": "2026-07-21T03:52:05Z"
     },
     {
       "id": "clu_887154e21872",
@@ -3294,6 +3252,23 @@
       "latestAt": "2026-07-18T08:50:07Z"
     },
     {
+      "id": "clu_baa5d0b2d75d",
+      "title": "Arduino Launches Plug-and-Play Modules for Long-Range Sensor Projects",
+      "leadId": "sig_c24ae42b3b9c",
+      "memberIds": [
+        "sig_c24ae42b3b9c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-18T02:37:56Z",
+      "latestAt": "2026-07-18T02:37:56Z"
+    },
+    {
       "id": "clu_4a6683d8e278",
       "title": "Moonstone: Modern, cross-platform Lua runtime and package manager written in Zig",
       "leadId": "sig_6db357dfc79c",
@@ -3413,11 +3388,11 @@
       "latestAt": "2026-07-17T20:10:02Z"
     },
     {
-      "id": "clu_62af7f52fd43",
-      "title": "New US homeownership measure puts people first",
-      "leadId": "sig_5efbf54c6c8e",
+      "id": "clu_bfc817f2aa7e",
+      "title": "Apple Defeats Liability for Not Scanning iCloud for CSAM",
+      "leadId": "sig_bc5044b5fd75",
       "memberIds": [
-        "sig_5efbf54c6c8e"
+        "sig_bc5044b5fd75"
       ],
       "tags": [],
       "sources": [
@@ -3425,9 +3400,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-21T12:03:14Z",
-      "latestAt": "2026-07-21T12:03:14Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T14:31:41Z",
+      "latestAt": "2026-07-21T14:31:41Z"
+    },
+    {
+      "id": "clu_a5215b9a0618",
+      "title": "PCjs Machines",
+      "leadId": "sig_998cb93e127a",
+      "memberIds": [
+        "sig_998cb93e127a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T13:48:35Z",
+      "latestAt": "2026-07-21T13:48:35Z"
     },
     {
       "id": "clu_725a555c85e5",
@@ -3445,23 +3437,6 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-07-21T04:48:32Z",
       "latestAt": "2026-07-21T04:48:32Z"
-    },
-    {
-      "id": "clu_31a0a0fa6964",
-      "title": "A Koi Pond Mosaic Made from 10 Pounds of 3D Printer Waste",
-      "leadId": "sig_64832d41560f",
-      "memberIds": [
-        "sig_64832d41560f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-21T03:52:05Z",
-      "latestAt": "2026-07-21T03:52:05Z"
     },
     {
       "id": "clu_254d48aee419",
@@ -3634,23 +3609,6 @@
       "latestAt": "2026-07-18T14:04:55Z"
     },
     {
-      "id": "clu_baa5d0b2d75d",
-      "title": "Arduino Launches Plug-and-Play Modules for Long-Range Sensor Projects",
-      "leadId": "sig_c24ae42b3b9c",
-      "memberIds": [
-        "sig_c24ae42b3b9c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-18T02:37:56Z",
-      "latestAt": "2026-07-18T02:37:56Z"
-    },
-    {
       "id": "clu_28d1808f1b94",
       "title": "Sensing warm and cool: how the body detects temperature changes",
       "leadId": "sig_f7ce205c1b4b",
@@ -3683,23 +3641,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-17T22:11:01Z",
       "latestAt": "2026-07-17T22:11:01Z"
-    },
-    {
-      "id": "clu_3ee1fc8b5f34",
-      "title": "CO2 overload, detected in human blood, suggests toxic atmosphere within 50 years",
-      "leadId": "sig_96962b526dea",
-      "memberIds": [
-        "sig_96962b526dea"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T16:31:16Z",
-      "latestAt": "2026-07-17T16:31:16Z"
     },
     {
       "id": "clu_778d1768877e",
@@ -3855,6 +3796,23 @@
       "latestAt": "2026-07-19T08:05:46Z"
     },
     {
+      "id": "clu_f37bc25a242d",
+      "title": "Motion Sensors and Home Security Gadgets Without Cameras",
+      "leadId": "sig_29d776467871",
+      "memberIds": [
+        "sig_29d776467871"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.87,
+      "firstSeenAt": "2026-07-19T07:02:09Z",
+      "latestAt": "2026-07-19T07:02:09Z"
+    },
+    {
       "id": "clu_d365fdafe9f5",
       "title": "I built a browser-based P2P file transfer tool using WebRTC",
       "leadId": "sig_5f8ed5f8c03d",
@@ -3991,6 +3949,23 @@
       "latestAt": "2026-07-17T18:26:02Z"
     },
     {
+      "id": "clu_0f6fca78db37",
+      "title": "Sarah's Wager",
+      "leadId": "sig_b273983ba6d6",
+      "memberIds": [
+        "sig_b273983ba6d6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T14:40:52Z",
+      "latestAt": "2026-07-21T14:40:52Z"
+    },
+    {
       "id": "clu_791c3419ea1c",
       "title": "Is surveillance risk chilling your online speech?",
       "leadId": "sig_fcd300595b86",
@@ -4074,6 +4049,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-19T18:10:12Z",
       "latestAt": "2026-07-19T18:10:12Z"
+    },
+    {
+      "id": "clu_4b033048d80b",
+      "title": "Show HN: Explore 6048 YC companies as an interactive galaxy",
+      "leadId": "sig_f11ac5d122cf",
+      "memberIds": [
+        "sig_f11ac5d122cf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-19T14:15:49Z",
+      "latestAt": "2026-07-19T14:15:49Z"
     },
     {
       "id": "clu_6a37fba8014f",
@@ -4377,7 +4369,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-17T21:25:09Z",
       "latestAt": "2026-07-17T21:25:09Z"
     }
