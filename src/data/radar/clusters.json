@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-07-21T15:19:03.547Z",
+  "updatedAt": "2026-07-21T16:51:58.397Z",
   "items": [
+    {
+      "id": "clu_00d2e1e899f9",
+      "title": "React 19.0.8 (July 21st, 2026)",
+      "leadId": "sig_e12c5915fe8d",
+      "memberIds": [
+        "sig_e12c5915fe8d",
+        "sig_297d4fdb54d3",
+        "sig_ed374ee0c3fd"
+      ],
+      "tags": [
+        "react",
+        "performance"
+      ],
+      "sources": [
+        "rel-react"
+      ],
+      "size": 3,
+      "importance": 0.98,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T15:48:28.000Z",
+      "latestAt": "2026-07-21T15:49:09.000Z"
+    },
+    {
+      "id": "clu_c420ae2ab153",
+      "title": "Gemini 3.6 Flash and Gemini 3.5 Flash-Lite are now available on AI Gateway",
+      "leadId": "sig_8dc7ad31eaff",
+      "memberIds": [
+        "sig_8dc7ad31eaff",
+        "sig_729dc4288484",
+        "sig_7e072b866df3"
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog",
+        "hn"
+      ],
+      "size": 3,
+      "importance": 0.93,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-21T00:00:00.000Z",
+      "latestAt": "2026-07-21T15:17:16Z"
+    },
     {
       "id": "clu_d8b9df64bece",
       "title": "Patch Policy: Efficient Embodied Control via Dense Visual Representations",
@@ -57,7 +102,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.75,
       "firstSeenAt": "2026-07-20T17:57:45.000Z",
       "latestAt": "2026-07-20T17:57:45.000Z"
     },
@@ -77,7 +122,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-20T17:57:20.000Z",
       "latestAt": "2026-07-20T17:57:20.000Z"
     },
@@ -99,7 +144,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-20T17:47:44.000Z",
       "latestAt": "2026-07-20T17:47:44.000Z"
     },
@@ -180,7 +225,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-20T17:07:40.000Z",
       "latestAt": "2026-07-20T17:07:40.000Z"
     },
@@ -201,7 +246,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-20T17:06:19.000Z",
       "latestAt": "2026-07-20T17:06:19.000Z"
     },
@@ -225,149 +270,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-07-20T16:45:13.000Z",
       "latestAt": "2026-07-20T16:45:13.000Z"
-    },
-    {
-      "id": "clu_562828cd9a41",
-      "title": "PagedWeight: Efficient MoE LLM Serving with Dynamic Quality-Aware Weight Quantization",
-      "leadId": "sig_0e344837e25e",
-      "memberIds": [
-        "sig_0e344837e25e"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-07-17T17:58:29.000Z",
-      "latestAt": "2026-07-17T17:58:29.000Z"
-    },
-    {
-      "id": "clu_2b6deec00957",
-      "title": "Evaluating Open-Weight LLMs for Generating Structured Threat Information for Autonomous Vehicle Vulnerabilities",
-      "leadId": "sig_0ca3d29c063c",
-      "memberIds": [
-        "sig_0ca3d29c063c"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-07-17T17:55:19.000Z",
-      "latestAt": "2026-07-17T17:55:19.000Z"
-    },
-    {
-      "id": "clu_a751834ac910",
-      "title": "When Does Muon Help Agentic Reinforcement Learning?",
-      "leadId": "sig_fe4f95b5edd7",
-      "memberIds": [
-        "sig_fe4f95b5edd7"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-17T17:49:05.000Z",
-      "latestAt": "2026-07-17T17:49:05.000Z"
-    },
-    {
-      "id": "clu_1459a40540e3",
-      "title": "PRISA: Proactive Infrastructure LiDAR Framework for Intersection Safety Assessment",
-      "leadId": "sig_b11967cccaf5",
-      "memberIds": [
-        "sig_b11967cccaf5"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:35:23.000Z",
-      "latestAt": "2026-07-17T17:35:23.000Z"
-    },
-    {
-      "id": "clu_9574e4a53f10",
-      "title": "Learning Standard Model structure from LHC data with Riemannian flow matching",
-      "leadId": "sig_d5d0bbcff7f7",
-      "memberIds": [
-        "sig_d5d0bbcff7f7"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-07-17T17:23:22.000Z",
-      "latestAt": "2026-07-17T17:23:22.000Z"
-    },
-    {
-      "id": "clu_59e59ee971f0",
-      "title": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective",
-      "leadId": "sig_edf3e09f6fd7",
-      "memberIds": [
-        "sig_edf3e09f6fd7"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:13:44.000Z",
-      "latestAt": "2026-07-17T17:13:44.000Z"
-    },
-    {
-      "id": "clu_450b2f666668",
-      "title": "CRAFT: Clustering Rubrics to Diagnose Weak LLM Capabilities and Generate Targeted Fine-Tuning Data",
-      "leadId": "sig_d38c566b00f2",
-      "memberIds": [
-        "sig_d38c566b00f2"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:00:38.000Z",
-      "latestAt": "2026-07-17T17:00:38.000Z"
     },
     {
       "id": "clu_58f021b0fe45",
@@ -559,7 +461,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-20T17:44:57.000Z",
       "latestAt": "2026-07-20T17:44:57.000Z"
     },
@@ -578,7 +480,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-20T17:40:25.000Z",
       "latestAt": "2026-07-20T17:40:25.000Z"
     },
@@ -692,7 +594,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-20T16:49:30.000Z",
       "latestAt": "2026-07-20T16:49:30.000Z"
     },
@@ -714,158 +616,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-20T16:48:24.000Z",
       "latestAt": "2026-07-20T16:48:24.000Z"
-    },
-    {
-      "id": "clu_d452704ea611",
-      "title": "A Blueprint for Equilibrium-Based Differentiable Continuous-Variable Thermodynamic Computing",
-      "leadId": "sig_ad3c7a1086f8",
-      "memberIds": [
-        "sig_ad3c7a1086f8"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:57:49.000Z",
-      "latestAt": "2026-07-17T17:57:49.000Z"
-    },
-    {
-      "id": "clu_4cefee483a10",
-      "title": "Cluster-Aware Matching via Laplacian Optimal Transport",
-      "leadId": "sig_e6d35841eb76",
-      "memberIds": [
-        "sig_e6d35841eb76"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-17T17:56:51.000Z",
-      "latestAt": "2026-07-17T17:56:51.000Z"
-    },
-    {
-      "id": "clu_06569b999814",
-      "title": "Physics-enhanced reinforcement learning for real-time optimal control of dynamical systems",
-      "leadId": "sig_170f4aad620a",
-      "memberIds": [
-        "sig_170f4aad620a"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-07-17T17:56:05.000Z",
-      "latestAt": "2026-07-17T17:56:05.000Z"
-    },
-    {
-      "id": "clu_40453b6d8094",
-      "title": "Behaviour-Conditioned Neural Processes for Adaptive Residential Short-Term Load Forecasting",
-      "leadId": "sig_6e2af528cab1",
-      "memberIds": [
-        "sig_6e2af528cab1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:48:22.000Z",
-      "latestAt": "2026-07-17T17:48:22.000Z"
-    },
-    {
-      "id": "clu_84ab22939c3c",
-      "title": "An Exam for Active Observers",
-      "leadId": "sig_72abe9d30bb7",
-      "memberIds": [
-        "sig_72abe9d30bb7"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:46:23.000Z",
-      "latestAt": "2026-07-17T17:46:23.000Z"
-    },
-    {
-      "id": "clu_88b79882fefa",
-      "title": "Improving Improved Kernel PLS",
-      "leadId": "sig_5ca11c074391",
-      "memberIds": [
-        "sig_5ca11c074391"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:19:04.000Z",
-      "latestAt": "2026-07-17T17:19:04.000Z"
-    },
-    {
-      "id": "clu_d73d212815d7",
-      "title": "ToolSciVer: Multimodal Scientific Claim Verification with Visual Tool Augmented Reinforcement Learning",
-      "leadId": "sig_c6a724cba178",
-      "memberIds": [
-        "sig_c6a724cba178"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:11:50.000Z",
-      "latestAt": "2026-07-17T17:11:50.000Z"
-    },
-    {
-      "id": "clu_2dba920636eb",
-      "title": "A Methodology for Auditable Trustworthiness Levels in AI Lifecycle Governance",
-      "leadId": "sig_dd63190ebdf6",
-      "memberIds": [
-        "sig_dd63190ebdf6"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-17T17:11:22.000Z",
-      "latestAt": "2026-07-17T17:11:22.000Z"
     },
     {
       "id": "clu_37ee2c1427dd",
@@ -939,7 +689,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.85,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-18T11:00:29Z",
       "latestAt": "2026-07-18T11:00:29Z"
     },
@@ -963,6 +713,44 @@
       "latestAt": "2026-07-20T04:24:48Z"
     },
     {
+      "id": "clu_3ed03848680e",
+      "title": "Claude Is Not a Compiler",
+      "leadId": "sig_204ad590c8d0",
+      "memberIds": [
+        "sig_204ad590c8d0"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-21T14:49:18Z",
+      "latestAt": "2026-07-21T14:49:18Z"
+    },
+    {
+      "id": "clu_c304fe9683f9",
+      "title": "Jelly UI: Soft-body physics for native HTML form controls",
+      "leadId": "sig_bb631db1d502",
+      "memberIds": [
+        "sig_bb631db1d502"
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-20T17:07:39Z",
+      "latestAt": "2026-07-20T17:07:39Z"
+    },
+    {
       "id": "clu_d01a68282fa8",
       "title": "Over 30% of new ArXiv submissions now read as AI-written",
       "leadId": "sig_2b4b6588b1d6",
@@ -982,25 +770,6 @@
       "latestAt": "2026-07-20T16:36:36Z"
     },
     {
-      "id": "clu_c304fe9683f9",
-      "title": "Jelly UI: Soft-body physics for native HTML form controls",
-      "leadId": "sig_bb631db1d502",
-      "memberIds": [
-        "sig_bb631db1d502"
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-20T17:07:39Z",
-      "latestAt": "2026-07-20T17:07:39Z"
-    },
-    {
       "id": "clu_a2dde56d51fb",
       "title": "Ask HN: Did Fable disappear from your Claude usage and requires credits now?",
       "leadId": "sig_8dd91a1ffff4",
@@ -1018,44 +787,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-17T18:18:23Z",
       "latestAt": "2026-07-17T18:18:23Z"
-    },
-    {
-      "id": "clu_f590246820e1",
-      "title": "Gemini 3.6 Flash",
-      "leadId": "sig_729dc4288484",
-      "memberIds": [
-        "sig_729dc4288484"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T14:56:15Z",
-      "latestAt": "2026-07-21T14:56:15Z"
-    },
-    {
-      "id": "clu_3ed03848680e",
-      "title": "Claude Is Not a Compiler",
-      "leadId": "sig_204ad590c8d0",
-      "memberIds": [
-        "sig_204ad590c8d0"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-21T14:49:18Z",
-      "latestAt": "2026-07-21T14:49:18Z"
     },
     {
       "id": "clu_85c1ef0b4613",
@@ -1114,6 +845,25 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-18T19:06:23Z",
       "latestAt": "2026-07-18T19:06:23Z"
+    },
+    {
+      "id": "clu_1bcaff0bdb43",
+      "title": "NPM's release cooldown is security theater",
+      "leadId": "sig_ee07eb1b3c30",
+      "memberIds": [
+        "sig_ee07eb1b3c30"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-21T15:46:18Z",
+      "latestAt": "2026-07-21T15:46:18Z"
     },
     {
       "id": "clu_d2bbbdb54bbd",
@@ -1308,7 +1058,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-19T08:44:57Z",
       "latestAt": "2026-07-19T08:44:57Z"
     },
@@ -1818,7 +1568,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.78,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-20T12:45:55Z",
       "latestAt": "2026-07-20T12:45:55Z"
     },
@@ -1835,7 +1585,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 0.95,
       "firstSeenAt": "2026-07-20T00:16:50Z",
       "latestAt": "2026-07-20T00:16:50Z"
     },
@@ -2090,7 +1840,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-17T21:42:43Z",
       "latestAt": "2026-07-17T21:42:43Z"
     },
@@ -2112,21 +1862,38 @@
       "latestAt": "2026-07-17T19:41:02Z"
     },
     {
-      "id": "clu_2ce40a1da174",
-      "title": "Learning a few things about running SQLite",
-      "leadId": "sig_de7f56468be8",
+      "id": "clu_fb5d4ab3ee93",
+      "title": "ICE to Pay Thomson Reuters $125M to Find Voter Fraud",
+      "leadId": "sig_6d4c7ee2ed09",
       "memberIds": [
-        "sig_de7f56468be8"
+        "sig_6d4c7ee2ed09"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-17T17:45:41Z",
-      "latestAt": "2026-07-17T17:45:41Z"
+      "importance": 0.32,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-21T15:19:44Z",
+      "latestAt": "2026-07-21T15:19:44Z"
+    },
+    {
+      "id": "clu_bfc817f2aa7e",
+      "title": "Apple Defeats Liability for Not Scanning iCloud for CSAM",
+      "leadId": "sig_bc5044b5fd75",
+      "memberIds": [
+        "sig_bc5044b5fd75"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T14:31:41Z",
+      "latestAt": "2026-07-21T14:31:41Z"
     },
     {
       "id": "clu_62af7f52fd43",
@@ -2417,6 +2184,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-17T18:21:14Z",
       "latestAt": "2026-07-17T18:21:14Z"
+    },
+    {
+      "id": "clu_16c4ddcc60a4",
+      "title": "Amid Increased Scrutiny, ICE Detention and Deportation Data Goes Dark",
+      "leadId": "sig_789a8796b024",
+      "memberIds": [
+        "sig_789a8796b024"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-21T15:21:02Z",
+      "latestAt": "2026-07-21T15:21:02Z"
+    },
+    {
+      "id": "clu_a5215b9a0618",
+      "title": "PCjs Machines",
+      "leadId": "sig_998cb93e127a",
+      "memberIds": [
+        "sig_998cb93e127a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T13:48:35Z",
+      "latestAt": "2026-07-21T13:48:35Z"
     },
     {
       "id": "clu_76dcd5e16f33",
@@ -2788,7 +2589,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-17T20:41:43Z",
       "latestAt": "2026-07-17T20:41:43Z"
     },
@@ -2827,6 +2628,40 @@
       "latestAt": "2026-07-17T18:37:33Z"
     },
     {
+      "id": "clu_8b4e8c4a73f0",
+      "title": "Long Presumed Dead, a Thriving Coral Reef Is Discovered in West Africa",
+      "leadId": "sig_8e92027a9b2f",
+      "memberIds": [
+        "sig_8e92027a9b2f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T15:41:51Z",
+      "latestAt": "2026-07-21T15:41:51Z"
+    },
+    {
+      "id": "clu_f70e1fde5c30",
+      "title": "Oracle could face $7B collateral bill for Wisconsin data centre",
+      "leadId": "sig_d9ffec12acd8",
+      "memberIds": [
+        "sig_d9ffec12acd8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-21T15:22:33Z",
+      "latestAt": "2026-07-21T15:22:33Z"
+    },
+    {
       "id": "clu_d507e7ba7e6e",
       "title": "Linux kernel will support $ORIGIN, sort of",
       "leadId": "sig_5b7d2f3ff11f",
@@ -2839,7 +2674,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-21T06:29:22Z",
       "latestAt": "2026-07-21T06:29:22Z"
     },
@@ -3128,7 +2963,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-18T22:09:07Z",
       "latestAt": "2026-07-18T22:09:07Z"
     },
@@ -3366,7 +3201,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-17T22:02:18Z",
       "latestAt": "2026-07-17T22:02:18Z"
     },
@@ -3388,11 +3223,11 @@
       "latestAt": "2026-07-17T20:10:02Z"
     },
     {
-      "id": "clu_bfc817f2aa7e",
-      "title": "Apple Defeats Liability for Not Scanning iCloud for CSAM",
-      "leadId": "sig_bc5044b5fd75",
+      "id": "clu_50480f912157",
+      "title": "The World's 2,400 Castles",
+      "leadId": "sig_b644991ad299",
       "memberIds": [
-        "sig_bc5044b5fd75"
+        "sig_b644991ad299"
       ],
       "tags": [],
       "sources": [
@@ -3400,26 +3235,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T14:31:41Z",
-      "latestAt": "2026-07-21T14:31:41Z"
-    },
-    {
-      "id": "clu_a5215b9a0618",
-      "title": "PCjs Machines",
-      "leadId": "sig_998cb93e127a",
-      "memberIds": [
-        "sig_998cb93e127a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T13:48:35Z",
-      "latestAt": "2026-07-21T13:48:35Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-21T16:05:58Z",
+      "latestAt": "2026-07-21T16:05:58Z"
     },
     {
       "id": "clu_725a555c85e5",
@@ -3575,6 +3393,23 @@
       "latestAt": "2026-07-19T08:00:24Z"
     },
     {
+      "id": "clu_f37bc25a242d",
+      "title": "Motion Sensors and Home Security Gadgets Without Cameras",
+      "leadId": "sig_29d776467871",
+      "memberIds": [
+        "sig_29d776467871"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.87,
+      "firstSeenAt": "2026-07-19T07:02:09Z",
+      "latestAt": "2026-07-19T07:02:09Z"
+    },
+    {
       "id": "clu_2d1bde6ee658",
       "title": "Harness Engineering",
       "leadId": "sig_997dd6abc61a",
@@ -3641,6 +3476,57 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-17T22:11:01Z",
       "latestAt": "2026-07-17T22:11:01Z"
+    },
+    {
+      "id": "clu_1836c2f5ea4e",
+      "title": "France's Anssi Will Block PQC-Free Products from Certification Starting 2027",
+      "leadId": "sig_0f1443a7b1a5",
+      "memberIds": [
+        "sig_0f1443a7b1a5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T16:02:04Z",
+      "latestAt": "2026-07-21T16:02:04Z"
+    },
+    {
+      "id": "clu_ac28e2b50d6c",
+      "title": "Amid nurse shortage, a university rolls out the welcome mat for men",
+      "leadId": "sig_f861b62a5fa0",
+      "memberIds": [
+        "sig_f861b62a5fa0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-21T16:01:07Z",
+      "latestAt": "2026-07-21T16:01:07Z"
+    },
+    {
+      "id": "clu_b67689e79739",
+      "title": "Apple Fixes Hide My Email Vulnerability After 404 Media Coverage",
+      "leadId": "sig_5093fa488990",
+      "memberIds": [
+        "sig_5093fa488990"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-21T15:31:41Z",
+      "latestAt": "2026-07-21T15:31:41Z"
     },
     {
       "id": "clu_778d1768877e",
@@ -3757,9 +3643,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-19T17:32:41Z",
       "latestAt": "2026-07-19T17:32:41Z"
+    },
+    {
+      "id": "clu_4b033048d80b",
+      "title": "Show HN: Explore 6048 YC companies as an interactive galaxy",
+      "leadId": "sig_f11ac5d122cf",
+      "memberIds": [
+        "sig_f11ac5d122cf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-19T14:15:49Z",
+      "latestAt": "2026-07-19T14:15:49Z"
     },
     {
       "id": "clu_6f27239c50de",
@@ -3794,23 +3697,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-19T08:05:46Z",
       "latestAt": "2026-07-19T08:05:46Z"
-    },
-    {
-      "id": "clu_f37bc25a242d",
-      "title": "Motion Sensors and Home Security Gadgets Without Cameras",
-      "leadId": "sig_29d776467871",
-      "memberIds": [
-        "sig_29d776467871"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.87,
-      "firstSeenAt": "2026-07-19T07:02:09Z",
-      "latestAt": "2026-07-19T07:02:09Z"
     },
     {
       "id": "clu_d365fdafe9f5",
@@ -4051,23 +3937,6 @@
       "latestAt": "2026-07-19T18:10:12Z"
     },
     {
-      "id": "clu_4b033048d80b",
-      "title": "Show HN: Explore 6048 YC companies as an interactive galaxy",
-      "leadId": "sig_f11ac5d122cf",
-      "memberIds": [
-        "sig_f11ac5d122cf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-07-19T14:15:49Z",
-      "latestAt": "2026-07-19T14:15:49Z"
-    },
-    {
       "id": "clu_6a37fba8014f",
       "title": "ECHR confirms ethical veganism is a protected philosophical belief",
       "leadId": "sig_bc99174b745c",
@@ -4134,6 +4003,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-17T19:11:35Z",
       "latestAt": "2026-07-17T19:11:35Z"
+    },
+    {
+      "id": "clu_eadc6858b238",
+      "title": "Why Are There No Empires in Age of Empires? (2019)",
+      "leadId": "sig_2a80d68fb4e3",
+      "memberIds": [
+        "sig_2a80d68fb4e3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-21T13:48:07Z",
+      "latestAt": "2026-07-21T13:48:07Z"
     },
     {
       "id": "clu_3866d13ad628",
@@ -4236,6 +4122,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-18T23:54:01Z",
       "latestAt": "2026-07-18T23:54:01Z"
+    },
+    {
+      "id": "clu_b21bb5d16280",
+      "title": "The unreasonable difficulty of time series forecasting",
+      "leadId": "sig_d382bde32587",
+      "memberIds": [
+        "sig_d382bde32587"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-18T18:09:36Z",
+      "latestAt": "2026-07-18T18:09:36Z"
     },
     {
       "id": "clu_d985e697161f",
