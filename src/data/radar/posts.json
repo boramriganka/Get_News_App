@@ -1,6 +1,124 @@
 {
-  "updatedAt": "2026-07-22T14:18:16.089Z",
+  "updatedAt": "2026-07-22T15:21:30.098Z",
   "items": [
+    {
+      "id": "post_f856a2ea2420",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-22",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "React 19.0.8 (July 21st, 2026)",
+          "url": "https://github.com/react/react/releases/tag/v19.0.8",
+          "source": "React releases"
+        },
+        {
+          "title": "Vite v8.2.0-beta.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0-beta.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Copy Less, Ground More: Overcoming Repetitive Copying in Long-Context Reasoning via Evidence-Aware Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2607.19345v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Appearance Pointers -- Multimodal Region Control of Diffusion Transformers",
+          "url": "https://arxiv.org/abs/2607.19344v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "CodeRescue: Budget-Calibrated Recovery Routing for Coding Agents",
+          "url": "https://arxiv.org/abs/2607.19338v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Agents in the Wild: Where Research Meets Deployment",
+          "url": "https://arxiv.org/abs/2607.19336v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "react",
+        "performance",
+        "dev-productivity",
+        "browser",
+        "ai-papers",
+        "llm",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 106 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "React 19.0.8 (July 21st, 2026) — 3 sources, importance 0.98, on the React, Frontend performance beat.",
+            "Vite v8.2.0-beta.0 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Copy Less, Ground More: Overcoming Repetitive Copying in Long-Context Reasoning via Evidence-Aware Reinforcement… — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "Appearance Pointers -- Multimodal Region Control of Diffusion Transformers — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "CodeRescue: Budget-Calibrated Recovery Routing for Coding Agents — 1 source, importance 0.9, on the AI papers, AI coding tools beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "React 19.0.8 (July 21st, 2026)",
+              "url": "https://github.com/react/react/releases/tag/v19.0.8",
+              "source": "React releases"
+            },
+            {
+              "title": "Vite v8.2.0-beta.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0-beta.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Copy Less, Ground More: Overcoming Repetitive Copying in Long-Context Reasoning via Evidence-Aware Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2607.19345v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Appearance Pointers -- Multimodal Region Control of Diffusion Transformers",
+              "url": "https://arxiv.org/abs/2607.19344v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "CodeRescue: Budget-Calibrated Recovery Routing for Coding Agents",
+              "url": "https://arxiv.org/abs/2607.19338v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Agents in the Wild: Where Research Meets Deployment",
+              "url": "https://arxiv.org/abs/2607.19336v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-22",
+      "createdAt": "2026-07-22T15:21:30.096Z",
+      "publishedAt": "2026-07-22T15:21:30.098Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8bc31879b3f5",
       "type": "signal",
@@ -6961,57 +7079,6 @@
       "clusterId": "clu_96892f8b7922",
       "createdAt": "2026-07-16T21:13:57.882Z",
       "publishedAt": "2026-07-16T21:13:57.883Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_128ed6acae6d",
-      "type": "signal",
-      "title": "Linear Independent Component Analysis via Optimal Transport",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Linear Independent Component Analysis via Optimal Transport",
-          "url": "https://arxiv.org/abs/2607.14081v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Linear Independent Component Analysis via Optimal Transport”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Linear Independent Component Analysis via Optimal Transport",
-              "url": "https://arxiv.org/abs/2607.14081v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9cbc75ba4c7d",
-      "createdAt": "2026-07-16T20:08:50.373Z",
-      "publishedAt": "2026-07-16T20:08:50.373Z",
       "autoPublished": true
     }
   ]
