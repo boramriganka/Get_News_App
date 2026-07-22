@@ -1,6 +1,188 @@
 {
-  "updatedAt": "2026-07-22T18:18:28.893Z",
+  "updatedAt": "2026-07-22T20:18:08.662Z",
   "items": [
+    {
+      "id": "post_6912f0150c7f",
+      "type": "signal",
+      "title": "Can a MUD evaluate LLMs? A $99 proof of concept",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Can a MUD evaluate LLMs? A $99 proof of concept",
+          "url": "https://cruciblebench.ai/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Can a MUD evaluate LLMs? A $99 proof of concept",
+          "url": "https://news.ycombinator.com/item?id=49008538",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Can a MUD evaluate LLMs? A $99 proof of concept”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (61 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Can a MUD evaluate LLMs? A $99 proof of concept",
+              "url": "https://cruciblebench.ai/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Can a MUD evaluate LLMs? A $99 proof of concept",
+              "url": "https://news.ycombinator.com/item?id=49008538",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b24bb76f9941",
+      "createdAt": "2026-07-22T20:18:08.661Z",
+      "publishedAt": "2026-07-22T20:18:08.661Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1ca195005a2e",
+      "type": "signal",
+      "title": "Vue v3.6.0-rc.2",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.2",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.2",
+          "source": "Vue releases"
+        }
+      ],
+      "tags": [
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vue releases published “Vue v3.6.0-rc.2”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.2",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.2",
+              "source": "Vue releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ae8ba96831ab",
+      "createdAt": "2026-07-22T20:18:08.661Z",
+      "publishedAt": "2026-07-22T20:18:08.661Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_46f4ceb11ee2",
+      "type": "signal",
+      "title": "Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)",
+      "dek": "Signal note · 1 source · importance 0.84 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)",
+          "url": "https://bento.page/slides",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)",
+          "url": "https://news.ycombinator.com/item?id=49008211",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, Web platform beat. It is drawing attention on Hacker News (449 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)",
+              "url": "https://bento.page/slides",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Bento - An entire PowerPoint in one HTML file (edit+view+data+collab)",
+              "url": "https://news.ycombinator.com/item?id=49008211",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8e3b9f36a11c",
+      "createdAt": "2026-07-22T20:18:08.657Z",
+      "publishedAt": "2026-07-22T20:18:08.658Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1b73026ca482",
       "type": "signal",
@@ -6930,161 +7112,6 @@
       "createdAt": "2026-07-17T04:17:55.186Z",
       "publishedAt": "2026-07-17T04:17:55.187Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_3a9305eafca5",
-      "type": "signal",
-      "title": "Multimodal Empirical Bayes Variational Autoencoders for Joint Longitudinal and Time-to-Event Modeling",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Multimodal Empirical Bayes Variational Autoencoders for Joint Longitudinal and Time-to-Event Modeling",
-          "url": "https://arxiv.org/abs/2607.13984v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Multimodal Empirical Bayes Variational Autoencoders for Joint Longitudinal and Time-to-Event Modeling”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Multimodal Empirical Bayes Variational Autoencoders for Joint Longitudinal and Time-to-Event Modeling",
-              "url": "https://arxiv.org/abs/2607.13984v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_207a22021b53",
-      "createdAt": "2026-07-17T00:10:06.229Z",
-      "publishedAt": "2026-07-17T00:10:06.229Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_648058dcbeb4",
-      "type": "signal",
-      "title": "Music-to-Dance Generation via Atomic Movements",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Music-to-Dance Generation via Atomic Movements",
-          "url": "https://arxiv.org/abs/2607.13978v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Music-to-Dance Generation via Atomic Movements”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Music-to-Dance Generation via Atomic Movements",
-              "url": "https://arxiv.org/abs/2607.13978v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b5aae4c75d36",
-      "createdAt": "2026-07-17T00:10:06.229Z",
-      "publishedAt": "2026-07-17T00:10:06.230Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_db473ea46511",
-      "type": "signal",
-      "title": "Improving Wind and Solar Power Prediction with Efficient Wrapper-based Feature Selection: An Empirical Study",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Improving Wind and Solar Power Prediction with Efficient Wrapper-based Feature Selection: An Empirical Study",
-          "url": "https://arxiv.org/abs/2607.14024v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Improving Wind and Solar Power Prediction with Efficient Wrapper-based Feature Selection: An Empirical Study”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Improving Wind and Solar Power Prediction with Efficient Wrapper-based Feature Selection: An Empirical Study",
-              "url": "https://arxiv.org/abs/2607.14024v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_98458792bf78",
-      "createdAt": "2026-07-17T00:10:06.224Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"election\" — claims like this need human verification"
-      ]
     }
   ]
 }
