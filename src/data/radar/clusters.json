@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-22T22:10:52.438Z",
+  "updatedAt": "2026-07-22T23:26:49.911Z",
   "items": [
     {
       "id": "clu_00d2e1e899f9",
@@ -327,7 +327,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.8,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-21T16:05:49.000Z",
       "latestAt": "2026-07-21T16:05:49.000Z"
     },
@@ -753,29 +753,9 @@
       ],
       "size": 1,
       "importance": 0.81,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-22T15:39:01Z",
       "latestAt": "2026-07-22T15:39:01Z"
-    },
-    {
-      "id": "clu_438f524021c3",
-      "title": "Controlling Reasoning Effort in LLMs",
-      "leadId": "sig_28c7ee44d88b",
-      "memberIds": [
-        "sig_28c7ee44d88b"
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.8,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-20T14:35:19Z",
-      "latestAt": "2026-07-20T14:35:19Z"
     },
     {
       "id": "clu_ae8ba96831ab",
@@ -1307,7 +1287,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-21T15:34:44.000Z",
       "latestAt": "2026-07-21T15:34:44.000Z"
     },
@@ -1383,7 +1363,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-21T15:15:56.000Z",
       "latestAt": "2026-07-21T15:15:56.000Z"
     },
@@ -2053,6 +2033,25 @@
       "latestAt": "2026-07-20T18:10:44Z"
     },
     {
+      "id": "clu_a2acd3ec794e",
+      "title": "Any text-to-SQL benchmark should address difficulties of real-world data stores",
+      "leadId": "sig_9e4844c477d7",
+      "memberIds": [
+        "sig_9e4844c477d7"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-22T21:54:30Z",
+      "latestAt": "2026-07-22T21:54:30Z"
+    },
+    {
       "id": "clu_deee73888559",
       "title": "Firefox Containers Preview",
       "leadId": "sig_b41e7479335a",
@@ -2091,25 +2090,6 @@
       "latestAt": "2026-07-21T15:46:18Z"
     },
     {
-      "id": "clu_a2acd3ec794e",
-      "title": "Any text-to-SQL benchmark should address difficulties of real-world data stores",
-      "leadId": "sig_9e4844c477d7",
-      "memberIds": [
-        "sig_9e4844c477d7"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.55,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-22T21:54:30Z",
-      "latestAt": "2026-07-22T21:54:30Z"
-    },
-    {
       "id": "clu_270a512b4a18",
       "title": "Safari Technology Preview 248 Released",
       "leadId": "sig_bf693f4f673e",
@@ -2123,7 +2103,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.55,
+      "importance": 0.56,
       "novelty": 0.86,
       "firstSeenAt": "2026-07-22T21:00:26Z",
       "latestAt": "2026-07-22T21:00:26Z"
@@ -2288,21 +2268,21 @@
       "latestAt": "2026-07-21T18:58:44Z"
     },
     {
-      "id": "clu_279e7e9d74be",
-      "title": "American AI is locked down and proprietary. It's losing",
-      "leadId": "sig_2dadc2dd59af",
+      "id": "clu_231718dc1de6",
+      "title": "Terrence Tao's ChatGPT Conversation about the Jacobian Conjecture Counterexample",
+      "leadId": "sig_8fcc591b02eb",
       "memberIds": [
-        "sig_2dadc2dd59af"
+        "sig_8fcc591b02eb"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-20T14:21:47Z",
-      "latestAt": "2026-07-20T14:21:47Z"
+      "importance": 0.35,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-07-22T17:30:40Z",
+      "latestAt": "2026-07-22T17:30:40Z"
     },
     {
       "id": "clu_256822b555d4",
@@ -2407,11 +2387,11 @@
       "latestAt": "2026-07-22T19:22:19Z"
     },
     {
-      "id": "clu_231718dc1de6",
-      "title": "Terrence Tao's ChatGPT Conversation about the Jacobian Conjecture Counterexample",
-      "leadId": "sig_8fcc591b02eb",
+      "id": "clu_bcf641e6c0ac",
+      "title": "GigaToken: ~1000x faster Language model tokenization",
+      "leadId": "sig_e9c71c13a6e7",
       "memberIds": [
-        "sig_8fcc591b02eb"
+        "sig_e9c71c13a6e7"
       ],
       "tags": [],
       "sources": [
@@ -2419,9 +2399,26 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-07-22T17:30:40Z",
-      "latestAt": "2026-07-22T17:30:40Z"
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-22T17:20:38Z",
+      "latestAt": "2026-07-22T17:20:38Z"
+    },
+    {
+      "id": "clu_ae9969518276",
+      "title": "Are AI Labs Pelicanmaxxing?",
+      "leadId": "sig_6e8a63b0c20d",
+      "memberIds": [
+        "sig_6e8a63b0c20d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-22T17:17:54Z",
+      "latestAt": "2026-07-22T17:17:54Z"
     },
     {
       "id": "clu_e8f0b1878fff",
@@ -2594,11 +2591,11 @@
       "latestAt": "2026-07-20T18:16:08Z"
     },
     {
-      "id": "clu_bcf641e6c0ac",
-      "title": "GigaToken: ~1000x faster Language model tokenization",
-      "leadId": "sig_e9c71c13a6e7",
+      "id": "clu_7533414e1226",
+      "title": "I Inspected My Take-Home Interview Project. It Was a Whole Operation",
+      "leadId": "sig_42bea0685d12",
       "memberIds": [
-        "sig_e9c71c13a6e7"
+        "sig_42bea0685d12"
       ],
       "tags": [],
       "sources": [
@@ -2606,26 +2603,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-07-22T17:20:38Z",
-      "latestAt": "2026-07-22T17:20:38Z"
-    },
-    {
-      "id": "clu_ae9969518276",
-      "title": "Are AI Labs Pelicanmaxxing?",
-      "leadId": "sig_6e8a63b0c20d",
-      "memberIds": [
-        "sig_6e8a63b0c20d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-22T17:17:54Z",
-      "latestAt": "2026-07-22T17:17:54Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-22T20:33:44Z",
+      "latestAt": "2026-07-22T20:33:44Z"
     },
     {
       "id": "clu_22a2cfc6d767",
@@ -2847,40 +2827,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-20T15:13:42Z",
       "latestAt": "2026-07-20T15:13:42Z"
-    },
-    {
-      "id": "clu_9a6a9ae5d914",
-      "title": "Perfection Is Not Over-Engineering",
-      "leadId": "sig_be4c0914dfb0",
-      "memberIds": [
-        "sig_be4c0914dfb0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-20T14:10:30Z",
-      "latestAt": "2026-07-20T14:10:30Z"
-    },
-    {
-      "id": "clu_7533414e1226",
-      "title": "I Inspected My Take-Home Interview Project. It Was a Whole Operation",
-      "leadId": "sig_42bea0685d12",
-      "memberIds": [
-        "sig_42bea0685d12"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-22T20:33:44Z",
-      "latestAt": "2026-07-22T20:33:44Z"
     },
     {
       "id": "clu_1a443b36786a",
@@ -3478,6 +3424,23 @@
       "latestAt": "2026-07-22T14:34:27Z"
     },
     {
+      "id": "clu_7b99060c8f31",
+      "title": "Quality non-fiction books are the antithesis of AI slop",
+      "leadId": "sig_2ef0d8acfbb8",
+      "memberIds": [
+        "sig_2ef0d8acfbb8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-22T14:18:05Z",
+      "latestAt": "2026-07-22T14:18:05Z"
+    },
+    {
       "id": "clu_3b1a3011a885",
       "title": "Show HN: A new kind of FPS aim trainer",
       "leadId": "sig_5708a5356661",
@@ -3677,9 +3640,60 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-07-20T15:28:32Z",
       "latestAt": "2026-07-20T15:28:32Z"
+    },
+    {
+      "id": "clu_49b53ae11fe7",
+      "title": "Medici family mystery may be solved after more than 400 years",
+      "leadId": "sig_55d6d3cbedbc",
+      "memberIds": [
+        "sig_55d6d3cbedbc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-22T21:55:34Z",
+      "latestAt": "2026-07-22T21:55:34Z"
+    },
+    {
+      "id": "clu_42bb0f71d226",
+      "title": "Malleable Computing, Emacs, and You",
+      "leadId": "sig_a04ea70735a8",
+      "memberIds": [
+        "sig_a04ea70735a8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-22T21:15:26Z",
+      "latestAt": "2026-07-22T21:15:26Z"
+    },
+    {
+      "id": "clu_be3992f2da5b",
+      "title": "Fairphone 6 wide camera experimental Linux support",
+      "leadId": "sig_6fe3f7530f2e",
+      "memberIds": [
+        "sig_6fe3f7530f2e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-07-22T20:16:01Z",
+      "latestAt": "2026-07-22T20:16:01Z"
     },
     {
       "id": "clu_1f4be60ee61b",
@@ -3971,11 +3985,11 @@
       "latestAt": "2026-07-20T15:00:31Z"
     },
     {
-      "id": "clu_42bb0f71d226",
-      "title": "Malleable Computing, Emacs, and You",
-      "leadId": "sig_a04ea70735a8",
+      "id": "clu_67a0af07b240",
+      "title": "Show HN: Cactus Hybrid: We taught Gemma 4 to know when it's wrong",
+      "leadId": "sig_bc4da3fea4fc",
       "memberIds": [
-        "sig_a04ea70735a8"
+        "sig_bc4da3fea4fc"
       ],
       "tags": [],
       "sources": [
@@ -3983,26 +3997,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-22T21:15:26Z",
-      "latestAt": "2026-07-22T21:15:26Z"
-    },
-    {
-      "id": "clu_be3992f2da5b",
-      "title": "Fairphone 6 wide camera experimental Linux support",
-      "leadId": "sig_6fe3f7530f2e",
-      "memberIds": [
-        "sig_6fe3f7530f2e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-07-22T20:16:01Z",
-      "latestAt": "2026-07-22T20:16:01Z"
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-22T17:56:29Z",
+      "latestAt": "2026-07-22T17:56:29Z"
     },
     {
       "id": "clu_ec2f5c0b8824",
@@ -4141,23 +4138,6 @@
       "latestAt": "2026-07-22T15:12:26Z"
     },
     {
-      "id": "clu_7b99060c8f31",
-      "title": "Quality non-fiction books are the antithesis of AI slop",
-      "leadId": "sig_2ef0d8acfbb8",
-      "memberIds": [
-        "sig_2ef0d8acfbb8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-22T14:18:05Z",
-      "latestAt": "2026-07-22T14:18:05Z"
-    },
-    {
       "id": "clu_2b4b01e3bd81",
       "title": "An Engineer's Guide to USB Type-C [pdf]",
       "leadId": "sig_4d6fd8fb3af5",
@@ -4260,6 +4240,23 @@
       "latestAt": "2026-07-21T02:25:36Z"
     },
     {
+      "id": "clu_d97bdd68faa5",
+      "title": "Why do we love music? (2018)",
+      "leadId": "sig_fddeb788b0b1",
+      "memberIds": [
+        "sig_fddeb788b0b1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-20T20:31:28Z",
+      "latestAt": "2026-07-20T20:31:28Z"
+    },
+    {
       "id": "clu_136e50f2dd40",
       "title": "Safety and alignment in an era of long-horizon models",
       "leadId": "sig_d4ff9ec891b7",
@@ -4275,23 +4272,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-07-20T18:43:55Z",
       "latestAt": "2026-07-20T18:43:55Z"
-    },
-    {
-      "id": "clu_49b53ae11fe7",
-      "title": "Medici family mystery may be solved after more than 400 years",
-      "leadId": "sig_55d6d3cbedbc",
-      "memberIds": [
-        "sig_55d6d3cbedbc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-22T21:55:34Z",
-      "latestAt": "2026-07-22T21:55:34Z"
     },
     {
       "id": "clu_3dee9fe9d88d",
@@ -4326,6 +4306,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-22T15:19:46Z",
       "latestAt": "2026-07-22T15:19:46Z"
+    },
+    {
+      "id": "clu_00905f01d12b",
+      "title": "Cookware Got Worse on Purpose",
+      "leadId": "sig_53f07568afcc",
+      "memberIds": [
+        "sig_53f07568afcc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-22T14:23:09Z",
+      "latestAt": "2026-07-22T14:23:09Z"
     },
     {
       "id": "clu_26a029a18617",
@@ -4430,21 +4427,21 @@
       "latestAt": "2026-07-21T03:13:17Z"
     },
     {
-      "id": "clu_d97bdd68faa5",
-      "title": "Why do we love music? (2018)",
-      "leadId": "sig_fddeb788b0b1",
+      "id": "clu_f3d6866e0575",
+      "title": "Fretboard Memorisation with Modular Arithmetic",
+      "leadId": "sig_12b58e59b877",
       "memberIds": [
-        "sig_fddeb788b0b1"
+        "sig_12b58e59b877"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.25,
+      "importance": 0.24,
       "novelty": 1,
-      "firstSeenAt": "2026-07-20T20:31:28Z",
-      "latestAt": "2026-07-20T20:31:28Z"
+      "firstSeenAt": "2026-07-22T22:09:41Z",
+      "latestAt": "2026-07-22T22:09:41Z"
     },
     {
       "id": "clu_6f43d18e496e",
