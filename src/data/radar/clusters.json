@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-23T16:14:26.492Z",
+  "updatedAt": "2026-07-23T17:51:23.886Z",
   "items": [
     {
       "id": "clu_00d2e1e899f9",
@@ -689,6 +689,25 @@
       "latestAt": "2026-07-21T21:01:57Z"
     },
     {
+      "id": "clu_341555ec63af",
+      "title": "Vercel MCP can now deploy code",
+      "leadId": "sig_f834153d5064",
+      "memberIds": [
+        "sig_f834153d5064"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-23T00:00:00.000Z",
+      "latestAt": "2026-07-23T00:00:00.000Z"
+    },
+    {
       "id": "clu_43c8cc4b9967",
       "title": "Lipschitzian SLLNs for random functions",
       "leadId": "sig_91dcf25f255d",
@@ -1273,7 +1292,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.95,
       "firstSeenAt": "2026-07-21T17:02:37.000Z",
       "latestAt": "2026-07-21T17:02:37.000Z"
     },
@@ -1577,7 +1596,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-07-21T15:03:42.000Z",
       "latestAt": "2026-07-21T15:03:42.000Z"
     },
@@ -1887,11 +1906,11 @@
       "latestAt": "2026-07-21T18:32:21Z"
     },
     {
-      "id": "clu_fe2a024e800d",
-      "title": "ANSI escape injection in MCP servers: Hidden from humans, visible to AI",
-      "leadId": "sig_4259edb189f4",
+      "id": "clu_f88a7ff0d5c4",
+      "title": "Launch HN: Screenpipe (YC S26) – Power your agents by your 24/7 screen recording",
+      "leadId": "sig_66f28115f44e",
       "memberIds": [
-        "sig_4259edb189f4"
+        "sig_66f28115f44e"
       ],
       "tags": [
         "agents"
@@ -1900,10 +1919,48 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T07:01:24Z",
-      "latestAt": "2026-07-21T07:01:24Z"
+      "importance": 0.59,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-23T16:48:38Z",
+      "latestAt": "2026-07-23T16:48:38Z"
+    },
+    {
+      "id": "clu_deeae2b3a86f",
+      "title": "Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents",
+      "leadId": "sig_11b62d30a274",
+      "memberIds": [
+        "sig_11b62d30a274"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-07-23T15:42:40Z",
+      "latestAt": "2026-07-23T15:42:40Z"
+    },
+    {
+      "id": "clu_4e3d616b43eb",
+      "title": "Show HN: Palmier Pro – open-source macOS video editor built for AI",
+      "leadId": "sig_9bbc5216b23a",
+      "memberIds": [
+        "sig_9bbc5216b23a"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-23T15:11:37Z",
+      "latestAt": "2026-07-23T15:11:37Z"
     },
     {
       "id": "clu_a2acd3ec794e",
@@ -1958,7 +2015,7 @@
       ],
       "size": 1,
       "importance": 0.58,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-07-22T05:51:50Z",
       "latestAt": "2026-07-22T05:51:50Z"
     },
@@ -1996,7 +2053,7 @@
       ],
       "size": 1,
       "importance": 0.58,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-07-21T16:06:20Z",
       "latestAt": "2026-07-21T16:06:20Z"
     },
@@ -2058,6 +2115,25 @@
       "latestAt": "2026-07-21T15:46:18Z"
     },
     {
+      "id": "clu_88e19a29786a",
+      "title": "Brow6el: A full-featured web browser for the terminal using Chromium",
+      "leadId": "sig_c0441f866533",
+      "memberIds": [
+        "sig_c0441f866533"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.55,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-23T13:55:10Z",
+      "latestAt": "2026-07-23T13:55:10Z"
+    },
+    {
       "id": "clu_d5b66aa421c3",
       "title": "Codeberg: ToU extension to prohibit LLM-extrusions",
       "leadId": "sig_45436653d7be",
@@ -2075,44 +2151,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-22T08:27:12Z",
       "latestAt": "2026-07-22T08:27:12Z"
-    },
-    {
-      "id": "clu_88e19a29786a",
-      "title": "Brow6el: A full-featured web browser for the terminal using Chromium",
-      "leadId": "sig_c0441f866533",
-      "memberIds": [
-        "sig_c0441f866533"
-      ],
-      "tags": [
-        "browser"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.54,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-23T13:55:10Z",
-      "latestAt": "2026-07-23T13:55:10Z"
-    },
-    {
-      "id": "clu_a164fdcbc256",
-      "title": "Zoom is now Chrome only",
-      "leadId": "sig_309ef05a961e",
-      "memberIds": [
-        "sig_309ef05a961e"
-      ],
-      "tags": [
-        "browser"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.51,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T04:55:06Z",
-      "latestAt": "2026-07-21T04:55:06Z"
     },
     {
       "id": "clu_beb01172dab9",
@@ -2319,21 +2357,55 @@
       "latestAt": "2026-07-21T18:39:06Z"
     },
     {
-      "id": "clu_35f9dd6444f7",
-      "title": "Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge",
-      "leadId": "sig_8a76849761ae",
+      "id": "clu_0a08bfb8fb7f",
+      "title": "Startup founders urge Trump not to shut off Chinese open weight AI",
+      "leadId": "sig_2d78a28f9f25",
       "memberIds": [
-        "sig_8a76849761ae"
+        "sig_2d78a28f9f25"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T08:44:23Z",
-      "latestAt": "2026-07-21T08:44:23Z"
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-23T15:18:40Z",
+      "latestAt": "2026-07-23T15:18:40Z"
+    },
+    {
+      "id": "clu_38b654a13d66",
+      "title": "Writing by hand is good for your brain",
+      "leadId": "sig_9ed91de40d20",
+      "memberIds": [
+        "sig_9ed91de40d20"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-23T14:24:43Z",
+      "latestAt": "2026-07-23T14:24:43Z"
+    },
+    {
+      "id": "clu_78df5d7ac464",
+      "title": "AI Companies Are Trying to Hide a Staggering Amount of Debt",
+      "leadId": "sig_8ed929e370e8",
+      "memberIds": [
+        "sig_8ed929e370e8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-23T13:09:10Z",
+      "latestAt": "2026-07-23T13:09:10Z"
     },
     {
       "id": "clu_c86d9b26de1f",
@@ -2506,11 +2578,11 @@
       "latestAt": "2026-07-21T14:31:41Z"
     },
     {
-      "id": "clu_78df5d7ac464",
-      "title": "AI Companies Are Trying to Hide a Staggering Amount of Debt",
-      "leadId": "sig_8ed929e370e8",
+      "id": "clu_678a9118f54c",
+      "title": "OpenAI’s accidental attack against Hugging Face is science fiction that happened",
+      "leadId": "sig_788f933fe449",
       "memberIds": [
-        "sig_8ed929e370e8"
+        "sig_788f933fe449"
       ],
       "tags": [],
       "sources": [
@@ -2518,9 +2590,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-23T13:09:10Z",
-      "latestAt": "2026-07-23T13:09:10Z"
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-23T01:16:14Z",
+      "latestAt": "2026-07-23T01:16:14Z"
     },
     {
       "id": "clu_8d0db5742917",
@@ -2603,7 +2675,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T02:32:30Z",
       "latestAt": "2026-07-22T02:32:30Z"
     },
@@ -2676,11 +2748,28 @@
       "latestAt": "2026-07-21T13:48:35Z"
     },
     {
-      "id": "clu_0a08bfb8fb7f",
-      "title": "Startup founders urge Trump not to shut off Chinese open weight AI",
-      "leadId": "sig_2d78a28f9f25",
+      "id": "clu_95fee02555bf",
+      "title": "Software rendering in 500 lines of bare C++",
+      "leadId": "sig_572ba8a27c35",
       "memberIds": [
-        "sig_2d78a28f9f25"
+        "sig_572ba8a27c35"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-23T14:17:40Z",
+      "latestAt": "2026-07-23T14:17:40Z"
+    },
+    {
+      "id": "clu_55807a3f8f61",
+      "title": "Astronomers may have found the first exomoon",
+      "leadId": "sig_771a32e1d276",
+      "memberIds": [
+        "sig_771a32e1d276"
       ],
       "tags": [],
       "sources": [
@@ -2689,25 +2778,8 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 0.92,
-      "firstSeenAt": "2026-07-23T15:18:40Z",
-      "latestAt": "2026-07-23T15:18:40Z"
-    },
-    {
-      "id": "clu_38b654a13d66",
-      "title": "Writing by hand is good for your brain",
-      "leadId": "sig_9ed91de40d20",
-      "memberIds": [
-        "sig_9ed91de40d20"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-23T14:24:43Z",
-      "latestAt": "2026-07-23T14:24:43Z"
+      "firstSeenAt": "2026-07-23T14:02:24Z",
+      "latestAt": "2026-07-23T14:02:24Z"
     },
     {
       "id": "clu_567813bb8457",
@@ -2761,23 +2833,6 @@
       "latestAt": "2026-07-23T05:24:17Z"
     },
     {
-      "id": "clu_678a9118f54c",
-      "title": "OpenAI’s accidental attack against Hugging Face is science fiction that happened",
-      "leadId": "sig_788f933fe449",
-      "memberIds": [
-        "sig_788f933fe449"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-23T01:16:14Z",
-      "latestAt": "2026-07-23T01:16:14Z"
-    },
-    {
       "id": "clu_49b53ae11fe7",
       "title": "Medici family mystery may be solved after more than 400 years",
       "leadId": "sig_55d6d3cbedbc",
@@ -2824,7 +2879,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.78,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-22T20:16:01Z",
       "latestAt": "2026-07-22T20:16:01Z"
     },
@@ -3016,45 +3071,11 @@
       "latestAt": "2026-07-21T15:19:44Z"
     },
     {
-      "id": "clu_0d6a1baf36df",
-      "title": "git's –end-of-options Flag",
-      "leadId": "sig_dfb2a8867244",
+      "id": "clu_a0576f7252c4",
+      "title": "Learn OpenGL, extensive tutorial resource for learning Modern OpenGL",
+      "leadId": "sig_b7e88211e8a9",
       "memberIds": [
-        "sig_dfb2a8867244"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T13:13:47Z",
-      "latestAt": "2026-07-21T13:13:47Z"
-    },
-    {
-      "id": "clu_62af7f52fd43",
-      "title": "New US homeownership measure puts people first",
-      "leadId": "sig_5efbf54c6c8e",
-      "memberIds": [
-        "sig_5efbf54c6c8e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T12:03:14Z",
-      "latestAt": "2026-07-21T12:03:14Z"
-    },
-    {
-      "id": "clu_55807a3f8f61",
-      "title": "Astronomers may have found the first exomoon",
-      "leadId": "sig_771a32e1d276",
-      "memberIds": [
-        "sig_771a32e1d276"
+        "sig_b7e88211e8a9"
       ],
       "tags": [],
       "sources": [
@@ -3062,9 +3083,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-23T14:02:24Z",
-      "latestAt": "2026-07-23T14:02:24Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-23T14:53:34Z",
+      "latestAt": "2026-07-23T14:53:34Z"
     },
     {
       "id": "clu_71149919ed35",
@@ -3147,7 +3168,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-21T17:03:18Z",
       "latestAt": "2026-07-21T17:03:18Z"
     },
@@ -3203,28 +3224,11 @@
       "latestAt": "2026-07-21T15:21:02Z"
     },
     {
-      "id": "clu_448e1f236b1c",
-      "title": "Escape IntelliJ: Scala and Kotlin LSPs on Emacs Eglot",
-      "leadId": "sig_ba8879095bb0",
+      "id": "clu_3945dfc99c1c",
+      "title": "What happened to TheNumbers.com",
+      "leadId": "sig_2ffe80c9e615",
       "memberIds": [
-        "sig_ba8879095bb0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-21T10:04:20Z",
-      "latestAt": "2026-07-21T10:04:20Z"
-    },
-    {
-      "id": "clu_95fee02555bf",
-      "title": "Software rendering in 500 lines of bare C++",
-      "leadId": "sig_572ba8a27c35",
-      "memberIds": [
-        "sig_572ba8a27c35"
+        "sig_2ffe80c9e615"
       ],
       "tags": [],
       "sources": [
@@ -3232,9 +3236,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T14:17:40Z",
-      "latestAt": "2026-07-23T14:17:40Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-23T16:53:33Z",
+      "latestAt": "2026-07-23T16:53:33Z"
     },
     {
       "id": "clu_84a98a48acc1",
@@ -3402,7 +3406,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.86,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-21T18:25:08Z",
       "latestAt": "2026-07-21T18:25:08Z"
     },
@@ -3458,28 +3462,11 @@
       "latestAt": "2026-07-21T15:22:33Z"
     },
     {
-      "id": "clu_d507e7ba7e6e",
-      "title": "Linux kernel will support $ORIGIN, sort of",
-      "leadId": "sig_5b7d2f3ff11f",
+      "id": "clu_033282fd251b",
+      "title": "JEP 540: Simple JSON API (Now in Incubator)",
+      "leadId": "sig_ddd369c81268",
       "memberIds": [
-        "sig_5b7d2f3ff11f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T06:29:22Z",
-      "latestAt": "2026-07-21T06:29:22Z"
-    },
-    {
-      "id": "clu_a0576f7252c4",
-      "title": "Learn OpenGL, extensive tutorial resource for learning Modern OpenGL",
-      "leadId": "sig_b7e88211e8a9",
-      "memberIds": [
-        "sig_b7e88211e8a9"
+        "sig_ddd369c81268"
       ],
       "tags": [],
       "sources": [
@@ -3487,9 +3474,43 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-23T14:53:34Z",
-      "latestAt": "2026-07-23T14:53:34Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-23T16:01:02Z",
+      "latestAt": "2026-07-23T16:01:02Z"
+    },
+    {
+      "id": "clu_f23395853d15",
+      "title": "Free way to get your data out of ChatGPT Business accounts",
+      "leadId": "sig_92a44cdd69ed",
+      "memberIds": [
+        "sig_92a44cdd69ed"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-23T15:45:51Z",
+      "latestAt": "2026-07-23T15:45:51Z"
+    },
+    {
+      "id": "clu_206bffc33286",
+      "title": "Learn WebGPU for C++",
+      "leadId": "sig_bfa6b38f2ab5",
+      "memberIds": [
+        "sig_bfa6b38f2ab5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-23T14:55:32Z",
+      "latestAt": "2026-07-23T14:55:32Z"
     },
     {
       "id": "clu_a175319e1e0d",
@@ -3507,6 +3528,108 @@
       "novelty": 0.85,
       "firstSeenAt": "2026-07-23T14:40:30Z",
       "latestAt": "2026-07-23T14:40:30Z"
+    },
+    {
+      "id": "clu_8283c945f38d",
+      "title": "Show HN: Remux – an open-source tmux workspace designed for iPhone",
+      "leadId": "sig_98d493803ef5",
+      "memberIds": [
+        "sig_98d493803ef5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-07-23T14:31:26Z",
+      "latestAt": "2026-07-23T14:31:26Z"
+    },
+    {
+      "id": "clu_decc5e3e1f78",
+      "title": "Fields Medals 2026",
+      "leadId": "sig_5d0f2ca0e75f",
+      "memberIds": [
+        "sig_5d0f2ca0e75f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-23T14:23:51Z",
+      "latestAt": "2026-07-23T14:23:51Z"
+    },
+    {
+      "id": "clu_7a5b4abc167c",
+      "title": "You can now run same OCI images as containers or Firecracker microVMs",
+      "leadId": "sig_90c787e55280",
+      "memberIds": [
+        "sig_90c787e55280"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-23T14:08:39Z",
+      "latestAt": "2026-07-23T14:08:39Z"
+    },
+    {
+      "id": "clu_afd32a027d14",
+      "title": "Hybrid-Electric Aicraft Engine Targeting 30% Fuel Efficiency",
+      "leadId": "sig_4a98d932b27e",
+      "memberIds": [
+        "sig_4a98d932b27e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-23T14:07:38Z",
+      "latestAt": "2026-07-23T14:07:38Z"
+    },
+    {
+      "id": "clu_67f014f3f053",
+      "title": "Emacs Is a Lispboard",
+      "leadId": "sig_f1507ee1d72b",
+      "memberIds": [
+        "sig_f1507ee1d72b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-23T14:02:45Z",
+      "latestAt": "2026-07-23T14:02:45Z"
+    },
+    {
+      "id": "clu_0d11cf9c0e42",
+      "title": "What happens when the information runs out",
+      "leadId": "sig_c938478c2528",
+      "memberIds": [
+        "sig_c938478c2528"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-23T13:49:17Z",
+      "latestAt": "2026-07-23T13:49:17Z"
     },
     {
       "id": "clu_8501c17152e2",
@@ -3742,7 +3865,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.82,
+      "novelty": 0.87,
       "firstSeenAt": "2026-07-21T17:30:01Z",
       "latestAt": "2026-07-21T17:30:01Z"
     },
@@ -3764,45 +3887,11 @@
       "latestAt": "2026-07-21T17:09:37Z"
     },
     {
-      "id": "clu_eadc6858b238",
-      "title": "Why Are There No Empires in Age of Empires? (2019)",
-      "leadId": "sig_2a80d68fb4e3",
+      "id": "clu_6882396007dd",
+      "title": "The arguments against open source AI are bad",
+      "leadId": "sig_f9911846c806",
       "memberIds": [
-        "sig_2a80d68fb4e3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T13:48:07Z",
-      "latestAt": "2026-07-21T13:48:07Z"
-    },
-    {
-      "id": "clu_725a555c85e5",
-      "title": "Show HN: Ex Situ – Open-source spatial index of displaced cultural artifacts",
-      "leadId": "sig_87327c86c74a",
-      "memberIds": [
-        "sig_87327c86c74a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T04:48:32Z",
-      "latestAt": "2026-07-21T04:48:32Z"
-    },
-    {
-      "id": "clu_8283c945f38d",
-      "title": "Show HN: Remux – an open-source tmux workspace designed for iPhone",
-      "leadId": "sig_98d493803ef5",
-      "memberIds": [
-        "sig_98d493803ef5"
+        "sig_f9911846c806"
       ],
       "tags": [],
       "sources": [
@@ -3810,16 +3899,16 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-23T14:31:26Z",
-      "latestAt": "2026-07-23T14:31:26Z"
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-23T16:49:57Z",
+      "latestAt": "2026-07-23T16:49:57Z"
     },
     {
-      "id": "clu_afd32a027d14",
-      "title": "Hybrid-Electric Aicraft Engine Targeting 30% Fuel Efficiency",
-      "leadId": "sig_4a98d932b27e",
+      "id": "clu_d2c435d75974",
+      "title": "Why Software Factories Fail (or: harness engineering is not enough)",
+      "leadId": "sig_3bc63f29d250",
       "memberIds": [
-        "sig_4a98d932b27e"
+        "sig_3bc63f29d250"
       ],
       "tags": [],
       "sources": [
@@ -3827,9 +3916,60 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-23T14:07:38Z",
-      "latestAt": "2026-07-23T14:07:38Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-23T15:18:48Z",
+      "latestAt": "2026-07-23T15:18:48Z"
+    },
+    {
+      "id": "clu_4c6b7e21c645",
+      "title": "Encryption and Globalization 15 Years Later: E2EE and the \"Going Dark\" Debate",
+      "leadId": "sig_aad05168b897",
+      "memberIds": [
+        "sig_aad05168b897"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-23T14:55:45Z",
+      "latestAt": "2026-07-23T14:55:45Z"
+    },
+    {
+      "id": "clu_d34a61ba59cb",
+      "title": "Show HN: Whetuu – a zero-config cross-shell prompt written in Zig",
+      "leadId": "sig_d187bde482bf",
+      "memberIds": [
+        "sig_d187bde482bf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-23T14:37:54Z",
+      "latestAt": "2026-07-23T14:37:54Z"
+    },
+    {
+      "id": "clu_5e0f8253327b",
+      "title": "Show HN: macOS menu-bar manager for SSH port forwards",
+      "leadId": "sig_82f647d12c86",
+      "memberIds": [
+        "sig_82f647d12c86"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-23T14:32:53Z",
+      "latestAt": "2026-07-23T14:32:53Z"
     },
     {
       "id": "clu_23fe856b0648",
@@ -3917,23 +4057,6 @@
       "latestAt": "2026-07-21T16:01:07Z"
     },
     {
-      "id": "clu_778d1768877e",
-      "title": "Reverse-engineering is cheap now",
-      "leadId": "sig_8de942086b0c",
-      "memberIds": [
-        "sig_8de942086b0c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-21T05:10:46Z",
-      "latestAt": "2026-07-21T05:10:46Z"
-    },
-    {
       "id": "clu_3319193946d5",
       "title": "UK households free to install plug-in balcony solar panels from end of August",
       "leadId": "sig_119e4c5493fc",
@@ -3951,11 +4074,11 @@
       "latestAt": "2026-07-23T15:35:33Z"
     },
     {
-      "id": "clu_4c6b7e21c645",
-      "title": "Encryption and Globalization 15 Years Later: E2EE and the \"Going Dark\" Debate",
-      "leadId": "sig_aad05168b897",
+      "id": "clu_6ce2930f4bb0",
+      "title": "NerdLens: Mirror your computer with cardboard VR",
+      "leadId": "sig_9f18b91a2cd3",
       "memberIds": [
-        "sig_aad05168b897"
+        "sig_9f18b91a2cd3"
       ],
       "tags": [],
       "sources": [
@@ -3963,9 +4086,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-23T14:55:45Z",
-      "latestAt": "2026-07-23T14:55:45Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-23T15:02:27Z",
+      "latestAt": "2026-07-23T15:02:27Z"
     },
     {
       "id": "clu_bbf06741f050",
@@ -3983,40 +4106,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-07-23T14:54:09Z",
       "latestAt": "2026-07-23T14:54:09Z"
-    },
-    {
-      "id": "clu_5e0f8253327b",
-      "title": "Show HN: macOS menu-bar manager for SSH port forwards",
-      "leadId": "sig_82f647d12c86",
-      "memberIds": [
-        "sig_82f647d12c86"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-07-23T14:32:53Z",
-      "latestAt": "2026-07-23T14:32:53Z"
-    },
-    {
-      "id": "clu_0d11cf9c0e42",
-      "title": "What happens when the information runs out",
-      "leadId": "sig_c938478c2528",
-      "memberIds": [
-        "sig_c938478c2528"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-23T13:49:17Z",
-      "latestAt": "2026-07-23T13:49:17Z"
     },
     {
       "id": "clu_682e5bdf757b",
@@ -4104,23 +4193,6 @@
       "latestAt": "2026-07-21T14:40:52Z"
     },
     {
-      "id": "clu_f23395853d15",
-      "title": "Free way to get your data out of ChatGPT Business accounts",
-      "leadId": "sig_92a44cdd69ed",
-      "memberIds": [
-        "sig_92a44cdd69ed"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-23T15:45:51Z",
-      "latestAt": "2026-07-23T15:45:51Z"
-    },
-    {
       "id": "clu_a4a16b2d08e0",
       "title": "Ask HN: Is there a website that tracks excessive writes to SSDs in OS/app betas?",
       "leadId": "sig_d9243edac36a",
@@ -4136,74 +4208,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-07-23T15:16:31Z",
       "latestAt": "2026-07-23T15:16:31Z"
-    },
-    {
-      "id": "clu_6ce2930f4bb0",
-      "title": "NerdLens: Mirror your computer with cardboard VR",
-      "leadId": "sig_9f18b91a2cd3",
-      "memberIds": [
-        "sig_9f18b91a2cd3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-23T15:02:27Z",
-      "latestAt": "2026-07-23T15:02:27Z"
-    },
-    {
-      "id": "clu_206bffc33286",
-      "title": "Learn WebGPU for C++",
-      "leadId": "sig_bfa6b38f2ab5",
-      "memberIds": [
-        "sig_bfa6b38f2ab5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-23T14:55:32Z",
-      "latestAt": "2026-07-23T14:55:32Z"
-    },
-    {
-      "id": "clu_d34a61ba59cb",
-      "title": "Show HN: Whetuu – a zero-config cross-shell prompt written in Zig",
-      "leadId": "sig_d187bde482bf",
-      "memberIds": [
-        "sig_d187bde482bf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-07-23T14:37:54Z",
-      "latestAt": "2026-07-23T14:37:54Z"
-    },
-    {
-      "id": "clu_decc5e3e1f78",
-      "title": "Fields Medals 2026",
-      "leadId": "sig_5d0f2ca0e75f",
-      "memberIds": [
-        "sig_5d0f2ca0e75f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-23T14:23:51Z",
-      "latestAt": "2026-07-23T14:23:51Z"
     },
     {
       "id": "clu_10cbc308e019",
