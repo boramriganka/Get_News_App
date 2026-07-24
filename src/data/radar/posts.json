@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-07-24T14:06:05.088Z",
+  "updatedAt": "2026-07-24T15:14:28.710Z",
   "items": [
+    {
+      "id": "post_d5ff938b9feb",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-24",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Barzilai-Borwein Fails Superlinear Convergence on an Open Set of Quadratics for Every Dimension $n\\geq 4$",
+          "url": "https://arxiv.org/abs/2607.21579v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "MedGame: Storytelling Gamification Empowered by Large Language Models for Medical Education",
+          "url": "https://arxiv.org/abs/2607.21570v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Beyond Sycophancy: Structured Resistance and Compliance in LLM Moral Reasoning",
+          "url": "https://arxiv.org/abs/2607.21558v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "OpenForgeRL: Train Harness-native Agents in Any Environment",
+          "url": "https://arxiv.org/abs/2607.21557v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "MIRROR: Learning from the Other View for Multi-Modal Reasoning",
+          "url": "https://arxiv.org/abs/2607.21552v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "X$^3$-OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment",
+          "url": "https://arxiv.org/abs/2607.21550v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "llm",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 85 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Barzilai-Borwein Fails Superlinear Convergence on an Open Set of Quadratics for Every Dimension $n\\geq 4$ — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "MedGame: Storytelling Gamification Empowered by Large Language Models for Medical Education — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Beyond Sycophancy: Structured Resistance and Compliance in LLM Moral Reasoning — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "OpenForgeRL: Train Harness-native Agents in Any Environment — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
+            "MIRROR: Learning from the Other View for Multi-Modal Reasoning — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Barzilai-Borwein Fails Superlinear Convergence on an Open Set of Quadratics for Every Dimension $n\\geq 4$",
+              "url": "https://arxiv.org/abs/2607.21579v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "MedGame: Storytelling Gamification Empowered by Large Language Models for Medical Education",
+              "url": "https://arxiv.org/abs/2607.21570v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Beyond Sycophancy: Structured Resistance and Compliance in LLM Moral Reasoning",
+              "url": "https://arxiv.org/abs/2607.21558v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "OpenForgeRL: Train Harness-native Agents in Any Environment",
+              "url": "https://arxiv.org/abs/2607.21557v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "MIRROR: Learning from the Other View for Multi-Modal Reasoning",
+              "url": "https://arxiv.org/abs/2607.21552v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "X$^3$-OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment",
+              "url": "https://arxiv.org/abs/2607.21550v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-24",
+      "createdAt": "2026-07-24T15:14:28.708Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_dbfc531221a0",
       "type": "signal",
@@ -6846,67 +6963,6 @@
       "clusterId": "clu_2cf3294862ff",
       "createdAt": "2026-07-19T00:03:53.176Z",
       "publishedAt": "2026-07-19T00:03:53.177Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7faa138d4750",
-      "type": "signal",
-      "title": "What's the deal with all the random weekly quota resets for agents lately?",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "What's the deal with all the random weekly quota resets for agents lately?",
-          "url": "https://minimaxir.com/2026/07/agent-quota-reset",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: What's the deal with all the random weekly quota resets for agents lately?",
-          "url": "https://news.ycombinator.com/item?id=48961157",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “What's the deal with all the random weekly quota resets for agents lately?”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "What's the deal with all the random weekly quota resets for agents lately?",
-              "url": "https://minimaxir.com/2026/07/agent-quota-reset",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: What's the deal with all the random weekly quota resets for agents lately?",
-              "url": "https://news.ycombinator.com/item?id=48961157",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_22231eaee3f6",
-      "createdAt": "2026-07-18T21:01:11.798Z",
-      "publishedAt": "2026-07-18T21:01:11.799Z",
       "autoPublished": true
     }
   ]
