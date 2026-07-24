@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-07-24T00:08:57.636Z",
+  "updatedAt": "2026-07-24T03:39:55.422Z",
   "items": [
+    {
+      "id": "post_cc9c98e1d881",
+      "type": "signal",
+      "title": "Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents",
+          "url": "https://github.com/onecli/onecli",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents",
+          "url": "https://news.ycombinator.com/item?id=49023427",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (74 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents",
+              "url": "https://github.com/onecli/onecli",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: OneCLI – OSS credential gateway that keeps secrets out of AI agents",
+              "url": "https://news.ycombinator.com/item?id=49023427",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_deeae2b3a86f",
+      "createdAt": "2026-07-24T03:39:55.422Z",
+      "publishedAt": "2026-07-24T03:39:55.422Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4554cb698d97",
+      "type": "signal",
+      "title": "Protecting our FLOSS commons from LLMs",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Protecting our FLOSS commons from LLMs",
+          "url": "https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Protecting our FLOSS commons from LLMs",
+          "url": "https://news.ycombinator.com/item?id=49015635",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Protecting our FLOSS commons from LLMs”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (141 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Protecting our FLOSS commons from LLMs",
+              "url": "https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Protecting our FLOSS commons from LLMs",
+              "url": "https://news.ycombinator.com/item?id=49015635",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ac5805be5c0d",
+      "createdAt": "2026-07-24T03:39:55.421Z",
+      "publishedAt": "2026-07-24T03:39:55.422Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ce9de603eb03",
+      "type": "signal",
+      "title": "Vite plugin-legacy@8.2.2",
+      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
+      "sources": [
+        {
+          "title": "Vite plugin-legacy@8.2.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.2",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite plugin-legacy@8.2.2”. The radar grouped this as a single-source story from Vite releases on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite plugin-legacy@8.2.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.2",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7d26d5a6b53c",
+      "createdAt": "2026-07-24T03:39:55.416Z",
+      "publishedAt": "2026-07-24T03:39:55.417Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d3e0586d500f",
       "type": "signal",
@@ -6840,189 +7013,6 @@
       "clusterId": "clu_5ffe6a730193",
       "createdAt": "2026-07-18T06:14:32.818Z",
       "publishedAt": "2026-07-18T06:14:32.819Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_59e7a44adfe9",
-      "type": "signal",
-      "title": "Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
-          "url": "https://www.ycombinator.com/companies/manufact/jobs/Dh6PYP5-senior-infrastructure-engineer",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
-          "url": "https://news.ycombinator.com/item?id=48947100",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
-              "url": "https://www.ycombinator.com/companies/manufact/jobs/Dh6PYP5-senior-infrastructure-engineer",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Manufact (YC S25) Is Hiring a Senior infra engineer to build the MCP cloud",
-              "url": "https://news.ycombinator.com/item?id=48947100",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cfdf7224f623",
-      "createdAt": "2026-07-18T03:24:06.379Z",
-      "publishedAt": "2026-07-18T03:24:06.379Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_010cb6151979",
-      "type": "signal",
-      "title": "VulnHunter: Capital One's agentic AI code security tool",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "VulnHunter: Capital One's agentic AI code security tool",
-          "url": "https://www.capitalone.com/tech/open-source/announcing-vulnhunter",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: VulnHunter: Capital One's agentic AI code security tool",
-          "url": "https://news.ycombinator.com/item?id=48946692",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “VulnHunter: Capital One's agentic AI code security tool”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (51 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "VulnHunter: Capital One's agentic AI code security tool",
-              "url": "https://www.capitalone.com/tech/open-source/announcing-vulnhunter",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: VulnHunter: Capital One's agentic AI code security tool",
-              "url": "https://news.ycombinator.com/item?id=48946692",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_aa9ecf391a53",
-      "createdAt": "2026-07-18T03:24:06.379Z",
-      "publishedAt": "2026-07-18T03:24:06.380Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_51bdae72a5e0",
-      "type": "signal",
-      "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
-          "url": "https://sofar.belfortlabs.cloud/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Homomorphically encrypted CIFAR-10 inference in 200ms",
-          "url": "https://news.ycombinator.com/item?id=48949240",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Homomorphically encrypted CIFAR-10 inference in 200ms”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (64 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Homomorphically encrypted CIFAR-10 inference in 200ms",
-              "url": "https://sofar.belfortlabs.cloud/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Homomorphically encrypted CIFAR-10 inference in 200ms",
-              "url": "https://news.ycombinator.com/item?id=48949240",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4209da1b22e2",
-      "createdAt": "2026-07-18T03:24:06.374Z",
-      "publishedAt": "2026-07-18T03:24:06.375Z",
       "autoPublished": true
     }
   ]
