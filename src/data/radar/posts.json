@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-07-25T14:48:06.468Z",
+  "updatedAt": "2026-07-25T23:06:52.673Z",
   "items": [
+    {
+      "id": "post_a342f8add4df",
+      "type": "signal",
+      "title": "The new rules of context engineering for Claude 5 generation models",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "The new rules of context engineering for Claude 5 generation models",
+          "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The new rules of context engineering for Claude 5 generation models",
+          "url": "https://news.ycombinator.com/item?id=49051361",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The new rules of context engineering for Claude 5 generation models”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (60 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The new rules of context engineering for Claude 5 generation models",
+              "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The new rules of context engineering for Claude 5 generation models",
+              "url": "https://news.ycombinator.com/item?id=49051361",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_95762ac7f757",
+      "createdAt": "2026-07-25T23:06:52.669Z",
+      "publishedAt": "2026-07-25T23:06:52.669Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f995655a80a8",
       "type": "briefing",
@@ -6729,57 +6790,6 @@
       "clusterId": "clu_8821e1ee4f48",
       "createdAt": "2026-07-21T16:38:13.022Z",
       "publishedAt": "2026-07-21T16:38:13.022Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7e4a06e58aa8",
-      "type": "signal",
-      "title": "Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs",
-          "url": "https://arxiv.org/abs/2607.18230v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs",
-              "url": "https://arxiv.org/abs/2607.18230v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_81be1a1ee2d9",
-      "createdAt": "2026-07-21T16:38:13.020Z",
-      "publishedAt": "2026-07-21T16:38:13.021Z",
       "autoPublished": true
     }
   ]
