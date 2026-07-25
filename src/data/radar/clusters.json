@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-25T06:34:44.187Z",
+  "updatedAt": "2026-07-25T08:48:41.910Z",
   "items": [
     {
       "id": "clu_d335d686c2d4",
@@ -970,7 +970,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T16:14:38.000Z",
       "latestAt": "2026-07-22T16:14:38.000Z"
     },
@@ -1046,7 +1046,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T15:55:46.000Z",
       "latestAt": "2026-07-22T15:55:46.000Z"
     },
@@ -1619,7 +1619,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-07-23T14:24:43Z",
       "latestAt": "2026-07-23T14:24:43Z"
     },
@@ -1947,21 +1947,21 @@
       "latestAt": "2026-07-22T15:33:48Z"
     },
     {
-      "id": "clu_e8f0b1878fff",
-      "title": "Passkeys were invented by engineers with zero understanding of consumer brain",
-      "leadId": "sig_8f40531f36c3",
+      "id": "clu_1ad5e9522fba",
+      "title": "Taylor Farms Called White House to Try to Delay Cyclospora Recall",
+      "leadId": "sig_31931af2271a",
       "memberIds": [
-        "sig_8f40531f36c3"
+        "sig_31931af2271a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-07-22T14:25:13Z",
-      "latestAt": "2026-07-22T14:25:13Z"
+      "firstSeenAt": "2026-07-25T02:54:36Z",
+      "latestAt": "2026-07-25T02:54:36Z"
     },
     {
       "id": "clu_08a40912c158",
@@ -2083,6 +2083,23 @@
       "latestAt": "2026-07-23T20:52:19Z"
     },
     {
+      "id": "clu_3b638bcd99de",
+      "title": "Kimi K3 exploited the latest Redis server",
+      "leadId": "sig_2ede29473c0e",
+      "memberIds": [
+        "sig_2ede29473c0e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-23T17:10:02Z",
+      "latestAt": "2026-07-23T17:10:02Z"
+    },
+    {
       "id": "clu_6882396007dd",
       "title": "The arguments against open source AI are bad",
       "leadId": "sig_f9911846c806",
@@ -2197,7 +2214,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T20:33:44Z",
       "latestAt": "2026-07-22T20:33:44Z"
     },
@@ -2219,11 +2236,11 @@
       "latestAt": "2026-07-22T15:45:18Z"
     },
     {
-      "id": "clu_1ad5e9522fba",
-      "title": "Taylor Farms Called White House to Try to Delay Cyclospora Recall",
-      "leadId": "sig_31931af2271a",
+      "id": "clu_b48de100f783",
+      "title": "Hannah Fry Wins the Leelavati Prize in 2026 for Mathematics Outreach",
+      "leadId": "sig_84e2664bd5f9",
       "memberIds": [
-        "sig_31931af2271a"
+        "sig_84e2664bd5f9"
       ],
       "tags": [],
       "sources": [
@@ -2231,9 +2248,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-25T02:54:36Z",
-      "latestAt": "2026-07-25T02:54:36Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-25T01:44:12Z",
+      "latestAt": "2026-07-25T01:44:12Z"
     },
     {
       "id": "clu_4bfe2595fbf4",
@@ -2320,23 +2337,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-23T18:08:29Z",
       "latestAt": "2026-07-23T18:08:29Z"
-    },
-    {
-      "id": "clu_3b638bcd99de",
-      "title": "Kimi K3 exploited the latest Redis server",
-      "leadId": "sig_2ede29473c0e",
-      "memberIds": [
-        "sig_2ede29473c0e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-23T17:10:02Z",
-      "latestAt": "2026-07-23T17:10:02Z"
     },
     {
       "id": "clu_decc5e3e1f78",
@@ -2541,6 +2541,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-22T14:42:08Z",
       "latestAt": "2026-07-22T14:42:08Z"
+    },
+    {
+      "id": "clu_5796a68c7330",
+      "title": "Android May Soon Restrict On-Device ADB",
+      "leadId": "sig_48c790e6def3",
+      "memberIds": [
+        "sig_48c790e6def3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-25T06:57:14Z",
+      "latestAt": "2026-07-25T06:57:14Z"
+    },
+    {
+      "id": "clu_9c4dec40b958",
+      "title": "Sperm Whales blow bubbles to achieve restful, vertical sleep",
+      "leadId": "sig_5754c93a897d",
+      "memberIds": [
+        "sig_5754c93a897d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-24T23:13:18Z",
+      "latestAt": "2026-07-24T23:13:18Z"
     },
     {
       "id": "clu_1e470e731e7d",
@@ -2781,28 +2815,11 @@
       "latestAt": "2026-07-22T14:42:49Z"
     },
     {
-      "id": "clu_4936c1bb35a9",
-      "title": "OpenNode – Bitcoin Payment Processor",
-      "leadId": "sig_a9d310ac67aa",
+      "id": "clu_01e45100e84c",
+      "title": "ARC-AGI Leaderboard",
+      "leadId": "sig_775f18a37205",
       "memberIds": [
-        "sig_a9d310ac67aa"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T14:34:23Z",
-      "latestAt": "2026-07-22T14:34:23Z"
-    },
-    {
-      "id": "clu_b48de100f783",
-      "title": "Hannah Fry Wins the Leelavati Prize in 2026 for Mathematics Outreach",
-      "leadId": "sig_84e2664bd5f9",
-      "memberIds": [
-        "sig_84e2664bd5f9"
+        "sig_775f18a37205"
       ],
       "tags": [],
       "sources": [
@@ -2810,16 +2827,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-25T01:44:12Z",
-      "latestAt": "2026-07-25T01:44:12Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-25T06:31:40Z",
+      "latestAt": "2026-07-25T06:31:40Z"
     },
     {
-      "id": "clu_9c4dec40b958",
-      "title": "Sperm Whales blow bubbles to achieve restful, vertical sleep",
-      "leadId": "sig_5754c93a897d",
+      "id": "clu_0b6e2bdb590e",
+      "title": "UK AISI / Caisi Preliminary Assessment of Kimi K3's Cyber Capabilities",
+      "leadId": "sig_174358ddfced",
       "memberIds": [
-        "sig_5754c93a897d"
+        "sig_174358ddfced"
       ],
       "tags": [],
       "sources": [
@@ -2827,9 +2844,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-24T23:13:18Z",
-      "latestAt": "2026-07-24T23:13:18Z"
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-25T04:20:21Z",
+      "latestAt": "2026-07-25T04:20:21Z"
     },
     {
       "id": "clu_ac3b25d95a7f",
@@ -3119,23 +3136,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-22T14:59:08Z",
       "latestAt": "2026-07-22T14:59:08Z"
-    },
-    {
-      "id": "clu_db1fd8e8ef4a",
-      "title": "Most Americans say \"not in my backyard\" to AI data centers",
-      "leadId": "sig_32a897bea059",
-      "memberIds": [
-        "sig_32a897bea059"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T14:34:27Z",
-      "latestAt": "2026-07-22T14:34:27Z"
     },
     {
       "id": "clu_6b608305538c",
@@ -3490,7 +3490,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.85,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-23T14:40:30Z",
       "latestAt": "2026-07-23T14:40:30Z"
     },
@@ -3677,7 +3677,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T14:39:40Z",
       "latestAt": "2026-07-22T14:39:40Z"
     },
@@ -3699,11 +3699,11 @@
       "latestAt": "2026-07-22T14:39:10Z"
     },
     {
-      "id": "clu_0b6e2bdb590e",
-      "title": "UK AISI / Caisi Preliminary Assessment of Kimi K3's Cyber Capabilities",
-      "leadId": "sig_174358ddfced",
+      "id": "clu_a219c273378c",
+      "title": "Extinct Media Museum Tokyo",
+      "leadId": "sig_7d3ac8e4b190",
       "memberIds": [
-        "sig_174358ddfced"
+        "sig_7d3ac8e4b190"
       ],
       "tags": [],
       "sources": [
@@ -3711,9 +3711,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-07-25T04:20:21Z",
-      "latestAt": "2026-07-25T04:20:21Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-25T05:51:27Z",
+      "latestAt": "2026-07-25T05:51:27Z"
     },
     {
       "id": "clu_794f96463214",
@@ -3869,21 +3869,21 @@
       "latestAt": "2026-07-22T15:26:56Z"
     },
     {
-      "id": "clu_f13950cb88f5",
-      "title": "I Built a Private Genomics Study with Stoffel MPC",
-      "leadId": "sig_b837fac7a4ea",
+      "id": "clu_aa4f2edcd57c",
+      "title": "Man convicted of child sex crime by added _ char \"Fus Ro Dah\" Skyrim username",
+      "leadId": "sig_d1832382537e",
       "memberIds": [
-        "sig_b837fac7a4ea"
+        "sig_d1832382537e"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
+      "importance": 0.27,
       "novelty": 1,
-      "firstSeenAt": "2026-07-22T14:35:55Z",
-      "latestAt": "2026-07-22T14:35:55Z"
+      "firstSeenAt": "2026-07-25T07:32:11Z",
+      "latestAt": "2026-07-25T07:32:11Z"
     },
     {
       "id": "clu_5aa185c4fab2",
@@ -4056,6 +4056,23 @@
       "latestAt": "2026-07-23T14:54:09Z"
     },
     {
+      "id": "clu_3159868c6a8b",
+      "title": "Book Corners: Community map of neighborhood book exchange spots",
+      "leadId": "sig_b621bf6d4641",
+      "memberIds": [
+        "sig_b621bf6d4641"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-22T20:03:32Z",
+      "latestAt": "2026-07-22T20:03:32Z"
+    },
+    {
       "id": "clu_682e5bdf757b",
       "title": "OpenAI Presence",
       "leadId": "sig_c54f46e53d48",
@@ -4224,23 +4241,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-24T17:47:03Z",
       "latestAt": "2026-07-24T17:47:03Z"
-    },
-    {
-      "id": "clu_3159868c6a8b",
-      "title": "Book Corners: Community map of neighborhood book exchange spots",
-      "leadId": "sig_b621bf6d4641",
-      "memberIds": [
-        "sig_b621bf6d4641"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T20:03:32Z",
-      "latestAt": "2026-07-22T20:03:32Z"
     },
     {
       "id": "clu_7b7e666fcdb8",
