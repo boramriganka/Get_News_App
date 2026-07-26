@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-26T01:02:28.792Z",
+  "updatedAt": "2026-07-26T04:47:21.125Z",
   "items": [
     {
       "id": "clu_d335d686c2d4",
@@ -57,7 +57,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.8,
+      "novelty": 0.88,
       "firstSeenAt": "2026-07-23T17:50:28.000Z",
       "latestAt": "2026-07-23T17:50:28.000Z"
     },
@@ -139,7 +139,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-23T17:35:20.000Z",
       "latestAt": "2026-07-23T17:35:20.000Z"
     },
@@ -223,26 +223,6 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-07-23T17:02:11.000Z",
       "latestAt": "2026-07-23T17:02:11.000Z"
-    },
-    {
-      "id": "clu_d7a68020fe59",
-      "title": "LKValues: Aligning Large Language Models with Sri Lankan Societal Values",
-      "leadId": "sig_644e3d453b94",
-      "memberIds": [
-        "sig_644e3d453b94"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T17:49:37.000Z",
-      "latestAt": "2026-07-22T17:49:37.000Z"
     },
     {
       "id": "clu_b735763c7aa0",
@@ -588,25 +568,6 @@
       "latestAt": "2026-07-23T17:01:36.000Z"
     },
     {
-      "id": "clu_43c8cc4b9967",
-      "title": "Lipschitzian SLLNs for random functions",
-      "leadId": "sig_91dcf25f255d",
-      "memberIds": [
-        "sig_91dcf25f255d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T17:50:53.000Z",
-      "latestAt": "2026-07-22T17:50:53.000Z"
-    },
-    {
       "id": "clu_c6127a14b480",
       "title": "Claude Opus 5",
       "leadId": "sig_e75df1016aa1",
@@ -664,6 +625,25 @@
       "latestAt": "2026-07-24T16:33:31Z"
     },
     {
+      "id": "clu_95762ac7f757",
+      "title": "The new rules of context engineering for Claude 5 generation models",
+      "leadId": "sig_81e43f035001",
+      "memberIds": [
+        "sig_81e43f035001"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-25T20:42:35Z",
+      "latestAt": "2026-07-25T20:42:35Z"
+    },
+    {
       "id": "clu_5706f9fb6a6f",
       "title": "Claude Cookbook",
       "leadId": "sig_0fc6f0801642",
@@ -681,25 +661,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-07-24T05:09:15Z",
       "latestAt": "2026-07-24T05:09:15Z"
-    },
-    {
-      "id": "clu_95762ac7f757",
-      "title": "The new rules of context engineering for Claude 5 generation models",
-      "leadId": "sig_81e43f035001",
-      "memberIds": [
-        "sig_81e43f035001"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-07-25T20:42:35Z",
-      "latestAt": "2026-07-25T20:42:35Z"
     },
     {
       "id": "clu_134d18ec03cc",
@@ -754,7 +715,7 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.88,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-23T12:31:21Z",
       "latestAt": "2026-07-23T12:31:21Z"
     },
@@ -776,6 +737,44 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-23T01:14:53Z",
       "latestAt": "2026-07-23T01:14:53Z"
+    },
+    {
+      "id": "clu_8169b180a114",
+      "title": "General Resolution: LLM Usage in Debian",
+      "leadId": "sig_10e81be27811",
+      "memberIds": [
+        "sig_10e81be27811"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-25T19:44:39Z",
+      "latestAt": "2026-07-25T19:44:39Z"
+    },
+    {
+      "id": "clu_b99fc314882c",
+      "title": "Running a 28.9M parameter LLM on an $8 microcontroller",
+      "leadId": "sig_5f284decdfa5",
+      "memberIds": [
+        "sig_5f284decdfa5"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-25T18:59:50Z",
+      "latestAt": "2026-07-25T18:59:50Z"
     },
     {
       "id": "clu_efd3ed058666",
@@ -854,44 +853,6 @@
       "latestAt": "2026-07-23T01:33:12Z"
     },
     {
-      "id": "clu_8169b180a114",
-      "title": "General Resolution: LLM Usage in Debian",
-      "leadId": "sig_10e81be27811",
-      "memberIds": [
-        "sig_10e81be27811"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-25T19:44:39Z",
-      "latestAt": "2026-07-25T19:44:39Z"
-    },
-    {
-      "id": "clu_b99fc314882c",
-      "title": "Running a 28.9M parameter LLM on an $8 microcontroller",
-      "leadId": "sig_5f284decdfa5",
-      "memberIds": [
-        "sig_5f284decdfa5"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-25T18:59:50Z",
-      "latestAt": "2026-07-25T18:59:50Z"
-    },
-    {
       "id": "clu_0ea90717a4a9",
       "title": "Buz – A fork of Bun using modern Zig, with sub-1s incremental builds",
       "leadId": "sig_fc9b3a2c5542",
@@ -963,7 +924,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T21:54:30Z",
       "latestAt": "2026-07-22T21:54:30Z"
     },
@@ -1130,7 +1091,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-07-24T04:00:00.000Z",
       "latestAt": "2026-07-24T04:00:00.000Z"
     },
@@ -1254,23 +1215,6 @@
       "latestAt": "2026-07-23T14:24:43Z"
     },
     {
-      "id": "clu_cc1b5357e0bc",
-      "title": "John C. Dvorak has died",
-      "leadId": "sig_f202de911c0f",
-      "memberIds": [
-        "sig_f202de911c0f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T19:22:19Z",
-      "latestAt": "2026-07-22T19:22:19Z"
-    },
-    {
       "id": "clu_b48de100f783",
       "title": "Hannah Fry Wins the Leelavati Prize in 2026 for Mathematics Outreach",
       "leadId": "sig_84e2664bd5f9",
@@ -1334,7 +1278,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-07-24T09:08:17Z",
       "latestAt": "2026-07-24T09:08:17Z"
     },
@@ -1385,7 +1329,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-23T13:09:10Z",
       "latestAt": "2026-07-23T13:09:10Z"
     },
@@ -1407,21 +1351,38 @@
       "latestAt": "2026-07-23T01:16:14Z"
     },
     {
-      "id": "clu_1a443b36786a",
-      "title": "Everyone Should Know SIMD",
-      "leadId": "sig_2a21281a6027",
+      "id": "clu_15abd08a8064",
+      "title": "Did They Ghost You?",
+      "leadId": "sig_1484ebabc140",
       "memberIds": [
-        "sig_2a21281a6027"
+        "sig_1484ebabc140"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T17:48:18Z",
-      "latestAt": "2026-07-22T17:48:18Z"
+      "importance": 0.34,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-25T20:18:03Z",
+      "latestAt": "2026-07-25T20:18:03Z"
+    },
+    {
+      "id": "clu_df10207f9ef6",
+      "title": "Open-weight AI is having its Kubernetes moment. Let's not ruin it",
+      "leadId": "sig_2635b89b4413",
+      "memberIds": [
+        "sig_2635b89b4413"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-25T14:49:49Z",
+      "latestAt": "2026-07-25T14:49:49Z"
     },
     {
       "id": "clu_08a40912c158",
@@ -1577,40 +1538,6 @@
       "latestAt": "2026-07-23T14:06:47Z"
     },
     {
-      "id": "clu_15abd08a8064",
-      "title": "Did They Ghost You?",
-      "leadId": "sig_1484ebabc140",
-      "memberIds": [
-        "sig_1484ebabc140"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-25T20:18:03Z",
-      "latestAt": "2026-07-25T20:18:03Z"
-    },
-    {
-      "id": "clu_df10207f9ef6",
-      "title": "Open-weight AI is having its Kubernetes moment. Let's not ruin it",
-      "leadId": "sig_2635b89b4413",
-      "memberIds": [
-        "sig_2635b89b4413"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-25T14:49:49Z",
-      "latestAt": "2026-07-25T14:49:49Z"
-    },
-    {
       "id": "clu_a646dfdc4dec",
       "title": "Bitchat Is Now on Radicle",
       "leadId": "sig_01266390edec",
@@ -1743,7 +1670,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-07-23T20:52:19Z",
       "latestAt": "2026-07-23T20:52:19Z"
     },
@@ -1884,21 +1811,21 @@
       "latestAt": "2026-07-22T20:33:44Z"
     },
     {
-      "id": "clu_c8757e849d1e",
-      "title": "Building a Tiny 3D Renderer for a Tiny Handheld",
-      "leadId": "sig_f244f4d4e7a6",
+      "id": "clu_8534d190ada9",
+      "title": "GM Backs Sodium Ion Batteries for U.S. Grid Storage",
+      "leadId": "sig_8622cff3d13f",
       "memberIds": [
-        "sig_f244f4d4e7a6"
+        "sig_8622cff3d13f"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T18:09:26Z",
-      "latestAt": "2026-07-22T18:09:26Z"
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-25T21:48:22Z",
+      "latestAt": "2026-07-25T21:48:22Z"
     },
     {
       "id": "clu_c9ec68ea4334",
@@ -1933,6 +1860,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-25T19:02:17Z",
       "latestAt": "2026-07-25T19:02:17Z"
+    },
+    {
+      "id": "clu_0dd01ec4570c",
+      "title": "Show HN: Brolly, a plain-text weather forecast site",
+      "leadId": "sig_b18867ee5370",
+      "memberIds": [
+        "sig_b18867ee5370"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-25T17:34:34Z",
+      "latestAt": "2026-07-25T17:34:34Z"
     },
     {
       "id": "clu_9cecdbb6a190",
@@ -2032,7 +1976,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.83,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-23T18:23:50Z",
       "latestAt": "2026-07-23T18:23:50Z"
     },
@@ -2156,45 +2100,28 @@
       "latestAt": "2026-07-22T21:15:26Z"
     },
     {
-      "id": "clu_be3992f2da5b",
-      "title": "Fairphone 6 wide camera experimental Linux support",
-      "leadId": "sig_6fe3f7530f2e",
+      "id": "clu_51286915e4e2",
+      "title": "JetZero",
+      "leadId": "sig_a33439e03a09",
       "memberIds": [
-        "sig_6fe3f7530f2e"
+        "sig_a33439e03a09"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-07-22T20:16:01Z",
-      "latestAt": "2026-07-22T20:16:01Z"
+      "firstSeenAt": "2026-07-26T02:55:50Z",
+      "latestAt": "2026-07-26T02:55:50Z"
     },
     {
-      "id": "clu_67a0af07b240",
-      "title": "Show HN: Cactus Hybrid: We taught Gemma 4 to know when it's wrong",
-      "leadId": "sig_bc4da3fea4fc",
+      "id": "clu_c6a203ae2492",
+      "title": "DeepSeek pause fundraise after comments on compute gap to US leaked (transcript) [pdf]",
+      "leadId": "sig_7f366388db06",
       "memberIds": [
-        "sig_bc4da3fea4fc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-22T17:56:29Z",
-      "latestAt": "2026-07-22T17:56:29Z"
-    },
-    {
-      "id": "clu_8534d190ada9",
-      "title": "GM Backs Sodium Ion Batteries for U.S. Grid Storage",
-      "leadId": "sig_8622cff3d13f",
-      "memberIds": [
-        "sig_8622cff3d13f"
+        "sig_7f366388db06"
       ],
       "tags": [],
       "sources": [
@@ -2203,8 +2130,8 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 0.93,
-      "firstSeenAt": "2026-07-25T21:48:22Z",
-      "latestAt": "2026-07-25T21:48:22Z"
+      "firstSeenAt": "2026-07-25T23:32:50Z",
+      "latestAt": "2026-07-25T23:32:50Z"
     },
     {
       "id": "clu_5a246787aae8",
@@ -2239,23 +2166,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-07-25T18:18:42Z",
       "latestAt": "2026-07-25T18:18:42Z"
-    },
-    {
-      "id": "clu_0dd01ec4570c",
-      "title": "Show HN: Brolly, a plain-text weather forecast site",
-      "leadId": "sig_b18867ee5370",
-      "memberIds": [
-        "sig_b18867ee5370"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-07-25T17:34:34Z",
-      "latestAt": "2026-07-25T17:34:34Z"
     },
     {
       "id": "clu_a8d626bd0400",
@@ -2576,9 +2486,77 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T21:58:42Z",
       "latestAt": "2026-07-22T21:58:42Z"
+    },
+    {
+      "id": "clu_6b9a993b4ff6",
+      "title": "Show HN: I mapped every US golf course – 16k+ courses, free, no signup",
+      "leadId": "sig_8b9e40a968d5",
+      "memberIds": [
+        "sig_8b9e40a968d5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-26T02:22:26Z",
+      "latestAt": "2026-07-26T02:22:26Z"
+    },
+    {
+      "id": "clu_6b060f6ad9bf",
+      "title": "Inflect-Micro-v2: complete voice in 9.36M parameters",
+      "leadId": "sig_16b138d9f3a3",
+      "memberIds": [
+        "sig_16b138d9f3a3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-26T00:36:30Z",
+      "latestAt": "2026-07-26T00:36:30Z"
+    },
+    {
+      "id": "clu_e8526e232c89",
+      "title": "Clinical Failure Rates over the Decades: Yikes",
+      "leadId": "sig_1e55105115b6",
+      "memberIds": [
+        "sig_1e55105115b6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-25T22:57:17Z",
+      "latestAt": "2026-07-25T22:57:17Z"
+    },
+    {
+      "id": "clu_885709af9451",
+      "title": "Cloudflare's new AI traffic options for customers",
+      "leadId": "sig_6ed4f8aaa0e3",
+      "memberIds": [
+        "sig_6ed4f8aaa0e3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-25T22:50:49Z",
+      "latestAt": "2026-07-25T22:50:49Z"
     },
     {
       "id": "clu_ae1dd10bcde5",
@@ -2610,9 +2588,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.79,
+      "novelty": 0.85,
       "firstSeenAt": "2026-07-25T19:06:45Z",
       "latestAt": "2026-07-25T19:06:45Z"
+    },
+    {
+      "id": "clu_db9595dcc87f",
+      "title": "Memory Safety Absolutists",
+      "leadId": "sig_cd00aa897d9e",
+      "memberIds": [
+        "sig_cd00aa897d9e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-07-25T18:08:52Z",
+      "latestAt": "2026-07-25T18:08:52Z"
     },
     {
       "id": "clu_c2800fa2ef56",
@@ -2831,7 +2826,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-07-23T14:31:26Z",
       "latestAt": "2026-07-23T14:31:26Z"
     },
@@ -2882,16 +2877,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-22T21:48:44Z",
       "latestAt": "2026-07-22T21:48:44Z"
     },
     {
-      "id": "clu_0c4d824924ab",
-      "title": "ICE shared Medicaid data it wasn't supposed to have with Palantir",
-      "leadId": "sig_e36f6bb2238c",
+      "id": "clu_c611a59554d1",
+      "title": "SIMD for Collision",
+      "leadId": "sig_d81b0efbe5f5",
       "memberIds": [
-        "sig_e36f6bb2238c"
+        "sig_d81b0efbe5f5"
       ],
       "tags": [],
       "sources": [
@@ -2900,25 +2895,59 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-07-22T19:15:21Z",
-      "latestAt": "2026-07-22T19:15:21Z"
+      "firstSeenAt": "2026-07-22T21:09:59Z",
+      "latestAt": "2026-07-22T21:09:59Z"
     },
     {
-      "id": "clu_041847c8a2f8",
-      "title": "Clarity didn't work, trying mysterianism",
-      "leadId": "sig_e4047279f316",
+      "id": "clu_62dc601d6ca1",
+      "title": "An ESP32 based plane radar for my desk",
+      "leadId": "sig_067fbe444d2b",
       "memberIds": [
-        "sig_e4047279f316"
+        "sig_067fbe444d2b"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-26T02:35:43Z",
+      "latestAt": "2026-07-26T02:35:43Z"
+    },
+    {
+      "id": "clu_9d6f283c8d0c",
+      "title": "Git rebase -I is not that scary",
+      "leadId": "sig_1e10bca480ae",
+      "memberIds": [
+        "sig_1e10bca480ae"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-07-22T18:55:42Z",
-      "latestAt": "2026-07-22T18:55:42Z"
+      "firstSeenAt": "2026-07-26T00:37:54Z",
+      "latestAt": "2026-07-26T00:37:54Z"
+    },
+    {
+      "id": "clu_3546580a8969",
+      "title": "Systems and Delays",
+      "leadId": "sig_f9c00c3e08d2",
+      "memberIds": [
+        "sig_f9c00c3e08d2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-26T00:37:30Z",
+      "latestAt": "2026-07-26T00:37:30Z"
     },
     {
       "id": "clu_7738157068f5",
@@ -2987,23 +3016,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-07-25T20:55:12Z",
       "latestAt": "2026-07-25T20:55:12Z"
-    },
-    {
-      "id": "clu_db9595dcc87f",
-      "title": "Memory Safety Absolutists",
-      "leadId": "sig_cd00aa897d9e",
-      "memberIds": [
-        "sig_cd00aa897d9e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-07-25T18:08:52Z",
-      "latestAt": "2026-07-25T18:08:52Z"
     },
     {
       "id": "clu_3942038c7e12",
@@ -3341,7 +3353,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-07-24T08:29:11Z",
       "latestAt": "2026-07-24T08:29:11Z"
     },
@@ -3397,6 +3409,23 @@
       "latestAt": "2026-07-23T18:11:46Z"
     },
     {
+      "id": "clu_46affafdd1a7",
+      "title": "Rethinking Legal Education in the AI Era",
+      "leadId": "sig_37092779012a",
+      "memberIds": [
+        "sig_37092779012a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-23T17:12:48Z",
+      "latestAt": "2026-07-23T17:12:48Z"
+    },
+    {
       "id": "clu_4c6b7e21c645",
       "title": "Encryption and Globalization 15 Years Later: E2EE and the \"Going Dark\" Debate",
       "leadId": "sig_aad05168b897",
@@ -3426,7 +3455,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-23T14:40:30Z",
       "latestAt": "2026-07-23T14:40:30Z"
     },
@@ -3499,45 +3528,28 @@
       "latestAt": "2026-07-23T02:28:23Z"
     },
     {
-      "id": "clu_c611a59554d1",
-      "title": "SIMD for Collision",
-      "leadId": "sig_d81b0efbe5f5",
+      "id": "clu_4b0921c18a32",
+      "title": "Humans Haven't Stopped Evolving",
+      "leadId": "sig_1a28640050bb",
       "memberIds": [
-        "sig_d81b0efbe5f5"
+        "sig_1a28640050bb"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-07-22T21:09:59Z",
-      "latestAt": "2026-07-22T21:09:59Z"
-    },
-    {
-      "id": "clu_3159868c6a8b",
-      "title": "Book Corners: Community map of neighborhood book exchange spots",
-      "leadId": "sig_b621bf6d4641",
-      "memberIds": [
-        "sig_b621bf6d4641"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
+      "importance": 0.28,
       "novelty": 1,
-      "firstSeenAt": "2026-07-22T20:03:32Z",
-      "latestAt": "2026-07-22T20:03:32Z"
+      "firstSeenAt": "2026-07-26T03:09:46Z",
+      "latestAt": "2026-07-26T03:09:46Z"
     },
     {
-      "id": "clu_c6a203ae2492",
-      "title": "DeepSeek pause fundraise after comments on compute gap to US leaked (transcript) [pdf]",
-      "leadId": "sig_7f366388db06",
+      "id": "clu_459f28220070",
+      "title": "Alien World Chemistry Found Inside Meteorite That Struck New Jersey Home",
+      "leadId": "sig_39f5ac2509bd",
       "memberIds": [
-        "sig_7f366388db06"
+        "sig_39f5ac2509bd"
       ],
       "tags": [],
       "sources": [
@@ -3546,25 +3558,8 @@
       "size": 1,
       "importance": 0.28,
       "novelty": 0.93,
-      "firstSeenAt": "2026-07-25T23:32:50Z",
-      "latestAt": "2026-07-25T23:32:50Z"
-    },
-    {
-      "id": "clu_e8526e232c89",
-      "title": "Clinical Failure Rates over the Decades: Yikes",
-      "leadId": "sig_1e55105115b6",
-      "memberIds": [
-        "sig_1e55105115b6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-25T22:57:17Z",
-      "latestAt": "2026-07-25T22:57:17Z"
+      "firstSeenAt": "2026-07-26T01:35:03Z",
+      "latestAt": "2026-07-26T01:35:03Z"
     },
     {
       "id": "clu_d589e0ab4bb2",
@@ -3805,6 +3800,23 @@
       "latestAt": "2026-07-23T11:09:48Z"
     },
     {
+      "id": "clu_d029e8e71d9d",
+      "title": "Show HN: What 180k words look like as a temporal knowledge graph (Oz series)",
+      "leadId": "sig_e24d259a5401",
+      "memberIds": [
+        "sig_e24d259a5401"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-26T02:18:31Z",
+      "latestAt": "2026-07-26T02:18:31Z"
+    },
+    {
       "id": "clu_a3725741ba55",
       "title": "GNU Hurd gets 9pfs, OpenNTPD, dynamic /dev/ entries, and more",
       "leadId": "sig_cf1157176dd7",
@@ -4043,40 +4055,6 @@
       "latestAt": "2026-07-23T14:54:09Z"
     },
     {
-      "id": "clu_c91579fd0e6f",
-      "title": "Teardown: The BMW / Harman IDC23H Infotainment Unit (B423)",
-      "leadId": "sig_3aeb28b34883",
-      "memberIds": [
-        "sig_3aeb28b34883"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-22T19:42:40Z",
-      "latestAt": "2026-07-22T19:42:40Z"
-    },
-    {
-      "id": "clu_885709af9451",
-      "title": "Cloudflare's new AI traffic options for customers",
-      "leadId": "sig_6ed4f8aaa0e3",
-      "memberIds": [
-        "sig_6ed4f8aaa0e3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-25T22:50:49Z",
-      "latestAt": "2026-07-25T22:50:49Z"
-    },
-    {
       "id": "clu_582e1ffe2b0a",
       "title": "Digital Intelligence: Why Humanity Created What It Does Not Understand",
       "leadId": "sig_3ff8b1e63e5b",
@@ -4177,6 +4155,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-23T13:36:15Z",
       "latestAt": "2026-07-23T13:36:15Z"
+    },
+    {
+      "id": "clu_bb904c1c7da9",
+      "title": "Agatha Christie's Disappearance: Amnesia, Suicide, or Despair?",
+      "leadId": "sig_6990aca1a795",
+      "memberIds": [
+        "sig_6990aca1a795"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-23T02:01:53Z",
+      "latestAt": "2026-07-23T02:01:53Z"
     },
     {
       "id": "clu_f6ce21227ff6",
