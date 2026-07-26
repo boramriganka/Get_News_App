@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-26T12:45:25.354Z",
+  "updatedAt": "2026-07-26T14:41:40.041Z",
   "items": [
     {
       "id": "clu_d335d686c2d4",
@@ -626,6 +626,25 @@
       "latestAt": "2026-07-25T20:42:35Z"
     },
     {
+      "id": "clu_8169b180a114",
+      "title": "General Resolution: LLM Usage in Debian",
+      "leadId": "sig_10e81be27811",
+      "memberIds": [
+        "sig_10e81be27811"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-25T19:44:39Z",
+      "latestAt": "2026-07-25T19:44:39Z"
+    },
+    {
       "id": "clu_b99fc314882c",
       "title": "Running a 28.9M parameter LLM on an $8 microcontroller",
       "leadId": "sig_5f284decdfa5",
@@ -662,25 +681,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-07-24T05:09:15Z",
       "latestAt": "2026-07-24T05:09:15Z"
-    },
-    {
-      "id": "clu_8169b180a114",
-      "title": "General Resolution: LLM Usage in Debian",
-      "leadId": "sig_10e81be27811",
-      "memberIds": [
-        "sig_10e81be27811"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-25T19:44:39Z",
-      "latestAt": "2026-07-25T19:44:39Z"
     },
     {
       "id": "clu_134d18ec03cc",
@@ -738,25 +738,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-23T12:31:21Z",
       "latestAt": "2026-07-23T12:31:21Z"
-    },
-    {
-      "id": "clu_ac5805be5c0d",
-      "title": "Protecting our FLOSS commons from LLMs",
-      "leadId": "sig_8fd767c08639",
-      "memberIds": [
-        "sig_8fd767c08639"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T01:14:53Z",
-      "latestAt": "2026-07-23T01:14:53Z"
     },
     {
       "id": "clu_efd3ed058666",
@@ -830,7 +811,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-07-23T01:33:12Z",
       "latestAt": "2026-07-23T01:33:12Z"
     },
@@ -1210,23 +1191,6 @@
       "latestAt": "2026-07-23T13:09:10Z"
     },
     {
-      "id": "clu_678a9118f54c",
-      "title": "OpenAI’s accidental attack against Hugging Face is science fiction that happened",
-      "leadId": "sig_788f933fe449",
-      "memberIds": [
-        "sig_788f933fe449"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T01:16:14Z",
-      "latestAt": "2026-07-23T01:16:14Z"
-    },
-    {
       "id": "clu_15abd08a8064",
       "title": "Did They Ghost You?",
       "leadId": "sig_1484ebabc140",
@@ -1375,7 +1339,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-07-23T16:53:33Z",
       "latestAt": "2026-07-23T16:53:33Z"
     },
@@ -1409,9 +1373,43 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-07-23T14:06:47Z",
       "latestAt": "2026-07-23T14:06:47Z"
+    },
+    {
+      "id": "clu_c025f247f429",
+      "title": "Ruff v0.16.0 – Significant new updates – 413 default rules up from 59",
+      "leadId": "sig_e65345ce5eba",
+      "memberIds": [
+        "sig_e65345ce5eba"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-26T09:01:39Z",
+      "latestAt": "2026-07-26T09:01:39Z"
+    },
+    {
+      "id": "clu_013253f5b095",
+      "title": "GrapheneOS protections against data extraction from locked devices",
+      "leadId": "sig_2c61a0633c14",
+      "memberIds": [
+        "sig_2c61a0633c14"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-26T05:57:22Z",
+      "latestAt": "2026-07-26T05:57:22Z"
     },
     {
       "id": "clu_51286915e4e2",
@@ -1429,6 +1427,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-26T02:55:50Z",
       "latestAt": "2026-07-26T02:55:50Z"
+    },
+    {
+      "id": "clu_62dc601d6ca1",
+      "title": "An ESP32 based plane radar for my desk",
+      "leadId": "sig_067fbe444d2b",
+      "memberIds": [
+        "sig_067fbe444d2b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-26T02:35:43Z",
+      "latestAt": "2026-07-26T02:35:43Z"
+    },
+    {
+      "id": "clu_c6a203ae2492",
+      "title": "DeepSeek pause fundraise after comments on compute gap to US leaked (transcript) [pdf]",
+      "leadId": "sig_7f366388db06",
+      "memberIds": [
+        "sig_7f366388db06"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-25T23:32:50Z",
+      "latestAt": "2026-07-25T23:32:50Z"
     },
     {
       "id": "clu_1d943110bb32",
@@ -1563,7 +1595,7 @@
       ],
       "size": 2,
       "importance": 0.33,
-      "novelty": 1,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-24T09:29:44Z",
       "latestAt": "2026-07-24T09:29:44Z"
     },
@@ -1687,45 +1719,11 @@
       "latestAt": "2026-07-23T13:51:36Z"
     },
     {
-      "id": "clu_8d0db5742917",
-      "title": "Codeberg Bans Cryptocurrency Projects",
-      "leadId": "sig_eab3ae3db3b2",
+      "id": "clu_d2d702bb1eb5",
+      "title": "Third Drone Shot Down in Three Days in Romanian Territory",
+      "leadId": "sig_db14a4b9be9b",
       "memberIds": [
-        "sig_eab3ae3db3b2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T01:06:56Z",
-      "latestAt": "2026-07-23T01:06:56Z"
-    },
-    {
-      "id": "clu_c025f247f429",
-      "title": "Ruff v0.16.0 – Significant new updates – 413 default rules up from 59",
-      "leadId": "sig_e65345ce5eba",
-      "memberIds": [
-        "sig_e65345ce5eba"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-26T09:01:39Z",
-      "latestAt": "2026-07-26T09:01:39Z"
-    },
-    {
-      "id": "clu_013253f5b095",
-      "title": "GrapheneOS protections against data extraction from locked devices",
-      "leadId": "sig_2c61a0633c14",
-      "memberIds": [
-        "sig_2c61a0633c14"
+        "sig_db14a4b9be9b"
       ],
       "tags": [],
       "sources": [
@@ -1734,25 +1732,8 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 0.92,
-      "firstSeenAt": "2026-07-26T05:57:22Z",
-      "latestAt": "2026-07-26T05:57:22Z"
-    },
-    {
-      "id": "clu_62dc601d6ca1",
-      "title": "An ESP32 based plane radar for my desk",
-      "leadId": "sig_067fbe444d2b",
-      "memberIds": [
-        "sig_067fbe444d2b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-26T02:35:43Z",
-      "latestAt": "2026-07-26T02:35:43Z"
+      "firstSeenAt": "2026-07-26T12:00:42Z",
+      "latestAt": "2026-07-26T12:00:42Z"
     },
     {
       "id": "clu_6b9a993b4ff6",
@@ -1789,11 +1770,11 @@
       "latestAt": "2026-07-26T00:36:30Z"
     },
     {
-      "id": "clu_c6a203ae2492",
-      "title": "DeepSeek pause fundraise after comments on compute gap to US leaked (transcript) [pdf]",
-      "leadId": "sig_7f366388db06",
+      "id": "clu_7738157068f5",
+      "title": "What is happening to jobs? Separating AI hype from reality",
+      "leadId": "sig_6876b0340723",
       "memberIds": [
-        "sig_7f366388db06"
+        "sig_6876b0340723"
       ],
       "tags": [],
       "sources": [
@@ -1801,9 +1782,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-25T23:32:50Z",
-      "latestAt": "2026-07-25T23:32:50Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-25T22:51:10Z",
+      "latestAt": "2026-07-25T22:51:10Z"
     },
     {
       "id": "clu_885709af9451",
@@ -2056,7 +2037,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-23T13:00:03Z",
       "latestAt": "2026-07-23T13:00:03Z"
     },
@@ -2076,6 +2057,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-23T05:24:17Z",
       "latestAt": "2026-07-23T05:24:17Z"
+    },
+    {
+      "id": "clu_b6b8f8fc3f12",
+      "title": "Google Discloses $94.1B in SpaceX Stock, Marking 6% Stake",
+      "leadId": "sig_45a516783cb2",
+      "memberIds": [
+        "sig_45a516783cb2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-26T12:43:21Z",
+      "latestAt": "2026-07-26T12:43:21Z"
     },
     {
       "id": "clu_459f28220070",
@@ -2127,23 +2125,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-25T22:57:17Z",
       "latestAt": "2026-07-25T22:57:17Z"
-    },
-    {
-      "id": "clu_7738157068f5",
-      "title": "What is happening to jobs? Separating AI hype from reality",
-      "leadId": "sig_6876b0340723",
-      "memberIds": [
-        "sig_6876b0340723"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-25T22:51:10Z",
-      "latestAt": "2026-07-25T22:51:10Z"
     },
     {
       "id": "clu_5a246787aae8",
@@ -2537,6 +2518,40 @@
       "latestAt": "2026-07-23T12:49:10Z"
     },
     {
+      "id": "clu_5153fba214b3",
+      "title": "Go Analysis Framework: modular static analysis by go team",
+      "leadId": "sig_69c7a10a23df",
+      "memberIds": [
+        "sig_69c7a10a23df"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-26T12:21:26Z",
+      "latestAt": "2026-07-26T12:21:26Z"
+    },
+    {
+      "id": "clu_0fe19e8f90b7",
+      "title": "Elevated Errors for Opus 5",
+      "leadId": "sig_6f36a864b950",
+      "memberIds": [
+        "sig_6f36a864b950"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-26T09:18:34Z",
+      "latestAt": "2026-07-26T09:18:34Z"
+    },
+    {
       "id": "clu_3546580a8969",
       "title": "Systems and Delays",
       "leadId": "sig_f9c00c3e08d2",
@@ -2858,23 +2873,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-07-26T09:58:11Z",
       "latestAt": "2026-07-26T09:58:11Z"
-    },
-    {
-      "id": "clu_0fe19e8f90b7",
-      "title": "Elevated Errors for Opus 5",
-      "leadId": "sig_6f36a864b950",
-      "memberIds": [
-        "sig_6f36a864b950"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-07-26T09:18:34Z",
-      "latestAt": "2026-07-26T09:18:34Z"
     },
     {
       "id": "clu_cd34fe53d764",
@@ -3212,7 +3210,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-24T11:46:55Z",
       "latestAt": "2026-07-24T11:46:55Z"
     },
@@ -3319,6 +3317,23 @@
       "latestAt": "2026-07-23T18:11:46Z"
     },
     {
+      "id": "clu_74d667553d10",
+      "title": "I wouldn't say Pangram is broken, but I would say that it's brittle",
+      "leadId": "sig_cf48c0a97239",
+      "memberIds": [
+        "sig_cf48c0a97239"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-23T15:33:14Z",
+      "latestAt": "2026-07-23T15:33:14Z"
+    },
+    {
       "id": "clu_4c6b7e21c645",
       "title": "Encryption and Globalization 15 Years Later: E2EE and the \"Going Dark\" Debate",
       "leadId": "sig_aad05168b897",
@@ -3351,6 +3366,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-07-23T14:40:30Z",
       "latestAt": "2026-07-23T14:40:30Z"
+    },
+    {
+      "id": "clu_599970267330",
+      "title": "I learned PCB design, 3D printing and C just to listen to music",
+      "leadId": "sig_1ab1f929bef9",
+      "memberIds": [
+        "sig_1ab1f929bef9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-23T14:37:13Z",
+      "latestAt": "2026-07-23T14:37:13Z"
     },
     {
       "id": "clu_7a5b4abc167c",
@@ -3419,23 +3451,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-23T02:28:23Z",
       "latestAt": "2026-07-23T02:28:23Z"
-    },
-    {
-      "id": "clu_d2d702bb1eb5",
-      "title": "Third Drone Shot Down in Three Days in Romanian Territory",
-      "leadId": "sig_db14a4b9be9b",
-      "memberIds": [
-        "sig_db14a4b9be9b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-26T12:00:42Z",
-      "latestAt": "2026-07-26T12:00:42Z"
     },
     {
       "id": "clu_d86877c3b077",
@@ -3659,6 +3674,23 @@
       "latestAt": "2026-07-24T10:09:36Z"
     },
     {
+      "id": "clu_34d7c9fc1f5d",
+      "title": "Pip install Postgres – no Docker/Brew/apt",
+      "leadId": "sig_44bf6e90328b",
+      "memberIds": [
+        "sig_44bf6e90328b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-23T21:17:34Z",
+      "latestAt": "2026-07-23T21:17:34Z"
+    },
+    {
       "id": "clu_d34a61ba59cb",
       "title": "Show HN: Whetuu – a zero-config cross-shell prompt written in Zig",
       "leadId": "sig_d187bde482bf",
@@ -3727,21 +3759,21 @@
       "latestAt": "2026-07-23T02:01:53Z"
     },
     {
-      "id": "clu_f857a2e3463a",
-      "title": "German Peasants' War",
-      "leadId": "sig_0fc778fda01a",
+      "id": "clu_12b0e7584ea4",
+      "title": "Ask HN: What are the most promising RL fields for a new master student?",
+      "leadId": "sig_8be639a75ad3",
       "memberIds": [
-        "sig_0fc778fda01a"
+        "sig_8be639a75ad3"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T00:20:05Z",
-      "latestAt": "2026-07-23T00:20:05Z"
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-26T13:22:59Z",
+      "latestAt": "2026-07-26T13:22:59Z"
     },
     {
       "id": "clu_d029e8e71d9d",
@@ -3982,23 +4014,6 @@
       "latestAt": "2026-07-23T15:35:33Z"
     },
     {
-      "id": "clu_74d667553d10",
-      "title": "I wouldn't say Pangram is broken, but I would say that it's brittle",
-      "leadId": "sig_cf48c0a97239",
-      "memberIds": [
-        "sig_cf48c0a97239"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T15:33:14Z",
-      "latestAt": "2026-07-23T15:33:14Z"
-    },
-    {
       "id": "clu_6ce2930f4bb0",
       "title": "NerdLens: Mirror your computer with cardboard VR",
       "leadId": "sig_9f18b91a2cd3",
@@ -4082,23 +4097,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-24T13:47:21Z",
       "latestAt": "2026-07-24T13:47:21Z"
-    },
-    {
-      "id": "clu_34d7c9fc1f5d",
-      "title": "Pip install Postgres – no Docker/Brew/apt",
-      "leadId": "sig_44bf6e90328b",
-      "memberIds": [
-        "sig_44bf6e90328b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-07-23T21:17:34Z",
-      "latestAt": "2026-07-23T21:17:34Z"
     },
     {
       "id": "clu_1f38b693a73f",
