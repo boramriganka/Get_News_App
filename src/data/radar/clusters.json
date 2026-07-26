@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-26T11:39:58.362Z",
+  "updatedAt": "2026-07-26T12:45:25.354Z",
   "items": [
     {
       "id": "clu_d335d686c2d4",
@@ -17,7 +17,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.63,
+      "novelty": 0.85,
       "firstSeenAt": "2026-07-24T00:00:00.000Z",
       "latestAt": "2026-07-24T00:00:00.000Z"
     },
@@ -245,23 +245,24 @@
       "latestAt": "2026-07-25T20:09:06Z"
     },
     {
-      "id": "clu_341555ec63af",
-      "title": "Vercel MCP can now deploy code",
-      "leadId": "sig_f834153d5064",
+      "id": "clu_4a251226f86a",
+      "title": "Claude Code Deletes Your Context History from Your Device After 30 Days",
+      "leadId": "sig_2ed824c58a51",
       "memberIds": [
-        "sig_f834153d5064"
+        "sig_2ed824c58a51"
       ],
       "tags": [
-        "agents"
+        "ai-coding",
+        "llm"
       ],
       "sources": [
-        "vercel-blog"
+        "hn"
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T00:00:00.000Z",
-      "latestAt": "2026-07-23T00:00:00.000Z"
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-26T10:42:00Z",
+      "latestAt": "2026-07-26T10:42:00Z"
     },
     {
       "id": "clu_e9102779dcdb",
@@ -1017,7 +1018,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-07-24T17:48:00.000Z",
       "latestAt": "2026-07-24T17:48:00.000Z"
     },
@@ -1037,40 +1038,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-24T04:00:00.000Z",
       "latestAt": "2026-07-24T04:00:00.000Z"
-    },
-    {
-      "id": "clu_beb01172dab9",
-      "title": "Ling 3.0 Flash is now available on AI Gateway",
-      "leadId": "sig_123313b48d82",
-      "memberIds": [
-        "sig_123313b48d82"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T00:00:00.000Z",
-      "latestAt": "2026-07-23T00:00:00.000Z"
-    },
-    {
-      "id": "clu_fe2ddea36312",
-      "title": "Connect to and manage Sandboxes from the dashboard",
-      "leadId": "sig_79b4737be404",
-      "memberIds": [
-        "sig_79b4737be404"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T00:00:00.000Z",
-      "latestAt": "2026-07-23T00:00:00.000Z"
     },
     {
       "id": "clu_5796a68c7330",
@@ -1102,7 +1069,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-23T15:18:40Z",
       "latestAt": "2026-07-23T15:18:40Z"
     },
@@ -1238,7 +1205,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-23T13:09:10Z",
       "latestAt": "2026-07-23T13:09:10Z"
     },
@@ -1737,6 +1704,40 @@
       "latestAt": "2026-07-23T01:06:56Z"
     },
     {
+      "id": "clu_c025f247f429",
+      "title": "Ruff v0.16.0 – Significant new updates – 413 default rules up from 59",
+      "leadId": "sig_e65345ce5eba",
+      "memberIds": [
+        "sig_e65345ce5eba"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-26T09:01:39Z",
+      "latestAt": "2026-07-26T09:01:39Z"
+    },
+    {
+      "id": "clu_013253f5b095",
+      "title": "GrapheneOS protections against data extraction from locked devices",
+      "leadId": "sig_2c61a0633c14",
+      "memberIds": [
+        "sig_2c61a0633c14"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-26T05:57:22Z",
+      "latestAt": "2026-07-26T05:57:22Z"
+    },
+    {
       "id": "clu_62dc601d6ca1",
       "title": "An ESP32 based plane radar for my desk",
       "leadId": "sig_067fbe444d2b",
@@ -2004,7 +2005,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-23T18:08:29Z",
       "latestAt": "2026-07-23T18:08:29Z"
     },
@@ -2038,7 +2039,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-23T13:10:02Z",
       "latestAt": "2026-07-23T13:10:02Z"
     },
@@ -2077,40 +2078,6 @@
       "latestAt": "2026-07-23T05:24:17Z"
     },
     {
-      "id": "clu_c025f247f429",
-      "title": "Ruff v0.16.0 – Significant new updates – 413 default rules up from 59",
-      "leadId": "sig_e65345ce5eba",
-      "memberIds": [
-        "sig_e65345ce5eba"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-26T09:01:39Z",
-      "latestAt": "2026-07-26T09:01:39Z"
-    },
-    {
-      "id": "clu_013253f5b095",
-      "title": "GrapheneOS protections against data extraction from locked devices",
-      "leadId": "sig_2c61a0633c14",
-      "memberIds": [
-        "sig_2c61a0633c14"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-26T05:57:22Z",
-      "latestAt": "2026-07-26T05:57:22Z"
-    },
-    {
       "id": "clu_459f28220070",
       "title": "Alien World Chemistry Found Inside Meteorite That Struck New Jersey Home",
       "leadId": "sig_39f5ac2509bd",
@@ -2126,6 +2093,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-07-26T01:35:03Z",
       "latestAt": "2026-07-26T01:35:03Z"
+    },
+    {
+      "id": "clu_9d6f283c8d0c",
+      "title": "Git rebase -I is not that scary",
+      "leadId": "sig_1e10bca480ae",
+      "memberIds": [
+        "sig_1e10bca480ae"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-26T00:37:54Z",
+      "latestAt": "2026-07-26T00:37:54Z"
     },
     {
       "id": "clu_e8526e232c89",
@@ -2225,7 +2209,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-07-25T15:10:51Z",
       "latestAt": "2026-07-25T15:10:51Z"
     },
@@ -2383,6 +2367,23 @@
       "latestAt": "2026-07-24T15:05:06Z"
     },
     {
+      "id": "clu_aa307b6585e7",
+      "title": "Stinkpot: SQLite-backed shell history",
+      "leadId": "sig_3c5b977aae23",
+      "memberIds": [
+        "sig_3c5b977aae23"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-24T12:44:32Z",
+      "latestAt": "2026-07-24T12:44:32Z"
+    },
+    {
       "id": "clu_5a213ecd7814",
       "title": "The case for MUDs in modern times",
       "leadId": "sig_8ecb1796d59b",
@@ -2536,23 +2537,6 @@
       "latestAt": "2026-07-23T12:49:10Z"
     },
     {
-      "id": "clu_9d6f283c8d0c",
-      "title": "Git rebase -I is not that scary",
-      "leadId": "sig_1e10bca480ae",
-      "memberIds": [
-        "sig_1e10bca480ae"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-26T00:37:54Z",
-      "latestAt": "2026-07-26T00:37:54Z"
-    },
-    {
       "id": "clu_3546580a8969",
       "title": "Systems and Delays",
       "leadId": "sig_f9c00c3e08d2",
@@ -2687,23 +2671,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-07-24T15:24:00Z",
       "latestAt": "2026-07-24T15:24:00Z"
-    },
-    {
-      "id": "clu_aa307b6585e7",
-      "title": "Stinkpot: SQLite-backed shell history",
-      "leadId": "sig_3c5b977aae23",
-      "memberIds": [
-        "sig_3c5b977aae23"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-24T12:44:32Z",
-      "latestAt": "2026-07-24T12:44:32Z"
     },
     {
       "id": "clu_60068ac4a70c",
@@ -2874,6 +2841,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-23T10:07:22Z",
       "latestAt": "2026-07-23T10:07:22Z"
+    },
+    {
+      "id": "clu_950f298ab9d4",
+      "title": "No Stack Overflow, No Autocomplete: What Coding Felt Like in the 80s",
+      "leadId": "sig_8507ef2969ff",
+      "memberIds": [
+        "sig_8507ef2969ff"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-26T09:58:11Z",
+      "latestAt": "2026-07-26T09:58:11Z"
     },
     {
       "id": "clu_0fe19e8f90b7",
@@ -3437,6 +3421,40 @@
       "latestAt": "2026-07-23T02:28:23Z"
     },
     {
+      "id": "clu_d2d702bb1eb5",
+      "title": "Third Drone Shot Down in Three Days in Romanian Territory",
+      "leadId": "sig_db14a4b9be9b",
+      "memberIds": [
+        "sig_db14a4b9be9b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-26T12:00:42Z",
+      "latestAt": "2026-07-26T12:00:42Z"
+    },
+    {
+      "id": "clu_d86877c3b077",
+      "title": "Systemd Linger",
+      "leadId": "sig_a47aab10e37e",
+      "memberIds": [
+        "sig_a47aab10e37e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-26T09:43:13Z",
+      "latestAt": "2026-07-26T09:43:13Z"
+    },
+    {
       "id": "clu_4b0921c18a32",
       "title": "Humans Haven't Stopped Evolving",
       "leadId": "sig_1a28640050bb",
@@ -3687,7 +3705,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-07-23T11:09:48Z",
       "latestAt": "2026-07-23T11:09:48Z"
     },
@@ -3709,21 +3727,21 @@
       "latestAt": "2026-07-23T02:01:53Z"
     },
     {
-      "id": "clu_950f298ab9d4",
-      "title": "No Stack Overflow, No Autocomplete: What Coding Felt Like in the 80s",
-      "leadId": "sig_8507ef2969ff",
+      "id": "clu_f857a2e3463a",
+      "title": "German Peasants' War",
+      "leadId": "sig_0fc778fda01a",
       "memberIds": [
-        "sig_8507ef2969ff"
+        "sig_0fc778fda01a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.27,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-07-26T09:58:11Z",
-      "latestAt": "2026-07-26T09:58:11Z"
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-23T00:20:05Z",
+      "latestAt": "2026-07-23T00:20:05Z"
     },
     {
       "id": "clu_d029e8e71d9d",
@@ -3964,6 +3982,23 @@
       "latestAt": "2026-07-23T15:35:33Z"
     },
     {
+      "id": "clu_74d667553d10",
+      "title": "I wouldn't say Pangram is broken, but I would say that it's brittle",
+      "leadId": "sig_cf48c0a97239",
+      "memberIds": [
+        "sig_cf48c0a97239"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-23T15:33:14Z",
+      "latestAt": "2026-07-23T15:33:14Z"
+    },
+    {
       "id": "clu_6ce2930f4bb0",
       "title": "NerdLens: Mirror your computer with cardboard VR",
       "leadId": "sig_9f18b91a2cd3",
@@ -4185,23 +4220,6 @@
       "latestAt": "2026-07-24T17:47:03Z"
     },
     {
-      "id": "clu_f857a2e3463a",
-      "title": "German Peasants' War",
-      "leadId": "sig_0fc778fda01a",
-      "memberIds": [
-        "sig_0fc778fda01a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-23T00:20:05Z",
-      "latestAt": "2026-07-23T00:20:05Z"
-    },
-    {
       "id": "clu_20cfd593d2a9",
       "title": "An OpenAI model left notes about how to evade containment; we need more details",
       "leadId": "sig_840446b01cc7",
@@ -4217,23 +4235,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-26T11:00:54Z",
       "latestAt": "2026-07-26T11:00:54Z"
-    },
-    {
-      "id": "clu_d86877c3b077",
-      "title": "Systemd Linger",
-      "leadId": "sig_a47aab10e37e",
-      "memberIds": [
-        "sig_a47aab10e37e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-26T09:43:13Z",
-      "latestAt": "2026-07-26T09:43:13Z"
     },
     {
       "id": "clu_1389b2a7bb73",
@@ -4333,7 +4334,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-23T05:06:12Z",
       "latestAt": "2026-07-23T05:06:12Z"
     },
