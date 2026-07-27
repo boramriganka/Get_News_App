@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-07-27T08:42:01.445Z",
+  "updatedAt": "2026-07-27T12:34:58.547Z",
   "items": [
+    {
+      "id": "post_bbf14ffafbc2",
+      "type": "signal",
+      "title": "Removing React.js from the codebase and adapting Htmx for UI interactivity",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Removing React.js from the codebase and adapting Htmx for UI interactivity",
+          "url": "https://misago-project.org/t/removing-reactjs-from-the-codebase-and-adapting-htmx-for-ui-interactivity/1267",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Removing React.js from the codebase and adapting Htmx for UI interactivity",
+          "url": "https://news.ycombinator.com/item?id=49067301",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "react"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Removing React.js from the codebase and adapting Htmx for UI interactivity”. The radar grouped this as a single-source story from Hacker News on the React beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Skim the linked notes against your component patterns and React version before adopting anything."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Removing React.js from the codebase and adapting Htmx for UI interactivity",
+              "url": "https://misago-project.org/t/removing-reactjs-from-the-codebase-and-adapting-htmx-for-ui-interactivity/1267",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Removing React.js from the codebase and adapting Htmx for UI interactivity",
+              "url": "https://news.ycombinator.com/item?id=49067301",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_80cf8dba450b",
+      "createdAt": "2026-07-27T12:34:58.546Z",
+      "publishedAt": "2026-07-27T12:34:58.546Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_81a7e7902fd9",
+      "type": "signal",
+      "title": "How is the Bun Rewrite in Rust going?",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "How is the Bun Rewrite in Rust going?",
+          "url": "https://lockwood.dev/ai/2026/07/27/how-is-the-bun-rewrite-in-rust-going.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How is the Bun Rewrite in Rust going?",
+          "url": "https://news.ycombinator.com/item?id=49067854",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How is the Bun Rewrite in Rust going?”. The radar grouped this as a single-source story from Hacker News on the JavaScript beat. It is drawing attention on Hacker News (82 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How is the Bun Rewrite in Rust going?",
+              "url": "https://lockwood.dev/ai/2026/07/27/how-is-the-bun-rewrite-in-rust-going.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How is the Bun Rewrite in Rust going?",
+              "url": "https://news.ycombinator.com/item?id=49067854",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a971e4456bc7",
+      "createdAt": "2026-07-27T12:34:58.542Z",
+      "publishedAt": "2026-07-27T12:34:58.543Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a8203cfef688",
       "type": "signal",
@@ -6782,111 +6904,6 @@
       "clusterId": "clu_b0d82a590a2f",
       "createdAt": "2026-07-22T03:36:51.154Z",
       "publishedAt": "2026-07-22T03:36:51.155Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_04bad1728191",
-      "type": "signal",
-      "title": "MeetingToM: Evaluating Multimodal LLMs on Theory-of-Mind Reasoning in Multi-Party Meetings",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "MeetingToM: Evaluating Multimodal LLMs on Theory-of-Mind Reasoning in Multi-Party Meetings",
-          "url": "https://arxiv.org/abs/2607.19235v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “MeetingToM: Evaluating Multimodal LLMs on Theory-of-Mind Reasoning in Multi-Party Meetings”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "MeetingToM: Evaluating Multimodal LLMs on Theory-of-Mind Reasoning in Multi-Party Meetings",
-              "url": "https://arxiv.org/abs/2607.19235v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6357d0c44ce2",
-      "createdAt": "2026-07-22T03:36:51.148Z",
-      "publishedAt": "2026-07-22T03:36:51.149Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ebc574930008",
-      "type": "signal",
-      "title": "Learning Adaptive Safety Margins for Visual Navigation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Learning Adaptive Safety Margins for Visual Navigation",
-          "url": "https://arxiv.org/abs/2607.18200v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Learning Adaptive Safety Margins for Visual Navigation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Learning Adaptive Safety Margins for Visual Navigation",
-              "url": "https://arxiv.org/abs/2607.18200v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_006bcdadc613",
-      "createdAt": "2026-07-22T00:02:00.756Z",
-      "publishedAt": "2026-07-22T00:02:00.756Z",
       "autoPublished": true
     }
   ]
