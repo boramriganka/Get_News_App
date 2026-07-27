@@ -1,6 +1,114 @@
 {
-  "updatedAt": "2026-07-27T19:48:28.204Z",
+  "updatedAt": "2026-07-27T21:20:14.317Z",
   "items": [
+    {
+      "id": "post_62dc2c3005b3",
+      "type": "signal",
+      "title": "Regional inference now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Regional inference now available on AI Gateway",
+          "url": "https://vercel.com/changelog/regional-inference-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Regional inference now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Regional inference now available on AI Gateway",
+              "url": "https://vercel.com/changelog/regional-inference-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b88d436c6af8",
+      "createdAt": "2026-07-27T21:20:14.316Z",
+      "publishedAt": "2026-07-27T21:20:14.317Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_22112186b6d3",
+      "type": "signal",
+      "title": "DeepsecBench: evaluating model performance in finding cybersecurity vulnerabilities",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "DeepsecBench: evaluating model performance in finding cybersecurity vulnerabilities",
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "performance",
+        "ai-papers",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “DeepsecBench: evaluating model performance in finding cybersecurity vulnerabilities”. The radar grouped this as a single-source story from Vercel Blog on the Frontend performance, AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "DeepsecBench: evaluating model performance in finding cybersecurity vulnerabilities",
+              "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3538cad9ddd5",
+      "createdAt": "2026-07-27T21:20:14.310Z",
+      "publishedAt": "2026-07-27T21:20:14.313Z",
+      "autoPublished": true
+    },
     {
       "id": "post_480eb950771e",
       "type": "signal",
@@ -6849,117 +6957,6 @@
       "clusterId": "clu_4e4e57e9a164",
       "createdAt": "2026-07-22T09:34:17.538Z",
       "publishedAt": "2026-07-22T09:34:17.538Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6bbd16a84250",
-      "type": "signal",
-      "title": "Agents in the Wild: Where Research Meets Deployment",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Agents in the Wild: Where Research Meets Deployment",
-          "url": "https://arxiv.org/abs/2607.19336v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Agents in the Wild: Where Research Meets Deployment”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Agents in the Wild: Where Research Meets Deployment",
-              "url": "https://arxiv.org/abs/2607.19336v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c83c0b571c4b",
-      "createdAt": "2026-07-22T09:34:17.537Z",
-      "publishedAt": "2026-07-22T09:34:17.537Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e6fadd5b8021",
-      "type": "signal",
-      "title": "Vite v8.2.0-beta.0",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.2.0-beta.0",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0-beta.0",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.2.0-beta.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.2.0-beta.0",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0-beta.0",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8d58e2dd8fb6",
-      "createdAt": "2026-07-22T09:34:17.533Z",
-      "publishedAt": "2026-07-22T09:34:17.533Z",
       "autoPublished": true
     }
   ]
