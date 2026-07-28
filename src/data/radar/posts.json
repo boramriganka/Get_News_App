@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-28T14:31:17.662Z",
+  "updatedAt": "2026-07-28T15:52:30.936Z",
   "items": [
+    {
+      "id": "post_e12662cc559d",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-28",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "ClinFusion: A Vision-Centric Multimodal LLM System for Holistic Medical Understanding",
+          "url": "https://arxiv.org/abs/2607.24743v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation",
+          "url": "https://arxiv.org/abs/2607.24720v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "DataOrchestra: Learning to Orchestrate Per-Example Curation of Pretraining Data",
+          "url": "https://arxiv.org/abs/2607.24717v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Efficient LLM-Generated Shuttling Compilers for Complex Trapped-Ion Architectures",
+          "url": "https://arxiv.org/abs/2607.24714v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Denial of Deadline: Network-Driven Accuracy Collapse in Distributed Inference Pipelines",
+          "url": "https://arxiv.org/abs/2607.24692v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Co-Learning for Missing Arbitrary Modalities in Multi-modal Classification",
+          "url": "https://arxiv.org/abs/2607.24683v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 88 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "ClinFusion: A Vision-Centric Multimodal LLM System for Holistic Medical Understanding — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher… — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "DataOrchestra: Learning to Orchestrate Per-Example Curation of Pretraining Data — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "Efficient LLM-Generated Shuttling Compilers for Complex Trapped-Ion Architectures — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Denial of Deadline: Network-Driven Accuracy Collapse in Distributed Inference Pipelines — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ClinFusion: A Vision-Centric Multimodal LLM System for Holistic Medical Understanding",
+              "url": "https://arxiv.org/abs/2607.24743v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "The Physics of Multi-Turn Long-Horizon Planning: From Pre-training to Post-training via Single- and Multi-Teacher On-Policy Agentic Distillation",
+              "url": "https://arxiv.org/abs/2607.24720v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "DataOrchestra: Learning to Orchestrate Per-Example Curation of Pretraining Data",
+              "url": "https://arxiv.org/abs/2607.24717v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Efficient LLM-Generated Shuttling Compilers for Complex Trapped-Ion Architectures",
+              "url": "https://arxiv.org/abs/2607.24714v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Denial of Deadline: Network-Driven Accuracy Collapse in Distributed Inference Pipelines",
+              "url": "https://arxiv.org/abs/2607.24692v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Co-Learning for Missing Arbitrary Modalities in Multi-modal Classification",
+              "url": "https://arxiv.org/abs/2607.24683v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-28",
+      "createdAt": "2026-07-28T15:52:30.934Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_07764a1da72d",
       "type": "signal",
@@ -6857,60 +6973,6 @@
       "clusterId": "clu_8e3b9f36a11c",
       "createdAt": "2026-07-22T20:18:08.657Z",
       "publishedAt": "2026-07-22T20:18:08.658Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1b73026ca482",
-      "type": "signal",
-      "title": "MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement",
-          "url": "https://arxiv.org/abs/2607.19137v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Check Baseline/interop status before shipping reliance on the new capability."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement",
-              "url": "https://arxiv.org/abs/2607.19137v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_748422ea5fba",
-      "createdAt": "2026-07-22T18:18:28.893Z",
-      "publishedAt": "2026-07-22T18:18:28.893Z",
       "autoPublished": true
     }
   ]
