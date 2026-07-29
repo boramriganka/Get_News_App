@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-29T14:57:34.051Z",
+  "updatedAt": "2026-07-29T16:35:39.519Z",
   "items": [
     {
       "id": "clu_2db3c057d19a",
@@ -444,7 +444,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-27T17:59:49.000Z",
       "latestAt": "2026-07-27T17:59:49.000Z"
     },
@@ -625,7 +625,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-27T16:47:27.000Z",
       "latestAt": "2026-07-27T16:47:27.000Z"
     },
@@ -727,6 +727,25 @@
       "latestAt": "2026-07-29T14:00:18.000Z"
     },
     {
+      "id": "clu_69d4e39af68a",
+      "title": "Discover and install eve integrations from the CLI",
+      "leadId": "sig_257ab808d5c6",
+      "memberIds": [
+        "sig_257ab808d5c6"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-29T00:00:00.000Z",
+      "latestAt": "2026-07-29T00:00:00.000Z"
+    },
+    {
       "id": "clu_b88d436c6af8",
       "title": "Regional inference now available on AI Gateway",
       "leadId": "sig_f5decee344cd",
@@ -741,7 +760,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-07-27T19:00:00.000Z",
       "latestAt": "2026-07-27T19:00:00.000Z"
     },
@@ -1501,7 +1520,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-07-27T17:14:48.000Z",
       "latestAt": "2026-07-27T17:14:48.000Z"
     },
@@ -1558,7 +1577,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-27T16:59:57.000Z",
       "latestAt": "2026-07-27T16:59:57.000Z"
     },
@@ -1601,42 +1620,23 @@
       "latestAt": "2026-07-27T16:45:08.000Z"
     },
     {
-      "id": "clu_d33255180867",
-      "title": "Discovering Cryptographic Weaknesses with Claude",
-      "leadId": "sig_df6c16550d6d",
+      "id": "clu_244da7840d10",
+      "title": "Tame Dependabot: Group your updates, slow the cadence, keep security fast",
+      "leadId": "sig_a80d2550eb70",
       "memberIds": [
-        "sig_df6c16550d6d"
+        "sig_a80d2550eb70"
       ],
       "tags": [
-        "llm"
+        "dev-productivity"
       ],
       "sources": [
-        "hn"
+        "github-eng"
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-28T17:22:16Z",
-      "latestAt": "2026-07-28T17:22:16Z"
-    },
-    {
-      "id": "clu_80cf8dba450b",
-      "title": "Removing React.js from the codebase and adapting Htmx for UI interactivity",
-      "leadId": "sig_a71e8cc6609a",
-      "memberIds": [
-        "sig_a71e8cc6609a"
-      ],
-      "tags": [
-        "react"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T09:58:50Z",
-      "latestAt": "2026-07-27T09:58:50Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-29T16:00:00.000Z",
+      "latestAt": "2026-07-29T16:00:00.000Z"
     },
     {
       "id": "clu_6ff0fb5b0f17",
@@ -1652,10 +1652,67 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.63,
+      "importance": 0.64,
       "novelty": 0.92,
       "firstSeenAt": "2026-07-29T11:44:33Z",
       "latestAt": "2026-07-29T11:44:33Z"
+    },
+    {
+      "id": "clu_d33255180867",
+      "title": "Discovering Cryptographic Weaknesses with Claude",
+      "leadId": "sig_df6c16550d6d",
+      "memberIds": [
+        "sig_df6c16550d6d"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-28T17:22:16Z",
+      "latestAt": "2026-07-28T17:22:16Z"
+    },
+    {
+      "id": "clu_f91c550942de",
+      "title": "Show HN: Open-source engine running Gemma 4 26B in 2 GB RAM on any M-series Mac",
+      "leadId": "sig_97854c7d008d",
+      "memberIds": [
+        "sig_97854c7d008d"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-29T15:05:43Z",
+      "latestAt": "2026-07-29T15:05:43Z"
+    },
+    {
+      "id": "clu_54b2058453ea",
+      "title": "Handbook.md shows that long policy documents do not reliably govern agents",
+      "leadId": "sig_a02c8e7a55b5",
+      "memberIds": [
+        "sig_a02c8e7a55b5"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-29T13:01:57Z",
+      "latestAt": "2026-07-29T13:01:57Z"
     },
     {
       "id": "clu_e1e44c72dbe7",
@@ -1734,25 +1791,6 @@
       "latestAt": "2026-07-28T10:52:30Z"
     },
     {
-      "id": "clu_54b2058453ea",
-      "title": "Handbook.md shows that long policy documents do not reliably govern agents",
-      "leadId": "sig_a02c8e7a55b5",
-      "memberIds": [
-        "sig_a02c8e7a55b5"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-29T13:01:57Z",
-      "latestAt": "2026-07-29T13:01:57Z"
-    },
-    {
       "id": "clu_6909f3eb5659",
       "title": "Multiple Mouse Cursors in Wayland",
       "leadId": "sig_f8f8fa434586",
@@ -1786,67 +1824,28 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-28T18:35:11Z",
       "latestAt": "2026-07-28T18:35:11Z"
     },
     {
-      "id": "clu_ea5e66613b53",
-      "title": "Truth is not a direction: a Tarski attack on LLM probes",
-      "leadId": "sig_51d7ed002565",
+      "id": "clu_92e897e45a4c",
+      "title": "Hugging Face: Anatomy of a frontier-lab agent intrusion",
+      "leadId": "sig_a136f79a6c7a",
       "memberIds": [
-        "sig_51d7ed002565"
+        "sig_a136f79a6c7a"
       ],
       "tags": [
-        "llm"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.62,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T12:56:36Z",
-      "latestAt": "2026-07-27T12:56:36Z"
-    },
-    {
-      "id": "clu_2fcc8d2fb385",
-      "title": "Elevated errors on Claude Opus 5",
-      "leadId": "sig_fd22bd361c1a",
-      "memberIds": [
-        "sig_82e17f04394c",
-        "sig_fd22bd361c1a"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.62,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T08:20:06Z",
-      "latestAt": "2026-07-27T11:32:32Z"
-    },
-    {
-      "id": "clu_a971e4456bc7",
-      "title": "How is the Bun Rewrite in Rust going?",
-      "leadId": "sig_b66b0bf7ec31",
-      "memberIds": [
-        "sig_b66b0bf7ec31"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T11:12:26Z",
-      "latestAt": "2026-07-27T11:12:26Z"
+      "importance": 0.61,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-07-29T15:01:52Z",
+      "latestAt": "2026-07-29T15:01:52Z"
     },
     {
       "id": "clu_46e7d5a323ed",
@@ -1901,7 +1900,7 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-07-28T00:06:53Z",
       "latestAt": "2026-07-28T00:06:53Z"
     },
@@ -1944,6 +1943,25 @@
       "latestAt": "2026-07-27T19:47:06Z"
     },
     {
+      "id": "clu_b72ab89fdfc5",
+      "title": "GPT-5.6 vs. Claude Fable 5 for Physical AI, which performs best?",
+      "leadId": "sig_92bed63b0a3c",
+      "memberIds": [
+        "sig_92bed63b0a3c"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-29T14:56:28Z",
+      "latestAt": "2026-07-29T14:56:28Z"
+    },
+    {
       "id": "clu_1fdebdc96d11",
       "title": "TokenTown: A visual way to understand how LLMs work",
       "leadId": "sig_e7af41b4fc21",
@@ -1961,6 +1979,44 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-07-29T13:05:17Z",
       "latestAt": "2026-07-29T13:05:17Z"
+    },
+    {
+      "id": "clu_f54273d608d8",
+      "title": "Launch HN: Tokenless (YC S26) – Automatic model switching to save money",
+      "leadId": "sig_1cce9a76bbe2",
+      "memberIds": [
+        "sig_1cce9a76bbe2"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.76,
+      "firstSeenAt": "2026-07-29T15:55:27Z",
+      "latestAt": "2026-07-29T15:55:27Z"
+    },
+    {
+      "id": "clu_bc2b391be477",
+      "title": "Disrupting supply chain attacks on NPM and GitHub Actions",
+      "leadId": "sig_92290ebd73ef",
+      "memberIds": [
+        "sig_92290ebd73ef"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-29T12:11:18Z",
+      "latestAt": "2026-07-29T12:11:18Z"
     },
     {
       "id": "clu_877ea00f2ae0",
@@ -1999,25 +2055,6 @@
       "novelty": 0.81,
       "firstSeenAt": "2026-07-29T12:43:36Z",
       "latestAt": "2026-07-29T12:43:36Z"
-    },
-    {
-      "id": "clu_bc2b391be477",
-      "title": "Disrupting supply chain attacks on NPM and GitHub Actions",
-      "leadId": "sig_92290ebd73ef",
-      "memberIds": [
-        "sig_92290ebd73ef"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-29T12:11:18Z",
-      "latestAt": "2026-07-29T12:11:18Z"
     },
     {
       "id": "clu_dca3e544c5cf",
@@ -2072,28 +2109,26 @@
       ],
       "size": 1,
       "importance": 0.56,
-      "novelty": 0.82,
+      "novelty": 0.91,
       "firstSeenAt": "2026-07-28T20:45:42Z",
       "latestAt": "2026-07-28T20:45:42Z"
     },
     {
-      "id": "clu_627399127a31",
-      "title": "Google Chrome Arrives on ARM64 Linux, Widevine DRM Included",
-      "leadId": "sig_880f199187c7",
+      "id": "clu_74f4c9046068",
+      "title": "Additional custom environments can now be purchased",
+      "leadId": "sig_e92adffdcdad",
       "memberIds": [
-        "sig_880f199187c7"
+        "sig_e92adffdcdad"
       ],
-      "tags": [
-        "browser"
-      ],
+      "tags": [],
       "sources": [
-        "hn"
+        "vercel-blog"
       ],
       "size": 1,
-      "importance": 0.56,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-27T11:19:33Z",
-      "latestAt": "2026-07-27T11:19:33Z"
+      "importance": 0.43,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-29T00:00:00.000Z",
+      "latestAt": "2026-07-29T00:00:00.000Z"
     },
     {
       "id": "clu_e74ebbf25c93",
@@ -2215,23 +2250,6 @@
       "latestAt": "2026-07-28T07:44:24Z"
     },
     {
-      "id": "clu_eeb70da46ffd",
-      "title": "AI companies are shredding rare books",
-      "leadId": "sig_af8546d362a0",
-      "memberIds": [
-        "sig_af8546d362a0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T12:32:12Z",
-      "latestAt": "2026-07-27T12:32:12Z"
-    },
-    {
       "id": "clu_1c9f58bba129",
       "title": "KOReader",
       "leadId": "sig_b5f96bf69df5",
@@ -2247,6 +2265,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-29T11:05:08Z",
       "latestAt": "2026-07-29T11:05:08Z"
+    },
+    {
+      "id": "clu_88e0fcd7848c",
+      "title": "More Tailscale tricks for your jailbroken Kindle",
+      "leadId": "sig_d16ad004d627",
+      "memberIds": [
+        "sig_d16ad004d627"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-29T04:58:46Z",
+      "latestAt": "2026-07-29T04:58:46Z"
+    },
+    {
+      "id": "clu_57197f4d481b",
+      "title": "User Interfaces of the Demo Scene",
+      "leadId": "sig_b6c2ff63e715",
+      "memberIds": [
+        "sig_b6c2ff63e715"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-29T04:30:36Z",
+      "latestAt": "2026-07-29T04:30:36Z"
     },
     {
       "id": "clu_e889a31b7523",
@@ -2330,7 +2382,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-07-27T22:37:52Z",
       "latestAt": "2026-07-27T22:37:52Z"
     },
@@ -2350,40 +2402,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-07-27T15:23:45Z",
       "latestAt": "2026-07-27T15:23:45Z"
-    },
-    {
-      "id": "clu_88e0fcd7848c",
-      "title": "More Tailscale tricks for your jailbroken Kindle",
-      "leadId": "sig_d16ad004d627",
-      "memberIds": [
-        "sig_d16ad004d627"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-29T04:58:46Z",
-      "latestAt": "2026-07-29T04:58:46Z"
-    },
-    {
-      "id": "clu_57197f4d481b",
-      "title": "User Interfaces of the Demo Scene",
-      "leadId": "sig_b6c2ff63e715",
-      "memberIds": [
-        "sig_b6c2ff63e715"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-07-29T04:30:36Z",
-      "latestAt": "2026-07-29T04:30:36Z"
     },
     {
       "id": "clu_a9f86c2ce441",
@@ -2551,7 +2569,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-27T18:15:35Z",
       "latestAt": "2026-07-27T18:15:35Z"
     },
@@ -2619,26 +2637,26 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-07-27T14:07:48Z",
       "latestAt": "2026-07-27T14:07:48Z"
     },
     {
-      "id": "clu_cfa72d6011ac",
-      "title": "Should you wash your solar panels?",
-      "leadId": "sig_646e02b4e096",
+      "id": "clu_7afb47fc5822",
+      "title": "Darktable",
+      "leadId": "sig_3a1a36a4ad24",
       "memberIds": [
-        "sig_646e02b4e096"
+        "sig_3a1a36a4ad24"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
+      "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-07-27T13:04:11Z",
-      "latestAt": "2026-07-27T13:04:11Z"
+      "firstSeenAt": "2026-07-29T12:33:02Z",
+      "latestAt": "2026-07-29T12:33:02Z"
     },
     {
       "id": "clu_36c6e1072e4d",
@@ -2845,55 +2863,21 @@
       "latestAt": "2026-07-27T15:08:16Z"
     },
     {
-      "id": "clu_0060eabb9af2",
-      "title": "Libsm64: Mario 64 as a library for use in external game engines",
-      "leadId": "sig_e8ef811ad092",
+      "id": "clu_402cc19eb169",
+      "title": "San Francisco: Don't Fall for Industry Defense of Surveillance Pricing",
+      "leadId": "sig_aa924ecd3276",
       "memberIds": [
-        "sig_e8ef811ad092"
+        "sig_aa924ecd3276"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
       "novelty": 0.92,
-      "firstSeenAt": "2026-07-27T10:04:48Z",
-      "latestAt": "2026-07-27T10:04:48Z"
-    },
-    {
-      "id": "clu_f794f5272b85",
-      "title": "VLC for Unity now supported on Linux",
-      "leadId": "sig_b544b45224d5",
-      "memberIds": [
-        "sig_b544b45224d5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T09:06:34Z",
-      "latestAt": "2026-07-27T09:06:34Z"
-    },
-    {
-      "id": "clu_d8dd85e8ff57",
-      "title": "Modern email can be built from borrowed parts",
-      "leadId": "sig_5bef8f6939a3",
-      "memberIds": [
-        "sig_5bef8f6939a3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T08:27:21Z",
-      "latestAt": "2026-07-27T08:27:21Z"
+      "firstSeenAt": "2026-07-29T12:55:50Z",
+      "latestAt": "2026-07-29T12:55:50Z"
     },
     {
       "id": "clu_b59e8bb473b2",
@@ -3112,7 +3096,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T05:25:34Z",
       "latestAt": "2026-07-28T05:25:34Z"
     },
@@ -3219,21 +3203,21 @@
       "latestAt": "2026-07-27T15:40:17Z"
     },
     {
-      "id": "clu_28cf0b4e49a1",
-      "title": "Chinese chipmaker shares surge 470%",
-      "leadId": "sig_3c0c13d8c2a1",
+      "id": "clu_4a555f2131dc",
+      "title": "Shipping Godot VR and Porting to PSVR2: A Partial Post Mortem",
+      "leadId": "sig_1a5f8f1181cb",
       "memberIds": [
-        "sig_3c0c13d8c2a1"
+        "sig_1a5f8f1181cb"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T09:11:59Z",
-      "latestAt": "2026-07-27T09:11:59Z"
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-29T12:48:18Z",
+      "latestAt": "2026-07-29T12:48:18Z"
     },
     {
       "id": "clu_8933d51df160",
@@ -3537,7 +3521,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-27T16:02:00Z",
       "latestAt": "2026-07-27T16:02:00Z"
     },
@@ -3559,55 +3543,21 @@
       "latestAt": "2026-07-27T15:11:51Z"
     },
     {
-      "id": "clu_2c9857f5ebfe",
-      "title": "The Birth of the American 12-string Guitar",
-      "leadId": "sig_7b2238f54360",
+      "id": "clu_7f559d1eb755",
+      "title": "Google shuts down Nobel Prize winning AlphaFold",
+      "leadId": "sig_f47e0388f897",
       "memberIds": [
-        "sig_7b2238f54360"
+        "sig_f47e0388f897"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T10:52:21Z",
-      "latestAt": "2026-07-27T10:52:21Z"
-    },
-    {
-      "id": "clu_981048d7323a",
-      "title": "Shay Locomotives",
-      "leadId": "sig_548e0cd1d83a",
-      "memberIds": [
-        "sig_548e0cd1d83a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T09:23:29Z",
-      "latestAt": "2026-07-27T09:23:29Z"
-    },
-    {
-      "id": "clu_c454e118fd0a",
-      "title": "How Unix spell ran in 64 kB of RAM",
-      "leadId": "sig_8e0aec072e3c",
-      "memberIds": [
-        "sig_8e0aec072e3c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T08:43:11Z",
-      "latestAt": "2026-07-27T08:43:11Z"
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-29T14:55:32Z",
+      "latestAt": "2026-07-29T14:55:32Z"
     },
     {
       "id": "clu_02473a3a45e6",
@@ -3625,23 +3575,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-29T14:05:40Z",
       "latestAt": "2026-07-29T14:05:40Z"
-    },
-    {
-      "id": "clu_7afb47fc5822",
-      "title": "Darktable",
-      "leadId": "sig_3a1a36a4ad24",
-      "memberIds": [
-        "sig_3a1a36a4ad24"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-29T12:33:02Z",
-      "latestAt": "2026-07-29T12:33:02Z"
     },
     {
       "id": "clu_fef39af6770d",
@@ -3707,7 +3640,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-28T21:22:48Z",
       "latestAt": "2026-07-28T21:22:48Z"
     },
@@ -3843,9 +3776,94 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-27T14:42:41Z",
       "latestAt": "2026-07-27T14:42:41Z"
+    },
+    {
+      "id": "clu_c1a2d707ff5c",
+      "title": "Ask HN: My domain registrar (Hover) rug-pulled me for $3000",
+      "leadId": "sig_5119dc53d6f1",
+      "memberIds": [
+        "sig_5119dc53d6f1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-07-29T15:46:28Z",
+      "latestAt": "2026-07-29T15:46:28Z"
+    },
+    {
+      "id": "clu_cbb70e53f8f9",
+      "title": "Superlogical – Mitchell Hashimoto",
+      "leadId": "sig_8e67caa3b283",
+      "memberIds": [
+        "sig_8e67caa3b283"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-07-29T15:45:56Z",
+      "latestAt": "2026-07-29T15:45:56Z"
+    },
+    {
+      "id": "clu_e7f3e2911ece",
+      "title": "Mitchellh starts a new company: Superlogical",
+      "leadId": "sig_3e956dbc749f",
+      "memberIds": [
+        "sig_3e956dbc749f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-29T15:41:33Z",
+      "latestAt": "2026-07-29T15:41:33Z"
+    },
+    {
+      "id": "clu_ceccf6b0a832",
+      "title": "Self-hosting Kimi K3: 20% more hardware cost, 20% better task resolution",
+      "leadId": "sig_285b9257d2df",
+      "memberIds": [
+        "sig_285b9257d2df"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-29T14:38:35Z",
+      "latestAt": "2026-07-29T14:38:35Z"
+    },
+    {
+      "id": "clu_dd6f6b9234c2",
+      "title": "AI in Linux",
+      "leadId": "sig_67c29198f5a7",
+      "memberIds": [
+        "sig_67c29198f5a7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-29T14:00:03Z",
+      "latestAt": "2026-07-29T14:00:03Z"
     },
     {
       "id": "clu_91b81afd63f1",
@@ -3863,23 +3881,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-07-29T13:55:00Z",
       "latestAt": "2026-07-29T13:55:00Z"
-    },
-    {
-      "id": "clu_402cc19eb169",
-      "title": "San Francisco: Don't Fall for Industry Defense of Surveillance Pricing",
-      "leadId": "sig_aa924ecd3276",
-      "memberIds": [
-        "sig_aa924ecd3276"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-29T12:55:50Z",
-      "latestAt": "2026-07-29T12:55:50Z"
     },
     {
       "id": "clu_45db3d449ce6",
@@ -3979,7 +3980,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-07-28T19:54:38Z",
       "latestAt": "2026-07-28T19:54:38Z"
     },
@@ -4081,7 +4082,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-27T22:36:55Z",
       "latestAt": "2026-07-27T22:36:55Z"
     },
@@ -4154,45 +4155,11 @@
       "latestAt": "2026-07-27T15:52:13Z"
     },
     {
-      "id": "clu_7730eee60ac8",
-      "title": "The Proof Machine (2016)",
-      "leadId": "sig_1015c4710953",
+      "id": "clu_42f5ec48d065",
+      "title": "Cesium DevCon 2026 talks are up, including a keynote from SQLite's creator",
+      "leadId": "sig_793288ac31a3",
       "memberIds": [
-        "sig_1015c4710953"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T12:29:24Z",
-      "latestAt": "2026-07-27T12:29:24Z"
-    },
-    {
-      "id": "clu_7df8f8c7efe8",
-      "title": "If digital computers are conscious, they are conscious at the hardware level",
-      "leadId": "sig_3d5408ece1b9",
-      "memberIds": [
-        "sig_3d5408ece1b9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-27T10:33:25Z",
-      "latestAt": "2026-07-27T10:33:25Z"
-    },
-    {
-      "id": "clu_4a555f2131dc",
-      "title": "Shipping Godot VR and Porting to PSVR2: A Partial Post Mortem",
-      "leadId": "sig_1a5f8f1181cb",
-      "memberIds": [
-        "sig_1a5f8f1181cb"
+        "sig_793288ac31a3"
       ],
       "tags": [],
       "sources": [
@@ -4200,9 +4167,26 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-29T12:48:18Z",
-      "latestAt": "2026-07-29T12:48:18Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-29T15:13:25Z",
+      "latestAt": "2026-07-29T15:13:25Z"
+    },
+    {
+      "id": "clu_71d32378c137",
+      "title": "Show HN: Qwen Scribe – local transcription and dictation for Apple Silicon",
+      "leadId": "sig_6068bc8ffba4",
+      "memberIds": [
+        "sig_6068bc8ffba4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-07-29T14:47:22Z",
+      "latestAt": "2026-07-29T14:47:22Z"
     },
     {
       "id": "clu_7907577595f7",
@@ -4324,6 +4308,23 @@
       "latestAt": "2026-07-27T16:25:45Z"
     },
     {
+      "id": "clu_2f121756c3db",
+      "title": "Graph Engineering Needs a Compiler",
+      "leadId": "sig_507339ab9d2d",
+      "memberIds": [
+        "sig_507339ab9d2d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-29T14:32:23Z",
+      "latestAt": "2026-07-29T14:32:23Z"
+    },
+    {
       "id": "clu_e1820c9c4ba9",
       "title": "ChatGPT claims rogue AI attacked more companies",
       "leadId": "sig_4e5ee4ee9a14",
@@ -4336,7 +4337,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.78,
+      "novelty": 0.82,
       "firstSeenAt": "2026-07-29T09:03:17Z",
       "latestAt": "2026-07-29T09:03:17Z"
     },
@@ -4370,7 +4371,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T15:32:58Z",
       "latestAt": "2026-07-28T15:32:58Z"
     },
@@ -4441,6 +4442,23 @@
       "novelty": 0.95,
       "firstSeenAt": "2026-07-27T20:53:29Z",
       "latestAt": "2026-07-27T20:53:29Z"
+    },
+    {
+      "id": "clu_cec61088f07d",
+      "title": "Baseload Is a Myth (2024)",
+      "leadId": "sig_a47355050c41",
+      "memberIds": [
+        "sig_a47355050c41"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-29T15:41:01Z",
+      "latestAt": "2026-07-29T15:41:01Z"
     },
     {
       "id": "clu_ec54a494766a",
