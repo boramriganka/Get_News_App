@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-07-29T17:24:26.406Z",
+  "updatedAt": "2026-07-29T19:38:39.973Z",
   "items": [
+    {
+      "id": "post_edcdbdf68a2f",
+      "type": "signal",
+      "title": "Cognivia: A Cognitive Behavioral Therapy Copilot for Evidence-Based Mental Healthcare",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Cognivia: A Cognitive Behavioral Therapy Copilot for Evidence-Based Mental Healthcare",
+          "url": "https://arxiv.org/abs/2607.25681v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Cognivia: A Cognitive Behavioral Therapy Copilot for Evidence-Based Mental Healthcare”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Cognivia: A Cognitive Behavioral Therapy Copilot for Evidence-Based Mental Healthcare",
+              "url": "https://arxiv.org/abs/2607.25681v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_04c31d1848f2",
+      "createdAt": "2026-07-29T19:38:39.972Z",
+      "publishedAt": "2026-07-29T19:38:39.972Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e57cc0b8848e",
+      "type": "signal",
+      "title": "Node.js 2026-07-29 Node.js v24.18.1 Krypton (LTS) Release",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-07-29 Node.js v24.18.1 Krypton (LTS) Release",
+          "url": "https://github.com/nodejs/node/releases/tag/v24.18.1",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-07-29 Node.js v24.18.1 Krypton (LTS) Release”. The radar grouped this as a single-source story from Node.js releases on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-07-29 Node.js v24.18.1 Krypton (LTS) Release",
+              "url": "https://github.com/nodejs/node/releases/tag/v24.18.1",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_053293911fad",
+      "createdAt": "2026-07-29T19:38:39.972Z",
+      "publishedAt": "2026-07-29T19:38:39.973Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_32a8516cde89",
+      "type": "signal",
+      "title": "Tools Are Not Islands: Set-Level Tool Retrieval for LLM Agents via Query-Conditioned Hyperedge Prediction",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Tools Are Not Islands: Set-Level Tool Retrieval for LLM Agents via Query-Conditioned Hyperedge Prediction",
+          "url": "https://arxiv.org/abs/2607.25718v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Tools Are Not Islands: Set-Level Tool Retrieval for LLM Agents via Query-Conditioned Hyperedge Prediction”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Tools Are Not Islands: Set-Level Tool Retrieval for LLM Agents via Query-Conditioned Hyperedge Prediction",
+              "url": "https://arxiv.org/abs/2607.25718v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0cabf81a1153",
+      "createdAt": "2026-07-29T19:38:39.967Z",
+      "publishedAt": "2026-07-29T19:38:39.968Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7a97cbf6dfa2",
       "type": "signal",
@@ -6846,159 +7008,6 @@
       "clusterId": "clu_68dd57aad86c",
       "createdAt": "2026-07-24T00:08:57.630Z",
       "publishedAt": "2026-07-24T00:08:57.631Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6bb2635d0e3a",
-      "type": "signal",
-      "title": "Toward Reliable RGB-D Semantic Segmentation: Handling Missing Modalities via Condition Dropout",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Toward Reliable RGB-D Semantic Segmentation: Handling Missing Modalities via Condition Dropout",
-          "url": "https://arxiv.org/abs/2607.20326v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Toward Reliable RGB-D Semantic Segmentation: Handling Missing Modalities via Condition Dropout”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Toward Reliable RGB-D Semantic Segmentation: Handling Missing Modalities via Condition Dropout",
-              "url": "https://arxiv.org/abs/2607.20326v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8e369785e9be",
-      "createdAt": "2026-07-23T23:08:02.430Z",
-      "publishedAt": "2026-07-23T23:08:02.430Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2e80ff0635ad",
-      "type": "signal",
-      "title": "Label-Free Finite-Volume-Residual Training of Attention Graph Neural Networks for Coupled Thermo-Fluid Fields",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Label-Free Finite-Volume-Residual Training of Attention Graph Neural Networks for Coupled Thermo-Fluid Fields",
-          "url": "https://arxiv.org/abs/2607.20321v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Label-Free Finite-Volume-Residual Training of Attention Graph Neural Networks for Coupled Thermo-Fluid Fields”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Label-Free Finite-Volume-Residual Training of Attention Graph Neural Networks for Coupled Thermo-Fluid Fields",
-              "url": "https://arxiv.org/abs/2607.20321v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a2da3c7c613e",
-      "createdAt": "2026-07-23T23:08:02.430Z",
-      "publishedAt": "2026-07-23T23:08:02.430Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6e13aef540d0",
-      "type": "signal",
-      "title": "Understanding Generative AI-mediated User Engagement with Academic Library Resources",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Understanding Generative AI-mediated User Engagement with Academic Library Resources",
-          "url": "https://arxiv.org/abs/2607.20328v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Understanding Generative AI-mediated User Engagement with Academic Library Resources”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Understanding Generative AI-mediated User Engagement with Academic Library Resources",
-              "url": "https://arxiv.org/abs/2607.20328v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0bc70994dcec",
-      "createdAt": "2026-07-23T23:08:02.426Z",
-      "publishedAt": "2026-07-23T23:08:02.428Z",
       "autoPublished": true
     }
   ]
