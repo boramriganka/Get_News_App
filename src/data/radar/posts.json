@@ -1,6 +1,188 @@
 {
-  "updatedAt": "2026-07-30T16:43:48.486Z",
+  "updatedAt": "2026-07-30T18:39:55.806Z",
   "items": [
+    {
+      "id": "post_118fbd7cf70b",
+      "type": "signal",
+      "title": "Advancing the price-performance frontier with GPT‑5.6",
+      "dek": "Signal note · 1 source · importance 0.82 · generated draft",
+      "sources": [
+        {
+          "title": "Advancing the price-performance frontier with GPT‑5.6",
+          "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Advancing the price-performance frontier with GPT‑5.6",
+          "url": "https://news.ycombinator.com/item?id=49112867",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Advancing the price-performance frontier with GPT‑5.6”. The radar grouped this as a single-source story from Hacker News on the Frontend performance, LLMs beat. It is drawing attention on Hacker News (182 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Advancing the price-performance frontier with GPT‑5.6",
+              "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Advancing the price-performance frontier with GPT‑5.6",
+              "url": "https://news.ycombinator.com/item?id=49112867",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_633fd91e7ada",
+      "createdAt": "2026-07-30T18:39:55.805Z",
+      "publishedAt": "2026-07-30T18:39:55.805Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_5c23ec012017",
+      "type": "signal",
+      "title": "Show HN: Claude-account – switch Claude Code accounts without logging in again",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Claude-account – switch Claude Code accounts without logging in again",
+          "url": "https://github.com/hamzarehmandeveloper/claude-account",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Claude-account – switch Claude Code accounts without logging in again",
+          "url": "https://news.ycombinator.com/item?id=49111019",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Claude-account – switch Claude Code accounts without logging in again”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (22 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Claude-account – switch Claude Code accounts without logging in again",
+              "url": "https://github.com/hamzarehmandeveloper/claude-account",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Claude-account – switch Claude Code accounts without logging in again",
+              "url": "https://news.ycombinator.com/item?id=49111019",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_534fcb725f7e",
+      "createdAt": "2026-07-30T18:39:55.805Z",
+      "publishedAt": "2026-07-30T18:39:55.806Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3c358bfde3fa",
+      "type": "signal",
+      "title": "Latest MCP spec now supported in mcp-handler",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Latest MCP spec now supported in mcp-handler",
+          "url": "https://vercel.com/changelog/latest-mcp-spec-now-supported-in-mcp-handler",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "typescript",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Latest MCP spec now supported in mcp-handler”. The radar grouped this as a single-source story from Vercel Blog on the TypeScript, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Latest MCP spec now supported in mcp-handler",
+              "url": "https://vercel.com/changelog/latest-mcp-spec-now-supported-in-mcp-handler",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_30d9a52083f0",
+      "createdAt": "2026-07-30T18:39:55.801Z",
+      "publishedAt": "2026-07-30T18:39:55.802Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1c103b2fbc9d",
       "type": "signal",
@@ -6891,159 +7073,6 @@
       "clusterId": "clu_5ede081619be",
       "createdAt": "2026-07-24T23:12:21.395Z",
       "publishedAt": "2026-07-24T23:12:21.396Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f6a5d3e43b11",
-      "type": "signal",
-      "title": "DONDO: Open w2v-BERT Speech-Recognition Base Models for African Languages",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "DONDO: Open w2v-BERT Speech-Recognition Base Models for African Languages",
-          "url": "https://arxiv.org/abs/2607.21540v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “DONDO: Open w2v-BERT Speech-Recognition Base Models for African Languages”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DONDO: Open w2v-BERT Speech-Recognition Base Models for African Languages",
-              "url": "https://arxiv.org/abs/2607.21540v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_71d52542cd7c",
-      "createdAt": "2026-07-24T21:16:43.269Z",
-      "publishedAt": "2026-07-24T21:16:43.269Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3c344ea5ede8",
-      "type": "signal",
-      "title": "Windowed-MTP: Removing the Full-Context Draft-KV Tax at Million-Token Context",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Windowed-MTP: Removing the Full-Context Draft-KV Tax at Million-Token Context",
-          "url": "https://arxiv.org/abs/2607.21535v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Windowed-MTP: Removing the Full-Context Draft-KV Tax at Million-Token Context”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Windowed-MTP: Removing the Full-Context Draft-KV Tax at Million-Token Context",
-              "url": "https://arxiv.org/abs/2607.21535v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_115d60c7f9e0",
-      "createdAt": "2026-07-24T21:16:43.269Z",
-      "publishedAt": "2026-07-24T21:16:43.269Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b2089a0a994f",
-      "type": "signal",
-      "title": "The Boundaries of Automation: A Theory of Persistent Human Participation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "The Boundaries of Automation: A Theory of Persistent Human Participation",
-          "url": "https://arxiv.org/abs/2607.21547v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Boundaries of Automation: A Theory of Persistent Human Participation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Boundaries of Automation: A Theory of Persistent Human Participation",
-              "url": "https://arxiv.org/abs/2607.21547v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_193bb5a26c5b",
-      "createdAt": "2026-07-24T21:16:43.264Z",
-      "publishedAt": "2026-07-24T21:16:43.265Z",
       "autoPublished": true
     }
   ]
