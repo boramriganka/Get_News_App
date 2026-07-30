@@ -1,6 +1,178 @@
 {
-  "updatedAt": "2026-07-30T12:00:17.987Z",
+  "updatedAt": "2026-07-30T14:27:14.326Z",
   "items": [
+    {
+      "id": "post_2208a45f8cb3",
+      "type": "signal",
+      "title": "Kuna: Decompiler Development in the Age of Coding Agents",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Kuna: Decompiler Development in the Age of Coding Agents",
+          "url": "https://noelo.org/blog/kuna-release",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Kuna: Decompiler Development in the Age of Coding Agents",
+          "url": "https://news.ycombinator.com/item?id=49105563",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Kuna: Decompiler Development in the Age of Coding Agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (58 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Kuna: Decompiler Development in the Age of Coding Agents",
+              "url": "https://noelo.org/blog/kuna-release",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Kuna: Decompiler Development in the Age of Coding Agents",
+              "url": "https://news.ycombinator.com/item?id=49105563",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f155f856829c",
+      "createdAt": "2026-07-30T14:27:14.326Z",
+      "publishedAt": "2026-07-30T14:27:14.326Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_37a893821041",
+      "type": "signal",
+      "title": "MMAC: A Massive Multi-dimensional Benchmark for Audio Captioning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "MMAC: A Massive Multi-dimensional Benchmark for Audio Captioning",
+          "url": "https://arxiv.org/abs/2607.27109v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “MMAC: A Massive Multi-dimensional Benchmark for Audio Captioning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "MMAC: A Massive Multi-dimensional Benchmark for Audio Captioning",
+              "url": "https://arxiv.org/abs/2607.27109v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_40ccb45414e2",
+      "createdAt": "2026-07-30T14:27:14.325Z",
+      "publishedAt": "2026-07-30T14:27:14.325Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9274b62dc40d",
+      "type": "signal",
+      "title": "Vite v8.2.0",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Vite v8.2.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite v8.2.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.2.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_982615bdde2c",
+      "createdAt": "2026-07-30T14:27:14.320Z",
+      "publishedAt": "2026-07-30T14:27:14.321Z",
+      "autoPublished": true
+    },
     {
       "id": "post_831fe0fd30ae",
       "type": "signal",
@@ -6782,159 +6954,6 @@
       "clusterId": "clu_5ec7403a74fc",
       "createdAt": "2026-07-24T17:46:21.272Z",
       "publishedAt": "2026-07-24T17:46:21.272Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2d88437f0455",
-      "type": "signal",
-      "title": "Unsupervised Consensus-Based Anomaly Detection for Spatiotemporal Malaria Incidence in Ghana",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Unsupervised Consensus-Based Anomaly Detection for Spatiotemporal Malaria Incidence in Ghana",
-          "url": "https://arxiv.org/abs/2607.21559v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Unsupervised Consensus-Based Anomaly Detection for Spatiotemporal Malaria Incidence in Ghana”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Unsupervised Consensus-Based Anomaly Detection for Spatiotemporal Malaria Incidence in Ghana",
-              "url": "https://arxiv.org/abs/2607.21559v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_eafee558a3a4",
-      "createdAt": "2026-07-24T17:46:21.272Z",
-      "publishedAt": "2026-07-24T17:46:21.272Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_45ca1fe65c47",
-      "type": "signal",
-      "title": "Beyond Sufficiency: Time Series Explanation with Counterfactual Necessity",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Beyond Sufficiency: Time Series Explanation with Counterfactual Necessity",
-          "url": "https://arxiv.org/abs/2607.21573v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Beyond Sufficiency: Time Series Explanation with Counterfactual Necessity”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Beyond Sufficiency: Time Series Explanation with Counterfactual Necessity",
-              "url": "https://arxiv.org/abs/2607.21573v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c20b4147d0e7",
-      "createdAt": "2026-07-24T17:46:21.264Z",
-      "publishedAt": "2026-07-24T17:46:21.265Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d4a00f7f61ba",
-      "type": "signal",
-      "title": "Surprisal Theory is Tautological (without Rational Grounding)",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Surprisal Theory is Tautological (without Rational Grounding)",
-          "url": "https://arxiv.org/abs/2607.21574v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Surprisal Theory is Tautological (without Rational Grounding)”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Surprisal Theory is Tautological (without Rational Grounding)",
-              "url": "https://arxiv.org/abs/2607.21574v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7de28f77467b",
-      "createdAt": "2026-07-24T15:41:03.487Z",
-      "publishedAt": "2026-07-24T15:41:03.487Z",
       "autoPublished": true
     }
   ]
