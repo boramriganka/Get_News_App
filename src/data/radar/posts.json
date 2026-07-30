@@ -1,6 +1,188 @@
 {
-  "updatedAt": "2026-07-30T15:34:06.429Z",
+  "updatedAt": "2026-07-30T16:43:48.486Z",
   "items": [
+    {
+      "id": "post_1c103b2fbc9d",
+      "type": "signal",
+      "title": "Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)",
+          "url": "https://github.com/grafana/ai-sdk",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)",
+          "url": "https://news.ycombinator.com/item?id=49108778",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "react",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)”. The radar grouped this as a single-source story from Hacker News on the React, LLMs beat. It is drawing attention on Hacker News (28 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)",
+              "url": "https://github.com/grafana/ai-sdk",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Go LLM SDK for streaming, tool-calling AI backends (plus frontend React lib)",
+              "url": "https://news.ycombinator.com/item?id=49108778",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cd23a1abf38b",
+      "createdAt": "2026-07-30T16:43:48.486Z",
+      "publishedAt": "2026-07-30T16:43:48.486Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b4e03d16eda6",
+      "type": "signal",
+      "title": "Grok Voice Think Fast 2.0 now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.72 · generated draft",
+      "sources": [
+        {
+          "title": "Grok Voice Think Fast 2.0 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/grok-voice-think-fast-2-0-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Grok Voice Think Fast 2.0 now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Grok Voice Think Fast 2.0 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/grok-voice-think-fast-2-0-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8e162332b7e1",
+      "createdAt": "2026-07-30T16:43:48.486Z",
+      "publishedAt": "2026-07-30T16:43:48.486Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_fbee1917d674",
+      "type": "signal",
+      "title": "Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
+          "url": "https://github.com/YoanWai/agent-manager",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
+          "url": "https://news.ycombinator.com/item?id=49107749",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, AI agents beat. It is drawing attention on Hacker News (70 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
+              "url": "https://github.com/YoanWai/agent-manager",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Agent-Manager: A Tmux TUI for Running Claude Code, Codex and OpenCode",
+              "url": "https://news.ycombinator.com/item?id=49107749",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0f69bb5e403b",
+      "createdAt": "2026-07-30T16:43:48.482Z",
+      "publishedAt": "2026-07-30T16:43:48.483Z",
+      "autoPublished": true
+    },
     {
       "id": "post_db70f10470b0",
       "type": "briefing",
@@ -6862,162 +7044,6 @@
       "clusterId": "clu_193bb5a26c5b",
       "createdAt": "2026-07-24T21:16:43.264Z",
       "publishedAt": "2026-07-24T21:16:43.265Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b8c12eedcb59",
-      "type": "signal",
-      "title": "Visual Contrastive Self-Distillation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Visual Contrastive Self-Distillation",
-          "url": "https://arxiv.org/abs/2607.21556v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Visual Contrastive Self-Distillation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Visual Contrastive Self-Distillation",
-              "url": "https://arxiv.org/abs/2607.21556v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a335ababd89f",
-      "createdAt": "2026-07-24T19:42:45.481Z",
-      "publishedAt": "2026-07-24T19:42:45.481Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ff18af9cdabd",
-      "type": "signal",
-      "title": "Neural solutions of coupled ghost and gluon Dyson--Schwinger equations in Landau gauge",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Neural solutions of coupled ghost and gluon Dyson--Schwinger equations in Landau gauge",
-          "url": "https://arxiv.org/abs/2607.21548v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Neural solutions of coupled ghost and gluon Dyson--Schwinger equations in Landau gauge”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Neural solutions of coupled ghost and gluon Dyson--Schwinger equations in Landau gauge",
-              "url": "https://arxiv.org/abs/2607.21548v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a04905a1ac4f",
-      "createdAt": "2026-07-24T19:42:45.481Z",
-      "publishedAt": "2026-07-24T19:42:45.481Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ceca90e8a73f",
-      "type": "signal",
-      "title": "Claude Opus 5 now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Claude Opus 5 now available on AI Gateway",
-          "url": "https://vercel.com/changelog/claude-opus-5-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Claude Opus 5 now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude Opus 5 now available on AI Gateway",
-              "url": "https://vercel.com/changelog/claude-opus-5-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d335d686c2d4",
-      "createdAt": "2026-07-24T19:42:45.474Z",
-      "publishedAt": "2026-07-24T19:42:45.477Z",
       "autoPublished": true
     }
   ]
