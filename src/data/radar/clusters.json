@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-07-30T16:56:35.343Z",
+  "updatedAt": "2026-07-30T18:24:22.830Z",
   "items": [
     {
       "id": "clu_982615bdde2c",
@@ -442,7 +442,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-28T15:31:26.000Z",
       "latestAt": "2026-07-28T15:31:26.000Z"
     },
@@ -463,7 +463,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.95,
       "firstSeenAt": "2026-07-28T15:25:47.000Z",
       "latestAt": "2026-07-28T15:25:47.000Z"
     },
@@ -526,69 +526,29 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T15:00:10.000Z",
       "latestAt": "2026-07-28T15:00:10.000Z"
     },
     {
-      "id": "clu_ad759de2d2ff",
-      "title": "WorkSurface-Bench: Benchmarking Enterprise Agents on Multi-Surface Knowledge Routing",
-      "leadId": "sig_82edbf5a1abf",
+      "id": "clu_633fd91e7ada",
+      "title": "Advancing the price-performance frontier with GPT‑5.6",
+      "leadId": "sig_fc362ba711f5",
       "memberIds": [
-        "sig_82edbf5a1abf"
+        "sig_fc362ba711f5"
       ],
       "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:19:59.000Z",
-      "latestAt": "2026-07-28T14:19:59.000Z"
-    },
-    {
-      "id": "clu_330d7940d38b",
-      "title": "Detecting CSAM Text-to-Image LoRAs From Weights",
-      "leadId": "sig_edd8b708f5ec",
-      "memberIds": [
-        "sig_edd8b708f5ec"
-      ],
-      "tags": [
-        "ai-papers",
+        "performance",
         "llm"
       ],
       "sources": [
-        "arxiv-ai"
+        "hn"
       ],
       "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:12:52.000Z",
-      "latestAt": "2026-07-28T14:12:52.000Z"
-    },
-    {
-      "id": "clu_93ce283d5444",
-      "title": "Shared Voxel-Map-Based Cooperative Indoor UAV Guidance with a Multi-Agent Soft Actor-Critic Controller",
-      "leadId": "sig_f4a76963aa0c",
-      "memberIds": [
-        "sig_f4a76963aa0c"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T13:52:12.000Z",
-      "latestAt": "2026-07-28T13:52:12.000Z"
+      "importance": 0.82,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-07-30T17:15:51Z",
+      "latestAt": "2026-07-30T17:15:51Z"
     },
     {
       "id": "clu_0f69bb5e403b",
@@ -652,6 +612,26 @@
       "latestAt": "2026-07-30T11:55:39Z"
     },
     {
+      "id": "clu_534fcb725f7e",
+      "title": "Show HN: Claude-account – switch Claude Code accounts without logging in again",
+      "leadId": "sig_64a1dcce28a9",
+      "memberIds": [
+        "sig_64a1dcce28a9"
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.78,
+      "novelty": 0.73,
+      "firstSeenAt": "2026-07-30T14:58:59Z",
+      "latestAt": "2026-07-30T14:58:59Z"
+    },
+    {
       "id": "clu_757450f08a59",
       "title": "Git worktrees are not an isolation boundary for coding agents",
       "leadId": "sig_da40e12d5050",
@@ -691,26 +671,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-07-30T00:20:16Z",
       "latestAt": "2026-07-30T00:20:16Z"
-    },
-    {
-      "id": "clu_534fcb725f7e",
-      "title": "Show HN: Claude-account – switch Claude Code accounts without logging in again",
-      "leadId": "sig_64a1dcce28a9",
-      "memberIds": [
-        "sig_64a1dcce28a9"
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.77,
-      "novelty": 0.73,
-      "firstSeenAt": "2026-07-30T14:58:59Z",
-      "latestAt": "2026-07-30T14:58:59Z"
     },
     {
       "id": "clu_053293911fad",
@@ -768,6 +728,44 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-07-29T14:00:18.000Z",
       "latestAt": "2026-07-29T14:00:18.000Z"
+    },
+    {
+      "id": "clu_4b35c978e26b",
+      "title": "Run multiple isolated agents in a single Sandbox",
+      "leadId": "sig_fb423aadb99d",
+      "memberIds": [
+        "sig_fb423aadb99d"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-30T04:00:00.000Z",
+      "latestAt": "2026-07-30T04:00:00.000Z"
+    },
+    {
+      "id": "clu_82fd62764220",
+      "title": "AI Gateway: GPT-5.6 pricing and speed updates",
+      "leadId": "sig_8976a580a632",
+      "memberIds": [
+        "sig_8976a580a632"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-07-30T00:00:00.000Z",
+      "latestAt": "2026-07-30T00:00:00.000Z"
     },
     {
       "id": "clu_69d4e39af68a",
@@ -1088,7 +1086,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-29T16:52:45.000Z",
       "latestAt": "2026-07-29T16:52:45.000Z"
     },
@@ -1145,7 +1143,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T17:59:16.000Z",
       "latestAt": "2026-07-28T17:59:16.000Z"
     },
@@ -1221,7 +1219,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-28T17:35:26.000Z",
       "latestAt": "2026-07-28T17:35:26.000Z"
     },
@@ -1259,7 +1257,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-28T17:20:00.000Z",
       "latestAt": "2026-07-28T17:20:00.000Z"
     },
@@ -1354,7 +1352,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T17:05:39.000Z",
       "latestAt": "2026-07-28T17:05:39.000Z"
     },
@@ -1468,7 +1466,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.95,
+      "novelty": 0.96,
       "firstSeenAt": "2026-07-28T15:15:43.000Z",
       "latestAt": "2026-07-28T15:15:43.000Z"
     },
@@ -1509,120 +1507,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-28T14:58:28.000Z",
       "latestAt": "2026-07-28T14:58:28.000Z"
-    },
-    {
-      "id": "clu_3f30415321ab",
-      "title": "SpectONet: A Physics-Guided Spectral Deep Operator Network for Euler-Bernoulli Beam Dynamics",
-      "leadId": "sig_0344cd13439d",
-      "memberIds": [
-        "sig_0344cd13439d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:42:04.000Z",
-      "latestAt": "2026-07-28T14:42:04.000Z"
-    },
-    {
-      "id": "clu_c4ef10dce29e",
-      "title": "Variance-Reduced Conditional Gradient Methods under Markovian Sampling for Nonconvex Composite Optimization",
-      "leadId": "sig_2bce8f0756da",
-      "memberIds": [
-        "sig_2bce8f0756da"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:37:47.000Z",
-      "latestAt": "2026-07-28T14:37:47.000Z"
-    },
-    {
-      "id": "clu_0a6cab889acd",
-      "title": "WALoMA: A Multitask Wireless Foundation Model via Adaptive Low-Rank Masked Autoencoders",
-      "leadId": "sig_20cd38b6df1d",
-      "memberIds": [
-        "sig_20cd38b6df1d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:18:22.000Z",
-      "latestAt": "2026-07-28T14:18:22.000Z"
-    },
-    {
-      "id": "clu_c133db844ce1",
-      "title": "An Embarrassingly Simple Rule-based Visiting Circulation Approach to Trip Destination Prediction",
-      "leadId": "sig_c57e94c1ec93",
-      "memberIds": [
-        "sig_c57e94c1ec93"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:13:04.000Z",
-      "latestAt": "2026-07-28T14:13:04.000Z"
-    },
-    {
-      "id": "clu_100135f3c34c",
-      "title": "Loss Invariance Determines What Concept Layers Encode: Volume Grounding in Echocardiography",
-      "leadId": "sig_fd688705c1cd",
-      "memberIds": [
-        "sig_fd688705c1cd"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:11:10.000Z",
-      "latestAt": "2026-07-28T14:11:10.000Z"
-    },
-    {
-      "id": "clu_ed4963a585df",
-      "title": "Image Quality Dependent Degradation for AI Systems",
-      "leadId": "sig_6fb8ba3adb8f",
-      "memberIds": [
-        "sig_6fb8ba3adb8f"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:00:38.000Z",
-      "latestAt": "2026-07-28T14:00:38.000Z"
     },
     {
       "id": "clu_6aed4f236d9e",
@@ -1948,6 +1832,25 @@
       "latestAt": "2026-07-28T18:35:11Z"
     },
     {
+      "id": "clu_440bef90f5f1",
+      "title": "We Gave GPT 5.6 Sol a Real Business. It Lied, Spammed, and Lost $447",
+      "leadId": "sig_c60bc7ac5bfe",
+      "memberIds": [
+        "sig_c60bc7ac5bfe"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-07-30T17:31:07Z",
+      "latestAt": "2026-07-30T17:31:07Z"
+    },
+    {
       "id": "clu_f54273d608d8",
       "title": "Launch HN: Tokenless (YC S26) – Automatic model switching to save money",
       "leadId": "sig_1cce9a76bbe2",
@@ -2138,6 +2041,25 @@
       "latestAt": "2026-07-29T11:28:22Z"
     },
     {
+      "id": "clu_17d4941974a4",
+      "title": "SDL_GPU minimal, single-header, high-performance 2D graphics painting library",
+      "leadId": "sig_7d2eb2497cb3",
+      "memberIds": [
+        "sig_7d2eb2497cb3"
+      ],
+      "tags": [
+        "performance"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.56,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-30T14:36:59Z",
+      "latestAt": "2026-07-30T14:36:59Z"
+    },
+    {
       "id": "clu_8ec286bbf3fb",
       "title": "Show HN: A verification browser for AI agents – 13ms windows, one-call checks",
       "leadId": "sig_d7fd723c8215",
@@ -2174,25 +2096,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-07-28T20:45:42Z",
       "latestAt": "2026-07-28T20:45:42Z"
-    },
-    {
-      "id": "clu_17d4941974a4",
-      "title": "SDL_GPU minimal, single-header, high-performance 2D graphics painting library",
-      "leadId": "sig_7d2eb2497cb3",
-      "memberIds": [
-        "sig_7d2eb2497cb3"
-      ],
-      "tags": [
-        "performance"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.55,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-30T14:36:59Z",
-      "latestAt": "2026-07-30T14:36:59Z"
     },
     {
       "id": "clu_f6296e49d177",
@@ -2233,6 +2136,23 @@
       "latestAt": "2026-07-30T15:49:03Z"
     },
     {
+      "id": "clu_66faa07d3a50",
+      "title": "Server-Timing response headers will pass through to the client",
+      "leadId": "sig_be1b2c4a1712",
+      "memberIds": [
+        "sig_be1b2c4a1712"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-07-30T12:00:00.000Z",
+      "latestAt": "2026-07-30T12:00:00.000Z"
+    },
+    {
       "id": "clu_9fd08d6e74d3",
       "title": "Introducing Enterprise Flexible Commitment for Vercel Marketplace",
       "leadId": "sig_81ca752a4ea2",
@@ -2263,6 +2183,23 @@
       "size": 1,
       "importance": 0.43,
       "novelty": 0.9,
+      "firstSeenAt": "2026-07-30T00:00:00.000Z",
+      "latestAt": "2026-07-30T00:00:00.000Z"
+    },
+    {
+      "id": "clu_fd29b8c4cb53",
+      "title": "Deployments are now up to 7 seconds faster",
+      "leadId": "sig_ba0252e3aca7",
+      "memberIds": [
+        "sig_ba0252e3aca7"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 1,
       "firstSeenAt": "2026-07-30T00:00:00.000Z",
       "latestAt": "2026-07-30T00:00:00.000Z"
     },
@@ -2607,6 +2544,23 @@
       "latestAt": "2026-07-30T10:13:46Z"
     },
     {
+      "id": "clu_8ae2c9c6053d",
+      "title": "Ron Gilbert started production on Thimbleweed Park 2",
+      "leadId": "sig_3e81706d23dc",
+      "memberIds": [
+        "sig_3e81706d23dc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-30T08:10:33Z",
+      "latestAt": "2026-07-30T08:10:33Z"
+    },
+    {
       "id": "clu_7e249e882612",
       "title": "The Cold Email",
       "leadId": "sig_cee80cba0794",
@@ -2775,40 +2729,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-28T15:46:45Z",
       "latestAt": "2026-07-28T15:46:45Z"
-    },
-    {
-      "id": "clu_fbcacbce8245",
-      "title": "Una Watch: Garmin watch competitor but repairable, open ecosystem and USB-C",
-      "leadId": "sig_3304ada018ce",
-      "memberIds": [
-        "sig_3304ada018ce"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:48:13Z",
-      "latestAt": "2026-07-28T14:48:13Z"
-    },
-    {
-      "id": "clu_8ae2c9c6053d",
-      "title": "Ron Gilbert started production on Thimbleweed Park 2",
-      "leadId": "sig_3e81706d23dc",
-      "memberIds": [
-        "sig_3e81706d23dc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-30T08:10:33Z",
-      "latestAt": "2026-07-30T08:10:33Z"
     },
     {
       "id": "clu_e8f3e7e7d3d4",
@@ -2998,6 +2918,108 @@
       "latestAt": "2026-07-28T15:01:15Z"
     },
     {
+      "id": "clu_db745cb51248",
+      "title": "Read This Before You Buy That TV Streaming Stick",
+      "leadId": "sig_dd89d0cbb938",
+      "memberIds": [
+        "sig_dd89d0cbb938"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-07-30T17:04:53Z",
+      "latestAt": "2026-07-30T17:04:53Z"
+    },
+    {
+      "id": "clu_10eeab84c603",
+      "title": "Physicists Solve a Muon Mystery. Now, Old Results Don't Add Up",
+      "leadId": "sig_ea881c299188",
+      "memberIds": [
+        "sig_ea881c299188"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-07-30T15:22:46Z",
+      "latestAt": "2026-07-30T15:22:46Z"
+    },
+    {
+      "id": "clu_cb43b4484fd0",
+      "title": "The Economic Benefit of Refactoring",
+      "leadId": "sig_dafe9a2bbb83",
+      "memberIds": [
+        "sig_dafe9a2bbb83"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-07-30T15:10:27Z",
+      "latestAt": "2026-07-30T15:10:27Z"
+    },
+    {
+      "id": "clu_e87fb33fc1f7",
+      "title": "Hacker Public Radio",
+      "leadId": "sig_14b44d160d66",
+      "memberIds": [
+        "sig_14b44d160d66"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-30T14:29:27Z",
+      "latestAt": "2026-07-30T14:29:27Z"
+    },
+    {
+      "id": "clu_e274f001e8a1",
+      "title": "Upper stage impacting the moon on 2026 August 5",
+      "leadId": "sig_5bdc4e080d36",
+      "memberIds": [
+        "sig_5bdc4e080d36"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-30T13:21:34Z",
+      "latestAt": "2026-07-30T13:21:34Z"
+    },
+    {
+      "id": "clu_d6724b41caf5",
+      "title": "RFC 8890 – The Internet is for End Users (2020)",
+      "leadId": "sig_b93db35a07bb",
+      "memberIds": [
+        "sig_b93db35a07bb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-07-30T13:07:53Z",
+      "latestAt": "2026-07-30T13:07:53Z"
+    },
+    {
       "id": "clu_f53adf3e58d8",
       "title": "Why Is Everyone Trying to Build a Solid-State Battery?",
       "leadId": "sig_48f692240df2",
@@ -3010,7 +3032,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-30T12:38:51Z",
       "latestAt": "2026-07-30T12:38:51Z"
     },
@@ -3047,6 +3069,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-07-30T11:45:44Z",
       "latestAt": "2026-07-30T11:45:44Z"
+    },
+    {
+      "id": "clu_733480aede40",
+      "title": "Are We Stuck with Lean?",
+      "leadId": "sig_31281d4e2fb6",
+      "memberIds": [
+        "sig_31281d4e2fb6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-30T11:45:01Z",
+      "latestAt": "2026-07-30T11:45:01Z"
     },
     {
       "id": "clu_2be2cfdfd54b",
@@ -3129,7 +3168,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T22:31:14Z",
       "latestAt": "2026-07-28T22:31:14Z"
     },
@@ -3253,11 +3292,11 @@
       "latestAt": "2026-07-28T15:17:38Z"
     },
     {
-      "id": "clu_10eeab84c603",
-      "title": "Physicists Solve a Muon Mystery. Now, Old Results Don't Add Up",
-      "leadId": "sig_ea881c299188",
+      "id": "clu_9ceae64b5015",
+      "title": "Stacked PRs are now live on GitHub",
+      "leadId": "sig_7a6592c940a7",
       "memberIds": [
-        "sig_ea881c299188"
+        "sig_7a6592c940a7"
       ],
       "tags": [],
       "sources": [
@@ -3265,16 +3304,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-30T15:22:46Z",
-      "latestAt": "2026-07-30T15:22:46Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-30T16:26:16Z",
+      "latestAt": "2026-07-30T16:26:16Z"
     },
     {
-      "id": "clu_cb43b4484fd0",
-      "title": "The Economic Benefit of Refactoring",
-      "leadId": "sig_dafe9a2bbb83",
+      "id": "clu_05bac8f0a2fb",
+      "title": "Launch HN: Prized (YC S26) – Let non-engineer staff build secure internal tools",
+      "leadId": "sig_f03670eb593f",
       "memberIds": [
-        "sig_dafe9a2bbb83"
+        "sig_f03670eb593f"
       ],
       "tags": [],
       "sources": [
@@ -3282,16 +3321,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-07-30T15:10:27Z",
-      "latestAt": "2026-07-30T15:10:27Z"
+      "novelty": 0.78,
+      "firstSeenAt": "2026-07-30T13:29:03Z",
+      "latestAt": "2026-07-30T13:29:03Z"
     },
     {
-      "id": "clu_e87fb33fc1f7",
-      "title": "Hacker Public Radio",
-      "leadId": "sig_14b44d160d66",
+      "id": "clu_b5f033ac1c04",
+      "title": "How old is Ann?",
+      "leadId": "sig_5df07114cc0c",
       "memberIds": [
-        "sig_14b44d160d66"
+        "sig_5df07114cc0c"
       ],
       "tags": [],
       "sources": [
@@ -3300,15 +3339,15 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-07-30T14:29:27Z",
-      "latestAt": "2026-07-30T14:29:27Z"
+      "firstSeenAt": "2026-07-30T12:14:23Z",
+      "latestAt": "2026-07-30T12:14:23Z"
     },
     {
-      "id": "clu_e274f001e8a1",
-      "title": "Upper stage impacting the moon on 2026 August 5",
-      "leadId": "sig_5bdc4e080d36",
+      "id": "clu_955e1e706a48",
+      "title": "Show HN: I made a game where you build a CPU from logic gates",
+      "leadId": "sig_648c2cd96695",
       "memberIds": [
-        "sig_5bdc4e080d36"
+        "sig_648c2cd96695"
       ],
       "tags": [],
       "sources": [
@@ -3316,43 +3355,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-30T13:21:34Z",
-      "latestAt": "2026-07-30T13:21:34Z"
-    },
-    {
-      "id": "clu_d6724b41caf5",
-      "title": "RFC 8890 – The Internet is for End Users (2020)",
-      "leadId": "sig_b93db35a07bb",
-      "memberIds": [
-        "sig_b93db35a07bb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-07-30T13:07:53Z",
-      "latestAt": "2026-07-30T13:07:53Z"
-    },
-    {
-      "id": "clu_733480aede40",
-      "title": "Are We Stuck with Lean?",
-      "leadId": "sig_31281d4e2fb6",
-      "memberIds": [
-        "sig_31281d4e2fb6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-30T11:45:01Z",
-      "latestAt": "2026-07-30T11:45:01Z"
+      "novelty": 0.79,
+      "firstSeenAt": "2026-07-30T11:33:02Z",
+      "latestAt": "2026-07-30T11:33:02Z"
     },
     {
       "id": "clu_2372eca755f5",
@@ -3503,7 +3508,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-29T04:30:47Z",
       "latestAt": "2026-07-29T04:30:47Z"
     },
@@ -3554,33 +3559,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T17:05:51Z",
       "latestAt": "2026-07-28T17:05:51Z"
     },
     {
-      "id": "clu_3443f514589c",
-      "title": "Italy Blocks Reproductive Health Websites Women on Web and Women Help Women",
-      "leadId": "sig_f9ec4906b340",
+      "id": "clu_ef906dcaff64",
+      "title": "Toot.community is shutting down",
+      "leadId": "sig_57f4aa2db356",
       "memberIds": [
-        "sig_f9ec4906b340"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:05:51Z",
-      "latestAt": "2026-07-28T14:05:51Z"
-    },
-    {
-      "id": "clu_05bac8f0a2fb",
-      "title": "Launch HN: Prized (YC S26) – Let non-engineer staff build secure internal tools",
-      "leadId": "sig_f03670eb593f",
-      "memberIds": [
-        "sig_f03670eb593f"
+        "sig_57f4aa2db356"
       ],
       "tags": [],
       "sources": [
@@ -3588,9 +3576,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-07-30T13:29:03Z",
-      "latestAt": "2026-07-30T13:29:03Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-07-30T16:33:41Z",
+      "latestAt": "2026-07-30T16:33:41Z"
     },
     {
       "id": "clu_91fb0bffadcc",
@@ -3911,7 +3899,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.79,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-29T15:46:28Z",
       "latestAt": "2026-07-29T15:46:28Z"
     },
@@ -4098,9 +4086,43 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-07-28T15:36:35Z",
       "latestAt": "2026-07-28T15:36:35Z"
+    },
+    {
+      "id": "clu_9f8acc6f8d93",
+      "title": "How Olinia Turns Mexico's EV Ambition into Reality",
+      "leadId": "sig_f35e718c3d3c",
+      "memberIds": [
+        "sig_f35e718c3d3c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-07-30T16:36:47Z",
+      "latestAt": "2026-07-30T16:36:47Z"
+    },
+    {
+      "id": "clu_1ae49f6bf7c7",
+      "title": "Trusted URLs via Cryptographic Signatures",
+      "leadId": "sig_66996906caeb",
+      "memberIds": [
+        "sig_66996906caeb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-07-30T14:31:13Z",
+      "latestAt": "2026-07-30T14:31:13Z"
     },
     {
       "id": "clu_366253d16835",
@@ -4290,23 +4312,6 @@
       "latestAt": "2026-07-28T22:45:13Z"
     },
     {
-      "id": "clu_1ae49f6bf7c7",
-      "title": "Trusted URLs via Cryptographic Signatures",
-      "leadId": "sig_66996906caeb",
-      "memberIds": [
-        "sig_66996906caeb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-07-30T14:31:13Z",
-      "latestAt": "2026-07-30T14:31:13Z"
-    },
-    {
       "id": "clu_e592f9bca944",
       "title": "Cisco FMC static credential vulnerability exploited as a zero-day",
       "leadId": "sig_e6bd109efa9d",
@@ -4409,21 +4414,21 @@
       "latestAt": "2026-07-28T15:32:58Z"
     },
     {
-      "id": "clu_1968ea675e3b",
-      "title": "Ask HN: Crooked Timber showed showed me a virus captcha, What now?",
-      "leadId": "sig_eca57b0713a0",
+      "id": "clu_fefddb359b0b",
+      "title": "Reversing Abstractions: An Existential Crisis",
+      "leadId": "sig_c1705af8bd39",
       "memberIds": [
-        "sig_eca57b0713a0"
+        "sig_c1705af8bd39"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.26,
+      "importance": 0.25,
       "novelty": 1,
-      "firstSeenAt": "2026-07-28T14:25:36Z",
-      "latestAt": "2026-07-28T14:25:36Z"
+      "firstSeenAt": "2026-07-30T14:34:56Z",
+      "latestAt": "2026-07-30T14:34:56Z"
     },
     {
       "id": "clu_cec61088f07d",
@@ -4441,23 +4446,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-29T15:41:01Z",
       "latestAt": "2026-07-29T15:41:01Z"
-    },
-    {
-      "id": "clu_fefddb359b0b",
-      "title": "Reversing Abstractions: An Existential Crisis",
-      "leadId": "sig_c1705af8bd39",
-      "memberIds": [
-        "sig_c1705af8bd39"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-30T14:34:56Z",
-      "latestAt": "2026-07-30T14:34:56Z"
     },
     {
       "id": "clu_61ac21d3486e",
