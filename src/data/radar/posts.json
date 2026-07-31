@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-07-31T15:26:49.789Z",
+  "updatedAt": "2026-07-31T15:38:50.276Z",
   "items": [
+    {
+      "id": "post_77e06b516cb1",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-07-31",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "ReToken: One Token to Improve Vision-Language Models for Visual Retrieval",
+          "url": "https://arxiv.org/abs/2607.28627v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "AskChem: Claim-Centered Infrastructure for Chemistry Literature Synthesis",
+          "url": "https://arxiv.org/abs/2607.28618v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "AISPA: User-Centric System Prompt Auditing for Large Language Model Applications",
+          "url": "https://arxiv.org/abs/2607.28617v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
+          "url": "https://arxiv.org/abs/2607.28609v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "KAISEN: Reproducible Subgroup Fairness Auditing for Clinical Risk Models",
+          "url": "https://arxiv.org/abs/2607.28608v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Inducing language models to assert their own consciousness restores human beliefs and values",
+          "url": "https://arxiv.org/abs/2607.28607v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 70 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "ReToken: One Token to Improve Vision-Language Models for Visual Retrieval — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "AskChem: Claim-Centered Infrastructure for Chemistry Literature Synthesis — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "AISPA: User-Centric System Prompt Auditing for Large Language Model Applications — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "KAISEN: Reproducible Subgroup Fairness Auditing for Clinical Risk Models — 1 source, importance 0.9, on the AI papers, Frontend performance beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ReToken: One Token to Improve Vision-Language Models for Visual Retrieval",
+              "url": "https://arxiv.org/abs/2607.28627v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "AskChem: Claim-Centered Infrastructure for Chemistry Literature Synthesis",
+              "url": "https://arxiv.org/abs/2607.28618v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "AISPA: User-Centric System Prompt Auditing for Large Language Model Applications",
+              "url": "https://arxiv.org/abs/2607.28617v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
+              "url": "https://arxiv.org/abs/2607.28609v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "KAISEN: Reproducible Subgroup Fairness Auditing for Clinical Risk Models",
+              "url": "https://arxiv.org/abs/2607.28608v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Inducing language models to assert their own consciousness restores human beliefs and values",
+              "url": "https://arxiv.org/abs/2607.28607v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-07-31",
+      "createdAt": "2026-07-31T15:38:50.275Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"clinical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_07a2f6a332f9",
       "type": "signal",
@@ -6791,70 +6907,6 @@
       "clusterId": "clu_c726131cadca",
       "createdAt": "2026-07-26T19:24:28.263Z",
       "publishedAt": "2026-07-26T19:24:28.263Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_282d0be7395e",
-      "type": "signal",
-      "title": "Show HN: Boffin – Staff-engineer layer for AI coding agents",
-      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Boffin – Staff-engineer layer for AI coding agents",
-          "url": "https://github.com/MicSm/boffin",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Boffin – Staff-engineer layer for AI coding agents",
-          "url": "https://news.ycombinator.com/item?id=49060279",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Boffin – Staff-engineer layer for AI coding agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Boffin – Staff-engineer layer for AI coding agents",
-              "url": "https://github.com/MicSm/boffin",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Boffin – Staff-engineer layer for AI coding agents",
-              "url": "https://news.ycombinator.com/item?id=49060279",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0115de969e7a",
-      "createdAt": "2026-07-26T19:24:28.259Z",
-      "publishedAt": "2026-07-26T19:24:28.260Z",
       "autoPublished": true
     }
   ]
