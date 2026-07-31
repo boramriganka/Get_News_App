@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-07-31T08:06:54.361Z",
+  "updatedAt": "2026-07-31T10:49:05.414Z",
   "items": [
+    {
+      "id": "post_29399fc26eb7",
+      "type": "signal",
+      "title": "PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks",
+          "url": "https://arxiv.org/abs/2607.28587v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks",
+              "url": "https://arxiv.org/abs/2607.28587v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e4a853ef535d",
+      "createdAt": "2026-07-31T10:49:05.414Z",
+      "publishedAt": "2026-07-31T10:49:05.414Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4705dbfc02a5",
+      "type": "signal",
+      "title": "MixFrag: Fragility-Guided Mixed-Precision Post-Training Quantization for Vision Transformers",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "MixFrag: Fragility-Guided Mixed-Precision Post-Training Quantization for Vision Transformers",
+          "url": "https://arxiv.org/abs/2607.28589v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “MixFrag: Fragility-Guided Mixed-Precision Post-Training Quantization for Vision Transformers”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "MixFrag: Fragility-Guided Mixed-Precision Post-Training Quantization for Vision Transformers",
+              "url": "https://arxiv.org/abs/2607.28589v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_323566006b43",
+      "createdAt": "2026-07-31T10:49:05.413Z",
+      "publishedAt": "2026-07-31T10:49:05.414Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_7a848263b07d",
+      "type": "signal",
+      "title": "Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments",
+          "url": "https://arxiv.org/abs/2607.28591v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Change2Task: From Repository Changes to Executable Coding Agent Tasks and Environments",
+              "url": "https://arxiv.org/abs/2607.28591v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e468e07b11d9",
+      "createdAt": "2026-07-31T10:49:05.408Z",
+      "publishedAt": "2026-07-31T10:49:05.409Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e4360604d122",
       "type": "signal",
@@ -6779,242 +6944,6 @@
       "clusterId": "clu_b99fc314882c",
       "createdAt": "2026-07-26T00:10:16.314Z",
       "publishedAt": "2026-07-26T00:10:16.315Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7618e7e921a5",
-      "type": "signal",
-      "title": "Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens",
-      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens",
-          "url": "https://github.com/0hardik1/awsmux",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens",
-          "url": "https://news.ycombinator.com/item?id=49051043",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens”. The radar grouped this as a single-source story from Hacker News on the AI agents, AI papers beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens",
-              "url": "https://github.com/0hardik1/awsmux",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens",
-              "url": "https://news.ycombinator.com/item?id=49051043",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b735763c7aa0",
-      "createdAt": "2026-07-26T00:10:16.308Z",
-      "publishedAt": "2026-07-26T00:10:16.309Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a342f8add4df",
-      "type": "signal",
-      "title": "The new rules of context engineering for Claude 5 generation models",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "The new rules of context engineering for Claude 5 generation models",
-          "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: The new rules of context engineering for Claude 5 generation models",
-          "url": "https://news.ycombinator.com/item?id=49051361",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “The new rules of context engineering for Claude 5 generation models”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (60 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The new rules of context engineering for Claude 5 generation models",
-              "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: The new rules of context engineering for Claude 5 generation models",
-              "url": "https://news.ycombinator.com/item?id=49051361",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_95762ac7f757",
-      "createdAt": "2026-07-25T23:06:52.669Z",
-      "publishedAt": "2026-07-25T23:06:52.669Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f995655a80a8",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-07-25",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Claude Opus 5",
-          "url": "https://www.anthropic.com/news/claude-opus-5",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Be skeptical of OpenAI's rogue hacker agent story",
-          "url": "https://www.theguardian.com/technology/2026/jul/24/openai-rogue-hacker",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Must have tool for agentic workspace and Mac users",
-          "url": "https://github.com/rohankc69/clickit",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Vercel WAF for Blob is now in beta",
-          "url": "https://vercel.com/changelog/vercel-waf-for-blob-is-now-in-beta",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Android May Soon Restrict On-Device ADB",
-          "url": "https://kitsumed.github.io/blog/posts/android-may-soon-restrict-on-device-adb",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Hannah Fry Wins the Leelavati Prize in 2026 for Mathematics Outreach",
-          "url": "https://www.maths.cam.ac.uk/features/professor-hannah-fry-wins-leelavati-prize",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 38 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Claude Opus 5 — 1 source, importance 0.67, on the LLMs beat.",
-            "Be skeptical of OpenAI's rogue hacker agent story — 1 source, importance 0.66, on the AI agents beat.",
-            "Must have tool for agentic workspace and Mac users — 1 source, importance 0.55, on the AI agents beat.",
-            "Vercel WAF for Blob is now in beta — 1 source, importance 0.43, on the engineering beat.",
-            "Android May Soon Restrict On-Device ADB — 1 source, importance 0.34, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude Opus 5",
-              "url": "https://www.anthropic.com/news/claude-opus-5",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Be skeptical of OpenAI's rogue hacker agent story",
-              "url": "https://www.theguardian.com/technology/2026/jul/24/openai-rogue-hacker",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Must have tool for agentic workspace and Mac users",
-              "url": "https://github.com/rohankc69/clickit",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Vercel WAF for Blob is now in beta",
-              "url": "https://vercel.com/changelog/vercel-waf-for-blob-is-now-in-beta",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Android May Soon Restrict On-Device ADB",
-              "url": "https://kitsumed.github.io/blog/posts/android-may-soon-restrict-on-device-adb",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Hannah Fry Wins the Leelavati Prize in 2026 for Mathematics Outreach",
-              "url": "https://www.maths.cam.ac.uk/features/professor-hannah-fry-wins-leelavati-prize",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-07-25",
-      "createdAt": "2026-07-25T14:48:06.467Z",
-      "publishedAt": "2026-07-25T14:48:06.468Z",
       "autoPublished": true
     }
   ]
