@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-07-31T13:03:54.479Z",
+  "updatedAt": "2026-07-31T15:26:49.789Z",
   "items": [
+    {
+      "id": "post_07a2f6a332f9",
+      "type": "signal",
+      "title": "ScaFE: Data-Efficient Scar Classification with LLM-Generated Clinical Feature Programs",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "ScaFE: Data-Efficient Scar Classification with LLM-Generated Clinical Feature Programs",
+          "url": "https://arxiv.org/abs/2607.28538v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “ScaFE: Data-Efficient Scar Classification with LLM-Generated Clinical Feature Programs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ScaFE: Data-Efficient Scar Classification with LLM-Generated Clinical Feature Programs",
+              "url": "https://arxiv.org/abs/2607.28538v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_49ca031bc50c",
+      "createdAt": "2026-07-31T15:26:49.788Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"clinical\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_6ddc01450e13",
+      "type": "signal",
+      "title": "AI systems and the reproduction of (standard) language ideologies in World Englishes",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "AI systems and the reproduction of (standard) language ideologies in World Englishes",
+          "url": "https://arxiv.org/abs/2607.28528v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “AI systems and the reproduction of (standard) language ideologies in World Englishes”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI systems and the reproduction of (standard) language ideologies in World Englishes",
+              "url": "https://arxiv.org/abs/2607.28528v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9208333ed9f0",
+      "createdAt": "2026-07-31T15:26:49.788Z",
+      "publishedAt": "2026-07-31T15:26:49.788Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6a01cf455017",
+      "type": "signal",
+      "title": "ORCA-bench: How Ready Are Language Model Agents for Oncall?",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "ORCA-bench: How Ready Are Language Model Agents for Oncall?",
+          "url": "https://arxiv.org/abs/2607.28545v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “ORCA-bench: How Ready Are Language Model Agents for Oncall?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ORCA-bench: How Ready Are Language Model Agents for Oncall?",
+              "url": "https://arxiv.org/abs/2607.28545v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6be199e9e6b1",
+      "createdAt": "2026-07-31T15:26:49.783Z",
+      "publishedAt": "2026-07-31T15:26:49.784Z",
+      "autoPublished": true
+    },
     {
       "id": "post_42c1e8ef0abd",
       "type": "signal",
@@ -6688,245 +6855,6 @@
       "clusterId": "clu_0115de969e7a",
       "createdAt": "2026-07-26T19:24:28.259Z",
       "publishedAt": "2026-07-26T19:24:28.260Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4c1f802edcd2",
-      "type": "signal",
-      "title": "Htmx 4.0, the first JavaScript library to release exclusively on the Game Boy",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Htmx 4.0, the first JavaScript library to release exclusively on the Game Boy",
-          "url": "https://swag.htmx.org/en-cad/products/htmx-4-the-game",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Htmx 4.0, the first JavaScript library to release exclusively on the Game Boy",
-          "url": "https://news.ycombinator.com/item?id=49057241",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Htmx 4.0, the first JavaScript library to release exclusively on the Game Boy”. The radar grouped this as a single-source story from Hacker News on the JavaScript beat. It is drawing attention on Hacker News (51 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Htmx 4.0, the first JavaScript library to release exclusively on the Game Boy",
-              "url": "https://swag.htmx.org/en-cad/products/htmx-4-the-game",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Htmx 4.0, the first JavaScript library to release exclusively on the Game Boy",
-              "url": "https://news.ycombinator.com/item?id=49057241",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f186fb8bae4e",
-      "createdAt": "2026-07-26T17:12:04.388Z",
-      "publishedAt": "2026-07-26T17:12:04.389Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e79f6840adb2",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-07-26",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens",
-          "url": "https://github.com/0hardik1/awsmux",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Claude Code Deletes Your Context History from Your Device After 30 Days",
-          "url": "https://code.claude.com/docs/en/data-usage",
-          "source": "Hacker News"
-        },
-        {
-          "title": "The new rules of context engineering for Claude 5 generation models",
-          "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
-          "source": "Hacker News"
-        },
-        {
-          "title": "General Resolution: LLM Usage in Debian",
-          "url": "https://www.debian.org/vote/2026/vote_002",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Running a 28.9M parameter LLM on an $8 microcontroller",
-          "url": "https://github.com/slvDev/esp32-ai",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Becoming a Research Engineer at a Big LLM Lab",
-          "url": "https://www.maxmynter.com/pages/blog/jobhunt",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "ai-papers",
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 59 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens — 1 source, importance 0.75, on the AI agents, AI papers beat.",
-            "Claude Code Deletes Your Context History from Your Device After 30 Days — 1 source, importance 0.74, on the AI coding tools, LLMs beat.",
-            "The new rules of context engineering for Claude 5 generation models — 1 source, importance 0.65, on the LLMs beat.",
-            "General Resolution: LLM Usage in Debian — 1 source, importance 0.64, on the LLMs beat.",
-            "Running a 28.9M parameter LLM on an $8 microcontroller — 1 source, importance 0.64, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Awsmux – Multi-account AWS CLI, up to 5.4x faster, 7.4x fewer tokens",
-              "url": "https://github.com/0hardik1/awsmux",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Claude Code Deletes Your Context History from Your Device After 30 Days",
-              "url": "https://code.claude.com/docs/en/data-usage",
-              "source": "Hacker News"
-            },
-            {
-              "title": "The new rules of context engineering for Claude 5 generation models",
-              "url": "https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models",
-              "source": "Hacker News"
-            },
-            {
-              "title": "General Resolution: LLM Usage in Debian",
-              "url": "https://www.debian.org/vote/2026/vote_002",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Running a 28.9M parameter LLM on an $8 microcontroller",
-              "url": "https://github.com/slvDev/esp32-ai",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Becoming a Research Engineer at a Big LLM Lab",
-              "url": "https://www.maxmynter.com/pages/blog/jobhunt",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-07-26",
-      "createdAt": "2026-07-26T14:49:44.020Z",
-      "publishedAt": "2026-07-26T14:49:44.022Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7fd87200970d",
-      "type": "signal",
-      "title": "Claude Code Deletes Your Context History from Your Device After 30 Days",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Claude Code Deletes Your Context History from Your Device After 30 Days",
-          "url": "https://code.claude.com/docs/en/data-usage",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Claude Code Deletes Your Context History from Your Device After 30 Days",
-          "url": "https://news.ycombinator.com/item?id=49056689",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Claude Code Deletes Your Context History from Your Device After 30 Days”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude Code Deletes Your Context History from Your Device After 30 Days",
-              "url": "https://code.claude.com/docs/en/data-usage",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Claude Code Deletes Your Context History from Your Device After 30 Days",
-              "url": "https://news.ycombinator.com/item?id=49056689",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4a251226f86a",
-      "createdAt": "2026-07-26T13:49:30.101Z",
-      "publishedAt": "2026-07-26T13:49:30.101Z",
       "autoPublished": true
     }
   ]
