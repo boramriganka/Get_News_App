@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-08-01T13:47:30.011Z",
+  "updatedAt": "2026-08-01T14:46:06.906Z",
   "items": [
+    {
+      "id": "post_5fb706f1176e",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-01",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "ORCA-bench: How Ready Are Language Model Agents for Oncall?",
+          "url": "https://arxiv.org/abs/2607.28545v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Show HN: Shared memory graph for Claude and ChatGPT, over MCP",
+          "url": "https://uml.gpmai.workers.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Don’t stop early: Case-folding source code at memory speed",
+          "url": "https://github.blog/engineering/architecture-optimization/dont-stop-early-case-folding-source-code-at-memory-speed",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Everyone is building LLM routers, we deprecated ours",
+          "url": "https://manifest.build/blog/why-we-deprecated-our-llm-router",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Is AI reasoning right for the wrong reasons?",
+          "url": "https://www.quantamagazine.org/is-ai-reasoning-right-for-the-wrong-reasons-20260731",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Predictive Speculative KV Replication for Bursty LLM Inference",
+          "url": "https://jwlabs.vercel.app/post/biting-the-bullet",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 56 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "ORCA-bench: How Ready Are Language Model Agents for Oncall? — 2 sources, importance 0.9, on the AI papers, LLMs beat.",
+            "Show HN: Shared memory graph for Claude and ChatGPT, over MCP — 1 source, importance 0.77, on the LLMs, AI agents beat.",
+            "Don’t stop early: Case-folding source code at memory speed — 1 source, importance 0.64, on the Developer productivity beat.",
+            "Everyone is building LLM routers, we deprecated ours — 1 source, importance 0.62, on the LLMs beat.",
+            "Is AI reasoning right for the wrong reasons? — 1 source, importance 0.62, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ORCA-bench: How Ready Are Language Model Agents for Oncall?",
+              "url": "https://arxiv.org/abs/2607.28545v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Show HN: Shared memory graph for Claude and ChatGPT, over MCP",
+              "url": "https://uml.gpmai.workers.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Don’t stop early: Case-folding source code at memory speed",
+              "url": "https://github.blog/engineering/architecture-optimization/dont-stop-early-case-folding-source-code-at-memory-speed",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Everyone is building LLM routers, we deprecated ours",
+              "url": "https://manifest.build/blog/why-we-deprecated-our-llm-router",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Is AI reasoning right for the wrong reasons?",
+              "url": "https://www.quantamagazine.org/is-ai-reasoning-right-for-the-wrong-reasons-20260731",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Predictive Speculative KV Replication for Bursty LLM Inference",
+              "url": "https://jwlabs.vercel.app/post/biting-the-bullet",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-01",
+      "createdAt": "2026-08-01T14:46:06.905Z",
+      "publishedAt": "2026-08-01T14:46:06.906Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9a03a27f82d9",
       "type": "signal",
@@ -6737,57 +6851,6 @@
       "clusterId": "clu_6f5d3215c9c5",
       "createdAt": "2026-07-28T16:47:58.589Z",
       "publishedAt": "2026-07-28T16:47:58.590Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3d39aac86074",
-      "type": "signal",
-      "title": "Certified Parallel-in-Time Sinkhorn for Dynamic Entropic Optimal Transport",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Certified Parallel-in-Time Sinkhorn for Dynamic Entropic Optimal Transport",
-          "url": "https://arxiv.org/abs/2607.24741v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Certified Parallel-in-Time Sinkhorn for Dynamic Entropic Optimal Transport”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Certified Parallel-in-Time Sinkhorn for Dynamic Entropic Optimal Transport",
-              "url": "https://arxiv.org/abs/2607.24741v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f1f64fb255fc",
-      "createdAt": "2026-07-28T16:47:58.585Z",
-      "publishedAt": "2026-07-28T16:47:58.586Z",
       "autoPublished": true
     }
   ]
