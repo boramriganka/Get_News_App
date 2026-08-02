@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-02T09:17:30.514Z",
+  "updatedAt": "2026-08-02T11:24:35.707Z",
   "items": [
+    {
+      "id": "post_13308123c204",
+      "type": "signal",
+      "title": "Show HN: Bor – Open-source policy management for Linux desktops",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Bor – Open-source policy management for Linux desktops",
+          "url": "https://getbor.dev/blog/2026-08-02-bor-v080-release",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Bor – Open-source policy management for Linux desktops",
+          "url": "https://news.ycombinator.com/item?id=49142569",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Bor – Open-source policy management for Linux desktops”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (9 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Bor – Open-source policy management for Linux desktops",
+              "url": "https://getbor.dev/blog/2026-08-02-bor-v080-release",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Bor – Open-source policy management for Linux desktops",
+              "url": "https://news.ycombinator.com/item?id=49142569",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f5dd359ff966",
+      "createdAt": "2026-08-02T11:24:35.701Z",
+      "publishedAt": "2026-08-02T11:24:35.702Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d96609e3abdd",
       "type": "signal",
@@ -6921,57 +6982,6 @@
       "clusterId": "clu_2db3c057d19a",
       "createdAt": "2026-07-29T00:06:23.279Z",
       "publishedAt": "2026-07-29T00:06:23.280Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6aef4d13bfc7",
-      "type": "signal",
-      "title": "When Can You Correct Distribution Drift in Temporal Graph Generation? A Sharpening--Drift Tension and an Impossibility for Observation-Based Correction",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "When Can You Correct Distribution Drift in Temporal Graph Generation? A Sharpening--Drift Tension and an Impossibility for Observation-Based Correction",
-          "url": "https://arxiv.org/abs/2607.24662v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When Can You Correct Distribution Drift in Temporal Graph Generation? A Sharpening--Drift Tension and an Impossibility for Observation-Based Correction”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When Can You Correct Distribution Drift in Temporal Graph Generation? A Sharpening--Drift Tension and an Impossibility for Observation-Based Correction",
-              "url": "https://arxiv.org/abs/2607.24662v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_64fb34104bb7",
-      "createdAt": "2026-07-28T22:14:03.644Z",
-      "publishedAt": "2026-07-28T22:14:03.644Z",
       "autoPublished": true
     }
   ]
