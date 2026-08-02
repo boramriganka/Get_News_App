@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-08-01T17:10:36.007Z",
+  "updatedAt": "2026-08-02T03:49:00.080Z",
   "items": [
+    {
+      "id": "post_b0fc9343f77b",
+      "type": "signal",
+      "title": "The Greenhouse and the Lens: Two Modes of Agentic AI Work",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "The Greenhouse and the Lens: Two Modes of Agentic AI Work",
+          "url": "https://www.brethorsting.com/blog/2026/08/the-greenhouse-and-the-lens-two-modes-of-agentic-ai-work",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The Greenhouse and the Lens: Two Modes of Agentic AI Work",
+          "url": "https://news.ycombinator.com/item?id=49139826",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The Greenhouse and the Lens: Two Modes of Agentic AI Work”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Greenhouse and the Lens: Two Modes of Agentic AI Work",
+              "url": "https://www.brethorsting.com/blog/2026/08/the-greenhouse-and-the-lens-two-modes-of-agentic-ai-work",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The Greenhouse and the Lens: Two Modes of Agentic AI Work",
+              "url": "https://news.ycombinator.com/item?id=49139826",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_acb4a73cc8a1",
+      "createdAt": "2026-08-02T03:49:00.079Z",
+      "publishedAt": "2026-08-02T03:49:00.080Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4ff61254991f",
+      "type": "signal",
+      "title": "Persistent State Machines: LLM Attention with INT4 In-Memory Cells",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Persistent State Machines: LLM Attention with INT4 In-Memory Cells",
+          "url": "https://zenodo.org/records/21753002",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Persistent State Machines: LLM Attention with INT4 In-Memory Cells",
+          "url": "https://news.ycombinator.com/item?id=49140080",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Persistent State Machines: LLM Attention with INT4 In-Memory Cells”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (8 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Persistent State Machines: LLM Attention with INT4 In-Memory Cells",
+              "url": "https://zenodo.org/records/21753002",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Persistent State Machines: LLM Attention with INT4 In-Memory Cells",
+              "url": "https://news.ycombinator.com/item?id=49140080",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_706a21cae663",
+      "createdAt": "2026-08-02T03:49:00.075Z",
+      "publishedAt": "2026-08-02T03:49:00.076Z",
+      "autoPublished": true
+    },
     {
       "id": "post_bfcc3091fcaa",
       "type": "signal",
@@ -6797,108 +6922,6 @@
       "clusterId": "clu_d878ecbd0920",
       "createdAt": "2026-07-28T20:22:02.781Z",
       "publishedAt": "2026-07-28T20:22:02.781Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e076db98fb92",
-      "type": "signal",
-      "title": "Stacking the Deck: Tunable Trainability in Stacked LCUs",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Stacking the Deck: Tunable Trainability in Stacked LCUs",
-          "url": "https://arxiv.org/abs/2607.24686v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Stacking the Deck: Tunable Trainability in Stacked LCUs”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Stacking the Deck: Tunable Trainability in Stacked LCUs",
-              "url": "https://arxiv.org/abs/2607.24686v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5831da076b7b",
-      "createdAt": "2026-07-28T20:22:02.780Z",
-      "publishedAt": "2026-07-28T20:22:02.781Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_75296508cb9a",
-      "type": "signal",
-      "title": "Beyond Scale and Generation: Understanding Language Model-based Entity Matching",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Beyond Scale and Generation: Understanding Language Model-based Entity Matching",
-          "url": "https://arxiv.org/abs/2607.24688v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Beyond Scale and Generation: Understanding Language Model-based Entity Matching”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Beyond Scale and Generation: Understanding Language Model-based Entity Matching",
-              "url": "https://arxiv.org/abs/2607.24688v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b8b681af1828",
-      "createdAt": "2026-07-28T20:22:02.775Z",
-      "publishedAt": "2026-07-28T20:22:02.776Z",
       "autoPublished": true
     }
   ]
