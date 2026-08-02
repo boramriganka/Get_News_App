@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-02T14:48:01.818Z",
+  "updatedAt": "2026-08-02T15:13:11.050Z",
   "items": [
+    {
+      "id": "post_2093bc50ec69",
+      "type": "signal",
+      "title": "LLMs Discover P=NP (Comic)",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "LLMs Discover P=NP (Comic)",
+          "url": "https://chatgpt.com/s/m_6a6f252612a08191b4081f60a92bceba",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: LLMs Discover P=NP (Comic)",
+          "url": "https://news.ycombinator.com/item?id=49143315",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “LLMs Discover P=NP (Comic)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LLMs Discover P=NP (Comic)",
+              "url": "https://chatgpt.com/s/m_6a6f252612a08191b4081f60a92bceba",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: LLMs Discover P=NP (Comic)",
+              "url": "https://news.ycombinator.com/item?id=49143315",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b6b6a8c68755",
+      "createdAt": "2026-08-02T15:13:11.046Z",
+      "publishedAt": "2026-08-02T15:13:11.047Z",
+      "autoPublished": true
+    },
     {
       "id": "post_13318ad20d01",
       "type": "briefing",
@@ -7003,57 +7064,6 @@
       "clusterId": "clu_c7f6dd403aa8",
       "createdAt": "2026-07-29T03:33:01.401Z",
       "publishedAt": "2026-07-29T03:33:01.403Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_59efd6efca33",
-      "type": "signal",
-      "title": "Sparse Autoencoders Encode Both Concepts and Functions: The Downstream Geometry of Feature Effects",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Sparse Autoencoders Encode Both Concepts and Functions: The Downstream Geometry of Feature Effects",
-          "url": "https://arxiv.org/abs/2607.24645v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Sparse Autoencoders Encode Both Concepts and Functions: The Downstream Geometry of Feature Effects”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Sparse Autoencoders Encode Both Concepts and Functions: The Downstream Geometry of Feature Effects",
-              "url": "https://arxiv.org/abs/2607.24645v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_92609600f37a",
-      "createdAt": "2026-07-29T00:06:23.287Z",
-      "publishedAt": "2026-07-29T00:06:23.288Z",
       "autoPublished": true
     }
   ]
