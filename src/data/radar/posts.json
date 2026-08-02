@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-08-02T13:47:47.093Z",
+  "updatedAt": "2026-08-02T14:48:01.818Z",
   "items": [
+    {
+      "id": "post_13318ad20d01",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-02",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Persistent State Machines: LLM Attention with INT4 In-Memory Cells",
+          "url": "https://zenodo.org/records/21753002",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Cursor removed cost information from the usage page and CSV export",
+          "url": "https://forum.cursor.com/t/usage-page-to-token-amount-what/167153",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Bor – Open-source policy management for Linux desktops",
+          "url": "https://getbor.dev/blog/2026-08-02-bor-v080-release",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Running Kimi K3 on MI355X at Better Performance per Dollar Than B300",
+          "url": "https://www.wafer.ai/blog/kimi-k3-mi355x",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Syncular – offline-first SQL sync with TypeScript and Rust cores",
+          "url": "https://github.com/syncular/syncular",
+          "source": "Hacker News"
+        },
+        {
+          "title": "CRM: An open-source, agentic-first CRM",
+          "url": "https://github.com/trycompai/crm",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers",
+        "ai-coding",
+        "agents",
+        "performance",
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 79 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs, TypeScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Persistent State Machines: LLM Attention with INT4 In-Memory Cells — 1 source, importance 0.76, on the LLMs, AI papers beat.",
+            "Cursor removed cost information from the usage page and CSV export — 1 source, importance 0.65, on the AI coding tools beat.",
+            "Show HN: Bor – Open-source policy management for Linux desktops — 1 source, importance 0.62, on the AI agents beat.",
+            "Running Kimi K3 on MI355X at Better Performance per Dollar Than B300 — 1 source, importance 0.59, on the Frontend performance beat.",
+            "Show HN: Syncular – offline-first SQL sync with TypeScript and Rust cores — 1 source, importance 0.57, on the TypeScript beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Persistent State Machines: LLM Attention with INT4 In-Memory Cells",
+              "url": "https://zenodo.org/records/21753002",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Cursor removed cost information from the usage page and CSV export",
+              "url": "https://forum.cursor.com/t/usage-page-to-token-amount-what/167153",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Bor – Open-source policy management for Linux desktops",
+              "url": "https://getbor.dev/blog/2026-08-02-bor-v080-release",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Running Kimi K3 on MI355X at Better Performance per Dollar Than B300",
+              "url": "https://www.wafer.ai/blog/kimi-k3-mi355x",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Syncular – offline-first SQL sync with TypeScript and Rust cores",
+              "url": "https://github.com/syncular/syncular",
+              "source": "Hacker News"
+            },
+            {
+              "title": "CRM: An open-source, agentic-first CRM",
+              "url": "https://github.com/trycompai/crm",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-02",
+      "createdAt": "2026-08-02T14:48:01.817Z",
+      "publishedAt": "2026-08-02T14:48:01.818Z",
+      "autoPublished": true
+    },
     {
       "id": "post_af7d69c7aadb",
       "type": "signal",
@@ -6938,57 +7054,6 @@
       "clusterId": "clu_92609600f37a",
       "createdAt": "2026-07-29T00:06:23.287Z",
       "publishedAt": "2026-07-29T00:06:23.288Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fb239c4f8243",
-      "type": "signal",
-      "title": "Evidence Attribution in Visual Document Understanding without Coordinates or Region Labels",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Evidence Attribution in Visual Document Understanding without Coordinates or Region Labels",
-          "url": "https://arxiv.org/abs/2607.24651v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Evidence Attribution in Visual Document Understanding without Coordinates or Region Labels”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Evidence Attribution in Visual Document Understanding without Coordinates or Region Labels",
-              "url": "https://arxiv.org/abs/2607.24651v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_16db7faa381b",
-      "createdAt": "2026-07-29T00:06:23.285Z",
-      "publishedAt": "2026-07-29T00:06:23.287Z",
       "autoPublished": true
     }
   ]
