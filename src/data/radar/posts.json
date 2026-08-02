@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-02T15:13:11.050Z",
+  "updatedAt": "2026-08-02T17:11:23.801Z",
   "items": [
+    {
+      "id": "post_1fcf8321a8fa",
+      "type": "signal",
+      "title": "I made a Promise-aware debounce and throttle library for TypeScript",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "I made a Promise-aware debounce and throttle library for TypeScript",
+          "url": "https://github.com/nyvexis1/temporize",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: I made a Promise-aware debounce and throttle library for TypeScript",
+          "url": "https://news.ycombinator.com/item?id=49143304",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “I made a Promise-aware debounce and throttle library for TypeScript”. The radar grouped this as a single-source story from Hacker News on the TypeScript beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I made a Promise-aware debounce and throttle library for TypeScript",
+              "url": "https://github.com/nyvexis1/temporize",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: I made a Promise-aware debounce and throttle library for TypeScript",
+              "url": "https://news.ycombinator.com/item?id=49143304",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a3625f567c7e",
+      "createdAt": "2026-08-02T17:11:23.797Z",
+      "publishedAt": "2026-08-02T17:11:23.798Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2093bc50ec69",
       "type": "signal",
@@ -7010,60 +7071,6 @@
       "clusterId": "clu_06d25793aa0d",
       "createdAt": "2026-07-29T03:33:01.405Z",
       "publishedAt": "2026-07-29T03:33:01.405Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d1fe04f115c5",
-      "type": "signal",
-      "title": "OmniQEC: discovering practical quantum error-correcting codes by an AI scientist",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "OmniQEC: discovering practical quantum error-correcting codes by an AI scientist",
-          "url": "https://arxiv.org/abs/2607.25865v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “OmniQEC: discovering practical quantum error-correcting codes by an AI scientist”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OmniQEC: discovering practical quantum error-correcting codes by an AI scientist",
-              "url": "https://arxiv.org/abs/2607.25865v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c7f6dd403aa8",
-      "createdAt": "2026-07-29T03:33:01.401Z",
-      "publishedAt": "2026-07-29T03:33:01.403Z",
       "autoPublished": true
     }
   ]
