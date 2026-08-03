@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-08-03T00:08:45.015Z",
+  "updatedAt": "2026-08-03T03:51:06.033Z",
   "items": [
+    {
+      "id": "post_729dfe41e388",
+      "type": "signal",
+      "title": "Show HN: Mu – Tools for Agents",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Mu – Tools for Agents",
+          "url": "https://github.com/micro/mu",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Mu – Tools for Agents",
+          "url": "https://news.ycombinator.com/item?id=49148899",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Mu – Tools for Agents”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (39 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Mu – Tools for Agents",
+              "url": "https://github.com/micro/mu",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Mu – Tools for Agents",
+              "url": "https://news.ycombinator.com/item?id=49148899",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_af42f78e5a2e",
+      "createdAt": "2026-08-03T03:51:06.033Z",
+      "publishedAt": "2026-08-03T03:51:06.033Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_8a30437a777e",
+      "type": "signal",
+      "title": "Qwen 3.8 Max now available on Vercel AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Qwen 3.8 Max now available on Vercel AI Gateway",
+          "url": "https://vercel.com/changelog/qwen-3-8-max-now-available-on-vercel-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Qwen 3.8 Max now available on Vercel AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Qwen 3.8 Max now available on Vercel AI Gateway",
+              "url": "https://vercel.com/changelog/qwen-3-8-max-now-available-on-vercel-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ae365d1495c3",
+      "createdAt": "2026-08-03T03:51:06.029Z",
+      "publishedAt": "2026-08-03T03:51:06.030Z",
+      "autoPublished": true
+    },
     {
       "id": "post_c3847d4bdf58",
       "type": "signal",
@@ -6981,114 +7093,6 @@
       "clusterId": "clu_a7c9b8d8663a",
       "createdAt": "2026-07-29T09:45:57.719Z",
       "publishedAt": "2026-07-29T09:45:57.720Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ecd7943fcdf8",
-      "type": "signal",
-      "title": "VetClaw: An Edge-Cloud Multimodal Agentic System for Veterinary Disease Screening",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "VetClaw: An Edge-Cloud Multimodal Agentic System for Veterinary Disease Screening",
-          "url": "https://arxiv.org/abs/2607.26042v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “VetClaw: An Edge-Cloud Multimodal Agentic System for Veterinary Disease Screening”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "VetClaw: An Edge-Cloud Multimodal Agentic System for Veterinary Disease Screening",
-              "url": "https://arxiv.org/abs/2607.26042v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a039be8e35c8",
-      "createdAt": "2026-07-29T06:41:34.871Z",
-      "publishedAt": "2026-07-29T06:41:34.871Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8237f294a9a6",
-      "type": "signal",
-      "title": "Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions?",
-          "url": "https://arxiv.org/abs/2607.26041v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions?",
-              "url": "https://arxiv.org/abs/2607.26041v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8c8a0c6555c6",
-      "createdAt": "2026-07-29T06:41:34.871Z",
-      "publishedAt": "2026-07-29T06:41:34.872Z",
       "autoPublished": true
     }
   ]
