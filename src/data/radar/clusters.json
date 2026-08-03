@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-03T20:17:25.632Z",
+  "updatedAt": "2026-08-03T21:34:40.974Z",
   "items": [
     {
       "id": "clu_55c44ed4bb49",
@@ -240,7 +240,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.78,
+      "importance": 0.79,
       "novelty": 0.85,
       "firstSeenAt": "2026-08-03T16:32:06Z",
       "latestAt": "2026-08-03T16:32:06Z"
@@ -586,7 +586,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-07-31T16:09:44.000Z",
       "latestAt": "2026-07-31T16:09:44.000Z"
     },
@@ -605,7 +605,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-07-31T16:09:23.000Z",
       "latestAt": "2026-07-31T16:09:23.000Z"
     },
@@ -624,7 +624,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-07-31T16:03:38.000Z",
       "latestAt": "2026-07-31T16:03:38.000Z"
     },
@@ -665,6 +665,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-01T15:25:21Z",
       "latestAt": "2026-08-01T15:25:21Z"
+    },
+    {
+      "id": "clu_b691dfeef24d",
+      "title": "How Factory scaled its cloud backend to tens of millions of daily requests on Vercel",
+      "leadId": "sig_0da67e751471",
+      "memberIds": [
+        "sig_0da67e751471"
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-03T04:00:00.000Z",
+      "latestAt": "2026-08-03T04:00:00.000Z"
     },
     {
       "id": "clu_c8c8e73ef9b0",
@@ -800,25 +819,6 @@
       "latestAt": "2026-07-31T16:17:04Z"
     },
     {
-      "id": "clu_8bb56ddbe6dd",
-      "title": "Is AI reasoning right for the wrong reasons?",
-      "leadId": "sig_ba22dc3a74e6",
-      "memberIds": [
-        "sig_ba22dc3a74e6"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-07-31T15:29:39Z",
-      "latestAt": "2026-07-31T15:29:39Z"
-    },
-    {
       "id": "clu_7579918e1e1a",
       "title": "My personal AI benchmark: \"Generate an SVG of a frog with a Habsburg jaw.\"",
       "leadId": "sig_a5105b259009",
@@ -836,6 +836,44 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-08-02T19:42:08Z",
       "latestAt": "2026-08-02T19:42:08Z"
+    },
+    {
+      "id": "clu_23c60edeef3f",
+      "title": "LLMs reward expertise",
+      "leadId": "sig_ab356a102eb7",
+      "memberIds": [
+        "sig_ab356a102eb7"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-03T21:13:53Z",
+      "latestAt": "2026-08-03T21:13:53Z"
+    },
+    {
+      "id": "clu_f14da4f53b0e",
+      "title": "Show HN: Product analytics (and evals) for agent sessions on your MCP",
+      "leadId": "sig_505dbe612d55",
+      "memberIds": [
+        "sig_505dbe612d55"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-08-03T16:17:59Z",
+      "latestAt": "2026-08-03T16:17:59Z"
     },
     {
       "id": "clu_af42f78e5a2e",
@@ -874,44 +912,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-07-31T19:55:41Z",
       "latestAt": "2026-07-31T19:55:41Z"
-    },
-    {
-      "id": "clu_76242a7677e9",
-      "title": "13 Models and 4 Agents on SWE Tasks: Go, Java, Python, Rust, TS",
-      "leadId": "sig_75258f4d74ec",
-      "memberIds": [
-        "sig_75258f4d74ec"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-31T15:28:28Z",
-      "latestAt": "2026-07-31T15:28:28Z"
-    },
-    {
-      "id": "clu_f14da4f53b0e",
-      "title": "Show HN: Product analytics (and evals) for agent sessions on your MCP",
-      "leadId": "sig_505dbe612d55",
-      "memberIds": [
-        "sig_505dbe612d55"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-08-03T16:17:59Z",
-      "latestAt": "2026-08-03T16:17:59Z"
     },
     {
       "id": "clu_e236ee6fb171",
@@ -1004,7 +1004,7 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-02T06:59:28Z",
       "latestAt": "2026-08-02T06:59:28Z"
     },
@@ -1188,7 +1188,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-07-31T17:00:00.000Z",
       "latestAt": "2026-07-31T17:00:00.000Z"
     },
@@ -1341,7 +1341,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-02T01:35:51Z",
       "latestAt": "2026-08-02T01:35:51Z"
     },
@@ -1378,6 +1378,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-01T20:33:27Z",
       "latestAt": "2026-08-01T20:33:27Z"
+    },
+    {
+      "id": "clu_98509245fc21",
+      "title": "Ten advances in mathematics and theoretical computer science",
+      "leadId": "sig_6d58997b466c",
+      "memberIds": [
+        "sig_6d58997b466c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-01T07:37:44Z",
+      "latestAt": "2026-08-01T07:37:44Z"
     },
     {
       "id": "clu_1ce8cd09e792",
@@ -1720,23 +1737,6 @@
       "latestAt": "2026-08-01T08:48:58Z"
     },
     {
-      "id": "clu_98509245fc21",
-      "title": "Ten advances in mathematics and theoretical computer science",
-      "leadId": "sig_6d58997b466c",
-      "memberIds": [
-        "sig_6d58997b466c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-01T07:37:44Z",
-      "latestAt": "2026-08-01T07:37:44Z"
-    },
-    {
       "id": "clu_f5661bc55791",
       "title": "Flint: A Visualization Language for the AI Era",
       "leadId": "sig_25475716ab25",
@@ -1749,7 +1749,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-01T02:45:09Z",
       "latestAt": "2026-08-01T02:45:09Z"
     },
@@ -2143,6 +2143,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-31T16:23:10Z",
       "latestAt": "2026-07-31T16:23:10Z"
+    },
+    {
+      "id": "clu_36502b1974e4",
+      "title": "Smaller, faster, safer: running Kimi and GLM at scale",
+      "leadId": "sig_f98a3c9edeb8",
+      "memberIds": [
+        "sig_f98a3c9edeb8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-03T17:08:46Z",
+      "latestAt": "2026-08-03T17:08:46Z"
     },
     {
       "id": "clu_c83484935e7d",
@@ -2583,7 +2600,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-07-31T23:31:28Z",
       "latestAt": "2026-07-31T23:31:28Z"
     },
@@ -2639,11 +2656,11 @@
       "latestAt": "2026-07-31T15:53:37Z"
     },
     {
-      "id": "clu_36502b1974e4",
-      "title": "Smaller, faster, safer: running Kimi and GLM at scale",
-      "leadId": "sig_f98a3c9edeb8",
+      "id": "clu_69b057d65fd1",
+      "title": "AI's debt binge can't last, hidden borrowing reaches $1.65T",
+      "leadId": "sig_57e7595a7afa",
       "memberIds": [
-        "sig_f98a3c9edeb8"
+        "sig_57e7595a7afa"
       ],
       "tags": [],
       "sources": [
@@ -2651,9 +2668,43 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-03T17:08:46Z",
-      "latestAt": "2026-08-03T17:08:46Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-03T20:02:21Z",
+      "latestAt": "2026-08-03T20:02:21Z"
+    },
+    {
+      "id": "clu_0e45827dcd58",
+      "title": "DDoS against Norwegian government IT infrastructure – status",
+      "leadId": "sig_fd4f67b426b7",
+      "memberIds": [
+        "sig_fd4f67b426b7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-03T19:56:27Z",
+      "latestAt": "2026-08-03T19:56:27Z"
+    },
+    {
+      "id": "clu_509f9a361c60",
+      "title": "The Dunning-Kruger effect may just be a data artefact (2020)",
+      "leadId": "sig_1f986e4e87a9",
+      "memberIds": [
+        "sig_1f986e4e87a9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-03T19:39:34Z",
+      "latestAt": "2026-08-03T19:39:34Z"
     },
     {
       "id": "clu_c5a752649654",
@@ -2838,7 +2889,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-08-01T23:44:55Z",
       "latestAt": "2026-08-01T23:44:55Z"
     },
@@ -2909,6 +2960,23 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-08-01T12:00:25Z",
       "latestAt": "2026-08-01T12:00:25Z"
+    },
+    {
+      "id": "clu_d67e292554a6",
+      "title": "200 Milliseconds",
+      "leadId": "sig_1a558122bc7c",
+      "memberIds": [
+        "sig_1a558122bc7c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-01T10:17:06Z",
+      "latestAt": "2026-08-01T10:17:06Z"
     },
     {
       "id": "clu_a332aa99e5ea",
@@ -3030,21 +3098,21 @@
       "latestAt": "2026-07-31T17:01:08Z"
     },
     {
-      "id": "clu_c5dc883668ae",
-      "title": "A GTK4 SSH-askpass in Zig",
-      "leadId": "sig_05554ea2b617",
+      "id": "clu_7267efce0781",
+      "title": "The Billable Usage API: programmatic cost visibility for Cloudflare",
+      "leadId": "sig_fb1e9b75e4ab",
       "memberIds": [
-        "sig_05554ea2b617"
+        "sig_fb1e9b75e4ab"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-31T15:40:13Z",
-      "latestAt": "2026-07-31T15:40:13Z"
+      "importance": 0.29,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-08-03T17:18:06Z",
+      "latestAt": "2026-08-03T17:18:06Z"
     },
     {
       "id": "clu_1ece32bedb96",
@@ -3229,7 +3297,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-02T17:03:02Z",
       "latestAt": "2026-08-02T17:03:02Z"
     },
@@ -3387,28 +3455,11 @@
       "latestAt": "2026-08-01T08:26:55Z"
     },
     {
-      "id": "clu_0a6679ad9567",
-      "title": "New Defcon Badges Pack a Unique Open-Source Chip That Doubles as a Security Key",
-      "leadId": "sig_53c270a7f784",
+      "id": "clu_9bab71743ecf",
+      "title": "Explanation of INT8 ConvRot (FP8 is no longer needed)",
+      "leadId": "sig_b221075a181f",
       "memberIds": [
-        "sig_53c270a7f784"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-31T15:33:02Z",
-      "latestAt": "2026-07-31T15:33:02Z"
-    },
-    {
-      "id": "clu_7267efce0781",
-      "title": "The Billable Usage API: programmatic cost visibility for Cloudflare",
-      "leadId": "sig_fb1e9b75e4ab",
-      "memberIds": [
-        "sig_fb1e9b75e4ab"
+        "sig_b221075a181f"
       ],
       "tags": [],
       "sources": [
@@ -3416,9 +3467,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-08-03T17:18:06Z",
-      "latestAt": "2026-08-03T17:18:06Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-08-03T16:07:09Z",
+      "latestAt": "2026-08-03T16:07:09Z"
     },
     {
       "id": "clu_baf9116a796b",
@@ -3727,23 +3778,6 @@
       "latestAt": "2026-08-01T12:17:48Z"
     },
     {
-      "id": "clu_d67e292554a6",
-      "title": "200 Milliseconds",
-      "leadId": "sig_1a558122bc7c",
-      "memberIds": [
-        "sig_1a558122bc7c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-01T10:17:06Z",
-      "latestAt": "2026-08-01T10:17:06Z"
-    },
-    {
       "id": "clu_3453515660ae",
       "title": "What Liberal Arts Education Is for (2024)",
       "leadId": "sig_dccd08deab41",
@@ -3778,11 +3812,11 @@
       "latestAt": "2026-07-31T15:42:28Z"
     },
     {
-      "id": "clu_9bab71743ecf",
-      "title": "Explanation of INT8 ConvRot (FP8 is no longer needed)",
-      "leadId": "sig_b221075a181f",
+      "id": "clu_b443df65e461",
+      "title": "KisakCOD – open-source reimplementation of Call of Duty 4 Multiplayer",
+      "leadId": "sig_01f3a7a3e540",
       "memberIds": [
-        "sig_b221075a181f"
+        "sig_01f3a7a3e540"
       ],
       "tags": [],
       "sources": [
@@ -3790,9 +3824,26 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T16:07:09Z",
-      "latestAt": "2026-08-03T16:07:09Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-03T18:58:00Z",
+      "latestAt": "2026-08-03T18:58:00Z"
+    },
+    {
+      "id": "clu_ff2b6d9c652c",
+      "title": "ZX Spectrum System Tour: Sound",
+      "leadId": "sig_b4c07e919cf4",
+      "memberIds": [
+        "sig_b4c07e919cf4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-03T18:32:06Z",
+      "latestAt": "2026-08-03T18:32:06Z"
     },
     {
       "id": "clu_26bb10589329",
@@ -3977,7 +4028,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-07-31T21:08:05Z",
       "latestAt": "2026-07-31T21:08:05Z"
     },
@@ -4014,57 +4065,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-07-31T16:07:55Z",
       "latestAt": "2026-07-31T16:07:55Z"
-    },
-    {
-      "id": "clu_ee6967259186",
-      "title": "Make Everything to Markdown",
-      "leadId": "sig_d315dc3cf091",
-      "memberIds": [
-        "sig_d315dc3cf091"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-31T15:35:52Z",
-      "latestAt": "2026-07-31T15:35:52Z"
-    },
-    {
-      "id": "clu_fbb46b920127",
-      "title": "Where .env Went Wrong",
-      "leadId": "sig_4b0959309f86",
-      "memberIds": [
-        "sig_4b0959309f86"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-07-31T15:24:25Z",
-      "latestAt": "2026-07-31T15:24:25Z"
-    },
-    {
-      "id": "clu_ff2b6d9c652c",
-      "title": "ZX Spectrum System Tour: Sound",
-      "leadId": "sig_b4c07e919cf4",
-      "memberIds": [
-        "sig_b4c07e919cf4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-03T18:32:06Z",
-      "latestAt": "2026-08-03T18:32:06Z"
     },
     {
       "id": "clu_504ccadbdd69",
@@ -4368,7 +4368,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-08-01T15:15:51Z",
       "latestAt": "2026-08-01T15:15:51Z"
     }
