@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-08-03T15:11:16.088Z",
+  "updatedAt": "2026-08-03T16:04:37.574Z",
   "items": [
+    {
+      "id": "post_245c4c9942f7",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-03",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: MicroCodex Coding Agent – OpenAI/codex reimplemented in C++ <1MB binary",
+          "url": "https://github.com/paoloanzn/microcodex",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Node.js 2026-08-03 Node.js v26.6.0 (Current) Release",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.6.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Node.js 2026-08-03 Node.js v24.19.0 Krypton (LTS) Release",
+          "url": "https://github.com/nodejs/node/releases/tag/v24.19.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Prevent cognitive debt by manually retyping LLM-generated code",
+          "url": "https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Octane – React's programming model, compiled",
+          "url": "https://octanejs.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "My personal AI benchmark: \"Generate an SVG of a frog with a Habsburg jaw.\"",
+          "url": "https://frogs.vaguespac.es/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "javascript",
+        "llm",
+        "react",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 60 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, JavaScript, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: MicroCodex Coding Agent – OpenAI/codex reimplemented in C++ <1MB binary — 1 source, importance 0.77, on the AI coding tools, AI agents beat.",
+            "Node.js 2026-08-03 Node.js v26.6.0 (Current) Release — 1 source, importance 0.76, on the JavaScript beat.",
+            "Node.js 2026-08-03 Node.js v24.19.0 Krypton (LTS) Release — 1 source, importance 0.76, on the JavaScript beat.",
+            "Prevent cognitive debt by manually retyping LLM-generated code — 1 source, importance 0.63, on the LLMs beat.",
+            "Octane – React's programming model, compiled — 1 source, importance 0.61, on the React beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: MicroCodex Coding Agent – OpenAI/codex reimplemented in C++ <1MB binary",
+              "url": "https://github.com/paoloanzn/microcodex",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Node.js 2026-08-03 Node.js v26.6.0 (Current) Release",
+              "url": "https://github.com/nodejs/node/releases/tag/v26.6.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Node.js 2026-08-03 Node.js v24.19.0 Krypton (LTS) Release",
+              "url": "https://github.com/nodejs/node/releases/tag/v24.19.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Prevent cognitive debt by manually retyping LLM-generated code",
+              "url": "https://ankursethi.com/blog/prevent-cognitive-debt-by-manually-retyping-llm-generated-code",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Octane – React's programming model, compiled",
+              "url": "https://octanejs.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "My personal AI benchmark: \"Generate an SVG of a frog with a Habsburg jaw.\"",
+              "url": "https://frogs.vaguespac.es/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-03",
+      "createdAt": "2026-08-03T16:04:37.574Z",
+      "publishedAt": "2026-08-03T16:04:37.574Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0e6ad8c5d334",
       "type": "signal",
@@ -7048,60 +7164,6 @@
       "clusterId": "clu_bf61d7c95501",
       "createdAt": "2026-07-29T15:16:55.375Z",
       "publishedAt": "2026-07-29T15:16:55.376Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_88d62898a000",
-      "type": "signal",
-      "title": "Does Runtime Topology Context Improve LLM-Generated Kubernetes Security Patches?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Does Runtime Topology Context Improve LLM-Generated Kubernetes Security Patches?",
-          "url": "https://arxiv.org/abs/2607.25995v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Does Runtime Topology Context Improve LLM-Generated Kubernetes Security Patches?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Does Runtime Topology Context Improve LLM-Generated Kubernetes Security Patches?",
-              "url": "https://arxiv.org/abs/2607.25995v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2f0934257b9a",
-      "createdAt": "2026-07-29T12:12:37.375Z",
-      "publishedAt": "2026-07-29T12:12:37.375Z",
       "autoPublished": true
     }
   ]
