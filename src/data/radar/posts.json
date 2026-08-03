@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-08-03T16:04:37.574Z",
+  "updatedAt": "2026-08-03T18:01:01.902Z",
   "items": [
+    {
+      "id": "post_00c0a498854f",
+      "type": "signal",
+      "title": "Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
+          "url": "https://arcbox.dev/blog/unifi-pppoe-half-bridge-acceleration",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
+          "url": "https://news.ycombinator.com/item?id=49152871",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (57 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
+              "url": "https://arcbox.dev/blog/unifi-pppoe-half-bridge-acceleration",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
+              "url": "https://news.ycombinator.com/item?id=49152871",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_805fcca3b07b",
+      "createdAt": "2026-08-03T18:01:01.901Z",
+      "publishedAt": "2026-08-03T18:01:01.902Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_fb5cdab91613",
+      "type": "signal",
+      "title": "Show HN: Nightcrawler – A local AI pentesting agent running on a smartphone",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Nightcrawler – A local AI pentesting agent running on a smartphone",
+          "url": "https://github.com/garagehq/nightcrawler",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Nightcrawler – A local AI pentesting agent running on a smartphone",
+          "url": "https://news.ycombinator.com/item?id=49154127",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Nightcrawler – A local AI pentesting agent running on a smartphone”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (69 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Nightcrawler – A local AI pentesting agent running on a smartphone",
+              "url": "https://github.com/garagehq/nightcrawler",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Nightcrawler – A local AI pentesting agent running on a smartphone",
+              "url": "https://news.ycombinator.com/item?id=49154127",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6d9959c63ecc",
+      "createdAt": "2026-08-03T18:01:01.897Z",
+      "publishedAt": "2026-08-03T18:01:01.898Z",
+      "autoPublished": true
+    },
     {
       "id": "post_245c4c9942f7",
       "type": "briefing",
@@ -7053,117 +7175,6 @@
       "clusterId": "clu_5eb270234260",
       "createdAt": "2026-07-29T15:16:55.379Z",
       "publishedAt": "2026-07-29T15:16:55.379Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c53d85cd329c",
-      "type": "signal",
-      "title": "WorkSurface-Bench: Benchmarking Enterprise Agents on Multi-Surface Knowledge Routing",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "WorkSurface-Bench: Benchmarking Enterprise Agents on Multi-Surface Knowledge Routing",
-          "url": "https://arxiv.org/abs/2607.25765v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “WorkSurface-Bench: Benchmarking Enterprise Agents on Multi-Surface Knowledge Routing”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "WorkSurface-Bench: Benchmarking Enterprise Agents on Multi-Surface Knowledge Routing",
-              "url": "https://arxiv.org/abs/2607.25765v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ad759de2d2ff",
-      "createdAt": "2026-07-29T15:16:55.379Z",
-      "publishedAt": "2026-07-29T15:16:55.379Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_61b4bcf88351",
-      "type": "signal",
-      "title": "Lowering the implementation barrier of neutral-atom quantum computing with agentic workflows",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Lowering the implementation barrier of neutral-atom quantum computing with agentic workflows",
-          "url": "https://arxiv.org/abs/2607.25834v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Lowering the implementation barrier of neutral-atom quantum computing with agentic workflows”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Lowering the implementation barrier of neutral-atom quantum computing with agentic workflows",
-              "url": "https://arxiv.org/abs/2607.25834v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bf61d7c95501",
-      "createdAt": "2026-07-29T15:16:55.375Z",
-      "publishedAt": "2026-07-29T15:16:55.376Z",
       "autoPublished": true
     }
   ]
