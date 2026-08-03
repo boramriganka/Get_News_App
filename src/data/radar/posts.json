@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-02T23:07:16.646Z",
+  "updatedAt": "2026-08-03T00:08:45.015Z",
   "items": [
+    {
+      "id": "post_c3847d4bdf58",
+      "type": "signal",
+      "title": "Adding Go's Defer to the TypeScript Compiler",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "Adding Go's Defer to the TypeScript Compiler",
+          "url": "https://healeycodes.com/adding-defer-to-the-typescript-compiler",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Adding Go's Defer to the TypeScript Compiler",
+          "url": "https://news.ycombinator.com/item?id=49147853",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Adding Go's Defer to the TypeScript Compiler”. The radar grouped this as a single-source story from Hacker News on the TypeScript beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Adding Go's Defer to the TypeScript Compiler",
+              "url": "https://healeycodes.com/adding-defer-to-the-typescript-compiler",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Adding Go's Defer to the TypeScript Compiler",
+              "url": "https://news.ycombinator.com/item?id=49147853",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cf7221de503e",
+      "createdAt": "2026-08-03T00:08:45.011Z",
+      "publishedAt": "2026-08-03T00:08:45.012Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5be57d2853e5",
       "type": "signal",
@@ -7028,60 +7089,6 @@
       "clusterId": "clu_8c8a0c6555c6",
       "createdAt": "2026-07-29T06:41:34.871Z",
       "publishedAt": "2026-07-29T06:41:34.872Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7b57abe78aad",
-      "type": "signal",
-      "title": "Re-thinking Mammography Transfer Learning: The Dataset-Informed Transfer Learning (DITL) Framework for Breast Cancer Screening and Lesion Diagnosis",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Re-thinking Mammography Transfer Learning: The Dataset-Informed Transfer Learning (DITL) Framework for Breast Cancer Screening and Lesion Diagnosis",
-          "url": "https://arxiv.org/abs/2607.26043v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Re-thinking Mammography Transfer Learning: The Dataset-Informed Transfer Learning (DITL) Framework for Breast Cancer Screening and Lesion Diagnosis”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Re-thinking Mammography Transfer Learning: The Dataset-Informed Transfer Learning (DITL) Framework for Breast Cancer Screening and Lesion Diagnosis",
-              "url": "https://arxiv.org/abs/2607.26043v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_077bbc3b0083",
-      "createdAt": "2026-07-29T06:41:34.866Z",
-      "publishedAt": "2026-07-29T06:41:34.868Z",
       "autoPublished": true
     }
   ]
