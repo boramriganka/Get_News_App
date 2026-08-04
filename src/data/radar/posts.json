@@ -1,6 +1,159 @@
 {
-  "updatedAt": "2026-08-04T21:22:52.832Z",
+  "updatedAt": "2026-08-04T23:14:27.406Z",
   "items": [
+    {
+      "id": "post_2bb3321ceab8",
+      "type": "signal",
+      "title": "Skill packs are now available on skills.sh",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Skill packs are now available on skills.sh",
+          "url": "https://vercel.com/changelog/skill-packs-are-now-available",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Skill packs are now available on skills.sh”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Skill packs are now available on skills.sh",
+              "url": "https://vercel.com/changelog/skill-packs-are-now-available",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d3f659a1d099",
+      "createdAt": "2026-08-04T23:14:27.405Z",
+      "publishedAt": "2026-08-04T23:14:27.405Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6fc46102e561",
+      "type": "signal",
+      "title": "Benchmarking Sheaf Neural Networks for Inductive Tasks",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Benchmarking Sheaf Neural Networks for Inductive Tasks",
+          "url": "https://arxiv.org/abs/2608.02558v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Benchmarking Sheaf Neural Networks for Inductive Tasks”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Benchmarking Sheaf Neural Networks for Inductive Tasks",
+              "url": "https://arxiv.org/abs/2608.02558v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5e3254f38929",
+      "createdAt": "2026-08-04T23:14:27.405Z",
+      "publishedAt": "2026-08-04T23:14:27.406Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_bdba23f0edf8",
+      "type": "signal",
+      "title": "Vercel supports Next.js 16.3",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Vercel supports Next.js 16.3",
+          "url": "https://vercel.com/blog/vercel-supports-next-js-16-3",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "react"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Vercel supports Next.js 16.3”. The radar grouped this as a single-source story from Vercel Blog on the React beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Skim the linked notes against your component patterns and React version before adopting anything."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vercel supports Next.js 16.3",
+              "url": "https://vercel.com/blog/vercel-supports-next-js-16-3",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fdacbc5c0da7",
+      "createdAt": "2026-08-04T23:14:27.400Z",
+      "publishedAt": "2026-08-04T23:14:27.401Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a49cceb12d83",
       "type": "signal",
@@ -7069,168 +7222,6 @@
       "clusterId": "clu_40ccb45414e2",
       "createdAt": "2026-07-30T14:27:14.325Z",
       "publishedAt": "2026-07-30T14:27:14.325Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9274b62dc40d",
-      "type": "signal",
-      "title": "Vite v8.2.0",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.2.0",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.2.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.2.0",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.0",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_982615bdde2c",
-      "createdAt": "2026-07-30T14:27:14.320Z",
-      "publishedAt": "2026-07-30T14:27:14.321Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_831fe0fd30ae",
-      "type": "signal",
-      "title": "Linguistic Monoculture in LLM-Assisted Language Use",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Linguistic Monoculture in LLM-Assisted Language Use",
-          "url": "https://arxiv.org/abs/2607.27134v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Linguistic Monoculture in LLM-Assisted Language Use”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Linguistic Monoculture in LLM-Assisted Language Use",
-              "url": "https://arxiv.org/abs/2607.27134v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_73aa8b1ff8b4",
-      "createdAt": "2026-07-30T12:00:17.987Z",
-      "publishedAt": "2026-07-30T12:00:17.987Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8285612c3cc4",
-      "type": "signal",
-      "title": "Minimal Markovization via Stable Quotients in Holonomy-Cover Decision Processes",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Minimal Markovization via Stable Quotients in Holonomy-Cover Decision Processes",
-          "url": "https://arxiv.org/abs/2607.27132v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Minimal Markovization via Stable Quotients in Holonomy-Cover Decision Processes”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Minimal Markovization via Stable Quotients in Holonomy-Cover Decision Processes",
-              "url": "https://arxiv.org/abs/2607.27132v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ea93913db6f6",
-      "createdAt": "2026-07-30T12:00:17.987Z",
-      "publishedAt": "2026-07-30T12:00:17.987Z",
       "autoPublished": true
     }
   ]
