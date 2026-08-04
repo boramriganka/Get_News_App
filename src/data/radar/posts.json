@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-08-04T12:10:59.910Z",
+  "updatedAt": "2026-08-04T15:32:11.003Z",
   "items": [
+    {
+      "id": "post_d7343a1c8419",
+      "type": "signal",
+      "title": "AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling",
+          "url": "https://arxiv.org/abs/2608.02602v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AURORA-LM: Autoencoding Unified Representation for Continuous-Latent Diffusion Language Modeling",
+              "url": "https://arxiv.org/abs/2608.02602v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4b806015cf8a",
+      "createdAt": "2026-08-04T15:32:11.003Z",
+      "publishedAt": "2026-08-04T15:32:11.003Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1151878e77ae",
+      "type": "signal",
+      "title": "Give your eve agent a browser",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Give your eve agent a browser",
+          "url": "https://vercel.com/changelog/give-your-eve-agent-a-browser",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Give your eve agent a browser”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Give your eve agent a browser",
+              "url": "https://vercel.com/changelog/give-your-eve-agent-a-browser",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ca25470476d1",
+      "createdAt": "2026-08-04T15:32:11.001Z",
+      "publishedAt": "2026-08-04T15:32:11.003Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_93e17376e9fd",
+      "type": "signal",
+      "title": "Homebench – Benchmark local LLMs for speed, memory, and quality",
+      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
+      "sources": [
+        {
+          "title": "Homebench – Benchmark local LLMs for speed, memory, and quality",
+          "url": "https://github.com/david-g-3654/homebench",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Homebench – Benchmark local LLMs for speed, memory, and quality",
+          "url": "https://news.ycombinator.com/item?id=49166308",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Homebench – Benchmark local LLMs for speed, memory, and quality”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Homebench – Benchmark local LLMs for speed, memory, and quality",
+              "url": "https://github.com/david-g-3654/homebench",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Homebench – Benchmark local LLMs for speed, memory, and quality",
+              "url": "https://news.ycombinator.com/item?id=49166308",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f285bd879f97",
+      "createdAt": "2026-08-04T15:32:10.997Z",
+      "publishedAt": "2026-08-04T15:32:10.998Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7b1c5cf99e21",
       "type": "signal",
@@ -7025,159 +7191,6 @@
       "clusterId": "clu_76be98b29764",
       "createdAt": "2026-07-30T03:22:02.404Z",
       "publishedAt": "2026-07-30T03:22:02.405Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1da458fefe84",
-      "type": "signal",
-      "title": "Collaborative System Failure Prognostics via Federated Longitudinal-Survival Modeling",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Collaborative System Failure Prognostics via Federated Longitudinal-Survival Modeling",
-          "url": "https://arxiv.org/abs/2607.26038v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Collaborative System Failure Prognostics via Federated Longitudinal-Survival Modeling”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Collaborative System Failure Prognostics via Federated Longitudinal-Survival Modeling",
-              "url": "https://arxiv.org/abs/2607.26038v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e9e86f3089a2",
-      "createdAt": "2026-07-30T00:07:00.900Z",
-      "publishedAt": "2026-07-30T00:07:00.900Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8e14539a200f",
-      "type": "signal",
-      "title": "Falling Behind Drives Unsafe Development in an Idealised AI Race Experiment",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Falling Behind Drives Unsafe Development in an Idealised AI Race Experiment",
-          "url": "https://arxiv.org/abs/2607.26034v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Falling Behind Drives Unsafe Development in an Idealised AI Race Experiment”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Falling Behind Drives Unsafe Development in an Idealised AI Race Experiment",
-              "url": "https://arxiv.org/abs/2607.26034v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a07357085d2e",
-      "createdAt": "2026-07-30T00:07:00.900Z",
-      "publishedAt": "2026-07-30T00:07:00.901Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6b0bce5e0eea",
-      "type": "signal",
-      "title": "Reinformed Dreamer: An Asymmetric World Model Efficiently Trained through Latent Guidance",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Reinformed Dreamer: An Asymmetric World Model Efficiently Trained through Latent Guidance",
-          "url": "https://arxiv.org/abs/2607.26040v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Reinformed Dreamer: An Asymmetric World Model Efficiently Trained through Latent Guidance”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Reinformed Dreamer: An Asymmetric World Model Efficiently Trained through Latent Guidance",
-              "url": "https://arxiv.org/abs/2607.26040v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6f29b32c33b3",
-      "createdAt": "2026-07-30T00:07:00.896Z",
-      "publishedAt": "2026-07-30T00:07:00.897Z",
       "autoPublished": true
     }
   ]
