@@ -1,6 +1,184 @@
 {
-  "updatedAt": "2026-08-04T09:45:30.626Z",
+  "updatedAt": "2026-08-04T12:10:59.910Z",
   "items": [
+    {
+      "id": "post_7b1c5cf99e21",
+      "type": "signal",
+      "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
+          "url": "https://arxiv.org/abs/2608.02508v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
+              "url": "https://arxiv.org/abs/2608.02508v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ce096dda5ebb",
+      "createdAt": "2026-08-04T12:10:59.909Z",
+      "publishedAt": "2026-08-04T12:10:59.909Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a44de46d858e",
+      "type": "signal",
+      "title": "You don't need React: creating a minimal UI library in Vanilla JavaScript",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "You don't need React: creating a minimal UI library in Vanilla JavaScript",
+          "url": "https://pedroth.github.io/?p=post%2FNoNeedReact",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: You don't need React: creating a minimal UI library in Vanilla JavaScript",
+          "url": "https://news.ycombinator.com/item?id=49165665",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "react",
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “You don't need React: creating a minimal UI library in Vanilla JavaScript”. The radar grouped this as a single-source story from Hacker News on the React, JavaScript beat. It is drawing attention on Hacker News (68 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift.",
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "You don't need React: creating a minimal UI library in Vanilla JavaScript",
+              "url": "https://pedroth.github.io/?p=post%2FNoNeedReact",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: You don't need React: creating a minimal UI library in Vanilla JavaScript",
+              "url": "https://news.ycombinator.com/item?id=49165665",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4c49599ab4c7",
+      "createdAt": "2026-08-04T12:10:59.909Z",
+      "publishedAt": "2026-08-04T12:10:59.909Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_314a8aa944cc",
+      "type": "signal",
+      "title": "LiveMem: Maintaining Memory State Continuity in Long-Running LLM Inference",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "LiveMem: Maintaining Memory State Continuity in Long-Running LLM Inference",
+          "url": "https://arxiv.org/abs/2608.02515v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “LiveMem: Maintaining Memory State Continuity in Long-Running LLM Inference”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LiveMem: Maintaining Memory State Continuity in Long-Running LLM Inference",
+              "url": "https://arxiv.org/abs/2608.02515v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_727a47097c70",
+      "createdAt": "2026-08-04T12:10:59.903Z",
+      "publishedAt": "2026-08-04T12:10:59.905Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b6c985ea9c6b",
       "type": "signal",
@@ -7000,159 +7178,6 @@
       "clusterId": "clu_6f29b32c33b3",
       "createdAt": "2026-07-30T00:07:00.896Z",
       "publishedAt": "2026-07-30T00:07:00.897Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6cb55f884fac",
-      "type": "signal",
-      "title": "Spend Experts Where You Are Unsure: Confidence-Adaptive Routing for Mixture-of-Experts LoRA",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Spend Experts Where You Are Unsure: Confidence-Adaptive Routing for Mixture-of-Experts LoRA",
-          "url": "https://arxiv.org/abs/2607.26052v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Spend Experts Where You Are Unsure: Confidence-Adaptive Routing for Mixture-of-Experts LoRA”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Spend Experts Where You Are Unsure: Confidence-Adaptive Routing for Mixture-of-Experts LoRA",
-              "url": "https://arxiv.org/abs/2607.26052v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_19e4106345fb",
-      "createdAt": "2026-07-29T22:10:46.835Z",
-      "publishedAt": "2026-07-29T22:10:46.835Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9efcabe134cf",
-      "type": "signal",
-      "title": "$π\\mathbf{R}^2$: Reactive Real-time Flow Policies",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "$π\\mathbf{R}^2$: Reactive Real-time Flow Policies",
-          "url": "https://arxiv.org/abs/2607.26055v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “$π\\mathbf{R}^2$: Reactive Real-time Flow Policies”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "$π\\mathbf{R}^2$: Reactive Real-time Flow Policies",
-              "url": "https://arxiv.org/abs/2607.26055v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_571d93e7c4d0",
-      "createdAt": "2026-07-29T22:10:46.834Z",
-      "publishedAt": "2026-07-29T22:10:46.835Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b6bdcc1b4d61",
-      "type": "signal",
-      "title": "Pass the Baton: Trajectory-Relayed On-Policy Distillation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Pass the Baton: Trajectory-Relayed On-Policy Distillation",
-          "url": "https://arxiv.org/abs/2607.26057v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Pass the Baton: Trajectory-Relayed On-Policy Distillation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Pass the Baton: Trajectory-Relayed On-Policy Distillation",
-              "url": "https://arxiv.org/abs/2607.26057v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5c1a55ebb6a9",
-      "createdAt": "2026-07-29T22:10:46.829Z",
-      "publishedAt": "2026-07-29T22:10:46.830Z",
       "autoPublished": true
     }
   ]
