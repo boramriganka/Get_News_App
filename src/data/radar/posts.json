@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-08-03T23:15:13.845Z",
+  "updatedAt": "2026-08-04T03:31:10.552Z",
   "items": [
+    {
+      "id": "post_c4fe47fed89b",
+      "type": "signal",
+      "title": "Frame selection is the whole game: notes on making LLMs watch video",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Frame selection is the whole game: notes on making LLMs watch video",
+          "url": "https://leoaido.com/how-llms-watch-video",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Frame selection is the whole game: notes on making LLMs watch video",
+          "url": "https://news.ycombinator.com/item?id=49155555",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Frame selection is the whole game: notes on making LLMs watch video”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Frame selection is the whole game: notes on making LLMs watch video",
+              "url": "https://leoaido.com/how-llms-watch-video",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Frame selection is the whole game: notes on making LLMs watch video",
+              "url": "https://news.ycombinator.com/item?id=49155555",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bad039b3ca8c",
+      "createdAt": "2026-08-04T03:31:10.548Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"election\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_17074f050915",
       "type": "signal",
@@ -7079,60 +7142,6 @@
       "clusterId": "clu_0cabf81a1153",
       "createdAt": "2026-07-29T19:38:39.967Z",
       "publishedAt": "2026-07-29T19:38:39.968Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7a97cbf6dfa2",
-      "type": "signal",
-      "title": "Nudging Sustainable Choices through LLM-Generated Recommendation Explanations",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Nudging Sustainable Choices through LLM-Generated Recommendation Explanations",
-          "url": "https://arxiv.org/abs/2607.25726v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Nudging Sustainable Choices through LLM-Generated Recommendation Explanations”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Nudging Sustainable Choices through LLM-Generated Recommendation Explanations",
-              "url": "https://arxiv.org/abs/2607.25726v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_728a6740ea0f",
-      "createdAt": "2026-07-29T17:24:26.406Z",
-      "publishedAt": "2026-07-29T17:24:26.406Z",
       "autoPublished": true
     }
   ]
