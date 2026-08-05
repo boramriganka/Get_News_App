@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-05T18:27:17.698Z",
+  "updatedAt": "2026-08-05T20:13:31.128Z",
   "items": [
     {
       "id": "clu_59c7f52cf689",
@@ -664,7 +664,7 @@
       ],
       "size": 1,
       "importance": 0.8,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-03T16:32:06Z",
       "latestAt": "2026-08-03T16:32:06Z"
     },
@@ -725,7 +725,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.77,
+      "importance": 0.78,
       "novelty": 0.67,
       "firstSeenAt": "2026-08-05T16:47:15Z",
       "latestAt": "2026-08-05T16:47:15Z"
@@ -821,7 +821,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-05T04:00:00.000Z",
       "latestAt": "2026-08-05T04:00:00.000Z"
     },
@@ -1438,8 +1438,7 @@
       "title": "How Factory scaled its cloud backend to tens of millions of daily requests on Vercel",
       "leadId": "sig_0da67e751471",
       "memberIds": [
-        "sig_0da67e751471",
-        "sig_975cd39dd0cd"
+        "sig_0da67e751471"
       ],
       "tags": [
         "dev-productivity"
@@ -1447,11 +1446,68 @@
       "sources": [
         "vercel-blog"
       ],
-      "size": 2,
+      "size": 1,
       "importance": 0.64,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-03T04:00:00.000Z",
       "latestAt": "2026-08-03T04:00:00.000Z"
+    },
+    {
+      "id": "clu_d273ce4e7d92",
+      "title": "Born Against, or why hobby programming communities are against LLM usage",
+      "leadId": "sig_6437fe73ae85",
+      "memberIds": [
+        "sig_6437fe73ae85"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-05T18:37:49Z",
+      "latestAt": "2026-08-05T18:37:49Z"
+    },
+    {
+      "id": "clu_e5d0c270a049",
+      "title": "Beating GPT-5.6 Sol on retrieval with 100x cheaper open models",
+      "leadId": "sig_9c5366ef67eb",
+      "memberIds": [
+        "sig_9c5366ef67eb"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-05T18:18:56Z",
+      "latestAt": "2026-08-05T18:18:56Z"
+    },
+    {
+      "id": "clu_cfd41bda5e13",
+      "title": "Building an Advanced Agentic Harness",
+      "leadId": "sig_212cb58680f5",
+      "memberIds": [
+        "sig_212cb58680f5"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-05T13:54:12Z",
+      "latestAt": "2026-08-05T13:54:12Z"
     },
     {
       "id": "clu_3a9e8ac4d58d",
@@ -1506,7 +1562,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.82,
+      "novelty": 0.87,
       "firstSeenAt": "2026-08-03T11:06:15Z",
       "latestAt": "2026-08-03T11:06:15Z"
     },
@@ -1528,25 +1584,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-03T08:04:04Z",
       "latestAt": "2026-08-03T08:04:04Z"
-    },
-    {
-      "id": "clu_cfd41bda5e13",
-      "title": "Building an Advanced Agentic Harness",
-      "leadId": "sig_212cb58680f5",
-      "memberIds": [
-        "sig_212cb58680f5"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-05T13:54:12Z",
-      "latestAt": "2026-08-05T13:54:12Z"
     },
     {
       "id": "clu_9f5fb3ef5de1",
@@ -1604,6 +1641,25 @@
       "novelty": 0.78,
       "firstSeenAt": "2026-08-04T18:36:02Z",
       "latestAt": "2026-08-04T18:36:02Z"
+    },
+    {
+      "id": "clu_b45fee33c305",
+      "title": "Sula: A Gemini protocol server written in Scryer Prolog",
+      "leadId": "sig_090232f212d5",
+      "memberIds": [
+        "sig_090232f212d5"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-05T18:52:58Z",
+      "latestAt": "2026-08-05T18:52:58Z"
     },
     {
       "id": "clu_e681801cf1d8",
@@ -1715,7 +1771,7 @@
       ],
       "size": 1,
       "importance": 0.56,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-08-03T08:34:24Z",
       "latestAt": "2026-08-03T08:34:24Z"
     },
@@ -1805,6 +1861,23 @@
       "latestAt": "2026-08-05T00:00:00.000Z"
     },
     {
+      "id": "clu_f9230cb7dbbe",
+      "title": "Vercel Sandbox now supports 10,000 concurrent sandboxes and 5,000 vCPUs per minute",
+      "leadId": "sig_3cc3940dd568",
+      "memberIds": [
+        "sig_3cc3940dd568"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-08-05T00:00:00.000Z",
+      "latestAt": "2026-08-05T00:00:00.000Z"
+    },
+    {
       "id": "clu_ca7372a9aede",
       "title": "Deploys are now up to 33% faster for apps with many ISR pages",
       "leadId": "sig_d967e4e7208f",
@@ -1851,26 +1924,9 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-03T17:00:00.000Z",
       "latestAt": "2026-08-03T17:00:00.000Z"
-    },
-    {
-      "id": "clu_985e7641223a",
-      "title": "Share Vercel Container Registry repositories across teams",
-      "leadId": "sig_bd54a38b2338",
-      "memberIds": [
-        "sig_bd54a38b2338"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T00:00:00.000Z",
-      "latestAt": "2026-08-03T00:00:00.000Z"
     },
     {
       "id": "clu_3dce0c76fd32",
@@ -1907,23 +1963,6 @@
       "latestAt": "2026-08-03T06:28:01Z"
     },
     {
-      "id": "clu_98011bd3888d",
-      "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
-      "leadId": "sig_f1afe25775a0",
-      "memberIds": [
-        "sig_f1afe25775a0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T02:16:09Z",
-      "latestAt": "2026-08-03T02:16:09Z"
-    },
-    {
       "id": "clu_e4652e13356a",
       "title": "Show HN: Simple algorithm and color space to generate diverse skin tones",
       "leadId": "sig_b66027d84cb1",
@@ -1936,7 +1975,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-08-04T15:16:22Z",
       "latestAt": "2026-08-04T15:16:22Z"
     },
@@ -2024,6 +2063,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-03T11:28:54Z",
       "latestAt": "2026-08-03T11:28:54Z"
+    },
+    {
+      "id": "clu_a4f6f6f84805",
+      "title": "Discovery Loop",
+      "leadId": "sig_77585261d12a",
+      "memberIds": [
+        "sig_77585261d12a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-05T16:19:44Z",
+      "latestAt": "2026-08-05T16:19:44Z"
     },
     {
       "id": "clu_811ee920b42f",
@@ -2196,11 +2252,11 @@
       "latestAt": "2026-08-03T06:00:14Z"
     },
     {
-      "id": "clu_a4f6f6f84805",
-      "title": "Discovery Loop",
-      "leadId": "sig_77585261d12a",
+      "id": "clu_c24f04f1f407",
+      "title": "The next chapter of our AI momentum",
+      "leadId": "sig_3c448b53afec",
       "memberIds": [
-        "sig_77585261d12a"
+        "sig_3c448b53afec"
       ],
       "tags": [],
       "sources": [
@@ -2208,9 +2264,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-05T16:19:44Z",
-      "latestAt": "2026-08-05T16:19:44Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-05T16:05:31Z",
+      "latestAt": "2026-08-05T16:05:31Z"
     },
     {
       "id": "clu_6e84908a8633",
@@ -2446,7 +2502,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.85,
+      "novelty": 0.88,
       "firstSeenAt": "2026-08-03T16:54:15Z",
       "latestAt": "2026-08-03T16:54:15Z"
     },
@@ -2519,23 +2575,6 @@
       "latestAt": "2026-08-03T06:42:00Z"
     },
     {
-      "id": "clu_c6a65a22d2d0",
-      "title": "Show HN: Isopolis – Isometric pixel map of SF",
-      "leadId": "sig_37212835e9a4",
-      "memberIds": [
-        "sig_37212835e9a4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-08-03T00:46:38Z",
-      "latestAt": "2026-08-03T00:46:38Z"
-    },
-    {
       "id": "clu_00f9068263ad",
       "title": "Google DeepMind CEO Demis Hassabis is stepping down",
       "leadId": "sig_e24af488b820",
@@ -2602,6 +2641,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-08-05T14:38:13Z",
       "latestAt": "2026-08-05T14:38:13Z"
+    },
+    {
+      "id": "clu_1759213e6cf5",
+      "title": "Aristotle quotes on virtue, knowledge, and happiness",
+      "leadId": "sig_4e5884f7e439",
+      "memberIds": [
+        "sig_4e5884f7e439"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-05T14:06:39Z",
+      "latestAt": "2026-08-05T14:06:39Z"
     },
     {
       "id": "clu_c8bebc5c8544",
@@ -2718,7 +2774,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-04T05:32:13Z",
       "latestAt": "2026-08-04T05:32:13Z"
     },
@@ -2770,7 +2826,7 @@
       ],
       "size": 2,
       "importance": 0.32,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-03T15:00:54Z",
       "latestAt": "2026-08-03T15:00:54Z"
     },
@@ -2792,28 +2848,11 @@
       "latestAt": "2026-08-03T11:16:33Z"
     },
     {
-      "id": "clu_7f02c93d5519",
-      "title": "Show HN: ssh ssh.place",
-      "leadId": "sig_a864303496df",
+      "id": "clu_a63d67101873",
+      "title": "Zed DeltaDB",
+      "leadId": "sig_872a55e4ad43",
       "memberIds": [
-        "sig_a864303496df"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T00:23:21Z",
-      "latestAt": "2026-08-03T00:23:21Z"
-    },
-    {
-      "id": "clu_c24f04f1f407",
-      "title": "The next chapter of our AI momentum",
-      "leadId": "sig_3c448b53afec",
-      "memberIds": [
-        "sig_3c448b53afec"
+        "sig_872a55e4ad43"
       ],
       "tags": [],
       "sources": [
@@ -2821,9 +2860,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-05T16:05:31Z",
-      "latestAt": "2026-08-05T16:05:31Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-08-05T18:52:54Z",
+      "latestAt": "2026-08-05T18:52:54Z"
     },
     {
       "id": "clu_88166b4595b7",
@@ -2843,6 +2882,23 @@
       "latestAt": "2026-08-05T16:04:33Z"
     },
     {
+      "id": "clu_2289636f354b",
+      "title": "The Valley of Webhooks",
+      "leadId": "sig_27fc856f5198",
+      "memberIds": [
+        "sig_27fc856f5198"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-05T15:22:06Z",
+      "latestAt": "2026-08-05T15:22:06Z"
+    },
+    {
       "id": "clu_74d2c18be7ca",
       "title": "Oracle Just Halved Its Always Free ARM Limits",
       "leadId": "sig_92a784d00a77",
@@ -2858,23 +2914,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-05T14:46:36Z",
       "latestAt": "2026-08-05T14:46:36Z"
-    },
-    {
-      "id": "clu_1759213e6cf5",
-      "title": "Aristotle quotes on virtue, knowledge, and happiness",
-      "leadId": "sig_4e5884f7e439",
-      "memberIds": [
-        "sig_4e5884f7e439"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-05T14:06:39Z",
-      "latestAt": "2026-08-05T14:06:39Z"
     },
     {
       "id": "clu_151bfc6b4dbd",
@@ -2894,6 +2933,23 @@
       "latestAt": "2026-08-05T14:04:06Z"
     },
     {
+      "id": "clu_840f7ce65950",
+      "title": "The Entropy of a Markov Chain",
+      "leadId": "sig_56a944560582",
+      "memberIds": [
+        "sig_56a944560582"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-05T14:00:10Z",
+      "latestAt": "2026-08-05T14:00:10Z"
+    },
+    {
       "id": "clu_67181cfc559b",
       "title": "Helsinki Hacker News Meetup",
       "leadId": "sig_23670d9bbdd9",
@@ -2909,6 +2965,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-05T09:15:33Z",
       "latestAt": "2026-08-05T09:15:33Z"
+    },
+    {
+      "id": "clu_24ab7dc3ed3b",
+      "title": "Western Sahara",
+      "leadId": "sig_cfd42ad5bb58",
+      "memberIds": [
+        "sig_cfd42ad5bb58"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-04T22:34:39Z",
+      "latestAt": "2026-08-04T22:34:39Z"
     },
     {
       "id": "clu_a0bcc747c610",
@@ -2991,7 +3064,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.8,
+      "novelty": 0.81,
       "firstSeenAt": "2026-08-04T11:17:57Z",
       "latestAt": "2026-08-04T11:17:57Z"
     },
@@ -3047,45 +3120,11 @@
       "latestAt": "2026-08-03T09:29:46Z"
     },
     {
-      "id": "clu_0600645d9171",
-      "title": "CP/M-386 – CP/M for 386 protected mode, derived from CP/M‑68K",
-      "leadId": "sig_6195dffb3d7c",
+      "id": "clu_201cf923edff",
+      "title": "Atlassian Rovo Exfiltrates Data, Bypassing Controls",
+      "leadId": "sig_06d0cdff5541",
       "memberIds": [
-        "sig_6195dffb3d7c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T00:38:10Z",
-      "latestAt": "2026-08-03T00:38:10Z"
-    },
-    {
-      "id": "clu_e806a6a4bdb5",
-      "title": "Why Book Corners won't sync contributions back to OpenStreetMap",
-      "leadId": "sig_f281ff6be498",
-      "memberIds": [
-        "sig_f281ff6be498"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T00:12:16Z",
-      "latestAt": "2026-08-03T00:12:16Z"
-    },
-    {
-      "id": "clu_2289636f354b",
-      "title": "The Valley of Webhooks",
-      "leadId": "sig_27fc856f5198",
-      "memberIds": [
-        "sig_27fc856f5198"
+        "sig_06d0cdff5541"
       ],
       "tags": [],
       "sources": [
@@ -3093,16 +3132,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-05T15:22:06Z",
-      "latestAt": "2026-08-05T15:22:06Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-05T17:23:25Z",
+      "latestAt": "2026-08-05T17:23:25Z"
     },
     {
-      "id": "clu_840f7ce65950",
-      "title": "The Entropy of a Markov Chain",
-      "leadId": "sig_56a944560582",
+      "id": "clu_ba2fdc1c8e37",
+      "title": "Celld: Self-hosted, distributed Durable Objects",
+      "leadId": "sig_b01a8b2e6bf9",
       "memberIds": [
-        "sig_56a944560582"
+        "sig_b01a8b2e6bf9"
       ],
       "tags": [],
       "sources": [
@@ -3110,9 +3149,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-05T14:00:10Z",
-      "latestAt": "2026-08-05T14:00:10Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-08-05T16:50:06Z",
+      "latestAt": "2026-08-05T16:50:06Z"
+    },
+    {
+      "id": "clu_80dfbf9b5e8d",
+      "title": "Rubin Observatory's first LSST Camera release: 500k galaxies in the COSMOS field",
+      "leadId": "sig_9c04767daae8",
+      "memberIds": [
+        "sig_9c04767daae8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-05T14:04:10Z",
+      "latestAt": "2026-08-05T14:04:10Z"
     },
     {
       "id": "clu_0b620cac3f1b",
@@ -3195,7 +3251,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-08-05T00:05:49Z",
       "latestAt": "2026-08-05T00:05:49Z"
     },
@@ -3217,23 +3273,6 @@
       "latestAt": "2026-08-05T00:02:40Z"
     },
     {
-      "id": "clu_24ab7dc3ed3b",
-      "title": "Western Sahara",
-      "leadId": "sig_cfd42ad5bb58",
-      "memberIds": [
-        "sig_cfd42ad5bb58"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-04T22:34:39Z",
-      "latestAt": "2026-08-04T22:34:39Z"
-    },
-    {
       "id": "clu_302309276be3",
       "title": "Hop.earth – OpenStreetMap based car racing game",
       "leadId": "sig_85b34720e45e",
@@ -3246,7 +3285,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-04T17:55:19Z",
       "latestAt": "2026-08-04T17:55:19Z"
     },
@@ -3365,7 +3404,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-03T16:51:51Z",
       "latestAt": "2026-08-03T16:51:51Z"
     },
@@ -3467,26 +3506,60 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-03T07:07:20Z",
       "latestAt": "2026-08-03T07:07:20Z"
     },
     {
-      "id": "clu_56591938e200",
-      "title": "Apple engineer says he was fired after refusing to send cust. device IDs to AT&T",
-      "leadId": "sig_f00574fc079f",
+      "id": "clu_139a0cef6437",
+      "title": "Meta Ran Ads That Contained AI-Generated Child Sexual Abuse Imagery",
+      "leadId": "sig_defd8a4d74dc",
       "memberIds": [
-        "sig_f00574fc079f"
+        "sig_defd8a4d74dc"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T03:00:52Z",
-      "latestAt": "2026-08-03T03:00:52Z"
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-05T19:47:26Z",
+      "latestAt": "2026-08-05T19:47:26Z"
+    },
+    {
+      "id": "clu_bdeaf1cd28fa",
+      "title": "Muse Code and Muse Spark 1.2",
+      "leadId": "sig_51d818462738",
+      "memberIds": [
+        "sig_51d818462738"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-05T19:15:52Z",
+      "latestAt": "2026-08-05T19:15:52Z"
+    },
+    {
+      "id": "clu_bcda1e98fc76",
+      "title": "Why I'm leaving OpenAI to build telepathy",
+      "leadId": "sig_6ce26ea215ef",
+      "memberIds": [
+        "sig_6ce26ea215ef"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-05T16:45:33Z",
+      "latestAt": "2026-08-05T16:45:33Z"
     },
     {
       "id": "clu_4dd1f9ff25b7",
@@ -3504,23 +3577,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-05T15:24:38Z",
       "latestAt": "2026-08-05T15:24:38Z"
-    },
-    {
-      "id": "clu_80dfbf9b5e8d",
-      "title": "Rubin Observatory's first LSST Camera release: 500k galaxies in the COSMOS field",
-      "leadId": "sig_9c04767daae8",
-      "memberIds": [
-        "sig_9c04767daae8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-05T14:04:10Z",
-      "latestAt": "2026-08-05T14:04:10Z"
     },
     {
       "id": "clu_7e6943856ca1",
@@ -3603,7 +3659,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.75,
+      "novelty": 0.83,
       "firstSeenAt": "2026-08-04T22:37:05Z",
       "latestAt": "2026-08-04T22:37:05Z"
     },
@@ -3880,6 +3936,57 @@
       "latestAt": "2026-08-03T06:17:53Z"
     },
     {
+      "id": "clu_774d170a424d",
+      "title": "Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence (2025)",
+      "leadId": "sig_1c979cd00903",
+      "memberIds": [
+        "sig_1c979cd00903"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-05T18:17:03Z",
+      "latestAt": "2026-08-05T18:17:03Z"
+    },
+    {
+      "id": "clu_94f5ef97ef29",
+      "title": "Phishers are hijacking legitimate cloud infrastructure",
+      "leadId": "sig_8e04a69d5eab",
+      "memberIds": [
+        "sig_8e04a69d5eab"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-05T17:20:25Z",
+      "latestAt": "2026-08-05T17:20:25Z"
+    },
+    {
+      "id": "clu_2dbd489f7b7e",
+      "title": "Stop sending me your errors",
+      "leadId": "sig_74c5a57e1a4d",
+      "memberIds": [
+        "sig_74c5a57e1a4d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-05T16:35:30Z",
+      "latestAt": "2026-08-05T16:35:30Z"
+    },
+    {
       "id": "clu_f232effb9e9a",
       "title": "Drone carrying explosive device causes disruption at major German airport",
       "leadId": "sig_c2ef7bbbc0a7",
@@ -3980,57 +4087,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-03T07:22:27Z",
       "latestAt": "2026-08-03T07:22:27Z"
-    },
-    {
-      "id": "clu_6e8c8951450f",
-      "title": "AI migrated legacy COBOL programs to Java, bugs included",
-      "leadId": "sig_a702bd373608",
-      "memberIds": [
-        "sig_a702bd373608"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T03:06:12Z",
-      "latestAt": "2026-08-03T03:06:12Z"
-    },
-    {
-      "id": "clu_cd0167b86d48",
-      "title": "RFC 9851: TLS 1.2 is in Feature Freeze",
-      "leadId": "sig_43248ccaed5d",
-      "memberIds": [
-        "sig_43248ccaed5d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-03T01:23:26Z",
-      "latestAt": "2026-08-03T01:23:26Z"
-    },
-    {
-      "id": "clu_bcda1e98fc76",
-      "title": "Why I'm leaving OpenAI to build telepathy",
-      "leadId": "sig_6ce26ea215ef",
-      "memberIds": [
-        "sig_6ce26ea215ef"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-05T16:45:33Z",
-      "latestAt": "2026-08-05T16:45:33Z"
     },
     {
       "id": "clu_f32d96eb8ae6",
@@ -4152,11 +4208,11 @@
       "latestAt": "2026-08-03T08:54:00Z"
     },
     {
-      "id": "clu_201cf923edff",
-      "title": "Atlassian Rovo Exfiltrates Data, Bypassing Controls",
-      "leadId": "sig_06d0cdff5541",
+      "id": "clu_195f13715b4f",
+      "title": "What happens if you put work into the second dimension?",
+      "leadId": "sig_c8c2c49a2749",
       "memberIds": [
-        "sig_06d0cdff5541"
+        "sig_c8c2c49a2749"
       ],
       "tags": [],
       "sources": [
@@ -4164,26 +4220,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-05T17:23:25Z",
-      "latestAt": "2026-08-05T17:23:25Z"
-    },
-    {
-      "id": "clu_94f5ef97ef29",
-      "title": "Phishers are hijacking legitimate cloud infrastructure",
-      "leadId": "sig_8e04a69d5eab",
-      "memberIds": [
-        "sig_8e04a69d5eab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-05T17:20:25Z",
-      "latestAt": "2026-08-05T17:20:25Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-05T18:39:31Z",
+      "latestAt": "2026-08-05T18:39:31Z"
     },
     {
       "id": "clu_cfc7d0d7c400",
@@ -4203,23 +4242,6 @@
       "latestAt": "2026-08-05T16:58:04Z"
     },
     {
-      "id": "clu_ba2fdc1c8e37",
-      "title": "Celld: Self-hosted, distributed Durable Objects",
-      "leadId": "sig_b01a8b2e6bf9",
-      "memberIds": [
-        "sig_b01a8b2e6bf9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-05T16:50:06Z",
-      "latestAt": "2026-08-05T16:50:06Z"
-    },
-    {
       "id": "clu_61f78dc80601",
       "title": "Show HN: Vocab Top – AI-powered vocabulary builder that helps you retain words",
       "leadId": "sig_d1a7d248aabf",
@@ -4232,7 +4254,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-08-05T14:06:20Z",
       "latestAt": "2026-08-05T14:06:20Z"
     },
@@ -4402,7 +4424,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.82,
+      "novelty": 0.87,
       "firstSeenAt": "2026-08-04T08:39:12Z",
       "latestAt": "2026-08-04T08:39:12Z"
     },
