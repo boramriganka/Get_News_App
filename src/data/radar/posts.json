@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-08-05T15:48:48.347Z",
+  "updatedAt": "2026-08-05T16:48:46.079Z",
   "items": [
+    {
+      "id": "post_ea24505217a5",
+      "type": "signal",
+      "title": "HalluTruthQA-4K: A Fine-Grained Corpus and Annotation Process for Arabic Hallucination Detection and Truth Verification",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "HalluTruthQA-4K: A Fine-Grained Corpus and Annotation Process for Arabic Hallucination Detection and Truth Verification",
+          "url": "https://arxiv.org/abs/2608.03966v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “HalluTruthQA-4K: A Fine-Grained Corpus and Annotation Process for Arabic Hallucination Detection and Truth Verification”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "HalluTruthQA-4K: A Fine-Grained Corpus and Annotation Process for Arabic Hallucination Detection and Truth Verification",
+              "url": "https://arxiv.org/abs/2608.03966v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c8d3e67aaf45",
+      "createdAt": "2026-08-05T16:48:46.078Z",
+      "publishedAt": "2026-08-05T16:48:46.078Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a264589c2659",
+      "type": "signal",
+      "title": "Separating quantum circuits from classical LLMs",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Separating quantum circuits from classical LLMs",
+          "url": "https://arxiv.org/abs/2608.03962v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Separating quantum circuits from classical LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Separating quantum circuits from classical LLMs",
+              "url": "https://arxiv.org/abs/2608.03962v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a69d502fb84e",
+      "createdAt": "2026-08-05T16:48:46.078Z",
+      "publishedAt": "2026-08-05T16:48:46.078Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d05bbe313dd7",
+      "type": "signal",
+      "title": "Vercel Sandbox now supports Devin Outposts",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Vercel Sandbox now supports Devin Outposts",
+          "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-devin-outposts",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Vercel Sandbox now supports Devin Outposts”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vercel Sandbox now supports Devin Outposts",
+              "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-devin-outposts",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_59c7f52cf689",
+      "createdAt": "2026-08-05T16:48:46.074Z",
+      "publishedAt": "2026-08-05T16:48:46.075Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3dc069ee2054",
       "type": "briefing",
@@ -6995,162 +7157,6 @@
       "clusterId": "clu_1180f085b699",
       "createdAt": "2026-07-31T04:32:53.137Z",
       "publishedAt": "2026-07-31T04:32:53.137Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cd5fc159c9b0",
-      "type": "signal",
-      "title": "ReToken: One Token to Improve Vision-Language Models for Visual Retrieval",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "ReToken: One Token to Improve Vision-Language Models for Visual Retrieval",
-          "url": "https://arxiv.org/abs/2607.28627v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ReToken: One Token to Improve Vision-Language Models for Visual Retrieval”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ReToken: One Token to Improve Vision-Language Models for Visual Retrieval",
-              "url": "https://arxiv.org/abs/2607.28627v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_88b2635d519a",
-      "createdAt": "2026-07-31T04:32:53.133Z",
-      "publishedAt": "2026-07-31T04:32:53.134Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_eb7cc1554483",
-      "type": "signal",
-      "title": "From Classification to Regression: Using a Fruitfly to Solve Equations",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "From Classification to Regression: Using a Fruitfly to Solve Equations",
-          "url": "https://arxiv.org/abs/2607.27196v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “From Classification to Regression: Using a Fruitfly to Solve Equations”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "From Classification to Regression: Using a Fruitfly to Solve Equations",
-              "url": "https://arxiv.org/abs/2607.27196v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4a6d4a26c2f9",
-      "createdAt": "2026-07-31T00:12:47.015Z",
-      "publishedAt": "2026-07-31T00:12:47.015Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7bb7c217fc98",
-      "type": "signal",
-      "title": "APEX-Accounting",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "APEX-Accounting",
-          "url": "https://arxiv.org/abs/2607.27189v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “APEX-Accounting”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "APEX-Accounting",
-              "url": "https://arxiv.org/abs/2607.27189v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0e4593a2922f",
-      "createdAt": "2026-07-31T00:12:47.015Z",
-      "publishedAt": "2026-07-31T00:12:47.016Z",
       "autoPublished": true
     }
   ]
