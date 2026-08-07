@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-08-07T13:26:02.461Z",
+  "updatedAt": "2026-08-07T14:34:27.542Z",
   "items": [
+    {
+      "id": "post_ee80e5d09a47",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-07",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "The Bitter Lesson of Tool Calling",
+          "url": "https://arxiv.org/abs/2608.06370v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games",
+          "url": "https://arxiv.org/abs/2608.06362v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Resourced Authority A Mechanism-Design Model for Participatory Governance of Deployed AI Agents",
+          "url": "https://arxiv.org/abs/2608.06353v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks",
+          "url": "https://arxiv.org/abs/2608.06352v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer",
+          "url": "https://arxiv.org/abs/2608.06347v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
+          "url": "https://arxiv.org/abs/2608.06346v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 62 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "The Bitter Lesson of Tool Calling — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Resourced Authority A Mechanism-Design Model for Participatory Governance of Deployed AI Agents — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Bitter Lesson of Tool Calling",
+              "url": "https://arxiv.org/abs/2608.06370v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games",
+              "url": "https://arxiv.org/abs/2608.06362v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Resourced Authority A Mechanism-Design Model for Participatory Governance of Deployed AI Agents",
+              "url": "https://arxiv.org/abs/2608.06353v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks",
+              "url": "https://arxiv.org/abs/2608.06352v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer",
+              "url": "https://arxiv.org/abs/2608.06347v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
+              "url": "https://arxiv.org/abs/2608.06346v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-07",
+      "createdAt": "2026-08-07T14:34:27.541Z",
+      "publishedAt": "2026-08-07T14:34:27.542Z",
+      "autoPublished": true
+    },
     {
       "id": "post_75d2f1b6e284",
       "type": "signal",
@@ -6857,87 +6971,6 @@
       "clusterId": "clu_c60a7e72b7d3",
       "createdAt": "2026-08-02T09:17:30.513Z",
       "publishedAt": "2026-08-02T09:17:30.514Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e1ee15b878f6",
-      "type": "signal",
-      "title": "Progressive Web Components",
-      "dek": "Signal note · 2 sources · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Elena, a library for building Progressive Web Components",
-          "url": "https://elenajs.com/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Elena, a library for building Progressive Web Components",
-          "url": "https://news.ycombinator.com/item?id=49109759",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Progressive Web Components",
-          "url": "https://arielsalminen.com/2026/progressive-web-components",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Progressive Web Components",
-          "url": "https://news.ycombinator.com/item?id=49121196",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Progressive Web Components”. The radar grouped this as 2 related items across 1 source on the Web platform beat. It is drawing attention on Hacker News (178 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check Baseline/interop status before shipping reliance on the new capability."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Elena, a library for building Progressive Web Components",
-              "url": "https://elenajs.com/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Elena, a library for building Progressive Web Components",
-              "url": "https://news.ycombinator.com/item?id=49109759",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Progressive Web Components",
-              "url": "https://arielsalminen.com/2026/progressive-web-components",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Progressive Web Components",
-              "url": "https://news.ycombinator.com/item?id=49121196",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0cab5ca18908",
-      "createdAt": "2026-08-02T09:17:30.509Z",
-      "publishedAt": "2026-08-02T09:17:30.510Z",
       "autoPublished": true
     }
   ]
