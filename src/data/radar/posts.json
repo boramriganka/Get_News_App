@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-08-07T05:47:41.219Z",
+  "updatedAt": "2026-08-07T07:37:31.396Z",
   "items": [
+    {
+      "id": "post_b99b84edeb15",
+      "type": "signal",
+      "title": "TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
+          "url": "https://arxiv.org/abs/2608.06346v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
+              "url": "https://arxiv.org/abs/2608.06346v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ddf33dc07317",
+      "createdAt": "2026-08-07T07:37:31.396Z",
+      "publishedAt": "2026-08-07T07:37:31.396Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e880f54f95b9",
+      "type": "signal",
+      "title": "RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer",
+          "url": "https://arxiv.org/abs/2608.06347v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "RP-OPSD: Reasoning-Pivot-Guided On-Policy Self-Distillation for Multilingual Reasoning Transfer",
+              "url": "https://arxiv.org/abs/2608.06347v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_89bcf88defbc",
+      "createdAt": "2026-08-07T07:37:31.395Z",
+      "publishedAt": "2026-08-07T07:37:31.396Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_5a098ad1ed22",
+      "type": "signal",
+      "title": "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks",
+          "url": "https://arxiv.org/abs/2608.06352v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks",
+              "url": "https://arxiv.org/abs/2608.06352v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_794ab2de0e64",
+      "createdAt": "2026-08-07T07:37:31.391Z",
+      "publishedAt": "2026-08-07T07:37:31.391Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ed9827e5f642",
       "type": "signal",
@@ -6898,209 +7064,6 @@
       "clusterId": "clu_dd338b848be8",
       "createdAt": "2026-08-01T13:47:30.006Z",
       "publishedAt": "2026-08-01T13:47:30.007Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_902b93f1d580",
-      "type": "signal",
-      "title": "DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-      "dek": "Signal note · 2 sources · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-          "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-ga",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-          "url": "https://news.ycombinator.com/item?id=49120299",
-          "source": "Hacker News"
-        },
-        {
-          "title": "DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-          "url": "https://artificialanalysis.ai/models/deepseek-v4-flash",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-          "url": "https://news.ycombinator.com/item?id=49120299",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis”. The radar grouped this as 2 related items across 1 source on the Frontend performance beat. It is drawing attention on Hacker News (520 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-              "url": "https://artificialanalysis.ai/models/deepseek-v4-flash-ga",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-              "url": "https://news.ycombinator.com/item?id=49120299",
-              "source": "Hacker News"
-            },
-            {
-              "title": "DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-              "url": "https://artificialanalysis.ai/models/deepseek-v4-flash",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: DeepSeek V4 Flash 0731 Intelligence, Performance and Price Analysis",
-              "url": "https://news.ycombinator.com/item?id=49120299",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_432633c09620",
-      "createdAt": "2026-08-01T11:31:27.204Z",
-      "publishedAt": "2026-08-01T11:31:27.204Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_821c5e85eb28",
-      "type": "signal",
-      "title": "Google fixed more Chrome bugs in June than over the past two years, thanks to AI",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Google fixed more Chrome bugs in June than over the past two years, thanks to AI",
-          "url": "https://blog.google/security/chrome-stronger-with-every-update",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Google fixed more Chrome bugs in June than over the past two years, thanks to AI",
-          "url": "https://news.ycombinator.com/item?id=49120097",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Google fixed more Chrome bugs in June than over the past two years, thanks to AI”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (523 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Google fixed more Chrome bugs in June than over the past two years, thanks to AI",
-              "url": "https://blog.google/security/chrome-stronger-with-every-update",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Google fixed more Chrome bugs in June than over the past two years, thanks to AI",
-              "url": "https://news.ycombinator.com/item?id=49120097",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cbe8bb7e01e4",
-      "createdAt": "2026-08-01T11:31:27.204Z",
-      "publishedAt": "2026-08-01T11:31:27.204Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_db0d14703bfa",
-      "type": "signal",
-      "title": "Show HN: What should the GUI for AI agents look like?",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: What should the GUI for AI agents look like?",
-          "url": "https://marbleos.com/demo",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: What should the GUI for AI agents look like?",
-          "url": "https://news.ycombinator.com/item?id=49119274",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: What should the GUI for AI agents look like?”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (89 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: What should the GUI for AI agents look like?",
-              "url": "https://marbleos.com/demo",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: What should the GUI for AI agents look like?",
-              "url": "https://news.ycombinator.com/item?id=49119274",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fa03734489b4",
-      "createdAt": "2026-08-01T11:31:27.196Z",
-      "publishedAt": "2026-08-01T11:31:27.197Z",
       "autoPublished": true
     }
   ]
