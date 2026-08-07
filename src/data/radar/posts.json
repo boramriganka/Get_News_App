@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-08-07T20:52:57.263Z",
+  "updatedAt": "2026-08-07T21:51:13.202Z",
   "items": [
+    {
+      "id": "post_1ed6de7c6014",
+      "type": "signal",
+      "title": "LLMs won't break symmetric crypto",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "LLMs won't break symmetric crypto",
+          "url": "https://www.bfswa.blog/p/llms-wont-break-symmetric-crypto",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: LLMs won't break symmetric crypto",
+          "url": "https://news.ycombinator.com/item?id=49191365",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “LLMs won't break symmetric crypto”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (48 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LLMs won't break symmetric crypto",
+              "url": "https://www.bfswa.blog/p/llms-wont-break-symmetric-crypto",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: LLMs won't break symmetric crypto",
+              "url": "https://news.ycombinator.com/item?id=49191365",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a2461db4d329",
+      "createdAt": "2026-08-07T21:51:13.202Z",
+      "publishedAt": "2026-08-07T21:51:13.202Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_dbc0562ef700",
+      "type": "signal",
+      "title": "The Claudyssey: A line-for-line translation of Homer's Odyssey by Claude Fable 5",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "The Claudyssey: A line-for-line translation of Homer's Odyssey by Claude Fable 5",
+          "url": "https://theclaudyssey.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The Claudyssey: A line-for-line translation of Homer's Odyssey by Claude Fable 5",
+          "url": "https://news.ycombinator.com/item?id=49213985",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The Claudyssey: A line-for-line translation of Homer's Odyssey by Claude Fable 5”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Claudyssey: A line-for-line translation of Homer's Odyssey by Claude Fable 5",
+              "url": "https://theclaudyssey.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The Claudyssey: A line-for-line translation of Homer's Odyssey by Claude Fable 5",
+              "url": "https://news.ycombinator.com/item?id=49213985",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_34ce374b5b99",
+      "createdAt": "2026-08-07T21:51:13.202Z",
+      "publishedAt": "2026-08-07T21:51:13.202Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_45e83e3083e2",
+      "type": "signal",
+      "title": "Databricks drove down AI coding spend 70%",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Databricks drove down AI coding spend 70%",
+          "url": "https://www.databricks.com/blog/managing-ai-coding-costs-scale",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Databricks drove down AI coding spend 70%",
+          "url": "https://news.ycombinator.com/item?id=49214468",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Databricks drove down AI coding spend 70%”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (112 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Databricks drove down AI coding spend 70%",
+              "url": "https://www.databricks.com/blog/managing-ai-coding-costs-scale",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Databricks drove down AI coding spend 70%",
+              "url": "https://news.ycombinator.com/item?id=49214468",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_25e8dffc843c",
+      "createdAt": "2026-08-07T21:51:13.197Z",
+      "publishedAt": "2026-08-07T21:51:13.199Z",
+      "autoPublished": true
+    },
     {
       "id": "post_bf91f6417d09",
       "type": "signal",
@@ -6595,192 +6778,6 @@
       "clusterId": "clu_23c60edeef3f",
       "createdAt": "2026-08-03T23:15:13.840Z",
       "publishedAt": "2026-08-03T23:15:13.840Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_89d809c9f7aa",
-      "type": "signal",
-      "title": "Show HN: Product analytics (and evals) for agent sessions on your MCP",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Product analytics (and evals) for agent sessions on your MCP",
-          "url": "https://armature.tech/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Product analytics (and evals) for agent sessions on your MCP",
-          "url": "https://news.ycombinator.com/item?id=49157807",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Product analytics (and evals) for agent sessions on your MCP”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (15 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Product analytics (and evals) for agent sessions on your MCP",
-              "url": "https://armature.tech/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Product analytics (and evals) for agent sessions on your MCP",
-              "url": "https://news.ycombinator.com/item?id=49157807",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f14da4f53b0e",
-      "createdAt": "2026-08-03T19:51:42.589Z",
-      "publishedAt": "2026-08-03T19:51:42.589Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2c5812415ad7",
-      "type": "signal",
-      "title": "Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents",
-      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
-      "sources": [
-        {
-          "title": "Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents",
-          "url": "https://hoplite.sh/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents",
-          "url": "https://news.ycombinator.com/item?id=49157997",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (20 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents",
-              "url": "https://hoplite.sh/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Launch HN: Hoplite (YC S26) – Effortlessly deploy cloud coding agents",
-              "url": "https://news.ycombinator.com/item?id=49157997",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_957b90819179",
-      "createdAt": "2026-08-03T19:51:42.585Z",
-      "publishedAt": "2026-08-03T19:51:42.587Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_00c0a498854f",
-      "type": "signal",
-      "title": "Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
-          "url": "https://arcbox.dev/blog/unifi-pppoe-half-bridge-acceleration",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
-          "url": "https://news.ycombinator.com/item?id=49152871",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (57 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
-              "url": "https://arcbox.dev/blog/unifi-pppoe-half-bridge-acceleration",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: We Fixed UniFi's Slow PPPoE Performance with PPPoE Half-Bridge",
-              "url": "https://news.ycombinator.com/item?id=49152871",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_805fcca3b07b",
-      "createdAt": "2026-08-03T18:01:01.901Z",
-      "publishedAt": "2026-08-03T18:01:01.902Z",
       "autoPublished": true
     }
   ]
