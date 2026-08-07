@@ -1,6 +1,178 @@
 {
-  "updatedAt": "2026-08-07T11:03:03.000Z",
+  "updatedAt": "2026-08-07T11:53:02.389Z",
   "items": [
+    {
+      "id": "post_33555c38d5d7",
+      "type": "signal",
+      "title": "NeSy-RAG: Neuro-Symbolic RAG for Explainable Question Answering",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "NeSy-RAG: Neuro-Symbolic RAG for Explainable Question Answering",
+          "url": "https://arxiv.org/abs/2608.06292v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “NeSy-RAG: Neuro-Symbolic RAG for Explainable Question Answering”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "NeSy-RAG: Neuro-Symbolic RAG for Explainable Question Answering",
+              "url": "https://arxiv.org/abs/2608.06292v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_89d23b7b3d9d",
+      "createdAt": "2026-08-07T11:53:02.388Z",
+      "publishedAt": "2026-08-07T11:53:02.388Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_0a43cb582b4d",
+      "type": "signal",
+      "title": "Ship Safe, an open source security scanner for coding agents",
+      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
+      "sources": [
+        {
+          "title": "Ship Safe, an open source security scanner for coding agents",
+          "url": "https://github.com/asamassekou10/ship-safe",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Ship Safe, an open source security scanner for coding agents",
+          "url": "https://news.ycombinator.com/item?id=49192277",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ship Safe, an open source security scanner for coding agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ship Safe, an open source security scanner for coding agents",
+              "url": "https://github.com/asamassekou10/ship-safe",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Ship Safe, an open source security scanner for coding agents",
+              "url": "https://news.ycombinator.com/item?id=49192277",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_13aaaf3e5071",
+      "createdAt": "2026-08-07T11:53:02.388Z",
+      "publishedAt": "2026-08-07T11:53:02.389Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3c4633884235",
+      "type": "signal",
+      "title": "QuanTiMedAI: Quantum-Enhanced Time-Series Model guided by Agentic AI for Cardiac Arrest Mortality Prediction",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "QuanTiMedAI: Quantum-Enhanced Time-Series Model guided by Agentic AI for Cardiac Arrest Mortality Prediction",
+          "url": "https://arxiv.org/abs/2608.06294v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “QuanTiMedAI: Quantum-Enhanced Time-Series Model guided by Agentic AI for Cardiac Arrest Mortality Prediction”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "QuanTiMedAI: Quantum-Enhanced Time-Series Model guided by Agentic AI for Cardiac Arrest Mortality Prediction",
+              "url": "https://arxiv.org/abs/2608.06294v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6de9b284a9b9",
+      "createdAt": "2026-08-07T11:53:02.384Z",
+      "publishedAt": "2026-08-07T11:53:02.385Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d31c4c8999a6",
       "type": "signal",
@@ -6789,189 +6961,6 @@
       "clusterId": "clu_706a21cae663",
       "createdAt": "2026-08-02T03:49:00.075Z",
       "publishedAt": "2026-08-02T03:49:00.076Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_bfcc3091fcaa",
-      "type": "signal",
-      "title": "Just brute force your embeddings",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Just brute force your embeddings",
-          "url": "https://softwaredoug.com/blog/2026/07/29/just-brute-force-embeddings",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Just brute force your embeddings",
-          "url": "https://news.ycombinator.com/item?id=49119065",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Just brute force your embeddings”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (13 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Just brute force your embeddings",
-              "url": "https://softwaredoug.com/blog/2026/07/29/just-brute-force-embeddings",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Just brute force your embeddings",
-              "url": "https://news.ycombinator.com/item?id=49119065",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a62805ee5339",
-      "createdAt": "2026-08-01T17:10:36.007Z",
-      "publishedAt": "2026-08-01T17:10:36.007Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6ffb6f3ba3fc",
-      "type": "signal",
-      "title": "Cursor removed cost information from the usage page and CSV export",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "Cursor removed cost information from the usage page and CSV export",
-          "url": "https://forum.cursor.com/t/usage-page-to-token-amount-what/167153",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Cursor removed cost information from the usage page and CSV export",
-          "url": "https://news.ycombinator.com/item?id=49135257",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Cursor removed cost information from the usage page and CSV export”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (29 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Cursor removed cost information from the usage page and CSV export",
-              "url": "https://forum.cursor.com/t/usage-page-to-token-amount-what/167153",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Cursor removed cost information from the usage page and CSV export",
-              "url": "https://news.ycombinator.com/item?id=49135257",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_765ee5df259c",
-      "createdAt": "2026-08-01T17:10:36.002Z",
-      "publishedAt": "2026-08-01T17:10:36.004Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_355be42023db",
-      "type": "signal",
-      "title": "The Maxwell Conjecture Is False (GPT 5.6 Sol)",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "The Maxwell Conjecture Is False (GPT 5.6 Sol)",
-          "url": "https://arxiv.org/abs/2607.27197",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: The Maxwell Conjecture Is False (GPT 5.6 Sol)",
-          "url": "https://news.ycombinator.com/item?id=49121868",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “The Maxwell Conjecture Is False (GPT 5.6 Sol)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Maxwell Conjecture Is False (GPT 5.6 Sol)",
-              "url": "https://arxiv.org/abs/2607.27197",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: The Maxwell Conjecture Is False (GPT 5.6 Sol)",
-              "url": "https://news.ycombinator.com/item?id=49121868",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3454c037fa7b",
-      "createdAt": "2026-08-01T15:12:17.886Z",
-      "publishedAt": "2026-08-01T15:12:17.886Z",
       "autoPublished": true
     }
   ]
