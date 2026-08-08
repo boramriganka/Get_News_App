@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-08T02:15:21.703Z",
+  "updatedAt": "2026-08-08T13:54:00.089Z",
   "items": [
+    {
+      "id": "post_cc72584121a6",
+      "type": "signal",
+      "title": "The CPU is back: Rethinking the CPU-GPU split for LLM inference",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "The CPU is back: Rethinking the CPU-GPU split for LLM inference",
+          "url": "https://www.redhat.com/en/blog/cpu-back-rethinking-cpu-gpu-split-llm-inference",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The CPU is back: Rethinking the CPU-GPU split for LLM inference",
+          "url": "https://news.ycombinator.com/item?id=49221089",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The CPU is back: Rethinking the CPU-GPU split for LLM inference”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (28 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The CPU is back: Rethinking the CPU-GPU split for LLM inference",
+              "url": "https://www.redhat.com/en/blog/cpu-back-rethinking-cpu-gpu-split-llm-inference",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The CPU is back: Rethinking the CPU-GPU split for LLM inference",
+              "url": "https://news.ycombinator.com/item?id=49221089",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0422d0747a62",
+      "createdAt": "2026-08-08T13:54:00.084Z",
+      "publishedAt": "2026-08-08T13:54:00.085Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2a4687d7b0ef",
       "type": "signal",
@@ -6721,60 +6782,6 @@
       "clusterId": "clu_d33d0733b436",
       "createdAt": "2026-08-04T06:37:06.389Z",
       "publishedAt": "2026-08-04T06:37:06.389Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_73d2869335ee",
-      "type": "signal",
-      "title": "GradCuit: Credit-Assigned Gradient Flow Enables Robust and Interpretable Test-Time Latent Reasoning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "GradCuit: Credit-Assigned Gradient Flow Enables Robust and Interpretable Test-Time Latent Reasoning",
-          "url": "https://arxiv.org/abs/2608.02585v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “GradCuit: Credit-Assigned Gradient Flow Enables Robust and Interpretable Test-Time Latent Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GradCuit: Credit-Assigned Gradient Flow Enables Robust and Interpretable Test-Time Latent Reasoning",
-              "url": "https://arxiv.org/abs/2608.02585v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1fd40bb3e07e",
-      "createdAt": "2026-08-04T06:37:06.384Z",
-      "publishedAt": "2026-08-04T06:37:06.385Z",
       "autoPublished": true
     }
   ]
