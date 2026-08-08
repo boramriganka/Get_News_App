@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-08T15:39:01.380Z",
+  "updatedAt": "2026-08-08T19:38:21.115Z",
   "items": [
+    {
+      "id": "post_8e613132e31c",
+      "type": "signal",
+      "title": "Can Intel finally beat ARM on performance per Watt?",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "Can Intel finally beat ARM on performance per Watt?",
+          "url": "https://hackaday.com/2026/08/08/want-energy-efficiency-dude-youre-getting-a-dell",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Can Intel finally beat ARM on performance per Watt?",
+          "url": "https://news.ycombinator.com/item?id=49223079",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Can Intel finally beat ARM on performance per Watt?”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (31 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Can Intel finally beat ARM on performance per Watt?",
+              "url": "https://hackaday.com/2026/08/08/want-energy-efficiency-dude-youre-getting-a-dell",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Can Intel finally beat ARM on performance per Watt?",
+              "url": "https://news.ycombinator.com/item?id=49223079",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a4520163a488",
+      "createdAt": "2026-08-08T19:38:21.110Z",
+      "publishedAt": "2026-08-08T19:38:21.111Z",
+      "autoPublished": true
+    },
     {
       "id": "post_78d7873cb9f1",
       "type": "signal",
@@ -6804,60 +6865,6 @@
       "reviewReasons": [
         "mentions \"medical\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_6a9fd490606d",
-      "type": "signal",
-      "title": "Magnet: Detecting Cross-Session AI Misuse Through Capability Accumulation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Magnet: Detecting Cross-Session AI Misuse Through Capability Accumulation",
-          "url": "https://arxiv.org/abs/2608.02518v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Magnet: Detecting Cross-Session AI Misuse Through Capability Accumulation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Magnet: Detecting Cross-Session AI Misuse Through Capability Accumulation",
-              "url": "https://arxiv.org/abs/2608.02518v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5d099bb69440",
-      "createdAt": "2026-08-04T09:45:30.625Z",
-      "publishedAt": "2026-08-04T09:45:30.626Z",
-      "autoPublished": true
     }
   ]
 }
