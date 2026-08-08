@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-08T14:09:07.945Z",
+  "updatedAt": "2026-08-08T14:43:51.629Z",
   "items": [
+    {
+      "id": "post_a98f0b25e88d",
+      "type": "signal",
+      "title": "Microsoft Edge is about to lock out older ad blockers, just like Chrome did",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "Microsoft Edge is about to lock out older ad blockers, just like Chrome did",
+          "url": "https://www.theverge.com/tech/976880/microsoft-edge-extensions-ad-blockers-mv2-mv3",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Microsoft Edge is about to lock out older ad blockers, just like Chrome did",
+          "url": "https://news.ycombinator.com/item?id=49220392",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Microsoft Edge is about to lock out older ad blockers, just like Chrome did”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Microsoft Edge is about to lock out older ad blockers, just like Chrome did",
+              "url": "https://www.theverge.com/tech/976880/microsoft-edge-extensions-ad-blockers-mv2-mv3",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Microsoft Edge is about to lock out older ad blockers, just like Chrome did",
+              "url": "https://news.ycombinator.com/item?id=49220392",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fb0c689da79e",
+      "createdAt": "2026-08-08T14:43:51.624Z",
+      "publishedAt": "2026-08-08T14:43:51.625Z",
+      "autoPublished": true
+    },
     {
       "id": "post_799de051f632",
       "type": "briefing",
@@ -6789,60 +6850,6 @@
       "clusterId": "clu_c4d79b51415b",
       "createdAt": "2026-08-04T09:45:30.620Z",
       "publishedAt": "2026-08-04T09:45:30.621Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7b0a7ad289eb",
-      "type": "signal",
-      "title": "Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection",
-          "url": "https://arxiv.org/abs/2608.02560v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection",
-              "url": "https://arxiv.org/abs/2608.02560v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9f27d19478fe",
-      "createdAt": "2026-08-04T06:37:06.390Z",
-      "publishedAt": "2026-08-04T06:37:06.390Z",
       "autoPublished": true
     }
   ]
