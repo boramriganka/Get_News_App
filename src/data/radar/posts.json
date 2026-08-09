@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-09T14:10:33.786Z",
+  "updatedAt": "2026-08-09T14:46:37.074Z",
   "items": [
+    {
+      "id": "post_533fd23c73c5",
+      "type": "signal",
+      "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
+          "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
+          "url": "https://news.ycombinator.com/item?id=49230550",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
+              "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
+              "url": "https://news.ycombinator.com/item?id=49230550",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e1ef7a8ce7be",
+      "createdAt": "2026-08-09T14:46:37.069Z",
+      "publishedAt": "2026-08-09T14:46:37.070Z",
+      "autoPublished": true
+    },
     {
       "id": "post_007f0c8b1073",
       "type": "briefing",
@@ -6858,70 +6919,6 @@
       "clusterId": "clu_ca25470476d1",
       "createdAt": "2026-08-04T15:32:11.001Z",
       "publishedAt": "2026-08-04T15:32:11.003Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_93e17376e9fd",
-      "type": "signal",
-      "title": "Homebench – Benchmark local LLMs for speed, memory, and quality",
-      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
-      "sources": [
-        {
-          "title": "Homebench – Benchmark local LLMs for speed, memory, and quality",
-          "url": "https://github.com/david-g-3654/homebench",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Homebench – Benchmark local LLMs for speed, memory, and quality",
-          "url": "https://news.ycombinator.com/item?id=49166308",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Homebench – Benchmark local LLMs for speed, memory, and quality”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Homebench – Benchmark local LLMs for speed, memory, and quality",
-              "url": "https://github.com/david-g-3654/homebench",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Homebench – Benchmark local LLMs for speed, memory, and quality",
-              "url": "https://news.ycombinator.com/item?id=49166308",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f285bd879f97",
-      "createdAt": "2026-08-04T15:32:10.997Z",
-      "publishedAt": "2026-08-04T15:32:10.998Z",
       "autoPublished": true
     }
   ]
