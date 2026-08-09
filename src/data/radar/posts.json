@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-09T19:43:36.633Z",
+  "updatedAt": "2026-08-09T20:47:27.368Z",
   "items": [
+    {
+      "id": "post_ed818eb0cc85",
+      "type": "signal",
+      "title": "How I use LLMs to learn complex topics",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "How I use LLMs to learn complex topics",
+          "url": "https://laurentiugabriel.github.io/blog/articles/how-i-use-llms-to-learn",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How I use LLMs to learn complex topics",
+          "url": "https://news.ycombinator.com/item?id=49234675",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How I use LLMs to learn complex topics”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (114 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How I use LLMs to learn complex topics",
+              "url": "https://laurentiugabriel.github.io/blog/articles/how-i-use-llms-to-learn",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How I use LLMs to learn complex topics",
+              "url": "https://news.ycombinator.com/item?id=49234675",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_45592cd7961d",
+      "createdAt": "2026-08-09T20:47:27.364Z",
+      "publishedAt": "2026-08-09T20:47:27.365Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f298d8a252f0",
       "type": "signal",
@@ -6828,57 +6889,6 @@
       "clusterId": "clu_3bcb57592a3d",
       "createdAt": "2026-08-04T18:00:19.650Z",
       "publishedAt": "2026-08-04T18:00:19.650Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fe61417cc84d",
-      "type": "signal",
-      "title": "onepot-Bench 0: towards lab-aware in silico chemistry benchmarks",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "onepot-Bench 0: towards lab-aware in silico chemistry benchmarks",
-          "url": "https://arxiv.org/abs/2608.02595v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “onepot-Bench 0: towards lab-aware in silico chemistry benchmarks”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "onepot-Bench 0: towards lab-aware in silico chemistry benchmarks",
-              "url": "https://arxiv.org/abs/2608.02595v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_75732dd2ed83",
-      "createdAt": "2026-08-04T18:00:19.650Z",
-      "publishedAt": "2026-08-04T18:00:19.651Z",
       "autoPublished": true
     }
   ]
