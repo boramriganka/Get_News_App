@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-08T22:41:01.588Z",
+  "updatedAt": "2026-08-09T07:10:09.272Z",
   "items": [
+    {
+      "id": "post_134e865b6f3d",
+      "type": "signal",
+      "title": "Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
+          "url": "https://marketnow.site/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
+          "url": "https://news.ycombinator.com/item?id=49228086",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Real-time MCP interceptor that blocks .env reads and dangerous commands agents”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
+              "url": "https://marketnow.site/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
+              "url": "https://news.ycombinator.com/item?id=49228086",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f7f312098bbf",
+      "createdAt": "2026-08-09T07:10:09.267Z",
+      "publishedAt": "2026-08-09T07:10:09.268Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2dea58799a3f",
       "type": "signal",
@@ -6800,70 +6861,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_ce096dda5ebb",
-      "createdAt": "2026-08-04T12:10:59.909Z",
-      "publishedAt": "2026-08-04T12:10:59.909Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a44de46d858e",
-      "type": "signal",
-      "title": "You don't need React: creating a minimal UI library in Vanilla JavaScript",
-      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
-      "sources": [
-        {
-          "title": "You don't need React: creating a minimal UI library in Vanilla JavaScript",
-          "url": "https://pedroth.github.io/?p=post%2FNoNeedReact",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: You don't need React: creating a minimal UI library in Vanilla JavaScript",
-          "url": "https://news.ycombinator.com/item?id=49165665",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "react",
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “You don't need React: creating a minimal UI library in Vanilla JavaScript”. The radar grouped this as a single-source story from Hacker News on the React, JavaScript beat. It is drawing attention on Hacker News (68 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift.",
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Skim the linked notes against your component patterns and React version before adopting anything.",
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "You don't need React: creating a minimal UI library in Vanilla JavaScript",
-              "url": "https://pedroth.github.io/?p=post%2FNoNeedReact",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: You don't need React: creating a minimal UI library in Vanilla JavaScript",
-              "url": "https://news.ycombinator.com/item?id=49165665",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4c49599ab4c7",
       "createdAt": "2026-08-04T12:10:59.909Z",
       "publishedAt": "2026-08-04T12:10:59.909Z",
       "autoPublished": true
