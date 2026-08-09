@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-09T18:55:23.349Z",
+  "updatedAt": "2026-08-09T19:43:36.633Z",
   "items": [
+    {
+      "id": "post_f298d8a252f0",
+      "type": "signal",
+      "title": "UnYOLO: Agent credential broker and policy engine for your GitHub account",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "UnYOLO: Agent credential broker and policy engine for your GitHub account",
+          "url": "https://unyolo.io/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: UnYOLO: Agent credential broker and policy engine for your GitHub account",
+          "url": "https://news.ycombinator.com/item?id=49232548",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “UnYOLO: Agent credential broker and policy engine for your GitHub account”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "UnYOLO: Agent credential broker and policy engine for your GitHub account",
+              "url": "https://unyolo.io/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: UnYOLO: Agent credential broker and policy engine for your GitHub account",
+              "url": "https://news.ycombinator.com/item?id=49232548",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c909fd88eec4",
+      "createdAt": "2026-08-09T19:43:36.629Z",
+      "publishedAt": "2026-08-09T19:43:36.630Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3c9f0a8a593d",
       "type": "signal",
@@ -6818,73 +6879,6 @@
       "clusterId": "clu_75732dd2ed83",
       "createdAt": "2026-08-04T18:00:19.650Z",
       "publishedAt": "2026-08-04T18:00:19.651Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1e0c7e73e02b",
-      "type": "signal",
-      "title": "Agent skills that bring team coding standards to Claude Code and Codex",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Agent skills that bring team coding standards to Claude Code and Codex",
-          "url": "https://github.com/tikalk/adlc-team-skills",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Agent skills that bring team coding standards to Claude Code and Codex",
-          "url": "https://news.ycombinator.com/item?id=49169640",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Agent skills that bring team coding standards to Claude Code and Codex”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, AI agents beat. It is drawing attention on Hacker News (44 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Agent skills that bring team coding standards to Claude Code and Codex",
-              "url": "https://github.com/tikalk/adlc-team-skills",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Agent skills that bring team coding standards to Claude Code and Codex",
-              "url": "https://news.ycombinator.com/item?id=49169640",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9f5ca91d9a50",
-      "createdAt": "2026-08-04T18:00:19.644Z",
-      "publishedAt": "2026-08-04T18:00:19.645Z",
       "autoPublished": true
     }
   ]
