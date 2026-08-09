@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-08-09T07:10:09.272Z",
+  "updatedAt": "2026-08-09T14:10:33.786Z",
   "items": [
+    {
+      "id": "post_007f0c8b1073",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-09",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Message your other Claude Code sessions",
+          "url": "https://code.claude.com/docs/en/cross-session-messaging",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Can Intel finally beat ARM on performance per Watt?",
+          "url": "https://hackaday.com/2026/08/08/want-energy-efficiency-dude-youre-getting-a-dell",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
+          "url": "https://marketnow.site/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
+          "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
+          "source": "Hacker News"
+        },
+        {
+          "title": "CSS: The bomb inside your inbox",
+          "url": "https://portswigger.net/research/css-the-bomb-inside-your-inbox",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Denmark Requires Oral Defenses for Students' Written Work to Counter AI Cheating",
+          "url": "https://mezha.net/eng/bukvy/ca117584_denmark_requires_oral",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "performance",
+        "agents",
+        "ai-papers",
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 42 signals from 1 source in the last 24 hours. The strongest activity sits on the AI papers, Design systems, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Message your other Claude Code sessions — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
+            "Can Intel finally beat ARM on performance per Watt? — 1 source, importance 0.59, on the Frontend performance beat.",
+            "Real-time MCP interceptor that blocks .env reads and dangerous commands agents — 1 source, importance 0.58, on the AI agents beat.",
+            "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space — 1 source, importance 0.56, on the AI papers beat.",
+            "CSS: The bomb inside your inbox — 1 source, importance 0.51, on the Design systems beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Message your other Claude Code sessions",
+              "url": "https://code.claude.com/docs/en/cross-session-messaging",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Can Intel finally beat ARM on performance per Watt?",
+              "url": "https://hackaday.com/2026/08/08/want-energy-efficiency-dude-youre-getting-a-dell",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
+              "url": "https://marketnow.site/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
+              "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
+              "source": "Hacker News"
+            },
+            {
+              "title": "CSS: The bomb inside your inbox",
+              "url": "https://portswigger.net/research/css-the-bomb-inside-your-inbox",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Denmark Requires Oral Defenses for Students' Written Work to Counter AI Cheating",
+              "url": "https://mezha.net/eng/bukvy/ca117584_denmark_requires_oral",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-09",
+      "createdAt": "2026-08-09T14:10:33.785Z",
+      "publishedAt": "2026-08-09T14:10:33.786Z",
+      "autoPublished": true
+    },
     {
       "id": "post_134e865b6f3d",
       "type": "signal",
@@ -6806,63 +6922,6 @@
       "clusterId": "clu_f285bd879f97",
       "createdAt": "2026-08-04T15:32:10.997Z",
       "publishedAt": "2026-08-04T15:32:10.998Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7b1c5cf99e21",
-      "type": "signal",
-      "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
-          "url": "https://arxiv.org/abs/2608.02508v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States",
-              "url": "https://arxiv.org/abs/2608.02508v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ce096dda5ebb",
-      "createdAt": "2026-08-04T12:10:59.909Z",
-      "publishedAt": "2026-08-04T12:10:59.909Z",
       "autoPublished": true
     }
   ]
