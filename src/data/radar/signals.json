@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-08-10T11:55:38.548Z",
+  "updatedAt": "2026-08-10T12:03:53.907Z",
   "seeded": false,
   "items": [
+    {
+      "id": "sig_9aed4bd82ad2",
+      "title": "Tail-call optimization in C is relatively recent",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://lwn.net/Articles/1034703",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49242297",
+      "author": "prakashqwerty",
+      "publishedAt": "2026-08-10T11:34:40Z",
+      "summary": "",
+      "tags": [],
+      "rawSnippet": "",
+      "importanceScore": 0.25,
+      "noveltyScore": 0.88,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_6b78b89fe3f9",
+      "status": "scored",
+      "externalScore": 5,
+      "fetchedAt": "2026-08-10T12:03:53.642Z"
+    },
+    {
+      "id": "sig_06d86779ef5c",
+      "title": "Because It's Not Fun Enough: why languages fail",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://bytecode.news/posts/2026/08/because-it-s-not-fun-enough",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49242245",
+      "author": "jottinger",
+      "publishedAt": "2026-08-10T11:27:47Z",
+      "summary": "",
+      "tags": [],
+      "rawSnippet": "",
+      "importanceScore": 0.24,
+      "noveltyScore": 0.93,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_f108a6513b0c",
+      "status": "scored",
+      "externalScore": 4,
+      "fetchedAt": "2026-08-10T12:03:53.643Z"
+    },
     {
       "id": "sig_05a4c5ddb108",
       "title": "Meta's new open-weight model targets local agentic AI",
@@ -16,12 +56,12 @@
         "agents"
       ],
       "rawSnippet": "",
-      "importanceScore": 0.56,
+      "importanceScore": 0.58,
       "noveltyScore": 0.79,
       "sourceCredibility": 0.6,
       "clusterId": "clu_75921779a9e8",
       "status": "drafted",
-      "externalScore": 4,
+      "externalScore": 12,
       "fetchedAt": "2026-08-10T11:14:02.718Z"
     },
     {
@@ -36,12 +76,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.31,
+      "importanceScore": 0.32,
       "noveltyScore": 0.93,
       "sourceCredibility": 0.6,
       "clusterId": "clu_c25e27f22975",
       "status": "scored",
-      "externalScore": 85,
+      "externalScore": 188,
       "fetchedAt": "2026-08-10T11:14:02.715Z"
     },
     {
@@ -78,12 +118,12 @@
         "agents"
       ],
       "rawSnippet": "",
-      "importanceScore": 0.64,
+      "importanceScore": 0.65,
       "noveltyScore": 0.85,
       "sourceCredibility": 0.6,
       "clusterId": "clu_df823ee3ef0a",
       "status": "drafted",
-      "externalScore": 255,
+      "externalScore": 286,
       "fetchedAt": "2026-08-10T07:54:28.781Z"
     },
     {
@@ -166,7 +206,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_bddcdf4a3081",
       "status": "drafted",
-      "externalScore": 227,
+      "externalScore": 234,
       "fetchedAt": "2026-08-10T05:51:51.966Z"
     },
     {
@@ -183,12 +223,12 @@
         "agents"
       ],
       "rawSnippet": "Hey HN! I&#x27;m excited to show off this really fun project I put together. I originally built this project 2-3 years ago, AI was already booming at the time, however voice AI agents were still very early. I loved my proof of concept at…",
-      "importanceScore": 0.62,
+      "importanceScore": 0.63,
       "noveltyScore": 0.8,
       "sourceCredibility": 0.6,
       "clusterId": "clu_923be66e0926",
       "status": "drafted",
-      "externalScore": 104,
+      "externalScore": 114,
       "fetchedAt": "2026-08-10T05:51:51.970Z"
     },
     {
@@ -208,7 +248,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_5f40f247abc0",
       "status": "scored",
-      "externalScore": 94,
+      "externalScore": 106,
       "fetchedAt": "2026-08-10T05:51:51.971Z"
     },
     {
@@ -230,7 +270,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_36e24a934bbe",
       "status": "drafted",
-      "externalScore": 66,
+      "externalScore": 69,
       "fetchedAt": "2026-08-10T04:18:43.259Z"
     },
     {
@@ -250,7 +290,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_11ee2641dad6",
       "status": "scored",
-      "externalScore": 254,
+      "externalScore": 267,
       "fetchedAt": "2026-08-10T04:18:43.256Z"
     },
     {
@@ -314,6 +354,28 @@
       "fetchedAt": "2026-08-10T02:38:18.079Z"
     },
     {
+      "id": "sig_0adacc8f3119",
+      "title": "Bun runtime for Vercel Functions now accepts Bun.serve as an entrypoint",
+      "source": "vercel-blog",
+      "sourceName": "Vercel Blog",
+      "url": "https://vercel.com/changelog/bun-serve-entrypoint-for-vercel-functions",
+      "discussionUrl": null,
+      "author": "Florentin Eckl",
+      "publishedAt": "2026-08-10T00:00:00.000Z",
+      "summary": "The Bun runtime for Vercel Functions now supports Bun.serve() as a function entrypoint, including WebSocket handlers. The server you run locally with Bun deploys as-is, without being wrapped in a framework. Enable the runtime by setting…",
+      "tags": [
+        "javascript"
+      ],
+      "rawSnippet": "The Bun runtime for Vercel Functions now supports Bun.serve() as a function entrypoint, including WebSocket handlers. The server you run locally with Bun deploys as-is, without being wrapped in a framework. Enable the runtime by setting…",
+      "importanceScore": 0.71,
+      "noveltyScore": 0.92,
+      "sourceCredibility": 0.85,
+      "clusterId": "clu_1da112ebcbeb",
+      "status": "scored",
+      "externalScore": null,
+      "fetchedAt": "2026-08-10T12:03:53.646Z"
+    },
+    {
       "id": "sig_4012db0a9ac6",
       "title": "The Ambition Project",
       "source": "hn",
@@ -325,12 +387,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.29,
+      "importanceScore": 0.3,
       "noveltyScore": 0.91,
       "sourceCredibility": 0.6,
       "clusterId": "clu_df2efa37f1a3",
       "status": "scored",
-      "externalScore": 49,
+      "externalScore": 51,
       "fetchedAt": "2026-08-10T02:38:18.080Z"
     },
     {
@@ -472,7 +534,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_ab985dde4e4c",
       "status": "scored",
-      "externalScore": 100,
+      "externalScore": 104,
       "fetchedAt": "2026-08-09T21:39:36.446Z"
     },
     {
@@ -690,11 +752,11 @@
       ],
       "rawSnippet": "",
       "importanceScore": 0.66,
-      "noveltyScore": 0.88,
+      "noveltyScore": 0.89,
       "sourceCredibility": 0.6,
       "clusterId": "clu_45592cd7961d",
       "status": "drafted",
-      "externalScore": 665,
+      "externalScore": 679,
       "fetchedAt": "2026-08-09T19:51:48.290Z"
     },
     {
@@ -794,7 +856,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_4be0aa42ee52",
       "status": "scored",
-      "externalScore": 151,
+      "externalScore": 163,
       "fetchedAt": "2026-08-09T21:39:36.445Z"
     },
     {
@@ -816,7 +878,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_fd8e6528edca",
       "status": "drafted",
-      "externalScore": 154,
+      "externalScore": 160,
       "fetchedAt": "2026-08-09T18:04:29.602Z"
     },
     {
@@ -836,7 +898,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_8181fdc65853",
       "status": "scored",
-      "externalScore": 255,
+      "externalScore": 264,
       "fetchedAt": "2026-08-09T18:04:29.600Z"
     },
     {
@@ -1082,7 +1144,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_51f3b09909c8",
       "status": "scored",
-      "externalScore": 302,
+      "externalScore": 313,
       "fetchedAt": "2026-08-09T16:44:21.802Z"
     },
     {
@@ -1158,7 +1220,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.26,
-      "noveltyScore": 0.9,
+      "noveltyScore": 0.92,
       "sourceCredibility": 0.6,
       "clusterId": "clu_752c66ecf86a",
       "status": "scored",
@@ -1182,7 +1244,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_8ea0c1f9b17b",
       "status": "scored",
-      "externalScore": 247,
+      "externalScore": 249,
       "fetchedAt": "2026-08-09T16:44:21.803Z"
     },
     {
@@ -1444,7 +1506,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_0e560488b90a",
       "status": "scored",
-      "externalScore": 320,
+      "externalScore": 331,
       "fetchedAt": "2026-08-09T12:02:19.015Z"
     },
     {
@@ -2166,7 +2228,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.24,
-      "noveltyScore": 0.89,
+      "noveltyScore": 0.91,
       "sourceCredibility": 0.6,
       "clusterId": "clu_2911c8a3d6a9",
       "status": "scored",
@@ -3511,7 +3573,7 @@
       ],
       "rawSnippet": "In medical education, physicians convert academic knowledge into clinical expertise through residency: years of training across thousands of encounters, with diverse sources of feedback and progressively greater autonomy. Much of clinical…",
       "importanceScore": 0.7,
-      "noveltyScore": 0.87,
+      "noveltyScore": 0.9,
       "sourceCredibility": 0.8,
       "clusterId": "clu_d4b8264d1921",
       "status": "scored",
@@ -3576,7 +3638,7 @@
       ],
       "rawSnippet": "In the context of geodata, existing Large Language Models have often been studied in a homogeneous setting, which has considerably limited insights into their generalization capabilities. In this paper, we present \\benchName, a…",
       "importanceScore": 0.9,
-      "noveltyScore": 0.8,
+      "noveltyScore": 0.91,
       "sourceCredibility": 0.8,
       "clusterId": "clu_d2a491b6c544",
       "status": "scored",
@@ -3715,12 +3777,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.26,
+      "importanceScore": 0.27,
       "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_caafbbc71033",
       "status": "scored",
-      "externalScore": 11,
+      "externalScore": 12,
       "fetchedAt": "2026-08-10T09:40:24.151Z"
     },
     {
@@ -3975,12 +4037,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.28,
+      "importanceScore": 0.29,
       "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_9b5738ca5d2c",
       "status": "scored",
-      "externalScore": 25,
+      "externalScore": 38,
       "fetchedAt": "2026-08-10T11:14:02.716Z"
     },
     {
@@ -4203,7 +4265,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_ace0c30b0042",
       "status": "scored",
-      "externalScore": 19,
+      "externalScore": 20,
       "fetchedAt": "2026-08-10T05:51:51.972Z"
     },
     {
@@ -4223,7 +4285,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_8180559065c7",
       "status": "scored",
-      "externalScore": 62,
+      "externalScore": 64,
       "fetchedAt": "2026-08-09T23:38:25.548Z"
     },
     {
@@ -4305,7 +4367,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_3ad222f06bbe",
       "status": "scored",
-      "externalScore": 53,
+      "externalScore": 58,
       "fetchedAt": "2026-08-10T07:54:28.782Z"
     },
     {
@@ -4533,7 +4595,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_0920d0923b76",
       "status": "scored",
-      "externalScore": 88,
+      "externalScore": 95,
       "fetchedAt": "2026-08-10T02:38:18.081Z"
     },
     {
@@ -4696,7 +4758,7 @@
       ],
       "rawSnippet": "",
       "importanceScore": 0.66,
-      "noveltyScore": 0.93,
+      "noveltyScore": 0.94,
       "sourceCredibility": 0.6,
       "clusterId": "clu_22c6f084c563",
       "status": "drafted",
@@ -4738,7 +4800,7 @@
       ],
       "rawSnippet": "Language models increasingly condition their answers on external signals, and a single misleading one can turn a correct answer wrong. The obvious remedy, training models to resist such signals, hides a failure mode: a model that ignores…",
       "importanceScore": 0.7,
-      "noveltyScore": 0.88,
+      "noveltyScore": 0.91,
       "sourceCredibility": 0.8,
       "clusterId": "clu_1df9c046bd08",
       "status": "drafted",
@@ -5012,7 +5074,7 @@
       ],
       "rawSnippet": "Vector autoregressive moving-average (VARMA) models have long been considered impractical beyond moderate dimensions: the likelihood is non-convex, the parametrization is identified only up to equivalence, and every evaluation costs a pass…",
       "importanceScore": 0.7,
-      "noveltyScore": 0.93,
+      "noveltyScore": 1,
       "sourceCredibility": 0.8,
       "clusterId": "clu_eb6ad32cb410",
       "status": "drafted",
@@ -5034,7 +5096,7 @@
       ],
       "rawSnippet": "A monotone adversary observes an i.i.d. labeled sample and appends a finite number of further examples of its choice, every one of them labeled correctly by the target hypothesis. The learner sees a uniform shuffle of the combined sample…",
       "importanceScore": 0.7,
-      "noveltyScore": 0.93,
+      "noveltyScore": 1,
       "sourceCredibility": 0.8,
       "clusterId": "clu_c8cce98985ed",
       "status": "drafted",
@@ -5056,7 +5118,7 @@
       ],
       "rawSnippet": "From natural-language query interfaces to automated report generation, data analysis tools need a description of the data: the real-world entities it contains, which columns function as measures or identifiers, and how tables connect into…",
       "importanceScore": 0.7,
-      "noveltyScore": 0.95,
+      "noveltyScore": 1,
       "sourceCredibility": 0.8,
       "clusterId": "clu_5440280d4aea",
       "status": "drafted",
@@ -5079,7 +5141,7 @@
       ],
       "rawSnippet": "Task-oriented conversational agents are evaluated using curated or automatically generated benchmarks, yet benchmark quality is rarely assessed. Poor benchmarks may contain inconsistent tasks, simplistic scenarios, or limited policy…",
       "importanceScore": 0.9,
-      "noveltyScore": 0.89,
+      "noveltyScore": 0.92,
       "sourceCredibility": 0.8,
       "clusterId": "clu_c6b6b7acd83f",
       "status": "drafted",
@@ -5102,7 +5164,7 @@
       ],
       "rawSnippet": "Large language models (LLMs) increasingly support complex professional tasks, yet their capabilities in rule-intensive document review remain insufficiently evaluated. National standard documents, such as China GB/T standards, offer a…",
       "importanceScore": 0.9,
-      "noveltyScore": 0.92,
+      "noveltyScore": 1,
       "sourceCredibility": 0.8,
       "clusterId": "clu_9930c593e23c",
       "status": "drafted",
@@ -5127,76 +5189,6 @@
       "noveltyScore": 1,
       "sourceCredibility": 0.8,
       "clusterId": "clu_f480edc726bd",
-      "status": "drafted",
-      "externalScore": null,
-      "fetchedAt": "2026-08-07T05:22:38.271Z"
-    },
-    {
-      "id": "sig_c8e3c5071127",
-      "title": "RRC: Unlocking Generative Reward Models in LLM Reinforcement Learning via Ranking-Based Reward Construction",
-      "source": "arxiv-ai",
-      "sourceName": "arXiv AI",
-      "url": "https://arxiv.org/abs/2608.06310v1",
-      "discussionUrl": null,
-      "author": "Chenglong Wang",
-      "publishedAt": "2026-08-06T17:24:36.000Z",
-      "summary": "Recent advances in reward modeling show a paradigm shift from discriminative reward models to generative reward models. However, despite their strong capabilities in response ranking, generative reward models have not realized their…",
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "rawSnippet": "Recent advances in reward modeling show a paradigm shift from discriminative reward models to generative reward models. However, despite their strong capabilities in response ranking, generative reward models have not realized their…",
-      "importanceScore": 0.9,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.8,
-      "clusterId": "clu_f9495357f44c",
-      "status": "drafted",
-      "externalScore": null,
-      "fetchedAt": "2026-08-07T05:22:38.271Z"
-    },
-    {
-      "id": "sig_0326f3ef1643",
-      "title": "Beyond Top-K: Replacing Black-Box Retrieval with Interpretable Agentic Operations",
-      "source": "arxiv-ai",
-      "sourceName": "arXiv AI",
-      "url": "https://arxiv.org/abs/2608.06305v1",
-      "discussionUrl": null,
-      "author": "Sagar Tamang",
-      "publishedAt": "2026-08-06T17:23:13.000Z",
-      "summary": "Retrieval-augmented generation over long documents is dominated by one design: chunk the text, embed the chunks, and surface the top-k nearest neighbours of the query. We argue that for an important class of documents -- financial…",
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "rawSnippet": "Retrieval-augmented generation over long documents is dominated by one design: chunk the text, embed the chunks, and surface the top-k nearest neighbours of the query. We argue that for an important class of documents -- financial…",
-      "importanceScore": 0.9,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.8,
-      "clusterId": "clu_eeb87912313d",
-      "status": "drafted",
-      "externalScore": null,
-      "fetchedAt": "2026-08-07T05:22:38.271Z"
-    },
-    {
-      "id": "sig_1809baecbd5e",
-      "title": "HarnessOpt-Bench: Evaluating LLMs at Harness Optimization",
-      "source": "arxiv-ai",
-      "sourceName": "arXiv AI",
-      "url": "https://arxiv.org/abs/2608.06301v1",
-      "discussionUrl": null,
-      "author": "Varun Ursekar",
-      "publishedAt": "2026-08-06T17:21:05.000Z",
-      "summary": "As LLMs are increasingly deployed within agentic systems, their capabilities depend not only on the model weights but also on the harness: the prompts, tools, control flow, memory, and orchestration code surrounding them. This makes…",
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "rawSnippet": "As LLMs are increasingly deployed within agentic systems, their capabilities depend not only on the model weights but also on the harness: the prompts, tools, control flow, memory, and orchestration code surrounding them. This makes…",
-      "importanceScore": 0.9,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.8,
-      "clusterId": "clu_efcd8002129c",
       "status": "drafted",
       "externalScore": null,
       "fetchedAt": "2026-08-07T05:22:38.271Z"
