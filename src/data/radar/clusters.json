@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-10T17:14:32.911Z",
+  "updatedAt": "2026-08-10T18:07:42.785Z",
   "items": [
     {
       "id": "clu_96b56b57e511",
@@ -420,7 +420,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.79,
+      "importance": 0.8,
       "novelty": 0.83,
       "firstSeenAt": "2026-08-10T15:59:23Z",
       "latestAt": "2026-08-10T15:59:23Z"
@@ -844,6 +844,44 @@
       "latestAt": "2026-08-08T12:16:03Z"
     },
     {
+      "id": "clu_8f94aebb0392",
+      "title": "Exploring Claude/GPT Knowledge Cutoffs and Pre-Training Timelines",
+      "leadId": "sig_dd7301ba918a",
+      "memberIds": [
+        "sig_dd7301ba918a"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-10T14:20:41Z",
+      "latestAt": "2026-08-10T14:20:41Z"
+    },
+    {
+      "id": "clu_b5d82144c6d6",
+      "title": "Humanising LLM Outputs Is Dumb",
+      "leadId": "sig_c3789a1f16cd",
+      "memberIds": [
+        "sig_c3789a1f16cd"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-10T13:35:40Z",
+      "latestAt": "2026-08-10T13:35:40Z"
+    },
+    {
       "id": "clu_a4520163a488",
       "title": "Can Intel finally beat ARM on performance per Watt?",
       "leadId": "sig_a235d2f26bc2",
@@ -863,11 +901,11 @@
       "latestAt": "2026-08-08T16:04:36Z"
     },
     {
-      "id": "clu_8f94aebb0392",
-      "title": "Exploring Claude/GPT Knowledge Cutoffs and Pre-Training Timelines",
-      "leadId": "sig_dd7301ba918a",
+      "id": "clu_7d78b363516d",
+      "title": "Learning more about Claude's mathematical capabilities",
+      "leadId": "sig_0b2744e224d2",
       "memberIds": [
-        "sig_dd7301ba918a"
+        "sig_0b2744e224d2"
       ],
       "tags": [
         "llm"
@@ -877,28 +915,9 @@
       ],
       "size": 1,
       "importance": 0.58,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-08-10T14:20:41Z",
-      "latestAt": "2026-08-10T14:20:41Z"
-    },
-    {
-      "id": "clu_b5d82144c6d6",
-      "title": "Humanising LLM Outputs Is Dumb",
-      "leadId": "sig_c3789a1f16cd",
-      "memberIds": [
-        "sig_c3789a1f16cd"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-10T13:35:40Z",
-      "latestAt": "2026-08-10T13:35:40Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-10T17:41:13Z",
+      "latestAt": "2026-08-10T17:41:13Z"
     },
     {
       "id": "clu_75921779a9e8",
@@ -1072,25 +1091,6 @@
       "latestAt": "2026-08-09T10:17:52Z"
     },
     {
-      "id": "clu_110b9d9f447c",
-      "title": "New Orleans is testing Carbyne’s AI-powered Emergency Call Triage software",
-      "leadId": "sig_6260c4763841",
-      "memberIds": [
-        "sig_6260c4763841"
-      ],
-      "tags": [
-        "dev-productivity"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.52,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-08-07T00:37:30Z",
-      "latestAt": "2026-08-07T00:37:30Z"
-    },
-    {
       "id": "clu_6a7847cc9654",
       "title": "Show HN: Modern C++ Build Tools for Module Feature",
       "leadId": "sig_7bb1f9b52904",
@@ -1110,6 +1110,23 @@
       "latestAt": "2026-08-08T00:30:52Z"
     },
     {
+      "id": "clu_a8a57100d378",
+      "title": "Vercel Sandbox now runs on Vercel Managed Images",
+      "leadId": "sig_e5b07415f220",
+      "memberIds": [
+        "sig_e5b07415f220"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-08-10T18:00:00.000Z",
+      "latestAt": "2026-08-10T18:00:00.000Z"
+    },
+    {
       "id": "clu_a40d4472ed89",
       "title": "Vercel Container Registry repositories can now be made public",
       "leadId": "sig_2d835273fec1",
@@ -1125,23 +1142,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-07T17:00:00.000Z",
       "latestAt": "2026-08-07T17:00:00.000Z"
-    },
-    {
-      "id": "clu_7c2122ff79db",
-      "title": "Audit Log Drains now support Datadog, Splunk, and Panther",
-      "leadId": "sig_32a9e6dcf430",
-      "memberIds": [
-        "sig_32a9e6dcf430"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-07T04:00:00.000Z",
-      "latestAt": "2026-08-07T04:00:00.000Z"
     },
     {
       "id": "clu_689dd4355d29",
@@ -1275,26 +1275,9 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-08-07T10:28:55Z",
       "latestAt": "2026-08-07T10:28:55Z"
-    },
-    {
-      "id": "clu_d448517067da",
-      "title": "New Mexico court orders Meta to pay $567m over harms to children’s mental health",
-      "leadId": "sig_98208b2daa8f",
-      "memberIds": [
-        "sig_98208b2daa8f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-07T00:06:28Z",
-      "latestAt": "2026-08-07T00:06:28Z"
     },
     {
       "id": "clu_7fe4f091bf26",
@@ -1774,6 +1757,23 @@
       "latestAt": "2026-08-10T15:32:04Z"
     },
     {
+      "id": "clu_ed1b5c3f1898",
+      "title": "Squeak/Smalltalk 6.1 Release Notes",
+      "leadId": "sig_9a8fb5a42f71",
+      "memberIds": [
+        "sig_9a8fb5a42f71"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-10T12:15:53Z",
+      "latestAt": "2026-08-10T12:15:53Z"
+    },
+    {
       "id": "clu_5f40f247abc0",
       "title": "Run Android ARM64 VR APKs on Apple Vision Pro",
       "leadId": "sig_05efe377a9c0",
@@ -2251,21 +2251,38 @@
       "latestAt": "2026-08-07T10:52:21Z"
     },
     {
-      "id": "clu_3176a7efdf4d",
-      "title": "Meta Ordered to Pay $942M to Address Harm to Kids from Social Media",
-      "leadId": "sig_b5e35d978ebe",
+      "id": "clu_c5657d7b2d19",
+      "title": "Magnitude 7.4 Earthquake – 5 km S of San José del Palmar, Colombia",
+      "leadId": "sig_19a863a423a8",
       "memberIds": [
-        "sig_b5e35d978ebe"
+        "sig_19a863a423a8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-08-07T00:06:28Z",
-      "latestAt": "2026-08-07T00:06:28Z"
+      "firstSeenAt": "2026-08-10T15:49:48Z",
+      "latestAt": "2026-08-10T15:49:48Z"
+    },
+    {
+      "id": "clu_3f02ee4ce639",
+      "title": "Kinney Drugs pulls back AI phone assistant after hundreds of customer complaints",
+      "leadId": "sig_ce340e9b6235",
+      "memberIds": [
+        "sig_ce340e9b6235"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-10T14:56:32Z",
+      "latestAt": "2026-08-10T14:56:32Z"
     },
     {
       "id": "clu_7c31b9b2f21d",
@@ -2300,23 +2317,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-10T12:58:16Z",
       "latestAt": "2026-08-10T12:58:16Z"
-    },
-    {
-      "id": "clu_ed1b5c3f1898",
-      "title": "Squeak/Smalltalk 6.1 Release Notes",
-      "leadId": "sig_9a8fb5a42f71",
-      "memberIds": [
-        "sig_9a8fb5a42f71"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T12:15:53Z",
-      "latestAt": "2026-08-10T12:15:53Z"
     },
     {
       "id": "clu_6b78b89fe3f9",
@@ -2676,6 +2676,23 @@
       "latestAt": "2026-08-07T11:19:15Z"
     },
     {
+      "id": "clu_da4f639f4bf0",
+      "title": "Sonic Pi v5 Released",
+      "leadId": "sig_66c2f8ca3f26",
+      "memberIds": [
+        "sig_66c2f8ca3f26"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-07T10:26:34Z",
+      "latestAt": "2026-08-07T10:26:34Z"
+    },
+    {
       "id": "clu_196c0d6c3627",
       "title": "Framework discloses data breach via Metabase 0-day",
       "leadId": "sig_4ac9ee43ca63",
@@ -2691,23 +2708,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-07T05:17:57Z",
       "latestAt": "2026-08-07T05:17:57Z"
-    },
-    {
-      "id": "clu_3ad222f06bbe",
-      "title": "An Interesting Fourier Transform – 1/F Noise",
-      "leadId": "sig_073e7025912e",
-      "memberIds": [
-        "sig_073e7025912e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-07T01:56:10Z",
-      "latestAt": "2026-08-07T01:56:10Z"
     },
     {
       "id": "clu_e92aab684556",
@@ -2727,11 +2727,11 @@
       "latestAt": "2026-08-10T16:02:34Z"
     },
     {
-      "id": "clu_c5657d7b2d19",
-      "title": "Magnitude 7.4 Earthquake – 5 km S of San José del Palmar, Colombia",
-      "leadId": "sig_19a863a423a8",
+      "id": "clu_478f52b6a7b3",
+      "title": "Itadakimasu: A Word You Say to the Food, Not the Cook",
+      "leadId": "sig_4881f08ad8a7",
       "memberIds": [
-        "sig_19a863a423a8"
+        "sig_4881f08ad8a7"
       ],
       "tags": [],
       "sources": [
@@ -2739,9 +2739,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T15:49:48Z",
-      "latestAt": "2026-08-10T15:49:48Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-10T15:23:44Z",
+      "latestAt": "2026-08-10T15:23:44Z"
     },
     {
       "id": "clu_3affef8c74d9",
@@ -2931,6 +2931,23 @@
       "latestAt": "2026-08-07T18:51:45Z"
     },
     {
+      "id": "clu_85565fcb052f",
+      "title": "Ask HN: In your experience, what are sound conventions for e-ink UI development?",
+      "leadId": "sig_0eafd8d1a643",
+      "memberIds": [
+        "sig_0eafd8d1a643"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-07T17:29:16Z",
+      "latestAt": "2026-08-07T17:29:16Z"
+    },
+    {
       "id": "clu_27c9fc43e198",
       "title": "This Mine Predicts Major Wars. It's Opening Again",
       "leadId": "sig_db44dc7c6e31",
@@ -2960,7 +2977,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-07T15:57:59Z",
       "latestAt": "2026-08-07T15:57:59Z"
     },
@@ -3016,11 +3033,11 @@
       "latestAt": "2026-08-07T04:04:56Z"
     },
     {
-      "id": "clu_478f52b6a7b3",
-      "title": "Itadakimasu: A Word You Say to the Food, Not the Cook",
-      "leadId": "sig_4881f08ad8a7",
+      "id": "clu_7b0c77deaa4f",
+      "title": "Exploiting System Management Mode with a very long interrupt",
+      "leadId": "sig_5ba2f6fd9c39",
       "memberIds": [
-        "sig_4881f08ad8a7"
+        "sig_5ba2f6fd9c39"
       ],
       "tags": [],
       "sources": [
@@ -3028,9 +3045,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-10T15:23:44Z",
-      "latestAt": "2026-08-10T15:23:44Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-10T16:03:14Z",
+      "latestAt": "2026-08-10T16:03:14Z"
+    },
+    {
+      "id": "clu_6394eac24500",
+      "title": "Midlife Vascular Risk Burden and Dementia-Free Survival Years",
+      "leadId": "sig_c2296200eb59",
+      "memberIds": [
+        "sig_c2296200eb59"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-10T15:54:47Z",
+      "latestAt": "2026-08-10T15:54:47Z"
     },
     {
       "id": "clu_d199257c589b",
@@ -3048,23 +3082,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-10T15:13:08Z",
       "latestAt": "2026-08-10T15:13:08Z"
-    },
-    {
-      "id": "clu_3f02ee4ce639",
-      "title": "Kinney Drugs pulls back AI phone assistant after hundreds of customer complaints",
-      "leadId": "sig_ce340e9b6235",
-      "memberIds": [
-        "sig_ce340e9b6235"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-10T14:56:32Z",
-      "latestAt": "2026-08-10T14:56:32Z"
     },
     {
       "id": "clu_47cfbaa3b839",
@@ -3305,23 +3322,6 @@
       "latestAt": "2026-08-09T01:55:53Z"
     },
     {
-      "id": "clu_85565fcb052f",
-      "title": "Ask HN: In your experience, what are sound conventions for e-ink UI development?",
-      "leadId": "sig_0eafd8d1a643",
-      "memberIds": [
-        "sig_0eafd8d1a643"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-07T17:29:16Z",
-      "latestAt": "2026-08-07T17:29:16Z"
-    },
-    {
       "id": "clu_d964b1ae3a08",
       "title": "Software is about people, not code (2020)",
       "leadId": "sig_1d9ea299ccb9",
@@ -3334,7 +3334,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-07T14:55:08Z",
       "latestAt": "2026-08-07T14:55:08Z"
     },
@@ -3373,11 +3373,45 @@
       "latestAt": "2026-08-07T13:15:36Z"
     },
     {
-      "id": "clu_7b0c77deaa4f",
-      "title": "Exploiting System Management Mode with a very long interrupt",
-      "leadId": "sig_5ba2f6fd9c39",
+      "id": "clu_cab39933b675",
+      "title": "Launch HN: Stoa Markets (YC S26) – A Marketplace for GPUs and AI Servers",
+      "leadId": "sig_d82bf16e172b",
       "memberIds": [
-        "sig_5ba2f6fd9c39"
+        "sig_d82bf16e172b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-10T16:35:27Z",
+      "latestAt": "2026-08-10T16:35:27Z"
+    },
+    {
+      "id": "clu_e47783338a67",
+      "title": "The Tragedy of the Cognitive Commons",
+      "leadId": "sig_2c21bd7b906a",
+      "memberIds": [
+        "sig_2c21bd7b906a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.6,
+      "firstSeenAt": "2026-08-10T15:55:15Z",
+      "latestAt": "2026-08-10T15:55:15Z"
+    },
+    {
+      "id": "clu_e432e7daf195",
+      "title": "Extreme 220GHz+Broadband Silicon Capacitor X2SC 0201M 22nF BV11",
+      "leadId": "sig_270d10e9a021",
+      "memberIds": [
+        "sig_270d10e9a021"
       ],
       "tags": [],
       "sources": [
@@ -3386,25 +3420,8 @@
       "size": 1,
       "importance": 0.28,
       "novelty": 0.91,
-      "firstSeenAt": "2026-08-10T16:03:14Z",
-      "latestAt": "2026-08-10T16:03:14Z"
-    },
-    {
-      "id": "clu_6394eac24500",
-      "title": "Midlife Vascular Risk Burden and Dementia-Free Survival Years",
-      "leadId": "sig_c2296200eb59",
-      "memberIds": [
-        "sig_c2296200eb59"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-10T15:54:47Z",
-      "latestAt": "2026-08-10T15:54:47Z"
+      "firstSeenAt": "2026-08-10T15:53:01Z",
+      "latestAt": "2026-08-10T15:53:01Z"
     },
     {
       "id": "clu_6dcceb814390",
@@ -3439,6 +3456,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-10T15:35:00Z",
       "latestAt": "2026-08-10T15:35:00Z"
+    },
+    {
+      "id": "clu_4a25482d3dcd",
+      "title": "There Is No \"Done\": Reflections on a Completed at Thru-Hike (2022)",
+      "leadId": "sig_2a57248c0f78",
+      "memberIds": [
+        "sig_2a57248c0f78"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-10T14:32:54Z",
+      "latestAt": "2026-08-10T14:32:54Z"
     },
     {
       "id": "clu_2f4a9a443825",
@@ -3657,7 +3691,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-07T19:38:05Z",
       "latestAt": "2026-08-07T19:38:05Z"
     },
@@ -3713,23 +3747,6 @@
       "latestAt": "2026-08-07T15:20:28Z"
     },
     {
-      "id": "clu_da4f639f4bf0",
-      "title": "Sonic Pi v5 Released",
-      "leadId": "sig_66c2f8ca3f26",
-      "memberIds": [
-        "sig_66c2f8ca3f26"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-07T10:26:34Z",
-      "latestAt": "2026-08-07T10:26:34Z"
-    },
-    {
       "id": "clu_ace0c30b0042",
       "title": "Slap ROM Patcher",
       "leadId": "sig_34a3e6dd583d",
@@ -3747,11 +3764,11 @@
       "latestAt": "2026-08-07T04:54:52Z"
     },
     {
-      "id": "clu_4a25482d3dcd",
-      "title": "There Is No \"Done\": Reflections on a Completed at Thru-Hike (2022)",
-      "leadId": "sig_2a57248c0f78",
+      "id": "clu_45783c5f4f8e",
+      "title": "Why Addresses Have Numbers",
+      "leadId": "sig_daa76b682b9a",
       "memberIds": [
-        "sig_2a57248c0f78"
+        "sig_daa76b682b9a"
       ],
       "tags": [],
       "sources": [
@@ -3760,8 +3777,25 @@
       "size": 1,
       "importance": 0.27,
       "novelty": 1,
-      "firstSeenAt": "2026-08-10T14:32:54Z",
-      "latestAt": "2026-08-10T14:32:54Z"
+      "firstSeenAt": "2026-08-10T16:12:54Z",
+      "latestAt": "2026-08-10T16:12:54Z"
+    },
+    {
+      "id": "clu_3763de08c62f",
+      "title": "Back to the Future of Handwriting Recognition",
+      "leadId": "sig_800ed4f28816",
+      "memberIds": [
+        "sig_800ed4f28816"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-10T15:58:32Z",
+      "latestAt": "2026-08-10T15:58:32Z"
     },
     {
       "id": "clu_2067b29292d6",
@@ -3946,16 +3980,16 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-07T06:31:15Z",
       "latestAt": "2026-08-07T06:31:15Z"
     },
     {
-      "id": "clu_cab39933b675",
-      "title": "Launch HN: Stoa Markets (YC S26) – A Marketplace for GPUs and AI Servers",
-      "leadId": "sig_d82bf16e172b",
+      "id": "clu_d737be239e8d",
+      "title": "CEO Just Fired 500 People Because He Says Zillow Is More Efficient Without Them",
+      "leadId": "sig_da1c41a1972d",
       "memberIds": [
-        "sig_d82bf16e172b"
+        "sig_da1c41a1972d"
       ],
       "tags": [],
       "sources": [
@@ -3963,43 +3997,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-10T16:35:27Z",
-      "latestAt": "2026-08-10T16:35:27Z"
-    },
-    {
-      "id": "clu_45783c5f4f8e",
-      "title": "Why Addresses Have Numbers",
-      "leadId": "sig_daa76b682b9a",
-      "memberIds": [
-        "sig_daa76b682b9a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T16:12:54Z",
-      "latestAt": "2026-08-10T16:12:54Z"
-    },
-    {
-      "id": "clu_3763de08c62f",
-      "title": "Back to the Future of Handwriting Recognition",
-      "leadId": "sig_800ed4f28816",
-      "memberIds": [
-        "sig_800ed4f28816"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-10T15:58:32Z",
-      "latestAt": "2026-08-10T15:58:32Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-10T17:29:23Z",
+      "latestAt": "2026-08-10T17:29:23Z"
     },
     {
       "id": "clu_737577e1c384",
@@ -4087,6 +4087,23 @@
       "latestAt": "2026-08-07T13:27:30Z"
     },
     {
+      "id": "clu_f9f7fcbd6a87",
+      "title": "Sorting, hashing, and sketches on 370,103 words",
+      "leadId": "sig_326923f6a311",
+      "memberIds": [
+        "sig_326923f6a311"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-07T13:19:53Z",
+      "latestAt": "2026-08-07T13:19:53Z"
+    },
+    {
       "id": "clu_e875b2912c1a",
       "title": "Mythos Attempted to Social Engineer Open Source Maintainer to Merge Malware",
       "leadId": "sig_139300142b5c",
@@ -4099,26 +4116,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-07T04:04:07Z",
       "latestAt": "2026-08-07T04:04:07Z"
-    },
-    {
-      "id": "clu_e47783338a67",
-      "title": "The Tragedy of the Cognitive Commons",
-      "leadId": "sig_2c21bd7b906a",
-      "memberIds": [
-        "sig_2c21bd7b906a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 0.6,
-      "firstSeenAt": "2026-08-10T15:55:15Z",
-      "latestAt": "2026-08-10T15:55:15Z"
     },
     {
       "id": "clu_3f3145d23b1c",
