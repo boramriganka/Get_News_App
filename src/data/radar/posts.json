@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-10T14:39:22.623Z",
+  "updatedAt": "2026-08-10T15:11:13.544Z",
   "items": [
+    {
+      "id": "post_d72b713d7f4f",
+      "type": "signal",
+      "title": "Mistral Patent for \"Code implemented tool calls\"",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Mistral Patent for \"Code implemented tool calls\"",
+          "url": "https://patentsgazette.uspto.gov/week26/OG/html/1547-5/US12670045-20260630.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Mistral Patent for \"Code implemented tool calls\"",
+          "url": "https://news.ycombinator.com/item?id=49243397",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Mistral Patent for \"Code implemented tool calls\"”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (78 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mistral Patent for \"Code implemented tool calls\"",
+              "url": "https://patentsgazette.uspto.gov/week26/OG/html/1547-5/US12670045-20260630.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Mistral Patent for \"Code implemented tool calls\"",
+              "url": "https://news.ycombinator.com/item?id=49243397",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e4e114899ce5",
+      "createdAt": "2026-08-10T15:11:13.538Z",
+      "publishedAt": "2026-08-10T15:11:13.541Z",
+      "autoPublished": true
+    },
     {
       "id": "post_581649056bfd",
       "type": "briefing",
@@ -6958,57 +7019,6 @@
       "clusterId": "clu_d3f659a1d099",
       "createdAt": "2026-08-04T23:14:27.405Z",
       "publishedAt": "2026-08-04T23:14:27.405Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6fc46102e561",
-      "type": "signal",
-      "title": "Benchmarking Sheaf Neural Networks for Inductive Tasks",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Benchmarking Sheaf Neural Networks for Inductive Tasks",
-          "url": "https://arxiv.org/abs/2608.02558v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Benchmarking Sheaf Neural Networks for Inductive Tasks”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Benchmarking Sheaf Neural Networks for Inductive Tasks",
-              "url": "https://arxiv.org/abs/2608.02558v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5e3254f38929",
-      "createdAt": "2026-08-04T23:14:27.405Z",
-      "publishedAt": "2026-08-04T23:14:27.406Z",
       "autoPublished": true
     }
   ]
