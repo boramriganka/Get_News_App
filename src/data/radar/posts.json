@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-08-10T20:55:56.175Z",
+  "updatedAt": "2026-08-10T21:53:21.029Z",
   "items": [
+    {
+      "id": "post_53e7fe3bf6b9",
+      "type": "signal",
+      "title": "A sandbox without a network boundary is only half a sandbox",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "A sandbox without a network boundary is only half a sandbox",
+          "url": "https://vercel.com/blog/a-sandbox-without-a-network-boundary-is-only-half-a-sandbox",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “A sandbox without a network boundary is only half a sandbox”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "A sandbox without a network boundary is only half a sandbox",
+              "url": "https://vercel.com/blog/a-sandbox-without-a-network-boundary-is-only-half-a-sandbox",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4174bfb3c5e4",
+      "createdAt": "2026-08-10T21:53:21.027Z",
+      "publishedAt": "2026-08-10T21:53:21.029Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_beff20b15d8a",
+      "type": "signal",
+      "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
+          "url": "https://cactuscompute.com/needle",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
+          "url": "https://news.ycombinator.com/item?id=49246804",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
+              "url": "https://cactuscompute.com/needle",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
+              "url": "https://news.ycombinator.com/item?id=49246804",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9e20b0705caa",
+      "createdAt": "2026-08-10T21:53:21.016Z",
+      "publishedAt": "2026-08-10T21:53:21.018Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8eeb2a3038a5",
       "type": "signal",
@@ -6951,117 +7066,6 @@
       "clusterId": "clu_38b7410da550",
       "createdAt": "2026-08-05T09:43:32.130Z",
       "publishedAt": "2026-08-05T09:43:32.131Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_dff52549b5d1",
-      "type": "signal",
-      "title": "WorldCup Arena: Prospective, Leakage-Free Evaluation of Frontier LLMs on a Live Tournament",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "WorldCup Arena: Prospective, Leakage-Free Evaluation of Frontier LLMs on a Live Tournament",
-          "url": "https://arxiv.org/abs/2608.04008v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “WorldCup Arena: Prospective, Leakage-Free Evaluation of Frontier LLMs on a Live Tournament”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "WorldCup Arena: Prospective, Leakage-Free Evaluation of Frontier LLMs on a Live Tournament",
-              "url": "https://arxiv.org/abs/2608.04008v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ed6400135284",
-      "createdAt": "2026-08-05T06:37:59.648Z",
-      "publishedAt": "2026-08-05T06:37:59.648Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ee10fd30d6c7",
-      "type": "signal",
-      "title": "SocietyBench: Forecasting Counterfactual Social-World Evolution",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SocietyBench: Forecasting Counterfactual Social-World Evolution",
-          "url": "https://arxiv.org/abs/2608.04009v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SocietyBench: Forecasting Counterfactual Social-World Evolution”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SocietyBench: Forecasting Counterfactual Social-World Evolution",
-              "url": "https://arxiv.org/abs/2608.04009v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4dc90754ebdd",
-      "createdAt": "2026-08-05T06:37:59.647Z",
-      "publishedAt": "2026-08-05T06:37:59.648Z",
       "autoPublished": true
     }
   ]
