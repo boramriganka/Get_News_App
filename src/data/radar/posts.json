@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-08-10T19:10:24.607Z",
+  "updatedAt": "2026-08-10T20:55:56.175Z",
   "items": [
+    {
+      "id": "post_8eeb2a3038a5",
+      "type": "signal",
+      "title": "Using the GitHub Copilot SDK for Java",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Using the GitHub Copilot SDK for Java",
+          "url": "https://github.blog/engineering/using-the-github-copilot-sdk-for-java",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “Using the GitHub Copilot SDK for Java”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Using the GitHub Copilot SDK for Java",
+              "url": "https://github.blog/engineering/using-the-github-copilot-sdk-for-java",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3538c8d61353",
+      "createdAt": "2026-08-10T20:55:56.172Z",
+      "publishedAt": "2026-08-10T20:55:56.173Z",
+      "autoPublished": true
+    },
     {
       "id": "post_6d228529b5c9",
       "type": "signal",
@@ -7008,60 +7062,6 @@
       "clusterId": "clu_4dc90754ebdd",
       "createdAt": "2026-08-05T06:37:59.647Z",
       "publishedAt": "2026-08-05T06:37:59.648Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d9b7fa806fd2",
-      "type": "signal",
-      "title": "ParVL: Parallel Scaling and Expandable Compute Allocation for Multimodal LLMs",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "ParVL: Parallel Scaling and Expandable Compute Allocation for Multimodal LLMs",
-          "url": "https://arxiv.org/abs/2608.04010v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ParVL: Parallel Scaling and Expandable Compute Allocation for Multimodal LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ParVL: Parallel Scaling and Expandable Compute Allocation for Multimodal LLMs",
-              "url": "https://arxiv.org/abs/2608.04010v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7e26c8ecfc2d",
-      "createdAt": "2026-08-05T06:37:59.642Z",
-      "publishedAt": "2026-08-05T06:37:59.643Z",
       "autoPublished": true
     }
   ]
