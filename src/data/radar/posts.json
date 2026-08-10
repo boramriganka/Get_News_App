@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-08-10T04:48:26.137Z",
+  "updatedAt": "2026-08-10T06:18:53.449Z",
   "items": [
+    {
+      "id": "post_ecfe9b08ee40",
+      "type": "signal",
+      "title": "Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
+          "url": "https://www.whodunnitai.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
+          "url": "https://news.ycombinator.com/item?id=49238851",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Voice driven murder mystery, Interview AI suspects with your voice”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (40 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
+              "url": "https://www.whodunnitai.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Voice driven murder mystery, Interview AI suspects with your voice",
+              "url": "https://news.ycombinator.com/item?id=49238851",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_923be66e0926",
+      "createdAt": "2026-08-10T06:18:53.449Z",
+      "publishedAt": "2026-08-10T06:18:53.449Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_f4d3992b9fe3",
+      "type": "signal",
+      "title": "Auto mode is now the default in Claude Code",
+      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
+      "sources": [
+        {
+          "title": "Auto mode is now the default in Claude Code",
+          "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Auto mode is now the default in Claude Code",
+          "url": "https://news.ycombinator.com/item?id=49239021",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Auto mode is now the default in Claude Code”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (93 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Auto mode is now the default in Claude Code",
+              "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Auto mode is now the default in Claude Code",
+              "url": "https://news.ycombinator.com/item?id=49239021",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bddcdf4a3081",
+      "createdAt": "2026-08-10T06:18:53.444Z",
+      "publishedAt": "2026-08-10T06:18:53.445Z",
+      "autoPublished": true
+    },
     {
       "id": "post_922b2a99db16",
       "type": "signal",
@@ -6801,108 +6926,6 @@
       "clusterId": "clu_283ba6d92fae",
       "createdAt": "2026-08-04T21:22:52.827Z",
       "publishedAt": "2026-08-04T21:22:52.828Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d67ed23b5d82",
-      "type": "signal",
-      "title": "UEmbed: Unified Sparse and Dense Multimodal Embeddings",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "UEmbed: Unified Sparse and Dense Multimodal Embeddings",
-          "url": "https://arxiv.org/abs/2608.02583v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “UEmbed: Unified Sparse and Dense Multimodal Embeddings”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "UEmbed: Unified Sparse and Dense Multimodal Embeddings",
-              "url": "https://arxiv.org/abs/2608.02583v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b2be47fb2c7f",
-      "createdAt": "2026-08-04T19:50:51.382Z",
-      "publishedAt": "2026-08-04T19:50:51.382Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d2017cb010d9",
-      "type": "signal",
-      "title": "The Condition-Number Barrier in Sparse Least Squares",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "The Condition-Number Barrier in Sparse Least Squares",
-          "url": "https://arxiv.org/abs/2608.02588v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Condition-Number Barrier in Sparse Least Squares”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Condition-Number Barrier in Sparse Least Squares",
-              "url": "https://arxiv.org/abs/2608.02588v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e912df23987a",
-      "createdAt": "2026-08-04T19:50:51.381Z",
-      "publishedAt": "2026-08-04T19:50:51.381Z",
       "autoPublished": true
     }
   ]
