@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-10T21:53:21.029Z",
+  "updatedAt": "2026-08-10T22:51:43.178Z",
   "items": [
+    {
+      "id": "post_c569fa5c4371",
+      "type": "signal",
+      "title": "How Claude marks AI-generated content",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "How Claude marks AI-generated content",
+          "url": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How Claude marks AI-generated content",
+          "url": "https://news.ycombinator.com/item?id=49250109",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How Claude marks AI-generated content”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How Claude marks AI-generated content",
+              "url": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How Claude marks AI-generated content",
+              "url": "https://news.ycombinator.com/item?id=49250109",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0bcfb76efed7",
+      "createdAt": "2026-08-10T22:51:43.174Z",
+      "publishedAt": "2026-08-10T22:51:43.175Z",
+      "autoPublished": true
+    },
     {
       "id": "post_53e7fe3bf6b9",
       "type": "signal",
@@ -7012,60 +7073,6 @@
       "clusterId": "clu_144db4c298ba",
       "createdAt": "2026-08-05T09:43:32.134Z",
       "publishedAt": "2026-08-05T09:43:32.135Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cabf013ef687",
-      "type": "signal",
-      "title": "TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning",
-          "url": "https://arxiv.org/abs/2608.04007v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning",
-              "url": "https://arxiv.org/abs/2608.04007v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_38b7410da550",
-      "createdAt": "2026-08-05T09:43:32.130Z",
-      "publishedAt": "2026-08-05T09:43:32.131Z",
       "autoPublished": true
     }
   ]
