@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-10T11:55:38.544Z",
+  "updatedAt": "2026-08-10T13:36:56.594Z",
   "items": [
+    {
+      "id": "post_14fe7bd4c78d",
+      "type": "signal",
+      "title": "Bun runtime for Vercel Functions now accepts Bun.serve as an entrypoint",
+      "dek": "Signal note · 1 source · importance 0.71 · generated draft",
+      "sources": [
+        {
+          "title": "Bun runtime for Vercel Functions now accepts Bun.serve as an entrypoint",
+          "url": "https://vercel.com/changelog/bun-serve-entrypoint-for-vercel-functions",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Bun runtime for Vercel Functions now accepts Bun.serve as an entrypoint”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Bun runtime for Vercel Functions now accepts Bun.serve as an entrypoint",
+              "url": "https://vercel.com/changelog/bun-serve-entrypoint-for-vercel-functions",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1da112ebcbeb",
+      "createdAt": "2026-08-10T13:36:56.590Z",
+      "publishedAt": "2026-08-10T13:36:56.591Z",
+      "autoPublished": true
+    },
     {
       "id": "post_81880b85a00e",
       "type": "signal",
@@ -6895,57 +6946,6 @@
       "clusterId": "clu_fdacbc5c0da7",
       "createdAt": "2026-08-04T23:14:27.400Z",
       "publishedAt": "2026-08-04T23:14:27.401Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a49cceb12d83",
-      "type": "signal",
-      "title": "Pseudorandom Streams within Diffusion Models Act as Learnable Inputs That Affect Generation Quality",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Pseudorandom Streams within Diffusion Models Act as Learnable Inputs That Affect Generation Quality",
-          "url": "https://arxiv.org/abs/2608.02575v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Pseudorandom Streams within Diffusion Models Act as Learnable Inputs That Affect Generation Quality”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Pseudorandom Streams within Diffusion Models Act as Learnable Inputs That Affect Generation Quality",
-              "url": "https://arxiv.org/abs/2608.02575v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3f172236d514",
-      "createdAt": "2026-08-04T21:22:52.832Z",
-      "publishedAt": "2026-08-04T21:22:52.832Z",
       "autoPublished": true
     }
   ]
