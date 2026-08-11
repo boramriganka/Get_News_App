@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-11T18:04:48.045Z",
+  "updatedAt": "2026-08-11T19:15:20.097Z",
   "items": [
+    {
+      "id": "post_2cd3537e4690",
+      "type": "signal",
+      "title": "Show HN: Mcptoon – MCP CLI client that cuts tool discovery tokens by 97%",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Mcptoon – MCP CLI client that cuts tool discovery tokens by 97%",
+          "url": "https://github.com/activeing123/mcptoon",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Mcptoon – MCP CLI client that cuts tool discovery tokens by 97%",
+          "url": "https://news.ycombinator.com/item?id=49253721",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Mcptoon – MCP CLI client that cuts tool discovery tokens by 97%”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (62 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Mcptoon – MCP CLI client that cuts tool discovery tokens by 97%",
+              "url": "https://github.com/activeing123/mcptoon",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Mcptoon – MCP CLI client that cuts tool discovery tokens by 97%",
+              "url": "https://news.ycombinator.com/item?id=49253721",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d1e1befeb27f",
+      "createdAt": "2026-08-11T19:15:20.094Z",
+      "publishedAt": "2026-08-11T19:15:20.095Z",
+      "autoPublished": true
+    },
     {
       "id": "post_41c6ed16f13b",
       "type": "signal",
@@ -7047,60 +7108,6 @@
       "clusterId": "clu_b902a57ae2f8",
       "createdAt": "2026-08-06T12:11:34.248Z",
       "publishedAt": "2026-08-06T12:11:34.248Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f0537ea5488c",
-      "type": "signal",
-      "title": "Chained Recursive Language Models for Multi-Iteration Reasoning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Chained Recursive Language Models for Multi-Iteration Reasoning",
-          "url": "https://arxiv.org/abs/2608.05124v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Chained Recursive Language Models for Multi-Iteration Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Chained Recursive Language Models for Multi-Iteration Reasoning",
-              "url": "https://arxiv.org/abs/2608.05124v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0c239201fc5b",
-      "createdAt": "2026-08-06T12:11:34.247Z",
-      "publishedAt": "2026-08-06T12:11:34.247Z",
       "autoPublished": true
     }
   ]
