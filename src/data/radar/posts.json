@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-08-11T13:34:54.789Z",
+  "updatedAt": "2026-08-11T14:38:40.009Z",
   "items": [
+    {
+      "id": "post_2fedbd079095",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-11",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Using the GitHub Copilot SDK for Java",
+          "url": "https://github.blog/engineering/using-the-github-copilot-sdk-for-java",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Beyond Naturalness: Probing Automated Text-To-Speech Evaluators on Linguistically Grounded Dimensions",
+          "url": "https://arxiv.org/abs/2608.09930v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Multimodal Model Diffing for Feature Discovery and Control",
+          "url": "https://arxiv.org/abs/2608.09928v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "From Values to Benchmarks: Evaluating Large Language Models for Governmental Use in Dutch",
+          "url": "https://arxiv.org/abs/2608.09925v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "DSLE: A Learning Environment for Dark Souls Boss Encounters",
+          "url": "https://arxiv.org/abs/2608.09902v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Decoding-Level Taboo: A Diagnostic Stress Test for LLM Robustness",
+          "url": "https://arxiv.org/abs/2608.09900v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "ai-papers",
+        "llm",
+        "agents",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 87 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Using the GitHub Copilot SDK for Java — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
+            "Beyond Naturalness: Probing Automated Text-To-Speech Evaluators on Linguistically Grounded Dimensions — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Multimodal Model Diffing for Feature Discovery and Control — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "From Values to Benchmarks: Evaluating Large Language Models for Governmental Use in Dutch — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "DSLE: A Learning Environment for Dark Souls Boss Encounters — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Using the GitHub Copilot SDK for Java",
+              "url": "https://github.blog/engineering/using-the-github-copilot-sdk-for-java",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Beyond Naturalness: Probing Automated Text-To-Speech Evaluators on Linguistically Grounded Dimensions",
+              "url": "https://arxiv.org/abs/2608.09930v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Multimodal Model Diffing for Feature Discovery and Control",
+              "url": "https://arxiv.org/abs/2608.09928v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "From Values to Benchmarks: Evaluating Large Language Models for Governmental Use in Dutch",
+              "url": "https://arxiv.org/abs/2608.09925v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "DSLE: A Learning Environment for Dark Souls Boss Encounters",
+              "url": "https://arxiv.org/abs/2608.09902v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Decoding-Level Taboo: A Diagnostic Stress Test for LLM Robustness",
+              "url": "https://arxiv.org/abs/2608.09900v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-11",
+      "createdAt": "2026-08-11T14:38:40.008Z",
+      "publishedAt": "2026-08-11T14:38:40.009Z",
+      "autoPublished": true
+    },
     {
       "id": "post_524226e6516e",
       "type": "signal",
@@ -6961,57 +7077,6 @@
       "clusterId": "clu_d553b8efa8f5",
       "createdAt": "2026-08-06T03:31:51.814Z",
       "publishedAt": "2026-08-06T03:31:51.815Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3dcf98f75125",
-      "type": "signal",
-      "title": "When Attention Goes Blind: Numerical Failure in ALiBi Positional Encodings",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "When Attention Goes Blind: Numerical Failure in ALiBi Positional Encodings",
-          "url": "https://arxiv.org/abs/2608.03994v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When Attention Goes Blind: Numerical Failure in ALiBi Positional Encodings”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When Attention Goes Blind: Numerical Failure in ALiBi Positional Encodings",
-              "url": "https://arxiv.org/abs/2608.03994v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7d19e8102de1",
-      "createdAt": "2026-08-06T03:31:51.809Z",
-      "publishedAt": "2026-08-06T03:31:51.810Z",
       "autoPublished": true
     }
   ]
