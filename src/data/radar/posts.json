@@ -1,6 +1,165 @@
 {
-  "updatedAt": "2026-08-11T09:10:35.755Z",
+  "updatedAt": "2026-08-11T11:00:23.452Z",
   "items": [
+    {
+      "id": "post_60a0ae124404",
+      "type": "signal",
+      "title": "Vue v3.6.0-rc.3",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.3",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.3",
+          "source": "Vue releases"
+        }
+      ],
+      "tags": [
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vue releases published “Vue v3.6.0-rc.3”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.3",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.3",
+              "source": "Vue releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8ec9a2bca5f8",
+      "createdAt": "2026-08-11T11:00:23.451Z",
+      "publishedAt": "2026-08-11T11:00:23.451Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e92c19ec994a",
+      "type": "signal",
+      "title": "Mismatch Matters: On-Policy Distillation Beyond Token Agreement",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Mismatch Matters: On-Policy Distillation Beyond Token Agreement",
+          "url": "https://arxiv.org/abs/2608.09836v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Mismatch Matters: On-Policy Distillation Beyond Token Agreement”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mismatch Matters: On-Policy Distillation Beyond Token Agreement",
+              "url": "https://arxiv.org/abs/2608.09836v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5bc76897e458",
+      "createdAt": "2026-08-11T11:00:23.450Z",
+      "publishedAt": "2026-08-11T11:00:23.451Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_599ca8d6c9dd",
+      "type": "signal",
+      "title": "CEAA: A Cognitive Embodied Agents Architecture for Interactive Computing Systems",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "CEAA: A Cognitive Embodied Agents Architecture for Interactive Computing Systems",
+          "url": "https://arxiv.org/abs/2608.09848v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “CEAA: A Cognitive Embodied Agents Architecture for Interactive Computing Systems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "CEAA: A Cognitive Embodied Agents Architecture for Interactive Computing Systems",
+              "url": "https://arxiv.org/abs/2608.09848v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_af1a6aa6f86a",
+      "createdAt": "2026-08-11T11:00:23.446Z",
+      "publishedAt": "2026-08-11T11:00:23.447Z",
+      "autoPublished": true
+    },
     {
       "id": "post_77d854cd3828",
       "type": "signal",
@@ -6873,178 +7032,6 @@
       "clusterId": "clu_dac35673ea3a",
       "createdAt": "2026-08-05T22:17:13.982Z",
       "publishedAt": "2026-08-05T22:17:13.983Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_78ea0237215c",
-      "type": "signal",
-      "title": "A Physics-Flavored Transformer Network for Parametrizing Contraction Dynamics of Engineered Skeletal Muscle Tissues",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "A Physics-Flavored Transformer Network for Parametrizing Contraction Dynamics of Engineered Skeletal Muscle Tissues",
-          "url": "https://arxiv.org/abs/2608.03927v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Physics-Flavored Transformer Network for Parametrizing Contraction Dynamics of Engineered Skeletal Muscle Tissues”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Physics-Flavored Transformer Network for Parametrizing Contraction Dynamics of Engineered Skeletal Muscle Tissues",
-              "url": "https://arxiv.org/abs/2608.03927v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_74393344d158",
-      "createdAt": "2026-08-05T20:37:19.850Z",
-      "publishedAt": "2026-08-05T20:37:19.850Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9190fe908998",
-      "type": "signal",
-      "title": "Zero-Mem: Zero-Token Memory Operations for LLM Agents",
-      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
-      "sources": [
-        {
-          "title": "Zero-Mem: Zero-Token Memory Operations for LLM Agents",
-          "url": "https://arxiv.org/abs/2607.29377",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Zero-Mem: Zero-Token Memory Operations for LLM Agents",
-          "url": "https://news.ycombinator.com/item?id=49178608",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Zero-Mem: Zero-Token Memory Operations for LLM Agents”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (59 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Zero-Mem: Zero-Token Memory Operations for LLM Agents",
-              "url": "https://arxiv.org/abs/2607.29377",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Zero-Mem: Zero-Token Memory Operations for LLM Agents",
-              "url": "https://news.ycombinator.com/item?id=49178608",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9d0afdbf0c20",
-      "createdAt": "2026-08-05T20:37:19.850Z",
-      "publishedAt": "2026-08-05T20:37:19.850Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_651b0255d7f6",
-      "type": "signal",
-      "title": "Muon Meets Mamba: Spectral Optimization for State Space Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Muon Meets Mamba: Spectral Optimization for State Space Models",
-          "url": "https://arxiv.org/abs/2608.03941v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Muon Meets Mamba: Spectral Optimization for State Space Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Muon Meets Mamba: Spectral Optimization for State Space Models",
-              "url": "https://arxiv.org/abs/2608.03941v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3d12779ada60",
-      "createdAt": "2026-08-05T20:37:19.845Z",
-      "publishedAt": "2026-08-05T20:37:19.846Z",
       "autoPublished": true
     }
   ]
