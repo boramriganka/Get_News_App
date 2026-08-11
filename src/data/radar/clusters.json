@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-11T18:12:25.667Z",
+  "updatedAt": "2026-08-11T19:30:05.448Z",
   "items": [
     {
       "id": "clu_3538c8d61353",
@@ -805,7 +805,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.87,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-11T14:50:33Z",
       "latestAt": "2026-08-11T14:50:33Z"
     },
@@ -843,7 +843,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T13:35:40Z",
       "latestAt": "2026-08-10T13:35:40Z"
     },
@@ -865,6 +865,25 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-08-10T13:29:12Z",
       "latestAt": "2026-08-10T13:29:12Z"
+    },
+    {
+      "id": "clu_89a994964fa2",
+      "title": "What I learned by putting GitHub Copilot behind a MitM proxy",
+      "leadId": "sig_220d5105e6c7",
+      "memberIds": [
+        "sig_220d5105e6c7"
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-08-11T10:40:47Z",
+      "latestAt": "2026-08-11T10:40:47Z"
     },
     {
       "id": "clu_8f94aebb0392",
@@ -922,25 +941,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-09T17:27:16Z",
       "latestAt": "2026-08-09T17:27:16Z"
-    },
-    {
-      "id": "clu_89a994964fa2",
-      "title": "What I learned by putting GitHub Copilot behind a MitM proxy",
-      "leadId": "sig_220d5105e6c7",
-      "memberIds": [
-        "sig_220d5105e6c7"
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-08-11T10:40:47Z",
-      "latestAt": "2026-08-11T10:40:47Z"
     },
     {
       "id": "clu_e553902cb9d4",
@@ -1019,25 +1019,6 @@
       "latestAt": "2026-08-10T02:57:38Z"
     },
     {
-      "id": "clu_0422d0747a62",
-      "title": "The CPU is back: Rethinking the CPU-GPU split for LLM inference",
-      "leadId": "sig_559ec1c8538d",
-      "memberIds": [
-        "sig_559ec1c8538d"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T12:16:03Z",
-      "latestAt": "2026-08-08T12:16:03Z"
-    },
-    {
       "id": "clu_a4520163a488",
       "title": "Can Intel finally beat ARM on performance per Watt?",
       "leadId": "sig_a235d2f26bc2",
@@ -1052,7 +1033,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-08T16:04:36Z",
       "latestAt": "2026-08-08T16:04:36Z"
     },
@@ -1093,25 +1074,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-09T03:13:01Z",
       "latestAt": "2026-08-09T03:13:01Z"
-    },
-    {
-      "id": "clu_fb0c689da79e",
-      "title": "Microsoft Edge is about to lock out older ad blockers, just like Chrome did",
-      "leadId": "sig_3f95a51fb553",
-      "memberIds": [
-        "sig_3f95a51fb553"
-      ],
-      "tags": [
-        "browser"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T10:16:07Z",
-      "latestAt": "2026-08-08T10:16:07Z"
     },
     {
       "id": "clu_b820b398d289",
@@ -1228,6 +1190,42 @@
       "latestAt": "2026-08-09T10:17:52Z"
     },
     {
+      "id": "clu_62e908af85d8",
+      "title": "CSS properties you should know for better text designs",
+      "leadId": "sig_3d8dd2ecb26c",
+      "memberIds": [
+        "sig_3d8dd2ecb26c"
+      ],
+      "tags": [
+        "design-systems"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.47,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-11T17:16:06Z",
+      "latestAt": "2026-08-11T17:16:06Z"
+    },
+    {
+      "id": "clu_47818e167301",
+      "title": "Enterprise Managed Users is now generally available",
+      "leadId": "sig_7cefeac27ca2",
+      "memberIds": [
+        "sig_7cefeac27ca2"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-11T20:38:00.000Z",
+      "latestAt": "2026-08-11T20:38:00.000Z"
+    },
+    {
       "id": "clu_8713d1ae079f",
       "title": "Vercel Connect now supports CLI setup for 100+ connectors",
       "leadId": "sig_9aeb050f5a3c",
@@ -1243,6 +1241,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-08-11T19:00:00.000Z",
       "latestAt": "2026-08-11T19:00:00.000Z"
+    },
+    {
+      "id": "clu_793d10a89c48",
+      "title": "Everything hackable will get hacked",
+      "leadId": "sig_27f559624377",
+      "memberIds": [
+        "sig_27f559624377"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-11T07:00:00.000Z",
+      "latestAt": "2026-08-11T07:00:00.000Z"
     },
     {
       "id": "clu_a8a57100d378",
@@ -1580,43 +1595,26 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-08T16:04:51Z",
       "latestAt": "2026-08-08T16:04:51Z"
     },
     {
-      "id": "clu_4bb4a9bc693f",
-      "title": "A domain can now say it is for sale, in DNS",
-      "leadId": "sig_0d9b355ae6e9",
+      "id": "clu_5943b7b026d1",
+      "title": "Nvidia's Risky Business",
+      "leadId": "sig_a4ba7633e2be",
       "memberIds": [
-        "sig_0d9b355ae6e9"
+        "sig_a4ba7633e2be"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-08-08T13:26:51Z",
-      "latestAt": "2026-08-08T13:26:51Z"
-    },
-    {
-      "id": "clu_82fcc632529a",
-      "title": "Now we have a timeline of the OpenAI accidental attack against Hugging Face",
-      "leadId": "sig_0e629a938b0d",
-      "memberIds": [
-        "sig_0e629a938b0d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T10:57:44Z",
-      "latestAt": "2026-08-08T10:57:44Z"
+      "firstSeenAt": "2026-08-11T10:02:00Z",
+      "latestAt": "2026-08-11T10:02:00Z"
     },
     {
       "id": "clu_6e29522e6009",
@@ -1733,7 +1731,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-08-10T10:29:14Z",
       "latestAt": "2026-08-10T10:29:14Z"
     },
@@ -1823,28 +1821,11 @@
       "latestAt": "2026-08-08T22:32:50Z"
     },
     {
-      "id": "clu_8a9693579792",
-      "title": "US Military's Cyber Command Unit Grapples with Cluster of Deaths by Suicide",
-      "leadId": "sig_662d54f978f6",
+      "id": "clu_3ab3e9b940ca",
+      "title": "Why Go Is an Ideal Language for AI-Assisted Software Engineering",
+      "leadId": "sig_d5515a350fac",
       "memberIds": [
-        "sig_662d54f978f6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T10:04:25Z",
-      "latestAt": "2026-08-08T10:04:25Z"
-    },
-    {
-      "id": "clu_5943b7b026d1",
-      "title": "Nvidia's Risky Business",
-      "leadId": "sig_a4ba7633e2be",
-      "memberIds": [
-        "sig_a4ba7633e2be"
+        "sig_d5515a350fac"
       ],
       "tags": [],
       "sources": [
@@ -1852,9 +1833,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-11T10:02:00Z",
-      "latestAt": "2026-08-11T10:02:00Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-11T16:57:09Z",
+      "latestAt": "2026-08-11T16:57:09Z"
     },
     {
       "id": "clu_74767b746917",
@@ -1988,7 +1969,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T03:12:48Z",
       "latestAt": "2026-08-10T03:12:48Z"
     },
@@ -2124,7 +2105,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-09T05:23:41Z",
       "latestAt": "2026-08-09T05:23:41Z"
     },
@@ -2193,7 +2174,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-08T17:27:52Z",
       "latestAt": "2026-08-08T17:27:52Z"
     },
@@ -2266,23 +2247,6 @@
       "latestAt": "2026-08-08T13:33:06Z"
     },
     {
-      "id": "clu_360abcbeee74",
-      "title": "New Amazon Data Center Is Set to Have the Most Polluting Power Plant in the U.S.",
-      "leadId": "sig_016670c16467",
-      "memberIds": [
-        "sig_016670c16467"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T10:07:06Z",
-      "latestAt": "2026-08-08T10:07:06Z"
-    },
-    {
       "id": "clu_b01dc77cfed1",
       "title": "Woman Pulled over at Gunpoint Twice After Flock Camera Glitch",
       "leadId": "sig_1189c13a6a23",
@@ -2300,6 +2264,40 @@
       "latestAt": "2026-08-11T17:02:59Z"
     },
     {
+      "id": "clu_198453d3a13d",
+      "title": "Show HN: Git-knife – edit commit messages, authors, and dates like a spreadsheet",
+      "leadId": "sig_c5702709cec1",
+      "memberIds": [
+        "sig_c5702709cec1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-08-11T15:09:34Z",
+      "latestAt": "2026-08-11T15:09:34Z"
+    },
+    {
+      "id": "clu_a9524cfce50c",
+      "title": "Manus will return to operating as an independent company",
+      "leadId": "sig_1ec536db11c8",
+      "memberIds": [
+        "sig_1ec536db11c8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-11T14:14:53Z",
+      "latestAt": "2026-08-11T14:14:53Z"
+    },
+    {
       "id": "clu_da44be6843bb",
       "title": "Nvidia Nemotron 3.5 Lightning",
       "leadId": "sig_91f6c042e793",
@@ -2315,6 +2313,23 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-08-11T13:26:02Z",
       "latestAt": "2026-08-11T13:26:02Z"
+    },
+    {
+      "id": "clu_658a62a18be2",
+      "title": "London Underground begins scanning passengers' faces",
+      "leadId": "sig_0ebfae4e01fe",
+      "memberIds": [
+        "sig_0ebfae4e01fe"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-11T09:40:02Z",
+      "latestAt": "2026-08-11T09:40:02Z"
     },
     {
       "id": "clu_53ea09c29054",
@@ -2363,7 +2378,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-10T15:23:44Z",
       "latestAt": "2026-08-10T15:23:44Z"
     },
@@ -2601,7 +2616,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-09T10:06:37Z",
       "latestAt": "2026-08-09T10:06:37Z"
     },
@@ -2618,7 +2633,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-08-09T04:03:59Z",
       "latestAt": "2026-08-09T04:03:59Z"
     },
@@ -2657,6 +2672,23 @@
       "latestAt": "2026-08-09T01:23:36Z"
     },
     {
+      "id": "clu_b625381ad490",
+      "title": "Show HN: iPhone app takes simultaneous images from 2 lenses, fuses into 1 photo",
+      "leadId": "sig_a56ecf0ead8f",
+      "memberIds": [
+        "sig_a56ecf0ead8f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-08T22:47:10Z",
+      "latestAt": "2026-08-08T22:47:10Z"
+    },
+    {
       "id": "clu_647a65c7e9b7",
       "title": "Should you stop cracking your knuckles?",
       "leadId": "sig_ecc17e56f371",
@@ -2686,16 +2718,16 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-08T21:07:10Z",
       "latestAt": "2026-08-08T21:07:10Z"
     },
     {
-      "id": "clu_7398bb7abca6",
-      "title": "Gateway 2000's hilariously bad ads in the 90s (Part II)",
-      "leadId": "sig_d67c3481b87d",
+      "id": "clu_e160e4138fa5",
+      "title": "Jolt: Clojure compiler implemented with Chez Scheme",
+      "leadId": "sig_5666921217c3",
       "memberIds": [
-        "sig_d67c3481b87d"
+        "sig_5666921217c3"
       ],
       "tags": [],
       "sources": [
@@ -2704,15 +2736,15 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-08-08T12:31:11Z",
-      "latestAt": "2026-08-08T12:31:11Z"
+      "firstSeenAt": "2026-08-08T17:38:20Z",
+      "latestAt": "2026-08-08T17:38:20Z"
     },
     {
-      "id": "clu_3ab3e9b940ca",
-      "title": "Why Go Is an Ideal Language for AI-Assisted Software Engineering",
-      "leadId": "sig_d5515a350fac",
+      "id": "clu_b3038a0003c8",
+      "title": "Mojo 1.0",
+      "leadId": "sig_5a70573ea4d6",
       "memberIds": [
-        "sig_d5515a350fac"
+        "sig_5a70573ea4d6"
       ],
       "tags": [],
       "sources": [
@@ -2720,26 +2752,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-11T16:57:09Z",
-      "latestAt": "2026-08-11T16:57:09Z"
-    },
-    {
-      "id": "clu_198453d3a13d",
-      "title": "Show HN: Git-knife – edit commit messages, authors, and dates like a spreadsheet",
-      "leadId": "sig_c5702709cec1",
-      "memberIds": [
-        "sig_c5702709cec1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.79,
-      "firstSeenAt": "2026-08-11T15:09:34Z",
-      "latestAt": "2026-08-11T15:09:34Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-08-11T16:56:46Z",
+      "latestAt": "2026-08-11T16:56:46Z"
     },
     {
       "id": "clu_85248c35c88b",
@@ -2754,26 +2769,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.94,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-11T14:32:21Z",
       "latestAt": "2026-08-11T14:32:21Z"
-    },
-    {
-      "id": "clu_a9524cfce50c",
-      "title": "Manus will return to operating as an independent company",
-      "leadId": "sig_1ec536db11c8",
-      "memberIds": [
-        "sig_1ec536db11c8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-11T14:14:53Z",
-      "latestAt": "2026-08-11T14:14:53Z"
     },
     {
       "id": "clu_41be462a8cb7",
@@ -2788,7 +2786,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 0.75,
       "firstSeenAt": "2026-08-11T14:03:18Z",
       "latestAt": "2026-08-11T14:03:18Z"
     },
@@ -2825,6 +2823,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-11T13:00:34Z",
       "latestAt": "2026-08-11T13:00:34Z"
+    },
+    {
+      "id": "clu_61146dfae587",
+      "title": "OpenAI’s head of ethics leaves less than a year after joining",
+      "leadId": "sig_61e20f5e633e",
+      "memberIds": [
+        "sig_61e20f5e633e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-11T12:23:07Z",
+      "latestAt": "2026-08-11T12:23:07Z"
     },
     {
       "id": "clu_6b4c8f5f4e08",
@@ -3065,38 +3080,21 @@
       "latestAt": "2026-08-08T17:42:40Z"
     },
     {
-      "id": "clu_e160e4138fa5",
-      "title": "Jolt: Clojure compiler implemented with Chez Scheme",
-      "leadId": "sig_5666921217c3",
+      "id": "clu_d06bbae3318e",
+      "title": "OpenSSH 10.5/10.5p1",
+      "leadId": "sig_b3a5f02cf741",
       "memberIds": [
-        "sig_5666921217c3"
+        "sig_b3a5f02cf741"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-08-08T17:38:20Z",
-      "latestAt": "2026-08-08T17:38:20Z"
-    },
-    {
-      "id": "clu_981153aa3fe9",
-      "title": "Voyager 1 FDS Computer Emulator",
-      "leadId": "sig_1afa2e2e9a70",
-      "memberIds": [
-        "sig_1afa2e2e9a70"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T13:28:38Z",
-      "latestAt": "2026-08-08T13:28:38Z"
+      "firstSeenAt": "2026-08-11T17:49:37Z",
+      "latestAt": "2026-08-11T17:49:37Z"
     },
     {
       "id": "clu_5d86f58cda86",
@@ -3131,6 +3129,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-11T14:04:13Z",
       "latestAt": "2026-08-11T14:04:13Z"
+    },
+    {
+      "id": "clu_722a1cd79b1f",
+      "title": "Show HN: Write.md, a free, open-source, themeable Markdown editor for macOS",
+      "leadId": "sig_dd605412da34",
+      "memberIds": [
+        "sig_dd605412da34"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.73,
+      "firstSeenAt": "2026-08-11T13:30:39Z",
+      "latestAt": "2026-08-11T13:30:39Z"
     },
     {
       "id": "clu_f08bfbd8378f",
@@ -3383,7 +3398,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-09T04:24:10Z",
       "latestAt": "2026-08-09T04:24:10Z"
     },
@@ -3422,21 +3437,38 @@
       "latestAt": "2026-08-09T01:55:53Z"
     },
     {
-      "id": "clu_b625381ad490",
-      "title": "Show HN: iPhone app takes simultaneous images from 2 lenses, fuses into 1 photo",
-      "leadId": "sig_a56ecf0ead8f",
+      "id": "clu_fe6e0b333153",
+      "title": "The Tradeoffs Facing Japan's Economy",
+      "leadId": "sig_d6f07942d5d2",
       "memberIds": [
-        "sig_a56ecf0ead8f"
+        "sig_d6f07942d5d2"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T22:47:10Z",
-      "latestAt": "2026-08-08T22:47:10Z"
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-11T18:47:54Z",
+      "latestAt": "2026-08-11T18:47:54Z"
+    },
+    {
+      "id": "clu_af7dac1e2e9a",
+      "title": "How we used to get jobs: A newspaper classifieds story",
+      "leadId": "sig_112cd152c925",
+      "memberIds": [
+        "sig_112cd152c925"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-11T18:09:56Z",
+      "latestAt": "2026-08-11T18:09:56Z"
     },
     {
       "id": "clu_43d39bfc6321",
@@ -3454,23 +3486,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-08-11T14:48:37Z",
       "latestAt": "2026-08-11T14:48:37Z"
-    },
-    {
-      "id": "clu_722a1cd79b1f",
-      "title": "Show HN: Write.md, a free, open-source, themeable Markdown editor for macOS",
-      "leadId": "sig_dd605412da34",
-      "memberIds": [
-        "sig_dd605412da34"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.73,
-      "firstSeenAt": "2026-08-11T13:30:39Z",
-      "latestAt": "2026-08-11T13:30:39Z"
     },
     {
       "id": "clu_1d3bf616f5e6",
@@ -3694,6 +3709,23 @@
       "latestAt": "2026-08-09T09:29:32Z"
     },
     {
+      "id": "clu_70375c660442",
+      "title": "Archive of Animal Photography Reveals 18,000 Species and Counting",
+      "leadId": "sig_e449b2f6e996",
+      "memberIds": [
+        "sig_e449b2f6e996"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-09T01:41:40Z",
+      "latestAt": "2026-08-09T01:41:40Z"
+    },
+    {
       "id": "clu_6735dd8e7bc0",
       "title": "The Unreasonable Effectiveness of Mathematics in the Natural Sciences [pdf]",
       "leadId": "sig_b48c036bf161",
@@ -3743,23 +3775,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-08T14:07:06Z",
       "latestAt": "2026-08-08T14:07:06Z"
-    },
-    {
-      "id": "clu_130dc863d108",
-      "title": "Apple Introduces Leasing Program for iPhones and Other Devices",
-      "leadId": "sig_faaada03bc57",
-      "memberIds": [
-        "sig_faaada03bc57"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T10:16:01Z",
-      "latestAt": "2026-08-08T10:16:01Z"
     },
     {
       "id": "clu_d181922cd7bb",
@@ -3978,7 +3993,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.8,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-09T12:52:10Z",
       "latestAt": "2026-08-09T12:52:10Z"
     },
@@ -3995,7 +4010,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-09T11:19:31Z",
       "latestAt": "2026-08-09T11:19:31Z"
     },
@@ -4119,23 +4134,6 @@
       "latestAt": "2026-08-08T21:34:58Z"
     },
     {
-      "id": "clu_bc991c49986e",
-      "title": "SQRL wan't wrong, it was early",
-      "leadId": "sig_d900f192716f",
-      "memberIds": [
-        "sig_d900f192716f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-08T12:24:12Z",
-      "latestAt": "2026-08-08T12:24:12Z"
-    },
-    {
       "id": "clu_c48d07b29987",
       "title": "Half of Europe's towns and villages have fewer residents than 60 years ago",
       "leadId": "sig_55294c3dcfed",
@@ -4216,7 +4214,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T13:05:32Z",
       "latestAt": "2026-08-10T13:05:32Z"
     },
@@ -4272,21 +4270,21 @@
       "latestAt": "2026-08-09T13:33:59Z"
     },
     {
-      "id": "clu_70375c660442",
-      "title": "Archive of Animal Photography Reveals 18,000 Species and Counting",
-      "leadId": "sig_e449b2f6e996",
+      "id": "clu_64d110a40239",
+      "title": "Making holograms with a pen plotter",
+      "leadId": "sig_9321798f78cf",
       "memberIds": [
-        "sig_e449b2f6e996"
+        "sig_9321798f78cf"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.25,
+      "importance": 0.24,
       "novelty": 1,
-      "firstSeenAt": "2026-08-09T01:41:40Z",
-      "latestAt": "2026-08-09T01:41:40Z"
+      "firstSeenAt": "2026-08-11T18:51:35Z",
+      "latestAt": "2026-08-11T18:51:35Z"
     },
     {
       "id": "clu_dcff34e2b260",
@@ -4301,7 +4299,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T15:05:46Z",
       "latestAt": "2026-08-10T15:05:46Z"
     },
