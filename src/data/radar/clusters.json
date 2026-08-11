@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-11T13:48:18.687Z",
+  "updatedAt": "2026-08-11T15:05:33.029Z",
   "items": [
     {
       "id": "clu_3538c8d61353",
@@ -17,29 +17,31 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-10T19:30:00.000Z",
       "latestAt": "2026-08-10T19:30:00.000Z"
     },
     {
-      "id": "clu_96b56b57e511",
-      "title": "Vercel AI Gateway and Vercel Sandbox now available on Hermes Agent",
-      "leadId": "sig_2d0efa94a276",
+      "id": "clu_15472ca88aed",
+      "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
+      "leadId": "sig_1e040ff47895",
       "memberIds": [
-        "sig_2d0efa94a276"
+        "sig_1e040ff47895",
+        "sig_393245152404"
       ],
       "tags": [
-        "llm",
-        "agents"
+        "ai-papers",
+        "llm"
       ],
       "sources": [
-        "vercel-blog"
+        "arxiv-ai",
+        "hn"
       ],
-      "size": 1,
-      "importance": 0.93,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-07T19:00:00.000Z",
-      "latestAt": "2026-08-07T19:00:00.000Z"
+      "size": 2,
+      "importance": 0.9,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-10T17:24:50.000Z",
+      "latestAt": "2026-08-11T13:22:00Z"
     },
     {
       "id": "clu_ff38eef141c7",
@@ -224,26 +226,6 @@
       "latestAt": "2026-08-10T17:28:05.000Z"
     },
     {
-      "id": "clu_15472ca88aed",
-      "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
-      "leadId": "sig_1e040ff47895",
-      "memberIds": [
-        "sig_1e040ff47895"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-10T17:24:50.000Z",
-      "latestAt": "2026-08-10T17:24:50.000Z"
-    },
-    {
       "id": "clu_b07446f6f0d1",
       "title": "Agentic Harnesses: LLM-Driven Verification Layers for Robot Autonomy",
       "leadId": "sig_b8680362cec2",
@@ -381,7 +363,7 @@
       ],
       "size": 1,
       "importance": 0.82,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-10T16:28:58Z",
       "latestAt": "2026-08-10T16:28:58Z"
     },
@@ -519,7 +501,7 @@
       ],
       "size": 1,
       "importance": 0.71,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-10T00:00:00.000Z",
       "latestAt": "2026-08-10T00:00:00.000Z"
     },
@@ -803,7 +785,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.64,
+      "importance": 0.65,
       "novelty": 0.88,
       "firstSeenAt": "2026-08-10T21:36:56Z",
       "latestAt": "2026-08-10T21:36:56Z"
@@ -880,7 +862,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.64,
+      "novelty": 1,
       "firstSeenAt": "2026-08-08T00:00:00.000Z",
       "latestAt": "2026-08-08T00:00:00.000Z"
     },
@@ -980,6 +962,25 @@
       "latestAt": "2026-08-10T17:14:00Z"
     },
     {
+      "id": "clu_89a994964fa2",
+      "title": "What I learned by putting GitHub Copilot behind a MitM proxy",
+      "leadId": "sig_220d5105e6c7",
+      "memberIds": [
+        "sig_220d5105e6c7"
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-08-11T10:40:47Z",
+      "latestAt": "2026-08-11T10:40:47Z"
+    },
+    {
       "id": "clu_d1e1befeb27f",
       "title": "Show HN: Mcptoon – MCP CLI client that cuts tool discovery tokens by 97%",
       "leadId": "sig_fba14a85c872",
@@ -1075,25 +1076,6 @@
       "latestAt": "2026-08-08T16:04:36Z"
     },
     {
-      "id": "clu_89a994964fa2",
-      "title": "What I learned by putting GitHub Copilot behind a MitM proxy",
-      "leadId": "sig_220d5105e6c7",
-      "memberIds": [
-        "sig_220d5105e6c7"
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-08-11T10:40:47Z",
-      "latestAt": "2026-08-11T10:40:47Z"
-    },
-    {
       "id": "clu_75921779a9e8",
       "title": "Meta's new open-weight model targets local agentic AI",
       "leadId": "sig_05a4c5ddb108",
@@ -1184,7 +1166,7 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-09T15:53:03Z",
       "latestAt": "2026-08-09T15:53:03Z"
     },
@@ -1313,7 +1295,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.8,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-10T18:00:00.000Z",
       "latestAt": "2026-08-10T18:00:00.000Z"
     },
@@ -1386,6 +1368,23 @@
       "latestAt": "2026-08-10T23:45:50Z"
     },
     {
+      "id": "clu_ebeed182032d",
+      "title": "Google Search Is Dying. What Comes Next Is Worse",
+      "leadId": "sig_8c3206c9c958",
+      "memberIds": [
+        "sig_8c3206c9c958"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-10T22:36:30Z",
+      "latestAt": "2026-08-10T22:36:30Z"
+    },
+    {
       "id": "clu_7c31b9b2f21d",
       "title": "Mark Zuckerberg attacks 'closed' AI rivals as Meta returns to open models",
       "leadId": "sig_7c784dd3821a",
@@ -1449,7 +1448,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-08-09T13:20:43Z",
       "latestAt": "2026-08-09T13:20:43Z"
     },
@@ -1486,23 +1485,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-08-08T14:32:33Z",
       "latestAt": "2026-08-08T14:32:33Z"
-    },
-    {
-      "id": "clu_ebeed182032d",
-      "title": "Google Search Is Dying. What Comes Next Is Worse",
-      "leadId": "sig_8c3206c9c958",
-      "memberIds": [
-        "sig_8c3206c9c958"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-08-10T22:36:30Z",
-      "latestAt": "2026-08-10T22:36:30Z"
     },
     {
       "id": "clu_205f299fa8a9",
@@ -1896,21 +1878,20 @@
       "latestAt": "2026-08-09T14:32:53Z"
     },
     {
-      "id": "clu_d672f889a597",
-      "title": "App Store Rejection of the Week: Dark Hours",
-      "leadId": "sig_0b7c8d8de419",
+      "id": "clu_8021fae2bd1a",
+      "title": "Retraction: The App Store Rejection of the Week That Was a Correct Rejection",
+      "leadId": "sig_bb938de13eaf",
       "memberIds": [
-        "sig_0b7c8d8de419",
         "sig_bb938de13eaf"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
-      "size": 2,
+      "size": 1,
       "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-08-07T18:59:08Z",
+      "firstSeenAt": "2026-08-09T03:26:00Z",
       "latestAt": "2026-08-09T03:26:00Z"
     },
     {
@@ -1963,6 +1944,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-08T10:04:25Z",
       "latestAt": "2026-08-08T10:04:25Z"
+    },
+    {
+      "id": "clu_8c73c1b0d4f7",
+      "title": "England set to be one of the first countries to eliminate hepatitis C",
+      "leadId": "sig_f253b3b951b6",
+      "memberIds": [
+        "sig_f253b3b951b6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-11T12:41:59Z",
+      "latestAt": "2026-08-11T12:41:59Z"
     },
     {
       "id": "clu_74767b746917",
@@ -2850,11 +2848,11 @@
       "latestAt": "2026-08-11T13:00:34Z"
     },
     {
-      "id": "clu_8c73c1b0d4f7",
-      "title": "England set to be one of the first countries to eliminate hepatitis C",
-      "leadId": "sig_f253b3b951b6",
+      "id": "clu_5943b7b026d1",
+      "title": "Nvidia's Risky Business",
+      "leadId": "sig_a4ba7633e2be",
       "memberIds": [
-        "sig_f253b3b951b6"
+        "sig_a4ba7633e2be"
       ],
       "tags": [],
       "sources": [
@@ -2862,9 +2860,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-08-11T12:41:59Z",
-      "latestAt": "2026-08-11T12:41:59Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-08-11T10:02:00Z",
+      "latestAt": "2026-08-11T10:02:00Z"
     },
     {
       "id": "clu_6b4c8f5f4e08",
@@ -3134,33 +3132,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-08-08T03:41:56Z",
       "latestAt": "2026-08-08T03:41:56Z"
     },
     {
-      "id": "clu_4b73bc4907f5",
-      "title": "Psychological Warfare in Reverse Engineering",
-      "leadId": "sig_2d98a155f03e",
+      "id": "clu_da44be6843bb",
+      "title": "Nvidia Nemotron 3.5 Lightning",
+      "leadId": "sig_91f6c042e793",
       "memberIds": [
-        "sig_2d98a155f03e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-07T18:51:45Z",
-      "latestAt": "2026-08-07T18:51:45Z"
-    },
-    {
-      "id": "clu_5943b7b026d1",
-      "title": "Nvidia's Risky Business",
-      "leadId": "sig_a4ba7633e2be",
-      "memberIds": [
-        "sig_a4ba7633e2be"
+        "sig_91f6c042e793"
       ],
       "tags": [],
       "sources": [
@@ -3168,9 +3149,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-11T10:02:00Z",
-      "latestAt": "2026-08-11T10:02:00Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-11T13:26:02Z",
+      "latestAt": "2026-08-11T13:26:02Z"
+    },
+    {
+      "id": "clu_f08bfbd8378f",
+      "title": "Closing Canario Terminal source code",
+      "leadId": "sig_2ca9a8c14129",
+      "memberIds": [
+        "sig_2ca9a8c14129"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-11T08:16:19Z",
+      "latestAt": "2026-08-11T08:16:19Z"
     },
     {
       "id": "clu_77654e9531cd",
@@ -3445,11 +3443,11 @@
       "latestAt": "2026-08-09T01:55:53Z"
     },
     {
-      "id": "clu_f08bfbd8378f",
-      "title": "Closing Canario Terminal source code",
-      "leadId": "sig_2ca9a8c14129",
+      "id": "clu_41be462a8cb7",
+      "title": "Why Did OpenAI's Head of Ethics Chloé Bakalar Leave?",
+      "leadId": "sig_8df15853bfd4",
       "memberIds": [
-        "sig_2ca9a8c14129"
+        "sig_8df15853bfd4"
       ],
       "tags": [],
       "sources": [
@@ -3457,9 +3455,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-11T08:16:19Z",
-      "latestAt": "2026-08-11T08:16:19Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-11T14:03:18Z",
+      "latestAt": "2026-08-11T14:03:18Z"
+    },
+    {
+      "id": "clu_5c6a4204f48c",
+      "title": "$580M undersea cable rerouted to avoid the grave of Dobby the House Elf",
+      "leadId": "sig_1732dcec9579",
+      "memberIds": [
+        "sig_1732dcec9579"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-11T13:42:27Z",
+      "latestAt": "2026-08-11T13:42:27Z"
     },
     {
       "id": "clu_1d3bf616f5e6",
@@ -3768,23 +3783,6 @@
       "latestAt": "2026-08-07T19:38:05Z"
     },
     {
-      "id": "clu_283be3e53f27",
-      "title": "Choral: Choreographic Programming for Java",
-      "leadId": "sig_c2a2fce7cb1d",
-      "memberIds": [
-        "sig_c2a2fce7cb1d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-07T19:21:42Z",
-      "latestAt": "2026-08-07T19:21:42Z"
-    },
-    {
       "id": "clu_94905749ecf6",
       "title": "Panic of 1873",
       "leadId": "sig_1a0173bcefdc",
@@ -3984,7 +3982,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-09T01:28:36Z",
       "latestAt": "2026-08-09T01:28:36Z"
     },
@@ -4137,7 +4135,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.78,
+      "novelty": 0.88,
       "firstSeenAt": "2026-08-11T05:30:24Z",
       "latestAt": "2026-08-11T05:30:24Z"
     },
