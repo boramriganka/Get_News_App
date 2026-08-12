@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-08-12T18:05:00.452Z",
+  "updatedAt": "2026-08-12T19:15:36.725Z",
   "items": [
+    {
+      "id": "post_683d88422b85",
+      "type": "signal",
+      "title": "Tim Gowers: What sort of maths are LLMs good at?",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Tim Gowers: What sort of maths are LLMs good at?",
+          "url": "https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Tim Gowers: What sort of maths are LLMs good at?",
+          "url": "https://news.ycombinator.com/item?id=49270022",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Tim Gowers: What sort of maths are LLMs good at?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (200 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Tim Gowers: What sort of maths are LLMs good at?",
+              "url": "https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Tim Gowers: What sort of maths are LLMs good at?",
+              "url": "https://news.ycombinator.com/item?id=49270022",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5bb6322ece15",
+      "createdAt": "2026-08-12T19:15:36.725Z",
+      "publishedAt": "2026-08-12T19:15:36.725Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_021c9225e485",
+      "type": "signal",
+      "title": "My Agent Setup",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "My Agent Setup",
+          "url": "https://chad.cm/posts/2026-8-11-my-agent-setup",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: My Agent Setup",
+          "url": "https://news.ycombinator.com/item?id=49272484",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “My Agent Setup”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (74 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "My Agent Setup",
+              "url": "https://chad.cm/posts/2026-8-11-my-agent-setup",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: My Agent Setup",
+              "url": "https://news.ycombinator.com/item?id=49272484",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2e27085c788b",
+      "createdAt": "2026-08-12T19:15:36.725Z",
+      "publishedAt": "2026-08-12T19:15:36.725Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_2f43dbeeabbd",
+      "type": "signal",
+      "title": "llama.cpp",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "llama.cpp",
+          "url": "https://llama.app/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: llama.cpp",
+          "url": "https://news.ycombinator.com/item?id=49267928",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “llama.cpp”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (307 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "llama.cpp",
+              "url": "https://llama.app/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: llama.cpp",
+              "url": "https://news.ycombinator.com/item?id=49267928",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ced5441c0b06",
+      "createdAt": "2026-08-12T19:15:36.719Z",
+      "publishedAt": "2026-08-12T19:15:36.720Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b69c66133da9",
       "type": "signal",
@@ -6913,159 +7096,6 @@
       "clusterId": "clu_5440280d4aea",
       "createdAt": "2026-08-07T17:03:29.825Z",
       "publishedAt": "2026-08-07T17:03:29.825Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fecdb91c79ba",
-      "type": "signal",
-      "title": "Scalable estimation of VARMA models",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Scalable estimation of VARMA models",
-          "url": "https://arxiv.org/abs/2608.06340v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Scalable estimation of VARMA models”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Scalable estimation of VARMA models",
-              "url": "https://arxiv.org/abs/2608.06340v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_eb6ad32cb410",
-      "createdAt": "2026-08-07T17:03:29.820Z",
-      "publishedAt": "2026-08-07T17:03:29.821Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cc419f0bb8fa",
-      "type": "signal",
-      "title": "Challenges in Evaluating Explanation Methods for Static and Evolving Data",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Challenges in Evaluating Explanation Methods for Static and Evolving Data",
-          "url": "https://arxiv.org/abs/2608.06351v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Challenges in Evaluating Explanation Methods for Static and Evolving Data”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Challenges in Evaluating Explanation Methods for Static and Evolving Data",
-              "url": "https://arxiv.org/abs/2608.06351v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c753ce95cbf8",
-      "createdAt": "2026-08-07T16:05:12.426Z",
-      "publishedAt": "2026-08-07T16:05:12.426Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_bd6ca2f1467c",
-      "type": "signal",
-      "title": "The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping",
-          "url": "https://arxiv.org/abs/2608.06361v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping",
-              "url": "https://arxiv.org/abs/2608.06361v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5ba09c001920",
-      "createdAt": "2026-08-07T16:05:12.425Z",
-      "publishedAt": "2026-08-07T16:05:12.425Z",
       "autoPublished": true
     }
   ]
