@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-12T22:22:54.846Z",
+  "updatedAt": "2026-08-12T23:21:49.007Z",
   "items": [
     {
       "id": "clu_d6afeb264f36",
@@ -18,6 +18,26 @@
       "size": 1,
       "importance": 0.93,
       "novelty": 0.83,
+      "firstSeenAt": "2026-08-12T00:00:00.000Z",
+      "latestAt": "2026-08-12T00:00:00.000Z"
+    },
+    {
+      "id": "clu_b0d667106006",
+      "title": "Set up coding agents in one command with AI Gateway",
+      "leadId": "sig_710e435bc406",
+      "memberIds": [
+        "sig_710e435bc406"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.8,
       "firstSeenAt": "2026-08-12T00:00:00.000Z",
       "latestAt": "2026-08-12T00:00:00.000Z"
     },
@@ -629,26 +649,6 @@
       "latestAt": "2026-08-12T10:06:29Z"
     },
     {
-      "id": "clu_bddcdf4a3081",
-      "title": "Auto mode is now the default in Claude Code",
-      "leadId": "sig_15e161b5f7dd",
-      "memberIds": [
-        "sig_15e161b5f7dd"
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.83,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T03:50:00Z",
-      "latestAt": "2026-08-10T03:50:00Z"
-    },
-    {
       "id": "clu_3a35082bbc2a",
       "title": "What's the best programming language for coding agents?",
       "leadId": "sig_d606c2d2ba98",
@@ -763,7 +763,7 @@
       ],
       "size": 1,
       "importance": 0.78,
-      "novelty": 0.75,
+      "novelty": 0.88,
       "firstSeenAt": "2026-08-11T11:02:34Z",
       "latestAt": "2026-08-11T11:02:34Z"
     },
@@ -1297,7 +1297,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T06:02:38Z",
       "latestAt": "2026-08-10T06:02:38Z"
     },
@@ -1430,7 +1430,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-10T17:41:13Z",
       "latestAt": "2026-08-10T17:41:13Z"
     },
@@ -1468,7 +1468,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T13:29:12Z",
       "latestAt": "2026-08-10T13:29:12Z"
     },
@@ -1506,7 +1506,7 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T14:20:41Z",
       "latestAt": "2026-08-10T14:20:41Z"
     },
@@ -1661,6 +1661,25 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-08-12T21:13:38Z",
       "latestAt": "2026-08-12T21:13:38Z"
+    },
+    {
+      "id": "clu_5dce9f093ac4",
+      "title": "Why Target Common Lisp for Code Generation?",
+      "leadId": "sig_0c1ec251570e",
+      "memberIds": [
+        "sig_0c1ec251570e"
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.56,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-12T08:40:53Z",
+      "latestAt": "2026-08-12T08:40:53Z"
     },
     {
       "id": "clu_15f69f44f41c",
@@ -1959,6 +1978,23 @@
       "latestAt": "2026-08-12T16:37:13Z"
     },
     {
+      "id": "clu_afbcc1ec0c0d",
+      "title": "License Plate Reader Searches Should Require a Warrant",
+      "leadId": "sig_d2e0dbcfdf68",
+      "memberIds": [
+        "sig_d2e0dbcfdf68"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-12T14:43:39Z",
+      "latestAt": "2026-08-12T14:43:39Z"
+    },
+    {
       "id": "clu_dcdefff8a567",
       "title": "Tailscale Traces Database Corruption to 16y/o SQLite WAL-Reset Bug",
       "leadId": "sig_550006791bdd",
@@ -2078,6 +2114,23 @@
       "latestAt": "2026-08-10T12:26:05Z"
     },
     {
+      "id": "clu_17f9e48aeff6",
+      "title": "Zed: Delta",
+      "leadId": "sig_d2535f023812",
+      "memberIds": [
+        "sig_d2535f023812"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-12T18:19:59Z",
+      "latestAt": "2026-08-12T18:19:59Z"
+    },
+    {
       "id": "clu_b68d72519c54",
       "title": "Grok 4.6",
       "leadId": "sig_abadfb45f943",
@@ -2112,23 +2165,6 @@
       "latestAt": "2026-08-12T15:01:17Z"
     },
     {
-      "id": "clu_afbcc1ec0c0d",
-      "title": "License Plate Reader Searches Should Require a Warrant",
-      "leadId": "sig_d2e0dbcfdf68",
-      "memberIds": [
-        "sig_d2e0dbcfdf68"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-08-12T14:43:39Z",
-      "latestAt": "2026-08-12T14:43:39Z"
-    },
-    {
       "id": "clu_2fdd7488f12e",
       "title": "2026 Eclipse Webcams",
       "leadId": "sig_7087d4717414",
@@ -2141,7 +2177,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T11:53:01Z",
       "latestAt": "2026-08-12T11:53:01Z"
     },
@@ -2297,23 +2333,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-10T15:32:04Z",
       "latestAt": "2026-08-10T15:32:04Z"
-    },
-    {
-      "id": "clu_17f9e48aeff6",
-      "title": "Zed: Delta",
-      "leadId": "sig_d2535f023812",
-      "memberIds": [
-        "sig_d2535f023812"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T18:19:59Z",
-      "latestAt": "2026-08-12T18:19:59Z"
     },
     {
       "id": "clu_52a5a00f6d5a",
@@ -2519,6 +2538,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-10T10:29:14Z",
       "latestAt": "2026-08-10T10:29:14Z"
+    },
+    {
+      "id": "clu_57d53c5d00cb",
+      "title": "Shade Map",
+      "leadId": "sig_0e4175d82de9",
+      "memberIds": [
+        "sig_0e4175d82de9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-08-12T13:01:21Z",
+      "latestAt": "2026-08-12T13:01:21Z"
     },
     {
       "id": "clu_b7503fa88764",
@@ -2754,7 +2790,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T16:03:14Z",
       "latestAt": "2026-08-10T16:03:14Z"
     },
@@ -2827,11 +2863,28 @@
       "latestAt": "2026-08-12T16:38:25Z"
     },
     {
-      "id": "clu_57d53c5d00cb",
-      "title": "Shade Map",
-      "leadId": "sig_0e4175d82de9",
+      "id": "clu_8d70ae2696e8",
+      "title": "We just raised $400M in Series C",
+      "leadId": "sig_efe0c03b9941",
       "memberIds": [
-        "sig_0e4175d82de9"
+        "sig_efe0c03b9941"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-12T16:20:34Z",
+      "latestAt": "2026-08-12T16:20:34Z"
+    },
+    {
+      "id": "clu_bd2b48bc436a",
+      "title": "Pixel Watch 5",
+      "leadId": "sig_602181d31ce3",
+      "memberIds": [
+        "sig_602181d31ce3"
       ],
       "tags": [],
       "sources": [
@@ -2840,8 +2893,25 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 0.8,
-      "firstSeenAt": "2026-08-12T13:01:21Z",
-      "latestAt": "2026-08-12T13:01:21Z"
+      "firstSeenAt": "2026-08-12T16:14:37Z",
+      "latestAt": "2026-08-12T16:14:37Z"
+    },
+    {
+      "id": "clu_a0bb2173ea6d",
+      "title": "Pixel 11 Pro Fold",
+      "leadId": "sig_0dc524a1ab7e",
+      "memberIds": [
+        "sig_0dc524a1ab7e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-12T14:52:27Z",
+      "latestAt": "2026-08-12T14:52:27Z"
     },
     {
       "id": "clu_47f52bb7062e",
@@ -3080,57 +3150,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-08-12T18:17:03Z",
       "latestAt": "2026-08-12T18:17:03Z"
-    },
-    {
-      "id": "clu_8d70ae2696e8",
-      "title": "We just raised $400M in Series C",
-      "leadId": "sig_efe0c03b9941",
-      "memberIds": [
-        "sig_efe0c03b9941"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-12T16:20:34Z",
-      "latestAt": "2026-08-12T16:20:34Z"
-    },
-    {
-      "id": "clu_bd2b48bc436a",
-      "title": "Pixel Watch 5",
-      "leadId": "sig_602181d31ce3",
-      "memberIds": [
-        "sig_602181d31ce3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-08-12T16:14:37Z",
-      "latestAt": "2026-08-12T16:14:37Z"
-    },
-    {
-      "id": "clu_a0bb2173ea6d",
-      "title": "Pixel 11 Pro Fold",
-      "leadId": "sig_0dc524a1ab7e",
-      "memberIds": [
-        "sig_0dc524a1ab7e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-12T14:52:27Z",
-      "latestAt": "2026-08-12T14:52:27Z"
     },
     {
       "id": "clu_99f454d65fe9",
@@ -3473,21 +3492,21 @@
       "latestAt": "2026-08-10T13:20:09Z"
     },
     {
-      "id": "clu_207a90ccf985",
-      "title": "The Philippines' big offshoring industry is growing despite AI",
-      "leadId": "sig_1e1d996fc268",
+      "id": "clu_1939e7e86f10",
+      "title": "Breaking the WAL",
+      "leadId": "sig_a6c3fed2a06a",
       "memberIds": [
-        "sig_1e1d996fc268"
+        "sig_a6c3fed2a06a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-08-10T04:35:24Z",
-      "latestAt": "2026-08-10T04:35:24Z"
+      "firstSeenAt": "2026-08-12T20:00:16Z",
+      "latestAt": "2026-08-12T20:00:16Z"
     },
     {
       "id": "clu_7a509ee9903b",
@@ -3570,7 +3589,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-11T18:47:54Z",
       "latestAt": "2026-08-11T18:47:54Z"
     },
@@ -3672,7 +3691,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-11T08:16:19Z",
       "latestAt": "2026-08-11T08:16:19Z"
     },
@@ -3760,40 +3779,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-10T12:24:48Z",
       "latestAt": "2026-08-10T12:24:48Z"
-    },
-    {
-      "id": "clu_b9747d8e565c",
-      "title": "Long-Run Effects of H-1B Immigration on the U.S. Economy (July 2026)",
-      "leadId": "sig_7908f14e3036",
-      "memberIds": [
-        "sig_7908f14e3036"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T04:06:10Z",
-      "latestAt": "2026-08-10T04:06:10Z"
-    },
-    {
-      "id": "clu_1939e7e86f10",
-      "title": "Breaking the WAL",
-      "leadId": "sig_a6c3fed2a06a",
-      "memberIds": [
-        "sig_a6c3fed2a06a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T20:00:16Z",
-      "latestAt": "2026-08-12T20:00:16Z"
     },
     {
       "id": "clu_235f1bf07d28",
@@ -4134,6 +4119,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-12T21:45:29Z",
       "latestAt": "2026-08-12T21:45:29Z"
+    },
+    {
+      "id": "clu_697eb40b88b5",
+      "title": "Show HN: Programmable timer web app (for gym workouts or stretching sessions)",
+      "leadId": "sig_c867de1dcadd",
+      "memberIds": [
+        "sig_c867de1dcadd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-08-12T18:27:52Z",
+      "latestAt": "2026-08-12T18:27:52Z"
     },
     {
       "id": "clu_0c5a0a422abe",
