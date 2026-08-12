@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-12T21:56:58.474Z",
+  "updatedAt": "2026-08-12T22:54:40.267Z",
   "items": [
+    {
+      "id": "post_7b61941fb98c",
+      "type": "signal",
+      "title": "ICE equipping agents with gloves that deliver electric shocks",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "ICE equipping agents with gloves that deliver electric shocks",
+          "url": "https://www.bbc.com/news/articles/c20d292gdp4o",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: ICE equipping agents with gloves that deliver electric shocks",
+          "url": "https://news.ycombinator.com/item?id=49278641",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “ICE equipping agents with gloves that deliver electric shocks”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (9 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ICE equipping agents with gloves that deliver electric shocks",
+              "url": "https://www.bbc.com/news/articles/c20d292gdp4o",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: ICE equipping agents with gloves that deliver electric shocks",
+              "url": "https://news.ycombinator.com/item?id=49278641",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e3a6c3074475",
+      "createdAt": "2026-08-12T22:54:40.260Z",
+      "publishedAt": "2026-08-12T22:54:40.261Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9cbd99b7178e",
       "type": "signal",
@@ -7063,57 +7124,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_8959bc7413d4",
-      "createdAt": "2026-08-07T17:56:58.993Z",
-      "publishedAt": "2026-08-07T17:56:58.993Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7b5a6339ce00",
-      "type": "signal",
-      "title": "Vite plugin-legacy@8.2.3",
-      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
-      "sources": [
-        {
-          "title": "Vite plugin-legacy@8.2.3",
-          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.3",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite plugin-legacy@8.2.3”. The radar grouped this as a single-source story from Vite releases on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite plugin-legacy@8.2.3",
-              "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.3",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_41cd99dcafb0",
       "createdAt": "2026-08-07T17:56:58.993Z",
       "publishedAt": "2026-08-07T17:56:58.993Z",
       "autoPublished": true
