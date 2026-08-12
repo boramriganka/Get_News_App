@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-08-12T13:38:17.443Z",
+  "updatedAt": "2026-08-12T14:38:34.230Z",
   "items": [
+    {
+      "id": "post_953800cd571d",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-12",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders",
+          "url": "https://arxiv.org/abs/2608.11197v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Long-Horizon AI Research for Grothendieck Constant: A Case Study in Human-AI Mathematical Collaboration",
+          "url": "https://arxiv.org/abs/2608.11195v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Test-Time Self-Evolving GUI Visual Grounding via Reflection-Guided On-Policy Self-Distillation",
+          "url": "https://arxiv.org/abs/2608.11191v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "A Quantum Roadmap for Softmax Attention: Exact Born-Rule Analogs for Softmax Attention on the Probability Simplex",
+          "url": "https://arxiv.org/abs/2608.11173v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "MultiModal Code-Switching: Interleaving Visual Objects into Language for Explicit Object-Level Alignment",
+          "url": "https://arxiv.org/abs/2608.11167v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Conditional Independence Tests for Constraint-Based Causal Discovery: A Survey",
+          "url": "https://arxiv.org/abs/2608.11156v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 77 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Long-Horizon AI Research for Grothendieck Constant: A Case Study in Human-AI Mathematical Collaboration — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Test-Time Self-Evolving GUI Visual Grounding via Reflection-Guided On-Policy Self-Distillation — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "A Quantum Roadmap for Softmax Attention: Exact Born-Rule Analogs for Softmax Attention on the Probability Simplex — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "MultiModal Code-Switching: Interleaving Visual Objects into Language for Explicit Object-Level Alignment — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders",
+              "url": "https://arxiv.org/abs/2608.11197v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Long-Horizon AI Research for Grothendieck Constant: A Case Study in Human-AI Mathematical Collaboration",
+              "url": "https://arxiv.org/abs/2608.11195v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Test-Time Self-Evolving GUI Visual Grounding via Reflection-Guided On-Policy Self-Distillation",
+              "url": "https://arxiv.org/abs/2608.11191v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "A Quantum Roadmap for Softmax Attention: Exact Born-Rule Analogs for Softmax Attention on the Probability Simplex",
+              "url": "https://arxiv.org/abs/2608.11173v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "MultiModal Code-Switching: Interleaving Visual Objects into Language for Explicit Object-Level Alignment",
+              "url": "https://arxiv.org/abs/2608.11167v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Conditional Independence Tests for Constraint-Based Causal Discovery: A Survey",
+              "url": "https://arxiv.org/abs/2608.11156v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-12",
+      "createdAt": "2026-08-12T14:38:34.228Z",
+      "publishedAt": "2026-08-12T14:38:34.230Z",
+      "autoPublished": true
+    },
     {
       "id": "post_87fdd5e8dad5",
       "type": "signal",
@@ -7033,60 +7146,6 @@
       "clusterId": "clu_efcd8002129c",
       "createdAt": "2026-08-07T11:03:02.999Z",
       "publishedAt": "2026-08-07T11:03:02.999Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2c9d58a76657",
-      "type": "signal",
-      "title": "On-Policy Self-Distillation without Any Supervision",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "On-Policy Self-Distillation without Any Supervision",
-          "url": "https://arxiv.org/abs/2608.06296v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “On-Policy Self-Distillation without Any Supervision”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "On-Policy Self-Distillation without Any Supervision",
-              "url": "https://arxiv.org/abs/2608.06296v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7a41fe21ac07",
-      "createdAt": "2026-08-07T11:03:02.999Z",
-      "publishedAt": "2026-08-07T11:03:03.000Z",
       "autoPublished": true
     }
   ]
