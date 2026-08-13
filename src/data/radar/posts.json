@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-08-13T22:56:23.609Z",
+  "updatedAt": "2026-08-13T23:52:26.496Z",
   "items": [
+    {
+      "id": "post_3abbda08c3a3",
+      "type": "signal",
+      "title": "If I own Claude's outputs why can't I train my own model on them?",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "If I own Claude's outputs why can't I train my own model on them?",
+          "url": "https://support.claude.com/en/articles/12326764-can-i-use-my-outputs-to-train-an-ai-model",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: If I own Claude's outputs why can't I train my own model on them?",
+          "url": "https://news.ycombinator.com/item?id=49283563",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “If I own Claude's outputs why can't I train my own model on them?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "If I own Claude's outputs why can't I train my own model on them?",
+              "url": "https://support.claude.com/en/articles/12326764-can-i-use-my-outputs-to-train-an-ai-model",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: If I own Claude's outputs why can't I train my own model on them?",
+              "url": "https://news.ycombinator.com/item?id=49283563",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c3757cc716f7",
+      "createdAt": "2026-08-13T23:52:26.495Z",
+      "publishedAt": "2026-08-13T23:52:26.495Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_41c26e1a6f67",
+      "type": "signal",
+      "title": "Show HN: OJCP – an open protocol for agent-consumable job data",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: OJCP – an open protocol for agent-consumable job data",
+          "url": "https://ojcp.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: OJCP – an open protocol for agent-consumable job data",
+          "url": "https://news.ycombinator.com/item?id=49273922",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: OJCP – an open protocol for agent-consumable job data”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: OJCP – an open protocol for agent-consumable job data",
+              "url": "https://ojcp.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: OJCP – an open protocol for agent-consumable job data",
+              "url": "https://news.ycombinator.com/item?id=49273922",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9a8ca67f804b",
+      "createdAt": "2026-08-13T23:52:26.495Z",
+      "publishedAt": "2026-08-13T23:52:26.496Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_0d0ad5c37f88",
+      "type": "signal",
+      "title": "Claude users are mad that Anthropic's new watermarks will catch them using it",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "Claude users are mad that Anthropic's new watermarks will catch them using it",
+          "url": "https://techcrunch.com/2026/08/12/some-claude-users-are-mad-that-anthropics-new-watermarks-will-catch-them-cheating-at-their-jobs-classes",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude users are mad that Anthropic's new watermarks will catch them using it",
+          "url": "https://news.ycombinator.com/item?id=49283891",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude users are mad that Anthropic's new watermarks will catch them using it”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (27 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude users are mad that Anthropic's new watermarks will catch them using it",
+              "url": "https://techcrunch.com/2026/08/12/some-claude-users-are-mad-that-anthropics-new-watermarks-will-catch-them-cheating-at-their-jobs-classes",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude users are mad that Anthropic's new watermarks will catch them using it",
+              "url": "https://news.ycombinator.com/item?id=49283891",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d7f83d1367c5",
+      "createdAt": "2026-08-13T23:52:26.490Z",
+      "publishedAt": "2026-08-13T23:52:26.491Z",
+      "autoPublished": true
+    },
     {
       "id": "post_976bf3e4a895",
       "type": "signal",
@@ -6637,182 +6820,6 @@
       "clusterId": "clu_3a35082bbc2a",
       "createdAt": "2026-08-11T02:22:06.463Z",
       "publishedAt": "2026-08-11T02:22:06.464Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c569fa5c4371",
-      "type": "signal",
-      "title": "How Claude marks AI-generated content",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "How Claude marks AI-generated content",
-          "url": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: How Claude marks AI-generated content",
-          "url": "https://news.ycombinator.com/item?id=49250109",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “How Claude marks AI-generated content”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How Claude marks AI-generated content",
-              "url": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: How Claude marks AI-generated content",
-              "url": "https://news.ycombinator.com/item?id=49250109",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0bcfb76efed7",
-      "createdAt": "2026-08-10T22:51:43.174Z",
-      "publishedAt": "2026-08-10T22:51:43.175Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_53e7fe3bf6b9",
-      "type": "signal",
-      "title": "A sandbox without a network boundary is only half a sandbox",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "A sandbox without a network boundary is only half a sandbox",
-          "url": "https://vercel.com/blog/a-sandbox-without-a-network-boundary-is-only-half-a-sandbox",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “A sandbox without a network boundary is only half a sandbox”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A sandbox without a network boundary is only half a sandbox",
-              "url": "https://vercel.com/blog/a-sandbox-without-a-network-boundary-is-only-half-a-sandbox",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4174bfb3c5e4",
-      "createdAt": "2026-08-10T21:53:21.027Z",
-      "publishedAt": "2026-08-10T21:53:21.029Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_beff20b15d8a",
-      "type": "signal",
-      "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
-      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
-          "url": "https://cactuscompute.com/needle",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
-          "url": "https://news.ycombinator.com/item?id=49246804",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
-              "url": "https://cactuscompute.com/needle",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
-              "url": "https://news.ycombinator.com/item?id=49246804",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9e20b0705caa",
-      "createdAt": "2026-08-10T21:53:21.016Z",
-      "publishedAt": "2026-08-10T21:53:21.018Z",
       "autoPublished": true
     }
   ]
