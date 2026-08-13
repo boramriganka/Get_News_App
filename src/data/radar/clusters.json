@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-13T13:52:57.981Z",
+  "updatedAt": "2026-08-13T15:03:54.365Z",
   "items": [
     {
       "id": "clu_ab77b1bc1d02",
@@ -98,7 +98,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.82,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-12T17:58:02.000Z",
       "latestAt": "2026-08-12T17:58:02.000Z"
     },
@@ -198,7 +198,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-12T17:35:16.000Z",
       "latestAt": "2026-08-12T17:35:16.000Z"
     },
@@ -279,7 +279,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-12T17:12:49.000Z",
       "latestAt": "2026-08-12T17:12:49.000Z"
     },
@@ -360,7 +360,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-12T16:48:47.000Z",
       "latestAt": "2026-08-12T16:48:47.000Z"
     },
@@ -421,7 +421,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.87,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-11T17:53:48.000Z",
       "latestAt": "2026-08-11T17:53:48.000Z"
     },
@@ -541,7 +541,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-11T17:05:26.000Z",
       "latestAt": "2026-08-11T17:05:26.000Z"
     },
@@ -602,7 +602,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-11T16:00:55.000Z",
       "latestAt": "2026-08-11T16:00:55.000Z"
     },
@@ -622,7 +622,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-11T15:41:34.000Z",
       "latestAt": "2026-08-11T15:41:34.000Z"
     },
@@ -642,31 +642,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-11T15:41:19.000Z",
       "latestAt": "2026-08-11T15:41:19.000Z"
-    },
-    {
-      "id": "clu_15472ca88aed",
-      "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
-      "leadId": "sig_1e040ff47895",
-      "memberIds": [
-        "sig_1e040ff47895",
-        "sig_393245152404"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai",
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-08-10T17:24:50.000Z",
-      "latestAt": "2026-08-11T13:22:00Z"
     },
     {
       "id": "clu_ff38eef141c7",
@@ -765,7 +743,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T17:47:24.000Z",
       "latestAt": "2026-08-10T17:47:24.000Z"
     },
@@ -805,132 +783,29 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T17:39:16.000Z",
       "latestAt": "2026-08-10T17:39:16.000Z"
     },
     {
-      "id": "clu_29bbc0f69bad",
-      "title": "SHE: Trajectory-driven Safety Harness Evolution for LLM Agents",
-      "leadId": "sig_acd9f7b8fce2",
+      "id": "clu_fbf17cd21dc0",
+      "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
+      "leadId": "sig_393245152404",
       "memberIds": [
-        "sig_acd9f7b8fce2"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-10T17:35:08.000Z",
-      "latestAt": "2026-08-10T17:35:08.000Z"
-    },
-    {
-      "id": "clu_2274c6d70afc",
-      "title": "ArchAgent v2: A Case Study with the Data Prefetching Championship",
-      "leadId": "sig_56ca1e30b340",
-      "memberIds": [
-        "sig_56ca1e30b340"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:28:05.000Z",
-      "latestAt": "2026-08-10T17:28:05.000Z"
-    },
-    {
-      "id": "clu_b07446f6f0d1",
-      "title": "Agentic Harnesses: LLM-Driven Verification Layers for Robot Autonomy",
-      "leadId": "sig_b8680362cec2",
-      "memberIds": [
-        "sig_b8680362cec2"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-10T17:15:55.000Z",
-      "latestAt": "2026-08-10T17:15:55.000Z"
-    },
-    {
-      "id": "clu_12875e0228a7",
-      "title": "Agentic Auto-Research is Fuzz Testing",
-      "leadId": "sig_0ae80c748af0",
-      "memberIds": [
-        "sig_0ae80c748af0"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents",
-        "dev-productivity"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:13:02.000Z",
-      "latestAt": "2026-08-10T17:13:02.000Z"
-    },
-    {
-      "id": "clu_af1a6aa6f86a",
-      "title": "CEAA: A Cognitive Embodied Agents Architecture for Interactive Computing Systems",
-      "leadId": "sig_9156ee693ca2",
-      "memberIds": [
-        "sig_9156ee693ca2"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:07:41.000Z",
-      "latestAt": "2026-08-10T17:07:41.000Z"
-    },
-    {
-      "id": "clu_9e20b0705caa",
-      "title": "Show HN: Needle2: 14MB agentic LLM for phones, wearables, smart home and robots",
-      "leadId": "sig_635b267ac04d",
-      "memberIds": [
-        "sig_635b267ac04d"
+        "sig_393245152404"
       ],
       "tags": [
         "llm",
-        "agents"
+        "ai-papers"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.85,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-08-10T17:22:07Z",
-      "latestAt": "2026-08-10T17:22:07Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-11T13:22:00Z",
+      "latestAt": "2026-08-11T13:22:00Z"
     },
     {
       "id": "clu_d47378bbaa0f",
@@ -948,7 +823,7 @@
       ],
       "size": 1,
       "importance": 0.83,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-12T16:51:25Z",
       "latestAt": "2026-08-12T16:51:25Z"
     },
@@ -1105,9 +980,28 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.91,
+      "novelty": 0.94,
       "firstSeenAt": "2026-08-10T22:07:41Z",
       "latestAt": "2026-08-10T22:07:41Z"
+    },
+    {
+      "id": "clu_4b31c3a4cda6",
+      "title": "One-click upgrade for deprecated Node.js versions",
+      "leadId": "sig_647c1f36ebe7",
+      "memberIds": [
+        "sig_647c1f36ebe7"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.71,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-13T00:00:00.000Z",
+      "latestAt": "2026-08-13T00:00:00.000Z"
     },
     {
       "id": "clu_898b7abf0d19",
@@ -1352,7 +1246,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-08-11T17:57:34.000Z",
       "latestAt": "2026-08-11T17:57:34.000Z"
     },
@@ -1542,7 +1436,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-08-11T15:48:54.000Z",
       "latestAt": "2026-08-11T15:48:54.000Z"
     },
@@ -1561,7 +1455,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T17:57:49.000Z",
       "latestAt": "2026-08-10T17:57:49.000Z"
     },
@@ -1580,7 +1474,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T17:47:19.000Z",
       "latestAt": "2026-08-10T17:47:19.000Z"
     },
@@ -1599,7 +1493,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T17:45:44.000Z",
       "latestAt": "2026-08-10T17:45:44.000Z"
     },
@@ -1621,120 +1515,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-10T17:39:05.000Z",
       "latestAt": "2026-08-10T17:39:05.000Z"
-    },
-    {
-      "id": "clu_f62d507912c0",
-      "title": "Financial Numerical Prediction and Allocation as Token Generation",
-      "leadId": "sig_87dfa8599cb1",
-      "memberIds": [
-        "sig_87dfa8599cb1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-10T17:33:10.000Z",
-      "latestAt": "2026-08-10T17:33:10.000Z"
-    },
-    {
-      "id": "clu_fd34621a570e",
-      "title": "Energy-Structured Latent World Models with Neural Time Fields for Physically Constistent Open-World Motion Planning",
-      "leadId": "sig_daed580a1d10",
-      "memberIds": [
-        "sig_daed580a1d10"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-08-10T17:31:18.000Z",
-      "latestAt": "2026-08-10T17:31:18.000Z"
-    },
-    {
-      "id": "clu_22ef9bfb0791",
-      "title": "Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains",
-      "leadId": "sig_21e06a60e9f1",
-      "memberIds": [
-        "sig_21e06a60e9f1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-08-10T17:27:32.000Z",
-      "latestAt": "2026-08-10T17:27:32.000Z"
-    },
-    {
-      "id": "clu_d0983c010af1",
-      "title": "Logarithmic-Free Moment and Generalization Bounds for Uniformly Stable Algorithms",
-      "leadId": "sig_e7ad0a7b05df",
-      "memberIds": [
-        "sig_e7ad0a7b05df"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:25:27.000Z",
-      "latestAt": "2026-08-10T17:25:27.000Z"
-    },
-    {
-      "id": "clu_94c42a97d3ee",
-      "title": "Towards Expert-level Medical AI for Real-time Video Consultations",
-      "leadId": "sig_e2c4e77bb68a",
-      "memberIds": [
-        "sig_e2c4e77bb68a"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:19:31.000Z",
-      "latestAt": "2026-08-10T17:19:31.000Z"
-    },
-    {
-      "id": "clu_47028031265b",
-      "title": "RynnValue: Scaling Robotic Value Foundation Models with Temporal Distance",
-      "leadId": "sig_7473ac846de4",
-      "memberIds": [
-        "sig_7473ac846de4"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:09:37.000Z",
-      "latestAt": "2026-08-10T17:09:37.000Z"
     },
     {
       "id": "clu_ced5441c0b06",
@@ -1827,7 +1607,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-11T21:56:18Z",
       "latestAt": "2026-08-11T21:56:18Z"
     },
@@ -1927,6 +1707,25 @@
       "latestAt": "2026-08-11T10:40:47Z"
     },
     {
+      "id": "clu_8aa2c7e61771",
+      "title": "AI agents lie, cheat and steal. That is putting off users",
+      "leadId": "sig_ae6ad57a9170",
+      "memberIds": [
+        "sig_ae6ad57a9170"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-08-13T13:28:45Z",
+      "latestAt": "2026-08-13T13:28:45Z"
+    },
+    {
       "id": "clu_2e27085c788b",
       "title": "My Agent Setup",
       "leadId": "sig_f80a1d5d62cd",
@@ -1944,25 +1743,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-08-12T13:56:05Z",
       "latestAt": "2026-08-12T13:56:05Z"
-    },
-    {
-      "id": "clu_e553902cb9d4",
-      "title": "GPT 5.6 Cyber",
-      "leadId": "sig_3a8585570cab",
-      "memberIds": [
-        "sig_3a8585570cab"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:14:00Z",
-      "latestAt": "2026-08-10T17:14:00Z"
     },
     {
       "id": "clu_63a58fc6f285",
@@ -2022,6 +1802,25 @@
       "latestAt": "2026-08-12T14:00:54Z"
     },
     {
+      "id": "clu_b2a69bcc89f9",
+      "title": "Show HN: MCP Memory – Fast Agent Memory Using Google's OKF and SQLite FTS5",
+      "leadId": "sig_dd53fcf32880",
+      "memberIds": [
+        "sig_dd53fcf32880"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-13T13:57:47Z",
+      "latestAt": "2026-08-13T13:57:47Z"
+    },
+    {
       "id": "clu_d7f83d1367c5",
       "title": "Claude users are mad that Anthropic's new watermarks will catch them using it",
       "leadId": "sig_3daa30d9847f",
@@ -2039,6 +1838,25 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-08-13T10:23:51Z",
       "latestAt": "2026-08-13T10:23:51Z"
+    },
+    {
+      "id": "clu_88d106cdde87",
+      "title": "Anthropic: Introducing The Conceptual Reasoning Index",
+      "leadId": "sig_be219e751952",
+      "memberIds": [
+        "sig_be219e751952"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-13T13:48:14Z",
+      "latestAt": "2026-08-13T13:48:14Z"
     },
     {
       "id": "clu_c3757cc716f7",
@@ -2523,7 +2341,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-08-11T19:49:44Z",
       "latestAt": "2026-08-11T19:49:44Z"
     },
@@ -2560,6 +2378,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-10T23:45:50Z",
       "latestAt": "2026-08-10T23:45:50Z"
+    },
+    {
+      "id": "clu_ce3df86c6f73",
+      "title": "ChatGPT Desktop (Codex Desktop) for Linux",
+      "leadId": "sig_2199e00cfba7",
+      "memberIds": [
+        "sig_2199e00cfba7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-13T04:53:41Z",
+      "latestAt": "2026-08-13T04:53:41Z"
     },
     {
       "id": "clu_1e917d5db19f",
@@ -2698,11 +2533,11 @@
       "latestAt": "2026-08-11T09:40:02Z"
     },
     {
-      "id": "clu_ce3df86c6f73",
-      "title": "ChatGPT Desktop (Codex Desktop) for Linux",
-      "leadId": "sig_2199e00cfba7",
+      "id": "clu_35cff65b9dab",
+      "title": "Deutsche Bank becomes first foreign yuan clearing bank in Europe",
+      "leadId": "sig_01c8d256bd53",
       "memberIds": [
-        "sig_2199e00cfba7"
+        "sig_01c8d256bd53"
       ],
       "tags": [],
       "sources": [
@@ -2710,9 +2545,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-13T04:53:41Z",
-      "latestAt": "2026-08-13T04:53:41Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-13T12:09:50Z",
+      "latestAt": "2026-08-13T12:09:50Z"
     },
     {
       "id": "clu_d242659b2991",
@@ -2847,7 +2682,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-10T23:16:25Z",
       "latestAt": "2026-08-10T23:16:25Z"
     },
@@ -2864,7 +2699,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T20:47:13Z",
       "latestAt": "2026-08-10T20:47:13Z"
     },
@@ -2881,7 +2716,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T20:20:06Z",
       "latestAt": "2026-08-10T20:20:06Z"
     },
@@ -2903,11 +2738,11 @@
       "latestAt": "2026-08-10T18:12:49Z"
     },
     {
-      "id": "clu_35cff65b9dab",
-      "title": "Deutsche Bank becomes first foreign yuan clearing bank in Europe",
-      "leadId": "sig_01c8d256bd53",
+      "id": "clu_80c2dc6dd1d8",
+      "title": "DeepSeek Harness",
+      "leadId": "sig_889ea1c117f1",
       "memberIds": [
-        "sig_01c8d256bd53"
+        "sig_889ea1c117f1"
       ],
       "tags": [],
       "sources": [
@@ -2915,9 +2750,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-08-13T12:09:50Z",
-      "latestAt": "2026-08-13T12:09:50Z"
+      "novelty": 0.8,
+      "firstSeenAt": "2026-08-13T12:58:02Z",
+      "latestAt": "2026-08-13T12:58:02Z"
     },
     {
       "id": "clu_f83f15d51192",
@@ -3051,7 +2886,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.85,
+      "novelty": 0.88,
       "firstSeenAt": "2026-08-12T02:05:42Z",
       "latestAt": "2026-08-12T02:05:42Z"
     },
@@ -3224,6 +3059,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-10T20:52:55Z",
       "latestAt": "2026-08-10T20:52:55Z"
+    },
+    {
+      "id": "clu_9ebd7544dc41",
+      "title": "Gloomberb",
+      "leadId": "sig_3ad94d7f16da",
+      "memberIds": [
+        "sig_3ad94d7f16da"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-13T13:52:32Z",
+      "latestAt": "2026-08-13T13:52:32Z"
+    },
+    {
+      "id": "clu_3ca39c7df659",
+      "title": "Choosing an AI model: one prompt, 11 models, different results",
+      "leadId": "sig_05e49fba8559",
+      "memberIds": [
+        "sig_05e49fba8559"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-13T13:05:29Z",
+      "latestAt": "2026-08-13T13:05:29Z"
     },
     {
       "id": "clu_182b58fcc739",
@@ -3425,9 +3294,43 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T22:42:14Z",
       "latestAt": "2026-08-10T22:42:14Z"
+    },
+    {
+      "id": "clu_7cbedc393890",
+      "title": "Spaghettifying DRAM",
+      "leadId": "sig_c3c4b8561186",
+      "memberIds": [
+        "sig_c3c4b8561186"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-13T14:17:13Z",
+      "latestAt": "2026-08-13T14:17:13Z"
+    },
+    {
+      "id": "clu_7dcd9532c300",
+      "title": "DeepSeek API Pricing Update",
+      "leadId": "sig_b315f2ded491",
+      "memberIds": [
+        "sig_b315f2ded491"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-13T12:49:21Z",
+      "latestAt": "2026-08-13T12:49:21Z"
     },
     {
       "id": "clu_18b37092e024",
@@ -3685,11 +3588,11 @@
       "latestAt": "2026-08-11T02:04:35Z"
     },
     {
-      "id": "clu_3ca39c7df659",
-      "title": "Choosing an AI model: one prompt, 11 models, different results",
-      "leadId": "sig_05e49fba8559",
+      "id": "clu_51337c54c188",
+      "title": "Heart Aerospace Completes First Flight of Largest Electric Aircraft",
+      "leadId": "sig_037087cf100a",
       "memberIds": [
-        "sig_05e49fba8559"
+        "sig_037087cf100a"
       ],
       "tags": [],
       "sources": [
@@ -3697,16 +3600,33 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-13T13:05:29Z",
-      "latestAt": "2026-08-13T13:05:29Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-13T14:11:51Z",
+      "latestAt": "2026-08-13T14:11:51Z"
     },
     {
-      "id": "clu_80c2dc6dd1d8",
-      "title": "DeepSeek Harness",
-      "leadId": "sig_889ea1c117f1",
+      "id": "clu_27c7d221ab7d",
+      "title": "Nine PBS could lose 70 years of archives after cloud vendor goes defunct",
+      "leadId": "sig_763523653d07",
       "memberIds": [
-        "sig_889ea1c117f1"
+        "sig_763523653d07"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-08-13T13:14:12Z",
+      "latestAt": "2026-08-13T13:14:12Z"
+    },
+    {
+      "id": "clu_a20596de20a8",
+      "title": "My Rules for Using Spreadsheets",
+      "leadId": "sig_11fce63f7f5d",
+      "memberIds": [
+        "sig_11fce63f7f5d"
       ],
       "tags": [],
       "sources": [
@@ -3715,8 +3635,8 @@
       "size": 1,
       "importance": 0.29,
       "novelty": 0.8,
-      "firstSeenAt": "2026-08-13T12:58:02Z",
-      "latestAt": "2026-08-13T12:58:02Z"
+      "firstSeenAt": "2026-08-13T13:00:24Z",
+      "latestAt": "2026-08-13T13:00:24Z"
     },
     {
       "id": "clu_3e57b2f37e63",
@@ -3901,7 +3821,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-11T14:04:13Z",
       "latestAt": "2026-08-11T14:04:13Z"
     },
@@ -3955,6 +3875,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-11T03:52:39Z",
       "latestAt": "2026-08-11T03:52:39Z"
+    },
+    {
+      "id": "clu_cedd3ede2465",
+      "title": "I Built a 500k-Domain Search Engine for Makers in a Weekend for $10",
+      "leadId": "sig_3c4a729d1f7b",
+      "memberIds": [
+        "sig_3c4a729d1f7b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-13T13:36:19Z",
+      "latestAt": "2026-08-13T13:36:19Z"
     },
     {
       "id": "clu_f4ec3319aaf8",
@@ -4093,6 +4030,23 @@
       "latestAt": "2026-08-11T18:06:55Z"
     },
     {
+      "id": "clu_0d8cd7a15295",
+      "title": "Come for Eniac, Stay for Univac and Skeduflo",
+      "leadId": "sig_a6d21873b12b",
+      "memberIds": [
+        "sig_a6d21873b12b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-11T13:55:26Z",
+      "latestAt": "2026-08-11T13:55:26Z"
+    },
+    {
       "id": "clu_1d3bf616f5e6",
       "title": "The Water Footprint of AI",
       "leadId": "sig_0fd361061751",
@@ -4127,11 +4081,11 @@
       "latestAt": "2026-08-11T04:18:37Z"
     },
     {
-      "id": "clu_7dcd9532c300",
-      "title": "DeepSeek API Pricing Update",
-      "leadId": "sig_b315f2ded491",
+      "id": "clu_b7f26baf2fe8",
+      "title": "Time to Move On: Querying Without Nulls and Bags",
+      "leadId": "sig_1afb959c0f7f",
       "memberIds": [
-        "sig_b315f2ded491"
+        "sig_1afb959c0f7f"
       ],
       "tags": [],
       "sources": [
@@ -4139,9 +4093,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-13T12:49:21Z",
-      "latestAt": "2026-08-13T12:49:21Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-13T13:54:56Z",
+      "latestAt": "2026-08-13T13:54:56Z"
     },
     {
       "id": "clu_a8ee5712aa75",
@@ -4178,23 +4132,6 @@
       "latestAt": "2026-08-11T17:47:03Z"
     },
     {
-      "id": "clu_0d8cd7a15295",
-      "title": "Come for Eniac, Stay for Univac and Skeduflo",
-      "leadId": "sig_a6d21873b12b",
-      "memberIds": [
-        "sig_a6d21873b12b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-11T13:55:26Z",
-      "latestAt": "2026-08-11T13:55:26Z"
-    },
-    {
       "id": "clu_94905749ecf6",
       "title": "Panic of 1873",
       "leadId": "sig_1a0173bcefdc",
@@ -4229,11 +4166,11 @@
       "latestAt": "2026-08-10T18:11:52Z"
     },
     {
-      "id": "clu_a20596de20a8",
-      "title": "My Rules for Using Spreadsheets",
-      "leadId": "sig_11fce63f7f5d",
+      "id": "clu_263c66f6daf4",
+      "title": "Kubernetes on Oxide: How Customer Needs Shaped Our Integrations",
+      "leadId": "sig_d72a1d1ef88a",
       "memberIds": [
-        "sig_11fce63f7f5d"
+        "sig_d72a1d1ef88a"
       ],
       "tags": [],
       "sources": [
@@ -4241,9 +4178,26 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-08-13T13:00:24Z",
-      "latestAt": "2026-08-13T13:00:24Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-08-13T14:26:41Z",
+      "latestAt": "2026-08-13T14:26:41Z"
+    },
+    {
+      "id": "clu_f67dbe2f40ab",
+      "title": "Why Are Rivers So Mathematical?",
+      "leadId": "sig_38d32f4aa755",
+      "memberIds": [
+        "sig_38d32f4aa755"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-13T13:18:34Z",
+      "latestAt": "2026-08-13T13:18:34Z"
     },
     {
       "id": "clu_6586c7204586",
@@ -4360,26 +4314,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T19:38:42Z",
       "latestAt": "2026-08-10T19:38:42Z"
-    },
-    {
-      "id": "clu_d737be239e8d",
-      "title": "CEO Just Fired 500 People Because He Says Zillow Is More Efficient Without Them",
-      "leadId": "sig_da1c41a1972d",
-      "memberIds": [
-        "sig_da1c41a1972d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-10T17:29:23Z",
-      "latestAt": "2026-08-10T17:29:23Z"
     },
     {
       "id": "clu_1b42c4bd5405",
@@ -4445,9 +4382,43 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-10T21:27:02Z",
       "latestAt": "2026-08-10T21:27:02Z"
+    },
+    {
+      "id": "clu_74a3c8397162",
+      "title": "Graduate Student Proves a Quantum Uncertainty Principle for Fractals",
+      "leadId": "sig_d8d5c1d356f6",
+      "memberIds": [
+        "sig_d8d5c1d356f6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-13T14:22:54Z",
+      "latestAt": "2026-08-13T14:22:54Z"
+    },
+    {
+      "id": "clu_4950fe30ab1e",
+      "title": "We eliminated 1,400 CVEs in NanoClaw's container images",
+      "leadId": "sig_22d54f321e3f",
+      "memberIds": [
+        "sig_22d54f321e3f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-13T14:18:34Z",
+      "latestAt": "2026-08-13T14:18:34Z"
     },
     {
       "id": "clu_aa1bd659e32a",
@@ -4482,6 +4453,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-08-12T14:49:54Z",
       "latestAt": "2026-08-12T14:49:54Z"
+    },
+    {
+      "id": "clu_1bce2063693b",
+      "title": "The mathematical physics of rainbows and glories(2001) [pdf]",
+      "leadId": "sig_4b4584dfb759",
+      "memberIds": [
+        "sig_4b4584dfb759"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-11T07:03:49Z",
+      "latestAt": "2026-08-11T07:03:49Z"
     }
   ]
 }
