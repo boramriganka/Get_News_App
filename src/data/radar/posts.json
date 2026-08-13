@@ -1,6 +1,165 @@
 {
-  "updatedAt": "2026-08-13T14:39:10.969Z",
+  "updatedAt": "2026-08-13T15:09:16.666Z",
   "items": [
+    {
+      "id": "post_38c5fa7e8a4d",
+      "type": "signal",
+      "title": "One-click upgrade for deprecated Node.js versions",
+      "dek": "Signal note · 1 source · importance 0.71 · generated draft",
+      "sources": [
+        {
+          "title": "One-click upgrade for deprecated Node.js versions",
+          "url": "https://vercel.com/changelog/one-click-upgrade-for-deprecated-node-js-versions",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “One-click upgrade for deprecated Node.js versions”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "One-click upgrade for deprecated Node.js versions",
+              "url": "https://vercel.com/changelog/one-click-upgrade-for-deprecated-node-js-versions",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4b31c3a4cda6",
+      "createdAt": "2026-08-13T15:09:16.666Z",
+      "publishedAt": "2026-08-13T15:09:16.666Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a6f67a8f65e3",
+      "type": "signal",
+      "title": "Earth observation embeddings are effective sub-grid descriptors for probabilistic weather downscaling",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Earth observation embeddings are effective sub-grid descriptors for probabilistic weather downscaling",
+          "url": "https://arxiv.org/abs/2608.12271v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Earth observation embeddings are effective sub-grid descriptors for probabilistic weather downscaling”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Earth observation embeddings are effective sub-grid descriptors for probabilistic weather downscaling",
+              "url": "https://arxiv.org/abs/2608.12271v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9dfc0249b6ae",
+      "createdAt": "2026-08-13T15:09:16.666Z",
+      "publishedAt": "2026-08-13T15:09:16.666Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a13f44d6722d",
+      "type": "signal",
+      "title": "Use ACP-compatible harnesses with the AI SDK harness layer",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Use ACP-compatible harnesses with the AI SDK harness layer",
+          "url": "https://vercel.com/changelog/use-acp-compatible-harnesses-with-the-ai-sdk-harness-layer",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Use ACP-compatible harnesses with the AI SDK harness layer”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Use ACP-compatible harnesses with the AI SDK harness layer",
+              "url": "https://vercel.com/changelog/use-acp-compatible-harnesses-with-the-ai-sdk-harness-layer",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ab77b1bc1d02",
+      "createdAt": "2026-08-13T15:09:16.661Z",
+      "publishedAt": "2026-08-13T15:09:16.661Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5d248896d11b",
       "type": "briefing",
@@ -6782,244 +6941,6 @@
       "clusterId": "clu_fd8e6528edca",
       "createdAt": "2026-08-09T18:55:23.344Z",
       "publishedAt": "2026-08-09T18:55:23.345Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d694c96d93aa",
-      "type": "signal",
-      "title": "Human vs. AI – Diff-based line-level provenance for text under agentic editing",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Human vs. AI – Diff-based line-level provenance for text under agentic editing",
-          "url": "https://github.com/eighttrigrams/us-vs-them",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Human vs. AI – Diff-based line-level provenance for text under agentic editing",
-          "url": "https://news.ycombinator.com/item?id=49232300",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Human vs. AI – Diff-based line-level provenance for text under agentic editing”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Human vs. AI – Diff-based line-level provenance for text under agentic editing",
-              "url": "https://github.com/eighttrigrams/us-vs-them",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Human vs. AI – Diff-based line-level provenance for text under agentic editing",
-              "url": "https://news.ycombinator.com/item?id=49232300",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_48bada1ccabe",
-      "createdAt": "2026-08-09T17:41:19.868Z",
-      "publishedAt": "2026-08-09T17:41:19.869Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_533fd23c73c5",
-      "type": "signal",
-      "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
-          "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
-          "url": "https://news.ycombinator.com/item?id=49230550",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
-              "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
-              "url": "https://news.ycombinator.com/item?id=49230550",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e1ef7a8ce7be",
-      "createdAt": "2026-08-09T14:46:37.069Z",
-      "publishedAt": "2026-08-09T14:46:37.070Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_007f0c8b1073",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-09",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Message your other Claude Code sessions",
-          "url": "https://code.claude.com/docs/en/cross-session-messaging",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Can Intel finally beat ARM on performance per Watt?",
-          "url": "https://hackaday.com/2026/08/08/want-energy-efficiency-dude-youre-getting-a-dell",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
-          "url": "https://marketnow.site/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
-          "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
-          "source": "Hacker News"
-        },
-        {
-          "title": "CSS: The bomb inside your inbox",
-          "url": "https://portswigger.net/research/css-the-bomb-inside-your-inbox",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Denmark Requires Oral Defenses for Students' Written Work to Counter AI Cheating",
-          "url": "https://mezha.net/eng/bukvy/ca117584_denmark_requires_oral",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "performance",
-        "agents",
-        "ai-papers",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 42 signals from 1 source in the last 24 hours. The strongest activity sits on the AI papers, Design systems, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Message your other Claude Code sessions — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
-            "Can Intel finally beat ARM on performance per Watt? — 1 source, importance 0.59, on the Frontend performance beat.",
-            "Real-time MCP interceptor that blocks .env reads and dangerous commands agents — 1 source, importance 0.58, on the AI agents beat.",
-            "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space — 1 source, importance 0.56, on the AI papers beat.",
-            "CSS: The bomb inside your inbox — 1 source, importance 0.51, on the Design systems beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Message your other Claude Code sessions",
-              "url": "https://code.claude.com/docs/en/cross-session-messaging",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Can Intel finally beat ARM on performance per Watt?",
-              "url": "https://hackaday.com/2026/08/08/want-energy-efficiency-dude-youre-getting-a-dell",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Real-time MCP interceptor that blocks .env reads and dangerous commands agents",
-              "url": "https://marketnow.site/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: DeepSeek-V4 Latent Reasoning – moving \"thinking\" into latent space",
-              "url": "https://blog.n.ichol.ai/packaging-latent-reasoning-as-a-real-model",
-              "source": "Hacker News"
-            },
-            {
-              "title": "CSS: The bomb inside your inbox",
-              "url": "https://portswigger.net/research/css-the-bomb-inside-your-inbox",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Denmark Requires Oral Defenses for Students' Written Work to Counter AI Cheating",
-              "url": "https://mezha.net/eng/bukvy/ca117584_denmark_requires_oral",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-09",
-      "createdAt": "2026-08-09T14:10:33.785Z",
-      "publishedAt": "2026-08-09T14:10:33.786Z",
       "autoPublished": true
     }
   ]
