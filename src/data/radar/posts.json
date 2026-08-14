@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-14T20:39:27.898Z",
+  "updatedAt": "2026-08-14T22:34:28.774Z",
   "items": [
+    {
+      "id": "post_bc2b29316ec4",
+      "type": "signal",
+      "title": "Firefox is now the last major browser that still supports uBlock Origin",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Firefox is now the last major browser that still supports uBlock Origin",
+          "url": "https://www.pcworld.com/article/3212428/firefox-is-now-the-last-major-browser-that-still-supports-ublock-origin.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Firefox is now the last major browser that still supports uBlock Origin",
+          "url": "https://news.ycombinator.com/item?id=49303202",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Firefox is now the last major browser that still supports uBlock Origin”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (124 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Firefox is now the last major browser that still supports uBlock Origin",
+              "url": "https://www.pcworld.com/article/3212428/firefox-is-now-the-last-major-browser-that-still-supports-ublock-origin.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Firefox is now the last major browser that still supports uBlock Origin",
+              "url": "https://news.ycombinator.com/item?id=49303202",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cae12b49ba94",
+      "createdAt": "2026-08-14T22:34:28.770Z",
+      "publishedAt": "2026-08-14T22:34:28.771Z",
+      "autoPublished": true
+    },
     {
       "id": "post_21cfc0618e50",
       "type": "signal",
@@ -6764,67 +6825,6 @@
       "clusterId": "clu_23a248f31195",
       "createdAt": "2026-08-11T23:53:04.678Z",
       "publishedAt": "2026-08-11T23:53:04.679Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_663c7978f3b7",
-      "type": "signal",
-      "title": "Emergent Introspective Awareness in Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Emergent Introspective Awareness in Large Language Models",
-          "url": "https://arxiv.org/abs/2601.01828",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Emergent Introspective Awareness in Large Language Models",
-          "url": "https://news.ycombinator.com/item?id=49264583",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Emergent Introspective Awareness in Large Language Models”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Emergent Introspective Awareness in Large Language Models",
-              "url": "https://arxiv.org/abs/2601.01828",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Emergent Introspective Awareness in Large Language Models",
-              "url": "https://news.ycombinator.com/item?id=49264583",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_63a58fc6f285",
-      "createdAt": "2026-08-11T22:56:39.343Z",
-      "publishedAt": "2026-08-11T22:56:39.344Z",
       "autoPublished": true
     }
   ]
