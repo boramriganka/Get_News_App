@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-14T18:00:19.645Z",
+  "updatedAt": "2026-08-14T19:07:58.393Z",
   "items": [
+    {
+      "id": "post_6c6e151bb450",
+      "type": "signal",
+      "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels",
+          "url": "https://arxiv.org/abs/2608.12700",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: A Contract-Grade Verifier for LLM-Generated GPU Kernels",
+          "url": "https://news.ycombinator.com/item?id=49301417",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “A Contract-Grade Verifier for LLM-Generated GPU Kernels”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels",
+              "url": "https://arxiv.org/abs/2608.12700",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: A Contract-Grade Verifier for LLM-Generated GPU Kernels",
+              "url": "https://news.ycombinator.com/item?id=49301417",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f9a56352ef46",
+      "createdAt": "2026-08-14T19:07:58.389Z",
+      "publishedAt": "2026-08-14T19:07:58.390Z",
+      "autoPublished": true
+    },
     {
       "id": "post_45b91dc92606",
       "type": "signal",
@@ -6744,67 +6805,6 @@
       "clusterId": "clu_89a994964fa2",
       "createdAt": "2026-08-11T18:04:48.045Z",
       "publishedAt": "2026-08-11T18:04:48.045Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_890a3e855706",
-      "type": "signal",
-      "title": "Apple Silicon and macOS VMs: 11–16× Faster LLM Inference with Llama.cpp",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "Apple Silicon and macOS VMs: 11–16× Faster LLM Inference with Llama.cpp",
-          "url": "https://github.com/trycua/cua/blob/main/blog/gpu-passthrough-macos-vms.md",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Apple Silicon and macOS VMs: 11–16× Faster LLM Inference with Llama.cpp",
-          "url": "https://news.ycombinator.com/item?id=49259339",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Apple Silicon and macOS VMs: 11–16× Faster LLM Inference with Llama.cpp”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (129 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Apple Silicon and macOS VMs: 11–16× Faster LLM Inference with Llama.cpp",
-              "url": "https://github.com/trycua/cua/blob/main/blog/gpu-passthrough-macos-vms.md",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Apple Silicon and macOS VMs: 11–16× Faster LLM Inference with Llama.cpp",
-              "url": "https://news.ycombinator.com/item?id=49259339",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_38231ad17ef1",
-      "createdAt": "2026-08-11T18:04:48.043Z",
-      "publishedAt": "2026-08-11T18:04:48.044Z",
       "autoPublished": true
     }
   ]
