@@ -1,6 +1,124 @@
 {
-  "updatedAt": "2026-08-14T13:34:12.576Z",
+  "updatedAt": "2026-08-14T14:33:34.898Z",
   "items": [
+    {
+      "id": "post_1fd63e0528dd",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-14",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design",
+          "url": "https://arxiv.org/abs/2608.13560v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "QuoteBench: How Matched Scores Can Hide Command-Path Failures",
+          "url": "https://arxiv.org/abs/2608.13547v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "SAEVerbalizer: Generating Explanations for Sparse Autoencoder Features via Representation Verbalization",
+          "url": "https://arxiv.org/abs/2608.13538v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
+          "url": "https://arxiv.org/abs/2608.13522v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Intervention-Aware Clinical World Model for Post-Op Outcome Forecasting in Cardiology",
+          "url": "https://arxiv.org/abs/2608.13518v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "DFM Mimir v1: An Open HRM Delivering Frontier Performance at 1B Parameters Using Only Permissible Post-Training Data",
+          "url": "https://arxiv.org/abs/2608.13517v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents",
+        "ai-coding",
+        "llm",
+        "web-platform",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 72 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "QuoteBench: How Matched Scores Can Hide Command-Path Failures — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
+            "SAEVerbalizer: Generating Explanations for Sparse Autoencoder Features via Representation Verbalization — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Vero: Can AI Agents Build Formally Verified Software Repositories? — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
+            "Intervention-Aware Clinical World Model for Post-Op Outcome Forecasting in Cardiology — 1 source, importance 0.9, on the AI papers, Web platform beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design",
+              "url": "https://arxiv.org/abs/2608.13560v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "QuoteBench: How Matched Scores Can Hide Command-Path Failures",
+              "url": "https://arxiv.org/abs/2608.13547v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "SAEVerbalizer: Generating Explanations for Sparse Autoencoder Features via Representation Verbalization",
+              "url": "https://arxiv.org/abs/2608.13538v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
+              "url": "https://arxiv.org/abs/2608.13522v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Intervention-Aware Clinical World Model for Post-Op Outcome Forecasting in Cardiology",
+              "url": "https://arxiv.org/abs/2608.13518v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "DFM Mimir v1: An Open HRM Delivering Frontier Performance at 1B Parameters Using Only Permissible Post-Training Data",
+              "url": "https://arxiv.org/abs/2608.13517v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-14",
+      "createdAt": "2026-08-14T14:33:34.896Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"clinical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_d333e41eb330",
       "type": "signal",
@@ -6721,57 +6839,6 @@
       "clusterId": "clu_f62d507912c0",
       "createdAt": "2026-08-11T13:34:54.786Z",
       "publishedAt": "2026-08-11T13:34:54.788Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7d4348d6b0fa",
-      "type": "signal",
-      "title": "Space-Creating versus Dead Possession: An Off-Ball Possession-Quality Index for Broadcast Football",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Space-Creating versus Dead Possession: An Off-Ball Possession-Quality Index for Broadcast Football",
-          "url": "https://arxiv.org/abs/2608.09887v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Space-Creating versus Dead Possession: An Off-Ball Possession-Quality Index for Broadcast Football”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Space-Creating versus Dead Possession: An Off-Ball Possession-Quality Index for Broadcast Football",
-              "url": "https://arxiv.org/abs/2608.09887v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1dd9f8af7f32",
-      "createdAt": "2026-08-11T13:34:54.780Z",
-      "publishedAt": "2026-08-11T13:34:54.782Z",
       "autoPublished": true
     }
   ]
