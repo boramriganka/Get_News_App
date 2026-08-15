@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-14T23:58:51.419Z",
+  "updatedAt": "2026-08-15T01:45:26.560Z",
   "items": [
     {
       "id": "clu_ab77b1bc1d02",
@@ -38,7 +38,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-13T00:00:00.000Z",
       "latestAt": "2026-08-13T00:00:00.000Z"
     },
@@ -58,7 +58,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-13T00:00:00.000Z",
       "latestAt": "2026-08-13T00:00:00.000Z"
     },
@@ -464,7 +464,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T17:12:49.000Z",
       "latestAt": "2026-08-12T17:12:49.000Z"
     },
@@ -606,7 +606,7 @@
       ],
       "size": 1,
       "importance": 0.83,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T10:06:29Z",
       "latestAt": "2026-08-12T10:06:29Z"
     },
@@ -625,7 +625,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.81,
+      "importance": 0.82,
       "novelty": 0.85,
       "firstSeenAt": "2026-08-14T16:15:21Z",
       "latestAt": "2026-08-14T16:15:21Z"
@@ -646,7 +646,7 @@
       ],
       "size": 1,
       "importance": 0.81,
-      "novelty": 0.8,
+      "novelty": 0.83,
       "firstSeenAt": "2026-08-13T08:14:30Z",
       "latestAt": "2026-08-13T08:14:30Z"
     },
@@ -1321,25 +1321,6 @@
       "latestAt": "2026-08-13T17:05:12Z"
     },
     {
-      "id": "clu_ced5441c0b06",
-      "title": "llama.cpp",
-      "leadId": "sig_ff28b0d1d2ac",
-      "memberIds": [
-        "sig_ff28b0d1d2ac"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.65,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T04:51:59Z",
-      "latestAt": "2026-08-12T04:51:59Z"
-    },
-    {
       "id": "clu_5bb6322ece15",
       "title": "Tim Gowers: What sort of maths are LLMs good at?",
       "leadId": "sig_14ba20b4c402",
@@ -1373,28 +1354,9 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T08:40:53Z",
       "latestAt": "2026-08-12T08:40:53Z"
-    },
-    {
-      "id": "clu_5a0595ba2a2c",
-      "title": "Launch HN: Discovered Materials (YC P26) – AI agents to discover new materials",
-      "leadId": "sig_3783053d9ef9",
-      "memberIds": [
-        "sig_3783053d9ef9"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-08-12T07:51:20Z",
-      "latestAt": "2026-08-12T07:51:20Z"
     },
     {
       "id": "clu_8aa2c7e61771",
@@ -1435,25 +1397,6 @@
       "latestAt": "2026-08-12T13:56:05Z"
     },
     {
-      "id": "clu_b2a69bcc89f9",
-      "title": "Show HN: MCP Memory – Fast Agent Memory Using Google's OKF and SQLite FTS5",
-      "leadId": "sig_dd53fcf32880",
-      "memberIds": [
-        "sig_dd53fcf32880"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-13T13:57:47Z",
-      "latestAt": "2026-08-13T13:57:47Z"
-    },
-    {
       "id": "clu_cae12b49ba94",
       "title": "Firefox is now the last major browser that still supports uBlock Origin",
       "leadId": "sig_1895a92afc98",
@@ -1467,7 +1410,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.6,
+      "importance": 0.61,
       "novelty": 0.86,
       "firstSeenAt": "2026-08-14T19:03:20Z",
       "latestAt": "2026-08-14T19:03:20Z"
@@ -1486,10 +1429,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.6,
+      "importance": 0.61,
       "novelty": 0.73,
       "firstSeenAt": "2026-08-14T18:52:48Z",
       "latestAt": "2026-08-14T18:52:48Z"
+    },
+    {
+      "id": "clu_b2a69bcc89f9",
+      "title": "Show HN: MCP Memory – Fast Agent Memory Using Google's OKF and SQLite FTS5",
+      "leadId": "sig_dd53fcf32880",
+      "memberIds": [
+        "sig_dd53fcf32880"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-13T13:57:47Z",
+      "latestAt": "2026-08-13T13:57:47Z"
     },
     {
       "id": "clu_f9a56352ef46",
@@ -1544,7 +1506,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.87,
+      "novelty": 0.89,
       "firstSeenAt": "2026-08-14T12:57:02Z",
       "latestAt": "2026-08-14T12:57:02Z"
     },
@@ -1793,23 +1755,6 @@
       "latestAt": "2026-08-13T04:00:00.000Z"
     },
     {
-      "id": "clu_70f72d7bdaad",
-      "title": "DeepSeek V4 Pro now runs updated weights on AI Gateway",
-      "leadId": "sig_df84a063a1e5",
-      "memberIds": [
-        "sig_df84a063a1e5"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T07:00:00.000Z",
-      "latestAt": "2026-08-12T07:00:00.000Z"
-    },
-    {
       "id": "clu_d6785216887b",
       "title": "Qwen 3.8 27B is out: open weights, best local dense model yet",
       "leadId": "sig_afb6d0b82506",
@@ -1857,7 +1802,7 @@
       ],
       "size": 2,
       "importance": 0.36,
-      "novelty": 0.67,
+      "novelty": 0.86,
       "firstSeenAt": "2026-08-12T16:04:50Z",
       "latestAt": "2026-08-12T16:37:13Z"
     },
@@ -1891,7 +1836,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T13:20:05Z",
       "latestAt": "2026-08-12T13:20:05Z"
     },
@@ -2238,21 +2183,21 @@
       "latestAt": "2026-08-12T09:35:30Z"
     },
     {
-      "id": "clu_98999dc5a85a",
-      "title": "LinkedIn CringeBot 3000",
-      "leadId": "sig_cb6bf524df05",
+      "id": "clu_55e48a2b2e81",
+      "title": "Everything is about to \"go dark\"",
+      "leadId": "sig_085e5e417efb",
       "memberIds": [
-        "sig_cb6bf524df05"
+        "sig_085e5e417efb"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T06:30:49Z",
-      "latestAt": "2026-08-12T06:30:49Z"
+      "importance": 0.33,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-14T20:52:44Z",
+      "latestAt": "2026-08-14T20:52:44Z"
     },
     {
       "id": "clu_45957ea4eacb",
@@ -2270,6 +2215,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-08-14T16:12:52Z",
       "latestAt": "2026-08-14T16:12:52Z"
+    },
+    {
+      "id": "clu_17209a7583ea",
+      "title": "AI by Hand",
+      "leadId": "sig_36eb2bae6fbc",
+      "memberIds": [
+        "sig_36eb2bae6fbc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-08-14T15:58:59Z",
+      "latestAt": "2026-08-14T15:58:59Z"
     },
     {
       "id": "clu_da3f083c37d5",
@@ -2528,23 +2490,6 @@
       "latestAt": "2026-08-12T13:01:21Z"
     },
     {
-      "id": "clu_55e48a2b2e81",
-      "title": "Everything is about to \"go dark\"",
-      "leadId": "sig_085e5e417efb",
-      "memberIds": [
-        "sig_085e5e417efb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-14T20:52:44Z",
-      "latestAt": "2026-08-14T20:52:44Z"
-    },
-    {
       "id": "clu_5289638dba87",
       "title": "France blocks social media ban because it would require adults to prove age",
       "leadId": "sig_c4b20bf8e1ef",
@@ -2560,23 +2505,6 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-08-14T16:06:49Z",
       "latestAt": "2026-08-14T16:06:49Z"
-    },
-    {
-      "id": "clu_17209a7583ea",
-      "title": "AI by Hand",
-      "leadId": "sig_36eb2bae6fbc",
-      "memberIds": [
-        "sig_36eb2bae6fbc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-08-14T15:58:59Z",
-      "latestAt": "2026-08-14T15:58:59Z"
     },
     {
       "id": "clu_d2b6f59d18ce",
@@ -2778,7 +2706,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T23:46:00Z",
       "latestAt": "2026-08-12T23:46:00Z"
     },
@@ -2866,6 +2794,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-12T11:13:36Z",
       "latestAt": "2026-08-12T11:13:36Z"
+    },
+    {
+      "id": "clu_ff926c3e2926",
+      "title": "Jane Street suffers $15B hit after meltdown at Situational Awareness",
+      "leadId": "sig_8fa4b769b0c2",
+      "memberIds": [
+        "sig_8fa4b769b0c2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-08-14T23:40:37Z",
+      "latestAt": "2026-08-14T23:40:37Z"
+    },
+    {
+      "id": "clu_6d7ccc6c4c65",
+      "title": "RISC-V: They should have known better",
+      "leadId": "sig_8d0e265f42aa",
+      "memberIds": [
+        "sig_8d0e265f42aa"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-14T22:38:34Z",
+      "latestAt": "2026-08-14T22:38:34Z"
     },
     {
       "id": "clu_47fa5ab345f7",
@@ -3050,7 +3012,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T14:52:27Z",
       "latestAt": "2026-08-12T14:52:27Z"
     },
@@ -3089,11 +3051,11 @@
       "latestAt": "2026-08-12T09:30:47Z"
     },
     {
-      "id": "clu_6d7ccc6c4c65",
-      "title": "RISC-V: They should have known better",
-      "leadId": "sig_8d0e265f42aa",
+      "id": "clu_ecf52d16241c",
+      "title": "Stop sending me huge PRs; a rant",
+      "leadId": "sig_e80e52604c97",
       "memberIds": [
-        "sig_8d0e265f42aa"
+        "sig_e80e52604c97"
       ],
       "tags": [],
       "sources": [
@@ -3101,9 +3063,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-14T22:38:34Z",
-      "latestAt": "2026-08-14T22:38:34Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-14T22:48:15Z",
+      "latestAt": "2026-08-14T22:48:15Z"
     },
     {
       "id": "clu_7df5ca20e6c9",
@@ -3327,38 +3289,21 @@
       "latestAt": "2026-08-12T09:09:21Z"
     },
     {
-      "id": "clu_36b7869ef2c2",
-      "title": "Forbidden City Cabbage",
-      "leadId": "sig_6e9b96a55fdc",
+      "id": "clu_ba95f26b7fb9",
+      "title": "The case for overhauling American science",
+      "leadId": "sig_455f52fb8a43",
       "memberIds": [
-        "sig_6e9b96a55fdc"
+        "sig_455f52fb8a43"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T08:12:15Z",
-      "latestAt": "2026-08-12T08:12:15Z"
-    },
-    {
-      "id": "clu_f9e47580b32a",
-      "title": "Dropbox is an obvious PE Target?",
-      "leadId": "sig_7d5982f34047",
-      "memberIds": [
-        "sig_7d5982f34047"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T04:30:34Z",
-      "latestAt": "2026-08-12T04:30:34Z"
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-14T23:11:34Z",
+      "latestAt": "2026-08-14T23:11:34Z"
     },
     {
       "id": "clu_ba938d7e6199",
@@ -3393,6 +3338,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-14T19:51:49Z",
       "latestAt": "2026-08-14T19:51:49Z"
+    },
+    {
+      "id": "clu_d0bf4e2a368a",
+      "title": "New Lower and Upper Bounds for the Grothendieck Constant",
+      "leadId": "sig_24a2b2c933ab",
+      "memberIds": [
+        "sig_24a2b2c933ab"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-14T19:41:42Z",
+      "latestAt": "2026-08-14T19:41:42Z"
     },
     {
       "id": "clu_13ea572ed654",
@@ -3747,9 +3709,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-12T11:42:17Z",
       "latestAt": "2026-08-12T11:42:17Z"
+    },
+    {
+      "id": "clu_ae0ff6db28ec",
+      "title": "eigendrum",
+      "leadId": "sig_b1b692c082a6",
+      "memberIds": [
+        "sig_b1b692c082a6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-14T22:15:12Z",
+      "latestAt": "2026-08-14T22:15:12Z"
     },
     {
       "id": "clu_827b06864c31",
@@ -3767,23 +3746,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-08-14T20:10:49Z",
       "latestAt": "2026-08-14T20:10:49Z"
-    },
-    {
-      "id": "clu_d0bf4e2a368a",
-      "title": "New Lower and Upper Bounds for the Grothendieck Constant",
-      "leadId": "sig_24a2b2c933ab",
-      "memberIds": [
-        "sig_24a2b2c933ab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-14T19:41:42Z",
-      "latestAt": "2026-08-14T19:41:42Z"
     },
     {
       "id": "clu_e1a71808613d",
@@ -4002,7 +3964,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T12:33:22Z",
       "latestAt": "2026-08-12T12:33:22Z"
     },
@@ -4092,11 +4054,11 @@
       "latestAt": "2026-08-12T22:47:12Z"
     },
     {
-      "id": "clu_ecf52d16241c",
-      "title": "Stop sending me huge PRs; a rant",
-      "leadId": "sig_e80e52604c97",
+      "id": "clu_fc3b1430b8c4",
+      "title": "The Ploopy A+ Trackball Is Here",
+      "leadId": "sig_ee04363f17a2",
       "memberIds": [
-        "sig_e80e52604c97"
+        "sig_ee04363f17a2"
       ],
       "tags": [],
       "sources": [
@@ -4104,9 +4066,43 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-14T22:48:15Z",
-      "latestAt": "2026-08-14T22:48:15Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-08-15T00:55:31Z",
+      "latestAt": "2026-08-15T00:55:31Z"
+    },
+    {
+      "id": "clu_e11e86eae313",
+      "title": "Simplifying and Refactoring Introductory Calculus",
+      "leadId": "sig_172ecfcf22a9",
+      "memberIds": [
+        "sig_172ecfcf22a9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-15T00:15:23Z",
+      "latestAt": "2026-08-15T00:15:23Z"
+    },
+    {
+      "id": "clu_3d60a1fd3966",
+      "title": "Corgi kills short-lived website that ranked its female employees",
+      "leadId": "sig_c250e41ec7c1",
+      "memberIds": [
+        "sig_c250e41ec7c1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-15T00:00:55Z",
+      "latestAt": "2026-08-15T00:00:55Z"
     },
     {
       "id": "clu_0d21866d8e9f",
@@ -4228,11 +4224,11 @@
       "latestAt": "2026-08-12T18:27:52Z"
     },
     {
-      "id": "clu_ba95f26b7fb9",
-      "title": "The case for overhauling American science",
-      "leadId": "sig_455f52fb8a43",
+      "id": "clu_0056387e09b5",
+      "title": "Magnitude 7.7 Earthquake – 68 km NNW of Ende, Indonesia",
+      "leadId": "sig_be73bc3cd41e",
       "memberIds": [
-        "sig_455f52fb8a43"
+        "sig_be73bc3cd41e"
       ],
       "tags": [],
       "sources": [
@@ -4240,9 +4236,9 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-14T23:11:34Z",
-      "latestAt": "2026-08-14T23:11:34Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-08-15T01:14:05Z",
+      "latestAt": "2026-08-15T01:14:05Z"
     },
     {
       "id": "clu_0641e3ea2b09",
@@ -4376,7 +4372,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T14:49:54Z",
       "latestAt": "2026-08-12T14:49:54Z"
     }
