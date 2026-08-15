@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-15T14:33:13.910Z",
+  "updatedAt": "2026-08-15T23:30:00.496Z",
   "items": [
+    {
+      "id": "post_36cece400968",
+      "type": "signal",
+      "title": "Show HN: Live Claude Usage HUD for a $38 Thermalright Trofeo Vision LCD",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Live Claude Usage HUD for a $38 Thermalright Trofeo Vision LCD",
+          "url": "https://github.com/christensen143/claude-trofeo-hud",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Live Claude Usage HUD for a $38 Thermalright Trofeo Vision LCD",
+          "url": "https://news.ycombinator.com/item?id=49314594",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Live Claude Usage HUD for a $38 Thermalright Trofeo Vision LCD”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (8 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Live Claude Usage HUD for a $38 Thermalright Trofeo Vision LCD",
+              "url": "https://github.com/christensen143/claude-trofeo-hud",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Live Claude Usage HUD for a $38 Thermalright Trofeo Vision LCD",
+              "url": "https://news.ycombinator.com/item?id=49314594",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_10187bf7cd75",
+      "createdAt": "2026-08-15T23:30:00.491Z",
+      "publishedAt": "2026-08-15T23:30:00.492Z",
+      "autoPublished": true
+    },
     {
       "id": "post_eff63584a381",
       "type": "signal",
@@ -6850,60 +6911,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_6dcb321dbb82",
-      "createdAt": "2026-08-12T06:23:14.825Z",
-      "publishedAt": "2026-08-12T06:23:14.825Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_13425ab74b13",
-      "type": "signal",
-      "title": "Conditional Independence Tests for Constraint-Based Causal Discovery: A Survey",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Conditional Independence Tests for Constraint-Based Causal Discovery: A Survey",
-          "url": "https://arxiv.org/abs/2608.11156v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Conditional Independence Tests for Constraint-Based Causal Discovery: A Survey”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Conditional Independence Tests for Constraint-Based Causal Discovery: A Survey",
-              "url": "https://arxiv.org/abs/2608.11156v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2c6b65bb6865",
       "createdAt": "2026-08-12T06:23:14.825Z",
       "publishedAt": "2026-08-12T06:23:14.825Z",
       "autoPublished": true
