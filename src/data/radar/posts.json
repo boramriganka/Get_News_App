@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-15T06:53:38.524Z",
+  "updatedAt": "2026-08-15T11:30:28.946Z",
   "items": [
+    {
+      "id": "post_dde6b33151e9",
+      "type": "signal",
+      "title": "Debian has begun voting on the future of AI/LLM contributions",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Debian has begun voting on the future of AI/LLM contributions",
+          "url": "https://lists.debian.org/debian-devel-announce/2026/08/msg00002.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Debian has begun voting on the future of AI/LLM contributions",
+          "url": "https://news.ycombinator.com/item?id=49309050",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Debian has begun voting on the future of AI/LLM contributions”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (13 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Debian has begun voting on the future of AI/LLM contributions",
+              "url": "https://lists.debian.org/debian-devel-announce/2026/08/msg00002.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Debian has begun voting on the future of AI/LLM contributions",
+              "url": "https://news.ycombinator.com/item?id=49309050",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ffc71322156e",
+      "createdAt": "2026-08-15T11:30:28.942Z",
+      "publishedAt": "2026-08-15T11:30:28.943Z",
+      "autoPublished": true
+    },
     {
       "id": "post_58471e677152",
       "type": "signal",
@@ -6771,60 +6832,6 @@
       "clusterId": "clu_9547909be00e",
       "createdAt": "2026-08-12T04:55:44.980Z",
       "publishedAt": "2026-08-12T04:55:44.981Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8d7787a9d5cf",
-      "type": "signal",
-      "title": "Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders",
-          "url": "https://arxiv.org/abs/2608.11197v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Beyond a Bag of Features: Set-Level Instability in Sparse Autoencoders",
-              "url": "https://arxiv.org/abs/2608.11197v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_38b497fa1c97",
-      "createdAt": "2026-08-12T04:55:44.975Z",
-      "publishedAt": "2026-08-12T04:55:44.976Z",
       "autoPublished": true
     }
   ]
