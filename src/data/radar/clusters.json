@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-15T19:04:11.424Z",
+  "updatedAt": "2026-08-15T19:40:18.971Z",
   "items": [
     {
       "id": "clu_ab77b1bc1d02",
@@ -383,7 +383,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T17:35:16.000Z",
       "latestAt": "2026-08-12T17:35:16.000Z"
     },
@@ -484,7 +484,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-12T17:04:13.000Z",
       "latestAt": "2026-08-12T17:04:13.000Z"
     },
@@ -504,7 +504,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-12T17:02:06.000Z",
       "latestAt": "2026-08-12T17:02:06.000Z"
     },
@@ -530,47 +530,6 @@
       "latestAt": "2026-08-12T16:55:50.000Z"
     },
     {
-      "id": "clu_e01ae7729d13",
-      "title": "An Agentic Workflow for Legacy HPC Modernization: Converting the Two-Electron-Integral Core of GAMESS",
-      "leadId": "sig_60fcec1eceb9",
-      "memberIds": [
-        "sig_60fcec1eceb9"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T16:48:47.000Z",
-      "latestAt": "2026-08-12T16:48:47.000Z"
-    },
-    {
-      "id": "clu_cee03cffcf7b",
-      "title": "HAMP-LIC: Hessian-Aware Mixed-Precision Post-Training Quantization for Learned Image Compression",
-      "leadId": "sig_4ca20da900e4",
-      "memberIds": [
-        "sig_4ca20da900e4"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T16:41:33.000Z",
-      "latestAt": "2026-08-12T16:41:33.000Z"
-    },
-    {
       "id": "clu_81b69670ec68",
       "title": "Maximizing the value of your Claude Code sessions",
       "leadId": "sig_9f1cc05b1c69",
@@ -589,26 +548,6 @@
       "novelty": 0.85,
       "firstSeenAt": "2026-08-14T16:15:21Z",
       "latestAt": "2026-08-14T16:15:21Z"
-    },
-    {
-      "id": "clu_d47378bbaa0f",
-      "title": "HTML over WebSockets: real-time SPAs with barely any JavaScript",
-      "leadId": "sig_fed7ffb15165",
-      "memberIds": [
-        "sig_fed7ffb15165"
-      ],
-      "tags": [
-        "javascript",
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.83,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T16:51:25Z",
-      "latestAt": "2026-08-12T16:51:25Z"
     },
     {
       "id": "clu_e159eb0b9ed9",
@@ -1144,25 +1083,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-12T16:51:51.000Z",
       "latestAt": "2026-08-12T16:51:51.000Z"
-    },
-    {
-      "id": "clu_5ff16595a81c",
-      "title": "VICBench: A Multi-Language Benchmark for Code Vulnerability Detection",
-      "leadId": "sig_20993a67901b",
-      "memberIds": [
-        "sig_20993a67901b"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-12T16:45:49.000Z",
-      "latestAt": "2026-08-12T16:45:49.000Z"
     },
     {
       "id": "clu_a15e29d58c6b",
@@ -2269,6 +2189,23 @@
       "latestAt": "2026-08-12T16:54:25Z"
     },
     {
+      "id": "clu_96048d3290db",
+      "title": "AI Isn't Outthinking Mathematicians. It's Out-Remembering Them",
+      "leadId": "sig_627a59aedf96",
+      "memberIds": [
+        "sig_627a59aedf96"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-15T18:13:02Z",
+      "latestAt": "2026-08-15T18:13:02Z"
+    },
+    {
       "id": "clu_6cf2b4359e97",
       "title": "Semaglutide linked to 26% lower 5-year predicted dementia risk",
       "leadId": "sig_c09e460cdf9e",
@@ -2318,6 +2255,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-08-15T10:39:41Z",
       "latestAt": "2026-08-15T10:39:41Z"
+    },
+    {
+      "id": "clu_6d7ccc6c4c65",
+      "title": "RISC-V: They should have known better",
+      "leadId": "sig_8d0e265f42aa",
+      "memberIds": [
+        "sig_8d0e265f42aa"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-14T22:38:34Z",
+      "latestAt": "2026-08-14T22:38:34Z"
     },
     {
       "id": "clu_5289638dba87",
@@ -2541,23 +2495,6 @@
       "latestAt": "2026-08-12T20:00:16Z"
     },
     {
-      "id": "clu_96048d3290db",
-      "title": "AI Isn't Outthinking Mathematicians. It's Out-Remembering Them",
-      "leadId": "sig_627a59aedf96",
-      "memberIds": [
-        "sig_627a59aedf96"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-15T18:13:02Z",
-      "latestAt": "2026-08-15T18:13:02Z"
-    },
-    {
       "id": "clu_b5071f359d4a",
       "title": "A controversial Alzheimer's surgery is said to reverse symptoms",
       "leadId": "sig_69a98c1765b1",
@@ -2573,6 +2510,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-15T16:38:34Z",
       "latestAt": "2026-08-15T16:38:34Z"
+    },
+    {
+      "id": "clu_d64a796b415c",
+      "title": "A Spectre Is Haunting Unicode",
+      "leadId": "sig_b21a09c4798c",
+      "memberIds": [
+        "sig_b21a09c4798c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-15T14:34:04Z",
+      "latestAt": "2026-08-15T14:34:04Z"
     },
     {
       "id": "clu_fc3b1430b8c4",
@@ -2641,23 +2595,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-08-14T22:48:15Z",
       "latestAt": "2026-08-14T22:48:15Z"
-    },
-    {
-      "id": "clu_6d7ccc6c4c65",
-      "title": "RISC-V: They should have known better",
-      "leadId": "sig_8d0e265f42aa",
-      "memberIds": [
-        "sig_8d0e265f42aa"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-14T22:38:34Z",
-      "latestAt": "2026-08-14T22:38:34Z"
     },
     {
       "id": "clu_47fa5ab345f7",
@@ -2898,11 +2835,11 @@
       "latestAt": "2026-08-15T17:21:26Z"
     },
     {
-      "id": "clu_d64a796b415c",
-      "title": "A Spectre Is Haunting Unicode",
-      "leadId": "sig_b21a09c4798c",
+      "id": "clu_a04673bf95c0",
+      "title": "The Dutch Community Where People Live on Strips of Land in a Lake",
+      "leadId": "sig_038655bf47b2",
       "memberIds": [
-        "sig_b21a09c4798c"
+        "sig_038655bf47b2"
       ],
       "tags": [],
       "sources": [
@@ -2910,9 +2847,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-15T14:34:04Z",
-      "latestAt": "2026-08-15T14:34:04Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-15T16:53:47Z",
+      "latestAt": "2026-08-15T16:53:47Z"
     },
     {
       "id": "clu_3f2df17eca06",
@@ -2930,6 +2867,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-08-15T14:08:55Z",
       "latestAt": "2026-08-15T14:08:55Z"
+    },
+    {
+      "id": "clu_e58bd09ae2a7",
+      "title": "Could a computer scientist build a brain?",
+      "leadId": "sig_83cc3fc153c3",
+      "memberIds": [
+        "sig_83cc3fc153c3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-15T13:26:28Z",
+      "latestAt": "2026-08-15T13:26:28Z"
     },
     {
       "id": "clu_30b4531f5f12",
@@ -3119,11 +3073,11 @@
       "latestAt": "2026-08-12T18:17:03Z"
     },
     {
-      "id": "clu_a04673bf95c0",
-      "title": "The Dutch Community Where People Live on Strips of Land in a Lake",
-      "leadId": "sig_038655bf47b2",
+      "id": "clu_2614c7f6655e",
+      "title": "TreasuryDirect: Prepare for ID.me – Your New Way to Log In",
+      "leadId": "sig_33e0296ee614",
       "memberIds": [
-        "sig_038655bf47b2"
+        "sig_33e0296ee614"
       ],
       "tags": [],
       "sources": [
@@ -3131,9 +3085,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-15T16:53:47Z",
-      "latestAt": "2026-08-15T16:53:47Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-15T17:30:02Z",
+      "latestAt": "2026-08-15T17:30:02Z"
     },
     {
       "id": "clu_5937ee5e76aa",
@@ -3202,23 +3156,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-15T13:59:47Z",
       "latestAt": "2026-08-15T13:59:47Z"
-    },
-    {
-      "id": "clu_e58bd09ae2a7",
-      "title": "Could a computer scientist build a brain?",
-      "leadId": "sig_83cc3fc153c3",
-      "memberIds": [
-        "sig_83cc3fc153c3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-15T13:26:28Z",
-      "latestAt": "2026-08-15T13:26:28Z"
     },
     {
       "id": "clu_642ad4894127",
@@ -3642,7 +3579,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-13T16:22:16Z",
       "latestAt": "2026-08-13T16:22:16Z"
     },
@@ -3715,11 +3652,11 @@
       "latestAt": "2026-08-12T22:01:43Z"
     },
     {
-      "id": "clu_2614c7f6655e",
-      "title": "TreasuryDirect: Prepare for ID.me – Your New Way to Log In",
-      "leadId": "sig_33e0296ee614",
+      "id": "clu_d7e3bb38f70a",
+      "title": "Printytron – Type it. 3D Print it",
+      "leadId": "sig_89caf7b4e4f7",
       "memberIds": [
-        "sig_33e0296ee614"
+        "sig_89caf7b4e4f7"
       ],
       "tags": [],
       "sources": [
@@ -3727,9 +3664,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-15T17:30:02Z",
-      "latestAt": "2026-08-15T17:30:02Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-15T14:22:20Z",
+      "latestAt": "2026-08-15T14:22:20Z"
     },
     {
       "id": "clu_38af308c9a1e",
@@ -4038,11 +3975,11 @@
       "latestAt": "2026-08-13T00:01:43Z"
     },
     {
-      "id": "clu_d7e3bb38f70a",
-      "title": "Printytron – Type it. 3D Print it",
-      "leadId": "sig_89caf7b4e4f7",
+      "id": "clu_215d2c5d9f23",
+      "title": "So How Is AI Drug Discovery Doing, Really?",
+      "leadId": "sig_611835edca3b",
       "memberIds": [
-        "sig_89caf7b4e4f7"
+        "sig_611835edca3b"
       ],
       "tags": [],
       "sources": [
@@ -4050,9 +3987,26 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-15T14:22:20Z",
-      "latestAt": "2026-08-15T14:22:20Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-15T19:12:53Z",
+      "latestAt": "2026-08-15T19:12:53Z"
+    },
+    {
+      "id": "clu_f3cac12da348",
+      "title": "Thunderbird's Desktop Calendar Visual Redesign",
+      "leadId": "sig_653ab5ccbcbf",
+      "memberIds": [
+        "sig_653ab5ccbcbf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-15T18:09:42Z",
+      "latestAt": "2026-08-15T18:09:42Z"
     },
     {
       "id": "clu_8be37ea1f22e",
@@ -4276,6 +4230,40 @@
       "latestAt": "2026-08-12T18:03:13Z"
     },
     {
+      "id": "clu_cafed879b673",
+      "title": "First human trials of designer protein therapies stun US neuroscientists",
+      "leadId": "sig_1db50065dda5",
+      "memberIds": [
+        "sig_1db50065dda5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-08-15T18:37:09Z",
+      "latestAt": "2026-08-15T18:37:09Z"
+    },
+    {
+      "id": "clu_b60d48b979f5",
+      "title": "BriskDB",
+      "leadId": "sig_8a56a2e334e0",
+      "memberIds": [
+        "sig_8a56a2e334e0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-15T17:56:57Z",
+      "latestAt": "2026-08-15T17:56:57Z"
+    },
+    {
       "id": "clu_0641e3ea2b09",
       "title": "AV1 vs. AV2: Which Video Codec Should You Use in 2026?",
       "leadId": "sig_d58199a58ec7",
@@ -4356,7 +4344,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-13T17:02:50Z",
       "latestAt": "2026-08-13T17:02:50Z"
     },
