@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-08-16T13:39:21.041Z",
+  "updatedAt": "2026-08-16T13:55:10.415Z",
   "items": [
+    {
+      "id": "post_380cd1ef8bb3",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-16",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: I built a native app for coding agents with Rust and GPUI",
+          "url": "https://waku.sh/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "ProofRun – a local verification receipt for AI coding agents",
+          "url": "https://github.com/yebiguo/ProofRun",
+          "source": "Hacker News"
+        },
+        {
+          "title": "What happens when an LLM never sees material beyond fifth grade?",
+          "url": "https://littlelearner-ll.github.io/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Patterns and problems in emerging multi-agent systems",
+          "url": "https://www.anthropic.com/research/multiagent-systems",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude: System Prompts",
+          "url": "https://platform.claude.com/docs/en/release-notes/system-prompts",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Research papers using \"kidney disappointment\" instead of \"kidney failure\"",
+          "url": "https://scholar.google.com/scholar?q=%22kidney+disappointment%22",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 71 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: I built a native app for coding agents with Rust and GPUI — 1 source, importance 0.77, on the AI coding tools, AI agents beat.",
+            "ProofRun – a local verification receipt for AI coding agents — 1 source, importance 0.75, on the AI coding tools, AI agents beat.",
+            "What happens when an LLM never sees material beyond fifth grade? — 1 source, importance 0.64, on the LLMs beat.",
+            "Patterns and problems in emerging multi-agent systems — 1 source, importance 0.63, on the AI agents beat.",
+            "Claude: System Prompts — 1 source, importance 0.58, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: I built a native app for coding agents with Rust and GPUI",
+              "url": "https://waku.sh/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "ProofRun – a local verification receipt for AI coding agents",
+              "url": "https://github.com/yebiguo/ProofRun",
+              "source": "Hacker News"
+            },
+            {
+              "title": "What happens when an LLM never sees material beyond fifth grade?",
+              "url": "https://littlelearner-ll.github.io/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Patterns and problems in emerging multi-agent systems",
+              "url": "https://www.anthropic.com/research/multiagent-systems",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude: System Prompts",
+              "url": "https://platform.claude.com/docs/en/release-notes/system-prompts",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Research papers using \"kidney disappointment\" instead of \"kidney failure\"",
+              "url": "https://scholar.google.com/scholar?q=%22kidney+disappointment%22",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-16",
+      "createdAt": "2026-08-16T13:55:10.414Z",
+      "publishedAt": "2026-08-16T13:55:10.415Z",
+      "autoPublished": true
+    },
     {
       "id": "post_39d919543735",
       "type": "signal",
@@ -6908,70 +7022,6 @@
       "clusterId": "clu_f6e0f3af35ed",
       "createdAt": "2026-08-12T13:38:17.439Z",
       "publishedAt": "2026-08-12T13:38:17.439Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_004c5feb2037",
-      "type": "signal",
-      "title": "Show HN: Woxi - Open-source Mathematica / Wolfram Language reimplementation",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Woxi - Open-source Mathematica / Wolfram Language reimplementation",
-          "url": "https://woxi.ad-si.com/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Woxi - Open-source Mathematica / Wolfram Language reimplementation",
-          "url": "https://news.ycombinator.com/item?id=49270040",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "javascript",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Woxi - Open-source Mathematica / Wolfram Language reimplementation”. The radar grouped this as a single-source story from Hacker News on the JavaScript, Browser internals beat. It is drawing attention on Hacker News (42 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Woxi - Open-source Mathematica / Wolfram Language reimplementation",
-              "url": "https://woxi.ad-si.com/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Woxi - Open-source Mathematica / Wolfram Language reimplementation",
-              "url": "https://news.ycombinator.com/item?id=49270040",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cca37583af06",
-      "createdAt": "2026-08-12T11:54:40.883Z",
-      "publishedAt": "2026-08-12T11:54:40.883Z",
       "autoPublished": true
     }
   ]
