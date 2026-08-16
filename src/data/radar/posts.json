@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-08-16T20:33:34.284Z",
+  "updatedAt": "2026-08-16T22:32:26.209Z",
   "items": [
+    {
+      "id": "post_d0c4d83672e6",
+      "type": "signal",
+      "title": "Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing",
+          "url": "https://daringfireball.net/2026/08/anthropics_watermark_text_adulteration_in_claude_is_a_perversion_of_writing",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing",
+          "url": "https://news.ycombinator.com/item?id=49324087",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing",
+              "url": "https://daringfireball.net/2026/08/anthropics_watermark_text_adulteration_in_claude_is_a_perversion_of_writing",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing",
+              "url": "https://news.ycombinator.com/item?id=49324087",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f0a1da62f3ad",
+      "createdAt": "2026-08-16T22:32:26.208Z",
+      "publishedAt": "2026-08-16T22:32:26.208Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c49bb5a5279b",
+      "type": "signal",
+      "title": "Claude Seems Down",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Seems Down",
+          "url": "https://news.ycombinator.com/item?id=49324078",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Seems Down”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (34 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Seems Down",
+              "url": "https://news.ycombinator.com/item?id=49324078",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_afbe191dc536",
+      "createdAt": "2026-08-16T22:32:26.204Z",
+      "publishedAt": "2026-08-16T22:32:26.204Z",
+      "autoPublished": true
+    },
     {
       "id": "post_27ce69609434",
       "type": "signal",
@@ -6890,110 +7002,6 @@
       "createdAt": "2026-08-12T16:07:33.934Z",
       "publishedAt": "2026-08-12T16:07:33.935Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_1ede073640c2",
-      "type": "signal",
-      "title": "DACRI: Decision-Aware Causal Intervention Ranking for Critical Supply Chains",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "DACRI: Decision-Aware Causal Intervention Ranking for Critical Supply Chains",
-          "url": "https://arxiv.org/abs/2608.11154v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “DACRI: Decision-Aware Causal Intervention Ranking for Critical Supply Chains”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DACRI: Decision-Aware Causal Intervention Ranking for Critical Supply Chains",
-              "url": "https://arxiv.org/abs/2608.11154v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b9b6ac4fed59",
-      "createdAt": "2026-08-12T15:09:04.071Z",
-      "publishedAt": "2026-08-12T15:09:04.071Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_32b4fe36a235",
-      "type": "signal",
-      "title": "A Recommendation System Approach for Interference-Robust Sensor Subset Selection",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "A Recommendation System Approach for Interference-Robust Sensor Subset Selection",
-          "url": "https://arxiv.org/abs/2608.11143v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Recommendation System Approach for Interference-Robust Sensor Subset Selection”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Recommendation System Approach for Interference-Robust Sensor Subset Selection",
-              "url": "https://arxiv.org/abs/2608.11143v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_67a4163a09f9",
-      "createdAt": "2026-08-12T15:09:04.071Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"election\" — claims like this need human verification"
-      ]
     }
   ]
 }
