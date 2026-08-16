@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-16T19:28:58.588Z",
+  "updatedAt": "2026-08-16T20:33:34.284Z",
   "items": [
+    {
+      "id": "post_27ce69609434",
+      "type": "signal",
+      "title": "Tell HN: Cloudflare silently injects its analytics when you switch nameservers",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Tell HN: Cloudflare silently injects its analytics when you switch nameservers",
+          "url": "https://news.ycombinator.com/item?id=49322107",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Tell HN: Cloudflare silently injects its analytics when you switch nameservers”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (110 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Tell HN: Cloudflare silently injects its analytics when you switch nameservers",
+              "url": "https://news.ycombinator.com/item?id=49322107",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b61faab43091",
+      "createdAt": "2026-08-16T20:33:34.280Z",
+      "publishedAt": "2026-08-16T20:33:34.281Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ebae0fd63fde",
       "type": "signal",
@@ -6943,57 +6994,6 @@
       "reviewReasons": [
         "mentions \"election\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_1cdcf4fed74e",
-      "type": "signal",
-      "title": "Hierarchical Empirical-Bayes Naive Bayes: Minimax Smoothing and Calibration with AODE Extension",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Hierarchical Empirical-Bayes Naive Bayes: Minimax Smoothing and Calibration with AODE Extension",
-          "url": "https://arxiv.org/abs/2608.11162v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Hierarchical Empirical-Bayes Naive Bayes: Minimax Smoothing and Calibration with AODE Extension”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Hierarchical Empirical-Bayes Naive Bayes: Minimax Smoothing and Calibration with AODE Extension",
-              "url": "https://arxiv.org/abs/2608.11162v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_17fb4e00792c",
-      "createdAt": "2026-08-12T15:09:04.066Z",
-      "publishedAt": "2026-08-12T15:09:04.067Z",
-      "autoPublished": true
     }
   ]
 }
