@@ -1,7 +1,30 @@
 {
-  "updatedAt": "2026-08-16T18:37:42.386Z",
+  "updatedAt": "2026-08-16T19:02:55.107Z",
   "seeded": false,
   "items": [
+    {
+      "id": "sig_ece8532ba7a9",
+      "title": "MathCode, Mathematical Coding Agent",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://math-ai-org.github.io/mathcode",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49322330",
+      "author": "homarp",
+      "publishedAt": "2026-08-16T18:17:10Z",
+      "summary": "",
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "rawSnippet": "",
+      "importanceScore": 0.74,
+      "noveltyScore": 0.86,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_4587c1af6e0b",
+      "status": "scored",
+      "externalScore": 3,
+      "fetchedAt": "2026-08-16T19:02:54.803Z"
+    },
     {
       "id": "sig_3836edd049e2",
       "title": "I've built a free, open-source local and remote memory system for agentw and CL",
@@ -14,13 +37,35 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.24,
+      "importanceScore": 0.25,
       "noveltyScore": 0.92,
       "sourceCredibility": 0.6,
       "clusterId": "clu_d99303594871",
       "status": "scored",
-      "externalScore": 3,
+      "externalScore": 5,
       "fetchedAt": "2026-08-16T18:37:42.083Z"
+    },
+    {
+      "id": "sig_35ab455a6134",
+      "title": "Tell HN: Cloudflare silently injects its analytics when you switch nameservers",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=49322107",
+      "discussionUrl": null,
+      "author": "stagas",
+      "publishedAt": "2026-08-16T17:49:46Z",
+      "summary": "A few hours ago I switched my nameservers to Cloudflare in order to enable R2 bucket serving through my own subdomain, and I found out that it silently had injected a JS analytics snippet in my HTML-only JS-free site textlog.cc — I had to…",
+      "tags": [
+        "web-platform"
+      ],
+      "rawSnippet": "A few hours ago I switched my nameservers to Cloudflare in order to enable R2 bucket serving through my own subdomain, and I found out that it silently had injected a JS analytics snippet in my HTML-only JS-free site textlog.cc — I had to…",
+      "importanceScore": 0.54,
+      "noveltyScore": 0.9,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_b61faab43091",
+      "status": "scored",
+      "externalScore": 16,
+      "fetchedAt": "2026-08-16T19:02:54.800Z"
     },
     {
       "id": "sig_a1888b36bfe3",
@@ -54,12 +99,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.3,
+      "importanceScore": 0.31,
       "noveltyScore": 0.56,
       "sourceCredibility": 0.6,
       "clusterId": "clu_145165fda535",
       "status": "scored",
-      "externalScore": 58,
+      "externalScore": 96,
       "fetchedAt": "2026-08-16T17:54:50.250Z"
     },
     {
@@ -79,7 +124,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_d07976a20f35",
       "status": "scored",
-      "externalScore": 54,
+      "externalScore": 65,
       "fetchedAt": "2026-08-16T17:28:34.299Z"
     },
     {
@@ -99,7 +144,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_f1a2f8430756",
       "status": "scored",
-      "externalScore": 95,
+      "externalScore": 103,
       "fetchedAt": "2026-08-16T16:34:41.941Z"
     },
     {
@@ -119,7 +164,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_76196f3dbc9d",
       "status": "scored",
-      "externalScore": 89,
+      "externalScore": 98,
       "fetchedAt": "2026-08-16T16:34:41.941Z"
     },
     {
@@ -139,7 +184,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_80f63afce0dc",
       "status": "scored",
-      "externalScore": 41,
+      "externalScore": 45,
       "fetchedAt": "2026-08-16T15:56:37.838Z"
     },
     {
@@ -159,7 +204,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_e683c5a96f3b",
       "status": "scored",
-      "externalScore": 143,
+      "externalScore": 154,
       "fetchedAt": "2026-08-16T15:30:45.053Z"
     },
     {
@@ -214,12 +259,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.29,
+      "importanceScore": 0.3,
       "noveltyScore": 0.86,
       "sourceCredibility": 0.6,
       "clusterId": "clu_6776edfea205",
       "status": "scored",
-      "externalScore": 48,
+      "externalScore": 55,
       "fetchedAt": "2026-08-16T15:30:45.055Z"
     },
     {
@@ -261,7 +306,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_92a35b4134c7",
       "status": "drafted",
-      "externalScore": 340,
+      "externalScore": 360,
       "fetchedAt": "2026-08-16T13:36:37.243Z"
     },
     {
@@ -363,7 +408,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_58686fc9f483",
       "status": "drafted",
-      "externalScore": 355,
+      "externalScore": 373,
       "fetchedAt": "2026-08-16T13:36:37.242Z"
     },
     {
@@ -385,7 +430,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_47f0a93a2226",
       "status": "drafted",
-      "externalScore": 260,
+      "externalScore": 271,
       "fetchedAt": "2026-08-16T13:36:37.241Z"
     },
     {
@@ -405,7 +450,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_f39178eb1018",
       "status": "scored",
-      "externalScore": 56,
+      "externalScore": 57,
       "fetchedAt": "2026-08-16T14:32:56.591Z"
     },
     {
@@ -469,7 +514,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_13a1e76cceb9",
       "status": "drafted",
-      "externalScore": 55,
+      "externalScore": 61,
       "fetchedAt": "2026-08-16T16:34:41.941Z"
     },
     {
@@ -1205,7 +1250,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_1e0af8b81ca5",
       "status": "scored",
-      "externalScore": 244,
+      "externalScore": 245,
       "fetchedAt": "2026-08-15T21:29:23.152Z"
     },
     {
@@ -1245,7 +1290,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_396b65fcebb6",
       "status": "scored",
-      "externalScore": 9,
+      "externalScore": 11,
       "fetchedAt": "2026-08-16T17:54:50.250Z"
     },
     {
@@ -1327,7 +1372,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_74e41e9d1fbd",
       "status": "scored",
-      "externalScore": 385,
+      "externalScore": 394,
       "fetchedAt": "2026-08-15T22:57:10.626Z"
     },
     {
@@ -2412,12 +2457,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.28,
+      "importanceScore": 0.29,
       "noveltyScore": 0.92,
       "sourceCredibility": 0.6,
       "clusterId": "clu_c2dbf96d5baa",
       "status": "scored",
-      "externalScore": 28,
+      "externalScore": 33,
       "fetchedAt": "2026-08-16T16:59:01.108Z"
     },
     {
@@ -3921,7 +3966,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_8998cf341bec",
       "status": "scored",
-      "externalScore": 114,
+      "externalScore": 115,
       "fetchedAt": "2026-08-16T11:28:46.604Z"
     },
     {
@@ -5099,46 +5144,6 @@
       "status": "scored",
       "externalScore": 50,
       "fetchedAt": "2026-08-13T15:03:54.095Z"
-    },
-    {
-      "id": "sig_22d54f321e3f",
-      "title": "We eliminated 1,400 CVEs in NanoClaw's container images",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://www.echo.ai/blog/echo-xnanoclaw-under-the-hood",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49286357",
-      "author": "omrimaya",
-      "publishedAt": "2026-08-13T14:18:34Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.3,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_4950fe30ab1e",
-      "status": "scored",
-      "externalScore": 58,
-      "fetchedAt": "2026-08-13T15:03:54.095Z"
-    },
-    {
-      "id": "sig_c3c4b8561186",
-      "title": "Spaghettifying DRAM",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://github.com/xoreaxeaxeax/skitter-creek-bath-salts",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49286341",
-      "author": "matt_d",
-      "publishedAt": "2026-08-13T14:17:13Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.35,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_7cbedc393890",
-      "status": "scored",
-      "externalScore": 678,
-      "fetchedAt": "2026-08-13T15:03:54.093Z"
     }
   ]
 }
