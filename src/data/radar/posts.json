@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-17T22:35:16.412Z",
+  "updatedAt": "2026-08-17T23:32:12.430Z",
   "items": [
+    {
+      "id": "post_afa4d9b32426",
+      "type": "signal",
+      "title": "GPT-5.6 Sol Pricing Cut by 50%",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-5.6 Sol Pricing Cut by 50%",
+          "url": "https://openrouter.ai/openai/gpt-5.6-sol",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-5.6 Sol Pricing Cut by 50%",
+          "url": "https://news.ycombinator.com/item?id=49337602",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-5.6 Sol Pricing Cut by 50%”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-5.6 Sol Pricing Cut by 50%",
+              "url": "https://openrouter.ai/openai/gpt-5.6-sol",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-5.6 Sol Pricing Cut by 50%",
+              "url": "https://news.ycombinator.com/item?id=49337602",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_655f070a0421",
+      "createdAt": "2026-08-17T23:32:12.426Z",
+      "publishedAt": "2026-08-17T23:32:12.427Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ad74bf3d0729",
       "type": "signal",
@@ -7037,67 +7098,6 @@
       "clusterId": "clu_5a0595ba2a2c",
       "createdAt": "2026-08-12T20:57:38.460Z",
       "publishedAt": "2026-08-12T20:57:38.461Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_683d88422b85",
-      "type": "signal",
-      "title": "Tim Gowers: What sort of maths are LLMs good at?",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "Tim Gowers: What sort of maths are LLMs good at?",
-          "url": "https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Tim Gowers: What sort of maths are LLMs good at?",
-          "url": "https://news.ycombinator.com/item?id=49270022",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Tim Gowers: What sort of maths are LLMs good at?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (200 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Tim Gowers: What sort of maths are LLMs good at?",
-              "url": "https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Tim Gowers: What sort of maths are LLMs good at?",
-              "url": "https://news.ycombinator.com/item?id=49270022",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5bb6322ece15",
-      "createdAt": "2026-08-12T19:15:36.725Z",
-      "publishedAt": "2026-08-12T19:15:36.725Z",
       "autoPublished": true
     }
   ]
