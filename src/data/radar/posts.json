@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-16T22:32:26.209Z",
+  "updatedAt": "2026-08-17T13:01:53.614Z",
   "items": [
+    {
+      "id": "post_f0ea49b28fff",
+      "type": "signal",
+      "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
+          "url": "https://blog.roboflow.com/openai-gpt-5-6",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
+          "url": "https://news.ycombinator.com/item?id=49329575",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT 5.6 Sol is the best \"vision\" model OpenAI ever released”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
+              "url": "https://blog.roboflow.com/openai-gpt-5-6",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
+              "url": "https://news.ycombinator.com/item?id=49329575",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b0ecc714b04f",
+      "createdAt": "2026-08-17T13:01:53.610Z",
+      "publishedAt": "2026-08-17T13:01:53.611Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d0c4d83672e6",
       "type": "signal",
@@ -6950,57 +7011,6 @@
       "clusterId": "clu_7195110fd3d8",
       "createdAt": "2026-08-12T16:07:33.939Z",
       "publishedAt": "2026-08-12T16:07:33.940Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_56e69eddeafb",
-      "type": "signal",
-      "title": "sLTN: Structural Logic Tensor Networks",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "sLTN: Structural Logic Tensor Networks",
-          "url": "https://arxiv.org/abs/2608.11136v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “sLTN: Structural Logic Tensor Networks”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "sLTN: Structural Logic Tensor Networks",
-              "url": "https://arxiv.org/abs/2608.11136v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fce11668d156",
-      "createdAt": "2026-08-12T16:07:33.934Z",
-      "publishedAt": "2026-08-12T16:07:33.935Z",
       "autoPublished": true
     }
   ]
