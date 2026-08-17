@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-17T13:56:16.593Z",
+  "updatedAt": "2026-08-17T14:36:40.729Z",
   "items": [
     {
       "id": "clu_5e1f85910033",
@@ -119,7 +119,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-14T17:06:00.000Z",
       "latestAt": "2026-08-14T17:06:00.000Z"
     },
@@ -260,7 +260,7 @@
       ],
       "size": 1,
       "importance": 0.78,
-      "novelty": 0.88,
+      "novelty": 0.95,
       "firstSeenAt": "2026-08-14T15:22:02Z",
       "latestAt": "2026-08-14T15:22:02Z"
     },
@@ -472,7 +472,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-14T16:57:54.000Z",
       "latestAt": "2026-08-14T16:57:54.000Z"
     },
@@ -914,44 +914,6 @@
       "latestAt": "2026-08-14T16:57:14Z"
     },
     {
-      "id": "clu_a0e1ddec3172",
-      "title": "Cursor is now a part of SpaceX",
-      "leadId": "sig_20b744e598ba",
-      "memberIds": [
-        "sig_20b744e598ba"
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-14T13:10:12Z",
-      "latestAt": "2026-08-14T13:10:12Z"
-    },
-    {
-      "id": "clu_5d14714e81a2",
-      "title": "HashAgent – Share an AI agent as a URL, runs locally via WebGPU",
-      "leadId": "sig_9351d217fcc8",
-      "memberIds": [
-        "sig_9351d217fcc8"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-14T12:57:02Z",
-      "latestAt": "2026-08-14T12:57:02Z"
-    },
-    {
       "id": "clu_f9e884eea719",
       "title": "Show HN: Grafana agent observability for Hermes Agent",
       "leadId": "sig_4ea8432c890c",
@@ -985,7 +947,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-15T19:50:46Z",
       "latestAt": "2026-08-15T19:50:46Z"
     },
@@ -1047,6 +1009,25 @@
       "latestAt": "2026-08-16T04:07:18Z"
     },
     {
+      "id": "clu_5bb328158c83",
+      "title": "Tell HN: GitHub Is Experiencing Degraded Performance",
+      "leadId": "sig_312337bb1e84",
+      "memberIds": [
+        "sig_312337bb1e84"
+      ],
+      "tags": [
+        "performance"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-17T13:35:06Z",
+      "latestAt": "2026-08-17T13:35:06Z"
+    },
+    {
       "id": "clu_c411d2ab7a35",
       "title": "Ask HN: Do you know of any company that went back to hand-written code?",
       "leadId": "sig_15b37688df00",
@@ -1083,25 +1064,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-08-15T21:42:39Z",
       "latestAt": "2026-08-15T21:42:39Z"
-    },
-    {
-      "id": "clu_5bb328158c83",
-      "title": "Tell HN: GitHub Is Experiencing Degraded Performance",
-      "leadId": "sig_312337bb1e84",
-      "memberIds": [
-        "sig_312337bb1e84"
-      ],
-      "tags": [
-        "performance"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.56,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-17T13:35:06Z",
-      "latestAt": "2026-08-17T13:35:06Z"
     },
     {
       "id": "clu_d8b867591198",
@@ -1242,6 +1204,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-14T14:31:08Z",
       "latestAt": "2026-08-14T14:31:08Z"
+    },
+    {
+      "id": "clu_38a3579560a9",
+      "title": "Incident with Github.com",
+      "leadId": "sig_1a522c00cb72",
+      "memberIds": [
+        "sig_1a522c00cb72"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-17T13:40:55Z",
+      "latestAt": "2026-08-17T13:40:55Z"
     },
     {
       "id": "clu_c0c8939a1b57",
@@ -1686,23 +1665,6 @@
       "latestAt": "2026-08-14T14:07:52Z"
     },
     {
-      "id": "clu_38a3579560a9",
-      "title": "Incident with Github.com",
-      "leadId": "sig_1a522c00cb72",
-      "memberIds": [
-        "sig_1a522c00cb72"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-17T13:40:55Z",
-      "latestAt": "2026-08-17T13:40:55Z"
-    },
-    {
       "id": "clu_7e362fd17d98",
       "title": "Linear Algebra Done Right – Sheldon Axler",
       "leadId": "sig_a0e6a5b85362",
@@ -1941,21 +1903,21 @@
       "latestAt": "2026-08-14T15:03:54Z"
     },
     {
-      "id": "clu_3b318809cf69",
-      "title": "The TEMU-Fication of Software, Digital Goods and Services",
-      "leadId": "sig_feafb30589f9",
+      "id": "clu_65b494213322",
+      "title": "GitHub down again? no PR access",
+      "leadId": "sig_cd2465bff25e",
       "memberIds": [
-        "sig_feafb30589f9"
+        "sig_cd2465bff25e"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-14T12:00:51Z",
-      "latestAt": "2026-08-14T12:00:51Z"
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-17T13:37:28Z",
+      "latestAt": "2026-08-17T13:37:28Z"
     },
     {
       "id": "clu_cde85a5aadbc",
@@ -2089,7 +2051,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-15T16:53:47Z",
       "latestAt": "2026-08-15T16:53:47Z"
     },
@@ -2208,7 +2170,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-14T19:36:18Z",
       "latestAt": "2026-08-14T19:36:18Z"
     },
@@ -2242,7 +2204,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.85,
+      "novelty": 0.87,
       "firstSeenAt": "2026-08-14T16:43:22Z",
       "latestAt": "2026-08-14T16:43:22Z"
     },
@@ -2262,23 +2224,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-08-14T14:34:49Z",
       "latestAt": "2026-08-14T14:34:49Z"
-    },
-    {
-      "id": "clu_6961ae123d49",
-      "title": "Dear people who work at the airport",
-      "leadId": "sig_3e52d051965b",
-      "memberIds": [
-        "sig_3e52d051965b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-14T12:23:22Z",
-      "latestAt": "2026-08-14T12:23:22Z"
     },
     {
       "id": "clu_2ae011449a84",
@@ -2364,6 +2309,23 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-08-16T20:38:58Z",
       "latestAt": "2026-08-16T20:38:58Z"
+    },
+    {
+      "id": "clu_9864d8c5f18c",
+      "title": "Stripe Clinches over $7B Deal to Buy AI Firm OpenRouter",
+      "leadId": "sig_46d4c1f7a618",
+      "memberIds": [
+        "sig_46d4c1f7a618"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-16T20:31:16Z",
+      "latestAt": "2026-08-16T20:31:16Z"
     },
     {
       "id": "clu_4e95873f973c",
@@ -2497,7 +2459,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-15T21:45:54Z",
       "latestAt": "2026-08-15T21:45:54Z"
     },
@@ -2723,21 +2685,38 @@
       "latestAt": "2026-08-14T19:18:34Z"
     },
     {
-      "id": "clu_f1698fbf1d8f",
-      "title": "Show HN: We Implemented the IPv8 Internet-Draft in Linux, Libc, and BGP",
-      "leadId": "sig_7332d33a515d",
+      "id": "clu_2fb6ebb067ec",
+      "title": "Ask HN: Alternatives to GitHub",
+      "leadId": "sig_40d73881b635",
       "memberIds": [
-        "sig_7332d33a515d"
+        "sig_40d73881b635"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-14T12:45:37Z",
-      "latestAt": "2026-08-14T12:45:37Z"
+      "importance": 0.29,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-08-17T13:59:17Z",
+      "latestAt": "2026-08-17T13:59:17Z"
+    },
+    {
+      "id": "clu_67eb945e26aa",
+      "title": "Cialis is an erectile dysfunction drug. Could it also help you live longer?",
+      "leadId": "sig_166873ee05d4",
+      "memberIds": [
+        "sig_166873ee05d4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-17T13:24:55Z",
+      "latestAt": "2026-08-17T13:24:55Z"
     },
     {
       "id": "clu_12bce90000ec",
@@ -3297,7 +3276,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-08-15T00:54:01Z",
       "latestAt": "2026-08-15T00:54:01Z"
     },
@@ -3450,33 +3429,16 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-14T14:22:39Z",
       "latestAt": "2026-08-14T14:22:39Z"
     },
     {
-      "id": "clu_e7904bdec2c0",
-      "title": "France's tax authority had data stolen on 680k taxpayers",
-      "leadId": "sig_4a516ee1cda6",
+      "id": "clu_c4d163093909",
+      "title": "We Tracked a Shipment of Rare Books. It Ended at an Amazon AI Training Facility",
+      "leadId": "sig_e8d43742fa9e",
       "memberIds": [
-        "sig_4a516ee1cda6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-14T13:18:53Z",
-      "latestAt": "2026-08-14T13:18:53Z"
-    },
-    {
-      "id": "clu_65b494213322",
-      "title": "GitHub down again? no PR access",
-      "leadId": "sig_cd2465bff25e",
-      "memberIds": [
-        "sig_cd2465bff25e"
+        "sig_e8d43742fa9e"
       ],
       "tags": [],
       "sources": [
@@ -3484,9 +3446,43 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-17T13:37:28Z",
-      "latestAt": "2026-08-17T13:37:28Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-17T13:44:23Z",
+      "latestAt": "2026-08-17T13:44:23Z"
+    },
+    {
+      "id": "clu_17f55d7e6613",
+      "title": "Show HN: Sokoban AI Solver",
+      "leadId": "sig_5a23028218fc",
+      "memberIds": [
+        "sig_5a23028218fc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-08-17T13:07:00Z",
+      "latestAt": "2026-08-17T13:07:00Z"
+    },
+    {
+      "id": "clu_37ece0451857",
+      "title": "Who Owns Commodore? The Retro PC Brand Still Exists, but a Lot Has Changed",
+      "leadId": "sig_990eaa454365",
+      "memberIds": [
+        "sig_990eaa454365"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-17T11:55:15Z",
+      "latestAt": "2026-08-17T11:55:15Z"
     },
     {
       "id": "clu_c2ecce8abef0",
@@ -3523,23 +3519,6 @@
       "latestAt": "2026-08-17T03:21:37Z"
     },
     {
-      "id": "clu_9864d8c5f18c",
-      "title": "Stripe Clinches over $7B Deal to Buy AI Firm OpenRouter",
-      "leadId": "sig_46d4c1f7a618",
-      "memberIds": [
-        "sig_46d4c1f7a618"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-16T20:31:16Z",
-      "latestAt": "2026-08-16T20:31:16Z"
-    },
-    {
       "id": "clu_9f5431853b0f",
       "title": "ICE Shot a Journalist and Threw Him in Detention. He's Approaching 300 Days",
       "leadId": "sig_7bcc3e51e7dd",
@@ -3569,7 +3548,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-16T12:51:58Z",
       "latestAt": "2026-08-16T12:51:58Z"
     },
@@ -3812,40 +3791,6 @@
       "latestAt": "2026-08-14T14:09:32Z"
     },
     {
-      "id": "clu_17f55d7e6613",
-      "title": "Show HN: Sokoban AI Solver",
-      "leadId": "sig_5a23028218fc",
-      "memberIds": [
-        "sig_5a23028218fc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-08-17T13:07:00Z",
-      "latestAt": "2026-08-17T13:07:00Z"
-    },
-    {
-      "id": "clu_37ece0451857",
-      "title": "Who Owns Commodore? The Retro PC Brand Still Exists, but a Lot Has Changed",
-      "leadId": "sig_990eaa454365",
-      "memberIds": [
-        "sig_990eaa454365"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-08-17T11:55:15Z",
-      "latestAt": "2026-08-17T11:55:15Z"
-    },
-    {
       "id": "clu_592cfc20cc41",
       "title": "Strong Gravitational Lensing and Microlensing of Supernovae",
       "leadId": "sig_22638432138e",
@@ -3980,23 +3925,6 @@
       "novelty": 0.77,
       "firstSeenAt": "2026-08-17T13:35:31Z",
       "latestAt": "2026-08-17T13:35:31Z"
-    },
-    {
-      "id": "clu_67eb945e26aa",
-      "title": "Cialis is an erectile dysfunction drug. Could it also help you live longer?",
-      "leadId": "sig_166873ee05d4",
-      "memberIds": [
-        "sig_166873ee05d4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-17T13:24:55Z",
-      "latestAt": "2026-08-17T13:24:55Z"
     },
     {
       "id": "clu_d8cf264604b0",
@@ -4198,7 +4126,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.75,
+      "novelty": 0.83,
       "firstSeenAt": "2026-08-14T18:51:27Z",
       "latestAt": "2026-08-14T18:51:27Z"
     },
@@ -4218,6 +4146,74 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-08-14T16:52:46Z",
       "latestAt": "2026-08-14T16:52:46Z"
+    },
+    {
+      "id": "clu_29fa51a6bace",
+      "title": "Apple's App Tracking Transparency treated its own apps better than rivals",
+      "leadId": "sig_0e257c106cb5",
+      "memberIds": [
+        "sig_0e257c106cb5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-17T14:07:59Z",
+      "latestAt": "2026-08-17T14:07:59Z"
+    },
+    {
+      "id": "clu_be3a7b32ff6a",
+      "title": "How to disable or avoid intrusive AI",
+      "leadId": "sig_28308b9ffb2f",
+      "memberIds": [
+        "sig_28308b9ffb2f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-08-17T14:07:56Z",
+      "latestAt": "2026-08-17T14:07:56Z"
+    },
+    {
+      "id": "clu_dd38c69b20e6",
+      "title": "A Preview of DuckDB v2.0",
+      "leadId": "sig_a4b154c1e5ce",
+      "memberIds": [
+        "sig_a4b154c1e5ce"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-17T13:46:27Z",
+      "latestAt": "2026-08-17T13:46:27Z"
+    },
+    {
+      "id": "clu_a940ce8a4b9e",
+      "title": "How I developed an Am29000 C compiler and web browser",
+      "leadId": "sig_cb3fd5d7fd0b",
+      "memberIds": [
+        "sig_cb3fd5d7fd0b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-16T20:41:57Z",
+      "latestAt": "2026-08-16T20:41:57Z"
     },
     {
       "id": "clu_d99303594871",
