@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-17T14:38:12.793Z",
+  "updatedAt": "2026-08-17T15:34:48.236Z",
   "items": [
+    {
+      "id": "post_f5afbff4989e",
+      "type": "signal",
+      "title": "AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
+          "url": "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
+          "url": "https://news.ycombinator.com/item?id=49331423",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (18 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
+              "url": "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
+              "url": "https://news.ycombinator.com/item?id=49331423",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_49de1dc9e2dc",
+      "createdAt": "2026-08-17T15:34:48.232Z",
+      "publishedAt": "2026-08-17T15:34:48.233Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a54898599f41",
       "type": "signal",
@@ -7033,57 +7094,6 @@
       "clusterId": "clu_be907e606ada",
       "createdAt": "2026-08-12T17:08:44.231Z",
       "publishedAt": "2026-08-12T17:08:44.231Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5d03cf4b9b5c",
-      "type": "signal",
-      "title": "Cross-View Feature Matching: Survey, Benchmarking, and Foundation-Model Perspectives",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Cross-View Feature Matching: Survey, Benchmarking, and Foundation-Model Perspectives",
-          "url": "https://arxiv.org/abs/2608.11093v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Cross-View Feature Matching: Survey, Benchmarking, and Foundation-Model Perspectives”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Cross-View Feature Matching: Survey, Benchmarking, and Foundation-Model Perspectives",
-              "url": "https://arxiv.org/abs/2608.11093v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_61bf678f3f64",
-      "createdAt": "2026-08-12T17:08:44.231Z",
-      "publishedAt": "2026-08-12T17:08:44.232Z",
       "autoPublished": true
     }
   ]
