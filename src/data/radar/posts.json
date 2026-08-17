@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-08-17T16:39:20.688Z",
+  "updatedAt": "2026-08-17T18:53:21.070Z",
   "items": [
+    {
+      "id": "post_3f47bd8db6cb",
+      "type": "signal",
+      "title": "Llama.cpp v0.1.0",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Llama.cpp v0.1.0",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.1.0",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Llama.cpp v0.1.0",
+          "url": "https://news.ycombinator.com/item?id=49335017",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Llama.cpp v0.1.0”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Llama.cpp v0.1.0",
+              "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.1.0",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Llama.cpp v0.1.0",
+              "url": "https://news.ycombinator.com/item?id=49335017",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d6e185c522b5",
+      "createdAt": "2026-08-17T18:53:21.069Z",
+      "publishedAt": "2026-08-17T18:53:21.070Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e93433c0e544",
+      "type": "signal",
+      "title": "Deploy Cursor Origin repositories with Vercel in public beta",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Deploy Cursor Origin repositories with Vercel in public beta",
+          "url": "https://vercel.com/changelog/deploy-cursor-origin-repositories-with-vercel-in-public-beta",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Deploy Cursor Origin repositories with Vercel in public beta”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Deploy Cursor Origin repositories with Vercel in public beta",
+              "url": "https://vercel.com/changelog/deploy-cursor-origin-repositories-with-vercel-in-public-beta",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ea2913bbfa02",
+      "createdAt": "2026-08-17T18:53:21.065Z",
+      "publishedAt": "2026-08-17T18:53:21.066Z",
+      "autoPublished": true
+    },
     {
       "id": "post_6d8eba18d2e5",
       "type": "signal",
@@ -6986,118 +7098,6 @@
       "clusterId": "clu_2e27085c788b",
       "createdAt": "2026-08-12T19:15:36.725Z",
       "publishedAt": "2026-08-12T19:15:36.725Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2f43dbeeabbd",
-      "type": "signal",
-      "title": "llama.cpp",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "llama.cpp",
-          "url": "https://llama.app/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: llama.cpp",
-          "url": "https://news.ycombinator.com/item?id=49267928",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “llama.cpp”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (307 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "llama.cpp",
-              "url": "https://llama.app/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: llama.cpp",
-              "url": "https://news.ycombinator.com/item?id=49267928",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ced5441c0b06",
-      "createdAt": "2026-08-12T19:15:36.719Z",
-      "publishedAt": "2026-08-12T19:15:36.720Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b69c66133da9",
-      "type": "signal",
-      "title": "Building a software factory for AI SDK",
-      "dek": "Signal note · 1 source · importance 0.71 · generated draft",
-      "sources": [
-        {
-          "title": "Building a software factory for AI SDK",
-          "url": "https://vercel.com/blog/building-a-software-factory-for-ai-sdk",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Building a software factory for AI SDK”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Building a software factory for AI SDK",
-              "url": "https://vercel.com/blog/building-a-software-factory-for-ai-sdk",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_898b7abf0d19",
-      "createdAt": "2026-08-12T18:05:00.452Z",
-      "publishedAt": "2026-08-12T18:05:00.452Z",
       "autoPublished": true
     }
   ]
