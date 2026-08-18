@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-08-18T11:59:39.818Z",
+  "updatedAt": "2026-08-18T13:03:15.210Z",
   "seeded": false,
   "items": [
+    {
+      "id": "sig_04e6ac6505ed",
+      "title": "Meta Files Patent for Facial Recognition, Automatic Recording of People",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://www.privacyguides.org/news/2026/08/17/meta-files-patent-for-facial-recognition-automatic-recording-of-people",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49344654",
+      "author": "DeepLogin",
+      "publishedAt": "2026-08-18T12:23:55Z",
+      "summary": "",
+      "tags": [],
+      "rawSnippet": "",
+      "importanceScore": 0.26,
+      "noveltyScore": 0.92,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_75a80c4b3e4a",
+      "status": "scored",
+      "externalScore": 8,
+      "fetchedAt": "2026-08-18T13:03:14.921Z"
+    },
+    {
+      "id": "sig_b0b9e03ac3e7",
+      "title": "Claude writing a macOS driver for my obscure HP printer built only for Windows",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://twitter.com/kuberwastaken/status/2089377982536388964",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49344643",
+      "author": "porridgeraisin",
+      "publishedAt": "2026-08-18T12:22:58Z",
+      "summary": "",
+      "tags": [
+        "llm"
+      ],
+      "rawSnippet": "",
+      "importanceScore": 0.57,
+      "noveltyScore": 0.88,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_597358c361a0",
+      "status": "scored",
+      "externalScore": 9,
+      "fetchedAt": "2026-08-18T13:03:14.920Z"
+    },
     {
       "id": "sig_8695ca8177ee",
       "title": "As Wisconsin cities flee Flock, its shared camera network loses value",
@@ -14,12 +56,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.26,
+      "importanceScore": 0.3,
       "noveltyScore": 0.92,
       "sourceCredibility": 0.6,
       "clusterId": "clu_25611853310c",
       "status": "scored",
-      "externalScore": 10,
+      "externalScore": 50,
       "fetchedAt": "2026-08-18T11:59:39.537Z"
     },
     {
@@ -34,12 +76,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.31,
+      "importanceScore": 0.33,
       "noveltyScore": 0.8,
       "sourceCredibility": 0.6,
       "clusterId": "clu_9b07d8078797",
       "status": "scored",
-      "externalScore": 102,
+      "externalScore": 206,
       "fetchedAt": "2026-08-18T10:50:46.797Z"
     },
     {
@@ -76,12 +118,12 @@
         "performance"
       ],
       "rawSnippet": "",
-      "importanceScore": 0.59,
+      "importanceScore": 0.6,
       "noveltyScore": 0.86,
       "sourceCredibility": 0.6,
       "clusterId": "clu_a7c4b9eab40a",
       "status": "drafted",
-      "externalScore": 226,
+      "externalScore": 276,
       "fetchedAt": "2026-08-18T09:39:59.068Z"
     },
     {
@@ -101,7 +143,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_75b8c39ac7ec",
       "status": "scored",
-      "externalScore": 91,
+      "externalScore": 116,
       "fetchedAt": "2026-08-18T09:39:59.068Z"
     },
     {
@@ -116,12 +158,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.28,
+      "importanceScore": 0.3,
       "noveltyScore": 0.88,
       "sourceCredibility": 0.6,
       "clusterId": "clu_755918cdc33d",
       "status": "scored",
-      "externalScore": 22,
+      "externalScore": 51,
       "fetchedAt": "2026-08-18T11:31:48.996Z"
     },
     {
@@ -181,7 +223,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_dff5d043fe8c",
       "status": "scored",
-      "externalScore": 50,
+      "externalScore": 61,
       "fetchedAt": "2026-08-18T07:57:27.032Z"
     },
     {
@@ -261,7 +303,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_ba697528369e",
       "status": "scored",
-      "externalScore": 128,
+      "externalScore": 136,
       "fetchedAt": "2026-08-18T04:02:46.414Z"
     },
     {
@@ -307,6 +349,26 @@
       "fetchedAt": "2026-08-17T17:49:05.506Z"
     },
     {
+      "id": "sig_3f0472c00689",
+      "title": "Sign JWTs from your Functions without managing private keys",
+      "source": "vercel-blog",
+      "sourceName": "Vercel Blog",
+      "url": "https://vercel.com/changelog/sign-jwts-from-your-functions-without-managing-private-keys",
+      "discussionUrl": null,
+      "author": "Marc Greenstock",
+      "publishedAt": "2026-08-18T00:00:00.000Z",
+      "summary": "Vercel KMS lets you sign JWTs and arbitrary messages from your Vercel Functions using managed asymmetric signing keys, so private keys never live in your code or environment variables. Your function authenticates with its Vercel OIDC…",
+      "tags": [],
+      "rawSnippet": "Vercel KMS lets you sign JWTs and arbitrary messages from your Vercel Functions using managed asymmetric signing keys, so private keys never live in your code or environment variables. Your function authenticates with its Vercel OIDC…",
+      "importanceScore": 0.43,
+      "noveltyScore": 0.9,
+      "sourceCredibility": 0.85,
+      "clusterId": "clu_e16599f3f718",
+      "status": "scored",
+      "externalScore": null,
+      "fetchedAt": "2026-08-18T13:03:14.927Z"
+    },
+    {
       "id": "sig_b5f54d5d83c4",
       "title": "Repair Cafe – Fix Your Broken Items",
       "source": "hn",
@@ -323,7 +385,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_78d46d31e64f",
       "status": "scored",
-      "externalScore": 132,
+      "externalScore": 144,
       "fetchedAt": "2026-08-18T01:44:55.688Z"
     },
     {
@@ -363,7 +425,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_ca9848b21484",
       "status": "scored",
-      "externalScore": 562,
+      "externalScore": 600,
       "fetchedAt": "2026-08-17T22:30:50.855Z"
     },
     {
@@ -423,7 +485,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_f11f57886ad0",
       "status": "scored",
-      "externalScore": 379,
+      "externalScore": 402,
       "fetchedAt": "2026-08-17T22:58:59.123Z"
     },
     {
@@ -443,7 +505,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_3d7528ef6309",
       "status": "scored",
-      "externalScore": 228,
+      "externalScore": 245,
       "fetchedAt": "2026-08-17T22:30:50.854Z"
     },
     {
@@ -525,7 +587,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_655f070a0421",
       "status": "drafted",
-      "externalScore": 495,
+      "externalScore": 521,
       "fetchedAt": "2026-08-17T23:31:56.138Z"
     },
     {
@@ -545,7 +607,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_1b63bddc2752",
       "status": "scored",
-      "externalScore": 624,
+      "externalScore": 717,
       "fetchedAt": "2026-08-18T01:44:55.686Z"
     },
     {
@@ -627,7 +689,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_b57a66773a10",
       "status": "scored",
-      "externalScore": 933,
+      "externalScore": 975,
       "fetchedAt": "2026-08-17T20:36:54.154Z"
     },
     {
@@ -940,7 +1002,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_0afe080218fc",
       "status": "scored",
-      "externalScore": 226,
+      "externalScore": 228,
       "fetchedAt": "2026-08-17T18:49:15.554Z"
     },
     {
@@ -1245,7 +1307,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_d596d55f8706",
       "status": "scored",
-      "externalScore": 259,
+      "externalScore": 273,
       "fetchedAt": "2026-08-17T21:02:13.817Z"
     },
     {
@@ -1421,7 +1483,7 @@
       ],
       "rawSnippet": "Sign language serves as a vital means of communication for individuals with hearing impairments, yet recognition resources for the over 100 distinct sign languages are severely lacking. In response, we present our work on sign language…",
       "importanceScore": 0.7,
-      "noveltyScore": 0.92,
+      "noveltyScore": 0.93,
       "sourceCredibility": 0.8,
       "clusterId": "clu_bf22c5182ad5",
       "status": "drafted",
@@ -1489,7 +1551,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_c6f6b8be044c",
       "status": "scored",
-      "externalScore": 247,
+      "externalScore": 255,
       "fetchedAt": "2026-08-17T17:49:05.503Z"
     },
     {
@@ -1505,7 +1567,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.28,
-      "noveltyScore": 0.83,
+      "noveltyScore": 0.89,
       "sourceCredibility": 0.6,
       "clusterId": "clu_bda0a4aae5cf",
       "status": "scored",
@@ -1529,7 +1591,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_431384fa1e9e",
       "status": "scored",
-      "externalScore": 173,
+      "externalScore": 174,
       "fetchedAt": "2026-08-17T18:49:15.553Z"
     },
     {
@@ -1797,7 +1859,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_49de1dc9e2dc",
       "status": "drafted",
-      "externalScore": 385,
+      "externalScore": 395,
       "fetchedAt": "2026-08-17T15:01:12.831Z"
     },
     {
@@ -1852,12 +1914,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.33,
+      "importanceScore": 0.34,
       "noveltyScore": 0.83,
       "sourceCredibility": 0.6,
       "clusterId": "clu_be3a7b32ff6a",
       "status": "scored",
-      "externalScore": 309,
+      "externalScore": 316,
       "fetchedAt": "2026-08-17T14:36:40.467Z"
     },
     {
@@ -1917,7 +1979,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_dd38c69b20e6",
       "status": "scored",
-      "externalScore": 657,
+      "externalScore": 667,
       "fetchedAt": "2026-08-17T14:36:40.467Z"
     },
     {
@@ -2161,7 +2223,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_b0ecc714b04f",
       "status": "drafted",
-      "externalScore": 345,
+      "externalScore": 350,
       "fetchedAt": "2026-08-17T13:00:45.267Z"
     },
     {
@@ -3505,7 +3567,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_3e5914b315a1",
       "status": "scored",
-      "externalScore": 25,
+      "externalScore": 28,
       "fetchedAt": "2026-08-18T07:57:27.033Z"
     },
     {
@@ -3605,7 +3667,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.29,
-      "noveltyScore": 0.89,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_6aef7a4e06ad",
       "status": "scored",
@@ -4478,12 +4540,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.29,
+      "importanceScore": 0.3,
       "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_58403190245b",
       "status": "scored",
-      "externalScore": 47,
+      "externalScore": 53,
       "fetchedAt": "2026-08-18T09:39:59.068Z"
     },
     {
@@ -4763,7 +4825,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_8d29e73f7cc0",
       "status": "scored",
-      "externalScore": 38,
+      "externalScore": 45,
       "fetchedAt": "2026-08-18T08:48:18.023Z"
     },
     {
@@ -5069,66 +5131,6 @@
       "status": "scored",
       "externalScore": 25,
       "fetchedAt": "2026-08-15T13:35:48.252Z"
-    },
-    {
-      "id": "sig_e925d27017ba",
-      "title": "Xorshift Generators",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://www.alanzucconi.com/2026/08/15/xorshift-generators",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49310128",
-      "author": "tobr",
-      "publishedAt": "2026-08-15T12:47:52Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.28,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_4dda67965e1d",
-      "status": "scored",
-      "externalScore": 28,
-      "fetchedAt": "2026-08-15T14:32:06.555Z"
-    },
-    {
-      "id": "sig_f2fb5936aa1e",
-      "title": "The Problem",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://intelligence.org/the-problem",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49309963",
-      "author": "Bluestein",
-      "publishedAt": "2026-08-15T12:14:17Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.28,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_5cbf86adfdee",
-      "status": "scored",
-      "externalScore": 24,
-      "fetchedAt": "2026-08-15T14:32:06.554Z"
-    },
-    {
-      "id": "sig_cc50b568e3e7",
-      "title": "T3X/0 a Minimal Procedural Language",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://t3x.org/t3x/0/index.html",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49309923",
-      "author": "AlexeyBrin",
-      "publishedAt": "2026-08-15T12:06:24Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.29,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_cb1adbb02d38",
-      "status": "scored",
-      "externalScore": 33,
-      "fetchedAt": "2026-08-15T14:32:06.555Z"
     }
   ]
 }
