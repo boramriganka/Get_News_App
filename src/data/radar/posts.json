@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-08-18T21:33:43.304Z",
+  "updatedAt": "2026-08-18T23:31:55.255Z",
   "items": [
+    {
+      "id": "post_2a116c34b590",
+      "type": "signal",
+      "title": "GLM-5.3 Artificial Analysis Benchmarks",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "GLM-5.3 Artificial Analysis Benchmarks",
+          "url": "https://artificialanalysis.ai/models/glm-5-3",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GLM-5.3 Artificial Analysis Benchmarks",
+          "url": "https://news.ycombinator.com/item?id=49353407",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GLM-5.3 Artificial Analysis Benchmarks”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (43 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GLM-5.3 Artificial Analysis Benchmarks",
+              "url": "https://artificialanalysis.ai/models/glm-5-3",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GLM-5.3 Artificial Analysis Benchmarks",
+              "url": "https://news.ycombinator.com/item?id=49353407",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a945c7f01dd7",
+      "createdAt": "2026-08-18T23:31:55.254Z",
+      "publishedAt": "2026-08-18T23:31:55.255Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d0e78e6245c3",
+      "type": "signal",
+      "title": "fx :Tiny, open, native coding agent.",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "fx :Tiny, open, native coding agent.",
+          "url": "https://fx.sh/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: fx :Tiny, open, native coding agent.",
+          "url": "https://news.ycombinator.com/item?id=49353339",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “fx :Tiny, open, native coding agent.”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (38 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "fx :Tiny, open, native coding agent.",
+              "url": "https://fx.sh/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: fx :Tiny, open, native coding agent.",
+              "url": "https://news.ycombinator.com/item?id=49353339",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_06736ce9d0c6",
+      "createdAt": "2026-08-18T23:31:55.250Z",
+      "publishedAt": "2026-08-18T23:31:55.251Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f5df9de66c60",
       "type": "signal",
@@ -6987,128 +7112,6 @@
       "clusterId": "clu_8aa2c7e61771",
       "createdAt": "2026-08-13T22:56:23.606Z",
       "publishedAt": "2026-08-13T22:56:23.607Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_dcda747027d9",
-      "type": "signal",
-      "title": "Mistral OCR 4.1",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "Mistral OCR 4.1",
-          "url": "https://docs.mistral.ai/models/ocr-4-1",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Mistral OCR 4.1",
-          "url": "https://news.ycombinator.com/item?id=49288889",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Mistral OCR 4.1”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (202 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mistral OCR 4.1",
-              "url": "https://docs.mistral.ai/models/ocr-4-1",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Mistral OCR 4.1",
-              "url": "https://news.ycombinator.com/item?id=49288889",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_92aabc445006",
-      "createdAt": "2026-08-13T21:56:49.249Z",
-      "publishedAt": "2026-08-13T21:56:49.249Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a421e5f8d584",
-      "type": "signal",
-      "title": "Accelerating GPT-5.6 Sol Ultrafast",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Accelerating GPT-5.6 Sol Ultrafast",
-          "url": "https://www.cerebras.ai/blog/accelerating-gpt-5-6-sol-ultrafast-with-openai",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Accelerating GPT-5.6 Sol Ultrafast",
-          "url": "https://news.ycombinator.com/item?id=49289844",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Accelerating GPT-5.6 Sol Ultrafast”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (301 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Accelerating GPT-5.6 Sol Ultrafast",
-              "url": "https://www.cerebras.ai/blog/accelerating-gpt-5-6-sol-ultrafast-with-openai",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Accelerating GPT-5.6 Sol Ultrafast",
-              "url": "https://news.ycombinator.com/item?id=49289844",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3d5e073a030a",
-      "createdAt": "2026-08-13T21:56:49.248Z",
-      "publishedAt": "2026-08-13T21:56:49.249Z",
       "autoPublished": true
     }
   ]
