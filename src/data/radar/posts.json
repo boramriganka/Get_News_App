@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-18T10:39:47.102Z",
+  "updatedAt": "2026-08-18T13:03:30.602Z",
   "items": [
+    {
+      "id": "post_386ec8a0a5f9",
+      "type": "signal",
+      "title": "Claude writing a macOS driver for my obscure HP printer built only for Windows",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Claude writing a macOS driver for my obscure HP printer built only for Windows",
+          "url": "https://twitter.com/kuberwastaken/status/2089377982536388964",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude writing a macOS driver for my obscure HP printer built only for Windows",
+          "url": "https://news.ycombinator.com/item?id=49344643",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude writing a macOS driver for my obscure HP printer built only for Windows”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (9 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude writing a macOS driver for my obscure HP printer built only for Windows",
+              "url": "https://twitter.com/kuberwastaken/status/2089377982536388964",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude writing a macOS driver for my obscure HP printer built only for Windows",
+              "url": "https://news.ycombinator.com/item?id=49344643",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_597358c361a0",
+      "createdAt": "2026-08-18T13:03:30.597Z",
+      "publishedAt": "2026-08-18T13:03:30.598Z",
+      "autoPublished": true
+    },
     {
       "id": "post_526acc6756e0",
       "type": "signal",
@@ -6923,57 +6984,6 @@
       "clusterId": "clu_e159eb0b9ed9",
       "createdAt": "2026-08-13T17:07:09.719Z",
       "publishedAt": "2026-08-13T17:07:09.721Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_38c5fa7e8a4d",
-      "type": "signal",
-      "title": "One-click upgrade for deprecated Node.js versions",
-      "dek": "Signal note · 1 source · importance 0.71 · generated draft",
-      "sources": [
-        {
-          "title": "One-click upgrade for deprecated Node.js versions",
-          "url": "https://vercel.com/changelog/one-click-upgrade-for-deprecated-node-js-versions",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “One-click upgrade for deprecated Node.js versions”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "One-click upgrade for deprecated Node.js versions",
-              "url": "https://vercel.com/changelog/one-click-upgrade-for-deprecated-node-js-versions",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4b31c3a4cda6",
-      "createdAt": "2026-08-13T15:09:16.666Z",
-      "publishedAt": "2026-08-13T15:09:16.666Z",
       "autoPublished": true
     }
   ]
