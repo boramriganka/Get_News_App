@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-18T16:44:20.712Z",
+  "updatedAt": "2026-08-18T16:53:05.841Z",
   "seeded": false,
   "items": [
     {
@@ -23,6 +23,71 @@
       "fetchedAt": "2026-08-18T15:39:06.110Z"
     },
     {
+      "id": "sig_c39ef5a33b71",
+      "title": "Claude: Degraded Performance for Multiple Models",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://status.claude.com/incidents/q7txxvbsftgq",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49348163",
+      "author": "matt89",
+      "publishedAt": "2026-08-18T16:28:20Z",
+      "summary": "",
+      "tags": [
+        "performance",
+        "llm"
+      ],
+      "rawSnippet": "",
+      "importanceScore": 0.79,
+      "noveltyScore": 0.78,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_d3bfe8ada4e0",
+      "status": "scored",
+      "externalScore": 49,
+      "fetchedAt": "2026-08-18T16:53:05.535Z"
+    },
+    {
+      "id": "sig_4ff9379199bf",
+      "title": "Launch HN: machine0 (YC S26) – Persistent CPU and GPU VMs from the CLI",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://machine0.io/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49348136",
+      "author": "bwm",
+      "publishedAt": "2026-08-18T16:26:42Z",
+      "summary": "Hi HN! I’m Barnaby, founder of machine0 ( https:&#x2F;&#x2F;machine0.io ). I’m building a CLI for long horizon agent compute: `machine0 new mybox` gives your agent a persistent cloud VM, billed by the minute, from $0.013&#x2F;hr up to 60…",
+      "tags": [
+        "agents"
+      ],
+      "rawSnippet": "Hi HN! I’m Barnaby, founder of machine0 ( https:&#x2F;&#x2F;machine0.io ). I’m building a CLI for long horizon agent compute: `machine0 new mybox` gives your agent a persistent cloud VM, billed by the minute, from $0.013&#x2F;hr up to 60…",
+      "importanceScore": 0.56,
+      "noveltyScore": 0.71,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_dccdf796bc22",
+      "status": "scored",
+      "externalScore": 6,
+      "fetchedAt": "2026-08-18T16:53:05.544Z"
+    },
+    {
+      "id": "sig_a4d9537c24ca",
+      "title": "Apple announces changes for apps in the European Union",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://www.apple.com/newsroom/2026/08/apple-announces-changes-for-apps-in-the-european-union",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49348055",
+      "author": "newusertoday",
+      "publishedAt": "2026-08-18T16:21:34Z",
+      "summary": "",
+      "tags": [],
+      "rawSnippet": "",
+      "importanceScore": 0.29,
+      "noveltyScore": 0.85,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_29588a2911a0",
+      "status": "scored",
+      "externalScore": 44,
+      "fetchedAt": "2026-08-18T16:53:05.535Z"
+    },
+    {
       "id": "sig_102dd4aeb274",
       "title": "What Happens If OpenAI Dies?",
       "source": "hn",
@@ -41,6 +106,26 @@
       "status": "scored",
       "externalScore": 24,
       "fetchedAt": "2026-08-18T16:03:22.814Z"
+    },
+    {
+      "id": "sig_b3e3f4479ee4",
+      "title": "Show HN: Openleetcode – local LeetCode runner where tests live in the repo",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://github.com/therepanic/openleetcode",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49347178",
+      "author": "therepanic",
+      "publishedAt": "2026-08-18T15:30:40Z",
+      "summary": "You write a standard solution, just like on LeetCode, and run it through the CLI. It identifies the problem by ID or title, executes your code against local test cases, and shows the result. It currently supports around 1.4k problems and…",
+      "tags": [],
+      "rawSnippet": "You write a standard solution, just like on LeetCode, and run it through the CLI. It identifies the problem by ID or title, executes your code against local test cases, and shows the result. It currently supports around 1.4k problems and…",
+      "importanceScore": 0.25,
+      "noveltyScore": 0.79,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_943a310f01e4",
+      "status": "scored",
+      "externalScore": 5,
+      "fetchedAt": "2026-08-18T16:53:05.544Z"
     },
     {
       "id": "sig_baf705e5d442",
@@ -74,12 +159,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.26,
+      "importanceScore": 0.27,
       "noveltyScore": 0.92,
       "sourceCredibility": 0.6,
       "clusterId": "clu_ba0bf4813dbc",
       "status": "scored",
-      "externalScore": 9,
+      "externalScore": 18,
       "fetchedAt": "2026-08-18T15:39:06.107Z"
     },
     {
@@ -94,12 +179,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.28,
+      "importanceScore": 0.29,
       "noveltyScore": 0.9,
       "sourceCredibility": 0.6,
       "clusterId": "clu_ffb83da97a67",
       "status": "scored",
-      "externalScore": 19,
+      "externalScore": 44,
       "fetchedAt": "2026-08-18T16:03:22.814Z"
     },
     {
@@ -154,12 +239,12 @@
       "summary": "Working on Mac, Linux, and Windows now. I include a simple GUI to find new models and get things built and set up. It is working quite well across a few models for me. The GitHub README and DESIGN.md files go into detail of the…",
       "tags": [],
       "rawSnippet": "Working on Mac, Linux, and Windows now. I include a simple GUI to find new models and get things built and set up. It is working quite well across a few models for me. The GitHub README and DESIGN.md files go into detail of the…",
-      "importanceScore": 0.25,
+      "importanceScore": 0.27,
       "noveltyScore": 0.83,
       "sourceCredibility": 0.6,
       "clusterId": "clu_8a1589f0c763",
       "status": "scored",
-      "externalScore": 6,
+      "externalScore": 17,
       "fetchedAt": "2026-08-18T16:03:22.820Z"
     },
     {
@@ -196,12 +281,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.3,
+      "importanceScore": 0.31,
       "noveltyScore": 0.93,
       "sourceCredibility": 0.6,
       "clusterId": "clu_7a88bbf46265",
       "status": "scored",
-      "externalScore": 67,
+      "externalScore": 104,
       "fetchedAt": "2026-08-18T14:56:19.393Z"
     },
     {
@@ -221,7 +306,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_21fd62c73764",
       "status": "scored",
-      "externalScore": 61,
+      "externalScore": 73,
       "fetchedAt": "2026-08-18T14:56:19.393Z"
     },
     {
@@ -259,12 +344,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.33,
+      "importanceScore": 0.34,
       "noveltyScore": 0.89,
       "sourceCredibility": 0.6,
       "clusterId": "clu_b73624a60a38",
       "status": "scored",
-      "externalScore": 309,
+      "externalScore": 403,
       "fetchedAt": "2026-08-18T14:56:19.392Z"
     },
     {
@@ -304,7 +389,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_b79be960ae68",
       "status": "scored",
-      "externalScore": 137,
+      "externalScore": 178,
       "fetchedAt": "2026-08-18T14:00:47.001Z"
     },
     {
@@ -344,7 +429,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_874ae3e64b64",
       "status": "scored",
-      "externalScore": 33,
+      "externalScore": 42,
       "fetchedAt": "2026-08-18T14:00:47.004Z"
     },
     {
@@ -408,6 +493,28 @@
       "fetchedAt": "2026-08-18T14:00:47.001Z"
     },
     {
+      "id": "sig_ae6b3c034748",
+      "title": "$1 million hacker challenge for Vercel Sandbox",
+      "source": "vercel-blog",
+      "sourceName": "Vercel Blog",
+      "url": "https://vercel.com/blog/one-million-dollar-hacker-challenge-for-vercel-sandbox",
+      "discussionUrl": null,
+      "author": "Andy Riancho",
+      "publishedAt": "2026-08-18T13:00:00.000Z",
+      "summary": "Agents need to run untrusted code, and the microVM has become the standard way to do it: a dedicated guest kernel per workload, isolated from the host and from every other workload on the same machine. But recent security research and…",
+      "tags": [
+        "agents"
+      ],
+      "rawSnippet": "Agents need to run untrusted code, and the microVM has become the standard way to do it: a dedicated guest kernel per workload, isolated from the host and from every other workload on the same machine. But recent security research and…",
+      "importanceScore": 0.74,
+      "noveltyScore": 0.91,
+      "sourceCredibility": 0.85,
+      "clusterId": "clu_36ad6d070112",
+      "status": "scored",
+      "externalScore": null,
+      "fetchedAt": "2026-08-18T16:53:05.548Z"
+    },
+    {
       "id": "sig_46266d8424e8",
       "title": "Using the railway network as a flatbed scanner",
       "source": "hn",
@@ -424,7 +531,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_4e58187bb36e",
       "status": "scored",
-      "externalScore": 199,
+      "externalScore": 243,
       "fetchedAt": "2026-08-18T14:00:47.000Z"
     },
     {
@@ -439,12 +546,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.32,
+      "importanceScore": 0.33,
       "noveltyScore": 0.86,
       "sourceCredibility": 0.6,
       "clusterId": "clu_bb4e4522981e",
       "status": "scored",
-      "externalScore": 184,
+      "externalScore": 220,
       "fetchedAt": "2026-08-18T14:00:47.001Z"
     },
     {
@@ -464,7 +571,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_75a80c4b3e4a",
       "status": "scored",
-      "externalScore": 147,
+      "externalScore": 169,
       "fetchedAt": "2026-08-18T13:03:14.921Z"
     },
     {
@@ -526,7 +633,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_9b07d8078797",
       "status": "scored",
-      "externalScore": 407,
+      "externalScore": 443,
       "fetchedAt": "2026-08-18T10:50:46.797Z"
     },
     {
@@ -568,7 +675,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_a7c4b9eab40a",
       "status": "drafted",
-      "externalScore": 387,
+      "externalScore": 403,
       "fetchedAt": "2026-08-18T09:39:59.068Z"
     },
     {
@@ -588,7 +695,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_75b8c39ac7ec",
       "status": "scored",
-      "externalScore": 169,
+      "externalScore": 177,
       "fetchedAt": "2026-08-18T09:39:59.068Z"
     },
     {
@@ -603,12 +710,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.31,
+      "importanceScore": 0.32,
       "noveltyScore": 0.88,
       "sourceCredibility": 0.6,
       "clusterId": "clu_755918cdc33d",
       "status": "scored",
-      "externalScore": 111,
+      "externalScore": 125,
       "fetchedAt": "2026-08-18T11:31:48.996Z"
     },
     {
@@ -703,12 +810,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.26,
+      "importanceScore": 0.3,
       "noveltyScore": 0.83,
       "sourceCredibility": 0.6,
       "clusterId": "clu_053974e8f2ba",
       "status": "scored",
-      "externalScore": 11,
+      "externalScore": 50,
       "fetchedAt": "2026-08-18T04:02:46.414Z"
     },
     {
@@ -870,7 +977,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_ca9848b21484",
       "status": "scored",
-      "externalScore": 647,
+      "externalScore": 659,
       "fetchedAt": "2026-08-17T22:30:50.855Z"
     },
     {
@@ -930,7 +1037,7 @@
       "sourceCredibility": 0.6,
       "clusterId": "clu_f11f57886ad0",
       "status": "scored",
-      "externalScore": 446,
+      "externalScore": 455,
       "fetchedAt": "2026-08-17T22:58:59.123Z"
     },
     {
@@ -1149,12 +1256,12 @@
       "summary": "",
       "tags": [],
       "rawSnippet": "",
-      "importanceScore": 0.27,
+      "importanceScore": 0.29,
       "noveltyScore": 0.5,
       "sourceCredibility": 0.6,
       "clusterId": "clu_10e0e034a452",
       "status": "scored",
-      "externalScore": 16,
+      "externalScore": 43,
       "fetchedAt": "2026-08-18T16:03:22.814Z"
     },
     {
@@ -1491,6 +1598,26 @@
       "status": "drafted",
       "externalScore": null,
       "fetchedAt": "2026-08-18T03:02:02.276Z"
+    },
+    {
+      "id": "sig_decd73c895d1",
+      "title": "Memory prices climb 500% in 12 months",
+      "source": "hn",
+      "sourceName": "Hacker News",
+      "url": "https://www.tomshardware.com/pc-components/ram/memory-prices-climb-500-percent-in-12-months-up-to-10x-the-lowest-ever-tracked-prices-128gb-of-ddr5-now-usd3-399",
+      "discussionUrl": "https://news.ycombinator.com/item?id=49334960",
+      "author": "haunter",
+      "publishedAt": "2026-08-17T17:52:37Z",
+      "summary": "",
+      "tags": [],
+      "rawSnippet": "",
+      "importanceScore": 0.32,
+      "noveltyScore": 0.92,
+      "sourceCredibility": 0.6,
+      "clusterId": "clu_fce9c7afcb55",
+      "status": "scored",
+      "externalScore": 125,
+      "fetchedAt": "2026-08-18T16:53:05.534Z"
     },
     {
       "id": "sig_ca0469d78ae0",
@@ -1878,12 +2005,12 @@
         "ai-coding"
       ],
       "rawSnippet": "",
-      "importanceScore": 0.62,
+      "importanceScore": 0.63,
       "noveltyScore": 0.88,
       "sourceCredibility": 0.6,
       "clusterId": "clu_225bfebbaf1e",
       "status": "drafted",
-      "externalScore": 79,
+      "externalScore": 141,
       "fetchedAt": "2026-08-17T21:45:03.784Z"
     },
     {
@@ -2216,7 +2343,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.25,
-      "noveltyScore": 0.92,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_a71eb163c50c",
       "status": "scored",
@@ -2297,12 +2424,12 @@
         "ai-papers"
       ],
       "rawSnippet": "Hi HN, like many of you talented folk, I’ve been building more, faster than ever. I built Saggar after my terminal stopped feeling like a tool and started feeling like a tab-management problem. Let me know you think!",
-      "importanceScore": 0.58,
+      "importanceScore": 0.59,
       "noveltyScore": 0.8,
       "sourceCredibility": 0.6,
       "clusterId": "clu_32a19bdae376",
       "status": "drafted",
-      "externalScore": 35,
+      "externalScore": 42,
       "fetchedAt": "2026-08-17T16:35:16.191Z"
     },
     {
@@ -3880,7 +4007,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.29,
-      "noveltyScore": 0.93,
+      "noveltyScore": 0.95,
       "sourceCredibility": 0.6,
       "clusterId": "clu_01604b92b44f",
       "status": "scored",
@@ -4542,7 +4669,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.29,
-      "noveltyScore": 0.91,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_d4d87ceb93e0",
       "status": "scored",
@@ -4784,7 +4911,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.25,
-      "noveltyScore": 0.95,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_9a2549504a4c",
       "status": "scored",
@@ -4864,7 +4991,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.3,
-      "noveltyScore": 0.93,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_396b65fcebb6",
       "status": "scored",
@@ -4986,7 +5113,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.32,
-      "noveltyScore": 0.9,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_215d2c5d9f23",
       "status": "scored",
@@ -5006,132 +5133,12 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.29,
-      "noveltyScore": 0.91,
+      "noveltyScore": 1,
       "sourceCredibility": 0.6,
       "clusterId": "clu_3ab768dd764f",
       "status": "scored",
       "externalScore": 46,
       "fetchedAt": "2026-08-15T20:58:01.254Z"
-    },
-    {
-      "id": "sig_6482f3bb8dbd",
-      "title": "IBM Simon (1994): the original smartphone, explained in its own ad [video]",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://www.youtube.com/watch?v=xoTFywZpPcc",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49313360",
-      "author": "kls0e",
-      "publishedAt": "2026-08-15T19:11:47Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.3,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_58403190245b",
-      "status": "scored",
-      "externalScore": 71,
-      "fetchedAt": "2026-08-18T09:39:59.068Z"
-    },
-    {
-      "id": "sig_1db50065dda5",
-      "title": "First human trials of designer protein therapies stun US neuroscientists",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://cen.acs.org/biological-chemistry/biotechnology/human-trial-chemogenetic-brain-therapy/104/web/2026/08",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49313097",
-      "author": "gradus_ad",
-      "publishedAt": "2026-08-15T18:37:09Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.27,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_cafed879b673",
-      "status": "scored",
-      "externalScore": 18,
-      "fetchedAt": "2026-08-15T19:40:18.678Z"
-    },
-    {
-      "id": "sig_dd29cc27c2d0",
-      "title": "Tess's Android Wayland Compositor",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://github.com/wmww/tawc",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49313068",
-      "author": "schmorptron",
-      "publishedAt": "2026-08-15T18:34:26Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.3,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_450467b17d58",
-      "status": "scored",
-      "externalScore": 69,
-      "fetchedAt": "2026-08-15T21:29:23.153Z"
-    },
-    {
-      "id": "sig_627a59aedf96",
-      "title": "AI Isn't Outthinking Mathematicians. It's Out-Remembering Them",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://davidepiffer.com/p/ai-isnt-outthinking-mathematicians",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49312845",
-      "author": "rzk",
-      "publishedAt": "2026-08-15T18:13:02Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.35,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_96048d3290db",
-      "status": "scored",
-      "externalScore": 523,
-      "fetchedAt": "2026-08-15T18:39:33.174Z"
-    },
-    {
-      "id": "sig_653ab5ccbcbf",
-      "title": "Thunderbird's Desktop Calendar Visual Redesign",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://blog.thunderbird.net/2026/08/desktop-calendar-a-design-journey",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49312823",
-      "author": "birdculture",
-      "publishedAt": "2026-08-15T18:09:42Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.3,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_f3cac12da348",
-      "status": "scored",
-      "externalScore": 53,
-      "fetchedAt": "2026-08-15T19:40:18.677Z"
-    },
-    {
-      "id": "sig_8a56a2e334e0",
-      "title": "BriskDB",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://github.com/schapman1974/briskdb",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49312707",
-      "author": "schapman1974",
-      "publishedAt": "2026-08-15T17:56:57Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.29,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_b60d48b979f5",
-      "status": "scored",
-      "externalScore": 42,
-      "fetchedAt": "2026-08-15T19:40:18.679Z"
     }
   ]
 }
