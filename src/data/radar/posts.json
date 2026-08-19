@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-08-19T10:39:53.370Z",
+  "updatedAt": "2026-08-19T14:08:49.446Z",
   "items": [
+    {
+      "id": "post_8a42acb7626d",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-19",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Multi-Agent AI System for Radiology Report Structuring and Quality Assurance with Independent Radiologist Evaluation",
+          "url": "https://arxiv.org/abs/2608.18072v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",
+          "url": "https://arxiv.org/abs/2608.18066v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "TokEval: A Tokenizer Evaluation Suite",
+          "url": "https://arxiv.org/abs/2608.18062v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Delegation Asymmetry in Agentic Recommender Systems: Measuring Two-Sided Receptivity in Online Dating",
+          "url": "https://arxiv.org/abs/2608.18058v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "StagedWorkspace: A Versioned Workspace for Knowledge-Work Agents",
+          "url": "https://arxiv.org/abs/2608.18050v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Chain-of-Experience for Continual LLM Improvement",
+          "url": "https://arxiv.org/abs/2608.18027v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 97 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Multi-Agent AI System for Radiology Report Structuring and Quality Assurance with Independent Radiologist Evaluation — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "TokEval: A Tokenizer Evaluation Suite — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Delegation Asymmetry in Agentic Recommender Systems: Measuring Two-Sided Receptivity in Online Dating — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "StagedWorkspace: A Versioned Workspace for Knowledge-Work Agents — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Multi-Agent AI System for Radiology Report Structuring and Quality Assurance with Independent Radiologist Evaluation",
+              "url": "https://arxiv.org/abs/2608.18072v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "On the Fragility of Self-Improving Agents: Variance, Task Order, and Underspecification",
+              "url": "https://arxiv.org/abs/2608.18066v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "TokEval: A Tokenizer Evaluation Suite",
+              "url": "https://arxiv.org/abs/2608.18062v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Delegation Asymmetry in Agentic Recommender Systems: Measuring Two-Sided Receptivity in Online Dating",
+              "url": "https://arxiv.org/abs/2608.18058v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "StagedWorkspace: A Versioned Workspace for Knowledge-Work Agents",
+              "url": "https://arxiv.org/abs/2608.18050v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Chain-of-Experience for Continual LLM Improvement",
+              "url": "https://arxiv.org/abs/2608.18027v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-19",
+      "createdAt": "2026-08-19T14:08:49.443Z",
+      "publishedAt": "2026-08-19T14:08:49.446Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a2d76393cb3d",
       "type": "signal",
@@ -6952,124 +7065,6 @@
       "createdAt": "2026-08-14T15:02:56.767Z",
       "publishedAt": "2026-08-14T15:02:56.768Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_1fd63e0528dd",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-14",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design",
-          "url": "https://arxiv.org/abs/2608.13560v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "QuoteBench: How Matched Scores Can Hide Command-Path Failures",
-          "url": "https://arxiv.org/abs/2608.13547v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "SAEVerbalizer: Generating Explanations for Sparse Autoencoder Features via Representation Verbalization",
-          "url": "https://arxiv.org/abs/2608.13538v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
-          "url": "https://arxiv.org/abs/2608.13522v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Intervention-Aware Clinical World Model for Post-Op Outcome Forecasting in Cardiology",
-          "url": "https://arxiv.org/abs/2608.13518v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "DFM Mimir v1: An Open HRM Delivering Frontier Performance at 1B Parameters Using Only Permissible Post-Training Data",
-          "url": "https://arxiv.org/abs/2608.13517v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents",
-        "ai-coding",
-        "llm",
-        "web-platform",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 72 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design — 1 source, importance 0.9, on the AI papers, AI agents beat.",
-            "QuoteBench: How Matched Scores Can Hide Command-Path Failures — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
-            "SAEVerbalizer: Generating Explanations for Sparse Autoencoder Features via Representation Verbalization — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Vero: Can AI Agents Build Formally Verified Software Repositories? — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
-            "Intervention-Aware Clinical World Model for Post-Op Outcome Forecasting in Cardiology — 1 source, importance 0.9, on the AI papers, Web platform beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design",
-              "url": "https://arxiv.org/abs/2608.13560v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "QuoteBench: How Matched Scores Can Hide Command-Path Failures",
-              "url": "https://arxiv.org/abs/2608.13547v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "SAEVerbalizer: Generating Explanations for Sparse Autoencoder Features via Representation Verbalization",
-              "url": "https://arxiv.org/abs/2608.13538v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Vero: Can AI Agents Build Formally Verified Software Repositories?",
-              "url": "https://arxiv.org/abs/2608.13522v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Intervention-Aware Clinical World Model for Post-Op Outcome Forecasting in Cardiology",
-              "url": "https://arxiv.org/abs/2608.13518v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "DFM Mimir v1: An Open HRM Delivering Frontier Performance at 1B Parameters Using Only Permissible Post-Training Data",
-              "url": "https://arxiv.org/abs/2608.13517v1",
-              "source": "arXiv AI"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-14",
-      "createdAt": "2026-08-14T14:33:34.896Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"clinical\" — claims like this need human verification"
-      ]
     }
   ]
 }
