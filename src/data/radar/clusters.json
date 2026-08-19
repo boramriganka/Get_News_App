@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-19T07:10:35.436Z",
+  "updatedAt": "2026-08-19T07:57:16.368Z",
   "items": [
     {
       "id": "clu_4c6309d786d7",
@@ -1033,7 +1033,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-17T17:37:07.000Z",
       "latestAt": "2026-08-17T17:37:07.000Z"
     },
@@ -1185,7 +1185,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.94,
       "firstSeenAt": "2026-08-17T17:01:21.000Z",
       "latestAt": "2026-08-17T17:01:21.000Z"
     },
@@ -1304,6 +1304,25 @@
       "latestAt": "2026-08-17T12:09:42Z"
     },
     {
+      "id": "clu_597358c361a0",
+      "title": "Claude writing a macOS driver for my obscure HP printer built only for Windows",
+      "leadId": "sig_b0b9e03ac3e7",
+      "memberIds": [
+        "sig_b0b9e03ac3e7"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-18T12:22:58Z",
+      "latestAt": "2026-08-18T12:22:58Z"
+    },
+    {
       "id": "clu_f4430096cd95",
       "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
       "leadId": "sig_e6f466131074",
@@ -1321,25 +1340,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-08-19T00:53:51Z",
       "latestAt": "2026-08-19T00:53:51Z"
-    },
-    {
-      "id": "clu_597358c361a0",
-      "title": "Claude writing a macOS driver for my obscure HP printer built only for Windows",
-      "leadId": "sig_b0b9e03ac3e7",
-      "memberIds": [
-        "sig_b0b9e03ac3e7"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-18T12:22:58Z",
-      "latestAt": "2026-08-18T12:22:58Z"
     },
     {
       "id": "clu_699dd372c6a1",
@@ -2039,6 +2039,23 @@
       "latestAt": "2026-08-16T20:31:16Z"
     },
     {
+      "id": "clu_30a1c330adfe",
+      "title": "Meta's blockbuster trial draws parallels to big tobacco",
+      "leadId": "sig_b72e1bdcc78d",
+      "memberIds": [
+        "sig_b72e1bdcc78d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-19T02:24:34Z",
+      "latestAt": "2026-08-19T02:24:34Z"
+    },
+    {
       "id": "clu_df424642561e",
       "title": "Cerebras CS4",
       "leadId": "sig_c0e4bffc1619",
@@ -2362,40 +2379,6 @@
       "latestAt": "2026-08-16T23:59:10Z"
     },
     {
-      "id": "clu_160e05b9cd4b",
-      "title": "Models Are Getting Dumber on Purpose",
-      "leadId": "sig_08e6169d681d",
-      "memberIds": [
-        "sig_08e6169d681d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-16T19:04:26Z",
-      "latestAt": "2026-08-16T19:04:26Z"
-    },
-    {
-      "id": "clu_30a1c330adfe",
-      "title": "Meta's blockbuster trial draws parallels to big tobacco",
-      "leadId": "sig_b72e1bdcc78d",
-      "memberIds": [
-        "sig_b72e1bdcc78d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-19T02:24:34Z",
-      "latestAt": "2026-08-19T02:24:34Z"
-    },
-    {
       "id": "clu_95b63cb0df72",
       "title": "Scientists stunned by children's lung recovery in ultra low emission zone",
       "leadId": "sig_5fe3a01f1692",
@@ -2411,6 +2394,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T00:48:23Z",
       "latestAt": "2026-08-19T00:48:23Z"
+    },
+    {
+      "id": "clu_79a7e164f2d7",
+      "title": "Solo – a .so loader for static Linux binaries",
+      "leadId": "sig_7b402756aba5",
+      "memberIds": [
+        "sig_7b402756aba5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-18T23:51:49Z",
+      "latestAt": "2026-08-18T23:51:49Z"
     },
     {
       "id": "clu_29588a2911a0",
@@ -2651,28 +2651,11 @@
       "latestAt": "2026-08-16T21:07:10Z"
     },
     {
-      "id": "clu_67dfbcf3b45e",
-      "title": "Protobuf has LSP support. You're welcome",
-      "leadId": "sig_0202f3829626",
+      "id": "clu_011b5ac7b195",
+      "title": "Palomar: A registry of Lean verified mathematics",
+      "leadId": "sig_308b95afa299",
       "memberIds": [
-        "sig_0202f3829626"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-16T18:48:27Z",
-      "latestAt": "2026-08-16T18:48:27Z"
-    },
-    {
-      "id": "clu_79a7e164f2d7",
-      "title": "Solo – a .so loader for static Linux binaries",
-      "leadId": "sig_7b402756aba5",
-      "memberIds": [
-        "sig_7b402756aba5"
+        "sig_308b95afa299"
       ],
       "tags": [],
       "sources": [
@@ -2680,9 +2663,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-18T23:51:49Z",
-      "latestAt": "2026-08-18T23:51:49Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-19T02:41:50Z",
+      "latestAt": "2026-08-19T02:41:50Z"
     },
     {
       "id": "clu_446b3dcb6ba3",
@@ -2870,23 +2853,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-08-16T20:31:16Z",
       "latestAt": "2026-08-16T20:31:16Z"
-    },
-    {
-      "id": "clu_011b5ac7b195",
-      "title": "Palomar: A registry of Lean verified mathematics",
-      "leadId": "sig_308b95afa299",
-      "memberIds": [
-        "sig_308b95afa299"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-19T02:41:50Z",
-      "latestAt": "2026-08-19T02:41:50Z"
     },
     {
       "id": "clu_dc05321b7294",
@@ -3229,6 +3195,23 @@
       "latestAt": "2026-08-19T01:58:33Z"
     },
     {
+      "id": "clu_d73cc619130f",
+      "title": "The Vietnam Binh Chau (Chau Tan) Late Tang Wreck",
+      "leadId": "sig_51dae9079c2e",
+      "memberIds": [
+        "sig_51dae9079c2e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-19T01:36:40Z",
+      "latestAt": "2026-08-19T01:36:40Z"
+    },
+    {
       "id": "clu_f4d39ed0b5e2",
       "title": "Tiny satellite will use the dark side of the Moon as a shield",
       "leadId": "sig_e215d9cf5d3c",
@@ -3463,7 +3446,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-17T18:28:07Z",
       "latestAt": "2026-08-17T18:28:07Z"
     },
@@ -3687,23 +3670,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-16T21:00:25Z",
       "latestAt": "2026-08-16T21:00:25Z"
-    },
-    {
-      "id": "clu_d73cc619130f",
-      "title": "The Vietnam Binh Chau (Chau Tan) Late Tang Wreck",
-      "leadId": "sig_51dae9079c2e",
-      "memberIds": [
-        "sig_51dae9079c2e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T01:36:40Z",
-      "latestAt": "2026-08-19T01:36:40Z"
     },
     {
       "id": "clu_f3da11b880cf",
@@ -4097,6 +4063,23 @@
       "latestAt": "2026-08-16T19:41:18Z"
     },
     {
+      "id": "clu_92e39b216973",
+      "title": "Show HN: Privacy focused client side password generator",
+      "leadId": "sig_07243b860966",
+      "memberIds": [
+        "sig_07243b860966"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-08-19T06:55:36Z",
+      "latestAt": "2026-08-19T06:55:36Z"
+    },
+    {
       "id": "clu_60c63fbab2a7",
       "title": "Terry A. Davis Quotes",
       "leadId": "sig_a81a0601357d",
@@ -4316,6 +4299,23 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-08-17T14:28:49Z",
       "latestAt": "2026-08-17T14:28:49Z"
+    },
+    {
+      "id": "clu_28f83fe88f35",
+      "title": "λλ: A Programming Language for Silicon Photonics",
+      "leadId": "sig_15e13eb0dc43",
+      "memberIds": [
+        "sig_15e13eb0dc43"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-19T06:09:16Z",
+      "latestAt": "2026-08-19T06:09:16Z"
     },
     {
       "id": "clu_00bbe823ac90",
