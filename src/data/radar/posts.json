@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-08-18T23:31:55.255Z",
+  "updatedAt": "2026-08-19T01:48:25.636Z",
   "items": [
+    {
+      "id": "post_b726b9213a8f",
+      "type": "signal",
+      "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
+          "url": "https://bfi.uchicago.edu/wp-content/uploads/2026/08/BFI_WP_2026-108-1.pdf",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: New paper shows that 37% of workers in US saw real wages decline from 2021-2024…",
+          "url": "https://news.ycombinator.com/item?id=49355142",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
+              "url": "https://bfi.uchicago.edu/wp-content/uploads/2026/08/BFI_WP_2026-108-1.pdf",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: New paper shows that 37% of workers in US saw real wages decline from 2021-2024…",
+              "url": "https://news.ycombinator.com/item?id=49355142",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f4430096cd95",
+      "createdAt": "2026-08-19T01:48:25.635Z",
+      "publishedAt": "2026-08-19T01:48:25.636Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a3029f847b38",
+      "type": "signal",
+      "title": "GPT-5.6 Sol: 70% off in Devin",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-5.6 Sol: 70% off in Devin",
+          "url": "https://devin.ai/blog/gpt-5-6-sol-promo",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-5.6 Sol: 70% off in Devin",
+          "url": "https://news.ycombinator.com/item?id=49353484",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-5.6 Sol: 70% off in Devin”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-5.6 Sol: 70% off in Devin",
+              "url": "https://devin.ai/blog/gpt-5-6-sol-promo",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-5.6 Sol: 70% off in Devin",
+              "url": "https://news.ycombinator.com/item?id=49353484",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3bc21fded3eb",
+      "createdAt": "2026-08-19T01:48:25.631Z",
+      "publishedAt": "2026-08-19T01:48:25.632Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2a116c34b590",
       "type": "signal",
@@ -6990,128 +7112,6 @@
       "clusterId": "clu_b2a69bcc89f9",
       "createdAt": "2026-08-13T22:56:23.609Z",
       "publishedAt": "2026-08-13T22:56:23.609Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_55b06c51558e",
-      "type": "signal",
-      "title": "Anthropic: Introducing The Conceptual Reasoning Index",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Anthropic: Introducing The Conceptual Reasoning Index",
-          "url": "https://alignment.anthropic.com/2026/conceptual-reasoning-index",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Anthropic: Introducing The Conceptual Reasoning Index",
-          "url": "https://news.ycombinator.com/item?id=49285909",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Anthropic: Introducing The Conceptual Reasoning Index”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (56 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Anthropic: Introducing The Conceptual Reasoning Index",
-              "url": "https://alignment.anthropic.com/2026/conceptual-reasoning-index",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Anthropic: Introducing The Conceptual Reasoning Index",
-              "url": "https://news.ycombinator.com/item?id=49285909",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_88d106cdde87",
-      "createdAt": "2026-08-13T22:56:23.609Z",
-      "publishedAt": "2026-08-13T22:56:23.609Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0dcebfe0ee1b",
-      "type": "signal",
-      "title": "AI agents lie, cheat and steal. That is putting off users",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "AI agents lie, cheat and steal. That is putting off users",
-          "url": "https://www.economist.com/business/2026/08/12/ai-agents-lie-cheat-and-steal-that-is-putting-off-users",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: AI agents lie, cheat and steal. That is putting off users",
-          "url": "https://news.ycombinator.com/item?id=49285604",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “AI agents lie, cheat and steal. That is putting off users”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (70 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI agents lie, cheat and steal. That is putting off users",
-              "url": "https://www.economist.com/business/2026/08/12/ai-agents-lie-cheat-and-steal-that-is-putting-off-users",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: AI agents lie, cheat and steal. That is putting off users",
-              "url": "https://news.ycombinator.com/item?id=49285604",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8aa2c7e61771",
-      "createdAt": "2026-08-13T22:56:23.606Z",
-      "publishedAt": "2026-08-13T22:56:23.607Z",
       "autoPublished": true
     }
   ]
