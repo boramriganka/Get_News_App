@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-20T15:44:42.640Z",
+  "updatedAt": "2026-08-20T16:41:26.764Z",
   "items": [
     {
       "id": "clu_23601945c1a9",
@@ -1424,6 +1424,25 @@
       "latestAt": "2026-08-19T14:20:10Z"
     },
     {
+      "id": "clu_c1ee8a65b39a",
+      "title": "Clean up Claude 5's token vomit with a separate LLM",
+      "leadId": "sig_0ac0123bfb33",
+      "memberIds": [
+        "sig_0ac0123bfb33"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-20T15:26:02Z",
+      "latestAt": "2026-08-20T15:26:02Z"
+    },
+    {
       "id": "clu_a540612fb9aa",
       "title": "Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces",
       "leadId": "sig_b88ae5665d4b",
@@ -1495,9 +1514,28 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-08-18T07:51:50Z",
       "latestAt": "2026-08-18T07:51:50Z"
+    },
+    {
+      "id": "clu_5676f273240f",
+      "title": "Bun 1.4",
+      "leadId": "sig_5f564aae2a05",
+      "memberIds": [
+        "sig_5f564aae2a05"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.6,
+      "firstSeenAt": "2026-08-20T14:10:12Z",
+      "latestAt": "2026-08-20T14:10:12Z"
     },
     {
       "id": "clu_f8004f1472b9",
@@ -1517,25 +1555,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-08-20T14:08:09Z",
       "latestAt": "2026-08-20T14:08:09Z"
-    },
-    {
-      "id": "clu_5676f273240f",
-      "title": "Bun 1.4",
-      "leadId": "sig_5f564aae2a05",
-      "memberIds": [
-        "sig_5f564aae2a05"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.6,
-      "firstSeenAt": "2026-08-20T14:10:12Z",
-      "latestAt": "2026-08-20T14:10:12Z"
     },
     {
       "id": "clu_5883a5651ca3",
@@ -1576,6 +1595,25 @@
       "latestAt": "2026-08-19T16:18:57Z"
     },
     {
+      "id": "clu_9241f38c9d72",
+      "title": "HTML Can Do That",
+      "leadId": "sig_e1e46985e05b",
+      "memberIds": [
+        "sig_e1e46985e05b"
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-08-19T15:11:36Z",
+      "latestAt": "2026-08-19T15:11:36Z"
+    },
+    {
       "id": "clu_ec653f27f93f",
       "title": "Show HN: macOS data protection keychain for Electron apps",
       "leadId": "sig_f0a903183d44",
@@ -1612,44 +1650,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-08-18T22:12:14Z",
       "latestAt": "2026-08-18T22:12:14Z"
-    },
-    {
-      "id": "clu_c1ee8a65b39a",
-      "title": "Clean up Claude 5's token vomit with a separate LLM",
-      "leadId": "sig_0ac0123bfb33",
-      "memberIds": [
-        "sig_0ac0123bfb33"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-20T15:26:02Z",
-      "latestAt": "2026-08-20T15:26:02Z"
-    },
-    {
-      "id": "clu_9241f38c9d72",
-      "title": "HTML Can Do That",
-      "leadId": "sig_e1e46985e05b",
-      "memberIds": [
-        "sig_e1e46985e05b"
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-08-19T15:11:36Z",
-      "latestAt": "2026-08-19T15:11:36Z"
     },
     {
       "id": "clu_af8189536256",
@@ -1783,6 +1783,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-08-18T22:22:41Z",
       "latestAt": "2026-08-18T22:22:41Z"
+    },
+    {
+      "id": "clu_49f8eee399c6",
+      "title": "Custom metrics are now supported in Vercel Observability",
+      "leadId": "sig_39431571ac21",
+      "memberIds": [
+        "sig_39431571ac21"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-20T17:00:00.000Z",
+      "latestAt": "2026-08-20T17:00:00.000Z"
     },
     {
       "id": "clu_4a1e5b327bde",
@@ -1976,7 +1993,25 @@
       "title": "Go 1.27",
       "leadId": "sig_79127fb50f93",
       "memberIds": [
-        "sig_79127fb50f93"
+        "sig_79127fb50f93",
+        "sig_44441e3023ae"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 2,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-19T18:33:49Z",
+      "latestAt": "2026-08-20T15:41:48Z"
+    },
+    {
+      "id": "clu_326ec3404bcc",
+      "title": "AliExpress runs silent WebAudio fingerprinting that breaks Bluetooth multipoint",
+      "leadId": "sig_e2dc35a6be96",
+      "memberIds": [
+        "sig_e2dc35a6be96"
       ],
       "tags": [],
       "sources": [
@@ -1985,8 +2020,8 @@
       "size": 1,
       "importance": 0.35,
       "novelty": 1,
-      "firstSeenAt": "2026-08-19T18:33:49Z",
-      "latestAt": "2026-08-19T18:33:49Z"
+      "firstSeenAt": "2026-08-20T10:08:52Z",
+      "latestAt": "2026-08-20T10:08:52Z"
     },
     {
       "id": "clu_d18d6dbe8a65",
@@ -2106,40 +2141,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-08-18T10:13:28Z",
       "latestAt": "2026-08-18T10:13:28Z"
-    },
-    {
-      "id": "clu_ca9848b21484",
-      "title": "Bluesky draws its logo on screenshots",
-      "leadId": "sig_d1dd58d3b3bf",
-      "memberIds": [
-        "sig_d1dd58d3b3bf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-17T22:20:40Z",
-      "latestAt": "2026-08-17T22:20:40Z"
-    },
-    {
-      "id": "clu_326ec3404bcc",
-      "title": "AliExpress runs silent WebAudio fingerprinting that breaks Bluetooth multipoint",
-      "leadId": "sig_e2dc35a6be96",
-      "memberIds": [
-        "sig_e2dc35a6be96"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-20T10:08:52Z",
-      "latestAt": "2026-08-20T10:08:52Z"
     },
     {
       "id": "clu_269b84794067",
@@ -2329,21 +2330,21 @@
       "latestAt": "2026-08-18T12:42:53Z"
     },
     {
-      "id": "clu_f11f57886ad0",
-      "title": "Quake Shareware, a CD-ROM just a little too full",
-      "leadId": "sig_60d29d18b8a2",
+      "id": "clu_77b29d3de09a",
+      "title": "Malicious Rust Crate Arrayref Runs a Build-Time Payload",
+      "leadId": "sig_e86dd1a7c831",
       "memberIds": [
-        "sig_60d29d18b8a2"
+        "sig_e86dd1a7c831"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-17T22:06:14Z",
-      "latestAt": "2026-08-17T22:06:14Z"
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-20T13:23:12Z",
+      "latestAt": "2026-08-20T13:23:12Z"
     },
     {
       "id": "clu_805e2a0b4caf",
@@ -2443,7 +2444,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-19T02:24:34Z",
       "latestAt": "2026-08-19T02:24:34Z"
     },
@@ -2514,6 +2515,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-18T16:29:51Z",
       "latestAt": "2026-08-18T16:29:51Z"
+    },
+    {
+      "id": "clu_e8ce63db2822",
+      "title": "Mojo is now open source",
+      "leadId": "sig_5874235fe6b1",
+      "memberIds": [
+        "sig_5874235fe6b1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-18T16:23:24Z",
+      "latestAt": "2026-08-18T16:23:24Z"
     },
     {
       "id": "clu_29588a2911a0",
@@ -2599,23 +2617,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-20T14:04:46Z",
       "latestAt": "2026-08-20T14:04:46Z"
-    },
-    {
-      "id": "clu_77b29d3de09a",
-      "title": "Malicious Rust Crate Arrayref Runs a Build-Time Payload",
-      "leadId": "sig_e86dd1a7c831",
-      "memberIds": [
-        "sig_e86dd1a7c831"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-20T13:23:12Z",
-      "latestAt": "2026-08-20T13:23:12Z"
     },
     {
       "id": "clu_33ce34498210",
@@ -2715,7 +2716,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.83,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-18T23:51:49Z",
       "latestAt": "2026-08-18T23:51:49Z"
     },
@@ -2754,11 +2755,11 @@
       "latestAt": "2026-08-18T18:14:59Z"
     },
     {
-      "id": "clu_e8ce63db2822",
-      "title": "Mojo is now open source",
-      "leadId": "sig_5874235fe6b1",
+      "id": "clu_b664471efbf5",
+      "title": "Git at any scale",
+      "leadId": "sig_cb08e9af981e",
       "memberIds": [
-        "sig_5874235fe6b1"
+        "sig_cb08e9af981e"
       ],
       "tags": [],
       "sources": [
@@ -2766,9 +2767,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-18T16:23:24Z",
-      "latestAt": "2026-08-18T16:23:24Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-18T16:26:56Z",
+      "latestAt": "2026-08-18T16:26:56Z"
     },
     {
       "id": "clu_21fd62c73764",
@@ -2854,6 +2855,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-17T23:28:28Z",
       "latestAt": "2026-08-17T23:28:28Z"
+    },
+    {
+      "id": "clu_d7e7b1c65c36",
+      "title": "CIA funding helped keep NeXT afloat in the 80s",
+      "leadId": "sig_38905ed33ae9",
+      "memberIds": [
+        "sig_38905ed33ae9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-20T00:15:01Z",
+      "latestAt": "2026-08-20T00:15:01Z"
     },
     {
       "id": "clu_cfa1dc5c6b42",
@@ -2975,11 +2993,11 @@
       "latestAt": "2026-08-18T23:57:36Z"
     },
     {
-      "id": "clu_b664471efbf5",
-      "title": "Git at any scale",
-      "leadId": "sig_cb08e9af981e",
+      "id": "clu_255d20cb98fa",
+      "title": "I like 'em thick: an apology to my English teachers",
+      "leadId": "sig_68486633cf63",
       "memberIds": [
-        "sig_cb08e9af981e"
+        "sig_68486633cf63"
       ],
       "tags": [],
       "sources": [
@@ -2987,9 +3005,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-18T16:26:56Z",
-      "latestAt": "2026-08-18T16:26:56Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-08-18T15:50:52Z",
+      "latestAt": "2026-08-18T15:50:52Z"
     },
     {
       "id": "clu_21f6fecc4c3c",
@@ -3058,6 +3076,40 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-08-20T13:24:32Z",
       "latestAt": "2026-08-20T13:24:32Z"
+    },
+    {
+      "id": "clu_41d90d04de2d",
+      "title": "Why the Ocean Cleanup Hasn't Solved the Plastic Pollution Crisis",
+      "leadId": "sig_9e7090327288",
+      "memberIds": [
+        "sig_9e7090327288"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-20T12:58:31Z",
+      "latestAt": "2026-08-20T12:58:31Z"
+    },
+    {
+      "id": "clu_e0711ad1fffd",
+      "title": "Xorg-Server 26.0.99.901",
+      "leadId": "sig_1b300226415f",
+      "memberIds": [
+        "sig_1b300226415f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-20T12:50:16Z",
+      "latestAt": "2026-08-20T12:50:16Z"
     },
     {
       "id": "clu_c9ce859d5620",
@@ -3315,6 +3367,40 @@
       "latestAt": "2026-08-20T14:18:16Z"
     },
     {
+      "id": "clu_1c4667687b43",
+      "title": "An elliptic curve of rank ≥ 30",
+      "leadId": "sig_7264e687378f",
+      "memberIds": [
+        "sig_7264e687378f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-20T14:14:39Z",
+      "latestAt": "2026-08-20T14:14:39Z"
+    },
+    {
+      "id": "clu_2e4121585a83",
+      "title": "Every Model Cheats",
+      "leadId": "sig_2bf314b17c2a",
+      "memberIds": [
+        "sig_2bf314b17c2a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-20T13:56:59Z",
+      "latestAt": "2026-08-20T13:56:59Z"
+    },
+    {
       "id": "clu_03b3fa764313",
       "title": "I spent twenty years becoming good at the wrong game",
       "leadId": "sig_a41869d824ae",
@@ -3347,23 +3433,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-20T13:01:40Z",
       "latestAt": "2026-08-20T13:01:40Z"
-    },
-    {
-      "id": "clu_41d90d04de2d",
-      "title": "Why the Ocean Cleanup Hasn't Solved the Plastic Pollution Crisis",
-      "leadId": "sig_9e7090327288",
-      "memberIds": [
-        "sig_9e7090327288"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-20T12:58:31Z",
-      "latestAt": "2026-08-20T12:58:31Z"
     },
     {
       "id": "clu_5c20213afeaf",
@@ -3415,23 +3484,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-08-20T11:03:29Z",
       "latestAt": "2026-08-20T11:03:29Z"
-    },
-    {
-      "id": "clu_d7e7b1c65c36",
-      "title": "CIA funding helped keep NeXT afloat in the 80s",
-      "leadId": "sig_38905ed33ae9",
-      "memberIds": [
-        "sig_38905ed33ae9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-20T00:15:01Z",
-      "latestAt": "2026-08-20T00:15:01Z"
     },
     {
       "id": "clu_5f9895e9d940",
@@ -3655,28 +3707,28 @@
       "latestAt": "2026-08-18T00:29:15Z"
     },
     {
-      "id": "clu_cae54d87eb26",
-      "title": "scScript for Linux",
-      "leadId": "sig_f2e025d54011",
+      "id": "clu_5cb6360f40bc",
+      "title": "How to compromise your system with a job interview",
+      "leadId": "sig_15aab39d7c3c",
       "memberIds": [
-        "sig_f2e025d54011"
+        "sig_15aab39d7c3c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-17T22:18:05Z",
-      "latestAt": "2026-08-17T22:18:05Z"
+      "importance": 0.28,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-08-20T15:50:57Z",
+      "latestAt": "2026-08-20T15:50:57Z"
     },
     {
-      "id": "clu_1c4667687b43",
-      "title": "An elliptic curve of rank ≥ 30",
-      "leadId": "sig_7264e687378f",
+      "id": "clu_b179901be8f6",
+      "title": "Anti-AI fonts are useless and harmful",
+      "leadId": "sig_157e2ca74123",
       "memberIds": [
-        "sig_7264e687378f"
+        "sig_157e2ca74123"
       ],
       "tags": [],
       "sources": [
@@ -3685,8 +3737,42 @@
       "size": 1,
       "importance": 0.28,
       "novelty": 1,
-      "firstSeenAt": "2026-08-20T14:14:39Z",
-      "latestAt": "2026-08-20T14:14:39Z"
+      "firstSeenAt": "2026-08-20T15:06:53Z",
+      "latestAt": "2026-08-20T15:06:53Z"
+    },
+    {
+      "id": "clu_057497a01db3",
+      "title": "Show HN: Open-source Stripe Connect alternative",
+      "leadId": "sig_3e628aea9f03",
+      "memberIds": [
+        "sig_3e628aea9f03"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-20T14:38:45Z",
+      "latestAt": "2026-08-20T14:38:45Z"
+    },
+    {
+      "id": "clu_ac0a6c2c2584",
+      "title": "Show HN: Check if any of the $656M in unclaimed royalties at The MLC is yours",
+      "leadId": "sig_04d899dcd393",
+      "memberIds": [
+        "sig_04d899dcd393"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-08-20T14:38:28Z",
+      "latestAt": "2026-08-20T14:38:28Z"
     },
     {
       "id": "clu_b60e2b287383",
@@ -3704,23 +3790,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-08-20T13:12:21Z",
       "latestAt": "2026-08-20T13:12:21Z"
-    },
-    {
-      "id": "clu_e0711ad1fffd",
-      "title": "Xorg-Server 26.0.99.901",
-      "leadId": "sig_1b300226415f",
-      "memberIds": [
-        "sig_1b300226415f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-20T12:50:16Z",
-      "latestAt": "2026-08-20T12:50:16Z"
     },
     {
       "id": "clu_6c79201b85af",
@@ -3910,28 +3979,11 @@
       "latestAt": "2026-08-18T14:29:20Z"
     },
     {
-      "id": "clu_d6ee02256a06",
-      "title": "Nation's Largest Reservoirs Are Drying Up, Threatening Life in the Southwest",
-      "leadId": "sig_bb57e7996a07",
+      "id": "clu_b46b2b35f1db",
+      "title": "Launch HN: Vendo (YC S26) – Let users build features on top of your product",
+      "leadId": "sig_5dd840a03a21",
       "memberIds": [
-        "sig_bb57e7996a07"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-17T22:15:38Z",
-      "latestAt": "2026-08-17T22:15:38Z"
-    },
-    {
-      "id": "clu_057497a01db3",
-      "title": "Show HN: Open-source Stripe Connect alternative",
-      "leadId": "sig_3e628aea9f03",
-      "memberIds": [
-        "sig_3e628aea9f03"
+        "sig_5dd840a03a21"
       ],
       "tags": [],
       "sources": [
@@ -3939,26 +3991,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-20T14:38:45Z",
-      "latestAt": "2026-08-20T14:38:45Z"
-    },
-    {
-      "id": "clu_2e4121585a83",
-      "title": "Every Model Cheats",
-      "leadId": "sig_2bf314b17c2a",
-      "memberIds": [
-        "sig_2bf314b17c2a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-20T13:56:59Z",
-      "latestAt": "2026-08-20T13:56:59Z"
+      "novelty": 0.76,
+      "firstSeenAt": "2026-08-20T15:29:52Z",
+      "latestAt": "2026-08-20T15:29:52Z"
     },
     {
       "id": "clu_82f56485f08b",
@@ -4097,23 +4132,6 @@
       "latestAt": "2026-08-17T23:10:06Z"
     },
     {
-      "id": "clu_ac0a6c2c2584",
-      "title": "Show HN: Check if any of the $656M in unclaimed royalties at The MLC is yours",
-      "leadId": "sig_04d899dcd393",
-      "memberIds": [
-        "sig_04d899dcd393"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.79,
-      "firstSeenAt": "2026-08-20T14:38:28Z",
-      "latestAt": "2026-08-20T14:38:28Z"
-    },
-    {
       "id": "clu_dbb62c2a66a7",
       "title": "X262: X264 with MPEG-2 Support",
       "leadId": "sig_73d7c49cce5d",
@@ -4233,23 +4251,6 @@
       "latestAt": "2026-08-18T19:07:47Z"
     },
     {
-      "id": "clu_255d20cb98fa",
-      "title": "I like 'em thick: an apology to my English teachers",
-      "leadId": "sig_68486633cf63",
-      "memberIds": [
-        "sig_68486633cf63"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-08-18T15:50:52Z",
-      "latestAt": "2026-08-18T15:50:52Z"
-    },
-    {
       "id": "clu_a63b38bc040f",
       "title": "Show HN: I canceled my AI code reviewer and wrote a free local one",
       "leadId": "sig_6b4efc59d7c2",
@@ -4333,23 +4334,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-18T09:05:48Z",
       "latestAt": "2026-08-18T09:05:48Z"
-    },
-    {
-      "id": "clu_b179901be8f6",
-      "title": "Anti-AI fonts are useless and harmful",
-      "leadId": "sig_157e2ca74123",
-      "memberIds": [
-        "sig_157e2ca74123"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-20T15:06:53Z",
-      "latestAt": "2026-08-20T15:06:53Z"
     },
     {
       "id": "clu_8d15371e4171",
