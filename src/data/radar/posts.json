@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-20T16:46:53.999Z",
+  "updatedAt": "2026-08-20T17:39:08.638Z",
   "items": [
+    {
+      "id": "post_aa0d6577f780",
+      "type": "signal",
+      "title": "HTML Can Do That",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "HTML Can Do That",
+          "url": "https://chrisburnell.com/html-can-do-that",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: HTML Can Do That",
+          "url": "https://news.ycombinator.com/item?id=49362689",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “HTML Can Do That”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (244 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "HTML Can Do That",
+              "url": "https://chrisburnell.com/html-can-do-that",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: HTML Can Do That",
+              "url": "https://news.ycombinator.com/item?id=49362689",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9241f38c9d72",
+      "createdAt": "2026-08-20T17:39:08.633Z",
+      "publishedAt": "2026-08-20T17:39:08.634Z",
+      "autoPublished": true
+    },
     {
       "id": "post_542a1a28c220",
       "type": "signal",
@@ -6705,67 +6766,6 @@
       "clusterId": "clu_ea2913bbfa02",
       "createdAt": "2026-08-17T18:53:21.065Z",
       "publishedAt": "2026-08-17T18:53:21.066Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6d8eba18d2e5",
-      "type": "signal",
-      "title": "Show HN: Saggar, a Mac terminal that keeps sessions and your attention organized",
-      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Saggar, a Mac terminal that keeps sessions and your attention organized",
-          "url": "https://saggar.marginalutility.dev/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Saggar, a Mac terminal that keeps sessions and your attention organized",
-          "url": "https://news.ycombinator.com/item?id=49331551",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Saggar, a Mac terminal that keeps sessions and your attention organized”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (7 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Saggar, a Mac terminal that keeps sessions and your attention organized",
-              "url": "https://saggar.marginalutility.dev/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Saggar, a Mac terminal that keeps sessions and your attention organized",
-              "url": "https://news.ycombinator.com/item?id=49331551",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_32a19bdae376",
-      "createdAt": "2026-08-17T16:39:20.687Z",
-      "publishedAt": "2026-08-17T16:39:20.688Z",
       "autoPublished": true
     }
   ]
