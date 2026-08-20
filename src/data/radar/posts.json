@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-08-20T19:39:05.439Z",
+  "updatedAt": "2026-08-20T20:39:21.317Z",
   "items": [
+    {
+      "id": "post_5e679ee99768",
+      "type": "signal",
+      "title": "Manage Vercel Container Registry with Vercel CLI",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Manage Vercel Container Registry with Vercel CLI",
+          "url": "https://vercel.com/changelog/manage-vercel-container-registry-with-vercel-cli",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Manage Vercel Container Registry with Vercel CLI”. The radar grouped this as a single-source story from Vercel Blog on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Manage Vercel Container Registry with Vercel CLI",
+              "url": "https://vercel.com/changelog/manage-vercel-container-registry-with-vercel-cli",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7503fe257169",
+      "createdAt": "2026-08-20T20:39:21.317Z",
+      "publishedAt": "2026-08-20T20:39:21.317Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9b6736aad681",
+      "type": "signal",
+      "title": "Show HN: Kandelo – a POSIX-compatible multi-process WASM kernel for the browser",
+      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Kandelo – a POSIX-compatible multi-process WASM kernel for the browser",
+          "url": "https://kandelo.dev/20260819-demo",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Kandelo – a POSIX-compatible multi-process WASM kernel for the browser",
+          "url": "https://news.ycombinator.com/item?id=49378305",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Kandelo – a POSIX-compatible multi-process WASM kernel for the browser”. The radar grouped this as a single-source story from Hacker News on the JavaScript, Browser internals beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Kandelo – a POSIX-compatible multi-process WASM kernel for the browser",
+              "url": "https://kandelo.dev/20260819-demo",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Kandelo – a POSIX-compatible multi-process WASM kernel for the browser",
+              "url": "https://news.ycombinator.com/item?id=49378305",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a649122e73ef",
+      "createdAt": "2026-08-20T20:39:21.316Z",
+      "publishedAt": "2026-08-20T20:39:21.317Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_8669beee30e7",
+      "type": "signal",
+      "title": "Show HN: Huzzah – a novel approach to coding with AI",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Huzzah – a novel approach to coding with AI",
+          "url": "https://www.danielvaughn.dev/posts/huzzah",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Huzzah – a novel approach to coding with AI",
+          "url": "https://news.ycombinator.com/item?id=49378768",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Huzzah – a novel approach to coding with AI”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (45 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Huzzah – a novel approach to coding with AI",
+              "url": "https://www.danielvaughn.dev/posts/huzzah",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Huzzah – a novel approach to coding with AI",
+              "url": "https://news.ycombinator.com/item?id=49378768",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e09f45882afb",
+      "createdAt": "2026-08-20T20:39:21.311Z",
+      "publishedAt": "2026-08-20T20:39:21.313Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1e7ff148235c",
       "type": "signal",
@@ -6583,189 +6762,6 @@
       "clusterId": "clu_d6b1918355f9",
       "createdAt": "2026-08-18T01:46:14.820Z",
       "publishedAt": "2026-08-18T01:46:14.821Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_afa4d9b32426",
-      "type": "signal",
-      "title": "GPT-5.6 Sol Pricing Cut by 50%",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "GPT-5.6 Sol Pricing Cut by 50%",
-          "url": "https://openrouter.ai/openai/gpt-5.6-sol",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GPT-5.6 Sol Pricing Cut by 50%",
-          "url": "https://news.ycombinator.com/item?id=49337602",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “GPT-5.6 Sol Pricing Cut by 50%”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT-5.6 Sol Pricing Cut by 50%",
-              "url": "https://openrouter.ai/openai/gpt-5.6-sol",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GPT-5.6 Sol Pricing Cut by 50%",
-              "url": "https://news.ycombinator.com/item?id=49337602",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_655f070a0421",
-      "createdAt": "2026-08-17T23:32:12.426Z",
-      "publishedAt": "2026-08-17T23:32:12.427Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ad74bf3d0729",
-      "type": "signal",
-      "title": "Cursor launches Origin, GitHub alternative",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Cursor launches Origin, GitHub alternative",
-          "url": "https://cursor.com/changelog/origin-code-hosting",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Cursor launches Origin, GitHub alternative",
-          "url": "https://news.ycombinator.com/item?id=49334209",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Cursor launches Origin, GitHub alternative”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (79 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Cursor launches Origin, GitHub alternative",
-              "url": "https://cursor.com/changelog/origin-code-hosting",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Cursor launches Origin, GitHub alternative",
-              "url": "https://news.ycombinator.com/item?id=49334209",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_225bfebbaf1e",
-      "createdAt": "2026-08-17T22:35:16.408Z",
-      "publishedAt": "2026-08-17T22:35:16.409Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3f47bd8db6cb",
-      "type": "signal",
-      "title": "Llama.cpp v0.1.0",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Llama.cpp v0.1.0",
-          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.1.0",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Llama.cpp v0.1.0",
-          "url": "https://news.ycombinator.com/item?id=49335017",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Llama.cpp v0.1.0”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Llama.cpp v0.1.0",
-              "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.1.0",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Llama.cpp v0.1.0",
-              "url": "https://news.ycombinator.com/item?id=49335017",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d6e185c522b5",
-      "createdAt": "2026-08-17T18:53:21.069Z",
-      "publishedAt": "2026-08-17T18:53:21.070Z",
       "autoPublished": true
     }
   ]
