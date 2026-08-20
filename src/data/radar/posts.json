@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-20T17:39:08.638Z",
+  "updatedAt": "2026-08-20T19:39:05.439Z",
   "items": [
+    {
+      "id": "post_1e7ff148235c",
+      "type": "signal",
+      "title": "TypeScript TypeScript 7.0.2",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "TypeScript TypeScript 7.0.2",
+          "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.0.2",
+          "source": "TypeScript releases"
+        }
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "TypeScript releases published “TypeScript TypeScript 7.0.2”. The radar grouped this as a single-source story from TypeScript releases on the TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "TypeScript TypeScript 7.0.2",
+              "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.0.2",
+              "source": "TypeScript releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_07f2fd84702c",
+      "createdAt": "2026-08-20T19:39:05.436Z",
+      "publishedAt": "2026-08-20T19:39:05.436Z",
+      "autoPublished": true
+    },
     {
       "id": "post_aa0d6577f780",
       "type": "signal",
@@ -6715,57 +6766,6 @@
       "clusterId": "clu_d6e185c522b5",
       "createdAt": "2026-08-17T18:53:21.069Z",
       "publishedAt": "2026-08-17T18:53:21.070Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e93433c0e544",
-      "type": "signal",
-      "title": "Deploy Cursor Origin repositories with Vercel in public beta",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Deploy Cursor Origin repositories with Vercel in public beta",
-          "url": "https://vercel.com/changelog/deploy-cursor-origin-repositories-with-vercel-in-public-beta",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Deploy Cursor Origin repositories with Vercel in public beta”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Deploy Cursor Origin repositories with Vercel in public beta",
-              "url": "https://vercel.com/changelog/deploy-cursor-origin-repositories-with-vercel-in-public-beta",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ea2913bbfa02",
-      "createdAt": "2026-08-17T18:53:21.065Z",
-      "publishedAt": "2026-08-17T18:53:21.066Z",
       "autoPublished": true
     }
   ]
