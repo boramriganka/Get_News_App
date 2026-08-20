@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-08-20T15:44:24.705Z",
+  "updatedAt": "2026-08-20T16:46:53.999Z",
   "items": [
+    {
+      "id": "post_542a1a28c220",
+      "type": "signal",
+      "title": "Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces",
+          "url": "https://arxiv.org/abs/2504.09762",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces",
+          "url": "https://news.ycombinator.com/item?id=49360140",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (113 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces",
+              "url": "https://arxiv.org/abs/2504.09762",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces",
+              "url": "https://news.ycombinator.com/item?id=49360140",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a540612fb9aa",
+      "createdAt": "2026-08-20T16:46:53.999Z",
+      "publishedAt": "2026-08-20T16:46:53.999Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_22e97b747e93",
+      "type": "signal",
+      "title": "Clean up Claude 5's token vomit with a separate LLM",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Clean up Claude 5's token vomit with a separate LLM",
+          "url": "https://github.com/zachahn/vomit",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Clean up Claude 5's token vomit with a separate LLM",
+          "url": "https://news.ycombinator.com/item?id=49375996",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Clean up Claude 5's token vomit with a separate LLM”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (48 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Clean up Claude 5's token vomit with a separate LLM",
+              "url": "https://github.com/zachahn/vomit",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Clean up Claude 5's token vomit with a separate LLM",
+              "url": "https://news.ycombinator.com/item?id=49375996",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c1ee8a65b39a",
+      "createdAt": "2026-08-20T16:46:53.998Z",
+      "publishedAt": "2026-08-20T16:46:53.999Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_af8f52acb6e3",
+      "type": "signal",
+      "title": "Bun 1.4 is now available in Vercel Functions",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Bun 1.4 is now available in Vercel Functions",
+          "url": "https://vercel.com/changelog/bun-1-4-is-now-available-in-vercel-functions",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Bun 1.4 is now available in Vercel Functions”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Bun 1.4 is now available in Vercel Functions",
+              "url": "https://vercel.com/changelog/bun-1-4-is-now-available-in-vercel-functions",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9ebbf2dbcb8b",
+      "createdAt": "2026-08-20T16:46:53.992Z",
+      "publishedAt": "2026-08-20T16:46:53.993Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e98a6dad503a",
       "type": "signal",
@@ -6590,189 +6766,6 @@
       "clusterId": "clu_32a19bdae376",
       "createdAt": "2026-08-17T16:39:20.687Z",
       "publishedAt": "2026-08-17T16:39:20.688Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f8375f7d1d55",
-      "type": "signal",
-      "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
-      "dek": "Signal note · 2 sources · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
-          "url": "https://news.ycombinator.com/item?id=49332751",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
-          "url": "https://speko.ai/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
-          "url": "https://news.ycombinator.com/item?id=49332751",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Launch HN: Speko (YC S26) – OpenRouter for Voice AI”. The radar grouped this as 2 related items across 1 source on the LLMs beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
-              "url": "https://news.ycombinator.com/item?id=49332751",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
-              "url": "https://speko.ai/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Launch HN: Speko (YC S26) – OpenRouter for Voice AI",
-              "url": "https://news.ycombinator.com/item?id=49332751",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_699dd372c6a1",
-      "createdAt": "2026-08-17T16:39:20.686Z",
-      "publishedAt": "2026-08-17T16:39:20.687Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a12455dc99a1",
-      "type": "signal",
-      "title": "GPT-5.6 Sol is 50% off on AI Gateway for the next month",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "GPT-5.6 Sol is 50% off on AI Gateway for the next month",
-          "url": "https://vercel.com/changelog/gpt-5-6-sol-is-50-off-on-ai-gateway-for-the-next-month",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “GPT-5.6 Sol is 50% off on AI Gateway for the next month”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT-5.6 Sol is 50% off on AI Gateway for the next month",
-              "url": "https://vercel.com/changelog/gpt-5-6-sol-is-50-off-on-ai-gateway-for-the-next-month",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f8472ef340eb",
-      "createdAt": "2026-08-17T16:39:20.683Z",
-      "publishedAt": "2026-08-17T16:39:20.684Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f5afbff4989e",
-      "type": "signal",
-      "title": "AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
-          "url": "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
-          "url": "https://news.ycombinator.com/item?id=49331423",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (18 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
-              "url": "https://www.wiz.io/blog/red-agent-snowflake-copilot-cicd-bug",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: AI-Generated GitHub Copilot \"Autofix\" Allowed Compromise of Snowflake's Jira",
-              "url": "https://news.ycombinator.com/item?id=49331423",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_49de1dc9e2dc",
-      "createdAt": "2026-08-17T15:34:48.232Z",
-      "publishedAt": "2026-08-17T15:34:48.233Z",
       "autoPublished": true
     }
   ]
