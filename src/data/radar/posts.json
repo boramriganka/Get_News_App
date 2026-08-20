@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-19T23:32:11.950Z",
+  "updatedAt": "2026-08-20T01:47:07.821Z",
   "items": [
+    {
+      "id": "post_53c6065a612d",
+      "type": "signal",
+      "title": "Manabu Kosaka's Handmade Paper Sculptures",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Manabu Kosaka's Handmade Paper Sculptures",
+          "url": "https://coca11272000.wixsite.com/manabukosaka",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Manabu Kosaka's Handmade Paper Sculptures",
+          "url": "https://news.ycombinator.com/item?id=49362001",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Manabu Kosaka's Handmade Paper Sculptures”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (24 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Manabu Kosaka's Handmade Paper Sculptures",
+              "url": "https://coca11272000.wixsite.com/manabukosaka",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Manabu Kosaka's Handmade Paper Sculptures",
+              "url": "https://news.ycombinator.com/item?id=49362001",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_65ba1b9db819",
+      "createdAt": "2026-08-20T01:47:07.817Z",
+      "publishedAt": "2026-08-20T01:47:07.817Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5830edefa81e",
       "type": "signal",
@@ -7020,67 +7081,6 @@
       "clusterId": "clu_b8cb6412f3cd",
       "createdAt": "2026-08-14T19:53:43.538Z",
       "publishedAt": "2026-08-14T19:53:43.539Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6c6e151bb450",
-      "type": "signal",
-      "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels",
-          "url": "https://arxiv.org/abs/2608.12700",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: A Contract-Grade Verifier for LLM-Generated GPU Kernels",
-          "url": "https://news.ycombinator.com/item?id=49301417",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “A Contract-Grade Verifier for LLM-Generated GPU Kernels”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Contract-Grade Verifier for LLM-Generated GPU Kernels",
-              "url": "https://arxiv.org/abs/2608.12700",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: A Contract-Grade Verifier for LLM-Generated GPU Kernels",
-              "url": "https://news.ycombinator.com/item?id=49301417",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f9a56352ef46",
-      "createdAt": "2026-08-14T19:07:58.389Z",
-      "publishedAt": "2026-08-14T19:07:58.390Z",
       "autoPublished": true
     }
   ]
