@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-08-20T13:06:25.101Z",
+  "updatedAt": "2026-08-20T14:16:52.767Z",
   "items": [
+    {
+      "id": "post_6f3ea4f7f29e",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-20",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.2.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.2",
+          "source": "Vite releases"
+        },
+        {
+          "title": "SPADE: Self-Play in Adaptive Synthetic Executable Environments",
+          "url": "https://arxiv.org/abs/2608.19197v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Finetuning Strategies for Querying Sounds by Vocal Imitation",
+          "url": "https://arxiv.org/abs/2608.19174v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication",
+          "url": "https://arxiv.org/abs/2608.19161v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets",
+          "url": "https://arxiv.org/abs/2608.19147v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Geometric Iterative Retrieval for Neural Audio Codec Resynthesis",
+          "url": "https://arxiv.org/abs/2608.19141v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "ai-papers",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 81 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.2.2 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "SPADE: Self-Play in Adaptive Synthetic Executable Environments — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Finetuning Strategies for Querying Sounds by Vocal Imitation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.2.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.2",
+              "source": "Vite releases"
+            },
+            {
+              "title": "SPADE: Self-Play in Adaptive Synthetic Executable Environments",
+              "url": "https://arxiv.org/abs/2608.19197v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Finetuning Strategies for Querying Sounds by Vocal Imitation",
+              "url": "https://arxiv.org/abs/2608.19174v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication",
+              "url": "https://arxiv.org/abs/2608.19161v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets",
+              "url": "https://arxiv.org/abs/2608.19147v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Geometric Iterative Retrieval for Neural Audio Codec Resynthesis",
+              "url": "https://arxiv.org/abs/2608.19141v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-20",
+      "createdAt": "2026-08-20T14:16:52.765Z",
+      "publishedAt": "2026-08-20T14:16:52.767Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ab378207392e",
       "type": "signal",
@@ -6651,120 +6766,6 @@
       "clusterId": "clu_d349b7b1c7a3",
       "createdAt": "2026-08-17T14:38:12.788Z",
       "publishedAt": "2026-08-17T14:38:12.789Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3859ce6aa47d",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-17",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "MathCode, Mathematical Coding Agent",
-          "url": "https://math-ai-org.github.io/mathcode",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Pi coding agent: config folder is out of place on Linux",
-          "url": "https://github.com/earendil-works/pi/issues/534",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing",
-          "url": "https://daringfireball.net/2026/08/anthropics_watermark_text_adulteration_in_claude_is_a_perversion_of_writing",
-          "source": "Hacker News"
-        },
-        {
-          "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-          "url": "https://blog.roboflow.com/openai-gpt-5-6",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Tell HN: Cloudflare silently injects its analytics when you switch nameservers",
-          "url": "https://news.ycombinator.com/item?id=49322107",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Claude Seems Down",
-          "url": "https://news.ycombinator.com/item?id=49324078",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents",
-        "llm",
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 56 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "MathCode, Mathematical Coding Agent — 1 source, importance 0.81, on the AI coding tools, AI agents beat.",
-            "Pi coding agent: config folder is out of place on Linux — 1 source, importance 0.77, on the AI coding tools, AI agents beat.",
-            "Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing — 1 source, importance 0.66, on the LLMs beat.",
-            "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released — 1 source, importance 0.62, on the LLMs beat.",
-            "Tell HN: Cloudflare silently injects its analytics when you switch nameservers — 1 source, importance 0.61, on the Web platform beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "MathCode, Mathematical Coding Agent",
-              "url": "https://math-ai-org.github.io/mathcode",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Pi coding agent: config folder is out of place on Linux",
-              "url": "https://github.com/earendil-works/pi/issues/534",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Anthropic's 'Watermark' Text Adulteration in Claude Is a Perversion of Writing",
-              "url": "https://daringfireball.net/2026/08/anthropics_watermark_text_adulteration_in_claude_is_a_perversion_of_writing",
-              "source": "Hacker News"
-            },
-            {
-              "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-              "url": "https://blog.roboflow.com/openai-gpt-5-6",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Tell HN: Cloudflare silently injects its analytics when you switch nameservers",
-              "url": "https://news.ycombinator.com/item?id=49322107",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Claude Seems Down",
-              "url": "https://news.ycombinator.com/item?id=49324078",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-17",
-      "createdAt": "2026-08-17T14:03:38.804Z",
-      "publishedAt": "2026-08-17T14:03:38.805Z",
       "autoPublished": true
     }
   ]
