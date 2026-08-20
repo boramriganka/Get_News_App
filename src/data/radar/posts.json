@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-08-20T10:41:19.447Z",
+  "updatedAt": "2026-08-20T13:06:25.101Z",
   "items": [
+    {
+      "id": "post_ab378207392e",
+      "type": "signal",
+      "title": "Show HN: I trained a 125M model to autocomplete piano on-device",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: I trained a 125M model to autocomplete piano on-device",
+          "url": "https://simedw.com/2026/08/20/midi-autocomplete",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: I trained a 125M model to autocomplete piano on-device",
+          "url": "https://news.ycombinator.com/item?id=49373456",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: I trained a 125M model to autocomplete piano on-device”. The radar grouped this as a single-source story from Hacker News on the Frontend performance, AI coding tools, LLMs beat. It is drawing attention on Hacker News (43 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: I trained a 125M model to autocomplete piano on-device",
+              "url": "https://simedw.com/2026/08/20/midi-autocomplete",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: I trained a 125M model to autocomplete piano on-device",
+              "url": "https://news.ycombinator.com/item?id=49373456",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e8c444995378",
+      "createdAt": "2026-08-20T13:06:25.096Z",
+      "publishedAt": "2026-08-20T13:06:25.097Z",
+      "autoPublished": true
+    },
     {
       "id": "post_840a413ee72a",
       "type": "signal",
@@ -6698,67 +6765,6 @@
       "digestDate": "2026-08-17",
       "createdAt": "2026-08-17T14:03:38.804Z",
       "publishedAt": "2026-08-17T14:03:38.805Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f0ea49b28fff",
-      "type": "signal",
-      "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-          "url": "https://blog.roboflow.com/openai-gpt-5-6",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-          "url": "https://news.ycombinator.com/item?id=49329575",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “GPT 5.6 Sol is the best \"vision\" model OpenAI ever released”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-              "url": "https://blog.roboflow.com/openai-gpt-5-6",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GPT 5.6 Sol is the best \"vision\" model OpenAI ever released",
-              "url": "https://news.ycombinator.com/item?id=49329575",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b0ecc714b04f",
-      "createdAt": "2026-08-17T13:01:53.610Z",
-      "publishedAt": "2026-08-17T13:01:53.611Z",
       "autoPublished": true
     }
   ]
