@@ -2,77 +2,77 @@
   "seeded": false,
   "seededAt": "2026-06-12T12:26:31.082Z",
   "note": "Curated starter set — replaced by live signals after the first scheduled ingest run.",
-  "lastIngestAt": "2026-08-21T09:43:43.027Z",
+  "lastIngestAt": "2026-08-21T10:36:59.118Z",
   "sourceHealth": {
     "hn": {
       "ok": true,
       "items": 50,
-      "at": "2026-08-21T09:43:42.739Z"
+      "at": "2026-08-21T10:36:58.829Z"
     },
     "react-blog": {
       "ok": true,
       "items": 23,
-      "at": "2026-08-21T09:43:42.741Z"
+      "at": "2026-08-21T10:36:58.831Z"
     },
     "vue-blog": {
       "ok": true,
       "items": 15,
-      "at": "2026-08-21T09:43:42.742Z"
+      "at": "2026-08-21T10:36:58.832Z"
     },
     "vercel-blog": {
       "ok": true,
       "items": 1494,
-      "at": "2026-08-21T09:43:42.931Z"
+      "at": "2026-08-21T10:36:59.021Z"
     },
     "v8-blog": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-21T09:43:42.935Z"
+      "at": "2026-08-21T10:36:59.028Z"
     },
     "chrome-blog": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-21T09:43:42.936Z"
+      "at": "2026-08-21T10:36:59.028Z"
     },
     "mozilla-hacks": {
       "ok": true,
       "items": 20,
-      "at": "2026-08-21T09:43:42.938Z"
+      "at": "2026-08-21T10:36:59.031Z"
     },
     "github-eng": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-21T09:43:42.939Z"
+      "at": "2026-08-21T10:36:59.032Z"
     },
     "arxiv-ai": {
       "ok": true,
       "items": 25,
-      "at": "2026-08-21T09:43:42.942Z"
+      "at": "2026-08-21T10:36:59.034Z"
     },
     "rel-react": {
-      "ok": true,
-      "items": 10,
-      "at": "2026-08-21T09:43:42.942Z"
+      "ok": false,
+      "error": "HTTP 502 for https://github.com/facebook/react/releases.atom",
+      "at": "2026-08-21T10:36:59.034Z"
     },
     "rel-vue": {
-      "ok": true,
-      "items": 10,
-      "at": "2026-08-21T09:43:42.943Z"
+      "ok": false,
+      "error": "HTTP 502 for https://github.com/vuejs/core/releases.atom",
+      "at": "2026-08-21T10:36:59.035Z"
     },
     "rel-vite": {
-      "ok": true,
-      "items": 10,
-      "at": "2026-08-21T09:43:42.943Z"
+      "ok": false,
+      "error": "HTTP 502 for https://github.com/vitejs/vite/releases.atom",
+      "at": "2026-08-21T10:36:59.035Z"
     },
     "rel-typescript": {
-      "ok": true,
-      "items": 10,
-      "at": "2026-08-21T09:43:42.944Z"
+      "ok": false,
+      "error": "HTTP 502 for https://github.com/microsoft/TypeScript/releases.atom",
+      "at": "2026-08-21T10:36:59.035Z"
     },
     "rel-node": {
-      "ok": true,
-      "items": 10,
-      "at": "2026-08-21T09:43:42.947Z"
+      "ok": false,
+      "error": "HTTP 502 for https://github.com/nodejs/node/releases.atom",
+      "at": "2026-08-21T10:36:59.035Z"
     }
   },
   "counts": {
