@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-08-21T03:12:11.583Z",
+  "updatedAt": "2026-08-21T04:49:40.425Z",
   "items": [
+    {
+      "id": "post_eaf99dd84824",
+      "type": "signal",
+      "title": "Explainable Transformer Models for Clinical Prediction Tasks on Structured Electronic Health Records",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Explainable Transformer Models for Clinical Prediction Tasks on Structured Electronic Health Records",
+          "url": "https://arxiv.org/abs/2608.20315v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Explainable Transformer Models for Clinical Prediction Tasks on Structured Electronic Health Records”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Explainable Transformer Models for Clinical Prediction Tasks on Structured Electronic Health Records",
+              "url": "https://arxiv.org/abs/2608.20315v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9e411ae7f7e5",
+      "createdAt": "2026-08-21T04:49:40.424Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"clinical\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_7293c0b6673a",
+      "type": "signal",
+      "title": "MidTool: Mid-training Data Synthesis for Agentic Tool Use",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "MidTool: Mid-training Data Synthesis for Agentic Tool Use",
+          "url": "https://arxiv.org/abs/2608.20314v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “MidTool: Mid-training Data Synthesis for Agentic Tool Use”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "MidTool: Mid-training Data Synthesis for Agentic Tool Use",
+              "url": "https://arxiv.org/abs/2608.20314v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_302e3ac36de2",
+      "createdAt": "2026-08-21T04:49:40.424Z",
+      "publishedAt": "2026-08-21T04:49:40.424Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_193a4f34bf76",
+      "type": "signal",
+      "title": "Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation",
+          "url": "https://arxiv.org/abs/2608.20316v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation",
+              "url": "https://arxiv.org/abs/2608.20316v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2d49d9d5c923",
+      "createdAt": "2026-08-21T04:49:40.418Z",
+      "publishedAt": "2026-08-21T04:49:40.419Z",
+      "autoPublished": true
+    },
     {
       "id": "post_af3429e3bc19",
       "type": "signal",
@@ -6592,172 +6759,6 @@
       "clusterId": "clu_6b9096eb2a3d",
       "createdAt": "2026-08-18T04:46:07.858Z",
       "publishedAt": "2026-08-18T04:46:07.859Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c7c87adc934d",
-      "type": "signal",
-      "title": "When Agents Coordinate: Measuring Coordination in Multi-Agent AI Coding",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When Agents Coordinate: Measuring Coordination in Multi-Agent AI Coding",
-          "url": "https://arxiv.org/abs/2608.16801v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When Agents Coordinate: Measuring Coordination in Multi-Agent AI Coding”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When Agents Coordinate: Measuring Coordination in Multi-Agent AI Coding",
-              "url": "https://arxiv.org/abs/2608.16801v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_760513b2ab4d",
-      "createdAt": "2026-08-18T03:53:14.930Z",
-      "publishedAt": "2026-08-18T03:53:14.930Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_390cdeff07a9",
-      "type": "signal",
-      "title": "Q-based Variational Inverse Reinforcement Learning",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Q-based Variational Inverse Reinforcement Learning",
-          "url": "https://arxiv.org/abs/2608.16888v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Q-based Variational Inverse Reinforcement Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Q-based Variational Inverse Reinforcement Learning",
-              "url": "https://arxiv.org/abs/2608.16888v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cf0e42bc9b88",
-      "createdAt": "2026-08-18T03:53:14.930Z",
-      "publishedAt": "2026-08-18T03:53:14.930Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_232c4a507bc2",
-      "type": "signal",
-      "title": "When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents",
-          "url": "https://arxiv.org/abs/2608.16806v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents",
-              "url": "https://arxiv.org/abs/2608.16806v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_babd22636644",
-      "createdAt": "2026-08-18T03:53:14.925Z",
-      "publishedAt": "2026-08-18T03:53:14.926Z",
       "autoPublished": true
     }
   ]
