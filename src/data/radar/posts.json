@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-21T20:35:53.564Z",
+  "updatedAt": "2026-08-21T21:34:25.651Z",
   "items": [
+    {
+      "id": "post_ef2ffebf11a0",
+      "type": "signal",
+      "title": "GPT-5.6 Sol is now 50% off a lower price",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-5.6 Sol is now 50% off a lower price",
+          "url": "https://vercel.com/changelog/gpt-5-6-sol-is-now-50-percent-off-a-lower-price",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “GPT-5.6 Sol is now 50% off a lower price”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-5.6 Sol is now 50% off a lower price",
+              "url": "https://vercel.com/changelog/gpt-5-6-sol-is-now-50-percent-off-a-lower-price",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_70d648cd44de",
+      "createdAt": "2026-08-21T21:34:25.647Z",
+      "publishedAt": "2026-08-21T21:34:25.648Z",
+      "autoPublished": true
+    },
     {
       "id": "post_60306cbe576e",
       "type": "signal",
@@ -6721,67 +6772,6 @@
       "clusterId": "clu_4c6309d786d7",
       "createdAt": "2026-08-19T03:07:07.390Z",
       "publishedAt": "2026-08-19T03:07:07.391Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b726b9213a8f",
-      "type": "signal",
-      "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
-          "url": "https://bfi.uchicago.edu/wp-content/uploads/2026/08/BFI_WP_2026-108-1.pdf",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: New paper shows that 37% of workers in US saw real wages decline from 2021-2024…",
-          "url": "https://news.ycombinator.com/item?id=49355142",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "New paper shows that 37% of workers in US saw real wages decline from 2021-2024 [pdf]",
-              "url": "https://bfi.uchicago.edu/wp-content/uploads/2026/08/BFI_WP_2026-108-1.pdf",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: New paper shows that 37% of workers in US saw real wages decline from 2021-2024…",
-              "url": "https://news.ycombinator.com/item?id=49355142",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f4430096cd95",
-      "createdAt": "2026-08-19T01:48:25.635Z",
-      "publishedAt": "2026-08-19T01:48:25.636Z",
       "autoPublished": true
     }
   ]
