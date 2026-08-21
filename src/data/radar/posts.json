@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-21T14:09:26.051Z",
+  "updatedAt": "2026-08-21T14:47:52.217Z",
   "items": [
+    {
+      "id": "post_3b24d5bc0ba3",
+      "type": "signal",
+      "title": "Kino: A high-performance Ractor web server for Ruby 4.0",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "Kino: A high-performance Ractor web server for Ruby 4.0",
+          "url": "https://github.com/yaroslav/kino",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Kino: A high-performance Ractor web server for Ruby 4.0",
+          "url": "https://news.ycombinator.com/item?id=49386383",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Kino: A high-performance Ractor web server for Ruby 4.0”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (32 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Kino: A high-performance Ractor web server for Ruby 4.0",
+              "url": "https://github.com/yaroslav/kino",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Kino: A high-performance Ractor web server for Ruby 4.0",
+              "url": "https://news.ycombinator.com/item?id=49386383",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ffda020bb2ff",
+      "createdAt": "2026-08-21T14:47:52.212Z",
+      "publishedAt": "2026-08-21T14:47:52.213Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a57918f26dd1",
       "type": "briefing",
@@ -6704,70 +6765,6 @@
       "clusterId": "clu_36ad6d070112",
       "createdAt": "2026-08-18T17:37:04.666Z",
       "publishedAt": "2026-08-18T17:37:04.667Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_88e96d04b580",
-      "type": "signal",
-      "title": "Claude: Degraded Performance for Multiple Models",
-      "dek": "Signal note · 1 source · importance 0.82 · generated draft",
-      "sources": [
-        {
-          "title": "Claude: Degraded Performance for Multiple Models",
-          "url": "https://status.claude.com/incidents/q7txxvbsftgq",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Claude: Degraded Performance for Multiple Models",
-          "url": "https://news.ycombinator.com/item?id=49348163",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "performance",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Claude: Degraded Performance for Multiple Models”. The radar grouped this as a single-source story from Hacker News on the Frontend performance, LLMs beat. It is drawing attention on Hacker News (126 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude: Degraded Performance for Multiple Models",
-              "url": "https://status.claude.com/incidents/q7txxvbsftgq",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Claude: Degraded Performance for Multiple Models",
-              "url": "https://news.ycombinator.com/item?id=49348163",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d3bfe8ada4e0",
-      "createdAt": "2026-08-18T17:37:04.662Z",
-      "publishedAt": "2026-08-18T17:37:04.663Z",
       "autoPublished": true
     }
   ]
