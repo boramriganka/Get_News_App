@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-08-21T13:05:14.599Z",
+  "updatedAt": "2026-08-21T14:09:26.051Z",
   "items": [
+    {
+      "id": "post_a57918f26dd1",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-21",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models",
+          "url": "https://arxiv.org/abs/2608.20338v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
+          "url": "https://arxiv.org/abs/2608.20320v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement",
+          "url": "https://arxiv.org/abs/2608.20318v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation",
+          "url": "https://arxiv.org/abs/2608.20316v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Explainable Transformer Models for Clinical Prediction Tasks on Structured Electronic Health Records",
+          "url": "https://arxiv.org/abs/2608.20315v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "MidTool: Mid-training Data Synthesis for Agentic Tool Use",
+          "url": "https://arxiv.org/abs/2608.20314v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 90 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Explainable Transformer Models for Clinical Prediction Tasks on Structured Electronic Health Records — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models",
+              "url": "https://arxiv.org/abs/2608.20338v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "An Agentic Approach for Active Data Collection, Travel Behavior Modeling, and Weather-Sensitive Demand Prediction",
+              "url": "https://arxiv.org/abs/2608.20320v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement",
+              "url": "https://arxiv.org/abs/2608.20318v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimation",
+              "url": "https://arxiv.org/abs/2608.20316v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Explainable Transformer Models for Clinical Prediction Tasks on Structured Electronic Health Records",
+              "url": "https://arxiv.org/abs/2608.20315v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "MidTool: Mid-training Data Synthesis for Agentic Tool Use",
+              "url": "https://arxiv.org/abs/2608.20314v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-21",
+      "createdAt": "2026-08-21T14:09:26.049Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"clinical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_6bbcaede5384",
       "type": "signal",
@@ -6653,67 +6768,6 @@
       "clusterId": "clu_d3bfe8ada4e0",
       "createdAt": "2026-08-18T17:37:04.662Z",
       "publishedAt": "2026-08-18T17:37:04.663Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cd6e02bddd1e",
-      "type": "signal",
-      "title": "Muse Glimmer is a memory hierarchy disguised as a 30B Transformer",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Muse Glimmer is a memory hierarchy disguised as a 30B Transformer",
-          "url": "https://abstractextraordinary.com/blog/how-muse-glimmer-fits-an-agent-on-your-device",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Muse Glimmer is a memory hierarchy disguised as a 30B Transformer",
-          "url": "https://news.ycombinator.com/item?id=49346074",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Muse Glimmer is a memory hierarchy disguised as a 30B Transformer”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (4 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Muse Glimmer is a memory hierarchy disguised as a 30B Transformer",
-              "url": "https://abstractextraordinary.com/blog/how-muse-glimmer-fits-an-agent-on-your-device",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Muse Glimmer is a memory hierarchy disguised as a 30B Transformer",
-              "url": "https://news.ycombinator.com/item?id=49346074",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_dacbe617c6a8",
-      "createdAt": "2026-08-18T16:44:20.707Z",
-      "publishedAt": "2026-08-18T16:44:20.708Z",
       "autoPublished": true
     }
   ]
