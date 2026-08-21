@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-21T19:42:38.874Z",
+  "updatedAt": "2026-08-21T20:32:24.267Z",
   "items": [
     {
       "id": "clu_766039af737f",
@@ -57,7 +57,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.78,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-20T00:00:00.000Z",
       "latestAt": "2026-08-20T00:00:00.000Z"
     },
@@ -77,7 +77,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-20T00:00:00.000Z",
       "latestAt": "2026-08-20T00:00:00.000Z"
     },
@@ -300,7 +300,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-20T16:28:28.000Z",
       "latestAt": "2026-08-20T16:28:28.000Z"
     },
@@ -634,6 +634,25 @@
       ],
       "tags": [
         "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-21T00:00:00.000Z",
+      "latestAt": "2026-08-21T00:00:00.000Z"
+    },
+    {
+      "id": "clu_8d9027812acd",
+      "title": "GPT-5.6 Sol pricing drops on AI Gateway, and 50% discount still applies",
+      "leadId": "sig_aa9917fe83eb",
+      "memberIds": [
+        "sig_aa9917fe83eb"
+      ],
+      "tags": [
+        "llm"
       ],
       "sources": [
         "vercel-blog"
@@ -1267,9 +1286,28 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-08-20T00:00:00.000Z",
       "latestAt": "2026-08-20T00:00:00.000Z"
+    },
+    {
+      "id": "clu_436d7728a15e",
+      "title": "Claudette: Make Claude Stop Talking Like a BuzzFeed Article",
+      "leadId": "sig_0dbbd03afc61",
+      "memberIds": [
+        "sig_0dbbd03afc61"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-21T14:31:52Z",
+      "latestAt": "2026-08-21T14:31:52Z"
     },
     {
       "id": "clu_39ec8ae387ac",
@@ -1308,25 +1346,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T11:35:26Z",
       "latestAt": "2026-08-19T11:35:26Z"
-    },
-    {
-      "id": "clu_436d7728a15e",
-      "title": "Claudette: Make Claude Stop Talking Like a BuzzFeed Article",
-      "leadId": "sig_0dbbd03afc61",
-      "memberIds": [
-        "sig_0dbbd03afc61"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-21T14:31:52Z",
-      "latestAt": "2026-08-21T14:31:52Z"
     },
     {
       "id": "clu_f8004f1472b9",
@@ -1539,6 +1558,25 @@
       "latestAt": "2026-08-19T16:18:57Z"
     },
     {
+      "id": "clu_b4484213bb0b",
+      "title": "Bringing the cybersecurity capabilities of Claude Mythos 5 to more defenders",
+      "leadId": "sig_62928a839319",
+      "memberIds": [
+        "sig_62928a839319"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-21T18:48:28Z",
+      "latestAt": "2026-08-21T18:48:28Z"
+    },
+    {
       "id": "clu_75ff504ee3bf",
       "title": "Show HN: AgentSight – eBPF observability for AI agents, no code changes",
       "leadId": "sig_18da23f22c10",
@@ -1596,6 +1634,25 @@
       "latestAt": "2026-08-21T11:43:38Z"
     },
     {
+      "id": "clu_a862a49ab398",
+      "title": "Quick impressions: A week of using Codex more than Claude",
+      "leadId": "sig_04f8d146dcf4",
+      "memberIds": [
+        "sig_04f8d146dcf4"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-21T19:51:48Z",
+      "latestAt": "2026-08-21T19:51:48Z"
+    },
+    {
       "id": "clu_ffda020bb2ff",
       "title": "Kino: A high-performance Ractor web server for Ruby 4.0",
       "leadId": "sig_9f78e3d5f51d",
@@ -1651,25 +1708,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-08-19T17:45:41Z",
       "latestAt": "2026-08-19T17:45:41Z"
-    },
-    {
-      "id": "clu_319ca004d95d",
-      "title": "Bun 1.4 Rust rewrite is not looking good",
-      "leadId": "sig_30b22a27275f",
-      "memberIds": [
-        "sig_30b22a27275f"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.54,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T05:51:17Z",
-      "latestAt": "2026-08-19T05:51:17Z"
     },
     {
       "id": "clu_feafa8b54380",
@@ -1771,7 +1809,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-08-20T17:00:00.000Z",
       "latestAt": "2026-08-20T17:00:00.000Z"
     },
@@ -1791,23 +1829,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-20T04:00:00.000Z",
       "latestAt": "2026-08-20T04:00:00.000Z"
-    },
-    {
-      "id": "clu_4a1e5b327bde",
-      "title": "Algolia joins the Vercel Marketplace",
-      "leadId": "sig_0645d41f7ff7",
-      "memberIds": [
-        "sig_0645d41f7ff7"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T04:00:00.000Z",
-      "latestAt": "2026-08-19T04:00:00.000Z"
     },
     {
       "id": "clu_e45d4af768f4",
@@ -1994,7 +2015,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-20T13:23:12Z",
       "latestAt": "2026-08-20T13:23:12Z"
     },
@@ -2062,7 +2083,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T12:19:52Z",
       "latestAt": "2026-08-19T12:19:52Z"
     },
@@ -2082,6 +2103,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T11:46:58Z",
       "latestAt": "2026-08-19T11:46:58Z"
+    },
+    {
+      "id": "clu_b7b5babd8382",
+      "title": "I accidentally logged phone calls to military bases",
+      "leadId": "sig_37d18ed8505b",
+      "memberIds": [
+        "sig_37d18ed8505b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-21T13:11:28Z",
+      "latestAt": "2026-08-21T13:11:28Z"
     },
     {
       "id": "clu_50028aa5c090",
@@ -2218,23 +2256,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-08-21T15:17:04Z",
       "latestAt": "2026-08-21T15:17:04Z"
-    },
-    {
-      "id": "clu_b7b5babd8382",
-      "title": "I accidentally logged phone calls to military bases",
-      "leadId": "sig_37d18ed8505b",
-      "memberIds": [
-        "sig_37d18ed8505b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-21T13:11:28Z",
-      "latestAt": "2026-08-21T13:11:28Z"
     },
     {
       "id": "clu_b3f81f3ba47e",
@@ -2640,7 +2661,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-08-19T15:14:25Z",
       "latestAt": "2026-08-19T15:14:25Z"
     },
@@ -2674,26 +2695,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T07:47:19Z",
       "latestAt": "2026-08-19T07:47:19Z"
-    },
-    {
-      "id": "clu_011b5ac7b195",
-      "title": "Palomar: A registry of Lean verified mathematics",
-      "leadId": "sig_308b95afa299",
-      "memberIds": [
-        "sig_308b95afa299"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T02:41:50Z",
-      "latestAt": "2026-08-19T02:41:50Z"
     },
     {
       "id": "clu_96e20fe38492",
@@ -2929,7 +2933,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T18:34:45Z",
       "latestAt": "2026-08-19T18:34:45Z"
     },
@@ -2951,6 +2955,23 @@
       "latestAt": "2026-08-19T16:25:37Z"
     },
     {
+      "id": "clu_a0db8d93a8f1",
+      "title": "What happens when a GPU reads memory",
+      "leadId": "sig_7b8d3d36b349",
+      "memberIds": [
+        "sig_7b8d3d36b349"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-21T16:16:42Z",
+      "latestAt": "2026-08-21T16:16:42Z"
+    },
+    {
       "id": "clu_ba7cb3a82663",
       "title": "I Just Want to Search",
       "leadId": "sig_0b77dcdb5162",
@@ -2966,6 +2987,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-08-21T16:00:54Z",
       "latestAt": "2026-08-21T16:00:54Z"
+    },
+    {
+      "id": "clu_0e85cf89818c",
+      "title": "How We Made a Text-to-Speech Model Respond in Sub-50 ms",
+      "leadId": "sig_68a680ec4501",
+      "memberIds": [
+        "sig_68a680ec4501"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-21T15:51:10Z",
+      "latestAt": "2026-08-21T15:51:10Z"
     },
     {
       "id": "clu_b390690ef52c",
@@ -3036,6 +3074,23 @@
       "latestAt": "2026-08-21T14:16:17Z"
     },
     {
+      "id": "clu_c3651c4b7fb0",
+      "title": "The road to ACID transactions in Cassandra 6",
+      "leadId": "sig_bec05b6557e5",
+      "memberIds": [
+        "sig_bec05b6557e5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-21T12:08:19Z",
+      "latestAt": "2026-08-21T12:08:19Z"
+    },
+    {
       "id": "clu_f12aeccca036",
       "title": "The Religious Experience of Philip K. Dick by R. Crumb (1986)",
       "leadId": "sig_98316585b285",
@@ -3068,6 +3123,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-08-21T00:28:37Z",
       "latestAt": "2026-08-21T00:28:37Z"
+    },
+    {
+      "id": "clu_502c60422a4d",
+      "title": "Scientists Release Biggest 2D Map of the Universe",
+      "leadId": "sig_4e1e55b3bd8c",
+      "memberIds": [
+        "sig_4e1e55b3bd8c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-20T21:42:51Z",
+      "latestAt": "2026-08-20T21:42:51Z"
     },
     {
       "id": "clu_86fe2c4176c1",
@@ -3291,23 +3363,6 @@
       "latestAt": "2026-08-19T07:40:32Z"
     },
     {
-      "id": "clu_28f83fe88f35",
-      "title": "λλ: A Programming Language for Silicon Photonics",
-      "leadId": "sig_15e13eb0dc43",
-      "memberIds": [
-        "sig_15e13eb0dc43"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T06:09:16Z",
-      "latestAt": "2026-08-19T06:09:16Z"
-    },
-    {
       "id": "clu_b91b49e68fbe",
       "title": "Rebuilding our Electron meeting-recording engine in Swift",
       "leadId": "sig_aff9d3541cac",
@@ -3342,11 +3397,11 @@
       "latestAt": "2026-08-21T16:27:52Z"
     },
     {
-      "id": "clu_a0db8d93a8f1",
-      "title": "What happens when a GPU reads memory",
-      "leadId": "sig_7b8d3d36b349",
+      "id": "clu_d0c95761e82e",
+      "title": "Decayfmt – a file format that corrupts itself a little every time you open it",
+      "leadId": "sig_992ba562ffcb",
       "memberIds": [
-        "sig_7b8d3d36b349"
+        "sig_992ba562ffcb"
       ],
       "tags": [],
       "sources": [
@@ -3354,26 +3409,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-21T16:16:42Z",
-      "latestAt": "2026-08-21T16:16:42Z"
-    },
-    {
-      "id": "clu_0e85cf89818c",
-      "title": "How We Made a Text-to-Speech Model Respond in Sub-50 ms",
-      "leadId": "sig_68a680ec4501",
-      "memberIds": [
-        "sig_68a680ec4501"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-21T15:51:10Z",
-      "latestAt": "2026-08-21T15:51:10Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-21T16:09:50Z",
+      "latestAt": "2026-08-21T16:09:50Z"
     },
     {
       "id": "clu_e02b1d8aa0aa",
@@ -3427,23 +3465,6 @@
       "latestAt": "2026-08-21T12:52:25Z"
     },
     {
-      "id": "clu_c3651c4b7fb0",
-      "title": "The road to ACID transactions in Cassandra 6",
-      "leadId": "sig_bec05b6557e5",
-      "memberIds": [
-        "sig_bec05b6557e5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-21T12:08:19Z",
-      "latestAt": "2026-08-21T12:08:19Z"
-    },
-    {
       "id": "clu_c80cf3fd3e4b",
       "title": "Emacs 31.1 will release on 8/24",
       "leadId": "sig_09d5ecd76f33",
@@ -3493,23 +3514,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-08-21T05:37:38Z",
       "latestAt": "2026-08-21T05:37:38Z"
-    },
-    {
-      "id": "clu_502c60422a4d",
-      "title": "Scientists Release Biggest 2D Map of the Universe",
-      "leadId": "sig_4e1e55b3bd8c",
-      "memberIds": [
-        "sig_4e1e55b3bd8c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-20T21:42:51Z",
-      "latestAt": "2026-08-20T21:42:51Z"
     },
     {
       "id": "clu_59fb9ef3502f",
@@ -3731,23 +3735,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-08-21T16:50:15Z",
       "latestAt": "2026-08-21T16:50:15Z"
-    },
-    {
-      "id": "clu_d0c95761e82e",
-      "title": "Decayfmt – a file format that corrupts itself a little every time you open it",
-      "leadId": "sig_992ba562ffcb",
-      "memberIds": [
-        "sig_992ba562ffcb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-08-21T16:09:50Z",
-      "latestAt": "2026-08-21T16:09:50Z"
     },
     {
       "id": "clu_a07a1217d34d",
@@ -4122,6 +4109,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T07:06:31Z",
       "latestAt": "2026-08-19T07:06:31Z"
+    },
+    {
+      "id": "clu_07863cb7236f",
+      "title": "Tumble Forth – from assembly to OS with C compiler",
+      "leadId": "sig_f717a74c16c7",
+      "memberIds": [
+        "sig_f717a74c16c7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-21T18:59:52Z",
+      "latestAt": "2026-08-21T18:59:52Z"
     },
     {
       "id": "clu_e3d5b9d5792a",
