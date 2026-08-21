@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-21T16:41:32.431Z",
+  "updatedAt": "2026-08-21T17:35:20.907Z",
   "items": [
     {
       "id": "clu_23601945c1a9",
@@ -57,7 +57,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.71,
+      "novelty": 0.89,
       "firstSeenAt": "2026-08-20T00:00:00.000Z",
       "latestAt": "2026-08-20T00:00:00.000Z"
     },
@@ -599,66 +599,9 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-21T00:00:00.000Z",
       "latestAt": "2026-08-21T00:00:00.000Z"
-    },
-    {
-      "id": "clu_70e2bdbcd4fe",
-      "title": "Vercel Connect now supports Microsoft",
-      "leadId": "sig_9ab068f884e4",
-      "memberIds": [
-        "sig_9ab068f884e4"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T00:00:00.000Z",
-      "latestAt": "2026-08-19T00:00:00.000Z"
-    },
-    {
-      "id": "clu_64261d15035c",
-      "title": "Introducing Vercel for Slack",
-      "leadId": "sig_bcb38ee4a146",
-      "memberIds": [
-        "sig_bcb38ee4a146"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T00:00:00.000Z",
-      "latestAt": "2026-08-19T00:00:00.000Z"
-    },
-    {
-      "id": "clu_e7907209aefa",
-      "title": "Vercel for Slack now in public beta",
-      "leadId": "sig_e36bf37205d1",
-      "memberIds": [
-        "sig_e36bf37205d1"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T00:00:00.000Z",
-      "latestAt": "2026-08-19T00:00:00.000Z"
     },
     {
       "id": "clu_a4e000f1c541",
@@ -1226,7 +1169,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T16:33:02.000Z",
       "latestAt": "2026-08-19T16:33:02.000Z"
     },
@@ -1283,7 +1226,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-08-20T00:00:00.000Z",
       "latestAt": "2026-08-20T00:00:00.000Z"
     },
@@ -1573,25 +1516,6 @@
       "latestAt": "2026-08-21T11:43:38Z"
     },
     {
-      "id": "clu_174d7a3eb0eb",
-      "title": "Show HN: Argentic – An L402 Lightning toll booth for AI scraping agents",
-      "leadId": "sig_dfc085559b2a",
-      "memberIds": [
-        "sig_dfc085559b2a"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 0.79,
-      "firstSeenAt": "2026-08-21T06:24:16Z",
-      "latestAt": "2026-08-21T06:24:16Z"
-    },
-    {
       "id": "clu_1c7023f15285",
       "title": "I came to write THAT paper with Leslie Lamport",
       "leadId": "sig_fb937fcbd3d5",
@@ -1605,7 +1529,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.56,
+      "importance": 0.57,
       "novelty": 0.89,
       "firstSeenAt": "2026-08-21T14:46:01Z",
       "latestAt": "2026-08-21T14:46:01Z"
@@ -1624,10 +1548,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.56,
+      "importance": 0.57,
       "novelty": 0.92,
       "firstSeenAt": "2026-08-21T11:06:25Z",
       "latestAt": "2026-08-21T11:06:25Z"
+    },
+    {
+      "id": "clu_174d7a3eb0eb",
+      "title": "Show HN: Argentic – An L402 Lightning toll booth for AI scraping agents",
+      "leadId": "sig_dfc085559b2a",
+      "memberIds": [
+        "sig_dfc085559b2a"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-08-21T06:24:16Z",
+      "latestAt": "2026-08-21T06:24:16Z"
     },
     {
       "id": "clu_af8189536256",
@@ -1721,6 +1664,23 @@
       "latestAt": "2026-08-21T00:00:00.000Z"
     },
     {
+      "id": "clu_2528acfb2cd9",
+      "title": "DeepSeek V4 Flash Vision Experimental now available on AI Gateway",
+      "leadId": "sig_1c4006ddea3c",
+      "memberIds": [
+        "sig_1c4006ddea3c"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-21T00:00:00.000Z",
+      "latestAt": "2026-08-21T00:00:00.000Z"
+    },
+    {
       "id": "clu_b1c42adadc53",
       "title": "Manage Vercel Toolbar comments from the CLI",
       "leadId": "sig_33fa81b4620b",
@@ -1750,7 +1710,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-08-20T17:00:00.000Z",
       "latestAt": "2026-08-20T17:00:00.000Z"
     },
@@ -1784,7 +1744,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T04:00:00.000Z",
       "latestAt": "2026-08-19T04:00:00.000Z"
     },
@@ -1794,40 +1754,6 @@
       "leadId": "sig_9009000832e3",
       "memberIds": [
         "sig_9009000832e3"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T00:00:00.000Z",
-      "latestAt": "2026-08-19T00:00:00.000Z"
-    },
-    {
-      "id": "clu_00a73bc40e2e",
-      "title": "Fish Audio models now available on Vercel AI Gateway for free",
-      "leadId": "sig_bd8784e69d54",
-      "memberIds": [
-        "sig_bd8784e69d54"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T00:00:00.000Z",
-      "latestAt": "2026-08-19T00:00:00.000Z"
-    },
-    {
-      "id": "clu_7ff59e1fb47d",
-      "title": "Compliance documents are now available in Team settings",
-      "leadId": "sig_e71fba0f99a6",
-      "memberIds": [
-        "sig_e71fba0f99a6"
       ],
       "tags": [],
       "sources": [
@@ -1957,6 +1883,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-21T13:56:37Z",
       "latestAt": "2026-08-21T13:56:37Z"
+    },
+    {
+      "id": "clu_25a77c66c6ac",
+      "title": "Grand jury declines to indict Ohio man charged with destroying Flock camera",
+      "leadId": "sig_0dcbd3102493",
+      "memberIds": [
+        "sig_0dcbd3102493"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-08-21T13:04:31Z",
+      "latestAt": "2026-08-21T13:04:31Z"
     },
     {
       "id": "clu_af2daed3ac14",
@@ -2109,26 +2052,9 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T11:46:58Z",
       "latestAt": "2026-08-19T11:46:58Z"
-    },
-    {
-      "id": "clu_25a77c66c6ac",
-      "title": "Grand jury declines to indict Ohio man charged with destroying Flock camera",
-      "leadId": "sig_0dcbd3102493",
-      "memberIds": [
-        "sig_0dcbd3102493"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-08-21T13:04:31Z",
-      "latestAt": "2026-08-21T13:04:31Z"
     },
     {
       "id": "clu_50028aa5c090",
@@ -2488,6 +2414,23 @@
       "latestAt": "2026-08-19T02:24:34Z"
     },
     {
+      "id": "clu_2343866d37cb",
+      "title": "AI Boosted Homework Scores by 18% – Then Exam Scores Dropped 20%, Study Shows",
+      "leadId": "sig_edbcb2faff40",
+      "memberIds": [
+        "sig_edbcb2faff40"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-08-21T15:25:42Z",
+      "latestAt": "2026-08-21T15:25:42Z"
+    },
+    {
       "id": "clu_b7b5babd8382",
       "title": "I accidentally logged phone calls to military bases",
       "leadId": "sig_37d18ed8505b",
@@ -2724,6 +2667,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T01:58:33Z",
       "latestAt": "2026-08-19T01:58:33Z"
+    },
+    {
+      "id": "clu_96e20fe38492",
+      "title": "Omacom Foundation Launches with $8M",
+      "leadId": "sig_58b9eca7881c",
+      "memberIds": [
+        "sig_58b9eca7881c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-21T16:03:47Z",
+      "latestAt": "2026-08-21T16:03:47Z"
+    },
+    {
+      "id": "clu_0a72f4d07a6a",
+      "title": "c100",
+      "leadId": "sig_cef656e2a505",
+      "memberIds": [
+        "sig_cef656e2a505"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-21T15:14:07Z",
+      "latestAt": "2026-08-21T15:14:07Z"
     },
     {
       "id": "clu_6a12dbd73a31",
@@ -2964,11 +2941,11 @@
       "latestAt": "2026-08-19T16:25:37Z"
     },
     {
-      "id": "clu_2343866d37cb",
-      "title": "AI Boosted Homework Scores by 18% – Then Exam Scores Dropped 20%, Study Shows",
-      "leadId": "sig_edbcb2faff40",
+      "id": "clu_b390690ef52c",
+      "title": "Cancer-Related Mortality Among US Pilots and Flight Attendants",
+      "leadId": "sig_6cc40240783c",
       "memberIds": [
-        "sig_edbcb2faff40"
+        "sig_6cc40240783c"
       ],
       "tags": [],
       "sources": [
@@ -2977,15 +2954,15 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 0.92,
-      "firstSeenAt": "2026-08-21T15:25:42Z",
-      "latestAt": "2026-08-21T15:25:42Z"
+      "firstSeenAt": "2026-08-21T15:23:32Z",
+      "latestAt": "2026-08-21T15:23:32Z"
     },
     {
-      "id": "clu_0a72f4d07a6a",
-      "title": "c100",
-      "leadId": "sig_cef656e2a505",
+      "id": "clu_4cc505a3c67a",
+      "title": "Felony Bench",
+      "leadId": "sig_2eabb3f0a812",
       "memberIds": [
-        "sig_cef656e2a505"
+        "sig_2eabb3f0a812"
       ],
       "tags": [],
       "sources": [
@@ -2993,9 +2970,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-21T15:14:07Z",
-      "latestAt": "2026-08-21T15:14:07Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-08-21T15:17:04Z",
+      "latestAt": "2026-08-21T15:17:04Z"
+    },
+    {
+      "id": "clu_73b7510cf6a9",
+      "title": "WPD won't replace stolen Flock cameras, citing public trust",
+      "leadId": "sig_4f025f1a8eca",
+      "memberIds": [
+        "sig_4f025f1a8eca"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-21T14:27:37Z",
+      "latestAt": "2026-08-21T14:27:37Z"
     },
     {
       "id": "clu_9855e5cbd3e4",
@@ -3214,7 +3208,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-20T04:42:02Z",
       "latestAt": "2026-08-20T04:42:02Z"
     },
@@ -3304,11 +3298,11 @@
       "latestAt": "2026-08-19T06:09:16Z"
     },
     {
-      "id": "clu_96e20fe38492",
-      "title": "Omacom Foundation Launches with $8M",
-      "leadId": "sig_58b9eca7881c",
+      "id": "clu_fdb286554d17",
+      "title": "Kobo can run apps now",
+      "leadId": "sig_897bec22ae04",
       "memberIds": [
-        "sig_58b9eca7881c"
+        "sig_897bec22ae04"
       ],
       "tags": [],
       "sources": [
@@ -3316,50 +3310,16 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-21T16:03:47Z",
-      "latestAt": "2026-08-21T16:03:47Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-21T16:25:25Z",
+      "latestAt": "2026-08-21T16:25:25Z"
     },
     {
-      "id": "clu_b390690ef52c",
-      "title": "Cancer-Related Mortality Among US Pilots and Flight Attendants",
-      "leadId": "sig_6cc40240783c",
+      "id": "clu_ba7cb3a82663",
+      "title": "I Just Want to Search",
+      "leadId": "sig_0b77dcdb5162",
       "memberIds": [
-        "sig_6cc40240783c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-21T15:23:32Z",
-      "latestAt": "2026-08-21T15:23:32Z"
-    },
-    {
-      "id": "clu_4cc505a3c67a",
-      "title": "Felony Bench",
-      "leadId": "sig_2eabb3f0a812",
-      "memberIds": [
-        "sig_2eabb3f0a812"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-08-21T15:17:04Z",
-      "latestAt": "2026-08-21T15:17:04Z"
-    },
-    {
-      "id": "clu_73b7510cf6a9",
-      "title": "WPD won't replace stolen Flock cameras, citing public trust",
-      "leadId": "sig_4f025f1a8eca",
-      "memberIds": [
-        "sig_4f025f1a8eca"
+        "sig_0b77dcdb5162"
       ],
       "tags": [],
       "sources": [
@@ -3368,8 +3328,8 @@
       "size": 1,
       "importance": 0.29,
       "novelty": 0.88,
-      "firstSeenAt": "2026-08-21T14:27:37Z",
-      "latestAt": "2026-08-21T14:27:37Z"
+      "firstSeenAt": "2026-08-21T16:00:54Z",
+      "latestAt": "2026-08-21T16:00:54Z"
     },
     {
       "id": "clu_8ce0ec14df7d",
@@ -3622,7 +3582,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T18:28:48Z",
       "latestAt": "2026-08-19T18:28:48Z"
     },
@@ -3676,6 +3636,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T01:06:03Z",
       "latestAt": "2026-08-19T01:06:03Z"
+    },
+    {
+      "id": "clu_e02b1d8aa0aa",
+      "title": "Kodak's \"Pre-Invented\" Lunar Orbiter Camera; Or, the Fate of SAMOS Readout",
+      "leadId": "sig_a44f5f949018",
+      "memberIds": [
+        "sig_a44f5f949018"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-08-21T13:52:53Z",
+      "latestAt": "2026-08-21T13:52:53Z"
     },
     {
       "id": "clu_d2f1be5dd669",
@@ -3933,11 +3910,11 @@
       "latestAt": "2026-08-19T00:11:35Z"
     },
     {
-      "id": "clu_e02b1d8aa0aa",
-      "title": "Kodak's \"Pre-Invented\" Lunar Orbiter Camera; Or, the Fate of SAMOS Readout",
-      "leadId": "sig_a44f5f949018",
+      "id": "clu_a0db8d93a8f1",
+      "title": "What happens when a GPU reads memory",
+      "leadId": "sig_7b8d3d36b349",
       "memberIds": [
-        "sig_a44f5f949018"
+        "sig_7b8d3d36b349"
       ],
       "tags": [],
       "sources": [
@@ -3945,9 +3922,26 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-08-21T13:52:53Z",
-      "latestAt": "2026-08-21T13:52:53Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-21T16:16:42Z",
+      "latestAt": "2026-08-21T16:16:42Z"
+    },
+    {
+      "id": "clu_a07a1217d34d",
+      "title": "Code Obfuscation via Local Mixing",
+      "leadId": "sig_0d00b5dc2835",
+      "memberIds": [
+        "sig_0d00b5dc2835"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-21T15:11:10Z",
+      "latestAt": "2026-08-21T15:11:10Z"
     },
     {
       "id": "clu_69708bb6adf8",
@@ -4120,6 +4114,23 @@
       "latestAt": "2026-08-19T07:06:31Z"
     },
     {
+      "id": "clu_5a0ad0c9f479",
+      "title": "A self hosted AI software factory",
+      "leadId": "sig_fd3f5bbbc04e",
+      "memberIds": [
+        "sig_fd3f5bbbc04e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-21T16:27:52Z",
+      "latestAt": "2026-08-21T16:27:52Z"
+    },
+    {
       "id": "clu_0e85cf89818c",
       "title": "How We Made a Text-to-Speech Model Respond in Sub-50 ms",
       "leadId": "sig_68a680ec4501",
@@ -4152,23 +4163,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-08-21T15:20:59Z",
       "latestAt": "2026-08-21T15:20:59Z"
-    },
-    {
-      "id": "clu_a07a1217d34d",
-      "title": "Code Obfuscation via Local Mixing",
-      "leadId": "sig_0d00b5dc2835",
-      "memberIds": [
-        "sig_0d00b5dc2835"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-21T15:11:10Z",
-      "latestAt": "2026-08-21T15:11:10Z"
     },
     {
       "id": "clu_88cf91b1e9e0",
@@ -4307,23 +4301,6 @@
       "latestAt": "2026-08-19T06:55:36Z"
     },
     {
-      "id": "clu_ba7cb3a82663",
-      "title": "I Just Want to Search",
-      "leadId": "sig_0b77dcdb5162",
-      "memberIds": [
-        "sig_0b77dcdb5162"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-08-21T16:00:54Z",
-      "latestAt": "2026-08-21T16:00:54Z"
-    },
-    {
       "id": "clu_7901b6bb0403",
       "title": "Rama 0.4: System proxy and PAC support",
       "leadId": "sig_d4513a05bbd2",
@@ -4356,6 +4333,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-08-19T14:57:18Z",
       "latestAt": "2026-08-19T14:57:18Z"
+    },
+    {
+      "id": "clu_c75878172877",
+      "title": "Another Better Lower Bound for N=17 Square Packing",
+      "leadId": "sig_b27eea56cfad",
+      "memberIds": [
+        "sig_b27eea56cfad"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-21T16:50:15Z",
+      "latestAt": "2026-08-21T16:50:15Z"
     },
     {
       "id": "clu_8d15371e4171",
