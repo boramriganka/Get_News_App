@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-21T05:41:09.546Z",
+  "updatedAt": "2026-08-21T06:57:34.905Z",
   "items": [
     {
       "id": "clu_23601945c1a9",
@@ -240,7 +240,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.87,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-20T17:12:08.000Z",
       "latestAt": "2026-08-20T17:12:08.000Z"
     },
@@ -562,7 +562,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-18T17:44:18.000Z",
       "latestAt": "2026-08-18T17:44:18.000Z"
     },
@@ -582,7 +582,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-18T17:22:54.000Z",
       "latestAt": "2026-08-18T17:22:54.000Z"
     },
@@ -623,7 +623,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-08-18T17:11:40.000Z",
       "latestAt": "2026-08-18T17:11:40.000Z"
     },
@@ -646,27 +646,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-18T17:00:43.000Z",
       "latestAt": "2026-08-18T17:00:43.000Z"
-    },
-    {
-      "id": "clu_0c253d226aa2",
-      "title": "Policy-Invariant Reward Shaping from LLM Feedback: A Framework for Hybrid RL Agents",
-      "leadId": "sig_3c7f711ede18",
-      "memberIds": [
-        "sig_3c7f711ede18"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-18T16:55:46.000Z",
-      "latestAt": "2026-08-18T16:55:46.000Z"
     },
     {
       "id": "clu_e8c444995378",
@@ -882,7 +861,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T00:00:00.000Z",
       "latestAt": "2026-08-19T00:00:00.000Z"
     },
@@ -901,7 +880,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T00:00:00.000Z",
       "latestAt": "2026-08-19T00:00:00.000Z"
     },
@@ -2203,23 +2182,6 @@
       "latestAt": "2026-08-19T00:00:00.000Z"
     },
     {
-      "id": "clu_fc7f8e738105",
-      "title": "Vercel for Platforms can now deploy from your users' GitHub repositories",
-      "leadId": "sig_0cd1eaeccd32",
-      "memberIds": [
-        "sig_0cd1eaeccd32"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-18T17:00:00.000Z",
-      "latestAt": "2026-08-18T17:00:00.000Z"
-    },
-    {
       "id": "clu_d8813ee082b3",
       "title": "Aaron Swartz was prosecuted for scraping, while Meta does it without consequence",
       "leadId": "sig_442f666734d9",
@@ -3105,6 +3067,40 @@
       "latestAt": "2026-08-18T18:14:59Z"
     },
     {
+      "id": "clu_003f26e98334",
+      "title": "Codex on AWS bedrock bug causing 10x charges",
+      "leadId": "sig_f8d5e817777c",
+      "memberIds": [
+        "sig_f8d5e817777c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-21T03:17:43Z",
+      "latestAt": "2026-08-21T03:17:43Z"
+    },
+    {
+      "id": "clu_fccffcce7d5e",
+      "title": "Stealth Model",
+      "leadId": "sig_2f7b33868b15",
+      "memberIds": [
+        "sig_2f7b33868b15"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-08-20T23:56:35Z",
+      "latestAt": "2026-08-20T23:56:35Z"
+    },
+    {
       "id": "clu_5134f8db9b5c",
       "title": "Stop Eating Lady Gaga's Oreos",
       "leadId": "sig_11e782dd67d9",
@@ -3120,6 +3116,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-08-20T19:46:06Z",
       "latestAt": "2026-08-20T19:46:06Z"
+    },
+    {
+      "id": "clu_430ea6f52635",
+      "title": "SpacetimeDB: A Short Technical Review",
+      "leadId": "sig_e148210cc1ce",
+      "memberIds": [
+        "sig_e148210cc1ce"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-20T19:19:53Z",
+      "latestAt": "2026-08-20T19:19:53Z"
     },
     {
       "id": "clu_2e4121585a83",
@@ -3275,23 +3288,6 @@
       "latestAt": "2026-08-18T23:57:36Z"
     },
     {
-      "id": "clu_003f26e98334",
-      "title": "Codex on AWS bedrock bug causing 10x charges",
-      "leadId": "sig_f8d5e817777c",
-      "memberIds": [
-        "sig_f8d5e817777c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-21T03:17:43Z",
-      "latestAt": "2026-08-21T03:17:43Z"
-    },
-    {
       "id": "clu_85ff055ff0c5",
       "title": "There's no such thing as a small software team anymore",
       "leadId": "sig_ec23e985f2c7",
@@ -3309,23 +3305,6 @@
       "latestAt": "2026-08-21T00:28:37Z"
     },
     {
-      "id": "clu_fccffcce7d5e",
-      "title": "Stealth Model",
-      "leadId": "sig_2f7b33868b15",
-      "memberIds": [
-        "sig_2f7b33868b15"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-08-20T23:56:35Z",
-      "latestAt": "2026-08-20T23:56:35Z"
-    },
-    {
       "id": "clu_86fe2c4176c1",
       "title": "Tidal Cycles – Live coding music with Algorithmic patterns",
       "leadId": "sig_ab05a8d294e9",
@@ -3341,23 +3320,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-08-20T19:21:45Z",
       "latestAt": "2026-08-20T19:21:45Z"
-    },
-    {
-      "id": "clu_430ea6f52635",
-      "title": "SpacetimeDB: A Short Technical Review",
-      "leadId": "sig_e148210cc1ce",
-      "memberIds": [
-        "sig_e148210cc1ce"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-20T19:19:53Z",
-      "latestAt": "2026-08-20T19:19:53Z"
     },
     {
       "id": "clu_cfcca1473a04",
@@ -3598,6 +3560,23 @@
       "latestAt": "2026-08-18T19:06:16Z"
     },
     {
+      "id": "clu_f34f6379b8c9",
+      "title": "Japan tried to build an operating system for the world, the US intervened",
+      "leadId": "sig_a84b7e48ad06",
+      "memberIds": [
+        "sig_a84b7e48ad06"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-21T05:31:34Z",
+      "latestAt": "2026-08-21T05:31:34Z"
+    },
+    {
       "id": "clu_59fb9ef3502f",
       "title": "Show HN: We chased a weather balloon across Montana and never found it",
       "leadId": "sig_cb913ea013de",
@@ -3613,6 +3592,23 @@
       "novelty": 0.81,
       "firstSeenAt": "2026-08-20T17:33:32Z",
       "latestAt": "2026-08-20T17:33:32Z"
+    },
+    {
+      "id": "clu_b46b2b35f1db",
+      "title": "Launch HN: Vendo (YC S26) – Let users build features on top of your product",
+      "leadId": "sig_5dd840a03a21",
+      "memberIds": [
+        "sig_5dd840a03a21"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.76,
+      "firstSeenAt": "2026-08-20T15:29:52Z",
+      "latestAt": "2026-08-20T15:29:52Z"
     },
     {
       "id": "clu_ac0a6c2c2584",
@@ -3938,23 +3934,6 @@
       "latestAt": "2026-08-20T17:55:16Z"
     },
     {
-      "id": "clu_b46b2b35f1db",
-      "title": "Launch HN: Vendo (YC S26) – Let users build features on top of your product",
-      "leadId": "sig_5dd840a03a21",
-      "memberIds": [
-        "sig_5dd840a03a21"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.76,
-      "firstSeenAt": "2026-08-20T15:29:52Z",
-      "latestAt": "2026-08-20T15:29:52Z"
-    },
-    {
       "id": "clu_b60e2b287383",
       "title": "Canonical Backs New Project to Translate Large C Codebases into Safe Rust",
       "leadId": "sig_8fdd4166f5a5",
@@ -4091,6 +4070,23 @@
       "latestAt": "2026-08-18T22:21:30Z"
     },
     {
+      "id": "clu_f12aeccca036",
+      "title": "The Religious Experience of Philip K. Dick by R. Crumb (1986)",
+      "leadId": "sig_98316585b285",
+      "memberIds": [
+        "sig_98316585b285"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-21T05:39:39Z",
+      "latestAt": "2026-08-21T05:39:39Z"
+    },
+    {
       "id": "clu_4d2ff3ca949b",
       "title": "It is a sign of the times that Amazon gets to call this fair use",
       "leadId": "sig_0dbce6fe1027",
@@ -4137,7 +4133,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-20T19:28:18Z",
       "latestAt": "2026-08-20T19:28:18Z"
     },
