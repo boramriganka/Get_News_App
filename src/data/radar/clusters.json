@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-22T20:30:36.527Z",
+  "updatedAt": "2026-08-22T20:58:19.774Z",
   "items": [
     {
       "id": "clu_766039af737f",
@@ -997,6 +997,25 @@
       "latestAt": "2026-08-21T05:20:50Z"
     },
     {
+      "id": "clu_88a88636d782",
+      "title": "Why your local LLM feels dumber than it is",
+      "leadId": "sig_c0f9d10986f5",
+      "memberIds": [
+        "sig_c0f9d10986f5"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-08-22T18:14:16Z",
+      "latestAt": "2026-08-22T18:14:16Z"
+    },
+    {
       "id": "clu_e62487a1044a",
       "title": "Rust Glancer: Rust LSP using 100x less RAM",
       "leadId": "sig_56e0f315df6b",
@@ -1128,25 +1147,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T22:09:16Z",
       "latestAt": "2026-08-19T22:09:16Z"
-    },
-    {
-      "id": "clu_88a88636d782",
-      "title": "Why your local LLM feels dumber than it is",
-      "leadId": "sig_c0f9d10986f5",
-      "memberIds": [
-        "sig_c0f9d10986f5"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-08-22T18:14:16Z",
-      "latestAt": "2026-08-22T18:14:16Z"
     },
     {
       "id": "clu_75ff504ee3bf",
@@ -1604,24 +1604,6 @@
       "latestAt": "2026-08-20T19:22:24Z"
     },
     {
-      "id": "clu_0c5ad915fb9b",
-      "title": "Go 1.27",
-      "leadId": "sig_79127fb50f93",
-      "memberIds": [
-        "sig_79127fb50f93",
-        "sig_44441e3023ae"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T18:33:49Z",
-      "latestAt": "2026-08-20T15:41:48Z"
-    },
-    {
       "id": "clu_77b29d3de09a",
       "title": "Malicious Rust Crate Arrayref Runs a Build-Time Payload",
       "leadId": "sig_e86dd1a7c831",
@@ -1979,6 +1961,23 @@
       "latestAt": "2026-08-19T18:36:45Z"
     },
     {
+      "id": "clu_c0f1fb9782a6",
+      "title": "Scrap",
+      "leadId": "sig_0cbbcd53f19c",
+      "memberIds": [
+        "sig_0cbbcd53f19c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-22T18:08:56Z",
+      "latestAt": "2026-08-22T18:08:56Z"
+    },
+    {
       "id": "clu_0cbbe9ac837a",
       "title": "A Kantian Critique of \"Sorry\" by Justin Bieber",
       "leadId": "sig_e8450d77aaa0",
@@ -2302,11 +2301,11 @@
       "latestAt": "2026-08-20T13:24:32Z"
     },
     {
-      "id": "clu_c0f1fb9782a6",
-      "title": "Scrap",
-      "leadId": "sig_0cbbcd53f19c",
+      "id": "clu_ff2a451e935d",
+      "title": "hdiutil is deprecated in macOS 27 Golden Gate",
+      "leadId": "sig_2a6060ec93e9",
       "memberIds": [
-        "sig_0cbbcd53f19c"
+        "sig_2a6060ec93e9"
       ],
       "tags": [],
       "sources": [
@@ -2314,9 +2313,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-22T18:08:56Z",
-      "latestAt": "2026-08-22T18:08:56Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-08-22T19:04:41Z",
+      "latestAt": "2026-08-22T19:04:41Z"
     },
     {
       "id": "clu_870981335b49",
@@ -2603,7 +2602,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-08-19T19:43:48Z",
       "latestAt": "2026-08-19T19:43:48Z"
     },
@@ -2640,23 +2639,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T18:34:45Z",
       "latestAt": "2026-08-19T18:34:45Z"
-    },
-    {
-      "id": "clu_ff2a451e935d",
-      "title": "hdiutil is deprecated in macOS 27 Golden Gate",
-      "leadId": "sig_2a6060ec93e9",
-      "memberIds": [
-        "sig_2a6060ec93e9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-22T19:04:41Z",
-      "latestAt": "2026-08-22T19:04:41Z"
     },
     {
       "id": "clu_1fe67c2d02ed",
@@ -2965,6 +2947,23 @@
       "latestAt": "2026-08-20T17:40:49Z"
     },
     {
+      "id": "clu_156178a0c3a5",
+      "title": "Generic Methods in Go 1.27",
+      "leadId": "sig_44441e3023ae",
+      "memberIds": [
+        "sig_44441e3023ae"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-20T15:41:48Z",
+      "latestAt": "2026-08-20T15:41:48Z"
+    },
+    {
       "id": "clu_b46b2b35f1db",
       "title": "Launch HN: Vendo (YC S26) – Let users build features on top of your product",
       "leadId": "sig_5dd840a03a21",
@@ -3201,6 +3200,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-08-21T22:15:46Z",
       "latestAt": "2026-08-21T22:15:46Z"
+    },
+    {
+      "id": "clu_2a24157c3ef6",
+      "title": "One night in Uzbekistan: Why was this one data point so influential?",
+      "leadId": "sig_20ed0e693c1f",
+      "memberIds": [
+        "sig_20ed0e693c1f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-08-21T19:05:50Z",
+      "latestAt": "2026-08-21T19:05:50Z"
     },
     {
       "id": "clu_b91b49e68fbe",
@@ -3526,6 +3542,23 @@
       "latestAt": "2026-08-20T11:03:29Z"
     },
     {
+      "id": "clu_7fb3bdbfe1d6",
+      "title": "Show HN: Make your logo extra bright on HDR screens",
+      "leadId": "sig_62532fadf510",
+      "memberIds": [
+        "sig_62532fadf510"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-08-22T18:43:03Z",
+      "latestAt": "2026-08-22T18:43:03Z"
+    },
+    {
       "id": "clu_9e49f046e653",
       "title": "Anthropic IPO filing will show AI backlash as a risk factor, sources say",
       "leadId": "sig_45f68b1865d1",
@@ -3628,23 +3661,6 @@
       "latestAt": "2026-08-21T19:16:00Z"
     },
     {
-      "id": "clu_2a24157c3ef6",
-      "title": "One night in Uzbekistan: Why was this one data point so influential?",
-      "leadId": "sig_20ed0e693c1f",
-      "memberIds": [
-        "sig_20ed0e693c1f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-08-21T19:05:50Z",
-      "latestAt": "2026-08-21T19:05:50Z"
-    },
-    {
       "id": "clu_e3d5b9d5792a",
       "title": "Galactic Compass 2: now with new augmented reality mode",
       "leadId": "sig_cf4a21abca75",
@@ -3657,7 +3673,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-21T17:30:38Z",
       "latestAt": "2026-08-21T17:30:38Z"
     },
@@ -3827,7 +3843,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-20T13:12:21Z",
       "latestAt": "2026-08-20T13:12:21Z"
     },
@@ -3881,40 +3897,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-19T19:44:45Z",
       "latestAt": "2026-08-19T19:44:45Z"
-    },
-    {
-      "id": "clu_c9e4432051e0",
-      "title": "The A.I. In Google's New Pixel 11 Is Not Helpful",
-      "leadId": "sig_fcbdacd7376e",
-      "memberIds": [
-        "sig_fcbdacd7376e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-19T18:32:20Z",
-      "latestAt": "2026-08-19T18:32:20Z"
-    },
-    {
-      "id": "clu_7fb3bdbfe1d6",
-      "title": "Show HN: Make your logo extra bright on HDR screens",
-      "leadId": "sig_62532fadf510",
-      "memberIds": [
-        "sig_62532fadf510"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-08-22T18:43:03Z",
-      "latestAt": "2026-08-22T18:43:03Z"
     },
     {
       "id": "clu_22cc236a191d",
@@ -4206,6 +4188,23 @@
       "latestAt": "2026-08-19T19:31:02Z"
     },
     {
+      "id": "clu_d70a728706e9",
+      "title": "English ↔ Claudish Translator",
+      "leadId": "sig_76700ba48ffb",
+      "memberIds": [
+        "sig_76700ba48ffb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-22T19:19:15Z",
+      "latestAt": "2026-08-22T19:19:15Z"
+    },
+    {
       "id": "clu_0a58640f8286",
       "title": "US Debt-to-GDP Ratio",
       "leadId": "sig_831f4ef31ba3",
@@ -4291,11 +4290,11 @@
       "latestAt": "2026-08-20T17:01:09Z"
     },
     {
-      "id": "clu_d70a728706e9",
-      "title": "English ↔ Claudish Translator",
-      "leadId": "sig_76700ba48ffb",
+      "id": "clu_b260a80d96d1",
+      "title": "Knowing When to Stop: The Art of Making a Loop Converge",
+      "leadId": "sig_ec2277908ae7",
       "memberIds": [
-        "sig_76700ba48ffb"
+        "sig_ec2277908ae7"
       ],
       "tags": [],
       "sources": [
@@ -4303,9 +4302,26 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-22T19:19:15Z",
-      "latestAt": "2026-08-22T19:19:15Z"
+      "novelty": 0.71,
+      "firstSeenAt": "2026-08-22T20:21:14Z",
+      "latestAt": "2026-08-22T20:21:14Z"
+    },
+    {
+      "id": "clu_e35b79d12f50",
+      "title": "Fast and Hard Code",
+      "leadId": "sig_9a171ab3f606",
+      "memberIds": [
+        "sig_9a171ab3f606"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-08-22T19:56:38Z",
+      "latestAt": "2026-08-22T19:56:38Z"
     },
     {
       "id": "clu_7901b6bb0403",
