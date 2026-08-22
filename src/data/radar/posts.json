@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-22T17:30:53.462Z",
+  "updatedAt": "2026-08-22T20:34:44.962Z",
   "items": [
+    {
+      "id": "post_0c7aad25ec27",
+      "type": "signal",
+      "title": "Why your local LLM feels dumber than it is",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Why your local LLM feels dumber than it is",
+          "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Why your local LLM feels dumber than it is",
+          "url": "https://news.ycombinator.com/item?id=49402232",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Why your local LLM feels dumber than it is”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Why your local LLM feels dumber than it is",
+              "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Why your local LLM feels dumber than it is",
+              "url": "https://news.ycombinator.com/item?id=49402232",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_88a88636d782",
+      "createdAt": "2026-08-22T20:34:44.958Z",
+      "publishedAt": "2026-08-22T20:34:44.959Z",
+      "autoPublished": true
+    },
     {
       "id": "post_06921d2a9d06",
       "type": "signal",
@@ -6827,60 +6888,6 @@
       "clusterId": "clu_0c253d226aa2",
       "createdAt": "2026-08-19T05:40:37.464Z",
       "publishedAt": "2026-08-19T05:40:37.465Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9eb55ebe93f6",
-      "type": "signal",
-      "title": "Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach",
-          "url": "https://arxiv.org/abs/2608.18017v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach",
-              "url": "https://arxiv.org/abs/2608.18017v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_08632a1af04a",
-      "createdAt": "2026-08-19T04:47:05.291Z",
-      "publishedAt": "2026-08-19T04:47:05.291Z",
       "autoPublished": true
     }
   ]
