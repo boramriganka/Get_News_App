@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-08-22T14:32:37.074Z",
+  "updatedAt": "2026-08-22T17:30:53.462Z",
   "items": [
+    {
+      "id": "post_06921d2a9d06",
+      "type": "signal",
+      "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
+      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
+      "sources": [
+        {
+          "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
+          "url": "https://twitter.com/argofowl/status/2091150597374537729",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Anthropic appears to be A/B testing reduced effort levels in Claude Code",
+          "url": "https://news.ycombinator.com/item?id=49401549",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Anthropic appears to be A/B testing reduced effort levels in Claude Code”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, Developer productivity beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
+              "url": "https://twitter.com/argofowl/status/2091150597374537729",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Anthropic appears to be A/B testing reduced effort levels in Claude Code",
+              "url": "https://news.ycombinator.com/item?id=49401549",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d5f96fda9fae",
+      "createdAt": "2026-08-22T17:30:53.458Z",
+      "publishedAt": "2026-08-22T17:30:53.459Z",
+      "autoPublished": true
+    },
     {
       "id": "post_32e7e9517a13",
       "type": "signal",
@@ -6812,60 +6879,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_08632a1af04a",
-      "createdAt": "2026-08-19T04:47:05.291Z",
-      "publishedAt": "2026-08-19T04:47:05.291Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4e874cd565c0",
-      "type": "signal",
-      "title": "The IOL-AI Challenge: An Open Challenge towards Advancing Linguistic Reasoning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "The IOL-AI Challenge: An Open Challenge towards Advancing Linguistic Reasoning",
-          "url": "https://arxiv.org/abs/2608.18011v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The IOL-AI Challenge: An Open Challenge towards Advancing Linguistic Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The IOL-AI Challenge: An Open Challenge towards Advancing Linguistic Reasoning",
-              "url": "https://arxiv.org/abs/2608.18011v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_96101d76968b",
       "createdAt": "2026-08-19T04:47:05.291Z",
       "publishedAt": "2026-08-19T04:47:05.291Z",
       "autoPublished": true
