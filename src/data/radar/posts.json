@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-08-23T01:56:00.207Z",
+  "updatedAt": "2026-08-23T13:56:32.328Z",
   "items": [
+    {
+      "id": "post_51368e72d18c",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-23",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
+          "url": "https://twitter.com/argofowl/status/2091150597374537729",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Why your local LLM feels dumber than it is",
+          "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Software Engineering in the Agentic Era",
+          "url": "https://simonwillison.net/2026/Feb/23/agentic-engineering-patterns",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Scrap",
+          "url": "https://twitter.com/moxie/status/2091218652133732491",
+          "source": "Hacker News"
+        },
+        {
+          "title": "ElevenLabs, TwelveLabs, ThirteenLabs",
+          "url": "https://quantumi.sh/public/labs.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The Golden Rule for Becoming a Better Writer",
+          "url": "https://nappertime.com/the-golden-rule-of-becoming-a-better-writer",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "dev-productivity",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 43 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Anthropic appears to be A/B testing reduced effort levels in Claude Code — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
+            "Why your local LLM feels dumber than it is — 1 source, importance 0.65, on the LLMs beat.",
+            "Software Engineering in the Agentic Era — 1 source, importance 0.55, on the AI agents beat.",
+            "Scrap — 1 source, importance 0.34, on the engineering beat.",
+            "ElevenLabs, TwelveLabs, ThirteenLabs — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
+              "url": "https://twitter.com/argofowl/status/2091150597374537729",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Why your local LLM feels dumber than it is",
+              "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Software Engineering in the Agentic Era",
+              "url": "https://simonwillison.net/2026/Feb/23/agentic-engineering-patterns",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Scrap",
+              "url": "https://twitter.com/moxie/status/2091218652133732491",
+              "source": "Hacker News"
+            },
+            {
+              "title": "ElevenLabs, TwelveLabs, ThirteenLabs",
+              "url": "https://quantumi.sh/public/labs.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The Golden Rule for Becoming a Better Writer",
+              "url": "https://nappertime.com/the-golden-rule-of-becoming-a-better-writer",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-23",
+      "createdAt": "2026-08-23T13:56:32.328Z",
+      "publishedAt": "2026-08-23T13:56:32.328Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e88b4ec88932",
       "type": "signal",
@@ -6841,57 +6955,6 @@
       "clusterId": "clu_643d51ff2d42",
       "createdAt": "2026-08-19T05:40:37.469Z",
       "publishedAt": "2026-08-19T05:40:37.469Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_495695f3ceef",
-      "type": "signal",
-      "title": "From Corpora to Co-Evolving Capabilities: Capability-Centric Data Design for Generalist Image Generation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "From Corpora to Co-Evolving Capabilities: Capability-Centric Data Design for Generalist Image Generation",
-          "url": "https://arxiv.org/abs/2608.18076v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “From Corpora to Co-Evolving Capabilities: Capability-Centric Data Design for Generalist Image Generation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "From Corpora to Co-Evolving Capabilities: Capability-Centric Data Design for Generalist Image Generation",
-              "url": "https://arxiv.org/abs/2608.18076v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4842933eae90",
-      "createdAt": "2026-08-19T05:40:37.469Z",
-      "publishedAt": "2026-08-19T05:40:37.471Z",
       "autoPublished": true
     }
   ]
