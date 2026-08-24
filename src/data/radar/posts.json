@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-08-24T05:48:41.073Z",
+  "updatedAt": "2026-08-24T14:20:50.929Z",
   "items": [
+    {
+      "id": "post_eed171c29d15",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-24",
+      "dek": "The 5 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.2.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Vercel Sandbox is now globally available",
+          "url": "https://vercel.com/changelog/vercel-sandbox-is-now-globally-available",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Slovakia finds Russian backdoor in traffic speed cameras",
+          "url": "https://risky.biz/risky-bulletin-slovakia-finds-russian-backdoor-in-traffic-speed-cameras",
+          "source": "Hacker News"
+        },
+        {
+          "title": "What Is a Harness?",
+          "url": "https://earendil.com/posts/what-is-a-harness",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Authoritarianism of Code",
+          "url": "https://zedshaw.com/blog/2020-10-07-authoritarianism-of-code",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 5 signals from 3 sources in the last 24 hours. The strongest activity sits on the Developer productivity beat. Below are the 5 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite create-vite@9.2.0 — 1 source, importance 0.67, on the Developer productivity beat.",
+            "Vercel Sandbox is now globally available — 1 source, importance 0.43, on the engineering beat.",
+            "Slovakia finds Russian backdoor in traffic speed cameras — 1 source, importance 0.28, on the engineering beat.",
+            "What Is a Harness? — 1 source, importance 0.28, on the engineering beat.",
+            "Authoritarianism of Code — 1 source, importance 0.25, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.2.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Vercel Sandbox is now globally available",
+              "url": "https://vercel.com/changelog/vercel-sandbox-is-now-globally-available",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Slovakia finds Russian backdoor in traffic speed cameras",
+              "url": "https://risky.biz/risky-bulletin-slovakia-finds-russian-backdoor-in-traffic-speed-cameras",
+              "source": "Hacker News"
+            },
+            {
+              "title": "What Is a Harness?",
+              "url": "https://earendil.com/posts/what-is-a-harness",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Authoritarianism of Code",
+              "url": "https://zedshaw.com/blog/2020-10-07-authoritarianism-of-code",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-24",
+      "createdAt": "2026-08-24T14:20:50.929Z",
+      "publishedAt": "2026-08-24T14:20:50.929Z",
+      "autoPublished": true
+    },
     {
       "id": "post_fcf676d082c0",
       "type": "signal",
@@ -6901,57 +7000,6 @@
       "clusterId": "clu_f483733f0846",
       "createdAt": "2026-08-19T07:00:25.207Z",
       "publishedAt": "2026-08-19T07:00:25.207Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2052ca8850c6",
-      "type": "signal",
-      "title": "The concentration game: Bayesian updating, regret, and information",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "The concentration game: Bayesian updating, regret, and information",
-          "url": "https://arxiv.org/abs/2608.18061v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The concentration game: Bayesian updating, regret, and information”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The concentration game: Bayesian updating, regret, and information",
-              "url": "https://arxiv.org/abs/2608.18061v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2f0044e7f2ee",
-      "createdAt": "2026-08-19T07:00:25.203Z",
-      "publishedAt": "2026-08-19T07:00:25.205Z",
       "autoPublished": true
     }
   ]
