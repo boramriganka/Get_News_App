@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-23T13:56:32.328Z",
+  "updatedAt": "2026-08-24T05:48:41.073Z",
   "items": [
+    {
+      "id": "post_fcf676d082c0",
+      "type": "signal",
+      "title": "Vite create-vite@9.2.0",
+      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.2.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.0",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite create-vite@9.2.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.2.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.2.0",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b2ccadb5efbf",
+      "createdAt": "2026-08-24T05:48:41.069Z",
+      "publishedAt": "2026-08-24T05:48:41.070Z",
+      "autoPublished": true
+    },
     {
       "id": "post_51368e72d18c",
       "type": "briefing",
@@ -6901,60 +6952,6 @@
       "clusterId": "clu_2f0044e7f2ee",
       "createdAt": "2026-08-19T07:00:25.203Z",
       "publishedAt": "2026-08-19T07:00:25.205Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d925e71d7f51",
-      "type": "signal",
-      "title": "Judge, Retrieve, or Abstain: Uncertainty-Guarded LLM Judging with Provable Risk Guarantees",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Judge, Retrieve, or Abstain: Uncertainty-Guarded LLM Judging with Provable Risk Guarantees",
-          "url": "https://arxiv.org/abs/2608.17994v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Judge, Retrieve, or Abstain: Uncertainty-Guarded LLM Judging with Provable Risk Guarantees”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Judge, Retrieve, or Abstain: Uncertainty-Guarded LLM Judging with Provable Risk Guarantees",
-              "url": "https://arxiv.org/abs/2608.17994v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_643d51ff2d42",
-      "createdAt": "2026-08-19T05:40:37.469Z",
-      "publishedAt": "2026-08-19T05:40:37.469Z",
       "autoPublished": true
     }
   ]
