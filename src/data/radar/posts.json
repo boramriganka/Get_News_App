@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-24T14:20:50.929Z",
+  "updatedAt": "2026-08-24T14:54:10.114Z",
   "items": [
+    {
+      "id": "post_a3c665819645",
+      "type": "signal",
+      "title": "Bun runtime now supports large functions and extended max duration",
+      "dek": "Signal note · 1 source · importance 0.71 · generated draft",
+      "sources": [
+        {
+          "title": "Bun runtime now supports large functions and extended max duration",
+          "url": "https://vercel.com/changelog/bun-runtime-now-supports-large-functions-and-extended-max-duration",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Bun runtime now supports large functions and extended max duration”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Bun runtime now supports large functions and extended max duration",
+              "url": "https://vercel.com/changelog/bun-runtime-now-supports-large-functions-and-extended-max-duration",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_18bbae586882",
+      "createdAt": "2026-08-24T14:54:10.108Z",
+      "publishedAt": "2026-08-24T14:54:10.109Z",
+      "autoPublished": true
+    },
     {
       "id": "post_eed171c29d15",
       "type": "briefing",
@@ -6947,57 +6998,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_a2e465baab0f",
-      "createdAt": "2026-08-19T07:00:25.207Z",
-      "publishedAt": "2026-08-19T07:00:25.207Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fa45edfb2c3a",
-      "type": "signal",
-      "title": "Primitive Representation Learning for Unsupervised Dynamic Contrast Enhanced MRI Reconstruction",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Primitive Representation Learning for Unsupervised Dynamic Contrast Enhanced MRI Reconstruction",
-          "url": "https://arxiv.org/abs/2608.18055v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Primitive Representation Learning for Unsupervised Dynamic Contrast Enhanced MRI Reconstruction”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Primitive Representation Learning for Unsupervised Dynamic Contrast Enhanced MRI Reconstruction",
-              "url": "https://arxiv.org/abs/2608.18055v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f483733f0846",
       "createdAt": "2026-08-19T07:00:25.207Z",
       "publishedAt": "2026-08-19T07:00:25.207Z",
       "autoPublished": true
