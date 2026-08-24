@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-08-24T20:42:38.071Z",
+  "updatedAt": "2026-08-24T21:38:35.740Z",
   "items": [
+    {
+      "id": "post_3f99f29372e3",
+      "type": "signal",
+      "title": "Your alt text passes automated checks. That doesn’t mean it’s any good.",
+      "dek": "Signal note · 1 source · importance 0.86 · generated draft",
+      "sources": [
+        {
+          "title": "Your alt text passes automated checks. That doesn’t mean it’s any good.",
+          "url": "https://github.blog/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “Your alt text passes automated checks. That doesn’t mean it’s any good.”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, Design systems beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Check the accessibility and theming implications before rolling into a shared component library."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Your alt text passes automated checks. That doesn’t mean it’s any good.",
+              "url": "https://github.blog/engineering/user-experience/your-alt-text-passes-automated-checks-that-doesnt-mean-its-any-good",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3d068ef315f1",
+      "createdAt": "2026-08-24T21:38:35.735Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"Your alt text passes automated checks. That doesn’t mean it’s any good.\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_6f0591ef16e8",
       "type": "signal",
@@ -7014,57 +7070,6 @@
       "clusterId": "clu_5b573f32f3c2",
       "createdAt": "2026-08-19T09:44:14.659Z",
       "publishedAt": "2026-08-19T09:44:14.659Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d33484c16f4b",
-      "type": "signal",
-      "title": "Composing Flow-Matching Energies with Known Physics: Generation, OOD Detection, and Inversion on PDE Fields",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Composing Flow-Matching Energies with Known Physics: Generation, OOD Detection, and Inversion on PDE Fields",
-          "url": "https://arxiv.org/abs/2608.18004v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Composing Flow-Matching Energies with Known Physics: Generation, OOD Detection, and Inversion on PDE Fields”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Composing Flow-Matching Energies with Known Physics: Generation, OOD Detection, and Inversion on PDE Fields",
-              "url": "https://arxiv.org/abs/2608.18004v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2bd3432d4db5",
-      "createdAt": "2026-08-19T09:44:14.655Z",
-      "publishedAt": "2026-08-19T09:44:14.656Z",
       "autoPublished": true
     }
   ]
