@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-24T14:54:10.114Z",
+  "updatedAt": "2026-08-24T16:51:04.063Z",
   "items": [
+    {
+      "id": "post_d9b103739b34",
+      "type": "signal",
+      "title": "Intent to Ship: JPEG XL",
+      "dek": "Signal note · 1 source · importance 0.72 · generated draft",
+      "sources": [
+        {
+          "title": "Intent to Ship: JPEG XL",
+          "url": "https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl",
+          "source": "Mozilla Hacks"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Mozilla Hacks published “Intent to Ship: JPEG XL”. The radar grouped this as a single-source story from Mozilla Hacks on the Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Intent to Ship: JPEG XL",
+              "url": "https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl",
+              "source": "Mozilla Hacks"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fcd447e5b3c4",
+      "createdAt": "2026-08-24T16:51:04.058Z",
+      "publishedAt": "2026-08-24T16:51:04.059Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a3c665819645",
       "type": "signal",
@@ -6949,57 +7000,6 @@
       "clusterId": "clu_e0b48cf4c278",
       "createdAt": "2026-08-19T07:48:30.601Z",
       "publishedAt": "2026-08-19T07:48:30.603Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_80131a6d0b61",
-      "type": "signal",
-      "title": "HLSR: Hybrid Live Forecast Selective Dynamic Vehicle Rerouting for Real-Time Congestion Avoidance",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "HLSR: Hybrid Live Forecast Selective Dynamic Vehicle Rerouting for Real-Time Congestion Avoidance",
-          "url": "https://arxiv.org/abs/2608.18056v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “HLSR: Hybrid Live Forecast Selective Dynamic Vehicle Rerouting for Real-Time Congestion Avoidance”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "HLSR: Hybrid Live Forecast Selective Dynamic Vehicle Rerouting for Real-Time Congestion Avoidance",
-              "url": "https://arxiv.org/abs/2608.18056v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a2e465baab0f",
-      "createdAt": "2026-08-19T07:00:25.207Z",
-      "publishedAt": "2026-08-19T07:00:25.207Z",
       "autoPublished": true
     }
   ]
