@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-24T13:25:17.645Z",
+  "updatedAt": "2026-08-24T14:24:09.544Z",
   "seeded": false,
   "items": [
     {
@@ -43,6 +43,28 @@
       "status": "scored",
       "externalScore": null,
       "fetchedAt": "2026-08-24T10:57:22.716Z"
+    },
+    {
+      "id": "sig_e5b800e11b9a",
+      "title": "Bun runtime now supports large functions and extended max duration",
+      "source": "vercel-blog",
+      "sourceName": "Vercel Blog",
+      "url": "https://vercel.com/changelog/bun-runtime-now-supports-large-functions-and-extended-max-duration",
+      "discussionUrl": null,
+      "author": "Florentin Eckl",
+      "publishedAt": "2026-08-24T00:00:00.000Z",
+      "summary": "The Bun runtime on Vercel Functions now supports larger package sizes up to 5GB uncompressed and extended max duration for up to 30 minutes, two betas that previously ran on Node.js and Python only. Large functions raise the standard 250MB…",
+      "tags": [
+        "javascript"
+      ],
+      "rawSnippet": "The Bun runtime on Vercel Functions now supports larger package sizes up to 5GB uncompressed and extended max duration for up to 30 minutes, two betas that previously ran on Node.js and Python only. Large functions raise the standard 250MB…",
+      "importanceScore": 0.71,
+      "noveltyScore": 0.93,
+      "sourceCredibility": 0.85,
+      "clusterId": "clu_18bbae586882",
+      "status": "scored",
+      "externalScore": null,
+      "fetchedAt": "2026-08-24T14:24:09.273Z"
     },
     {
       "id": "sig_d10d1178a301",
@@ -237,7 +259,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.32,
-      "noveltyScore": 0.92,
+      "noveltyScore": 0.93,
       "sourceCredibility": 0.6,
       "clusterId": "clu_96f005109ade",
       "status": "scored",
@@ -3015,7 +3037,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.25,
-      "noveltyScore": 0.89,
+      "noveltyScore": 0.92,
       "sourceCredibility": 0.6,
       "clusterId": "clu_7901b6bb0403",
       "status": "scored",
@@ -3339,7 +3361,7 @@
       ],
       "rawSnippet": "",
       "importanceScore": 0.58,
-      "noveltyScore": 0.9,
+      "noveltyScore": 0.93,
       "sourceCredibility": 0.6,
       "clusterId": "clu_2c99e739051b",
       "status": "drafted",
@@ -3605,7 +3627,7 @@
       "tags": [],
       "rawSnippet": "",
       "importanceScore": 0.33,
-      "noveltyScore": 0.91,
+      "noveltyScore": 0.95,
       "sourceCredibility": 0.6,
       "clusterId": "clu_f34f6379b8c9",
       "status": "scored",
@@ -5173,26 +5195,6 @@
       "status": "scored",
       "externalScore": 136,
       "fetchedAt": "2026-08-22T01:45:46.813Z"
-    },
-    {
-      "id": "sig_15aab39d7c3c",
-      "title": "How to compromise your system with a job interview",
-      "source": "hn",
-      "sourceName": "Hacker News",
-      "url": "https://www.codedge.de/posts/how-to-compromise-your-system-with-a-job-interview",
-      "discussionUrl": "https://news.ycombinator.com/item?id=49376332",
-      "author": "codedge",
-      "publishedAt": "2026-08-20T15:50:57Z",
-      "summary": "",
-      "tags": [],
-      "rawSnippet": "",
-      "importanceScore": 0.32,
-      "noveltyScore": 1,
-      "sourceCredibility": 0.6,
-      "clusterId": "clu_5cb6360f40bc",
-      "status": "scored",
-      "externalScore": 151,
-      "fetchedAt": "2026-08-20T16:41:26.486Z"
     }
   ]
 }
