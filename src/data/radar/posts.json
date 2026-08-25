@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-24T21:38:35.740Z",
+  "updatedAt": "2026-08-25T01:47:27.765Z",
   "items": [
+    {
+      "id": "post_a400da29b854",
+      "type": "signal",
+      "title": "What languages are agent skills written in?",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "What languages are agent skills written in?",
+          "url": "https://plicara.ai/research/agent-skill-languages",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: What languages are agent skills written in?",
+          "url": "https://news.ycombinator.com/item?id=49427825",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “What languages are agent skills written in?”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (3 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "What languages are agent skills written in?",
+              "url": "https://plicara.ai/research/agent-skill-languages",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: What languages are agent skills written in?",
+              "url": "https://news.ycombinator.com/item?id=49427825",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1dfe14d14c07",
+      "createdAt": "2026-08-25T01:47:27.761Z",
+      "publishedAt": "2026-08-25T01:47:27.762Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3f99f29372e3",
       "type": "signal",
@@ -7019,57 +7080,6 @@
       "clusterId": "clu_2570bedc5623",
       "createdAt": "2026-08-19T09:44:14.660Z",
       "publishedAt": "2026-08-19T09:44:14.660Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ecca71867698",
-      "type": "signal",
-      "title": "Traceable Trust for action-ready artificial intelligence in bioscience",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Traceable Trust for action-ready artificial intelligence in bioscience",
-          "url": "https://arxiv.org/abs/2608.17997v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Traceable Trust for action-ready artificial intelligence in bioscience”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Traceable Trust for action-ready artificial intelligence in bioscience",
-              "url": "https://arxiv.org/abs/2608.17997v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5b573f32f3c2",
-      "createdAt": "2026-08-19T09:44:14.659Z",
-      "publishedAt": "2026-08-19T09:44:14.659Z",
       "autoPublished": true
     }
   ]
