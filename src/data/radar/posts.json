@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-08-25T13:59:34.246Z",
+  "updatedAt": "2026-08-25T14:23:15.309Z",
   "items": [
+    {
+      "id": "post_2c2095d82d00",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-25",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "How to Train a Critic Stably and Efficiently",
+          "url": "https://arxiv.org/abs/2608.23566v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
+          "url": "https://arxiv.org/abs/2608.23564v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Prime Agent: A Self-Improving RLM Harness",
+          "url": "https://arxiv.org/abs/2608.23552v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings",
+          "url": "https://arxiv.org/abs/2608.23551v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
+          "url": "https://arxiv.org/abs/2608.23543v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
+          "url": "https://arxiv.org/abs/2608.23541v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "ai-coding",
+        "agents",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 95 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "How to Train a Critic Stably and Efficiently — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration? — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
+            "Prime Agent: A Self-Improving RLM Harness — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles — 1 source, importance 0.9, on the AI papers, Frontend performance beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How to Train a Critic Stably and Efficiently",
+              "url": "https://arxiv.org/abs/2608.23566v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
+              "url": "https://arxiv.org/abs/2608.23564v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Prime Agent: A Self-Improving RLM Harness",
+              "url": "https://arxiv.org/abs/2608.23552v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings",
+              "url": "https://arxiv.org/abs/2608.23551v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
+              "url": "https://arxiv.org/abs/2608.23543v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
+              "url": "https://arxiv.org/abs/2608.23541v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-25",
+      "createdAt": "2026-08-25T14:23:15.307Z",
+      "publishedAt": "2026-08-25T14:23:15.309Z",
+      "autoPublished": true
+    },
     {
       "id": "post_6d06164efd1d",
       "type": "signal",
@@ -6950,57 +7065,6 @@
       "generator": "template",
       "clusterId": "clu_75b78d35e644",
       "createdAt": "2026-08-20T08:51:48.698Z",
-      "publishedAt": "2026-08-20T08:51:48.698Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_de6db12940fd",
-      "type": "signal",
-      "title": "Comment-level Topic Drift Analysis in the Reddit Corpus",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Comment-level Topic Drift Analysis in the Reddit Corpus",
-          "url": "https://arxiv.org/abs/2608.19133v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Comment-level Topic Drift Analysis in the Reddit Corpus”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Comment-level Topic Drift Analysis in the Reddit Corpus",
-              "url": "https://arxiv.org/abs/2608.19133v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_86b3668ce25e",
-      "createdAt": "2026-08-20T08:51:48.697Z",
       "publishedAt": "2026-08-20T08:51:48.698Z",
       "autoPublished": true
     }
