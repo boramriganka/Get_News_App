@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-08-26T05:44:49.150Z",
+  "updatedAt": "2026-08-26T07:03:28.357Z",
   "items": [
+    {
+      "id": "post_49020760377e",
+      "type": "signal",
+      "title": "Right Diagnoses, Decorative Reasoning:A Perturbation Audit of Medical Chain-of-Thought",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Right Diagnoses, Decorative Reasoning:A Perturbation Audit of Medical Chain-of-Thought",
+          "url": "https://arxiv.org/abs/2608.24790v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Right Diagnoses, Decorative Reasoning:A Perturbation Audit of Medical Chain-of-Thought”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Right Diagnoses, Decorative Reasoning:A Perturbation Audit of Medical Chain-of-Thought",
+              "url": "https://arxiv.org/abs/2608.24790v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_30a7d6d8c4aa",
+      "createdAt": "2026-08-26T07:03:28.357Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_4fd8f23886ca",
+      "type": "signal",
+      "title": "StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety-Utility Balancing",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety-Utility Balancing",
+          "url": "https://arxiv.org/abs/2608.24777v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety-Utility Balancing”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety-Utility Balancing",
+              "url": "https://arxiv.org/abs/2608.24777v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_64cecaedca1c",
+      "createdAt": "2026-08-26T07:03:28.357Z",
+      "publishedAt": "2026-08-26T07:03:28.357Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4254aea693c8",
+      "type": "signal",
+      "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
+          "url": "https://arxiv.org/abs/2608.24794v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “CAFE: Self-Improving Search Agents Need Co-Evolving Feedback”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
+              "url": "https://arxiv.org/abs/2608.24794v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_907e8ba19a8c",
+      "createdAt": "2026-08-26T07:03:28.351Z",
+      "publishedAt": "2026-08-26T07:03:28.353Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4c66ff6cb511",
       "type": "signal",
@@ -6824,165 +6991,6 @@
       "clusterId": "clu_9389be23100c",
       "createdAt": "2026-08-21T03:12:11.582Z",
       "publishedAt": "2026-08-21T03:12:11.582Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f83e4ab7569e",
-      "type": "signal",
-      "title": "ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models",
-          "url": "https://arxiv.org/abs/2608.20338v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models",
-              "url": "https://arxiv.org/abs/2608.20338v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f2fc639d2b8d",
-      "createdAt": "2026-08-21T03:12:11.577Z",
-      "publishedAt": "2026-08-21T03:12:11.578Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_bd0ea297a3cf",
-      "type": "signal",
-      "title": "Vercel Agent is now available in Slack code channels",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel Agent is now available in Slack code channels",
-          "url": "https://vercel.com/changelog/vercel-agent-is-now-available-in-slack-code-channels",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel Agent is now available in Slack code channels”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel Agent is now available in Slack code channels",
-              "url": "https://vercel.com/changelog/vercel-agent-is-now-available-in-slack-code-channels",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d1e8db51071a",
-      "createdAt": "2026-08-21T01:52:56.480Z",
-      "publishedAt": "2026-08-21T01:52:56.480Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5e679ee99768",
-      "type": "signal",
-      "title": "Manage Vercel Container Registry with Vercel CLI",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "Manage Vercel Container Registry with Vercel CLI",
-          "url": "https://vercel.com/changelog/manage-vercel-container-registry-with-vercel-cli",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Manage Vercel Container Registry with Vercel CLI”. The radar grouped this as a single-source story from Vercel Blog on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Manage Vercel Container Registry with Vercel CLI",
-              "url": "https://vercel.com/changelog/manage-vercel-container-registry-with-vercel-cli",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7503fe257169",
-      "createdAt": "2026-08-20T20:39:21.317Z",
-      "publishedAt": "2026-08-20T20:39:21.317Z",
       "autoPublished": true
     }
   ]
