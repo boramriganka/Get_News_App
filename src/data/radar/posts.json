@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-08-26T19:14:23.937Z",
+  "updatedAt": "2026-08-26T23:23:43.773Z",
   "items": [
+    {
+      "id": "post_212845cd70b8",
+      "type": "signal",
+      "title": "Gemini 3.5 Transcribe now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Gemini 3.5 Transcribe now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-3-5-transcribe-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Gemini 3.5 Transcribe now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Gemini 3.5 Transcribe now available on AI Gateway",
+              "url": "https://vercel.com/changelog/gemini-3-5-transcribe-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8b79d82daa16",
+      "createdAt": "2026-08-26T23:23:43.768Z",
+      "publishedAt": "2026-08-26T23:23:43.769Z",
+      "autoPublished": true
+    },
     {
       "id": "post_898bc9bf5f99",
       "type": "signal",
@@ -7021,57 +7072,6 @@
       "clusterId": "clu_7c01e75c0021",
       "createdAt": "2026-08-21T11:35:39.485Z",
       "publishedAt": "2026-08-21T11:35:39.485Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_aa6406c9816d",
-      "type": "signal",
-      "title": "Prompt-Conditioned Channel Attention for Hierarchical Feature Modulation toward Anatomy-Agnostic Segmentation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Prompt-Conditioned Channel Attention for Hierarchical Feature Modulation toward Anatomy-Agnostic Segmentation",
-          "url": "https://arxiv.org/abs/2608.20229v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Prompt-Conditioned Channel Attention for Hierarchical Feature Modulation toward Anatomy-Agnostic Segmentation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Prompt-Conditioned Channel Attention for Hierarchical Feature Modulation toward Anatomy-Agnostic Segmentation",
-              "url": "https://arxiv.org/abs/2608.20229v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_dd0c69c22e8d",
-      "createdAt": "2026-08-21T11:35:39.484Z",
-      "publishedAt": "2026-08-21T11:35:39.484Z",
       "autoPublished": true
     }
   ]
