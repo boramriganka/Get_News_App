@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-08-26T13:10:37.473Z",
+  "updatedAt": "2026-08-26T14:21:20.830Z",
   "items": [
+    {
+      "id": "post_2a4b05ab6c40",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-26",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses",
+          "url": "https://arxiv.org/abs/2608.24876v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL",
+          "url": "https://arxiv.org/abs/2608.24870v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "BrowserForge: Scaling Web Episode via Parallel Browser Sandboxes",
+          "url": "https://arxiv.org/abs/2608.24848v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Reading Is Not Using: Retrieval, Judgment, and the Design of AI Financial Research Workflows",
+          "url": "https://arxiv.org/abs/2608.24842v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "A Dual-Dimensional LLM Framework for Automated Item Incidental Content Similarity Analysis in Large-Scale Assessments",
+          "url": "https://arxiv.org/abs/2608.24825v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Constrained Entity Selection under Partial Knowledge for LLM-Based Knowledge Graph QA",
+          "url": "https://arxiv.org/abs/2608.24824v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents",
+        "design-systems",
+        "web-platform",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 97 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "BrowserForge: Scaling Web Episode via Parallel Browser Sandboxes — 1 source, importance 0.9, on the AI papers, Design systems beat.",
+            "Reading Is Not Using: Retrieval, Judgment, and the Design of AI Financial Research Workflows — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "A Dual-Dimensional LLM Framework for Automated Item Incidental Content Similarity Analysis in Large-Scale Assessments — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses",
+              "url": "https://arxiv.org/abs/2608.24876v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL",
+              "url": "https://arxiv.org/abs/2608.24870v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "BrowserForge: Scaling Web Episode via Parallel Browser Sandboxes",
+              "url": "https://arxiv.org/abs/2608.24848v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Reading Is Not Using: Retrieval, Judgment, and the Design of AI Financial Research Workflows",
+              "url": "https://arxiv.org/abs/2608.24842v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "A Dual-Dimensional LLM Framework for Automated Item Incidental Content Similarity Analysis in Large-Scale Assessments",
+              "url": "https://arxiv.org/abs/2608.24825v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Constrained Entity Selection under Partial Knowledge for LLM-Based Knowledge Graph QA",
+              "url": "https://arxiv.org/abs/2608.24824v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Check the accessibility and theming implications before rolling into a shared component library."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-26",
+      "createdAt": "2026-08-26T14:21:20.827Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"election\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_7a4020277951",
       "type": "signal",
@@ -6928,57 +7045,6 @@
       "reviewReasons": [
         "mentions \"fraud\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_89cb6628d008",
-      "type": "signal",
-      "title": "Vue v3.6.0-rc.5",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Vue v3.6.0-rc.5",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.5",
-          "source": "Vue releases"
-        }
-      ],
-      "tags": [
-        "vue"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vue releases published “Vue v3.6.0-rc.5”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.6.0-rc.5",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.5",
-              "source": "Vue releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_25eba5ae8b1c",
-      "createdAt": "2026-08-21T09:48:18.716Z",
-      "publishedAt": "2026-08-21T09:48:18.717Z",
-      "autoPublished": true
     }
   ]
 }
