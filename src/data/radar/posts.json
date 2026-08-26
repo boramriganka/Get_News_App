@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-25T20:39:32.331Z",
+  "updatedAt": "2026-08-26T01:53:28.824Z",
   "items": [
+    {
+      "id": "post_2222295ebeef",
+      "type": "signal",
+      "title": "Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
+          "url": "https://github.com/swimmingbrain/texbrain",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
+          "url": "https://news.ycombinator.com/item?id=49441375",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (47 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
+              "url": "https://github.com/swimmingbrain/texbrain",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: TeXbrain, a LaTeX editor that runs pdfTeX in the browser via WASM",
+              "url": "https://news.ycombinator.com/item?id=49441375",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ecd42e81f961",
+      "createdAt": "2026-08-26T01:53:28.819Z",
+      "publishedAt": "2026-08-26T01:53:28.820Z",
+      "autoPublished": true
+    },
     {
       "id": "post_6fcac7971dc1",
       "type": "signal",
@@ -6968,121 +7029,6 @@
       "clusterId": "clu_f8004f1472b9",
       "createdAt": "2026-08-20T15:44:24.701Z",
       "publishedAt": "2026-08-20T15:44:24.702Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6f3ea4f7f29e",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-20",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vite v8.2.2",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.2",
-          "source": "Vite releases"
-        },
-        {
-          "title": "SPADE: Self-Play in Adaptive Synthetic Executable Environments",
-          "url": "https://arxiv.org/abs/2608.19197v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Finetuning Strategies for Querying Sounds by Vocal Imitation",
-          "url": "https://arxiv.org/abs/2608.19174v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication",
-          "url": "https://arxiv.org/abs/2608.19161v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets",
-          "url": "https://arxiv.org/abs/2608.19147v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Geometric Iterative Retrieval for Neural Audio Codec Resynthesis",
-          "url": "https://arxiv.org/abs/2608.19141v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "ai-papers",
-        "agents",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 81 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vite v8.2.2 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "SPADE: Self-Play in Adaptive Synthetic Executable Environments — 1 source, importance 0.9, on the AI papers, AI agents beat.",
-            "Finetuning Strategies for Querying Sounds by Vocal Imitation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication — 1 source, importance 0.9, on the AI papers, AI agents beat.",
-            "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets — 1 source, importance 0.9, on the AI papers, LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.2.2",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.2",
-              "source": "Vite releases"
-            },
-            {
-              "title": "SPADE: Self-Play in Adaptive Synthetic Executable Environments",
-              "url": "https://arxiv.org/abs/2608.19197v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Finetuning Strategies for Querying Sounds by Vocal Imitation",
-              "url": "https://arxiv.org/abs/2608.19174v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Beyond the Transcript: Detecting Covert Co ordination in Latent Multi-Agent Communication",
-              "url": "https://arxiv.org/abs/2608.19161v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets",
-              "url": "https://arxiv.org/abs/2608.19147v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Geometric Iterative Retrieval for Neural Audio Codec Resynthesis",
-              "url": "https://arxiv.org/abs/2608.19141v1",
-              "source": "arXiv AI"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-20",
-      "createdAt": "2026-08-20T14:16:52.765Z",
-      "publishedAt": "2026-08-20T14:16:52.767Z",
       "autoPublished": true
     }
   ]
