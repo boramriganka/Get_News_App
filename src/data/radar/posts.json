@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-08-28T18:35:16.525Z",
+  "updatedAt": "2026-08-28T23:10:46.055Z",
   "items": [
+    {
+      "id": "post_f92d7b779926",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-28",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Run Claude Managed Agents with Chat SDK",
+          "url": "https://vercel.com/changelog/claude-managed-agents-with-chat-sdk",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Vue v3.6.0-rc.6",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.6",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Build and deploy eve agents from the Vercel dashboard",
+          "url": "https://vercel.com/changelog/build-and-deploy-eve-agents-from-the-vercel-dashboard",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Terminal-Bench-Science: Evaluating AI agents on scientific research workflows",
+          "url": "https://www.terminal-bench-science.ai/announcement",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Don't use musl if you care about performance",
+          "url": "https://blog.brokk.ai/dont-use-musl-if-you-care-about-performance",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Hy4 Preview now available on AI Gateway",
+          "url": "https://vercel.com/changelog/hy4-preview-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "vue",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 39 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, Frontend performance, Vue beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Run Claude Managed Agents with Chat SDK — 1 source, importance 0.93, on the LLMs, AI agents beat.",
+            "Vue v3.6.0-rc.6 — 1 source, importance 0.79, on the Vue beat.",
+            "Build and deploy eve agents from the Vercel dashboard — 1 source, importance 0.74, on the AI agents beat.",
+            "Terminal-Bench-Science: Evaluating AI agents on scientific research workflows — 1 source, importance 0.61, on the AI agents beat.",
+            "Don't use musl if you care about performance — 1 source, importance 0.53, on the Frontend performance beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Run Claude Managed Agents with Chat SDK",
+              "url": "https://vercel.com/changelog/claude-managed-agents-with-chat-sdk",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Vue v3.6.0-rc.6",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.6",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Build and deploy eve agents from the Vercel dashboard",
+              "url": "https://vercel.com/changelog/build-and-deploy-eve-agents-from-the-vercel-dashboard",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Terminal-Bench-Science: Evaluating AI agents on scientific research workflows",
+              "url": "https://www.terminal-bench-science.ai/announcement",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Don't use musl if you care about performance",
+              "url": "https://blog.brokk.ai/dont-use-musl-if-you-care-about-performance",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Hy4 Preview now available on AI Gateway",
+              "url": "https://vercel.com/changelog/hy4-preview-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-28",
+      "createdAt": "2026-08-28T23:10:46.053Z",
+      "publishedAt": "2026-08-28T23:10:46.055Z",
+      "autoPublished": true
+    },
     {
       "id": "post_395cfce117b5",
       "type": "signal",
@@ -6933,67 +7047,6 @@
       "clusterId": "clu_8d9027812acd",
       "createdAt": "2026-08-21T20:35:53.558Z",
       "publishedAt": "2026-08-21T20:35:53.560Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_83778936d58e",
-      "type": "signal",
-      "title": "LLMs are proof that Unix won",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "LLMs are proof that Unix won",
-          "url": "https://bastian.rieck.me/blog/2026/unix",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: LLMs are proof that Unix won",
-          "url": "https://news.ycombinator.com/item?id=49390066",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “LLMs are proof that Unix won”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (32 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "LLMs are proof that Unix won",
-              "url": "https://bastian.rieck.me/blog/2026/unix",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: LLMs are proof that Unix won",
-              "url": "https://news.ycombinator.com/item?id=49390066",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bd3322455ffd",
-      "createdAt": "2026-08-21T19:32:45.668Z",
-      "publishedAt": "2026-08-21T19:32:45.668Z",
       "autoPublished": true
     }
   ]
