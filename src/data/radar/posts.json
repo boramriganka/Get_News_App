@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-08-29T14:25:04.607Z",
+  "updatedAt": "2026-08-29T17:21:02.190Z",
   "items": [
+    {
+      "id": "post_75ea0bfc7732",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-29",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Our decision on Cursor following its acquisition by SpaceX",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+          "source": "Hacker News"
+        },
+        {
+          "title": "I accidentally turned LLM memory into program analysis",
+          "url": "https://pwning.systems/posts/llm-memory-program-analysis",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Boot a Virtual iPhone via Apple's Virtualization.framework",
+          "url": "https://github.com/Lakr233/vphone-cli",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Iceland votes on whether to restart talks on joining EU",
+          "url": "https://www.bbc.com/news/articles/cn45vdxyvvlo",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Samsung's Processing-in-Memory (PIM)",
+          "url": "https://chipsandcheese.com/p/hot-chips-2026-samsungs-processing",
+          "source": "Hacker News"
+        },
+        {
+          "title": "TurboKV: Insanely fast Rust key-value store",
+          "url": "https://github.com/kingroryg/turbokv",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 17 signals from 1 source in the last 24 hours. The strongest activity sits on the AI coding tools, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Our decision on Cursor following its acquisition by SpaceX — 1 source, importance 0.66, on the AI coding tools beat.",
+            "I accidentally turned LLM memory into program analysis — 1 source, importance 0.64, on the LLMs beat.",
+            "Boot a Virtual iPhone via Apple's Virtualization.framework — 1 source, importance 0.34, on the engineering beat.",
+            "Iceland votes on whether to restart talks on joining EU — 1 source, importance 0.32, on the engineering beat.",
+            "Samsung's Processing-in-Memory (PIM) — 1 source, importance 0.32, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Our decision on Cursor following its acquisition by SpaceX",
+              "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+              "source": "Hacker News"
+            },
+            {
+              "title": "I accidentally turned LLM memory into program analysis",
+              "url": "https://pwning.systems/posts/llm-memory-program-analysis",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Boot a Virtual iPhone via Apple's Virtualization.framework",
+              "url": "https://github.com/Lakr233/vphone-cli",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Iceland votes on whether to restart talks on joining EU",
+              "url": "https://www.bbc.com/news/articles/cn45vdxyvvlo",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Samsung's Processing-in-Memory (PIM)",
+              "url": "https://chipsandcheese.com/p/hot-chips-2026-samsungs-processing",
+              "source": "Hacker News"
+            },
+            {
+              "title": "TurboKV: Insanely fast Rust key-value store",
+              "url": "https://github.com/kingroryg/turbokv",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-29",
+      "createdAt": "2026-08-29T17:21:02.189Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"acquisition\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_34e4a34911d2",
       "type": "signal",
@@ -6896,120 +7009,6 @@
       "clusterId": "clu_559550d08cdc",
       "createdAt": "2026-08-22T14:32:37.069Z",
       "publishedAt": "2026-08-22T14:32:37.070Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d27d4d3b80ce",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-22",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "How Ora benchmarks every major AI agent on Vercel",
-          "url": "https://vercel.com/blog/how-ora-benchmarks-every-major-ai-agent-on-vercel",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Show HN: Proliferate- open-source, self-hostable Codex for any coding agent",
-          "url": "https://github.com/proliferate-ai/proliferate",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Claudette: Make Claude Stop Talking Like a BuzzFeed Article",
-          "url": "https://github.com/adnanakil/nobuzz/blob/main/README.md",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Munder Difflin – Agent harness to run an office of your clones",
-          "url": "https://munderdiffl.in/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "GPT 5.6 Sol 20% price reduction",
-          "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: OzBrain, a shared brain for knowledge between agents and your team",
-          "url": "https://ozbrain.com/",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "ai-papers",
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 57 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "How Ora benchmarks every major AI agent on Vercel — 1 source, importance 0.93, on the AI agents, AI papers beat.",
-            "Show HN: Proliferate- open-source, self-hostable Codex for any coding agent — 1 source, importance 0.78, on the AI coding tools, LLMs beat.",
-            "Claudette: Make Claude Stop Talking Like a BuzzFeed Article — 1 source, importance 0.65, on the LLMs beat.",
-            "Munder Difflin – Agent harness to run an office of your clones — 1 source, importance 0.62, on the AI agents beat.",
-            "GPT 5.6 Sol 20% price reduction — 1 source, importance 0.61, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How Ora benchmarks every major AI agent on Vercel",
-              "url": "https://vercel.com/blog/how-ora-benchmarks-every-major-ai-agent-on-vercel",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Show HN: Proliferate- open-source, self-hostable Codex for any coding agent",
-              "url": "https://github.com/proliferate-ai/proliferate",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Claudette: Make Claude Stop Talking Like a BuzzFeed Article",
-              "url": "https://github.com/adnanakil/nobuzz/blob/main/README.md",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Munder Difflin – Agent harness to run an office of your clones",
-              "url": "https://munderdiffl.in/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "GPT 5.6 Sol 20% price reduction",
-              "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: OzBrain, a shared brain for knowledge between agents and your team",
-              "url": "https://ozbrain.com/",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-22",
-      "createdAt": "2026-08-22T13:54:45.620Z",
-      "publishedAt": "2026-08-22T13:54:45.621Z",
       "autoPublished": true
     }
   ]
