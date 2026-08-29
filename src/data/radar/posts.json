@@ -1,6 +1,194 @@
 {
-  "updatedAt": "2026-08-29T17:21:02.190Z",
+  "updatedAt": "2026-08-29T18:22:36.062Z",
   "items": [
+    {
+      "id": "post_8dfd705edf52",
+      "type": "signal",
+      "title": "Our decision on Cursor following its acquisition by SpaceX",
+      "dek": "Signal note · 1 source · importance 0.66 · generated draft",
+      "sources": [
+        {
+          "title": "Our decision on Cursor following its acquisition by SpaceX",
+          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Our decision on Cursor following its acquisition by SpaceX",
+          "url": "https://news.ycombinator.com/item?id=49486172",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Our decision on Cursor following its acquisition by SpaceX”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (632 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Our decision on Cursor following its acquisition by SpaceX",
+              "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Our decision on Cursor following its acquisition by SpaceX",
+              "url": "https://news.ycombinator.com/item?id=49486172",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e0e8a99bd830",
+      "createdAt": "2026-08-29T18:22:36.061Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"acquisition\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_69025a729636",
+      "type": "signal",
+      "title": "I accidentally turned LLM memory into program analysis",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "I accidentally turned LLM memory into program analysis",
+          "url": "https://pwning.systems/posts/llm-memory-program-analysis",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: I accidentally turned LLM memory into program analysis",
+          "url": "https://news.ycombinator.com/item?id=49485416",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “I accidentally turned LLM memory into program analysis”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (244 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I accidentally turned LLM memory into program analysis",
+              "url": "https://pwning.systems/posts/llm-memory-program-analysis",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: I accidentally turned LLM memory into program analysis",
+              "url": "https://news.ycombinator.com/item?id=49485416",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8443997613ff",
+      "createdAt": "2026-08-29T18:22:36.061Z",
+      "publishedAt": "2026-08-29T18:22:36.061Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_fe753119b0b9",
+      "type": "signal",
+      "title": "Claude Code is going reduce limits by 25% from September 14",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Code is going reduce limits by 25% from September 14",
+          "url": "https://twitter.com/ClaudeDevs/status/2093742321473065266",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Code is going reduce limits by 25% from September 14",
+          "url": "https://news.ycombinator.com/item?id=49491631",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Code is going reduce limits by 25% from September 14”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Code is going reduce limits by 25% from September 14",
+              "url": "https://twitter.com/ClaudeDevs/status/2093742321473065266",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Code is going reduce limits by 25% from September 14",
+              "url": "https://news.ycombinator.com/item?id=49491631",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d7ec46a21954",
+      "createdAt": "2026-08-29T18:22:36.056Z",
+      "publishedAt": "2026-08-29T18:22:36.057Z",
+      "autoPublished": true
+    },
     {
       "id": "post_75ea0bfc7732",
       "type": "briefing",
@@ -6820,195 +7008,6 @@
       "clusterId": "clu_c5011fd8ea9f",
       "createdAt": "2026-08-23T01:56:00.205Z",
       "publishedAt": "2026-08-23T01:56:00.205Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0c7aad25ec27",
-      "type": "signal",
-      "title": "Why your local LLM feels dumber than it is",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Why your local LLM feels dumber than it is",
-          "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Why your local LLM feels dumber than it is",
-          "url": "https://news.ycombinator.com/item?id=49402232",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Why your local LLM feels dumber than it is”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Why your local LLM feels dumber than it is",
-              "url": "https://forum.level1techs.com/t/why-your-local-llm-feels-dumber-than-it-is/253917",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Why your local LLM feels dumber than it is",
-              "url": "https://news.ycombinator.com/item?id=49402232",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_88a88636d782",
-      "createdAt": "2026-08-22T20:34:44.958Z",
-      "publishedAt": "2026-08-22T20:34:44.959Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_06921d2a9d06",
-      "type": "signal",
-      "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
-      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
-      "sources": [
-        {
-          "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
-          "url": "https://twitter.com/argofowl/status/2091150597374537729",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Anthropic appears to be A/B testing reduced effort levels in Claude Code",
-          "url": "https://news.ycombinator.com/item?id=49401549",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Anthropic appears to be A/B testing reduced effort levels in Claude Code”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, Developer productivity beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Anthropic appears to be A/B testing reduced effort levels in Claude Code",
-              "url": "https://twitter.com/argofowl/status/2091150597374537729",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Anthropic appears to be A/B testing reduced effort levels in Claude Code",
-              "url": "https://news.ycombinator.com/item?id=49401549",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d5f96fda9fae",
-      "createdAt": "2026-08-22T17:30:53.458Z",
-      "publishedAt": "2026-08-22T17:30:53.459Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_32e7e9517a13",
-      "type": "signal",
-      "title": "The New MCP Roadmap",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "The New MCP Roadmap",
-          "url": "https://blog.modelcontextprotocol.io/posts/mcp-roadmap",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: The New MCP Roadmap",
-          "url": "https://news.ycombinator.com/item?id=49399591",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “The New MCP Roadmap”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The New MCP Roadmap",
-              "url": "https://blog.modelcontextprotocol.io/posts/mcp-roadmap",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: The New MCP Roadmap",
-              "url": "https://news.ycombinator.com/item?id=49399591",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_559550d08cdc",
-      "createdAt": "2026-08-22T14:32:37.069Z",
-      "publishedAt": "2026-08-22T14:32:37.070Z",
       "autoPublished": true
     }
   ]
