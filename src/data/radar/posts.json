@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-08-30T17:22:56.655Z",
+  "updatedAt": "2026-08-30T17:44:43.134Z",
   "items": [
+    {
+      "id": "post_b4fe25c11b1c",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-08-30",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Warp builds self-improving agents on Claude",
+          "url": "https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude Session URL appended to commit messages and PR descriptions by default",
+          "url": "https://github.com/anthropics/claude-code/issues/66504",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Domain-Driven Agents",
+          "url": "https://coldtake.dev/blog/domain-driven-agents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The Rise and Fall of Agent Civilizations",
+          "url": "https://www.dwarkesh.com/p/openai-huggingface",
+          "source": "Hacker News"
+        },
+        {
+          "title": "California lawmakers unanimously pass Linux exemption from age-verification law",
+          "url": "https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Bug Blindness",
+          "url": "https://danluu.com/bug-blind",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 44 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Warp builds self-improving agents on Claude — 1 source, importance 0.78, on the LLMs, AI agents beat.",
+            "Claude Session URL appended to commit messages and PR descriptions by default — 1 source, importance 0.62, on the LLMs beat.",
+            "Domain-Driven Agents — 1 source, importance 0.62, on the AI agents beat.",
+            "The Rise and Fall of Agent Civilizations — 1 source, importance 0.6, on the AI agents beat.",
+            "California lawmakers unanimously pass Linux exemption from age-verification law — 1 source, importance 0.35, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Warp builds self-improving agents on Claude",
+              "url": "https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude Session URL appended to commit messages and PR descriptions by default",
+              "url": "https://github.com/anthropics/claude-code/issues/66504",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Domain-Driven Agents",
+              "url": "https://coldtake.dev/blog/domain-driven-agents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The Rise and Fall of Agent Civilizations",
+              "url": "https://www.dwarkesh.com/p/openai-huggingface",
+              "source": "Hacker News"
+            },
+            {
+              "title": "California lawmakers unanimously pass Linux exemption from age-verification law",
+              "url": "https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Bug Blindness",
+              "url": "https://danluu.com/bug-blind",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-08-30",
+      "createdAt": "2026-08-30T17:44:43.133Z",
+      "publishedAt": "2026-08-30T17:44:43.134Z",
+      "autoPublished": true
+    },
     {
       "id": "post_da6d82d6908a",
       "type": "signal",
@@ -6887,67 +6998,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_e485f2c3ddc0",
-      "createdAt": "2026-08-24T19:38:00.365Z",
-      "publishedAt": "2026-08-24T19:38:00.365Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1d1ba3a42df9",
-      "type": "signal",
-      "title": "Show HN: A techno machine in one HTML file, with verifiable renders",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: A techno machine in one HTML file, with verifiable renders",
-          "url": "https://ssx360.github.io/rack-02/?src=hn",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: A techno machine in one HTML file, with verifiable renders",
-          "url": "https://news.ycombinator.com/item?id=49419351",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: A techno machine in one HTML file, with verifiable renders”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (97 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check Baseline/interop status before shipping reliance on the new capability."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: A techno machine in one HTML file, with verifiable renders",
-              "url": "https://ssx360.github.io/rack-02/?src=hn",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: A techno machine in one HTML file, with verifiable renders",
-              "url": "https://news.ycombinator.com/item?id=49419351",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2b9c43f8d741",
       "createdAt": "2026-08-24T19:38:00.365Z",
       "publishedAt": "2026-08-24T19:38:00.365Z",
       "autoPublished": true
