@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-30T06:33:47.577Z",
+  "updatedAt": "2026-08-30T17:22:56.655Z",
   "items": [
+    {
+      "id": "post_da6d82d6908a",
+      "type": "signal",
+      "title": "Claude Session URL appended to commit messages and PR descriptions by default",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Session URL appended to commit messages and PR descriptions by default",
+          "url": "https://github.com/anthropics/claude-code/issues/66504",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Session URL appended to commit messages and PR descriptions by default",
+          "url": "https://news.ycombinator.com/item?id=49498201",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Session URL appended to commit messages and PR descriptions by default”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (107 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Session URL appended to commit messages and PR descriptions by default",
+              "url": "https://github.com/anthropics/claude-code/issues/66504",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Session URL appended to commit messages and PR descriptions by default",
+              "url": "https://news.ycombinator.com/item?id=49498201",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_11638879a86b",
+      "createdAt": "2026-08-30T17:22:56.650Z",
+      "publishedAt": "2026-08-30T17:22:56.651Z",
+      "autoPublished": true
+    },
     {
       "id": "post_506a4a7edcfd",
       "type": "signal",
@@ -6889,67 +6950,6 @@
       "clusterId": "clu_2b9c43f8d741",
       "createdAt": "2026-08-24T19:38:00.365Z",
       "publishedAt": "2026-08-24T19:38:00.365Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_dc535605f2ef",
-      "type": "signal",
-      "title": "I were 17, I'd learn how to build LLMs from scratch",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "I were 17, I'd learn how to build LLMs from scratch",
-          "url": "https://twitter.com/paulg/status/2091544343589060625",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: I were 17, I'd learn how to build LLMs from scratch",
-          "url": "https://news.ycombinator.com/item?id=49412396",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “I were 17, I'd learn how to build LLMs from scratch”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (434 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "I were 17, I'd learn how to build LLMs from scratch",
-              "url": "https://twitter.com/paulg/status/2091544343589060625",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: I were 17, I'd learn how to build LLMs from scratch",
-              "url": "https://news.ycombinator.com/item?id=49412396",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bce838d332d4",
-      "createdAt": "2026-08-24T19:38:00.360Z",
-      "publishedAt": "2026-08-24T19:38:00.362Z",
       "autoPublished": true
     }
   ]
