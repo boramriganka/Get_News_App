@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-08-30T17:44:43.134Z",
+  "updatedAt": "2026-08-30T23:25:40.002Z",
   "items": [
+    {
+      "id": "post_a50f8481a180",
+      "type": "signal",
+      "title": "Continuous Diffusion Language Models (CDLM's)",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Continuous Diffusion Language Models (CDLM's)",
+          "url": "https://sander.ai/2026/08/24/continuous-dlms.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Continuous Diffusion Language Models (CDLM's)",
+          "url": "https://news.ycombinator.com/item?id=49502611",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Continuous Diffusion Language Models (CDLM's)”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (30 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Continuous Diffusion Language Models (CDLM's)",
+              "url": "https://sander.ai/2026/08/24/continuous-dlms.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Continuous Diffusion Language Models (CDLM's)",
+              "url": "https://news.ycombinator.com/item?id=49502611",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a8b34711f79e",
+      "createdAt": "2026-08-30T23:25:39.998Z",
+      "publishedAt": "2026-08-30T23:25:39.999Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b4fe25c11b1c",
       "type": "briefing",
@@ -6939,67 +7000,6 @@
       "clusterId": "clu_a4e3052d5109",
       "createdAt": "2026-08-24T20:42:38.065Z",
       "publishedAt": "2026-08-24T20:42:38.066Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_93cf5f202faa",
-      "type": "signal",
-      "title": "OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21)",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21)",
-          "url": "https://developers.openai.com/api/docs/pricing",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21)",
-          "url": "https://news.ycombinator.com/item?id=49421074",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (184 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21)",
-              "url": "https://developers.openai.com/api/docs/pricing",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21)",
-              "url": "https://news.ycombinator.com/item?id=49421074",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e485f2c3ddc0",
-      "createdAt": "2026-08-24T19:38:00.365Z",
-      "publishedAt": "2026-08-24T19:38:00.365Z",
       "autoPublished": true
     }
   ]
