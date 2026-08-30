@@ -2,77 +2,77 @@
   "seeded": false,
   "seededAt": "2026-06-12T12:26:31.082Z",
   "note": "Curated starter set — replaced by live signals after the first scheduled ingest run.",
-  "lastIngestAt": "2026-08-30T16:48:20.307Z",
+  "lastIngestAt": "2026-08-30T19:43:17.358Z",
   "sourceHealth": {
     "hn": {
       "ok": true,
       "items": 30,
-      "at": "2026-08-30T16:48:20.000Z"
+      "at": "2026-08-30T19:43:17.114Z"
     },
     "react-blog": {
       "ok": true,
       "items": 23,
-      "at": "2026-08-30T16:48:20.003Z"
+      "at": "2026-08-30T19:43:17.117Z"
     },
     "vue-blog": {
       "ok": true,
       "items": 15,
-      "at": "2026-08-30T16:48:20.004Z"
+      "at": "2026-08-30T19:43:17.118Z"
     },
     "vercel-blog": {
       "ok": true,
       "items": 1531,
-      "at": "2026-08-30T16:48:20.202Z"
+      "at": "2026-08-30T19:43:17.278Z"
     },
     "v8-blog": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.206Z"
+      "at": "2026-08-30T19:43:17.283Z"
     },
     "chrome-blog": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.207Z"
+      "at": "2026-08-30T19:43:17.284Z"
     },
     "mozilla-hacks": {
       "ok": true,
       "items": 20,
-      "at": "2026-08-30T16:48:20.209Z"
+      "at": "2026-08-30T19:43:17.285Z"
     },
     "github-eng": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.210Z"
+      "at": "2026-08-30T19:43:17.286Z"
     },
     "arxiv-ai": {
-      "ok": true,
-      "items": 25,
-      "at": "2026-08-30T16:48:20.213Z"
+      "ok": false,
+      "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat:cs.CL+OR+cat:cs.LG+OR+cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=25",
+      "at": "2026-08-30T19:43:17.286Z"
     },
     "rel-react": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.213Z"
+      "at": "2026-08-30T19:43:17.288Z"
     },
     "rel-vue": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.214Z"
+      "at": "2026-08-30T19:43:17.288Z"
     },
     "rel-vite": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.214Z"
+      "at": "2026-08-30T19:43:17.288Z"
     },
     "rel-typescript": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.215Z"
+      "at": "2026-08-30T19:43:17.289Z"
     },
     "rel-node": {
       "ok": true,
       "items": 10,
-      "at": "2026-08-30T16:48:20.221Z"
+      "at": "2026-08-30T19:43:17.294Z"
     }
   },
   "counts": {
