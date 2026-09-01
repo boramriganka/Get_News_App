@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-09-01T18:38:45.757Z",
+  "updatedAt": "2026-09-01T21:21:19.974Z",
   "items": [
+    {
+      "id": "clu_f3db2e4de546",
+      "title": "Claude Fable 5.1 now available on AI Gateway",
+      "leadId": "sig_a1abafa8de2b",
+      "memberIds": [
+        "sig_a1abafa8de2b"
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-09-01T00:00:00.000Z",
+      "latestAt": "2026-09-01T00:00:00.000Z"
+    },
     {
       "id": "clu_768ac717dc4f",
       "title": "fx is now available in the AI SDK harness layer",
@@ -100,7 +120,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-31T17:30:05.000Z",
       "latestAt": "2026-08-31T17:30:05.000Z"
     },
@@ -120,7 +140,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 0.91,
       "firstSeenAt": "2026-08-31T17:13:15.000Z",
       "latestAt": "2026-08-31T17:13:15.000Z"
     },
@@ -284,7 +304,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-28T17:30:10.000Z",
       "latestAt": "2026-08-28T17:30:10.000Z"
     },
@@ -327,130 +347,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-28T17:22:47.000Z",
       "latestAt": "2026-08-28T17:22:47.000Z"
-    },
-    {
-      "id": "clu_1772806bb716",
-      "title": "On the Maintenance and Co-evolution of Agent Plugins: An Empirical Study of Claude Code Plugin Marketplaces",
-      "leadId": "sig_383bbf75b286",
-      "memberIds": [
-        "sig_383bbf75b286"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:27:35.000Z",
-      "latestAt": "2026-08-28T16:27:35.000Z"
-    },
-    {
-      "id": "clu_01dd8c8565f7",
-      "title": "Ladders in Chaos: When, How, (and Perhaps Why) Does Test-Time Scaling Improve LLM Machine Translation",
-      "leadId": "sig_6a13d9a3212b",
-      "memberIds": [
-        "sig_6a13d9a3212b"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-08-28T16:22:39.000Z",
-      "latestAt": "2026-08-28T16:22:39.000Z"
-    },
-    {
-      "id": "clu_ad93a3391848",
-      "title": "AcrossVAM1.0: Particle World Modeling for Text-Assisted Robot Video Prediction",
-      "leadId": "sig_137feadbdb9b",
-      "memberIds": [
-        "sig_137feadbdb9b"
-      ],
-      "tags": [
-        "ai-papers",
-        "web-platform"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:19:24.000Z",
-      "latestAt": "2026-08-28T16:19:24.000Z"
-    },
-    {
-      "id": "clu_e7f3dcb0489b",
-      "title": "LLM-Based Agents for Software and Systems Security: Approaches, Applications, and Assessment",
-      "leadId": "sig_2300b4707406",
-      "memberIds": [
-        "sig_2300b4707406"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:19:01.000Z",
-      "latestAt": "2026-08-28T16:19:01.000Z"
-    },
-    {
-      "id": "clu_ae31c1159048",
-      "title": "How Proper Scoring Rules Shape LLM Forecasting",
-      "leadId": "sig_a212c291d04b",
-      "memberIds": [
-        "sig_a212c291d04b"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-08-28T16:08:51.000Z",
-      "latestAt": "2026-08-28T16:08:51.000Z"
-    },
-    {
-      "id": "clu_1173c69fb0e7",
-      "title": "NL2AGBench: Benchmarking LLM Auto-Formalization for AlphaGeometry",
-      "leadId": "sig_645edfc67caf",
-      "memberIds": [
-        "sig_645edfc67caf"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:07:16.000Z",
-      "latestAt": "2026-08-28T16:07:16.000Z"
     },
     {
       "id": "clu_69364f9029eb",
@@ -508,7 +404,7 @@
       ],
       "size": 1,
       "importance": 0.76,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-29T17:27:31Z",
       "latestAt": "2026-08-29T17:27:31Z"
     },
@@ -565,7 +461,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-08-31T17:59:16.000Z",
       "latestAt": "2026-08-31T17:59:16.000Z"
     },
@@ -812,7 +708,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.95,
       "firstSeenAt": "2026-08-28T17:59:47.000Z",
       "latestAt": "2026-08-28T17:59:47.000Z"
     },
@@ -964,7 +860,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-28T17:09:42.000Z",
       "latestAt": "2026-08-28T17:09:42.000Z"
     },
@@ -983,7 +879,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-28T17:00:48.000Z",
       "latestAt": "2026-08-28T17:00:48.000Z"
     },
@@ -1007,80 +903,23 @@
       "latestAt": "2026-08-28T16:55:32.000Z"
     },
     {
-      "id": "clu_2918ad32cdbe",
-      "title": "Conformal Uncertainty Quantification Guarantees for Neural Operators",
-      "leadId": "sig_81e3c01c3ccc",
+      "id": "clu_26a7ff0c70b1",
+      "title": "Claude Fable 5.1 and Claude Mythos 5.1",
+      "leadId": "sig_3df5fbd9b803",
       "memberIds": [
-        "sig_81e3c01c3ccc"
+        "sig_3df5fbd9b803"
       ],
       "tags": [
-        "ai-papers"
+        "llm"
       ],
       "sources": [
-        "arxiv-ai"
+        "hn"
       ],
       "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:50:57.000Z",
-      "latestAt": "2026-08-28T16:50:57.000Z"
-    },
-    {
-      "id": "clu_33721514edb3",
-      "title": "Training Communication-Efficient Mixture-of-Experts Language Models with Layer Re-Configuration",
-      "leadId": "sig_d186148d4e69",
-      "memberIds": [
-        "sig_d186148d4e69"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:44:50.000Z",
-      "latestAt": "2026-08-28T16:44:50.000Z"
-    },
-    {
-      "id": "clu_e60a88d2221e",
-      "title": "Phoneme- and Word-Level Metrics Using Self-Supervised Speech Representations for Forced Alignment Evaluation",
-      "leadId": "sig_d99baa66c5b4",
-      "memberIds": [
-        "sig_d99baa66c5b4"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:39:22.000Z",
-      "latestAt": "2026-08-28T16:39:22.000Z"
-    },
-    {
-      "id": "clu_9648d0cb12ff",
-      "title": "REPLICANT: Learning Policies for Evading and Hardening Malware Detectors",
-      "leadId": "sig_6fc19ef29512",
-      "memberIds": [
-        "sig_6fc19ef29512"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:29:17.000Z",
-      "latestAt": "2026-08-28T16:29:17.000Z"
+      "importance": 0.66,
+      "novelty": 0.57,
+      "firstSeenAt": "2026-09-01T17:53:53Z",
+      "latestAt": "2026-09-01T17:53:53Z"
     },
     {
       "id": "clu_e0e8a99bd830",
@@ -1102,25 +941,6 @@
       "latestAt": "2026-08-29T01:47:53Z"
     },
     {
-      "id": "clu_26a7ff0c70b1",
-      "title": "Claude Fable 5.1 and Claude Mythos 5.1",
-      "leadId": "sig_3df5fbd9b803",
-      "memberIds": [
-        "sig_3df5fbd9b803"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-09-01T17:53:53Z",
-      "latestAt": "2026-09-01T17:53:53Z"
-    },
-    {
       "id": "clu_8443997613ff",
       "title": "I accidentally turned LLM memory into program analysis",
       "leadId": "sig_6f0715608976",
@@ -1135,7 +955,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-28T23:27:45Z",
       "latestAt": "2026-08-28T23:27:45Z"
     },
@@ -1173,7 +993,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.86,
+      "novelty": 0.83,
       "firstSeenAt": "2026-08-31T11:17:25Z",
       "latestAt": "2026-08-31T11:17:25Z"
     },
@@ -1363,7 +1183,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.8,
+      "novelty": 0.86,
       "firstSeenAt": "2026-08-30T20:46:53Z",
       "latestAt": "2026-08-30T20:46:53Z"
     },
@@ -1438,7 +1258,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.53,
+      "importance": 0.54,
       "novelty": 1,
       "firstSeenAt": "2026-09-01T15:35:11Z",
       "latestAt": "2026-09-01T15:35:11Z"
@@ -1456,7 +1276,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-01T07:00:00.000Z",
       "latestAt": "2026-09-01T07:00:00.000Z"
     },
@@ -1541,7 +1361,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-08-30T22:49:48Z",
       "latestAt": "2026-08-30T22:49:48Z"
     },
@@ -1663,6 +1483,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-08-30T03:15:36Z",
       "latestAt": "2026-08-30T03:15:36Z"
+    },
+    {
+      "id": "clu_a10d168fed2b",
+      "title": "Play Store blocks AuroraStore, hurting GrapheneOS users",
+      "leadId": "sig_0a52bf1dddc2",
+      "memberIds": [
+        "sig_0a52bf1dddc2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-01T15:55:53Z",
+      "latestAt": "2026-09-01T15:55:53Z"
     },
     {
       "id": "clu_6884d897086b",
@@ -1813,7 +1650,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-08-30T00:21:40Z",
       "latestAt": "2026-08-30T00:21:40Z"
     },
@@ -1830,7 +1667,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-08-29T23:17:17Z",
       "latestAt": "2026-08-29T23:17:17Z"
     },
@@ -1937,40 +1774,6 @@
       "latestAt": "2026-08-28T23:02:21Z"
     },
     {
-      "id": "clu_8cff11d30719",
-      "title": "Just the rumour of a bug is enough to find an exploit these days",
-      "leadId": "sig_c7ae024cae0f",
-      "memberIds": [
-        "sig_c7ae024cae0f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T15:58:46Z",
-      "latestAt": "2026-08-28T15:58:46Z"
-    },
-    {
-      "id": "clu_a10d168fed2b",
-      "title": "Play Store blocks AuroraStore, hurting GrapheneOS users",
-      "leadId": "sig_0a52bf1dddc2",
-      "memberIds": [
-        "sig_0a52bf1dddc2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-01T15:55:53Z",
-      "latestAt": "2026-09-01T15:55:53Z"
-    },
-    {
       "id": "clu_76eb76000d92",
       "title": "Evidence of Fraud in an Influential Study About Procrastination",
       "leadId": "sig_cfba8dcfbe67",
@@ -2051,7 +1854,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 0.86,
       "firstSeenAt": "2026-08-31T01:28:22Z",
       "latestAt": "2026-08-31T01:28:22Z"
     },
@@ -2227,28 +2030,11 @@
       "latestAt": "2026-08-29T01:24:13Z"
     },
     {
-      "id": "clu_2b60fe28b5c0",
-      "title": "My hobby of building miniatures and taking pretty pictures",
-      "leadId": "sig_d5dc39f90888",
+      "id": "clu_2274ea9b813d",
+      "title": "The creator of Jujutsu has joined ERSC",
+      "leadId": "sig_d640857d5a6b",
       "memberIds": [
-        "sig_d5dc39f90888"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T16:43:11Z",
-      "latestAt": "2026-08-28T16:43:11Z"
-    },
-    {
-      "id": "clu_97ff8bca22c7",
-      "title": "Ask HN: Who is hiring? (September 2026)",
-      "leadId": "sig_c814c101cf72",
-      "memberIds": [
-        "sig_c814c101cf72"
+        "sig_d640857d5a6b"
       ],
       "tags": [],
       "sources": [
@@ -2256,7 +2042,25 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-01T17:46:21Z",
+      "latestAt": "2026-09-01T17:46:21Z"
+    },
+    {
+      "id": "clu_97ff8bca22c7",
+      "title": "Ask HN: Who is hiring? (September 2026)",
+      "leadId": "sig_c814c101cf72",
+      "memberIds": [
+        "sig_c814c101cf72",
+        "sig_d24d52493798"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 2,
+      "importance": 0.32,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-01T15:01:17Z",
       "latestAt": "2026-09-01T15:01:17Z"
     },
@@ -2409,7 +2213,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-08-30T17:05:32Z",
       "latestAt": "2026-08-30T17:05:32Z"
     },
@@ -2494,7 +2298,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-30T08:23:26Z",
       "latestAt": "2026-08-30T08:23:26Z"
     },
@@ -2633,6 +2437,91 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-28T20:27:57Z",
       "latestAt": "2026-08-28T20:27:57Z"
+    },
+    {
+      "id": "clu_0c872d68815c",
+      "title": "The ChatGPT/Codex app bundles a full copy of LibreOffice",
+      "leadId": "sig_123fd05b4f2a",
+      "memberIds": [
+        "sig_123fd05b4f2a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-01T20:07:57Z",
+      "latestAt": "2026-09-01T20:07:57Z"
+    },
+    {
+      "id": "clu_60493b1dc2ca",
+      "title": "Atlas: A World Model for Spatial Intelligence",
+      "leadId": "sig_e6922ed91e3e",
+      "memberIds": [
+        "sig_e6922ed91e3e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-01T17:36:02Z",
+      "latestAt": "2026-09-01T17:36:02Z"
+    },
+    {
+      "id": "clu_c6c4574f73ac",
+      "title": "Launch HN: Nori Robotics (YC S26) – A low-cost humanoid robot for development",
+      "leadId": "sig_2133b6c68bfd",
+      "memberIds": [
+        "sig_2133b6c68bfd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-09-01T17:35:10Z",
+      "latestAt": "2026-09-01T17:35:10Z"
+    },
+    {
+      "id": "clu_799495fc3183",
+      "title": "Show HN: Running 104GB Qwen3.8-Flash-Next on 48GB Mac with at ~12 tok/s",
+      "leadId": "sig_6c4c62438da1",
+      "memberIds": [
+        "sig_6c4c62438da1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-01T16:42:46Z",
+      "latestAt": "2026-09-01T16:42:46Z"
+    },
+    {
+      "id": "clu_059ee0565b59",
+      "title": "Movie Scene Map – 13,312 films, series, games, anime and manga",
+      "leadId": "sig_ae39daace435",
+      "memberIds": [
+        "sig_ae39daace435"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-01T16:34:45Z",
+      "latestAt": "2026-09-01T16:34:45Z"
     },
     {
       "id": "clu_3e092494ec20",
@@ -2783,7 +2672,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 0.9,
       "firstSeenAt": "2026-08-30T20:00:25Z",
       "latestAt": "2026-08-30T20:00:25Z"
     },
@@ -2941,6 +2830,23 @@
       "latestAt": "2026-08-28T20:41:35Z"
     },
     {
+      "id": "clu_32e96efe9982",
+      "title": "Apple reveals 'shocking evidence' from ex-employee's MacBook in OpenAI suit",
+      "leadId": "sig_84c8424078f1",
+      "memberIds": [
+        "sig_84c8424078f1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-01T20:19:11Z",
+      "latestAt": "2026-09-01T20:19:11Z"
+    },
+    {
       "id": "clu_ac58b0052151",
       "title": "Quill (YC W20) Is Hiring a Fullstack SWE",
       "leadId": "sig_339550396326",
@@ -2956,23 +2862,6 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-09-01T17:00:14Z",
       "latestAt": "2026-09-01T17:00:14Z"
-    },
-    {
-      "id": "clu_799495fc3183",
-      "title": "Show HN: Running 104GB Qwen3.8-Flash-Next on 48GB Mac with at ~12 tok/s",
-      "leadId": "sig_6c4c62438da1",
-      "memberIds": [
-        "sig_6c4c62438da1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-09-01T16:42:46Z",
-      "latestAt": "2026-09-01T16:42:46Z"
     },
     {
       "id": "clu_e197f4883eda",
@@ -3038,7 +2927,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-08-31T14:52:24Z",
       "latestAt": "2026-08-31T14:52:24Z"
     },
@@ -3264,6 +3153,23 @@
       "latestAt": "2026-08-29T18:22:00Z"
     },
     {
+      "id": "clu_b36d2c9f2af1",
+      "title": "Dr. Melvin Scheinman: 40th Anniversary of Catheter Ablation",
+      "leadId": "sig_cb4fe632cd33",
+      "memberIds": [
+        "sig_cb4fe632cd33"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-29T16:52:56Z",
+      "latestAt": "2026-08-29T16:52:56Z"
+    },
+    {
       "id": "clu_c02a35ea5cdd",
       "title": "Quantifying Colour",
       "leadId": "sig_06067180dc35",
@@ -3332,11 +3238,11 @@
       "latestAt": "2026-08-28T17:00:06Z"
     },
     {
-      "id": "clu_c6c4574f73ac",
-      "title": "Launch HN: Nori Robotics (YC S26) – A low-cost humanoid robot for development",
-      "leadId": "sig_2133b6c68bfd",
+      "id": "clu_dd0f475ba2a5",
+      "title": "Dyson Launches Toothbrush",
+      "leadId": "sig_1526e9837448",
       "memberIds": [
-        "sig_2133b6c68bfd"
+        "sig_1526e9837448"
       ],
       "tags": [],
       "sources": [
@@ -3344,16 +3250,16 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-09-01T17:35:10Z",
-      "latestAt": "2026-09-01T17:35:10Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-01T20:39:19Z",
+      "latestAt": "2026-09-01T20:39:19Z"
     },
     {
-      "id": "clu_059ee0565b59",
-      "title": "Movie Scene Map – 13,312 films, series, games, anime and manga",
-      "leadId": "sig_ae39daace435",
+      "id": "clu_e5246f957c6b",
+      "title": "Refurbishing a Tektronix TDS7104 Oscilloscope",
+      "leadId": "sig_6447115f078d",
       "memberIds": [
-        "sig_ae39daace435"
+        "sig_6447115f078d"
       ],
       "tags": [],
       "sources": [
@@ -3361,9 +3267,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-01T16:34:45Z",
-      "latestAt": "2026-09-01T16:34:45Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-09-01T19:55:47Z",
+      "latestAt": "2026-09-01T19:55:47Z"
     },
     {
       "id": "clu_3c8c01d895bc",
@@ -3446,7 +3352,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 0.92,
       "firstSeenAt": "2026-08-31T07:46:21Z",
       "latestAt": "2026-08-31T07:46:21Z"
     },
@@ -3604,23 +3510,6 @@
       "latestAt": "2026-08-29T17:13:45Z"
     },
     {
-      "id": "clu_b36d2c9f2af1",
-      "title": "Dr. Melvin Scheinman: 40th Anniversary of Catheter Ablation",
-      "leadId": "sig_cb4fe632cd33",
-      "memberIds": [
-        "sig_cb4fe632cd33"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-29T16:52:56Z",
-      "latestAt": "2026-08-29T16:52:56Z"
-    },
-    {
       "id": "clu_c6eb56ae9123",
       "title": "Trees for a Changing Climate and Resilient Urban Forest (2022)",
       "leadId": "sig_c207cb61b863",
@@ -3653,6 +3542,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-08-29T16:16:32Z",
       "latestAt": "2026-08-29T16:16:32Z"
+    },
+    {
+      "id": "clu_2f220d7123de",
+      "title": "Magic eye tube",
+      "leadId": "sig_9d4a05552afd",
+      "memberIds": [
+        "sig_9d4a05552afd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-29T15:03:41Z",
+      "latestAt": "2026-08-29T15:03:41Z"
     },
     {
       "id": "clu_f31895bf1cb3",
@@ -3701,26 +3607,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-08-28T17:36:55Z",
       "latestAt": "2026-08-28T17:36:55Z"
-    },
-    {
-      "id": "clu_2274ea9b813d",
-      "title": "The creator of Jujutsu has joined ERSC",
-      "leadId": "sig_d640857d5a6b",
-      "memberIds": [
-        "sig_d640857d5a6b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-01T17:46:21Z",
-      "latestAt": "2026-09-01T17:46:21Z"
     },
     {
       "id": "clu_92fbd58f8324",
@@ -3842,6 +3731,23 @@
       "latestAt": "2026-08-30T23:00:15Z"
     },
     {
+      "id": "clu_575a6ee90414",
+      "title": "Physically Immutable Optical Archive Libraries",
+      "leadId": "sig_ac13dfe91287",
+      "memberIds": [
+        "sig_ac13dfe91287"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-30T11:27:16Z",
+      "latestAt": "2026-08-30T11:27:16Z"
+    },
+    {
       "id": "clu_eae736fb1d74",
       "title": "Fair Work Commission condemns 'plain wrong' AI legal advice",
       "leadId": "sig_1190010667fb",
@@ -3927,6 +3833,23 @@
       "latestAt": "2026-08-29T15:42:43Z"
     },
     {
+      "id": "clu_31a3fc4945ae",
+      "title": "How bicycle coaster brakes work (2018)",
+      "leadId": "sig_5ac98d94614e",
+      "memberIds": [
+        "sig_5ac98d94614e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-08-29T09:05:53Z",
+      "latestAt": "2026-08-29T09:05:53Z"
+    },
+    {
       "id": "clu_3899559eb96c",
       "title": "DIY – Build a Potato Box (2022)",
       "leadId": "sig_5d0f6025457f",
@@ -3995,21 +3918,38 @@
       "latestAt": "2026-08-28T19:18:22Z"
     },
     {
-      "id": "clu_de7d31e63be9",
-      "title": "How Dactyl Works",
-      "leadId": "sig_d461f04ee72d",
+      "id": "clu_e7798ef28a04",
+      "title": "OpenAI: Path to Astra: critical capabilities and frontier safeguards",
+      "leadId": "sig_309be27bdcfe",
       "memberIds": [
-        "sig_d461f04ee72d"
+        "sig_309be27bdcfe"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-28T15:42:04Z",
-      "latestAt": "2026-08-28T15:42:04Z"
+      "importance": 0.27,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-01T20:20:41Z",
+      "latestAt": "2026-09-01T20:20:41Z"
+    },
+    {
+      "id": "clu_8b2a3054f640",
+      "title": "I used Fable to rewrite 65kLoC of Go in Rust. It cost $400",
+      "leadId": "sig_eac4ba249511",
+      "memberIds": [
+        "sig_eac4ba249511"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-01T18:39:04Z",
+      "latestAt": "2026-09-01T18:39:04Z"
     },
     {
       "id": "clu_994e26219a45",
@@ -4095,23 +4035,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-08-30T18:05:06Z",
       "latestAt": "2026-08-30T18:05:06Z"
-    },
-    {
-      "id": "clu_575a6ee90414",
-      "title": "Physically Immutable Optical Archive Libraries",
-      "leadId": "sig_ac13dfe91287",
-      "memberIds": [
-        "sig_ac13dfe91287"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-30T11:27:16Z",
-      "latestAt": "2026-08-30T11:27:16Z"
     },
     {
       "id": "clu_c03597c2724c",
@@ -4267,23 +4190,6 @@
       "latestAt": "2026-08-31T02:44:56Z"
     },
     {
-      "id": "clu_2f220d7123de",
-      "title": "Magic eye tube",
-      "leadId": "sig_9d4a05552afd",
-      "memberIds": [
-        "sig_9d4a05552afd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-29T15:03:41Z",
-      "latestAt": "2026-08-29T15:03:41Z"
-    },
-    {
       "id": "clu_595c0a1565e2",
       "title": "e is a customizable self-aware Emacs-like editor written in Chez Scheme",
       "leadId": "sig_e456ef2feada",
@@ -4352,6 +4258,57 @@
       "latestAt": "2026-08-31T13:39:43Z"
     },
     {
+      "id": "clu_aef7d7c9b348",
+      "title": "Java Is Memory Efficient",
+      "leadId": "sig_8205e8b71c54",
+      "memberIds": [
+        "sig_8205e8b71c54"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-08-30T07:38:23Z",
+      "latestAt": "2026-08-30T07:38:23Z"
+    },
+    {
+      "id": "clu_99134a20a5a2",
+      "title": "Show HN: HN Match Maker – Matching \"Who Wants to Be Hired?\" With \"Who's Hiring?\"",
+      "leadId": "sig_41a465efd66e",
+      "memberIds": [
+        "sig_41a465efd66e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.73,
+      "firstSeenAt": "2026-09-01T20:53:35Z",
+      "latestAt": "2026-09-01T20:53:35Z"
+    },
+    {
+      "id": "clu_3b7982e04570",
+      "title": "Show HN: Newton's Orchard – Browser-based space/gravity playground",
+      "leadId": "sig_a8554a99d8f4",
+      "memberIds": [
+        "sig_a8554a99d8f4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-01T16:43:40Z",
+      "latestAt": "2026-09-01T16:43:40Z"
+    },
+    {
       "id": "clu_c4c0174d4885",
       "title": "Urban Congestion Pricing and the Response Times of Emergency Medical Services",
       "leadId": "sig_bf30d60cd777",
@@ -4415,7 +4372,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-08-28T22:29:34Z",
       "latestAt": "2026-08-28T22:29:34Z"
     }
