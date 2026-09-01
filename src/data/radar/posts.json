@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-09-01T14:47:24.861Z",
+  "updatedAt": "2026-09-01T17:25:33.445Z",
   "items": [
+    {
+      "id": "post_4b031c085ac2",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-01",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "OntoAligner-Ensemble: Voting-Based Fusion across Heterogeneous Ontology Alignment Techniques",
+          "url": "https://arxiv.org/abs/2608.31137v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "DIASENTINEL: An Auditable Multi-Agent System for Guideline-Grounded Diabetes Risk Screening",
+          "url": "https://arxiv.org/abs/2608.31128v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "When Does Bigger Help? A Controlled Study of LLM Scale for Ontology Learning",
+          "url": "https://arxiv.org/abs/2608.31118v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Context-Aware Interleaved Batching for WhisperX",
+          "url": "https://arxiv.org/abs/2608.31170v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Constant Individual Regret in General Games",
+          "url": "https://arxiv.org/abs/2608.31166v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "SUN: Persistent Programs For Language-Grounded Control-to-Learning-to-Real Policies",
+          "url": "https://arxiv.org/abs/2608.31167v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 42 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "OntoAligner-Ensemble: Voting-Based Fusion across Heterogeneous Ontology Alignment Techniques — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "DIASENTINEL: An Auditable Multi-Agent System for Guideline-Grounded Diabetes Risk Screening — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "When Does Bigger Help? A Controlled Study of LLM Scale for Ontology Learning — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "Context-Aware Interleaved Batching for WhisperX — 1 source, importance 0.7, on the AI papers beat.",
+            "Constant Individual Regret in General Games — 1 source, importance 0.7, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OntoAligner-Ensemble: Voting-Based Fusion across Heterogeneous Ontology Alignment Techniques",
+              "url": "https://arxiv.org/abs/2608.31137v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "DIASENTINEL: An Auditable Multi-Agent System for Guideline-Grounded Diabetes Risk Screening",
+              "url": "https://arxiv.org/abs/2608.31128v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "When Does Bigger Help? A Controlled Study of LLM Scale for Ontology Learning",
+              "url": "https://arxiv.org/abs/2608.31118v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Context-Aware Interleaved Batching for WhisperX",
+              "url": "https://arxiv.org/abs/2608.31170v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Constant Individual Regret in General Games",
+              "url": "https://arxiv.org/abs/2608.31166v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "SUN: Persistent Programs For Language-Grounded Control-to-Learning-to-Real Policies",
+              "url": "https://arxiv.org/abs/2608.31167v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-01",
+      "createdAt": "2026-09-01T17:25:33.443Z",
+      "publishedAt": "2026-09-01T17:25:33.445Z",
+      "autoPublished": true
+    },
     {
       "id": "post_fc44040df06b",
       "type": "signal",
@@ -7021,60 +7135,6 @@
       "generator": "template",
       "clusterId": "clu_2e064f52187a",
       "createdAt": "2026-08-25T05:41:31.299Z",
-      "publishedAt": "2026-08-25T05:41:31.299Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ff6e898ab5d2",
-      "type": "signal",
-      "title": "Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation",
-          "url": "https://arxiv.org/abs/2608.23484v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation",
-              "url": "https://arxiv.org/abs/2608.23484v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bd9338ea2556",
-      "createdAt": "2026-08-25T05:41:31.298Z",
       "publishedAt": "2026-08-25T05:41:31.299Z",
       "autoPublished": true
     }
