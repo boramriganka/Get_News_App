@@ -1,6 +1,170 @@
 {
-  "updatedAt": "2026-09-02T18:36:29.747Z",
+  "updatedAt": "2026-09-02T21:45:42.129Z",
   "items": [
+    {
+      "id": "post_50885c1de923",
+      "type": "signal",
+      "title": "Scaling Near-Optimal SFT-RL Annotation Budget Allocation from Small to Large LLMs",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Scaling Near-Optimal SFT-RL Annotation Budget Allocation from Small to Large LLMs",
+          "url": "https://arxiv.org/abs/2609.01573v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Scaling Near-Optimal SFT-RL Annotation Budget Allocation from Small to Large LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Scaling Near-Optimal SFT-RL Annotation Budget Allocation from Small to Large LLMs",
+              "url": "https://arxiv.org/abs/2609.01573v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_afa733183e54",
+      "createdAt": "2026-09-02T21:45:42.129Z",
+      "publishedAt": "2026-09-02T21:45:42.129Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b8418b16a242",
+      "type": "signal",
+      "title": "From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix",
+          "url": "https://arxiv.org/abs/2609.01572v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "From Production Traffic to Post-Training: Building a Self-Hosted LLM That Covers the Corporate Request Mix",
+              "url": "https://arxiv.org/abs/2609.01572v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7f03a35c1942",
+      "createdAt": "2026-09-02T21:45:42.129Z",
+      "publishedAt": "2026-09-02T21:45:42.129Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c9d8007d717c",
+      "type": "signal",
+      "title": "How we make AI coding more cost efficient without sacrificing task quality",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "How we make AI coding more cost efficient without sacrificing task quality",
+          "url": "https://github.blog/ai-and-ml/github-copilot/how-we-make-ai-coding-more-cost-efficient-without-sacrificing-task-quality",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “How we make AI coding more cost efficient without sacrificing task quality”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How we make AI coding more cost efficient without sacrificing task quality",
+              "url": "https://github.blog/ai-and-ml/github-copilot/how-we-make-ai-coding-more-cost-efficient-without-sacrificing-task-quality",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b224f3888f94",
+      "createdAt": "2026-09-02T21:45:42.126Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"How we make AI coding more cost efficient without sacrificing task quality\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_64cebf04f6a2",
       "type": "signal",
@@ -6974,223 +7138,6 @@
       "clusterId": "clu_ae518d674696",
       "createdAt": "2026-08-25T18:53:00.987Z",
       "publishedAt": "2026-08-25T18:53:00.988Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e892e8b7ccd6",
-      "type": "signal",
-      "title": "The end of credential sprawl for agents",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "The end of credential sprawl for agents",
-          "url": "https://vercel.com/blog/the-end-of-credential-sprawl-for-agents",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “The end of credential sprawl for agents”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The end of credential sprawl for agents",
-              "url": "https://vercel.com/blog/the-end-of-credential-sprawl-for-agents",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8fde48c2210a",
-      "createdAt": "2026-08-25T17:39:59.134Z",
-      "publishedAt": "2026-08-25T17:39:59.136Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3e80993b9cc0",
-      "type": "signal",
-      "title": "Speed Insights adds a free tier",
-      "dek": "Signal note · 1 source · importance 0.69 · generated draft",
-      "sources": [
-        {
-          "title": "Speed Insights adds a free tier",
-          "url": "https://vercel.com/changelog/speed-insights-free-tier",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Speed Insights adds a free tier”. The radar grouped this as a single-source story from Vercel Blog on the Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Speed Insights adds a free tier",
-              "url": "https://vercel.com/changelog/speed-insights-free-tier",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d2793c77d753",
-      "createdAt": "2026-08-25T15:54:08.559Z",
-      "publishedAt": "2026-08-25T15:54:08.560Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2c2095d82d00",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-25",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "How to Train a Critic Stably and Efficiently",
-          "url": "https://arxiv.org/abs/2608.23566v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
-          "url": "https://arxiv.org/abs/2608.23564v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Prime Agent: A Self-Improving RLM Harness",
-          "url": "https://arxiv.org/abs/2608.23552v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings",
-          "url": "https://arxiv.org/abs/2608.23551v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
-          "url": "https://arxiv.org/abs/2608.23543v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
-          "url": "https://arxiv.org/abs/2608.23541v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "ai-coding",
-        "agents",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 95 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "How to Train a Critic Stably and Efficiently — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration? — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
-            "Prime Agent: A Self-Improving RLM Harness — 1 source, importance 0.9, on the AI papers, AI agents beat.",
-            "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
-            "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles — 1 source, importance 0.9, on the AI papers, Frontend performance beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How to Train a Critic Stably and Efficiently",
-              "url": "https://arxiv.org/abs/2608.23566v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
-              "url": "https://arxiv.org/abs/2608.23564v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Prime Agent: A Self-Improving RLM Harness",
-              "url": "https://arxiv.org/abs/2608.23552v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings",
-              "url": "https://arxiv.org/abs/2608.23551v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
-              "url": "https://arxiv.org/abs/2608.23543v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
-              "url": "https://arxiv.org/abs/2608.23541v1",
-              "source": "arXiv AI"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-25",
-      "createdAt": "2026-08-25T14:23:15.307Z",
-      "publishedAt": "2026-08-25T14:23:15.309Z",
       "autoPublished": true
     }
   ]
