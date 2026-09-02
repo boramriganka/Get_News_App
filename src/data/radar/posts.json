@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-09-02T14:23:07.015Z",
+  "updatedAt": "2026-09-02T17:17:08.483Z",
   "items": [
+    {
+      "id": "post_3732e344e75e",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-02",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.3.0-beta.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation",
+          "url": "https://arxiv.org/abs/2609.01604v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation",
+          "url": "https://arxiv.org/abs/2609.01603v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Adaptive Critical Token-Aware Retrieval for Repository-Level Code Generation",
+          "url": "https://arxiv.org/abs/2609.01601v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "CordisBench: Can Language Models Reason About Component Lifecycles in Dynamic Agent Harnesses?",
+          "url": "https://arxiv.org/abs/2609.01600v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "The Rise of Verbal Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2609.01597v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "ai-papers",
+        "llm",
+        "agents",
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 74 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.3.0-beta.0 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Adaptive Critical Token-Aware Retrieval for Repository-Level Code Generation — 1 source, importance 0.9, on the AI papers, AI coding tools beat.",
+            "CordisBench: Can Language Models Reason About Component Lifecycles in Dynamic Agent Harnesses? — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.0-beta.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation",
+              "url": "https://arxiv.org/abs/2609.01604v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation",
+              "url": "https://arxiv.org/abs/2609.01603v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Adaptive Critical Token-Aware Retrieval for Repository-Level Code Generation",
+              "url": "https://arxiv.org/abs/2609.01601v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "CordisBench: Can Language Models Reason About Component Lifecycles in Dynamic Agent Harnesses?",
+              "url": "https://arxiv.org/abs/2609.01600v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "The Rise of Verbal Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2609.01597v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-02",
+      "createdAt": "2026-09-02T17:17:08.481Z",
+      "publishedAt": "2026-09-02T17:17:08.483Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9378017d3fb4",
       "type": "signal",
@@ -7086,67 +7202,6 @@
       "clusterId": "clu_697d272a54a7",
       "createdAt": "2026-08-25T13:05:55.573Z",
       "publishedAt": "2026-08-25T13:05:55.575Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4e4598e0b268",
-      "type": "signal",
-      "title": "Characterizing Agentic Flooding of Government Services",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Characterizing Agentic Flooding of Government Services",
-          "url": "https://arxiv.org/abs/2608.16603",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Characterizing Agentic Flooding of Government Services",
-          "url": "https://news.ycombinator.com/item?id=49422227",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Characterizing Agentic Flooding of Government Services”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (63 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Characterizing Agentic Flooding of Government Services",
-              "url": "https://arxiv.org/abs/2608.16603",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Characterizing Agentic Flooding of Government Services",
-              "url": "https://news.ycombinator.com/item?id=49422227",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5a6d2baffad9",
-      "createdAt": "2026-08-25T11:37:15.618Z",
-      "publishedAt": "2026-08-25T11:37:15.618Z",
       "autoPublished": true
     }
   ]
