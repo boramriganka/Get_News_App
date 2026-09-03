@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-03T20:52:55.532Z",
+  "updatedAt": "2026-09-03T23:11:10.947Z",
   "items": [
     {
       "id": "clu_0bff79ccaa3f",
@@ -608,7 +608,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-09-01T17:16:21.000Z",
       "latestAt": "2026-09-01T17:16:21.000Z"
     },
@@ -653,26 +653,6 @@
       "latestAt": "2026-09-01T17:15:22.000Z"
     },
     {
-      "id": "clu_844e3664ec1c",
-      "title": "OntoAligner-Ensemble: Voting-Based Fusion across Heterogeneous Ontology Alignment Techniques",
-      "leadId": "sig_53977a103ea9",
-      "memberIds": [
-        "sig_53977a103ea9"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T17:44:25.000Z",
-      "latestAt": "2026-08-31T17:44:25.000Z"
-    },
-    {
       "id": "clu_9b302cd83eea",
       "title": "WebLLM: high-performance in-browser LLM inference engine",
       "leadId": "sig_e77ccb8ba0f6",
@@ -711,6 +691,26 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-09-03T09:37:55Z",
       "latestAt": "2026-09-03T09:37:55Z"
+    },
+    {
+      "id": "clu_952b85fa3105",
+      "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
+      "leadId": "sig_3725772a5216",
+      "memberIds": [
+        "sig_3725772a5216"
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T21:20:34Z",
+      "latestAt": "2026-09-03T21:20:34Z"
     },
     {
       "id": "clu_d38057d75f9b",
@@ -1148,7 +1148,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.86,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-01T17:20:13.000Z",
       "latestAt": "2026-09-01T17:20:13.000Z"
     },
@@ -1229,99 +1229,24 @@
       "latestAt": "2026-08-31T17:59:16.000Z"
     },
     {
-      "id": "clu_568297e0c9c5",
-      "title": "SUN: Persistent Programs For Language-Grounded Control-to-Learning-to-Real Policies",
-      "leadId": "sig_6a71b49a657c",
+      "id": "clu_79bdb7242b65",
+      "title": "GPT-6 Astra",
+      "leadId": "sig_0f3b76bc480d",
       "memberIds": [
-        "sig_6a71b49a657c"
+        "sig_0f3b76bc480d",
+        "sig_389074cdbd59"
       ],
       "tags": [
-        "ai-papers"
+        "llm"
       ],
       "sources": [
-        "arxiv-ai"
+        "hn"
       ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T17:59:16.000Z",
-      "latestAt": "2026-08-31T17:59:16.000Z"
-    },
-    {
-      "id": "clu_dfca3691fad5",
-      "title": "Sharp Approximation Rates for Neural Networks with Affine Latent Parameterizations",
-      "leadId": "sig_b1a7692597f0",
-      "memberIds": [
-        "sig_b1a7692597f0"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-08-31T17:55:51.000Z",
-      "latestAt": "2026-08-31T17:55:51.000Z"
-    },
-    {
-      "id": "clu_75bac44c11f7",
-      "title": "Auditing Anonymous AI Models: A Four-Stage Protocol for Black-Box Identity Verification",
-      "leadId": "sig_42c7d43a7277",
-      "memberIds": [
-        "sig_42c7d43a7277"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-08-31T17:48:24.000Z",
-      "latestAt": "2026-08-31T17:48:24.000Z"
-    },
-    {
-      "id": "clu_983b7178285e",
-      "title": "Configurable Semantic Chunking for Biomedical Information Extraction in Retrieval-Augmented Generation",
-      "leadId": "sig_0980dd010581",
-      "memberIds": [
-        "sig_0980dd010581"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T17:44:54.000Z",
-      "latestAt": "2026-08-31T17:44:54.000Z"
-    },
-    {
-      "id": "clu_1ed5af12cac3",
-      "title": "Implementing neural network mixed-effects models in Template Model Builder (TMB)",
-      "leadId": "sig_bb0c7994da00",
-      "memberIds": [
-        "sig_bb0c7994da00"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T17:43:02.000Z",
-      "latestAt": "2026-08-31T17:43:02.000Z"
+      "size": 2,
+      "importance": 0.67,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-03T18:41:05Z",
+      "latestAt": "2026-09-03T19:45:00Z"
     },
     {
       "id": "clu_26a7ff0c70b1",
@@ -1341,26 +1266,6 @@
       "novelty": 0.57,
       "firstSeenAt": "2026-09-01T17:53:53Z",
       "latestAt": "2026-09-01T17:53:53Z"
-    },
-    {
-      "id": "clu_79bdb7242b65",
-      "title": "GPT-6 Astra",
-      "leadId": "sig_0f3b76bc480d",
-      "memberIds": [
-        "sig_0f3b76bc480d",
-        "sig_389074cdbd59"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.66,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-09-03T18:41:05Z",
-      "latestAt": "2026-09-03T19:45:00Z"
     },
     {
       "id": "clu_7a99993e3f8e",
@@ -1395,10 +1300,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.64,
+      "importance": 0.65,
       "novelty": 0.82,
       "firstSeenAt": "2026-09-03T15:07:01Z",
       "latestAt": "2026-09-03T15:07:01Z"
+    },
+    {
+      "id": "clu_8c78c57fb6c5",
+      "title": "Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly",
+      "leadId": "sig_351e020d2441",
+      "memberIds": [
+        "sig_351e020d2441"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T14:28:18Z",
+      "latestAt": "2026-09-03T14:28:18Z"
     },
     {
       "id": "clu_e141015e5845",
@@ -1439,25 +1363,6 @@
       "latestAt": "2026-09-01T23:48:05Z"
     },
     {
-      "id": "clu_8c78c57fb6c5",
-      "title": "Porting my 1993 Amiga game to Godot, with an LLM reading the 68000 assembly",
-      "leadId": "sig_351e020d2441",
-      "memberIds": [
-        "sig_351e020d2441"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-03T14:28:18Z",
-      "latestAt": "2026-09-03T14:28:18Z"
-    },
-    {
       "id": "clu_05e469b404d9",
       "title": "Hang on to Your Firefox",
       "leadId": "sig_db27e9b84b92",
@@ -1475,6 +1380,25 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-09-01T20:30:51Z",
       "latestAt": "2026-09-01T20:30:51Z"
+    },
+    {
+      "id": "clu_f50e6de2d5d2",
+      "title": "Xanadu was waiting for agents",
+      "leadId": "sig_62ddaffe0abd",
+      "memberIds": [
+        "sig_62ddaffe0abd"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-01T18:50:42Z",
+      "latestAt": "2026-09-01T18:50:42Z"
     },
     {
       "id": "clu_cc4c0cee5297",
@@ -1685,25 +1609,6 @@
       "novelty": 0.87,
       "firstSeenAt": "2026-09-01T22:06:57Z",
       "latestAt": "2026-09-01T22:06:57Z"
-    },
-    {
-      "id": "clu_f50e6de2d5d2",
-      "title": "Xanadu was waiting for agents",
-      "leadId": "sig_62ddaffe0abd",
-      "memberIds": [
-        "sig_62ddaffe0abd"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T18:50:42Z",
-      "latestAt": "2026-09-01T18:50:42Z"
     },
     {
       "id": "clu_9f9316572221",
@@ -2043,6 +1948,23 @@
       "latestAt": "2026-09-01T02:52:14Z"
     },
     {
+      "id": "clu_3310670cdbfc",
+      "title": "Qwen 3.8 27B available on Cerebras at 1500 tokens/s",
+      "leadId": "sig_7e80672b84c6",
+      "memberIds": [
+        "sig_7e80672b84c6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.73,
+      "firstSeenAt": "2026-09-03T18:32:13Z",
+      "latestAt": "2026-09-03T18:32:13Z"
+    },
+    {
       "id": "clu_17059adde59a",
       "title": "Any Human Ever – One life, drawn at random from all who have ever lived",
       "leadId": "sig_32f7af299895",
@@ -2213,11 +2135,11 @@
       "latestAt": "2026-09-01T03:16:36Z"
     },
     {
-      "id": "clu_3310670cdbfc",
-      "title": "Qwen 3.8 27B available on Cerebras at 1500 tokens/s",
-      "leadId": "sig_7e80672b84c6",
+      "id": "clu_55c1dff488bb",
+      "title": "VC isn't VC anymore – understanding the rise of Cancer Capital",
+      "leadId": "sig_e4dd4b45f9dd",
       "memberIds": [
-        "sig_7e80672b84c6"
+        "sig_e4dd4b45f9dd"
       ],
       "tags": [],
       "sources": [
@@ -2225,9 +2147,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.73,
-      "firstSeenAt": "2026-09-03T18:32:13Z",
-      "latestAt": "2026-09-03T18:32:13Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-03T15:51:53Z",
+      "latestAt": "2026-09-03T15:51:53Z"
     },
     {
       "id": "clu_4a2fd56c6afe",
@@ -2503,23 +2425,6 @@
       "latestAt": "2026-08-31T23:45:56Z"
     },
     {
-      "id": "clu_55c1dff488bb",
-      "title": "VC isn't VC anymore – understanding the rise of Cancer Capital",
-      "leadId": "sig_e4dd4b45f9dd",
-      "memberIds": [
-        "sig_e4dd4b45f9dd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-03T15:51:53Z",
-      "latestAt": "2026-09-03T15:51:53Z"
-    },
-    {
       "id": "clu_60b919046250",
       "title": "Sony makes bold claim about game ownership",
       "leadId": "sig_cf22d5e15197",
@@ -2587,6 +2492,23 @@
       "novelty": 0.95,
       "firstSeenAt": "2026-09-03T07:04:13Z",
       "latestAt": "2026-09-03T07:04:13Z"
+    },
+    {
+      "id": "clu_ffe03a97959a",
+      "title": "Go grandmaster Shin defeats AI KataGo with a two-stone handicap",
+      "leadId": "sig_39f0e38f4466",
+      "memberIds": [
+        "sig_39f0e38f4466"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T01:11:22Z",
+      "latestAt": "2026-09-03T01:11:22Z"
     },
     {
       "id": "clu_80bbe4018697",
@@ -2759,6 +2681,23 @@
       "latestAt": "2026-09-01T19:55:47Z"
     },
     {
+      "id": "clu_88b28023f217",
+      "title": "The largest electric aircraft just flew [video]",
+      "leadId": "sig_d9cf5a50ef35",
+      "memberIds": [
+        "sig_d9cf5a50ef35"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-01T19:02:34Z",
+      "latestAt": "2026-09-01T19:02:34Z"
+    },
+    {
       "id": "clu_60493b1dc2ca",
       "title": "Atlas: A World Model for Spatial Intelligence",
       "leadId": "sig_e6922ed91e3e",
@@ -2912,11 +2851,11 @@
       "latestAt": "2026-08-31T19:25:44Z"
     },
     {
-      "id": "clu_ffe03a97959a",
-      "title": "Go grandmaster Shin defeats AI KataGo with a two-stone handicap",
-      "leadId": "sig_39f0e38f4466",
+      "id": "clu_ec55b0eea7c2",
+      "title": "Artificial beaver dams saw juvenile coho salmon survival rates go from 8% to 60%",
+      "leadId": "sig_1327db0da18d",
       "memberIds": [
-        "sig_39f0e38f4466"
+        "sig_1327db0da18d"
       ],
       "tags": [],
       "sources": [
@@ -2924,9 +2863,43 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-03T01:11:22Z",
-      "latestAt": "2026-09-03T01:11:22Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-03T16:21:33Z",
+      "latestAt": "2026-09-03T16:21:33Z"
+    },
+    {
+      "id": "clu_aabf1c0f3817",
+      "title": "Gloria Steinem has died",
+      "leadId": "sig_95c9e563db1f",
+      "memberIds": [
+        "sig_95c9e563db1f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-03T10:31:18Z",
+      "latestAt": "2026-09-03T10:31:18Z"
+    },
+    {
+      "id": "clu_ee850d4af28d",
+      "title": "GPS glitched across the US by as much as 33 feet",
+      "leadId": "sig_06bcb8745805",
+      "memberIds": [
+        "sig_06bcb8745805"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-03T00:49:07Z",
+      "latestAt": "2026-09-03T00:49:07Z"
     },
     {
       "id": "clu_5d76b3dce592",
@@ -3013,6 +2986,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-09-02T17:30:55Z",
       "latestAt": "2026-09-02T17:30:55Z"
+    },
+    {
+      "id": "clu_c00121a05b40",
+      "title": "Unusual Suspects",
+      "leadId": "sig_a84b715a25d9",
+      "memberIds": [
+        "sig_a84b715a25d9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-02T15:48:13Z",
+      "latestAt": "2026-09-02T15:48:13Z"
     },
     {
       "id": "clu_013a46fbe53b",
@@ -3248,9 +3238,60 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-08-31T18:12:20Z",
       "latestAt": "2026-08-31T18:12:20Z"
+    },
+    {
+      "id": "clu_83e918f36bbe",
+      "title": "Tasklet (YC P26) Is Hiring a Customer Success Engineer",
+      "leadId": "sig_3c1ae977ad99",
+      "memberIds": [
+        "sig_3c1ae977ad99"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.7,
+      "firstSeenAt": "2026-09-03T21:01:10Z",
+      "latestAt": "2026-09-03T21:01:10Z"
+    },
+    {
+      "id": "clu_b0fea5affc32",
+      "title": "The asteroid currently hitting front end web development",
+      "leadId": "sig_7ac3ed3ce1b8",
+      "memberIds": [
+        "sig_7ac3ed3ce1b8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-03T19:17:24Z",
+      "latestAt": "2026-09-03T19:17:24Z"
+    },
+    {
+      "id": "clu_39a377c51c6b",
+      "title": "How concerned should we be about Astra's recurrent architecture?",
+      "leadId": "sig_0242cae0a9e1",
+      "memberIds": [
+        "sig_0242cae0a9e1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-03T17:10:06Z",
+      "latestAt": "2026-09-03T17:10:06Z"
     },
     {
       "id": "clu_0ffdd23d6aa3",
@@ -3268,23 +3309,6 @@
       "novelty": 0.78,
       "firstSeenAt": "2026-09-03T17:00:16Z",
       "latestAt": "2026-09-03T17:00:16Z"
-    },
-    {
-      "id": "clu_ec55b0eea7c2",
-      "title": "Artificial beaver dams saw juvenile coho salmon survival rates go from 8% to 60%",
-      "leadId": "sig_1327db0da18d",
-      "memberIds": [
-        "sig_1327db0da18d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-03T16:21:33Z",
-      "latestAt": "2026-09-03T16:21:33Z"
     },
     {
       "id": "clu_f88a9c38f382",
@@ -3319,40 +3343,6 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-09-03T12:00:52Z",
       "latestAt": "2026-09-03T12:00:52Z"
-    },
-    {
-      "id": "clu_aabf1c0f3817",
-      "title": "Gloria Steinem has died",
-      "leadId": "sig_95c9e563db1f",
-      "memberIds": [
-        "sig_95c9e563db1f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-09-03T10:31:18Z",
-      "latestAt": "2026-09-03T10:31:18Z"
-    },
-    {
-      "id": "clu_ee850d4af28d",
-      "title": "GPS glitched across the US by as much as 33 feet",
-      "leadId": "sig_06bcb8745805",
-      "memberIds": [
-        "sig_06bcb8745805"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-03T00:49:07Z",
-      "latestAt": "2026-09-03T00:49:07Z"
     },
     {
       "id": "clu_d44a93e6d3db",
@@ -3455,23 +3445,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-02T17:46:42Z",
       "latestAt": "2026-09-02T17:46:42Z"
-    },
-    {
-      "id": "clu_c00121a05b40",
-      "title": "Unusual Suspects",
-      "leadId": "sig_a84b715a25d9",
-      "memberIds": [
-        "sig_a84b715a25d9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-02T15:48:13Z",
-      "latestAt": "2026-09-02T15:48:13Z"
     },
     {
       "id": "clu_8dcbdba4513e",
@@ -3610,23 +3583,6 @@
       "latestAt": "2026-08-31T18:15:26Z"
     },
     {
-      "id": "clu_39a377c51c6b",
-      "title": "How concerned should we be about Astra's recurrent architecture?",
-      "leadId": "sig_0242cae0a9e1",
-      "memberIds": [
-        "sig_0242cae0a9e1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-03T17:10:06Z",
-      "latestAt": "2026-09-03T17:10:06Z"
-    },
-    {
       "id": "clu_3078998a909a",
       "title": "Elevated Errors for Multiple Models",
       "leadId": "sig_0750acc53b96",
@@ -3693,6 +3649,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-09-02T16:14:52Z",
       "latestAt": "2026-09-02T16:14:52Z"
+    },
+    {
+      "id": "clu_29c7d1939476",
+      "title": "The true horror of Edgar Allan Poe’s stories lies in their confessions",
+      "leadId": "sig_31cad03766d2",
+      "memberIds": [
+        "sig_31cad03766d2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-02T15:18:59Z",
+      "latestAt": "2026-09-02T15:18:59Z"
     },
     {
       "id": "clu_8644710d13e6",
@@ -3780,23 +3753,6 @@
       "latestAt": "2026-09-01T20:39:19Z"
     },
     {
-      "id": "clu_88b28023f217",
-      "title": "The largest electric aircraft just flew [video]",
-      "leadId": "sig_d9cf5a50ef35",
-      "memberIds": [
-        "sig_d9cf5a50ef35"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-01T19:02:34Z",
-      "latestAt": "2026-09-01T19:02:34Z"
-    },
-    {
       "id": "clu_3c8c01d895bc",
       "title": "A browser-based viewer for Office Open XML documents",
       "leadId": "sig_3cc8bb14f195",
@@ -3863,23 +3819,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-03T19:33:17Z",
       "latestAt": "2026-09-03T19:33:17Z"
-    },
-    {
-      "id": "clu_b0fea5affc32",
-      "title": "The asteroid currently hitting front end web development",
-      "leadId": "sig_7ac3ed3ce1b8",
-      "memberIds": [
-        "sig_7ac3ed3ce1b8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-03T19:17:24Z",
-      "latestAt": "2026-09-03T19:17:24Z"
     },
     {
       "id": "clu_e7f22923283e",
@@ -3950,11 +3889,11 @@
       "latestAt": "2026-09-02T16:25:28Z"
     },
     {
-      "id": "clu_29c7d1939476",
-      "title": "The true horror of Edgar Allan Poe’s stories lies in their confessions",
-      "leadId": "sig_31cad03766d2",
+      "id": "clu_2a80219afbbe",
+      "title": "Dextroproporphan: An Analogue for a Better Dextromethorphan",
+      "leadId": "sig_0718595ff5dc",
       "memberIds": [
-        "sig_31cad03766d2"
+        "sig_0718595ff5dc"
       ],
       "tags": [],
       "sources": [
@@ -3962,9 +3901,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-02T15:18:59Z",
-      "latestAt": "2026-09-02T15:18:59Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-09-02T11:06:05Z",
+      "latestAt": "2026-09-02T11:06:05Z"
     },
     {
       "id": "clu_61e31dbe1a7f",
@@ -3999,6 +3938,23 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-09-01T21:19:10Z",
       "latestAt": "2026-09-01T21:19:10Z"
+    },
+    {
+      "id": "clu_e5e882e69c48",
+      "title": "Working to Make Python Lazy",
+      "leadId": "sig_46f5922fcfa9",
+      "memberIds": [
+        "sig_46f5922fcfa9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-01T18:44:28Z",
+      "latestAt": "2026-09-01T18:44:28Z"
     },
     {
       "id": "clu_92fbd58f8324",
@@ -4084,6 +4040,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-09-01T23:12:45Z",
       "latestAt": "2026-09-01T23:12:45Z"
+    },
+    {
+      "id": "clu_3c7dd90a8e6b",
+      "title": "A PCB business card with a batteryless LED, powered by the phone that taps it",
+      "leadId": "sig_4002301c6f8a",
+      "memberIds": [
+        "sig_4002301c6f8a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-01T20:46:03Z",
+      "latestAt": "2026-09-01T20:46:03Z"
     },
     {
       "id": "clu_8b2a3054f640",
@@ -4205,6 +4178,23 @@
       "latestAt": "2026-09-02T18:11:22Z"
     },
     {
+      "id": "clu_f20131694f5d",
+      "title": "GLP-1s Are Being Linked to Fewer Serious Infections, Including TB",
+      "leadId": "sig_2ecebaec2188",
+      "memberIds": [
+        "sig_2ecebaec2188"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-03T22:37:31Z",
+      "latestAt": "2026-09-03T22:37:31Z"
+    },
+    {
       "id": "clu_07062960e61f",
       "title": "Usbsid-Pico: Bridging Real Commodore 64 Sound to Modern USB",
       "leadId": "sig_9acf5045368d",
@@ -4256,6 +4246,23 @@
       "latestAt": "2026-09-02T10:39:02Z"
     },
     {
+      "id": "clu_79f059f1afa0",
+      "title": "Models Don't Go Rogue",
+      "leadId": "sig_2954e55231a6",
+      "memberIds": [
+        "sig_2954e55231a6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-03T22:26:46Z",
+      "latestAt": "2026-09-03T22:26:46Z"
+    },
+    {
       "id": "clu_04605eeaa5d4",
       "title": "Judge Tells RFK Jr. To Stop Using Fake AI Studies on Teen Pregnancy",
       "leadId": "sig_906d014207d6",
@@ -4288,23 +4295,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-02T19:01:17Z",
       "latestAt": "2026-09-02T19:01:17Z"
-    },
-    {
-      "id": "clu_2a80219afbbe",
-      "title": "Dextroproporphan: An Analogue for a Better Dextromethorphan",
-      "leadId": "sig_0718595ff5dc",
-      "memberIds": [
-        "sig_0718595ff5dc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-02T11:06:05Z",
-      "latestAt": "2026-09-02T11:06:05Z"
     },
     {
       "id": "clu_c4c0174d4885",
