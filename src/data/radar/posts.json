@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-09-03T21:40:06.365Z",
+  "updatedAt": "2026-09-03T23:59:34.314Z",
   "items": [
+    {
+      "id": "post_dbe6c12e0a38",
+      "type": "signal",
+      "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
+          "url": "https://armature.tech/blog/which-tools-coding-agents-install",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
+          "url": "https://news.ycombinator.com/item?id=49557206",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (49 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
+              "url": "https://armature.tech/blog/which-tools-coding-agents-install",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out",
+              "url": "https://news.ycombinator.com/item?id=49557206",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_952b85fa3105",
+      "createdAt": "2026-09-03T23:59:34.314Z",
+      "publishedAt": "2026-09-03T23:59:34.314Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_80c33f5ece10",
+      "type": "signal",
+      "title": "Basic build machines are now available on Pro and Enterprise",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Basic build machines are now available on Pro and Enterprise",
+          "url": "https://vercel.com/changelog/basic-build-machines",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Basic build machines are now available on Pro and Enterprise”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Basic build machines are now available on Pro and Enterprise",
+              "url": "https://vercel.com/changelog/basic-build-machines",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d38057d75f9b",
+      "createdAt": "2026-09-03T23:59:34.314Z",
+      "publishedAt": "2026-09-03T23:59:34.314Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_be92db24f018",
+      "type": "signal",
+      "title": "Claude for Commerce Agents",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Claude for Commerce Agents",
+          "url": "https://claude.com/blog/claude-for-commerce-agents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude for Commerce Agents",
+          "url": "https://news.ycombinator.com/item?id=49547888",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude for Commerce Agents”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (50 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude for Commerce Agents",
+              "url": "https://claude.com/blog/claude-for-commerce-agents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude for Commerce Agents",
+              "url": "https://news.ycombinator.com/item?id=49547888",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_483e5a0212e4",
+      "createdAt": "2026-09-03T23:59:34.308Z",
+      "publishedAt": "2026-09-03T23:59:34.308Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a5c6fead4b81",
       "type": "signal",
@@ -7088,159 +7267,6 @@
       "clusterId": "clu_70456a9d73c6",
       "createdAt": "2026-08-26T08:56:46.410Z",
       "publishedAt": "2026-08-26T08:56:46.411Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8dcbcb68e997",
-      "type": "signal",
-      "title": "Bellman Calibration for Marginalized Importance Weighting in Offline Reinforcement Learning",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Bellman Calibration for Marginalized Importance Weighting in Offline Reinforcement Learning",
-          "url": "https://arxiv.org/abs/2608.24858v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Bellman Calibration for Marginalized Importance Weighting in Offline Reinforcement Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Bellman Calibration for Marginalized Importance Weighting in Offline Reinforcement Learning",
-              "url": "https://arxiv.org/abs/2608.24858v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_627827b4cadf",
-      "createdAt": "2026-08-26T08:56:46.406Z",
-      "publishedAt": "2026-08-26T08:56:46.406Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cae55bfc473a",
-      "type": "signal",
-      "title": "Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes",
-          "url": "https://arxiv.org/abs/2608.24865v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Networks and $L_p$-Norm Maximization over Zonotopes",
-              "url": "https://arxiv.org/abs/2608.24865v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1fe1844e8ca5",
-      "createdAt": "2026-08-26T07:54:44.439Z",
-      "publishedAt": "2026-08-26T07:54:44.439Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_678ce78c664c",
-      "type": "signal",
-      "title": "Improving Cross-Problem Vehicle Routing with Locally Augmented Preferences and Representation Disentanglement",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Improving Cross-Problem Vehicle Routing with Locally Augmented Preferences and Representation Disentanglement",
-          "url": "https://arxiv.org/abs/2608.24859v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Improving Cross-Problem Vehicle Routing with Locally Augmented Preferences and Representation Disentanglement”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Improving Cross-Problem Vehicle Routing with Locally Augmented Preferences and Representation Disentanglement",
-              "url": "https://arxiv.org/abs/2608.24859v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_aa31944ddc6c",
-      "createdAt": "2026-08-26T07:54:44.439Z",
-      "publishedAt": "2026-08-26T07:54:44.439Z",
       "autoPublished": true
     }
   ]
