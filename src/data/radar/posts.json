@@ -1,6 +1,178 @@
 {
-  "updatedAt": "2026-09-03T17:08:54.068Z",
+  "updatedAt": "2026-09-03T18:33:45.588Z",
   "items": [
+    {
+      "id": "post_8ca504677c1c",
+      "type": "signal",
+      "title": "Large Language Models (LLMs) for Telecom Root Cause Analysis (RCA): A Structured Reasoning Framework for Evidence-Grounded Diagnosis",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Large Language Models (LLMs) for Telecom Root Cause Analysis (RCA): A Structured Reasoning Framework for Evidence-Grounded Diagnosis",
+          "url": "https://arxiv.org/abs/2609.02805v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Large Language Models (LLMs) for Telecom Root Cause Analysis (RCA): A Structured Reasoning Framework for Evidence-Grounded Diagnosis”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Large Language Models (LLMs) for Telecom Root Cause Analysis (RCA): A Structured Reasoning Framework for Evidence-Grounded Diagnosis",
+              "url": "https://arxiv.org/abs/2609.02805v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bec6f1a0ac52",
+      "createdAt": "2026-09-03T18:33:45.587Z",
+      "publishedAt": "2026-09-03T18:33:45.587Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_8961f5b288e8",
+      "type": "signal",
+      "title": "SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment",
+          "url": "https://arxiv.org/abs/2609.02786v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment",
+              "url": "https://arxiv.org/abs/2609.02786v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_405a1f7cad11",
+      "createdAt": "2026-09-03T18:33:45.587Z",
+      "publishedAt": "2026-09-03T18:33:45.588Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a51da7f4e30b",
+      "type": "signal",
+      "title": "Cursor Cloud Agents can now run in Vercel Sandbox",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Cursor Cloud Agents can now run in Vercel Sandbox",
+          "url": "https://vercel.com/changelog/run-cursor-cloud-agents-vercel-sandbox",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Cursor Cloud Agents can now run in Vercel Sandbox”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Cursor Cloud Agents can now run in Vercel Sandbox",
+              "url": "https://vercel.com/changelog/run-cursor-cloud-agents-vercel-sandbox",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0bff79ccaa3f",
+      "createdAt": "2026-09-03T18:33:45.582Z",
+      "publishedAt": "2026-09-03T18:33:45.583Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e6580ec0bd7d",
       "type": "briefing",
@@ -7055,168 +7227,6 @@
       "clusterId": "clu_64cecaedca1c",
       "createdAt": "2026-08-26T07:03:28.357Z",
       "publishedAt": "2026-08-26T07:03:28.357Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4254aea693c8",
-      "type": "signal",
-      "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
-          "url": "https://arxiv.org/abs/2608.24794v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “CAFE: Self-Improving Search Agents Need Co-Evolving Feedback”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
-              "url": "https://arxiv.org/abs/2608.24794v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_907e8ba19a8c",
-      "createdAt": "2026-08-26T07:03:28.351Z",
-      "publishedAt": "2026-08-26T07:03:28.353Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4c66ff6cb511",
-      "type": "signal",
-      "title": "Automatic Model Card Generation Using an LLM",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Automatic Model Card Generation Using an LLM",
-          "url": "https://arxiv.org/abs/2608.24807v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Automatic Model Card Generation Using an LLM”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Automatic Model Card Generation Using an LLM",
-              "url": "https://arxiv.org/abs/2608.24807v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6b40b4c3aa97",
-      "createdAt": "2026-08-26T05:44:49.149Z",
-      "publishedAt": "2026-08-26T05:44:49.149Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6a76b05ed549",
-      "type": "signal",
-      "title": "StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
-          "url": "https://arxiv.org/abs/2608.24804v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "StarHarness: Evolving Harnesses with Stratified Search for Enterprise Environments",
-              "url": "https://arxiv.org/abs/2608.24804v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b25121776081",
-      "createdAt": "2026-08-26T05:44:49.149Z",
-      "publishedAt": "2026-08-26T05:44:49.150Z",
       "autoPublished": true
     }
   ]
