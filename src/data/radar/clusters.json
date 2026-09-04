@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-04T01:05:26.708Z",
+  "updatedAt": "2026-09-04T06:01:28.098Z",
   "items": [
     {
       "id": "clu_0bff79ccaa3f",
@@ -41,7 +41,7 @@
       ],
       "size": 3,
       "importance": 0.93,
-      "novelty": 0.67,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-02T00:00:00.000Z",
       "latestAt": "2026-09-02T19:35:04Z"
     },
@@ -86,24 +86,286 @@
       "latestAt": "2026-09-02T08:42:32.000Z"
     },
     {
-      "id": "clu_f3db2e4de546",
-      "title": "Claude Fable 5.1 now available on AI Gateway",
-      "leadId": "sig_a1abafa8de2b",
+      "id": "clu_778937c4d32d",
+      "title": "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
+      "leadId": "sig_75afc6b7941c",
       "memberIds": [
-        "sig_a1abafa8de2b"
+        "sig_75afc6b7941c"
       ],
       "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-03T17:59:43.000Z",
+      "latestAt": "2026-09-03T17:59:43.000Z"
+    },
+    {
+      "id": "clu_b7a67b3b479f",
+      "title": "Legibility is Not Interpretability: Comparing Judged and Actual Importance in Chain-Of-Thought Reasoning",
+      "leadId": "sig_ca41ad6246e0",
+      "memberIds": [
+        "sig_ca41ad6246e0"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-03T17:59:08.000Z",
+      "latestAt": "2026-09-03T17:59:08.000Z"
+    },
+    {
+      "id": "clu_bd46030240b9",
+      "title": "Seeing Before Synthesizing: VLM-Guided Transition Event Discovery for Weakly-Supervised Dense Video Captioning",
+      "leadId": "sig_f6db70375ea8",
+      "memberIds": [
+        "sig_f6db70375ea8"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-03T17:58:02.000Z",
+      "latestAt": "2026-09-03T17:58:02.000Z"
+    },
+    {
+      "id": "clu_ed12d072c308",
+      "title": "Knowledge Acquisition During Pre-training? Large Language Models Learn Better With Auxiliary Views",
+      "leadId": "sig_c37d8ce798e1",
+      "memberIds": [
+        "sig_c37d8ce798e1"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-03T17:57:02.000Z",
+      "latestAt": "2026-09-03T17:57:02.000Z"
+    },
+    {
+      "id": "clu_f0b604278de9",
+      "title": "Rethinking On-Policy Distillation of Large Language Models II: One Training Example",
+      "leadId": "sig_5208647c122f",
+      "memberIds": [
+        "sig_5208647c122f"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-03T17:54:38.000Z",
+      "latestAt": "2026-09-03T17:54:38.000Z"
+    },
+    {
+      "id": "clu_cc8eb7d4f2cf",
+      "title": "A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms",
+      "leadId": "sig_358b56343589",
+      "memberIds": [
+        "sig_358b56343589"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T17:54:09.000Z",
+      "latestAt": "2026-09-03T17:54:09.000Z"
+    },
+    {
+      "id": "clu_58ea4141d5f8",
+      "title": "Para-Pipe: Exploiting Hierarchical Operator Parallelism of ML Computational Graphs on SoCs",
+      "leadId": "sig_c4a0fc2f67f7",
+      "memberIds": [
+        "sig_c4a0fc2f67f7"
+      ],
+      "tags": [
+        "ai-papers",
+        "performance"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T17:53:44.000Z",
+      "latestAt": "2026-09-03T17:53:44.000Z"
+    },
+    {
+      "id": "clu_791d3b45e464",
+      "title": "SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents",
+      "leadId": "sig_4951efd98348",
+      "memberIds": [
+        "sig_4951efd98348"
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-03T17:53:34.000Z",
+      "latestAt": "2026-09-03T17:53:34.000Z"
+    },
+    {
+      "id": "clu_5044cc02bc03",
+      "title": "SENTINEL-RL: Offloading Topological Reasoning from LLM Agents in the Security Operations Center",
+      "leadId": "sig_64735e8098a2",
+      "memberIds": [
+        "sig_64735e8098a2"
+      ],
+      "tags": [
+        "ai-papers",
         "llm",
         "agents"
       ],
       "sources": [
-        "vercel-blog"
+        "arxiv-ai"
       ],
       "size": 1,
-      "importance": 0.93,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T00:00:00.000Z",
-      "latestAt": "2026-09-01T00:00:00.000Z"
+      "importance": 0.9,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-03T17:49:12.000Z",
+      "latestAt": "2026-09-03T17:49:12.000Z"
+    },
+    {
+      "id": "clu_6865a316d69c",
+      "title": "Terminal-Universe: Turning Agent Trajectories into Scalable Terminal Environments",
+      "leadId": "sig_a38d223d95d9",
+      "memberIds": [
+        "sig_a38d223d95d9"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-03T17:41:05.000Z",
+      "latestAt": "2026-09-03T17:41:05.000Z"
+    },
+    {
+      "id": "clu_c0b49d944740",
+      "title": "Efficient Test-Time Adaptation through Human-AI Interaction",
+      "leadId": "sig_d50cbcb193f3",
+      "memberIds": [
+        "sig_d50cbcb193f3"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-03T17:33:18.000Z",
+      "latestAt": "2026-09-03T17:33:18.000Z"
+    },
+    {
+      "id": "clu_08b8517bb122",
+      "title": "The Natural Language Interaction Protocol and Standard for AI Agents",
+      "leadId": "sig_4fa43a9685dc",
+      "memberIds": [
+        "sig_4fa43a9685dc"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.87,
+      "firstSeenAt": "2026-09-03T17:30:17.000Z",
+      "latestAt": "2026-09-03T17:30:17.000Z"
+    },
+    {
+      "id": "clu_7068e864d7a5",
+      "title": "Environment Evolution for Terminal Agents",
+      "leadId": "sig_c50ff71a2f3f",
+      "memberIds": [
+        "sig_c50ff71a2f3f"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-03T17:26:33.000Z",
+      "latestAt": "2026-09-03T17:26:33.000Z"
+    },
+    {
+      "id": "clu_eb8342e840aa",
+      "title": "Epistemic Warrant for LLM Recommendations: Characterizing the Basis for Reliance When Ground Truth Is Unavailable",
+      "leadId": "sig_b1ac3671bbc4",
+      "memberIds": [
+        "sig_b1ac3671bbc4"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T17:25:20.000Z",
+      "latestAt": "2026-09-03T17:25:20.000Z"
     },
     {
       "id": "clu_c875f9780ca5",
@@ -121,7 +383,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-09-02T17:59:40.000Z",
       "latestAt": "2026-09-02T17:59:40.000Z"
     },
@@ -427,7 +689,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-01T17:57:50.000Z",
       "latestAt": "2026-09-01T17:57:50.000Z"
     },
@@ -527,7 +789,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-01T17:33:41.000Z",
       "latestAt": "2026-09-01T17:33:41.000Z"
     },
@@ -648,7 +910,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-01T17:15:22.000Z",
       "latestAt": "2026-09-01T17:15:22.000Z"
     },
@@ -667,7 +929,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.81,
+      "importance": 0.82,
       "novelty": 0.92,
       "firstSeenAt": "2026-09-03T21:20:34Z",
       "latestAt": "2026-09-03T21:20:34Z"
@@ -713,6 +975,46 @@
       "latestAt": "2026-09-03T09:37:55Z"
     },
     {
+      "id": "clu_f045d6e63645",
+      "title": "Grep beats LSP? Why coding agents ignore your fancier tools",
+      "leadId": "sig_4dabe4d480a8",
+      "memberIds": [
+        "sig_4dabe4d480a8"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-04T03:40:26Z",
+      "latestAt": "2026-09-04T03:40:26Z"
+    },
+    {
+      "id": "clu_288759559fe8",
+      "title": "Ask HN: Who is using MCP in production?",
+      "leadId": "sig_c20a90e33706",
+      "memberIds": [
+        "sig_c20a90e33706"
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-09-03T11:21:18Z",
+      "latestAt": "2026-09-03T11:21:18Z"
+    },
+    {
       "id": "clu_d38057d75f9b",
       "title": "Basic build machines are now available on Pro and Enterprise",
       "leadId": "sig_bd657e007ef2",
@@ -727,7 +1029,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.63,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-03T01:00:00.000Z",
       "latestAt": "2026-09-03T01:00:00.000Z"
     },
@@ -749,9 +1051,218 @@
       ],
       "size": 3,
       "importance": 0.74,
-      "novelty": 0.56,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-02T00:00:00.000Z",
       "latestAt": "2026-09-02T15:44:06Z"
+    },
+    {
+      "id": "clu_cc59a0c6e9d2",
+      "title": "Compile by Training: Turning Natural-Language Specifications into Local Neural Functions",
+      "leadId": "sig_5ac6737397a7",
+      "memberIds": [
+        "sig_5ac6737397a7"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-03T17:59:49.000Z",
+      "latestAt": "2026-09-03T17:59:49.000Z"
+    },
+    {
+      "id": "clu_0ba2eba09e2f",
+      "title": "ESPO: Error-Structured Prompt Optimization via Diagnose, Diversify, and Stabilize",
+      "leadId": "sig_a3e5ba214a98",
+      "memberIds": [
+        "sig_a3e5ba214a98"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-03T17:59:37.000Z",
+      "latestAt": "2026-09-03T17:59:37.000Z"
+    },
+    {
+      "id": "clu_7835e7a4b008",
+      "title": "One Editor, Many Edits: A Unified Training-Free Framework for Diverse Video Editing",
+      "leadId": "sig_90451c2128ef",
+      "memberIds": [
+        "sig_90451c2128ef"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-03T17:59:01.000Z",
+      "latestAt": "2026-09-03T17:59:01.000Z"
+    },
+    {
+      "id": "clu_7940b706c709",
+      "title": "Robust PAC Learning of Concurrent Stochastic Games",
+      "leadId": "sig_89ddc0e0c7bd",
+      "memberIds": [
+        "sig_89ddc0e0c7bd"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-03T17:58:57.000Z",
+      "latestAt": "2026-09-03T17:58:57.000Z"
+    },
+    {
+      "id": "clu_da1fa49524f8",
+      "title": "A Computationally Feasible Framework for Causal Probabilistic Explanation",
+      "leadId": "sig_82352cccbcbc",
+      "memberIds": [
+        "sig_82352cccbcbc"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-03T17:55:43.000Z",
+      "latestAt": "2026-09-03T17:55:43.000Z"
+    },
+    {
+      "id": "clu_943ddb0b57fe",
+      "title": "Last Translation Benchmark",
+      "leadId": "sig_3ae7949a8227",
+      "memberIds": [
+        "sig_3ae7949a8227"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-03T17:54:45.000Z",
+      "latestAt": "2026-09-03T17:54:45.000Z"
+    },
+    {
+      "id": "clu_bd0268366490",
+      "title": "From Deceptive Outputs to Deceptive Mechanisms: A Causal Framework for Language-Model Deception Research",
+      "leadId": "sig_094356004d62",
+      "memberIds": [
+        "sig_094356004d62"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-03T17:52:19.000Z",
+      "latestAt": "2026-09-03T17:52:19.000Z"
+    },
+    {
+      "id": "clu_a8f20704b671",
+      "title": "Parameterised graph theory for tensor networks: entanglement rerouting, structural simplification, and agnostic tomography",
+      "leadId": "sig_d02a01351b62",
+      "memberIds": [
+        "sig_d02a01351b62"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-03T17:50:38.000Z",
+      "latestAt": "2026-09-03T17:50:38.000Z"
+    },
+    {
+      "id": "clu_fac0ce0b32af",
+      "title": "A Low-Cost, Open Platform for End-to-End Autonomous Driving on a Miniature Ackermann Vehicle",
+      "leadId": "sig_99206362ddc6",
+      "memberIds": [
+        "sig_99206362ddc6"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-03T17:40:20.000Z",
+      "latestAt": "2026-09-03T17:40:20.000Z"
+    },
+    {
+      "id": "clu_dd2cd7e93f70",
+      "title": "Prospective Coding Improves Learning in Deep Continuous-Time Recurrent Networks",
+      "leadId": "sig_f9d2dd616e64",
+      "memberIds": [
+        "sig_f9d2dd616e64"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-03T17:30:11.000Z",
+      "latestAt": "2026-09-03T17:30:11.000Z"
+    },
+    {
+      "id": "clu_519bd50cae06",
+      "title": "Constant regret in general games via higher-order optimism",
+      "leadId": "sig_5a6629bdff73",
+      "memberIds": [
+        "sig_5a6629bdff73"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-03T17:16:13.000Z",
+      "latestAt": "2026-09-03T17:16:13.000Z"
     },
     {
       "id": "clu_89995608bda4",
@@ -825,7 +1336,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-02T17:44:25.000Z",
       "latestAt": "2026-09-02T17:44:25.000Z"
     },
@@ -901,7 +1412,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-02T16:40:46.000Z",
       "latestAt": "2026-09-02T16:40:46.000Z"
     },
@@ -1129,7 +1640,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.86,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-01T17:21:40.000Z",
       "latestAt": "2026-09-01T17:21:40.000Z"
     },
@@ -1186,7 +1697,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-09-01T17:10:24.000Z",
       "latestAt": "2026-09-01T17:10:24.000Z"
     },
@@ -1225,7 +1736,7 @@
       ],
       "size": 1,
       "importance": 0.67,
-      "novelty": 0.57,
+      "novelty": 1,
       "firstSeenAt": "2026-09-01T17:53:53Z",
       "latestAt": "2026-09-01T17:53:53Z"
     },
@@ -1244,7 +1755,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-02T12:30:39Z",
       "latestAt": "2026-09-02T12:30:39Z"
     },
@@ -1263,7 +1774,7 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.82,
+      "novelty": 0.8,
       "firstSeenAt": "2026-09-03T15:07:01Z",
       "latestAt": "2026-09-03T15:07:01Z"
     },
@@ -1382,44 +1893,6 @@
       "latestAt": "2026-09-01T13:46:49Z"
     },
     {
-      "id": "clu_5fd198dcf254",
-      "title": "DoltLite: A SQLite fork with Git-style version control, built with 2k agent PRs",
-      "leadId": "sig_fca001b2308d",
-      "memberIds": [
-        "sig_fca001b2308d"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T01:25:40Z",
-      "latestAt": "2026-09-01T01:25:40Z"
-    },
-    {
-      "id": "clu_6003fb73083c",
-      "title": "Google Has Removed MV2 Extensions from the Chrome Web Store, Including UBO",
-      "leadId": "sig_313e6f4d324a",
-      "memberIds": [
-        "sig_313e6f4d324a"
-      ],
-      "tags": [
-        "browser"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T21:10:58Z",
-      "latestAt": "2026-08-31T21:10:58Z"
-    },
-    {
       "id": "clu_5c2ab171eede",
       "title": "K2 Horizon: Frontier Performance, Radically Open",
       "leadId": "sig_e6a4832f97cd",
@@ -1491,47 +1964,9 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-09-01T15:41:03Z",
       "latestAt": "2026-09-01T15:41:03Z"
-    },
-    {
-      "id": "clu_9241844d5bec",
-      "title": "Google Antigravity introduces Boost deep reasoning (/boost)",
-      "leadId": "sig_54e0ca16c4e4",
-      "memberIds": [
-        "sig_54e0ca16c4e4"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-01T03:05:55Z",
-      "latestAt": "2026-09-01T03:05:55Z"
-    },
-    {
-      "id": "clu_d6ed1462392c",
-      "title": "A walkable ASCII cyberpunk city in one HTML file [video]",
-      "leadId": "sig_3daaa6115b00",
-      "memberIds": [
-        "sig_3daaa6115b00"
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T18:21:33Z",
-      "latestAt": "2026-08-31T18:21:33Z"
     },
     {
       "id": "clu_40b4194c1ea9",
@@ -1590,25 +2025,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-01T12:25:13Z",
       "latestAt": "2026-09-01T12:25:13Z"
-    },
-    {
-      "id": "clu_96d1e98f4a6b",
-      "title": "Is MCP Good Yet?",
-      "leadId": "sig_bff65ef7a20e",
-      "memberIds": [
-        "sig_bff65ef7a20e"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-01T02:56:15Z",
-      "latestAt": "2026-09-01T02:56:15Z"
     },
     {
       "id": "clu_b70c12222081",
@@ -1720,7 +2136,7 @@
       ],
       "size": 1,
       "importance": 0.54,
-      "novelty": 0.83,
+      "novelty": 0.82,
       "firstSeenAt": "2026-09-03T19:38:46Z",
       "latestAt": "2026-09-03T19:38:46Z"
     },
@@ -1737,7 +2153,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.78,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-02T07:00:00.000Z",
       "latestAt": "2026-09-02T07:00:00.000Z"
     },
@@ -1754,60 +2170,9 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.82,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-02T00:00:00.000Z",
       "latestAt": "2026-09-02T00:00:00.000Z"
-    },
-    {
-      "id": "clu_7f71b241aef7",
-      "title": "Compute that takes any shape",
-      "leadId": "sig_04abefa53c90",
-      "memberIds": [
-        "sig_04abefa53c90"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T07:00:00.000Z",
-      "latestAt": "2026-09-01T07:00:00.000Z"
-    },
-    {
-      "id": "clu_44fd8730d93e",
-      "title": "AWS PrivateLink is now available on Pro and Enterprise",
-      "leadId": "sig_c0bf3557f969",
-      "memberIds": [
-        "sig_c0bf3557f969"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T00:00:00.000Z",
-      "latestAt": "2026-09-01T00:00:00.000Z"
-    },
-    {
-      "id": "clu_72ab70b0cf08",
-      "title": "Qwen 3.8 Max 0902 now available on AI Gateway",
-      "leadId": "sig_d6b11fd3ea73",
-      "memberIds": [
-        "sig_d6b11fd3ea73"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T00:00:00.000Z",
-      "latestAt": "2026-09-01T00:00:00.000Z"
     },
     {
       "id": "clu_b2b055eb8e95",
@@ -1822,7 +2187,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-09-03T14:54:39Z",
       "latestAt": "2026-09-03T14:54:39Z"
     },
@@ -1844,21 +2209,38 @@
       "latestAt": "2026-09-03T10:53:08Z"
     },
     {
-      "id": "clu_91f1ef9c2fb2",
-      "title": "AnkiDroid: Google Play no longer allowing Open Collective donation link",
-      "leadId": "sig_cb2a71b21583",
+      "id": "clu_3310670cdbfc",
+      "title": "Qwen 3.8 27B available on Cerebras at 1500 tokens/s",
+      "leadId": "sig_7e80672b84c6",
       "memberIds": [
-        "sig_cb2a71b21583"
+        "sig_7e80672b84c6"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-01T10:11:02Z",
-      "latestAt": "2026-09-01T10:11:02Z"
+      "importance": 0.35,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-03T18:32:13Z",
+      "latestAt": "2026-09-03T18:32:13Z"
+    },
+    {
+      "id": "clu_17059adde59a",
+      "title": "Any Human Ever – One life, drawn at random from all who have ever lived",
+      "leadId": "sig_32f7af299895",
+      "memberIds": [
+        "sig_32f7af299895"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T14:51:10Z",
+      "latestAt": "2026-09-03T14:51:10Z"
     },
     {
       "id": "clu_ac0bc7b142c3",
@@ -1893,74 +2275,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-09-01T18:35:15Z",
       "latestAt": "2026-09-01T18:35:15Z"
-    },
-    {
-      "id": "clu_6884d897086b",
-      "title": "44% on ARC-AGI-1 in 67 cents",
-      "leadId": "sig_44526c1223b0",
-      "memberIds": [
-        "sig_44526c1223b0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T09:52:45Z",
-      "latestAt": "2026-09-01T09:52:45Z"
-    },
-    {
-      "id": "clu_6ef2cd5919da",
-      "title": "Fastpotify",
-      "leadId": "sig_810b752f868b",
-      "memberIds": [
-        "sig_810b752f868b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T02:52:14Z",
-      "latestAt": "2026-09-01T02:52:14Z"
-    },
-    {
-      "id": "clu_3310670cdbfc",
-      "title": "Qwen 3.8 27B available on Cerebras at 1500 tokens/s",
-      "leadId": "sig_7e80672b84c6",
-      "memberIds": [
-        "sig_7e80672b84c6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.73,
-      "firstSeenAt": "2026-09-03T18:32:13Z",
-      "latestAt": "2026-09-03T18:32:13Z"
-    },
-    {
-      "id": "clu_17059adde59a",
-      "title": "Any Human Ever – One life, drawn at random from all who have ever lived",
-      "leadId": "sig_32f7af299895",
-      "memberIds": [
-        "sig_32f7af299895"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-03T14:51:10Z",
-      "latestAt": "2026-09-03T14:51:10Z"
     },
     {
       "id": "clu_2ab7f499bd49",
@@ -2082,38 +2396,21 @@
       "latestAt": "2026-09-01T15:55:53Z"
     },
     {
-      "id": "clu_aad126905937",
-      "title": "Restroom Archive",
-      "leadId": "sig_0f48a2318453",
+      "id": "clu_ec55b0eea7c2",
+      "title": "Artificial beaver dams saw juvenile coho salmon survival rates go from 8% to 60%",
+      "leadId": "sig_1327db0da18d",
       "memberIds": [
-        "sig_0f48a2318453"
+        "sig_1327db0da18d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T03:23:48Z",
-      "latestAt": "2026-09-01T03:23:48Z"
-    },
-    {
-      "id": "clu_f074bdbc0047",
-      "title": "GPU World",
-      "leadId": "sig_b03e2b0176b5",
-      "memberIds": [
-        "sig_b03e2b0176b5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T03:16:36Z",
-      "latestAt": "2026-09-01T03:16:36Z"
+      "importance": 0.33,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-03T16:21:33Z",
+      "latestAt": "2026-09-03T16:21:33Z"
     },
     {
       "id": "clu_55c1dff488bb",
@@ -2162,9 +2459,26 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.86,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-03T11:01:04Z",
       "latestAt": "2026-09-03T11:01:04Z"
+    },
+    {
+      "id": "clu_ffe03a97959a",
+      "title": "Go grandmaster Shin defeats AI KataGo with a two-stone handicap",
+      "leadId": "sig_39f0e38f4466",
+      "memberIds": [
+        "sig_39f0e38f4466"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-03T01:11:22Z",
+      "latestAt": "2026-09-03T01:11:22Z"
     },
     {
       "id": "clu_6e2c40cf01aa",
@@ -2286,6 +2600,23 @@
       "latestAt": "2026-09-01T22:30:52Z"
     },
     {
+      "id": "clu_88b28023f217",
+      "title": "The largest electric aircraft just flew [video]",
+      "leadId": "sig_d9cf5a50ef35",
+      "memberIds": [
+        "sig_d9cf5a50ef35"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-01T19:02:34Z",
+      "latestAt": "2026-09-01T19:02:34Z"
+    },
+    {
       "id": "clu_2274ea9b813d",
       "title": "The creator of Jujutsu has joined ERSC",
       "leadId": "sig_d640857d5a6b",
@@ -2372,57 +2703,6 @@
       "latestAt": "2026-09-01T14:00:15Z"
     },
     {
-      "id": "clu_525e9f124209",
-      "title": "Wendell Berry has died",
-      "leadId": "sig_8ceb2a1c139f",
-      "memberIds": [
-        "sig_8ceb2a1c139f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T01:49:58Z",
-      "latestAt": "2026-09-01T01:49:58Z"
-    },
-    {
-      "id": "clu_76eb76000d92",
-      "title": "Evidence of Fraud in an Influential Study About Procrastination",
-      "leadId": "sig_cfba8dcfbe67",
-      "memberIds": [
-        "sig_cfba8dcfbe67"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-08-31T23:45:56Z",
-      "latestAt": "2026-08-31T23:45:56Z"
-    },
-    {
-      "id": "clu_ec55b0eea7c2",
-      "title": "Artificial beaver dams saw juvenile coho salmon survival rates go from 8% to 60%",
-      "leadId": "sig_1327db0da18d",
-      "memberIds": [
-        "sig_1327db0da18d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-03T16:21:33Z",
-      "latestAt": "2026-09-03T16:21:33Z"
-    },
-    {
       "id": "clu_60b919046250",
       "title": "Sony makes bold claim about game ownership",
       "leadId": "sig_cf22d5e15197",
@@ -2435,7 +2715,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-03T15:44:54Z",
       "latestAt": "2026-09-03T15:44:54Z"
     },
@@ -2492,11 +2772,11 @@
       "latestAt": "2026-09-03T07:04:13Z"
     },
     {
-      "id": "clu_ffe03a97959a",
-      "title": "Go grandmaster Shin defeats AI KataGo with a two-stone handicap",
-      "leadId": "sig_39f0e38f4466",
+      "id": "clu_ee850d4af28d",
+      "title": "GPS glitched across the US by as much as 33 feet",
+      "leadId": "sig_06bcb8745805",
       "memberIds": [
-        "sig_39f0e38f4466"
+        "sig_06bcb8745805"
       ],
       "tags": [],
       "sources": [
@@ -2504,9 +2784,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-03T01:11:22Z",
-      "latestAt": "2026-09-03T01:11:22Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-03T00:49:07Z",
+      "latestAt": "2026-09-03T00:49:07Z"
     },
     {
       "id": "clu_80bbe4018697",
@@ -2555,9 +2835,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-09-02T17:18:39Z",
       "latestAt": "2026-09-02T17:18:39Z"
+    },
+    {
+      "id": "clu_c00121a05b40",
+      "title": "Unusual Suspects",
+      "leadId": "sig_a84b715a25d9",
+      "memberIds": [
+        "sig_a84b715a25d9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-02T15:48:13Z",
+      "latestAt": "2026-09-02T15:48:13Z"
     },
     {
       "id": "clu_cdad3047f798",
@@ -2657,7 +2954,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-01T20:19:11Z",
       "latestAt": "2026-09-01T20:19:11Z"
     },
@@ -2679,23 +2976,6 @@
       "latestAt": "2026-09-01T19:55:47Z"
     },
     {
-      "id": "clu_88b28023f217",
-      "title": "The largest electric aircraft just flew [video]",
-      "leadId": "sig_d9cf5a50ef35",
-      "memberIds": [
-        "sig_d9cf5a50ef35"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-01T19:02:34Z",
-      "latestAt": "2026-09-01T19:02:34Z"
-    },
-    {
       "id": "clu_60493b1dc2ca",
       "title": "Atlas: A World Model for Spatial Intelligence",
       "leadId": "sig_e6922ed91e3e",
@@ -2708,7 +2988,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.83,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-01T17:36:02Z",
       "latestAt": "2026-09-01T17:36:02Z"
     },
@@ -2725,7 +3005,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-01T17:35:10Z",
       "latestAt": "2026-09-01T17:35:10Z"
     },
@@ -2776,7 +3056,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-01T12:53:51Z",
       "latestAt": "2026-09-01T12:53:51Z"
     },
@@ -2798,55 +3078,38 @@
       "latestAt": "2026-09-01T12:48:40Z"
     },
     {
-      "id": "clu_e4497412d06e",
-      "title": "Tmp.0ut Volume 5",
-      "leadId": "sig_e5ddf4d17ba4",
+      "id": "clu_f20131694f5d",
+      "title": "GLP-1s Are Being Linked to Fewer Serious Infections, Including TB",
+      "leadId": "sig_2ecebaec2188",
       "memberIds": [
-        "sig_e5ddf4d17ba4"
+        "sig_2ecebaec2188"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T23:26:08Z",
-      "latestAt": "2026-08-31T23:26:08Z"
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-03T22:37:31Z",
+      "latestAt": "2026-09-03T22:37:31Z"
     },
     {
-      "id": "clu_8aab249840de",
-      "title": "Run macOS Software on Linux",
-      "leadId": "sig_e8450a786e57",
+      "id": "clu_b0fea5affc32",
+      "title": "The asteroid currently hitting front end web development",
+      "leadId": "sig_7ac3ed3ce1b8",
       "memberIds": [
-        "sig_e8450a786e57"
+        "sig_7ac3ed3ce1b8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T22:53:45Z",
-      "latestAt": "2026-08-31T22:53:45Z"
-    },
-    {
-      "id": "clu_97341d8b3929",
-      "title": "A Selection of Los Alamos Rolodex Business Cards",
-      "leadId": "sig_f7aabbf58c8e",
-      "memberIds": [
-        "sig_f7aabbf58c8e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T19:25:44Z",
-      "latestAt": "2026-08-31T19:25:44Z"
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-03T19:17:24Z",
+      "latestAt": "2026-09-03T19:17:24Z"
     },
     {
       "id": "clu_39a377c51c6b",
@@ -2861,7 +3124,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-03T17:10:06Z",
       "latestAt": "2026-09-03T17:10:06Z"
     },
@@ -2878,26 +3141,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-09-03T10:31:18Z",
       "latestAt": "2026-09-03T10:31:18Z"
-    },
-    {
-      "id": "clu_ee850d4af28d",
-      "title": "GPS glitched across the US by as much as 33 feet",
-      "leadId": "sig_06bcb8745805",
-      "memberIds": [
-        "sig_06bcb8745805"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-03T00:49:07Z",
-      "latestAt": "2026-09-03T00:49:07Z"
     },
     {
       "id": "clu_5d76b3dce592",
@@ -2981,26 +3227,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-02T17:30:55Z",
       "latestAt": "2026-09-02T17:30:55Z"
-    },
-    {
-      "id": "clu_c00121a05b40",
-      "title": "Unusual Suspects",
-      "leadId": "sig_a84b715a25d9",
-      "memberIds": [
-        "sig_a84b715a25d9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-02T15:48:13Z",
-      "latestAt": "2026-09-02T15:48:13Z"
     },
     {
       "id": "clu_013a46fbe53b",
@@ -3052,6 +3281,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-02T03:54:58Z",
       "latestAt": "2026-09-02T03:54:58Z"
+    },
+    {
+      "id": "clu_02d82d9aed3e",
+      "title": "New type of dice guarantees no tie when deciding who goes first",
+      "leadId": "sig_af57622d2583",
+      "memberIds": [
+        "sig_af57622d2583"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-02T01:50:11Z",
+      "latestAt": "2026-09-02T01:50:11Z"
     },
     {
       "id": "clu_99134a20a5a2",
@@ -3122,106 +3368,38 @@
       "latestAt": "2026-09-01T13:19:12Z"
     },
     {
-      "id": "clu_69f426ae274e",
-      "title": "RotaryCell: Making an unmodified rotary phone work over LTE with an ESP32-S3",
-      "leadId": "sig_02e3f36427f0",
+      "id": "clu_b90c998a9ae7",
+      "title": "A Mysterious Kidney Disease Has Arrived in Texas",
+      "leadId": "sig_f630cd08658b",
       "memberIds": [
-        "sig_02e3f36427f0"
+        "sig_f630cd08658b"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T02:29:23Z",
-      "latestAt": "2026-09-01T02:29:23Z"
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-04T02:54:16Z",
+      "latestAt": "2026-09-04T02:54:16Z"
     },
     {
-      "id": "clu_49fcb570a60f",
-      "title": "2004 RuneScape fit a multiplayer RPG into 56k dial-up",
-      "leadId": "sig_9f2fb3bf2800",
+      "id": "clu_775233cc956f",
+      "title": "Project Xanadu: Even More Hindsight",
+      "leadId": "sig_d71410b2ce99",
       "memberIds": [
-        "sig_9f2fb3bf2800"
+        "sig_d71410b2ce99"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T01:01:08Z",
-      "latestAt": "2026-09-01T01:01:08Z"
-    },
-    {
-      "id": "clu_de192d9b4951",
-      "title": "Has early Scratch experience led to fulfilling careers?",
-      "leadId": "sig_7eeeadba177f",
-      "memberIds": [
-        "sig_7eeeadba177f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T23:46:38Z",
-      "latestAt": "2026-08-31T23:46:38Z"
-    },
-    {
-      "id": "clu_67ee3003c450",
-      "title": "Develop Cross-Platform CLI and GUI Tools with Tcl/Tk",
-      "leadId": "sig_514667afa757",
-      "memberIds": [
-        "sig_514667afa757"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T22:32:22Z",
-      "latestAt": "2026-08-31T22:32:22Z"
-    },
-    {
-      "id": "clu_223cab8dc1af",
-      "title": "How to get a free .arpa domain",
-      "leadId": "sig_8086ce976222",
-      "memberIds": [
-        "sig_8086ce976222"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T22:21:58Z",
-      "latestAt": "2026-08-31T22:21:58Z"
-    },
-    {
-      "id": "clu_226b37ec51d2",
-      "title": "Fish Bad, Sugar Good and Other Medieval Ideas About Food",
-      "leadId": "sig_0646001b2822",
-      "memberIds": [
-        "sig_0646001b2822"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T19:14:01Z",
-      "latestAt": "2026-08-31T19:14:01Z"
+      "importance": 0.3,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-04T01:45:23Z",
+      "latestAt": "2026-09-04T01:45:23Z"
     },
     {
       "id": "clu_83e918f36bbe",
@@ -3241,23 +3419,6 @@
       "latestAt": "2026-09-03T21:01:10Z"
     },
     {
-      "id": "clu_b0fea5affc32",
-      "title": "The asteroid currently hitting front end web development",
-      "leadId": "sig_7ac3ed3ce1b8",
-      "memberIds": [
-        "sig_7ac3ed3ce1b8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-03T19:17:24Z",
-      "latestAt": "2026-09-03T19:17:24Z"
-    },
-    {
       "id": "clu_0ffdd23d6aa3",
       "title": "Founding Creative Engineer – Gooseworks (YC W23) Is Hiring",
       "leadId": "sig_8460051efb86",
@@ -3270,7 +3431,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.78,
+      "novelty": 0.79,
       "firstSeenAt": "2026-09-03T17:00:16Z",
       "latestAt": "2026-09-03T17:00:16Z"
     },
@@ -3304,7 +3465,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.75,
+      "novelty": 0.8,
       "firstSeenAt": "2026-09-03T12:00:52Z",
       "latestAt": "2026-09-03T12:00:52Z"
     },
@@ -3338,7 +3499,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-09-02T21:00:04Z",
       "latestAt": "2026-09-02T21:00:04Z"
     },
@@ -3474,9 +3635,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.67,
+      "novelty": 0.83,
       "firstSeenAt": "2026-09-02T08:43:49Z",
       "latestAt": "2026-09-02T08:43:49Z"
+    },
+    {
+      "id": "clu_3c7dd90a8e6b",
+      "title": "A PCB business card with a batteryless LED, powered by the phone that taps it",
+      "leadId": "sig_4002301c6f8a",
+      "memberIds": [
+        "sig_4002301c6f8a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-01T20:46:03Z",
+      "latestAt": "2026-09-01T20:46:03Z"
     },
     {
       "id": "clu_ac58b0052151",
@@ -3491,77 +3669,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.75,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-01T17:00:14Z",
       "latestAt": "2026-09-01T17:00:14Z"
-    },
-    {
-      "id": "clu_afd6b7885a51",
-      "title": "Higher Multipoles of the Cow",
-      "leadId": "sig_0be6891f63e1",
-      "memberIds": [
-        "sig_0be6891f63e1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-01T09:27:19Z",
-      "latestAt": "2026-09-01T09:27:19Z"
-    },
-    {
-      "id": "clu_e197f4883eda",
-      "title": "CollectWise (YC F24) Is Hiring",
-      "leadId": "sig_458ded419cdf",
-      "memberIds": [
-        "sig_458ded419cdf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.71,
-      "firstSeenAt": "2026-09-01T07:01:49Z",
-      "latestAt": "2026-09-01T07:01:49Z"
-    },
-    {
-      "id": "clu_df3b608ab697",
-      "title": "Autonomous (YC F25) is hiring engineers",
-      "leadId": "sig_c58e38e5375b",
-      "memberIds": [
-        "sig_c58e38e5375b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T21:00:09Z",
-      "latestAt": "2026-08-31T21:00:09Z"
-    },
-    {
-      "id": "clu_f20131694f5d",
-      "title": "GLP-1s Are Being Linked to Fewer Serious Infections, Including TB",
-      "leadId": "sig_2ecebaec2188",
-      "memberIds": [
-        "sig_2ecebaec2188"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-03T22:37:31Z",
-      "latestAt": "2026-09-03T22:37:31Z"
     },
     {
       "id": "clu_3078998a909a",
@@ -3661,7 +3771,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.75,
+      "novelty": 0.86,
       "firstSeenAt": "2026-09-02T13:03:01Z",
       "latestAt": "2026-09-02T13:03:01Z"
     },
@@ -3746,7 +3856,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-01T15:33:13Z",
       "latestAt": "2026-09-01T15:33:13Z"
     },
@@ -3766,23 +3876,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-01T13:17:13Z",
       "latestAt": "2026-09-01T13:17:13Z"
-    },
-    {
-      "id": "clu_ed6d1951e8ea",
-      "title": "Discontinuation of third level domain registrations for the .name TLD [pdf]",
-      "leadId": "sig_dc1ae7b8a5a0",
-      "memberIds": [
-        "sig_dc1ae7b8a5a0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-08-31T23:24:54Z",
-      "latestAt": "2026-08-31T23:24:54Z"
     },
     {
       "id": "clu_23418c00cc02",
@@ -3921,11 +4014,11 @@
       "latestAt": "2026-09-01T21:19:10Z"
     },
     {
-      "id": "clu_3c7dd90a8e6b",
-      "title": "A PCB business card with a batteryless LED, powered by the phone that taps it",
-      "leadId": "sig_4002301c6f8a",
+      "id": "clu_c657e823baa7",
+      "title": "Virtual Threads for a scripting language in Java 8 without Loom",
+      "leadId": "sig_bed1a5302d8b",
       "memberIds": [
-        "sig_4002301c6f8a"
+        "sig_bed1a5302d8b"
       ],
       "tags": [],
       "sources": [
@@ -3933,9 +4026,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-01T20:46:03Z",
-      "latestAt": "2026-09-01T20:46:03Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-01T14:36:58Z",
+      "latestAt": "2026-09-01T14:36:58Z"
     },
     {
       "id": "clu_92fbd58f8324",
@@ -3955,21 +4048,38 @@
       "latestAt": "2026-09-01T14:19:30Z"
     },
     {
-      "id": "clu_d33be071723e",
-      "title": "Top Web Design Styles of 1993",
-      "leadId": "sig_805e31c30481",
+      "id": "clu_5782d6cc1605",
+      "title": "From Hookswitch to Grave",
+      "leadId": "sig_684dea266b7e",
       "memberIds": [
-        "sig_805e31c30481"
+        "sig_684dea266b7e"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-08-31T23:35:04Z",
-      "latestAt": "2026-08-31T23:35:04Z"
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-04T02:40:12Z",
+      "latestAt": "2026-09-04T02:40:12Z"
+    },
+    {
+      "id": "clu_edd6eadab622",
+      "title": "Show HN: Reactor Atlas",
+      "leadId": "sig_347f6cbcea6e",
+      "memberIds": [
+        "sig_347f6cbcea6e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-03T12:33:01Z",
+      "latestAt": "2026-09-03T12:33:01Z"
     },
     {
       "id": "clu_72ea2bb41621",
@@ -4091,23 +4201,6 @@
       "latestAt": "2026-09-01T12:33:48Z"
     },
     {
-      "id": "clu_cbae64a2ef76",
-      "title": "How we configured OpenTelemetry logs in Rails",
-      "leadId": "sig_fde9b6f38cbb",
-      "memberIds": [
-        "sig_fde9b6f38cbb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-08-31T21:12:22Z",
-      "latestAt": "2026-08-31T21:12:22Z"
-    },
-    {
       "id": "clu_c774c6fa1397",
       "title": "The American Worker vs. the Most Qualified",
       "leadId": "sig_9c3af5bd4530",
@@ -4142,23 +4235,6 @@
       "latestAt": "2026-09-02T18:11:22Z"
     },
     {
-      "id": "clu_02d82d9aed3e",
-      "title": "New type of dice guarantees no tie when deciding who goes first",
-      "leadId": "sig_af57622d2583",
-      "memberIds": [
-        "sig_af57622d2583"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-02T01:50:11Z",
-      "latestAt": "2026-09-02T01:50:11Z"
-    },
-    {
       "id": "clu_07062960e61f",
       "title": "Usbsid-Pico: Bridging Real Commodore 64 Sound to Modern USB",
       "leadId": "sig_9acf5045368d",
@@ -4188,7 +4264,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.88,
+      "novelty": 0.83,
       "firstSeenAt": "2026-09-03T14:37:21Z",
       "latestAt": "2026-09-03T14:37:21Z"
     },
@@ -4290,7 +4366,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-02T19:01:17Z",
       "latestAt": "2026-09-02T19:01:17Z"
     },
@@ -4310,23 +4386,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-01T14:28:24Z",
       "latestAt": "2026-09-01T14:28:24Z"
-    },
-    {
-      "id": "clu_de6e05363e89",
-      "title": "Vermell – Minimal, dependency-free C++ web framework using epoll",
-      "leadId": "sig_343ca1f87138",
-      "memberIds": [
-        "sig_343ca1f87138"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-01T04:56:11Z",
-      "latestAt": "2026-09-01T04:56:11Z"
     }
   ]
 }
