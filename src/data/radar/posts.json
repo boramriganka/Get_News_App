@@ -1,6 +1,191 @@
 {
-  "updatedAt": "2026-09-05T18:11:45.216Z",
+  "updatedAt": "2026-09-05T21:08:58.520Z",
   "items": [
+    {
+      "id": "post_1bdf71e1dcee",
+      "type": "signal",
+      "title": "Actively exploited sandbox RCE in all Chromium versions",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Actively exploited sandbox RCE in all Chromium versions",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85046",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Actively exploited sandbox RCE in all Chromium versions",
+          "url": "https://news.ycombinator.com/item?id=49570669",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Actively exploited sandbox RCE in all Chromium versions”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (716 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Actively exploited sandbox RCE in all Chromium versions",
+              "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85046",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Actively exploited sandbox RCE in all Chromium versions",
+              "url": "https://news.ycombinator.com/item?id=49570669",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_db94874f43a3",
+      "createdAt": "2026-09-05T21:08:58.519Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"exploit\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_26c84f6cd957",
+      "type": "signal",
+      "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
+          "url": "https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: \"Next-token predictor\" is the wrong mental model for LLMs",
+          "url": "https://news.ycombinator.com/item?id=49567310",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “\"Next-token predictor\" is the wrong mental model for LLMs”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (76 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
+              "url": "https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: \"Next-token predictor\" is the wrong mental model for LLMs",
+              "url": "https://news.ycombinator.com/item?id=49567310",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6a992f1ec3df",
+      "createdAt": "2026-09-05T21:08:58.519Z",
+      "publishedAt": "2026-09-05T21:08:58.519Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_54562ec2f5ae",
+      "type": "signal",
+      "title": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+          "url": "https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+          "url": "https://news.ycombinator.com/item?id=49562219",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: TERMy – A fast terminal assistant that does not use LLMs”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (155 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+              "url": "https://github.com/gioblu/NPC-Forge/blob/main/docs/development.md",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+              "url": "https://news.ycombinator.com/item?id=49562219",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_92c71852ff7e",
+      "createdAt": "2026-09-05T21:08:58.514Z",
+      "publishedAt": "2026-09-05T21:08:58.515Z",
+      "autoPublished": true
+    },
     {
       "id": "post_36cfd850c4e3",
       "type": "signal",
@@ -7125,168 +7310,6 @@
       "reviewReasons": [
         "mentions \"clinical\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_3491a6154e0b",
-      "type": "signal",
-      "title": "Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms",
-          "url": "https://arxiv.org/abs/2608.27409v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms",
-              "url": "https://arxiv.org/abs/2608.27409v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c74fb2b6cb99",
-      "createdAt": "2026-08-29T02:06:29.144Z",
-      "publishedAt": "2026-08-29T02:06:29.144Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c6745d7088bc",
-      "type": "signal",
-      "title": "How Language Models Organize and Structure Moral Knowledge",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "How Language Models Organize and Structure Moral Knowledge",
-          "url": "https://arxiv.org/abs/2608.27402v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “How Language Models Organize and Structure Moral Knowledge”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How Language Models Organize and Structure Moral Knowledge",
-              "url": "https://arxiv.org/abs/2608.27402v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c8c49899635d",
-      "createdAt": "2026-08-29T02:06:29.144Z",
-      "publishedAt": "2026-08-29T02:06:29.144Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8ce9ba206c95",
-      "type": "signal",
-      "title": "Boosting LLM Exploration via Weak-Model Guidance in RLVR",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Boosting LLM Exploration via Weak-Model Guidance in RLVR",
-          "url": "https://arxiv.org/abs/2608.27420v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Boosting LLM Exploration via Weak-Model Guidance in RLVR”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Boosting LLM Exploration via Weak-Model Guidance in RLVR",
-              "url": "https://arxiv.org/abs/2608.27420v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_dcd703663784",
-      "createdAt": "2026-08-29T02:06:29.139Z",
-      "publishedAt": "2026-08-29T02:06:29.140Z",
-      "autoPublished": true
     }
   ]
 }
