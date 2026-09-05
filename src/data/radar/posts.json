@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-09-04T23:58:09.956Z",
+  "updatedAt": "2026-09-05T04:17:14.239Z",
   "items": [
+    {
+      "id": "post_a4e75b3ef252",
+      "type": "signal",
+      "title": "Grep beats LSP? Why coding agents ignore your fancier tools",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Grep beats LSP? Why coding agents ignore your fancier tools",
+          "url": "https://www.agentconnect.md/blog/grep-beat-lsp-harness",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Grep beats LSP? Why coding agents ignore your fancier tools",
+          "url": "https://news.ycombinator.com/item?id=49560260",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Grep beats LSP? Why coding agents ignore your fancier tools”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (48 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Grep beats LSP? Why coding agents ignore your fancier tools",
+              "url": "https://www.agentconnect.md/blog/grep-beat-lsp-harness",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Grep beats LSP? Why coding agents ignore your fancier tools",
+              "url": "https://news.ycombinator.com/item?id=49560260",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f045d6e63645",
+      "createdAt": "2026-09-05T04:17:14.239Z",
+      "publishedAt": "2026-09-05T04:17:14.239Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_67a459025640",
+      "type": "signal",
+      "title": "Vue v3.6.0-rc.7",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.7",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.7",
+          "source": "Vue releases"
+        }
+      ],
+      "tags": [
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vue releases published “Vue v3.6.0-rc.7”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.7",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.7",
+              "source": "Vue releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c6273ee61c93",
+      "createdAt": "2026-09-05T04:17:14.238Z",
+      "publishedAt": "2026-09-05T04:17:14.239Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_39cb9f52d7ae",
+      "type": "signal",
+      "title": "Ask HN: Who is using MCP in production?",
+      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: Who is using MCP in production?",
+          "url": "https://news.ycombinator.com/item?id=49548600",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: Who is using MCP in production?”. The radar grouped this as a single-source story from Hacker News on the AI agents, AI papers beat. It is drawing attention on Hacker News (86 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: Who is using MCP in production?",
+              "url": "https://news.ycombinator.com/item?id=49548600",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_288759559fe8",
+      "createdAt": "2026-09-05T04:17:14.233Z",
+      "publishedAt": "2026-09-05T04:17:14.234Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4e48a1df88d1",
       "type": "signal",
@@ -7144,172 +7313,6 @@
       "clusterId": "clu_7343c8a565fc",
       "createdAt": "2026-08-27T09:31:24.491Z",
       "publishedAt": "2026-08-27T09:31:24.491Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8f47bee4c7fd",
-      "type": "signal",
-      "title": "Agentic Autoresearch for Cell-Edge Power Control: Radically Redefining the Researcher's Role",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Agentic Autoresearch for Cell-Edge Power Control: Radically Redefining the Researcher's Role",
-          "url": "https://arxiv.org/abs/2608.26093v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Agentic Autoresearch for Cell-Edge Power Control: Radically Redefining the Researcher's Role”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Agentic Autoresearch for Cell-Edge Power Control: Radically Redefining the Researcher's Role",
-              "url": "https://arxiv.org/abs/2608.26093v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1183ebfeab3b",
-      "createdAt": "2026-08-27T09:31:24.486Z",
-      "publishedAt": "2026-08-27T09:31:24.487Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_212845cd70b8",
-      "type": "signal",
-      "title": "Gemini 3.5 Transcribe now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Gemini 3.5 Transcribe now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gemini-3-5-transcribe-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Gemini 3.5 Transcribe now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Gemini 3.5 Transcribe now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gemini-3-5-transcribe-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8b79d82daa16",
-      "createdAt": "2026-08-26T23:23:43.768Z",
-      "publishedAt": "2026-08-26T23:23:43.769Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_898bc9bf5f99",
-      "type": "signal",
-      "title": "VMs won't contain cyber-capable agents",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "VMs won't contain cyber-capable agents",
-          "url": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: VMs won't contain cyber-capable agents",
-          "url": "https://news.ycombinator.com/item?id=49450188",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “VMs won't contain cyber-capable agents”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (72 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "VMs won't contain cyber-capable agents",
-              "url": "https://blog.trailofbits.com/2026/08/26/vms-wont-contain-cyber-capable-agents",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: VMs won't contain cyber-capable agents",
-              "url": "https://news.ycombinator.com/item?id=49450188",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3715f549352c",
-      "createdAt": "2026-08-26T19:14:23.933Z",
-      "publishedAt": "2026-08-26T19:14:23.935Z",
       "autoPublished": true
     }
   ]
