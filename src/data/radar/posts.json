@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-09-06T05:50:29.860Z",
+  "updatedAt": "2026-09-06T16:24:33.594Z",
   "items": [
+    {
+      "id": "post_004e0c43259b",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-06",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "OKF Agent Memory – Git-native persistent memory for AI coding agents",
+          "url": "https://github.com/okf-memory/okf-agent-memory",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT-6 Astra",
+          "url": "https://openai.com/index/gpt-6-astra",
+          "source": "Hacker News"
+        },
+        {
+          "title": "LLMs as a Cognitive Virus",
+          "url": "https://arxiv.org/abs/2609.03344",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Chrome again exempts Google from user site data settings",
+          "url": "https://lapcatsoftware.com/articles/2026/9/1.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Private German rocket makes history, reaches orbit from European soil",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/isar-aerospace-second-launch-norway-andoya-spaceport-spectrum-rocket",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Isar Aerospace reaches orbit and deploys payloads on second flight",
+          "url": "https://isaraerospace.com/press/history-for-european-spaceflight-isar-aerospace-reaches-orbit-and-deploys-payloads-on-second-flight",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "llm",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, Browser internals, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "OKF Agent Memory – Git-native persistent memory for AI coding agents — 1 source, importance 0.8, on the AI coding tools, AI agents beat.",
+            "GPT-6 Astra — 4 sources, importance 0.67, on the LLMs beat.",
+            "LLMs as a Cognitive Virus — 1 source, importance 0.65, on the LLMs beat.",
+            "Chrome again exempts Google from user site data settings — 1 source, importance 0.61, on the Browser internals beat.",
+            "Private German rocket makes history, reaches orbit from European soil — 1 source, importance 0.35, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OKF Agent Memory – Git-native persistent memory for AI coding agents",
+              "url": "https://github.com/okf-memory/okf-agent-memory",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT-6 Astra",
+              "url": "https://openai.com/index/gpt-6-astra",
+              "source": "Hacker News"
+            },
+            {
+              "title": "LLMs as a Cognitive Virus",
+              "url": "https://arxiv.org/abs/2609.03344",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Chrome again exempts Google from user site data settings",
+              "url": "https://lapcatsoftware.com/articles/2026/9/1.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Private German rocket makes history, reaches orbit from European soil",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/isar-aerospace-second-launch-norway-andoya-spaceport-spectrum-rocket",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Isar Aerospace reaches orbit and deploys payloads on second flight",
+              "url": "https://isaraerospace.com/press/history-for-european-spaceflight-isar-aerospace-reaches-orbit-and-deploys-payloads-on-second-flight",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-06",
+      "createdAt": "2026-09-06T16:24:33.592Z",
+      "publishedAt": "2026-09-06T16:24:33.594Z",
+      "autoPublished": true
+    },
     {
       "id": "post_138a08621f39",
       "type": "signal",
@@ -7233,69 +7347,6 @@
       "createdAt": "2026-08-29T21:40:44.536Z",
       "publishedAt": "2026-08-29T21:40:44.537Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_8dfd705edf52",
-      "type": "signal",
-      "title": "Our decision on Cursor following its acquisition by SpaceX",
-      "dek": "Signal note · 1 source · importance 0.66 · generated draft",
-      "sources": [
-        {
-          "title": "Our decision on Cursor following its acquisition by SpaceX",
-          "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Our decision on Cursor following its acquisition by SpaceX",
-          "url": "https://news.ycombinator.com/item?id=49486172",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Our decision on Cursor following its acquisition by SpaceX”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (632 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Our decision on Cursor following its acquisition by SpaceX",
-              "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Our decision on Cursor following its acquisition by SpaceX",
-              "url": "https://news.ycombinator.com/item?id=49486172",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e0e8a99bd830",
-      "createdAt": "2026-08-29T18:22:36.061Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"acquisition\" — claims like this need human verification"
-      ]
     }
   ]
 }
