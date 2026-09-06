@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-09-06T16:24:33.594Z",
+  "updatedAt": "2026-09-06T19:06:51.313Z",
   "items": [
+    {
+      "id": "post_d000d5931b04",
+      "type": "signal",
+      "title": "Recreating Minecraft Is Not a Benchmark",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "Recreating Minecraft Is Not a Benchmark",
+          "url": "https://kuber.studio/blog/Reflections/Recreating-Minecraft-is-Not-a-Benchmark",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Recreating Minecraft Is Not a Benchmark",
+          "url": "https://news.ycombinator.com/item?id=49587040",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Recreating Minecraft Is Not a Benchmark”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (8 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Recreating Minecraft Is Not a Benchmark",
+              "url": "https://kuber.studio/blog/Reflections/Recreating-Minecraft-is-Not-a-Benchmark",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Recreating Minecraft Is Not a Benchmark",
+              "url": "https://news.ycombinator.com/item?id=49587040",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b8a601a50ae7",
+      "createdAt": "2026-09-06T19:06:51.309Z",
+      "publishedAt": "2026-09-06T19:06:51.311Z",
+      "autoPublished": true
+    },
     {
       "id": "post_004e0c43259b",
       "type": "briefing",
@@ -7282,70 +7343,6 @@
       "clusterId": "clu_879aa1cf93e0",
       "createdAt": "2026-08-29T21:40:44.541Z",
       "publishedAt": "2026-08-29T21:40:44.541Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9a88c71c37b2",
-      "type": "signal",
-      "title": "Warp builds self-improving agents on Claude",
-      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
-      "sources": [
-        {
-          "title": "Warp builds self-improving agents on Claude",
-          "url": "https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Warp builds self-improving agents on Claude",
-          "url": "https://news.ycombinator.com/item?id=49492432",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Warp builds self-improving agents on Claude”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (24 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Warp builds self-improving agents on Claude",
-              "url": "https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Warp builds self-improving agents on Claude",
-              "url": "https://news.ycombinator.com/item?id=49492432",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6188a88bd4ab",
-      "createdAt": "2026-08-29T21:40:44.536Z",
-      "publishedAt": "2026-08-29T21:40:44.537Z",
       "autoPublished": true
     }
   ]
