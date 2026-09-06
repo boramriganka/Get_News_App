@@ -243,6 +243,31 @@ const Body = styled.div`
     margin: 3rem 0;
     max-width: 60ch;
   }
+
+  /* Diagrams and screenshots run wider than the prose measure */
+  figure {
+    margin: 3rem 0;
+  }
+
+  figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid ${({ theme }) => theme.border};
+    background: ${({ theme }) => theme.surface};
+  }
+
+  figcaption {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 1.5;
+    color: ${({ theme }) => theme.textSecondary};
+    margin-top: 0.85rem;
+    max-width: 66ch;
+  }
 `;
 
 const AuthorCard = styled.div`
@@ -358,6 +383,17 @@ const renderBlock = (block, i) => {
         <ul key={i}>
           {block.items.map((item, j) => <li key={j}>{item}</li>)}
         </ul>
+      );
+    case 'image':
+      return (
+        <figure key={i}>
+          <img
+            src={`${process.env.PUBLIC_URL || ''}${block.src}`}
+            alt={block.alt ?? block.caption ?? ''}
+            loading="lazy"
+          />
+          {block.caption && <figcaption>{block.caption}</figcaption>}
+        </figure>
       );
     default:
       return <p key={i}>{block.text}</p>;
