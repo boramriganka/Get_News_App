@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-09-07T10:10:23.553Z",
+  "updatedAt": "2026-09-07T16:24:39.264Z",
   "items": [
+    {
+      "id": "post_d600ce2972ae",
+      "type": "signal",
+      "title": "Vite v8.3.0-beta.1",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Vite v8.3.0-beta.1",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.1",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite v8.3.0-beta.1”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.0-beta.1",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.1",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f3f62fa5c285",
+      "createdAt": "2026-09-07T16:24:39.259Z",
+      "publishedAt": "2026-09-07T16:24:39.260Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7aae83cf1189",
       "type": "signal",
@@ -7288,67 +7342,6 @@
       "digestDate": "2026-08-30",
       "createdAt": "2026-08-30T17:44:43.133Z",
       "publishedAt": "2026-08-30T17:44:43.134Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_da6d82d6908a",
-      "type": "signal",
-      "title": "Claude Session URL appended to commit messages and PR descriptions by default",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Claude Session URL appended to commit messages and PR descriptions by default",
-          "url": "https://github.com/anthropics/claude-code/issues/66504",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Claude Session URL appended to commit messages and PR descriptions by default",
-          "url": "https://news.ycombinator.com/item?id=49498201",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Claude Session URL appended to commit messages and PR descriptions by default”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (107 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude Session URL appended to commit messages and PR descriptions by default",
-              "url": "https://github.com/anthropics/claude-code/issues/66504",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Claude Session URL appended to commit messages and PR descriptions by default",
-              "url": "https://news.ycombinator.com/item?id=49498201",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_11638879a86b",
-      "createdAt": "2026-08-30T17:22:56.650Z",
-      "publishedAt": "2026-08-30T17:22:56.651Z",
       "autoPublished": true
     }
   ]
