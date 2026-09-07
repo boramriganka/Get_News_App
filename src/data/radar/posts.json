@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-09-07T16:24:39.264Z",
+  "updatedAt": "2026-09-07T18:21:35.978Z",
   "items": [
+    {
+      "id": "post_486c4c97b4e8",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-07",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.3.0-beta.1",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.1",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Coop – Isolated VM Environments for Running Claude Code and Codex",
+          "url": "https://github.com/trailofbits/coop",
+          "source": "Hacker News"
+        },
+        {
+          "title": "MathKernel: An evidence-aware multi-engine mathematics kernel and MCP server",
+          "url": "https://github.com/Staatsgeheim/MathKernel",
+          "source": "Hacker News"
+        },
+        {
+          "title": "It took a year to ship WebAssembly in Anubis",
+          "url": "https://anubis.techaro.lol/blog/2026/anubis-wasm",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Harnessing the Universal Geometry of Embeddings",
+          "url": "https://arxiv.org/abs/2505.12540",
+          "source": "Hacker News"
+        },
+        {
+          "title": "LG smart TVs caught logging audio with screen off and snooping on local devices",
+          "url": "https://www.notebookcheck.net/LG-smart-TVs-caught-logging-audio-with-screen-off-and-snooping-on-local-devices.1391214.0.html",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "ai-coding",
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 47 signals from 2 sources in the last 24 hours. The strongest activity sits on the Browser internals, Developer productivity, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.3.0-beta.1 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Coop – Isolated VM Environments for Running Claude Code and Codex — 1 source, importance 0.75, on the AI coding tools, LLMs beat.",
+            "MathKernel: An evidence-aware multi-engine mathematics kernel and MCP server — 1 source, importance 0.6, on the AI agents beat.",
+            "It took a year to ship WebAssembly in Anubis — 1 source, importance 0.6, on the Browser internals beat.",
+            "Harnessing the Universal Geometry of Embeddings — 1 source, importance 0.6, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.0-beta.1",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0-beta.1",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Coop – Isolated VM Environments for Running Claude Code and Codex",
+              "url": "https://github.com/trailofbits/coop",
+              "source": "Hacker News"
+            },
+            {
+              "title": "MathKernel: An evidence-aware multi-engine mathematics kernel and MCP server",
+              "url": "https://github.com/Staatsgeheim/MathKernel",
+              "source": "Hacker News"
+            },
+            {
+              "title": "It took a year to ship WebAssembly in Anubis",
+              "url": "https://anubis.techaro.lol/blog/2026/anubis-wasm",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Harnessing the Universal Geometry of Embeddings",
+              "url": "https://arxiv.org/abs/2505.12540",
+              "source": "Hacker News"
+            },
+            {
+              "title": "LG smart TVs caught logging audio with screen off and snooping on local devices",
+              "url": "https://www.notebookcheck.net/LG-smart-TVs-caught-logging-audio-with-screen-off-and-snooping-on-local-devices.1391214.0.html",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-07",
+      "createdAt": "2026-09-07T18:21:35.977Z",
+      "publishedAt": "2026-09-07T18:21:35.978Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d600ce2972ae",
       "type": "signal",
@@ -7231,117 +7347,6 @@
       "clusterId": "clu_a8b34711f79e",
       "createdAt": "2026-08-30T23:25:39.998Z",
       "publishedAt": "2026-08-30T23:25:39.999Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b4fe25c11b1c",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-30",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Warp builds self-improving agents on Claude",
-          "url": "https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Claude Session URL appended to commit messages and PR descriptions by default",
-          "url": "https://github.com/anthropics/claude-code/issues/66504",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Domain-Driven Agents",
-          "url": "https://coldtake.dev/blog/domain-driven-agents",
-          "source": "Hacker News"
-        },
-        {
-          "title": "The Rise and Fall of Agent Civilizations",
-          "url": "https://www.dwarkesh.com/p/openai-huggingface",
-          "source": "Hacker News"
-        },
-        {
-          "title": "California lawmakers unanimously pass Linux exemption from age-verification law",
-          "url": "https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Bug Blindness",
-          "url": "https://danluu.com/bug-blind",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 44 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Warp builds self-improving agents on Claude — 1 source, importance 0.78, on the LLMs, AI agents beat.",
-            "Claude Session URL appended to commit messages and PR descriptions by default — 1 source, importance 0.62, on the LLMs beat.",
-            "Domain-Driven Agents — 1 source, importance 0.62, on the AI agents beat.",
-            "The Rise and Fall of Agent Civilizations — 1 source, importance 0.6, on the AI agents beat.",
-            "California lawmakers unanimously pass Linux exemption from age-verification law — 1 source, importance 0.35, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Warp builds self-improving agents on Claude",
-              "url": "https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Claude Session URL appended to commit messages and PR descriptions by default",
-              "url": "https://github.com/anthropics/claude-code/issues/66504",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Domain-Driven Agents",
-              "url": "https://coldtake.dev/blog/domain-driven-agents",
-              "source": "Hacker News"
-            },
-            {
-              "title": "The Rise and Fall of Agent Civilizations",
-              "url": "https://www.dwarkesh.com/p/openai-huggingface",
-              "source": "Hacker News"
-            },
-            {
-              "title": "California lawmakers unanimously pass Linux exemption from age-verification law",
-              "url": "https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Bug Blindness",
-              "url": "https://danluu.com/bug-blind",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-30",
-      "createdAt": "2026-08-30T17:44:43.133Z",
-      "publishedAt": "2026-08-30T17:44:43.134Z",
       "autoPublished": true
     }
   ]
