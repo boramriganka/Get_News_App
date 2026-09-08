@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-09-08T14:27:04.412Z",
+  "updatedAt": "2026-09-08T17:25:26.624Z",
   "items": [
+    {
+      "id": "post_89973e1ad83c",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-08",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Multi-Agents LLM Financial Trading Framework",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The VMs Powering Mobile Agents (Instinct, Claude Code)",
+          "url": "https://rohanadwankar.github.io/posts/platforms.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Mistral raises €3B",
+          "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier",
+          "source": "Hacker News"
+        },
+        {
+          "title": "How well do agents use test/verification techniques?",
+          "url": "https://danluu.com/agentic-testing",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Antiquated HTML Snippets and Artefacts",
+          "url": "https://vale.rocks/posts/html-relics",
+          "source": "Hacker News"
+        },
+        {
+          "title": "PISA 2025 Students' reading and mathematics performance declined across the OECD",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-coding",
+        "web-platform",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 33 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Frontend performance beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Multi-Agents LLM Financial Trading Framework — 1 source, importance 0.81, on the LLMs, AI agents beat.",
+            "The VMs Powering Mobile Agents (Instinct, Claude Code) — 1 source, importance 0.79, on the AI coding tools, LLMs beat.",
+            "Mistral raises €3B — 1 source, importance 0.66, on the LLMs beat.",
+            "How well do agents use test/verification techniques? — 1 source, importance 0.63, on the AI agents beat.",
+            "Antiquated HTML Snippets and Artefacts — 1 source, importance 0.58, on the Web platform beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Multi-Agents LLM Financial Trading Framework",
+              "url": "https://github.com/TauricResearch/TradingAgents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The VMs Powering Mobile Agents (Instinct, Claude Code)",
+              "url": "https://rohanadwankar.github.io/posts/platforms.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Mistral raises €3B",
+              "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier",
+              "source": "Hacker News"
+            },
+            {
+              "title": "How well do agents use test/verification techniques?",
+              "url": "https://danluu.com/agentic-testing",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Antiquated HTML Snippets and Artefacts",
+              "url": "https://vale.rocks/posts/html-relics",
+              "source": "Hacker News"
+            },
+            {
+              "title": "PISA 2025 Students' reading and mathematics performance declined across the OECD",
+              "url": "https://www.oecd.org/en/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-08",
+      "createdAt": "2026-09-08T17:25:26.623Z",
+      "publishedAt": "2026-09-08T17:25:26.624Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f3e8c186e7e4",
       "type": "signal",
@@ -7239,67 +7354,6 @@
       "clusterId": "clu_768ac717dc4f",
       "createdAt": "2026-09-01T04:57:44.502Z",
       "publishedAt": "2026-09-01T04:57:44.503Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_adbc09dc8d7a",
-      "type": "signal",
-      "title": "A walkable ASCII cyberpunk city in one HTML file [video]",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "A walkable ASCII cyberpunk city in one HTML file [video]",
-          "url": "https://www.youtube.com/watch?v=3YtygAx_C6A",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: A walkable ASCII cyberpunk city in one HTML file [video]",
-          "url": "https://news.ycombinator.com/item?id=49512975",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “A walkable ASCII cyberpunk city in one HTML file [video]”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (106 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check Baseline/interop status before shipping reliance on the new capability."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A walkable ASCII cyberpunk city in one HTML file [video]",
-              "url": "https://www.youtube.com/watch?v=3YtygAx_C6A",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: A walkable ASCII cyberpunk city in one HTML file [video]",
-              "url": "https://news.ycombinator.com/item?id=49512975",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d6ed1462392c",
-      "createdAt": "2026-08-31T23:46:23.433Z",
-      "publishedAt": "2026-08-31T23:46:23.433Z",
       "autoPublished": true
     }
   ]
