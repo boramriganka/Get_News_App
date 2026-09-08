@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-07T23:46:08.351Z",
+  "updatedAt": "2026-09-08T04:13:54.083Z",
   "items": [
     {
       "id": "clu_f3f62fa5c285",
@@ -78,7 +78,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-09-04T17:44:52.000Z",
       "latestAt": "2026-09-04T17:44:52.000Z"
     },
@@ -219,7 +219,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 0.95,
       "firstSeenAt": "2026-09-04T17:08:50.000Z",
       "latestAt": "2026-09-04T17:08:50.000Z"
     },
@@ -280,7 +280,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-04T16:38:39.000Z",
       "latestAt": "2026-09-04T16:38:39.000Z"
     },
@@ -343,86 +343,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-03T17:59:43.000Z",
       "latestAt": "2026-09-03T17:59:43.000Z"
-    },
-    {
-      "id": "clu_b7a67b3b479f",
-      "title": "Legibility is Not Interpretability: Comparing Judged and Actual Importance in Chain-Of-Thought Reasoning",
-      "leadId": "sig_ca41ad6246e0",
-      "memberIds": [
-        "sig_ca41ad6246e0"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:59:08.000Z",
-      "latestAt": "2026-09-03T17:59:08.000Z"
-    },
-    {
-      "id": "clu_bd46030240b9",
-      "title": "Seeing Before Synthesizing: VLM-Guided Transition Event Discovery for Weakly-Supervised Dense Video Captioning",
-      "leadId": "sig_f6db70375ea8",
-      "memberIds": [
-        "sig_f6db70375ea8"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:58:02.000Z",
-      "latestAt": "2026-09-03T17:58:02.000Z"
-    },
-    {
-      "id": "clu_ed12d072c308",
-      "title": "Knowledge Acquisition During Pre-training? Large Language Models Learn Better With Auxiliary Views",
-      "leadId": "sig_c37d8ce798e1",
-      "memberIds": [
-        "sig_c37d8ce798e1"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-09-03T17:57:02.000Z",
-      "latestAt": "2026-09-03T17:57:02.000Z"
-    },
-    {
-      "id": "clu_f0b604278de9",
-      "title": "Rethinking On-Policy Distillation of Large Language Models II: One Training Example",
-      "leadId": "sig_5208647c122f",
-      "memberIds": [
-        "sig_5208647c122f"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:54:38.000Z",
-      "latestAt": "2026-09-03T17:54:38.000Z"
     },
     {
       "id": "clu_b02300fc567f",
@@ -578,7 +498,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.79,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-04T17:59:00.000Z",
       "latestAt": "2026-09-04T17:59:00.000Z"
     },
@@ -597,7 +517,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-04T17:52:37.000Z",
       "latestAt": "2026-09-04T17:52:37.000Z"
     },
@@ -787,104 +707,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-03T17:59:49.000Z",
       "latestAt": "2026-09-03T17:59:49.000Z"
-    },
-    {
-      "id": "clu_0ba2eba09e2f",
-      "title": "ESPO: Error-Structured Prompt Optimization via Diagnose, Diversify, and Stabilize",
-      "leadId": "sig_a3e5ba214a98",
-      "memberIds": [
-        "sig_a3e5ba214a98"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:59:37.000Z",
-      "latestAt": "2026-09-03T17:59:37.000Z"
-    },
-    {
-      "id": "clu_7835e7a4b008",
-      "title": "One Editor, Many Edits: A Unified Training-Free Framework for Diverse Video Editing",
-      "leadId": "sig_90451c2128ef",
-      "memberIds": [
-        "sig_90451c2128ef"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-03T17:59:01.000Z",
-      "latestAt": "2026-09-03T17:59:01.000Z"
-    },
-    {
-      "id": "clu_7940b706c709",
-      "title": "Robust PAC Learning of Concurrent Stochastic Games",
-      "leadId": "sig_89ddc0e0c7bd",
-      "memberIds": [
-        "sig_89ddc0e0c7bd"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:58:57.000Z",
-      "latestAt": "2026-09-03T17:58:57.000Z"
-    },
-    {
-      "id": "clu_da1fa49524f8",
-      "title": "A Computationally Feasible Framework for Causal Probabilistic Explanation",
-      "leadId": "sig_82352cccbcbc",
-      "memberIds": [
-        "sig_82352cccbcbc"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:55:43.000Z",
-      "latestAt": "2026-09-03T17:55:43.000Z"
-    },
-    {
-      "id": "clu_943ddb0b57fe",
-      "title": "Last Translation Benchmark",
-      "leadId": "sig_3ae7949a8227",
-      "memberIds": [
-        "sig_3ae7949a8227"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:54:45.000Z",
-      "latestAt": "2026-09-03T17:54:45.000Z"
     },
     {
       "id": "clu_79bdb7242b65",
@@ -1056,7 +881,7 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-05T10:32:09Z",
       "latestAt": "2026-09-05T10:32:09Z"
     },
@@ -1170,7 +995,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.8,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-06T14:52:07Z",
       "latestAt": "2026-09-06T14:52:07Z"
     },
@@ -1189,7 +1014,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-09-04T17:12:22Z",
       "latestAt": "2026-09-04T17:12:22Z"
     },
@@ -1246,7 +1071,7 @@
       ],
       "size": 1,
       "importance": 0.54,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-09-03T19:38:46Z",
       "latestAt": "2026-09-03T19:38:46Z"
     },
@@ -1336,6 +1161,23 @@
       "latestAt": "2026-09-06T13:02:41Z"
     },
     {
+      "id": "clu_151bb41afdf5",
+      "title": "216M Spy TVs – The LG Smart TV Problem [video]",
+      "leadId": "sig_3c1210e180f9",
+      "memberIds": [
+        "sig_3c1210e180f9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-07T00:22:04Z",
+      "latestAt": "2026-09-07T00:22:04Z"
+    },
+    {
       "id": "clu_466a54bd9992",
       "title": "A/I shuts down – Stay human",
       "leadId": "sig_7737bba1b986",
@@ -1365,7 +1207,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-06T14:08:59Z",
       "latestAt": "2026-09-06T14:08:59Z"
     },
@@ -1467,7 +1309,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-05T00:04:16Z",
       "latestAt": "2026-09-05T00:04:16Z"
     },
@@ -1485,7 +1327,7 @@
       ],
       "size": 2,
       "importance": 0.35,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-09-04T18:42:56Z",
       "latestAt": "2026-09-04T18:57:32Z"
     },
@@ -1539,23 +1381,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-07T13:00:48Z",
       "latestAt": "2026-09-07T13:00:48Z"
-    },
-    {
-      "id": "clu_151bb41afdf5",
-      "title": "216M Spy TVs – The LG Smart TV Problem [video]",
-      "leadId": "sig_3c1210e180f9",
-      "memberIds": [
-        "sig_3c1210e180f9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-07T00:22:04Z",
-      "latestAt": "2026-09-07T00:22:04Z"
     },
     {
       "id": "clu_778ccf1ec5a8",
@@ -1757,7 +1582,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 1,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-04T16:46:59Z",
       "latestAt": "2026-09-04T16:46:59Z"
     },
@@ -1811,6 +1636,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-04T06:47:51Z",
       "latestAt": "2026-09-04T06:47:51Z"
+    },
+    {
+      "id": "clu_1c04cbc5505e",
+      "title": "Watch Los Angeles get built, one building at a time (1880–2026)",
+      "leadId": "sig_7fff97f49ed9",
+      "memberIds": [
+        "sig_7fff97f49ed9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-07T18:52:06Z",
+      "latestAt": "2026-09-07T18:52:06Z"
     },
     {
       "id": "clu_78fc1321cf03",
@@ -1927,7 +1769,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-05T16:45:02Z",
       "latestAt": "2026-09-05T16:45:02Z"
     },
@@ -2046,7 +1888,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-04T15:33:45Z",
       "latestAt": "2026-09-04T15:33:45Z"
     },
@@ -2068,11 +1910,28 @@
       "latestAt": "2026-09-04T12:50:29Z"
     },
     {
-      "id": "clu_1c04cbc5505e",
-      "title": "Watch Los Angeles get built, one building at a time (1880–2026)",
-      "leadId": "sig_7fff97f49ed9",
+      "id": "clu_8a7323163070",
+      "title": "Simple Is Not Small",
+      "leadId": "sig_fe8b88bd142a",
       "memberIds": [
-        "sig_7fff97f49ed9"
+        "sig_fe8b88bd142a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-03T23:47:28Z",
+      "latestAt": "2026-09-03T23:47:28Z"
+    },
+    {
+      "id": "clu_2e9430c1ab7d",
+      "title": "Jellyfin 12.0",
+      "leadId": "sig_1451192dde04",
+      "memberIds": [
+        "sig_1451192dde04"
       ],
       "tags": [],
       "sources": [
@@ -2080,9 +1939,77 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-09-07T18:52:06Z",
-      "latestAt": "2026-09-07T18:52:06Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-09-08T01:56:35Z",
+      "latestAt": "2026-09-08T01:56:35Z"
+    },
+    {
+      "id": "clu_4913882f5b8d",
+      "title": "I've factored the RSA keys of a Certificate Authority from the 90s",
+      "leadId": "sig_7dca434f16ba",
+      "memberIds": [
+        "sig_7dca434f16ba"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-08T01:16:59Z",
+      "latestAt": "2026-09-08T01:16:59Z"
+    },
+    {
+      "id": "clu_401555250cd7",
+      "title": "TALA Is Open-Source",
+      "leadId": "sig_0859f97a65cc",
+      "memberIds": [
+        "sig_0859f97a65cc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-07T23:37:42Z",
+      "latestAt": "2026-09-07T23:37:42Z"
+    },
+    {
+      "id": "clu_3b2d957a66d2",
+      "title": "Show HN: Stuxnet – A reconstructed source code of the infamous cyber-weapon",
+      "leadId": "sig_8b5f7f93181f",
+      "memberIds": [
+        "sig_8b5f7f93181f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-07T22:12:38Z",
+      "latestAt": "2026-09-07T22:12:38Z"
+    },
+    {
+      "id": "clu_4f9850c0912a",
+      "title": "Leaving VMware just got harder after Broadcom pulled VDDK downloads",
+      "leadId": "sig_9c426e651f7e",
+      "memberIds": [
+        "sig_9c426e651f7e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-07T20:32:55Z",
+      "latestAt": "2026-09-07T20:32:55Z"
     },
     {
       "id": "clu_b309a942b242",
@@ -2204,6 +2131,23 @@
       "latestAt": "2026-09-06T14:08:59Z"
     },
     {
+      "id": "clu_3104bc3bfafb",
+      "title": "Icy Moons Are Ocean Worlds",
+      "leadId": "sig_a7bae0d3d5c0",
+      "memberIds": [
+        "sig_a7bae0d3d5c0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-06T13:07:52Z",
+      "latestAt": "2026-09-06T13:07:52Z"
+    },
+    {
       "id": "clu_068ab8dde097",
       "title": "AI, Tools and Transformation",
       "leadId": "sig_bbc054e1f15a",
@@ -2253,6 +2197,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-05T13:19:42Z",
       "latestAt": "2026-09-05T13:19:42Z"
+    },
+    {
+      "id": "clu_b5db845957ac",
+      "title": "Trusting-Trust Attack against an Entire Linux Distribution",
+      "leadId": "sig_b5638f4ce3a9",
+      "memberIds": [
+        "sig_b5638f4ce3a9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-05T11:25:18Z",
+      "latestAt": "2026-09-05T11:25:18Z"
     },
     {
       "id": "clu_f316cc1f0084",
@@ -2306,6 +2267,23 @@
       "latestAt": "2026-09-04T22:47:04Z"
     },
     {
+      "id": "clu_fe47f0315701",
+      "title": "Scientists observe Einstein's gravity in the quantum world",
+      "leadId": "sig_e00216e6c532",
+      "memberIds": [
+        "sig_e00216e6c532"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-04T20:28:52Z",
+      "latestAt": "2026-09-04T20:28:52Z"
+    },
+    {
       "id": "clu_410b7c121f15",
       "title": "deSEC – Free Secure DNS",
       "leadId": "sig_099fc7309852",
@@ -2340,11 +2318,11 @@
       "latestAt": "2026-09-04T12:43:49Z"
     },
     {
-      "id": "clu_8a7323163070",
-      "title": "Simple Is Not Small",
-      "leadId": "sig_fe8b88bd142a",
+      "id": "clu_928223d9bdeb",
+      "title": "Decoding the NEC V20 Microcode",
+      "leadId": "sig_64d66bdde550",
       "memberIds": [
-        "sig_fe8b88bd142a"
+        "sig_64d66bdde550"
       ],
       "tags": [],
       "sources": [
@@ -2353,8 +2331,8 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-09-03T23:47:28Z",
-      "latestAt": "2026-09-03T23:47:28Z"
+      "firstSeenAt": "2026-09-04T05:53:38Z",
+      "latestAt": "2026-09-04T05:53:38Z"
     },
     {
       "id": "clu_b0fea5affc32",
@@ -2527,23 +2505,6 @@
       "latestAt": "2026-09-06T15:44:24Z"
     },
     {
-      "id": "clu_3104bc3bfafb",
-      "title": "Icy Moons Are Ocean Worlds",
-      "leadId": "sig_a7bae0d3d5c0",
-      "memberIds": [
-        "sig_a7bae0d3d5c0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-06T13:07:52Z",
-      "latestAt": "2026-09-06T13:07:52Z"
-    },
-    {
       "id": "clu_ca173f5e20bc",
       "title": "I Changed My License",
       "leadId": "sig_6e2b5b86816b",
@@ -2556,7 +2517,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-06T10:39:44Z",
       "latestAt": "2026-09-06T10:39:44Z"
     },
@@ -2629,23 +2590,6 @@
       "latestAt": "2026-09-05T16:14:34Z"
     },
     {
-      "id": "clu_b5db845957ac",
-      "title": "Trusting-Trust Attack against an Entire Linux Distribution",
-      "leadId": "sig_b5638f4ce3a9",
-      "memberIds": [
-        "sig_b5638f4ce3a9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-05T11:25:18Z",
-      "latestAt": "2026-09-05T11:25:18Z"
-    },
-    {
       "id": "clu_7abc447b0b09",
       "title": "Can guitar frets perform multiplication?",
       "leadId": "sig_73272e32a8d0",
@@ -2661,23 +2605,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-09-04T22:40:30Z",
       "latestAt": "2026-09-04T22:40:30Z"
-    },
-    {
-      "id": "clu_fe47f0315701",
-      "title": "Scientists observe Einstein's gravity in the quantum world",
-      "leadId": "sig_e00216e6c532",
-      "memberIds": [
-        "sig_e00216e6c532"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-04T20:28:52Z",
-      "latestAt": "2026-09-04T20:28:52Z"
     },
     {
       "id": "clu_2b0f341cc121",
@@ -2765,23 +2692,6 @@
       "latestAt": "2026-09-04T12:42:08Z"
     },
     {
-      "id": "clu_928223d9bdeb",
-      "title": "Decoding the NEC V20 Microcode",
-      "leadId": "sig_64d66bdde550",
-      "memberIds": [
-        "sig_64d66bdde550"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-04T05:53:38Z",
-      "latestAt": "2026-09-04T05:53:38Z"
-    },
-    {
       "id": "clu_775233cc956f",
       "title": "Project Xanadu: Even More Hindsight",
       "leadId": "sig_d71410b2ce99",
@@ -2816,11 +2726,11 @@
       "latestAt": "2026-09-03T22:37:31Z"
     },
     {
-      "id": "clu_4f9850c0912a",
-      "title": "Leaving VMware just got harder after Broadcom pulled VDDK downloads",
-      "leadId": "sig_9c426e651f7e",
+      "id": "clu_97d907d1f74f",
+      "title": "Emacs Bedrock 2.0",
+      "leadId": "sig_0ce44559a272",
       "memberIds": [
-        "sig_9c426e651f7e"
+        "sig_0ce44559a272"
       ],
       "tags": [],
       "sources": [
@@ -2828,9 +2738,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-07T20:32:55Z",
-      "latestAt": "2026-09-07T20:32:55Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-07T20:12:12Z",
+      "latestAt": "2026-09-07T20:12:12Z"
     },
     {
       "id": "clu_b515fd771c43",
@@ -3032,7 +2942,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-06T13:38:07Z",
       "latestAt": "2026-09-06T13:38:07Z"
     },
@@ -3190,6 +3100,23 @@
       "latestAt": "2026-09-04T20:20:07Z"
     },
     {
+      "id": "clu_f3c2a332d667",
+      "title": "Show HN: I built an aesthetically pleasing puzzle",
+      "leadId": "sig_c30feb76c3f6",
+      "memberIds": [
+        "sig_c30feb76c3f6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-04T18:14:44Z",
+      "latestAt": "2026-09-04T18:14:44Z"
+    },
+    {
       "id": "clu_24fd098bf764",
       "title": "Nobody Is Saying Why OpenAI and Anthropic Had Outages",
       "leadId": "sig_bffa60bfa788",
@@ -3326,6 +3253,23 @@
       "latestAt": "2026-09-04T02:54:16Z"
     },
     {
+      "id": "clu_4297d8f09245",
+      "title": "Interactive Tree of Life",
+      "leadId": "sig_b6bf3f5f4c0b",
+      "memberIds": [
+        "sig_b6bf3f5f4c0b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-04T00:40:06Z",
+      "latestAt": "2026-09-04T00:40:06Z"
+    },
+    {
       "id": "clu_83e918f36bbe",
       "title": "Tasklet (YC P26) Is Hiring a Customer Success Engineer",
       "leadId": "sig_3c1ae977ad99",
@@ -3341,23 +3285,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-03T21:01:10Z",
       "latestAt": "2026-09-03T21:01:10Z"
-    },
-    {
-      "id": "clu_6320e5c1836b",
-      "title": "How to bring up the Linux Kernel on a new platform",
-      "leadId": "sig_68e5eb32fe87",
-      "memberIds": [
-        "sig_68e5eb32fe87"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-03T17:57:49Z",
-      "latestAt": "2026-09-03T17:57:49Z"
     },
     {
       "id": "clu_b94dfba391c5",
@@ -3392,6 +3319,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-09-07T21:18:15Z",
       "latestAt": "2026-09-07T21:18:15Z"
+    },
+    {
+      "id": "clu_f77f9e2e2965",
+      "title": "Macbeth and His Problems",
+      "leadId": "sig_2a18c9477084",
+      "memberIds": [
+        "sig_2a18c9477084"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-07T20:34:32Z",
+      "latestAt": "2026-09-07T20:34:32Z"
     },
     {
       "id": "clu_ffde203e8fe8",
@@ -3615,11 +3559,11 @@
       "latestAt": "2026-09-04T07:17:00Z"
     },
     {
-      "id": "clu_4297d8f09245",
-      "title": "Interactive Tree of Life",
-      "leadId": "sig_b6bf3f5f4c0b",
+      "id": "clu_321e52236b18",
+      "title": "John Margolies' photographs of roadside America",
+      "leadId": "sig_00d40493b137",
       "memberIds": [
-        "sig_b6bf3f5f4c0b"
+        "sig_00d40493b137"
       ],
       "tags": [],
       "sources": [
@@ -3628,8 +3572,8 @@
       "size": 1,
       "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-09-04T00:40:06Z",
-      "latestAt": "2026-09-04T00:40:06Z"
+      "firstSeenAt": "2026-09-04T04:57:22Z",
+      "latestAt": "2026-09-04T04:57:22Z"
     },
     {
       "id": "clu_0bf5a5b71ff2",
@@ -3666,11 +3610,11 @@
       "latestAt": "2026-09-03T19:10:02Z"
     },
     {
-      "id": "clu_f77f9e2e2965",
-      "title": "Macbeth and His Problems",
-      "leadId": "sig_2a18c9477084",
+      "id": "clu_626016b3643e",
+      "title": "Prompting Is Dead in 6 Months. Andrew Ng, Stanford [video]",
+      "leadId": "sig_baf573ee200d",
       "memberIds": [
-        "sig_2a18c9477084"
+        "sig_baf573ee200d"
       ],
       "tags": [],
       "sources": [
@@ -3678,9 +3622,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-07T20:34:32Z",
-      "latestAt": "2026-09-07T20:34:32Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-08T02:53:51Z",
+      "latestAt": "2026-09-08T02:53:51Z"
     },
     {
       "id": "clu_4dd54f789178",
@@ -3797,7 +3741,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-06T11:51:28Z",
       "latestAt": "2026-09-06T11:51:28Z"
     },
@@ -3904,23 +3848,6 @@
       "latestAt": "2026-09-04T21:16:16Z"
     },
     {
-      "id": "clu_f3c2a332d667",
-      "title": "Show HN: I built an aesthetically pleasing puzzle",
-      "leadId": "sig_c30feb76c3f6",
-      "memberIds": [
-        "sig_c30feb76c3f6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-09-04T18:14:44Z",
-      "latestAt": "2026-09-04T18:14:44Z"
-    },
-    {
       "id": "clu_58e93fdfb2b8",
       "title": "She Also Found It at the Movies",
       "leadId": "sig_c52a0ab0a6ea",
@@ -3970,23 +3897,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-03T19:33:17Z",
       "latestAt": "2026-09-03T19:33:17Z"
-    },
-    {
-      "id": "clu_3b2d957a66d2",
-      "title": "Show HN: Stuxnet – A reconstructed source code of the infamous cyber-weapon",
-      "leadId": "sig_8b5f7f93181f",
-      "memberIds": [
-        "sig_8b5f7f93181f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-09-07T22:12:38Z",
-      "latestAt": "2026-09-07T22:12:38Z"
     },
     {
       "id": "clu_198bbcdcffdb",
@@ -4057,6 +3967,23 @@
       "latestAt": "2026-09-06T21:05:21Z"
     },
     {
+      "id": "clu_55b10e33e2f8",
+      "title": "Catching Crumbs from the Table (2000)",
+      "leadId": "sig_aaa5ce7eacb0",
+      "memberIds": [
+        "sig_aaa5ce7eacb0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-06T07:15:10Z",
+      "latestAt": "2026-09-06T07:15:10Z"
+    },
+    {
       "id": "clu_30e01ce6c3e2",
       "title": "America's Two Largest School Districts Impose AI Moratoriums",
       "leadId": "sig_7b7e5871aea3",
@@ -4106,6 +4033,23 @@
       "novelty": 0.87,
       "firstSeenAt": "2026-09-05T13:11:14Z",
       "latestAt": "2026-09-05T13:11:14Z"
+    },
+    {
+      "id": "clu_cd100fd0f7ad",
+      "title": "Colorlight 5A-75B: A dive into a popular low-cost ECP5 (FPGA) development board",
+      "leadId": "sig_5af651fdd7db",
+      "memberIds": [
+        "sig_5af651fdd7db"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-04T13:05:31Z",
+      "latestAt": "2026-09-04T13:05:31Z"
     },
     {
       "id": "clu_1895bc30338d",
@@ -4159,11 +4103,11 @@
       "latestAt": "2026-09-06T12:41:59Z"
     },
     {
-      "id": "clu_55b10e33e2f8",
-      "title": "Catching Crumbs from the Table (2000)",
-      "leadId": "sig_aaa5ce7eacb0",
+      "id": "clu_8fb18769a950",
+      "title": "Everything is free now, so why not a floating orb in my IDE",
+      "leadId": "sig_d77f24342a0f",
       "memberIds": [
-        "sig_aaa5ce7eacb0"
+        "sig_d77f24342a0f"
       ],
       "tags": [],
       "sources": [
@@ -4171,9 +4115,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-06T07:15:10Z",
-      "latestAt": "2026-09-06T07:15:10Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-05T20:15:36Z",
+      "latestAt": "2026-09-05T20:15:36Z"
     },
     {
       "id": "clu_ab32994ae54b",
@@ -4191,6 +4135,23 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-09-05T20:14:25Z",
       "latestAt": "2026-09-05T20:14:25Z"
+    },
+    {
+      "id": "clu_74b3e7222dd0",
+      "title": "A Screensaver for LG's Spying Smart TVs",
+      "leadId": "sig_4fe783555b58",
+      "memberIds": [
+        "sig_4fe783555b58"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.7,
+      "firstSeenAt": "2026-09-08T03:20:44Z",
+      "latestAt": "2026-09-08T03:20:44Z"
     },
     {
       "id": "clu_21e74466da09",
@@ -4273,7 +4234,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.89,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-04T20:10:25Z",
       "latestAt": "2026-09-04T20:10:25Z"
     },
@@ -4293,6 +4254,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-04T10:08:02Z",
       "latestAt": "2026-09-04T10:08:02Z"
+    },
+    {
+      "id": "clu_88675c96a13e",
+      "title": "Show HN: NYC MapTap – Learn NYC neighborhoods (with subway routes when you miss)",
+      "leadId": "sig_18860aa69ebd",
+      "memberIds": [
+        "sig_18860aa69ebd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-08T02:36:47Z",
+      "latestAt": "2026-09-08T02:36:47Z"
     },
     {
       "id": "clu_d45832f30ac2",
@@ -4324,7 +4302,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-04T21:06:48Z",
       "latestAt": "2026-09-04T21:06:48Z"
     },
@@ -4341,7 +4319,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-03T22:26:46Z",
       "latestAt": "2026-09-03T22:26:46Z"
     }
