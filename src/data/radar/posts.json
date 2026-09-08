@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026-09-07T18:21:35.978Z",
+  "updatedAt": "2026-09-08T09:34:16.335Z",
   "items": [
+    {
+      "id": "post_beeffb7af626",
+      "type": "signal",
+      "title": "Mistral raises €3B",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Mistral raises €3B",
+          "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Mistral raises €3B",
+          "url": "https://news.ycombinator.com/item?id=49605767",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Mistral raises €3B”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (391 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mistral raises €3B",
+              "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Mistral raises €3B",
+              "url": "https://news.ycombinator.com/item?id=49605767",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d2b37e7c354a",
+      "createdAt": "2026-09-08T09:34:16.334Z",
+      "publishedAt": "2026-09-08T09:34:16.335Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9809c04f399b",
+      "type": "signal",
+      "title": "The VMs Powering Mobile Agents (Instinct, Claude Code)",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "The VMs Powering Mobile Agents (Instinct, Claude Code)",
+          "url": "https://rohanadwankar.github.io/posts/platforms.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: The VMs Powering Mobile Agents (Instinct, Claude Code)",
+          "url": "https://news.ycombinator.com/item?id=49605644",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “The VMs Powering Mobile Agents (Instinct, Claude Code)”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, AI agents beat. It is drawing attention on Hacker News (26 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The VMs Powering Mobile Agents (Instinct, Claude Code)",
+              "url": "https://rohanadwankar.github.io/posts/platforms.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: The VMs Powering Mobile Agents (Instinct, Claude Code)",
+              "url": "https://news.ycombinator.com/item?id=49605644",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f49d19f9b48f",
+      "createdAt": "2026-09-08T09:34:16.333Z",
+      "publishedAt": "2026-09-08T09:34:16.334Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_582a7b40ded2",
+      "type": "signal",
+      "title": "Multi-Agents LLM Financial Trading Framework",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Multi-Agents LLM Financial Trading Framework",
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Multi-Agents LLM Financial Trading Framework",
+          "url": "https://news.ycombinator.com/item?id=49605822",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Multi-Agents LLM Financial Trading Framework”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (40 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Multi-Agents LLM Financial Trading Framework",
+              "url": "https://github.com/TauricResearch/TradingAgents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Multi-Agents LLM Financial Trading Framework",
+              "url": "https://news.ycombinator.com/item?id=49605822",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_92ce9a8c891f",
+      "createdAt": "2026-09-08T09:34:16.328Z",
+      "publishedAt": "2026-09-08T09:34:16.329Z",
+      "autoPublished": true
+    },
     {
       "id": "post_486c4c97b4e8",
       "type": "briefing",
@@ -7111,242 +7303,6 @@
       "clusterId": "clu_69364f9029eb",
       "createdAt": "2026-08-31T19:58:26.753Z",
       "publishedAt": "2026-08-31T19:58:26.754Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9e86045db9bc",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-08-31",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Breaking Claude Code Opus 5 Auto Mode",
-          "url": "https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Agent Memory as a File Format",
-          "url": "https://calpaterson.com/memoryfields.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "How to build a diffusion language model",
-          "url": "https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Continuous Diffusion Language Models (CDLM's)",
-          "url": "https://sander.ai/2026/08/24/continuous-dlms.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "“I just chose words carefully”",
-          "url": "https://unsung.aresluna.org/i-just-chose-words-carefully",
-          "source": "Hacker News"
-        },
-        {
-          "title": "OpenShot 4.0: Record, Edit, and Color Like Never Before",
-          "url": "https://www.openshot.org/blog/2026/08/30/openshot-40-record-edit-color-like-never-before",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 29 signals from 1 source in the last 24 hours. The strongest activity sits on the AI papers, AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Breaking Claude Code Opus 5 Auto Mode — 1 source, importance 0.83, on the AI coding tools, LLMs beat.",
-            "Agent Memory as a File Format — 1 source, importance 0.62, on the AI agents beat.",
-            "How to build a diffusion language model — 1 source, importance 0.61, on the AI papers beat.",
-            "Continuous Diffusion Language Models (CDLM's) — 1 source, importance 0.6, on the AI papers beat.",
-            "“I just chose words carefully” — 1 source, importance 0.36, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Breaking Claude Code Opus 5 Auto Mode",
-              "url": "https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Agent Memory as a File Format",
-              "url": "https://calpaterson.com/memoryfields.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "How to build a diffusion language model",
-              "url": "https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Continuous Diffusion Language Models (CDLM's)",
-              "url": "https://sander.ai/2026/08/24/continuous-dlms.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "“I just chose words carefully”",
-              "url": "https://unsung.aresluna.org/i-just-chose-words-carefully",
-              "source": "Hacker News"
-            },
-            {
-              "title": "OpenShot 4.0: Record, Edit, and Color Like Never Before",
-              "url": "https://www.openshot.org/blog/2026/08/30/openshot-40-record-edit-color-like-never-before",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-08-31",
-      "createdAt": "2026-08-31T19:36:34.340Z",
-      "publishedAt": "2026-08-31T19:36:34.341Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6391a998e3e8",
-      "type": "signal",
-      "title": "How to build a diffusion language model",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "How to build a diffusion language model",
-          "url": "https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: How to build a diffusion language model",
-          "url": "https://news.ycombinator.com/item?id=49503956",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “How to build a diffusion language model”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (51 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How to build a diffusion language model",
-              "url": "https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: How to build a diffusion language model",
-              "url": "https://news.ycombinator.com/item?id=49503956",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a4de654edaa4",
-      "createdAt": "2026-08-31T13:34:39.070Z",
-      "publishedAt": "2026-08-31T13:34:39.071Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a50f8481a180",
-      "type": "signal",
-      "title": "Continuous Diffusion Language Models (CDLM's)",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Continuous Diffusion Language Models (CDLM's)",
-          "url": "https://sander.ai/2026/08/24/continuous-dlms.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Continuous Diffusion Language Models (CDLM's)",
-          "url": "https://news.ycombinator.com/item?id=49502611",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Continuous Diffusion Language Models (CDLM's)”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (30 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Continuous Diffusion Language Models (CDLM's)",
-              "url": "https://sander.ai/2026/08/24/continuous-dlms.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Continuous Diffusion Language Models (CDLM's)",
-              "url": "https://news.ycombinator.com/item?id=49502611",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a8b34711f79e",
-      "createdAt": "2026-08-30T23:25:39.998Z",
-      "publishedAt": "2026-08-30T23:25:39.999Z",
       "autoPublished": true
     }
   ]
