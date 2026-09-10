@@ -1,6 +1,188 @@
 {
-  "updatedAt": "2026-09-09T21:39:06.209Z",
+  "updatedAt": "2026-09-10T00:07:43.961Z",
   "items": [
+    {
+      "id": "post_defbebafb36a",
+      "type": "signal",
+      "title": "GPT-6 Astra, looped transformers, and hidden reasoning",
+      "dek": "Signal note · 1 source · importance 0.84 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-6 Astra, looped transformers, and hidden reasoning",
+          "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-6 Astra, looped transformers, and hidden reasoning",
+          "url": "https://news.ycombinator.com/item?id=49627370",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-6 Astra, looped transformers, and hidden reasoning”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (321 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-6 Astra, looped transformers, and hidden reasoning",
+              "url": "https://magazine.sebastianraschka.com/p/gpt-6-astra-looped-transformers-and",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-6 Astra, looped transformers, and hidden reasoning",
+              "url": "https://news.ycombinator.com/item?id=49627370",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_53f680bcab9d",
+      "createdAt": "2026-09-10T00:07:43.960Z",
+      "publishedAt": "2026-09-10T00:07:43.960Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_bd863e41be51",
+      "type": "signal",
+      "title": "Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
+      "dek": "Signal note · 1 source · importance 0.82 · generated draft",
+      "sources": [
+        {
+          "title": "Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
+          "url": "https://gist.github.com/wsxiaoys/e0286dc6bb624ff5fdf49e7f4c528ba3",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
+          "url": "https://news.ycombinator.com/item?id=49630026",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Qwen 3.8 follows GPT-5.5 Pro reasoning prefills”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (156 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
+              "url": "https://gist.github.com/wsxiaoys/e0286dc6bb624ff5fdf49e7f4c528ba3",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
+              "url": "https://news.ycombinator.com/item?id=49630026",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_865ea760d247",
+      "createdAt": "2026-09-10T00:07:43.960Z",
+      "publishedAt": "2026-09-10T00:07:43.961Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_acc7005e9c72",
+      "type": "signal",
+      "title": "It's Not RoPE that Creates Sinks: The Role of Self-Concentration and Value-Non-Mixing in Attention",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "It's Not RoPE that Creates Sinks: The Role of Self-Concentration and Value-Non-Mixing in Attention",
+          "url": "https://arxiv.org/abs/2609.09085v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “It's Not RoPE that Creates Sinks: The Role of Self-Concentration and Value-Non-Mixing in Attention”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "It's Not RoPE that Creates Sinks: The Role of Self-Concentration and Value-Non-Mixing in Attention",
+              "url": "https://arxiv.org/abs/2609.09085v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7e549a9a06d4",
+      "createdAt": "2026-09-10T00:07:43.955Z",
+      "publishedAt": "2026-09-10T00:07:43.956Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7071ffe83f23",
       "type": "signal",
@@ -7230,164 +7412,6 @@
       "createdAt": "2026-09-02T09:30:40.486Z",
       "publishedAt": "2026-09-02T09:30:40.486Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_ee16c196fbb4",
-      "type": "signal",
-      "title": "Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation",
-          "url": "https://arxiv.org/abs/2609.01604v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Beyond Scores: Understanding LLM-as-a-Judge Mechanisms in Summarization Evaluation",
-              "url": "https://arxiv.org/abs/2609.01604v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2b46991ddf06",
-      "createdAt": "2026-09-02T09:30:40.482Z",
-      "publishedAt": "2026-09-02T09:30:40.483Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f0bbaec6d5b0",
-      "type": "signal",
-      "title": "Implementing neural network mixed-effects models in Template Model Builder (TMB)",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Implementing neural network mixed-effects models in Template Model Builder (TMB)",
-          "url": "https://arxiv.org/abs/2608.31133v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Implementing neural network mixed-effects models in Template Model Builder (TMB)”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Implementing neural network mixed-effects models in Template Model Builder (TMB)",
-              "url": "https://arxiv.org/abs/2608.31133v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1ed5af12cac3",
-      "createdAt": "2026-09-02T04:20:57.757Z",
-      "publishedAt": "2026-09-02T04:20:57.757Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_211611d2d316",
-      "type": "signal",
-      "title": "Configurable Semantic Chunking for Biomedical Information Extraction in Retrieval-Augmented Generation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Configurable Semantic Chunking for Biomedical Information Extraction in Retrieval-Augmented Generation",
-          "url": "https://arxiv.org/abs/2608.31139v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Configurable Semantic Chunking for Biomedical Information Extraction in Retrieval-Augmented Generation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Configurable Semantic Chunking for Biomedical Information Extraction in Retrieval-Augmented Generation",
-              "url": "https://arxiv.org/abs/2608.31139v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_983b7178285e",
-      "createdAt": "2026-09-02T04:20:57.756Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"medical\" — claims like this need human verification"
-      ]
     }
   ]
 }
