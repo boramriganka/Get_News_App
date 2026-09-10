@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-09-10T09:36:24.340Z",
+  "updatedAt": "2026-09-10T14:20:36.200Z",
   "items": [
+    {
+      "id": "post_473364b83e4e",
+      "type": "signal",
+      "title": "JarvisGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "JarvisGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition",
+          "url": "https://arxiv.org/abs/2609.10451v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “JarvisGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "JarvisGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition",
+              "url": "https://arxiv.org/abs/2609.10451v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_18d542302d0a",
+      "createdAt": "2026-09-10T14:20:36.199Z",
+      "publishedAt": "2026-09-10T14:20:36.199Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4f13b4502bdc",
+      "type": "signal",
+      "title": "ConvMem: Convolutional Memory for Long-Context Reasoning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "ConvMem: Convolutional Memory for Long-Context Reasoning",
+          "url": "https://arxiv.org/abs/2609.10441v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “ConvMem: Convolutional Memory for Long-Context Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ConvMem: Convolutional Memory for Long-Context Reasoning",
+              "url": "https://arxiv.org/abs/2609.10441v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_327d2b8e5be1",
+      "createdAt": "2026-09-10T14:20:36.199Z",
+      "publishedAt": "2026-09-10T14:20:36.200Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_5856afae607a",
+      "type": "signal",
+      "title": "Vite v8.3.0",
+      "dek": "Signal note · 1 source · importance 0.95 · generated draft",
+      "sources": [
+        {
+          "title": "Vite v8.3.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite v8.3.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_93e1ee3dd9b4",
+      "createdAt": "2026-09-10T14:20:36.194Z",
+      "publishedAt": "2026-09-10T14:20:36.195Z",
+      "autoPublished": true
+    },
     {
       "id": "post_32f477eed3c7",
       "type": "signal",
@@ -7191,168 +7356,6 @@
       "reviewReasons": [
         "copies text from \"How we make AI coding more cost efficient without sacrificing task quality\" — rewrite as an original summary"
       ]
-    },
-    {
-      "id": "post_64cebf04f6a2",
-      "type": "signal",
-      "title": "StudentSim: Training LLM-based Student Simulators",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "StudentSim: Training LLM-based Student Simulators",
-          "url": "https://arxiv.org/abs/2609.01591v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “StudentSim: Training LLM-based Student Simulators”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "StudentSim: Training LLM-based Student Simulators",
-              "url": "https://arxiv.org/abs/2609.01591v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_28f2d8c75297",
-      "createdAt": "2026-09-02T18:36:29.746Z",
-      "publishedAt": "2026-09-02T18:36:29.746Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fc73b7335e2a",
-      "type": "signal",
-      "title": "The Structure of Quantization Damage in LLMs: Why the Next Bit Should Be Spent Globally",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "The Structure of Quantization Damage in LLMs: Why the Next Bit Should Be Spent Globally",
-          "url": "https://arxiv.org/abs/2609.01587v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Structure of Quantization Damage in LLMs: Why the Next Bit Should Be Spent Globally”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Structure of Quantization Damage in LLMs: Why the Next Bit Should Be Spent Globally",
-              "url": "https://arxiv.org/abs/2609.01587v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9a8adadddc3f",
-      "createdAt": "2026-09-02T18:36:29.746Z",
-      "publishedAt": "2026-09-02T18:36:29.747Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4a41c4a8b837",
-      "type": "signal",
-      "title": "Mechanism Design for Alignment and Control",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Mechanism Design for Alignment and Control",
-          "url": "https://arxiv.org/abs/2609.01595v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Mechanism Design for Alignment and Control”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mechanism Design for Alignment and Control",
-              "url": "https://arxiv.org/abs/2609.01595v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c1533ddb95c1",
-      "createdAt": "2026-09-02T18:36:29.741Z",
-      "publishedAt": "2026-09-02T18:36:29.742Z",
-      "autoPublished": true
     }
   ]
 }
