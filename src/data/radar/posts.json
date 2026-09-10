@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-09-10T14:20:36.200Z",
+  "updatedAt": "2026-09-10T17:08:22.182Z",
   "items": [
+    {
+      "id": "post_e8c919099700",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-10",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.3.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Likelihood-free inference with nuisance parameters through normalizing flows",
+          "url": "https://arxiv.org/abs/2609.10534v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Show-Harness: Just a VLM Agent Can Play Robots",
+          "url": "https://arxiv.org/abs/2609.10522v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Cross-Model Agreement as a Deployment-Time Reliability Signal for Automatic Polyp Segmentation",
+          "url": "https://arxiv.org/abs/2609.10495v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
+          "url": "https://arxiv.org/abs/2609.09153v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
+          "url": "https://gist.github.com/wsxiaoys/e0286dc6bb624ff5fdf49e7f4c528ba3",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "performance",
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 66 signals from 5 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.3.0 — 1 source, importance 0.95, on the Developer productivity, Browser internals beat.",
+            "Likelihood-free inference with nuisance parameters through normalizing flows — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Show-Harness: Just a VLM Agent Can Play Robots — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Cross-Model Agreement as a Deployment-Time Reliability Signal for Automatic Polyp Segmentation — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents — 3 sources, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Likelihood-free inference with nuisance parameters through normalizing flows",
+              "url": "https://arxiv.org/abs/2609.10534v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Show-Harness: Just a VLM Agent Can Play Robots",
+              "url": "https://arxiv.org/abs/2609.10522v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Cross-Model Agreement as a Deployment-Time Reliability Signal for Automatic Polyp Segmentation",
+              "url": "https://arxiv.org/abs/2609.10495v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
+              "url": "https://arxiv.org/abs/2609.09153v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Qwen 3.8 follows GPT-5.5 Pro reasoning prefills",
+              "url": "https://gist.github.com/wsxiaoys/e0286dc6bb624ff5fdf49e7f4c528ba3",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-10",
+      "createdAt": "2026-09-10T17:08:22.179Z",
+      "publishedAt": "2026-09-10T17:08:22.182Z",
+      "autoPublished": true
+    },
     {
       "id": "post_473364b83e4e",
       "type": "signal",
@@ -7300,62 +7416,6 @@
       "createdAt": "2026-09-02T21:45:42.129Z",
       "publishedAt": "2026-09-02T21:45:42.129Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_c9d8007d717c",
-      "type": "signal",
-      "title": "How we make AI coding more cost efficient without sacrificing task quality",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "How we make AI coding more cost efficient without sacrificing task quality",
-          "url": "https://github.blog/ai-and-ml/github-copilot/how-we-make-ai-coding-more-cost-efficient-without-sacrificing-task-quality",
-          "source": "GitHub Engineering"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "GitHub Engineering published “How we make AI coding more cost efficient without sacrificing task quality”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How we make AI coding more cost efficient without sacrificing task quality",
-              "url": "https://github.blog/ai-and-ml/github-copilot/how-we-make-ai-coding-more-cost-efficient-without-sacrificing-task-quality",
-              "source": "GitHub Engineering"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b224f3888f94",
-      "createdAt": "2026-09-02T21:45:42.126Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "copies text from \"How we make AI coding more cost efficient without sacrificing task quality\" — rewrite as an original summary"
-      ]
     }
   ]
 }
