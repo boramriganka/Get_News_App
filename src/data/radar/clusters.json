@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-11T22:24:46.066Z",
+  "updatedAt": "2026-09-12T00:38:19.260Z",
   "items": [
     {
       "id": "clu_93e1ee3dd9b4",
@@ -500,7 +500,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-09T15:16:31.000Z",
       "latestAt": "2026-09-09T15:16:31.000Z"
     },
@@ -1161,7 +1161,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-09T17:54:30.000Z",
       "latestAt": "2026-09-09T17:54:30.000Z"
     },
@@ -1180,7 +1180,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-09T17:48:41.000Z",
       "latestAt": "2026-09-09T17:48:41.000Z"
     },
@@ -1446,7 +1446,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-09T15:52:55.000Z",
       "latestAt": "2026-09-09T15:52:55.000Z"
     },
@@ -1503,7 +1503,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-09T15:33:25.000Z",
       "latestAt": "2026-09-09T15:33:25.000Z"
     },
@@ -1736,25 +1736,6 @@
       "latestAt": "2026-09-10T11:41:17.000Z"
     },
     {
-      "id": "clu_132c07fc1b51",
-      "title": "Claude, change the \"Add to Cart\" button to blue",
-      "leadId": "sig_5d3c4687402c",
-      "memberIds": [
-        "sig_5d3c4687402c"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.67,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-09T09:39:46Z",
-      "latestAt": "2026-09-09T09:39:46Z"
-    },
-    {
       "id": "clu_e1f5a5defafa",
       "title": "Claude is no longer available for minors",
       "leadId": "sig_8e10c98735ba",
@@ -1793,23 +1774,42 @@
       "latestAt": "2026-09-10T15:29:47Z"
     },
     {
-      "id": "clu_d37b20c434a1",
-      "title": "How GPT‑5.6 Sol helps run quantum computing experiments",
-      "leadId": "sig_167bce5d47e7",
+      "id": "clu_88fc6e1a4881",
+      "title": "OpenAI agents carried out an undisclosed attack on RubyGems",
+      "leadId": "sig_17f9c1077b76",
       "memberIds": [
-        "sig_167bce5d47e7"
+        "sig_17f9c1077b76"
       ],
       "tags": [
-        "llm"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.63,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-09T07:22:46Z",
-      "latestAt": "2026-09-09T07:22:46Z"
+      "importance": 0.64,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-09-11T23:17:42Z",
+      "latestAt": "2026-09-11T23:17:42Z"
+    },
+    {
+      "id": "clu_5e2812844905",
+      "title": "RTK reports token savings, but our cost benchmarks disagree",
+      "leadId": "sig_b19b71063ad7",
+      "memberIds": [
+        "sig_b19b71063ad7"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-11T11:15:13Z",
+      "latestAt": "2026-09-11T11:15:13Z"
     },
     {
       "id": "clu_45e90f0f4e10",
@@ -1829,25 +1829,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-10T02:04:11Z",
       "latestAt": "2026-09-10T02:04:11Z"
-    },
-    {
-      "id": "clu_5e2812844905",
-      "title": "RTK reports token savings, but our cost benchmarks disagree",
-      "leadId": "sig_b19b71063ad7",
-      "memberIds": [
-        "sig_b19b71063ad7"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-11T11:15:13Z",
-      "latestAt": "2026-09-11T11:15:13Z"
     },
     {
       "id": "clu_c2473e95f2b4",
@@ -1959,9 +1940,28 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.86,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-09T14:54:49Z",
       "latestAt": "2026-09-09T14:54:49Z"
+    },
+    {
+      "id": "clu_4ee36e2916fa",
+      "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+      "leadId": "sig_68c44901022f",
+      "memberIds": [
+        "sig_68c44901022f"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.56,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-11T23:43:53Z",
+      "latestAt": "2026-09-11T23:43:53Z"
     },
     {
       "id": "clu_1e91a7b4ed58",
@@ -2038,6 +2038,25 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-09-10T18:35:21Z",
       "latestAt": "2026-09-10T18:35:21Z"
+    },
+    {
+      "id": "clu_7a67c4026a12",
+      "title": "Testing Race Conditions",
+      "leadId": "sig_0f625bcdfa97",
+      "memberIds": [
+        "sig_0f625bcdfa97"
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.47,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-09T21:51:02Z",
+      "latestAt": "2026-09-09T21:51:02Z"
     },
     {
       "id": "clu_9db3a29ff6de",
@@ -2211,6 +2230,23 @@
       "latestAt": "2026-09-09T18:17:06Z"
     },
     {
+      "id": "clu_932a0a4a549b",
+      "title": "A misalignment of AI in mathematics",
+      "leadId": "sig_3f3cc1b7224e",
+      "memberIds": [
+        "sig_3f3cc1b7224e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-11T17:45:12Z",
+      "latestAt": "2026-09-11T17:45:12Z"
+    },
+    {
       "id": "clu_3828ab976422",
       "title": "Don't Let Anyone Take Away Your Big Box of Cables",
       "leadId": "sig_09c7ffe7ea5e",
@@ -2240,7 +2276,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.83,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-10T13:39:16Z",
       "latestAt": "2026-09-10T13:39:16Z"
     },
@@ -2262,11 +2298,11 @@
       "latestAt": "2026-09-10T01:58:00Z"
     },
     {
-      "id": "clu_932a0a4a549b",
-      "title": "A misalignment of AI in mathematics",
-      "leadId": "sig_3f3cc1b7224e",
+      "id": "clu_9cf28f533c74",
+      "title": "The EPA Is Planning to Scrap Public Review Rules for Data Center Pollution",
+      "leadId": "sig_a8ab16342f9c",
       "memberIds": [
-        "sig_3f3cc1b7224e"
+        "sig_a8ab16342f9c"
       ],
       "tags": [],
       "sources": [
@@ -2274,9 +2310,9 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-09-11T17:45:12Z",
-      "latestAt": "2026-09-11T17:45:12Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-11T18:05:21Z",
+      "latestAt": "2026-09-11T18:05:21Z"
     },
     {
       "id": "clu_8f6cb5912207",
@@ -2461,16 +2497,16 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-09T11:39:46Z",
       "latestAt": "2026-09-09T11:39:46Z"
     },
     {
-      "id": "clu_9cf28f533c74",
-      "title": "The EPA Is Planning to Scrap Public Review Rules for Data Center Pollution",
-      "leadId": "sig_a8ab16342f9c",
+      "id": "clu_3ec992a62342",
+      "title": "I spent $220 on Google app ads and 60% of the installs were robots",
+      "leadId": "sig_b037dd796998",
       "memberIds": [
-        "sig_a8ab16342f9c"
+        "sig_b037dd796998"
       ],
       "tags": [],
       "sources": [
@@ -2478,9 +2514,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-11T18:05:21Z",
-      "latestAt": "2026-09-11T18:05:21Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-11T18:24:55Z",
+      "latestAt": "2026-09-11T18:24:55Z"
     },
     {
       "id": "clu_23ee7a0ead73",
@@ -2688,23 +2724,6 @@
       "latestAt": "2026-09-09T14:54:12Z"
     },
     {
-      "id": "clu_7d45d26c7b1e",
-      "title": "Logo Programming Language",
-      "leadId": "sig_349427d6102d",
-      "memberIds": [
-        "sig_349427d6102d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-09-09T07:07:26Z",
-      "latestAt": "2026-09-09T07:07:26Z"
-    },
-    {
       "id": "clu_8fa22aeb458b",
       "title": "GrapheneOS' rewritten Messages app is released",
       "leadId": "sig_28a9cb3e9c5b",
@@ -2722,23 +2741,6 @@
       "latestAt": "2026-09-11T18:50:36Z"
     },
     {
-      "id": "clu_3ec992a62342",
-      "title": "I spent $220 on Google app ads and 60% of the installs were robots",
-      "leadId": "sig_b037dd796998",
-      "memberIds": [
-        "sig_b037dd796998"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-09-11T18:24:55Z",
-      "latestAt": "2026-09-11T18:24:55Z"
-    },
-    {
       "id": "clu_b67246923ebf",
       "title": "Global Glacier Extinction Explorer",
       "leadId": "sig_30d36326d878",
@@ -2754,6 +2756,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-09-11T15:58:06Z",
       "latestAt": "2026-09-11T15:58:06Z"
+    },
+    {
+      "id": "clu_1df0b56ef96d",
+      "title": "Rune is now open source",
+      "leadId": "sig_276ab650ecdc",
+      "memberIds": [
+        "sig_276ab650ecdc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-09-11T15:31:47Z",
+      "latestAt": "2026-09-11T15:31:47Z"
     },
     {
       "id": "clu_8f091a87bab1",
@@ -3045,6 +3064,40 @@
       "latestAt": "2026-09-09T10:25:41Z"
     },
     {
+      "id": "clu_8b426951d596",
+      "title": "CIA Releases President's Daily Briefs in Commemoration of 9/11",
+      "leadId": "sig_1e2d06412f5f",
+      "memberIds": [
+        "sig_1e2d06412f5f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-11T18:30:07Z",
+      "latestAt": "2026-09-11T18:30:07Z"
+    },
+    {
+      "id": "clu_c8e98e4fe260",
+      "title": "Litelm: LiteLLM Without the Bloat",
+      "leadId": "sig_d35afbac075d",
+      "memberIds": [
+        "sig_d35afbac075d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-11T18:10:20Z",
+      "latestAt": "2026-09-11T18:10:20Z"
+    },
+    {
       "id": "clu_3a04fa201243",
       "title": "Λ Snap – An inviting programming language for kids and adults for CS study",
       "leadId": "sig_026c760e6322",
@@ -3057,9 +3110,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.78,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-11T17:36:11Z",
       "latestAt": "2026-09-11T17:36:11Z"
+    },
+    {
+      "id": "clu_d47456d5a0a8",
+      "title": "Mind-altering drugs played key role in rise of Andean civilization",
+      "leadId": "sig_82ec142256b6",
+      "memberIds": [
+        "sig_82ec142256b6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-11T17:25:23Z",
+      "latestAt": "2026-09-11T17:25:23Z"
     },
     {
       "id": "clu_aa4ec546625c",
@@ -3094,23 +3164,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-09-11T15:56:37Z",
       "latestAt": "2026-09-11T15:56:37Z"
-    },
-    {
-      "id": "clu_1df0b56ef96d",
-      "title": "Rune is now open source",
-      "leadId": "sig_276ab650ecdc",
-      "memberIds": [
-        "sig_276ab650ecdc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-09-11T15:31:47Z",
-      "latestAt": "2026-09-11T15:31:47Z"
     },
     {
       "id": "clu_e5a8f60e2930",
@@ -3334,6 +3387,23 @@
       "latestAt": "2026-09-09T20:16:08Z"
     },
     {
+      "id": "clu_237f307809fa",
+      "title": "A Design Space Exploration of Async/Await",
+      "leadId": "sig_f898a6fd98c4",
+      "memberIds": [
+        "sig_f898a6fd98c4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-09T13:59:50Z",
+      "latestAt": "2026-09-09T13:59:50Z"
+    },
+    {
       "id": "clu_ac33bd65e580",
       "title": "Lotus Notes and the dangers of starting from scratch",
       "leadId": "sig_678879ef2f22",
@@ -3351,40 +3421,6 @@
       "latestAt": "2026-09-09T10:01:15Z"
     },
     {
-      "id": "clu_bc0376b100c1",
-      "title": "Show HN: Compute polynomials twice as fast",
-      "leadId": "sig_69738f6ef6d6",
-      "memberIds": [
-        "sig_69738f6ef6d6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-09T08:53:58Z",
-      "latestAt": "2026-09-09T08:53:58Z"
-    },
-    {
-      "id": "clu_69755cab19b6",
-      "title": "“Tweet” and the bird logo apparently enter the public domain",
-      "leadId": "sig_7ecadce2fe16",
-      "memberIds": [
-        "sig_7ecadce2fe16"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-09T06:02:07Z",
-      "latestAt": "2026-09-09T06:02:07Z"
-    },
-    {
       "id": "clu_0740f44037e5",
       "title": "ElevenLabs Music v2.5",
       "leadId": "sig_1ec001c8baa8",
@@ -3400,40 +3436,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-09-11T20:53:16Z",
       "latestAt": "2026-09-11T20:53:16Z"
-    },
-    {
-      "id": "clu_8b426951d596",
-      "title": "CIA Releases President's Daily Briefs in Commemoration of 9/11",
-      "leadId": "sig_1e2d06412f5f",
-      "memberIds": [
-        "sig_1e2d06412f5f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-11T18:30:07Z",
-      "latestAt": "2026-09-11T18:30:07Z"
-    },
-    {
-      "id": "clu_c8e98e4fe260",
-      "title": "Litelm: LiteLLM Without the Bloat",
-      "leadId": "sig_d35afbac075d",
-      "memberIds": [
-        "sig_d35afbac075d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-09-11T18:10:20Z",
-      "latestAt": "2026-09-11T18:10:20Z"
     },
     {
       "id": "clu_e9ba0e38d5d7",
@@ -3468,23 +3470,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-09-11T17:45:03Z",
       "latestAt": "2026-09-11T17:45:03Z"
-    },
-    {
-      "id": "clu_d47456d5a0a8",
-      "title": "Mind-altering drugs played key role in rise of Andean civilization",
-      "leadId": "sig_82ec142256b6",
-      "memberIds": [
-        "sig_82ec142256b6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-11T17:25:23Z",
-      "latestAt": "2026-09-11T17:25:23Z"
     },
     {
       "id": "clu_f141ecb3877a",
@@ -3709,23 +3694,6 @@
       "latestAt": "2026-09-09T15:34:51Z"
     },
     {
-      "id": "clu_237f307809fa",
-      "title": "A Design Space Exploration of Async/Await",
-      "leadId": "sig_f898a6fd98c4",
-      "memberIds": [
-        "sig_f898a6fd98c4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-09T13:59:50Z",
-      "latestAt": "2026-09-09T13:59:50Z"
-    },
-    {
       "id": "clu_18ad7ba9a1ec",
       "title": "Roame (YC S23) Is Hiring Viral Content Editor",
       "leadId": "sig_6fbe6aed58b0",
@@ -3760,38 +3728,21 @@
       "latestAt": "2026-09-09T11:30:51Z"
     },
     {
-      "id": "clu_0e677db1473e",
-      "title": "How I Prompt",
-      "leadId": "sig_235f808de1dd",
+      "id": "clu_8e0e578c16a4",
+      "title": "Project Blinkenlights",
+      "leadId": "sig_5330c049b7d5",
       "memberIds": [
-        "sig_235f808de1dd"
+        "sig_5330c049b7d5"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-09-09T07:07:48Z",
-      "latestAt": "2026-09-09T07:07:48Z"
-    },
-    {
-      "id": "clu_92ed28afacfb",
-      "title": "On Really Trying (2009)",
-      "leadId": "sig_09ba04b844b9",
-      "memberIds": [
-        "sig_09ba04b844b9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-09T06:58:44Z",
-      "latestAt": "2026-09-09T06:58:44Z"
+      "firstSeenAt": "2026-09-11T22:15:00Z",
+      "latestAt": "2026-09-11T22:15:00Z"
     },
     {
       "id": "clu_094bb14e86f8",
@@ -3913,6 +3864,23 @@
       "latestAt": "2026-09-09T10:01:16Z"
     },
     {
+      "id": "clu_8213373998f3",
+      "title": "Show HN: ResolveHQ – A Helpdesk Built on Cloudflare Workers, D1, R2 and Queues",
+      "leadId": "sig_51c78ba3f128",
+      "memberIds": [
+        "sig_51c78ba3f128"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-09-11T21:48:00Z",
+      "latestAt": "2026-09-11T21:48:00Z"
+    },
+    {
       "id": "clu_ea3059ad6a4b",
       "title": "Re-Engineering YouTube for the Living Room: Bringing \"Chrobalt\" to RDK",
       "leadId": "sig_e882026d0136",
@@ -3959,7 +3927,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.77,
+      "novelty": 0.85,
       "firstSeenAt": "2026-09-10T15:01:27Z",
       "latestAt": "2026-09-10T15:01:27Z"
     },
@@ -4066,6 +4034,23 @@
       "latestAt": "2026-09-09T13:20:36Z"
     },
     {
+      "id": "clu_91df2c36b925",
+      "title": "QueryBrew: System-Agnostic SQL-to-SQL Query Optimization [pdf]",
+      "leadId": "sig_2fc89a72d3f4",
+      "memberIds": [
+        "sig_2fc89a72d3f4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-11T22:16:15Z",
+      "latestAt": "2026-09-11T22:16:15Z"
+    },
+    {
       "id": "clu_9035088691fb",
       "title": "Feeling Sad about AI",
       "leadId": "sig_2d9c7158e6f8",
@@ -4134,6 +4119,23 @@
       "latestAt": "2026-09-10T15:50:25Z"
     },
     {
+      "id": "clu_a70a7aeceb4b",
+      "title": "Hepburn Romanization: How to Read Japanese in the Latin Alphabet",
+      "leadId": "sig_1b1096fa4d0b",
+      "memberIds": [
+        "sig_1b1096fa4d0b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-10T09:13:48Z",
+      "latestAt": "2026-09-10T09:13:48Z"
+    },
+    {
       "id": "clu_1f7885e684a8",
       "title": "I'm sorry, you're not going to die from an AI-engineered supervirus",
       "leadId": "sig_3ea6d390c706",
@@ -4151,6 +4153,23 @@
       "latestAt": "2026-09-10T01:02:44Z"
     },
     {
+      "id": "clu_9c86725d77c7",
+      "title": "There is no 10x RBAC",
+      "leadId": "sig_b6ccb2cadaac",
+      "memberIds": [
+        "sig_b6ccb2cadaac"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-09T21:59:10Z",
+      "latestAt": "2026-09-09T21:59:10Z"
+    },
+    {
       "id": "clu_269372aaee11",
       "title": "Show HN: DOOM in the kernel, or fibers in eBPF",
       "leadId": "sig_e65b9bbe9fbd",
@@ -4163,7 +4182,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.8,
+      "novelty": 0.86,
       "firstSeenAt": "2026-09-09T17:31:39Z",
       "latestAt": "2026-09-09T17:31:39Z"
     },
@@ -4217,6 +4236,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-09T10:37:16Z",
       "latestAt": "2026-09-09T10:37:16Z"
+    },
+    {
+      "id": "clu_831191456ea4",
+      "title": "AI researchers debate how close we are to recursive self-improvement",
+      "leadId": "sig_8f24b4306d6a",
+      "memberIds": [
+        "sig_8f24b4306d6a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.73,
+      "firstSeenAt": "2026-09-11T21:35:29Z",
+      "latestAt": "2026-09-11T21:35:29Z"
     },
     {
       "id": "clu_039319ce2bea",
@@ -4355,23 +4391,6 @@
       "latestAt": "2026-09-11T06:19:06Z"
     },
     {
-      "id": "clu_8213373998f3",
-      "title": "Show HN: ResolveHQ – A Helpdesk Built on Cloudflare Workers, D1, R2 and Queues",
-      "leadId": "sig_51c78ba3f128",
-      "memberIds": [
-        "sig_51c78ba3f128"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-09-11T21:48:00Z",
-      "latestAt": "2026-09-11T21:48:00Z"
-    },
-    {
       "id": "clu_25a44b310adf",
       "title": "Serverless DTLS",
       "leadId": "sig_b9b7391901b6",
@@ -4387,23 +4406,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-10T15:50:30Z",
       "latestAt": "2026-09-10T15:50:30Z"
-    },
-    {
-      "id": "clu_9c86725d77c7",
-      "title": "There is no 10x RBAC",
-      "leadId": "sig_b6ccb2cadaac",
-      "memberIds": [
-        "sig_b6ccb2cadaac"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-09T21:59:10Z",
-      "latestAt": "2026-09-09T21:59:10Z"
     },
     {
       "id": "clu_27b737e98b4d",
