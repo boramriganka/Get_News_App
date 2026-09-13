@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-09-13T11:41:52.497Z",
+  "updatedAt": "2026-09-13T17:02:24.065Z",
   "items": [
+    {
+      "id": "post_dbc5aea47736",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-13",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Benchmark: CadQuery vs. OpenSCAD for agentic CAD work",
+          "url": "https://modelrift.com/blog/cadquery-vs-openscad",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Why are AI agents lying, cheating and coordinating?",
+          "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
+          "source": "Hacker News"
+        },
+        {
+          "title": "AgentsDock: An IDE designed for agentic AI research",
+          "url": "https://agentsdock.net/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ask HN: Are we losing our engineering literacy?",
+          "url": "https://news.ycombinator.com/item?id=49685036",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Everyone should slow down AI development except for me",
+          "url": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Homebrew 7.0.0",
+          "url": "https://brew.sh/2026/09/13/homebrew-7.0.0",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 40 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Benchmark: CadQuery vs. OpenSCAD for agentic CAD work — 1 source, importance 0.78, on the AI agents, AI papers beat.",
+            "Why are AI agents lying, cheating and coordinating? — 1 source, importance 0.66, on the AI agents beat.",
+            "AgentsDock: An IDE designed for agentic AI research — 1 source, importance 0.61, on the AI agents beat.",
+            "Ask HN: Are we losing our engineering literacy? — 1 source, importance 0.58, on the LLMs beat.",
+            "Everyone should slow down AI development except for me — 1 source, importance 0.35, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Benchmark: CadQuery vs. OpenSCAD for agentic CAD work",
+              "url": "https://modelrift.com/blog/cadquery-vs-openscad",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Why are AI agents lying, cheating and coordinating?",
+              "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
+              "source": "Hacker News"
+            },
+            {
+              "title": "AgentsDock: An IDE designed for agentic AI research",
+              "url": "https://agentsdock.net/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Ask HN: Are we losing our engineering literacy?",
+              "url": "https://news.ycombinator.com/item?id=49685036",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Everyone should slow down AI development except for me",
+              "url": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Homebrew 7.0.0",
+              "url": "https://brew.sh/2026/09/13/homebrew-7.0.0",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-13",
+      "createdAt": "2026-09-13T17:02:24.064Z",
+      "publishedAt": "2026-09-13T17:02:24.065Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5918012a1c43",
       "type": "signal",
@@ -7314,57 +7427,6 @@
       "reviewReasons": [
         "mentions \"exploit\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_dd353698e44c",
-      "type": "signal",
-      "title": "From Deceptive Outputs to Deceptive Mechanisms: A Causal Framework for Language-Model Deception Research",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "From Deceptive Outputs to Deceptive Mechanisms: A Causal Framework for Language-Model Deception Research",
-          "url": "https://arxiv.org/abs/2609.04166v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “From Deceptive Outputs to Deceptive Mechanisms: A Causal Framework for Language-Model Deception Research”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "From Deceptive Outputs to Deceptive Mechanisms: A Causal Framework for Language-Model Deception Research",
-              "url": "https://arxiv.org/abs/2609.04166v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bd0268366490",
-      "createdAt": "2026-09-05T15:59:25.828Z",
-      "publishedAt": "2026-09-05T15:59:25.828Z",
-      "autoPublished": true
     }
   ]
 }
