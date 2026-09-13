@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-09-13T00:53:50.373Z",
+  "updatedAt": "2026-09-13T06:00:45.084Z",
   "items": [
+    {
+      "id": "post_869ad7545ffd",
+      "type": "signal",
+      "title": "GPT-6 built this earth exploration site in 5 prompts",
+      "dek": "Signal note · 1 source · importance 0.55 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-6 built this earth exploration site in 5 prompts",
+          "url": "https://earth.ethanplus.ai/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-6 built this earth exploration site in 5 prompts",
+          "url": "https://news.ycombinator.com/item?id=49665756",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-6 built this earth exploration site in 5 prompts”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (3 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-6 built this earth exploration site in 5 prompts",
+              "url": "https://earth.ethanplus.ai/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-6 built this earth exploration site in 5 prompts",
+              "url": "https://news.ycombinator.com/item?id=49665756",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_77717db69c16",
+      "createdAt": "2026-09-13T06:00:45.083Z",
+      "publishedAt": "2026-09-13T06:00:45.084Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_37389ae68a6d",
+      "type": "signal",
+      "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+          "url": "https://www.firecrawl.dev/blog/ai-software-factory",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+          "url": "https://news.ycombinator.com/item?id=49666960",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+              "url": "https://www.firecrawl.dev/blog/ai-software-factory",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How to Build an AI Software Factory: Agents That Open, Review, and Merge PRs",
+              "url": "https://news.ycombinator.com/item?id=49666960",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4ee36e2916fa",
+      "createdAt": "2026-09-13T06:00:45.079Z",
+      "publishedAt": "2026-09-13T06:00:45.080Z",
+      "autoPublished": true
+    },
     {
       "id": "post_83b07e2ee001",
       "type": "signal",
@@ -7222,108 +7344,6 @@
       "clusterId": "clu_943ddb0b57fe",
       "createdAt": "2026-09-05T15:59:25.822Z",
       "publishedAt": "2026-09-05T15:59:25.823Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_63751fe2d66b",
-      "type": "signal",
-      "title": "A Computationally Feasible Framework for Causal Probabilistic Explanation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "A Computationally Feasible Framework for Causal Probabilistic Explanation",
-          "url": "https://arxiv.org/abs/2609.04177v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Computationally Feasible Framework for Causal Probabilistic Explanation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Computationally Feasible Framework for Causal Probabilistic Explanation",
-              "url": "https://arxiv.org/abs/2609.04177v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_da1fa49524f8",
-      "createdAt": "2026-09-05T12:37:19.837Z",
-      "publishedAt": "2026-09-05T12:37:19.837Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_774b1ddee1ae",
-      "type": "signal",
-      "title": "Robust PAC Learning of Concurrent Stochastic Games",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Robust PAC Learning of Concurrent Stochastic Games",
-          "url": "https://arxiv.org/abs/2609.04189v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Robust PAC Learning of Concurrent Stochastic Games”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Robust PAC Learning of Concurrent Stochastic Games",
-              "url": "https://arxiv.org/abs/2609.04189v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7940b706c709",
-      "createdAt": "2026-09-05T12:37:19.836Z",
-      "publishedAt": "2026-09-05T12:37:19.836Z",
       "autoPublished": true
     }
   ]
