@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-09-13T17:02:24.065Z",
+  "updatedAt": "2026-09-13T19:23:11.003Z",
   "items": [
+    {
+      "id": "post_8f289a74d73a",
+      "type": "signal",
+      "title": "Docket – Per-commit evidence records for agent-written code",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Docket – Per-commit evidence records for agent-written code",
+          "url": "https://github.com/Dillonsmart/docket",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Docket – Per-commit evidence records for agent-written code",
+          "url": "https://news.ycombinator.com/item?id=49685642",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Docket – Per-commit evidence records for agent-written code”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (7 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Docket – Per-commit evidence records for agent-written code",
+              "url": "https://github.com/Dillonsmart/docket",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Docket – Per-commit evidence records for agent-written code",
+              "url": "https://news.ycombinator.com/item?id=49685642",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8e26f70a976d",
+      "createdAt": "2026-09-13T19:23:11.002Z",
+      "publishedAt": "2026-09-13T19:23:11.002Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_175d6e71e3b3",
+      "type": "signal",
+      "title": "Ask HN: Are we losing our engineering literacy?",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: Are we losing our engineering literacy?",
+          "url": "https://news.ycombinator.com/item?id=49685036",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: Are we losing our engineering literacy?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: Are we losing our engineering literacy?",
+              "url": "https://news.ycombinator.com/item?id=49685036",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d276762be8e0",
+      "createdAt": "2026-09-13T19:23:10.997Z",
+      "publishedAt": "2026-09-13T19:23:10.998Z",
+      "autoPublished": true
+    },
     {
       "id": "post_dbc5aea47736",
       "type": "briefing",
@@ -7210,223 +7322,6 @@
       "createdAt": "2026-09-05T18:11:45.215Z",
       "publishedAt": "2026-09-05T18:11:45.216Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_4a3b6f769d53",
-      "type": "signal",
-      "title": "GPT-6 Astra",
-      "dek": "Signal note · 3 sources · importance 0.67 · generated draft",
-      "sources": [
-        {
-          "title": "GPT-6 Astra",
-          "url": "https://openai.com/index/gpt-6-astra",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GPT-6 Astra",
-          "url": "https://news.ycombinator.com/item?id=49554643",
-          "source": "Hacker News"
-        },
-        {
-          "title": "OpenAI's GPT-6 Astra on ARC-AGI-3",
-          "url": "https://arcprize.org/blog/astra",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: OpenAI's GPT-6 Astra on ARC-AGI-3",
-          "url": "https://news.ycombinator.com/item?id=49555691",
-          "source": "Hacker News"
-        },
-        {
-          "title": "GPT-6 Astra on OpenRouter",
-          "url": "https://openrouter.ai/openai/gpt-6-astra",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GPT-6 Astra on OpenRouter",
-          "url": "https://news.ycombinator.com/item?id=49570545",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “GPT-6 Astra”. The radar grouped this as 3 related items across 1 source on the LLMs beat. It is drawing attention on Hacker News (2193 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT-6 Astra",
-              "url": "https://openai.com/index/gpt-6-astra",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GPT-6 Astra",
-              "url": "https://news.ycombinator.com/item?id=49554643",
-              "source": "Hacker News"
-            },
-            {
-              "title": "OpenAI's GPT-6 Astra on ARC-AGI-3",
-              "url": "https://arcprize.org/blog/astra",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: OpenAI's GPT-6 Astra on ARC-AGI-3",
-              "url": "https://news.ycombinator.com/item?id=49555691",
-              "source": "Hacker News"
-            },
-            {
-              "title": "GPT-6 Astra on OpenRouter",
-              "url": "https://openrouter.ai/openai/gpt-6-astra",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GPT-6 Astra on OpenRouter",
-              "url": "https://news.ycombinator.com/item?id=49570545",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_79bdb7242b65",
-      "createdAt": "2026-09-05T18:11:45.210Z",
-      "publishedAt": "2026-09-05T18:11:45.211Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_009c92998e70",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-09-05",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Portal by Spotify cut my Claude Code token usage by 90%",
-          "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
-          "source": "Hacker News"
-        },
-        {
-          "title": "GPT-6 Astra",
-          "url": "https://openai.com/index/gpt-6-astra",
-          "source": "Hacker News"
-        },
-        {
-          "title": "The Rust React Compiler is now native in Vite",
-          "url": "https://blog.master.dev/react-now-rusted-all-the-way-out",
-          "source": "Hacker News"
-        },
-        {
-          "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
-          "url": "https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "GPT-6 Astra in code review: Gains, privacy, and cost",
-          "url": "https://www.coderabbit.ai/blog/gpt-6-astra-code-review-evaluation",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Actively exploited sandbox RCE in all Chromium versions",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85046",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "react",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 36 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Portal by Spotify cut my Claude Code token usage by 90% — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
-            "GPT-6 Astra — 3 sources, importance 0.67, on the LLMs beat.",
-            "The Rust React Compiler is now native in Vite — 1 source, importance 0.63, on the React beat.",
-            "\"Next-token predictor\" is the wrong mental model for LLMs — 1 source, importance 0.62, on the LLMs beat.",
-            "GPT-6 Astra in code review: Gains, privacy, and cost — 1 source, importance 0.61, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Portal by Spotify cut my Claude Code token usage by 90%",
-              "url": "https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90",
-              "source": "Hacker News"
-            },
-            {
-              "title": "GPT-6 Astra",
-              "url": "https://openai.com/index/gpt-6-astra",
-              "source": "Hacker News"
-            },
-            {
-              "title": "The Rust React Compiler is now native in Vite",
-              "url": "https://blog.master.dev/react-now-rusted-all-the-way-out",
-              "source": "Hacker News"
-            },
-            {
-              "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
-              "url": "https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "GPT-6 Astra in code review: Gains, privacy, and cost",
-              "url": "https://www.coderabbit.ai/blog/gpt-6-astra-code-review-evaluation",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Actively exploited sandbox RCE in all Chromium versions",
-              "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85046",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Skim the linked notes against your component patterns and React version before adopting anything."
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-09-05",
-      "createdAt": "2026-09-05T16:12:59.960Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"exploit\" — claims like this need human verification"
-      ]
     }
   ]
 }
