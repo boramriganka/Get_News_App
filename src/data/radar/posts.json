@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-09-14T18:33:16.070Z",
+  "updatedAt": "2026-09-14T18:50:22.603Z",
   "items": [
+    {
+      "id": "post_ce89e1f64965",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-14",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "What a time to be alive – rouge AI agents attack RubyGems.org",
+          "url": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows",
+          "url": "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenArch – PyTorch implementations of modern LLM architectures",
+          "url": "https://github.com/anuj0456/OpenArch",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
+          "url": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
+          "url": "https://community.signalusers.org/t/registration-without-a-phone-number/2222?page=10",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Nike exits the S&P 100 after 18 years and a $200B market-cap wipeout",
+          "url": "https://fortune.com/2026/09/08/nike-stock-plummets-sp500-market-cap-index",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 36 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "What a time to be alive – rouge AI agents attack RubyGems.org — 1 source, importance 0.62, on the AI agents beat.",
+            "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows — 1 source, importance 0.62, on the LLMs beat.",
+            "OpenArch – PyTorch implementations of modern LLM architectures — 1 source, importance 0.62, on the LLMs beat.",
+            "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher — 1 source, importance 0.36, on the engineering beat.",
+            "Registration without a phone number on Signal will use zero-knowledge proofs — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "What a time to be alive – rouge AI agents attack RubyGems.org",
+              "url": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows",
+              "url": "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenArch – PyTorch implementations of modern LLM architectures",
+              "url": "https://github.com/anuj0456/OpenArch",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
+              "url": "https://www.vals.ai/blogs/fable-solves-cyphral-distich",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
+              "url": "https://community.signalusers.org/t/registration-without-a-phone-number/2222?page=10",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Nike exits the S&P 100 after 18 years and a $200B market-cap wipeout",
+              "url": "https://fortune.com/2026/09/08/nike-stock-plummets-sp500-market-cap-index",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-14",
+      "createdAt": "2026-09-14T18:50:22.602Z",
+      "publishedAt": "2026-09-14T18:50:22.603Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9cebb25d2596",
       "type": "signal",
@@ -7261,67 +7372,6 @@
       "reviewReasons": [
         "mentions \"exploit\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_26c84f6cd957",
-      "type": "signal",
-      "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
-          "url": "https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: \"Next-token predictor\" is the wrong mental model for LLMs",
-          "url": "https://news.ycombinator.com/item?id=49567310",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “\"Next-token predictor\" is the wrong mental model for LLMs”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (76 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "\"Next-token predictor\" is the wrong mental model for LLMs",
-              "url": "https://gmcgoldr.github.io/2026/09/04/llm-next-token-predictors.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: \"Next-token predictor\" is the wrong mental model for LLMs",
-              "url": "https://news.ycombinator.com/item?id=49567310",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6a992f1ec3df",
-      "createdAt": "2026-09-05T21:08:58.519Z",
-      "publishedAt": "2026-09-05T21:08:58.519Z",
-      "autoPublished": true
     }
   ]
 }
