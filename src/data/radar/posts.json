@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-09-14T18:50:22.603Z",
+  "updatedAt": "2026-09-14T22:25:52.690Z",
   "items": [
+    {
+      "id": "post_bdc7e2b467af",
+      "type": "signal",
+      "title": "Pion, an agent designed to run any company autonomously",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Pion, an agent designed to run any company autonomously",
+          "url": "https://andonlabs.com/blog/why-we-built-pion",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Pion, an agent designed to run any company autonomously",
+          "url": "https://news.ycombinator.com/item?id=49700477",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Pion, an agent designed to run any company autonomously”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (138 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Pion, an agent designed to run any company autonomously",
+              "url": "https://andonlabs.com/blog/why-we-built-pion",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Pion, an agent designed to run any company autonomously",
+              "url": "https://news.ycombinator.com/item?id=49700477",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_33ca9543cee1",
+      "createdAt": "2026-09-14T22:25:52.689Z",
+      "publishedAt": "2026-09-14T22:25:52.689Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_110a01d67795",
+      "type": "signal",
+      "title": "Claude is a Contrarian",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Claude is a Contrarian",
+          "url": "https://medium.com/@rdsubhas/claude-is-a-contrarian-dbce4de5cada",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude is a Contrarian",
+          "url": "https://news.ycombinator.com/item?id=49699373",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude is a Contrarian”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (87 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude is a Contrarian",
+              "url": "https://medium.com/@rdsubhas/claude-is-a-contrarian-dbce4de5cada",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude is a Contrarian",
+              "url": "https://news.ycombinator.com/item?id=49699373",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a91e74bcb588",
+      "createdAt": "2026-09-14T22:25:52.689Z",
+      "publishedAt": "2026-09-14T22:25:52.689Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_846124fccdc0",
+      "type": "signal",
+      "title": "Show HN: Pelican-bicycle alternatives",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Pelican-bicycle alternatives",
+          "url": "https://gally.net/temp/20260914pelican-alternatives/index.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Pelican-bicycle alternatives",
+          "url": "https://news.ycombinator.com/item?id=49696402",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Pelican-bicycle alternatives”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (71 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Pelican-bicycle alternatives",
+              "url": "https://gally.net/temp/20260914pelican-alternatives/index.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Pelican-bicycle alternatives",
+              "url": "https://news.ycombinator.com/item?id=49696402",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4de89acdde32",
+      "createdAt": "2026-09-14T22:25:52.685Z",
+      "publishedAt": "2026-09-14T22:25:52.686Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ce89e1f64965",
       "type": "briefing",
@@ -7187,191 +7373,6 @@
       "createdAt": "2026-09-05T22:52:16.319Z",
       "publishedAt": "2026-09-05T22:52:16.319Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_88df9d718a7b",
-      "type": "signal",
-      "title": "GPT-6 Astra in code review: Gains, privacy, and cost",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "GPT-6 Astra in code review: Gains, privacy, and cost",
-          "url": "https://www.coderabbit.ai/blog/gpt-6-astra-code-review-evaluation",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GPT-6 Astra in code review: Gains, privacy, and cost",
-          "url": "https://news.ycombinator.com/item?id=49572875",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “GPT-6 Astra in code review: Gains, privacy, and cost”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (65 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT-6 Astra in code review: Gains, privacy, and cost",
-              "url": "https://www.coderabbit.ai/blog/gpt-6-astra-code-review-evaluation",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GPT-6 Astra in code review: Gains, privacy, and cost",
-              "url": "https://news.ycombinator.com/item?id=49572875",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b5c81a3e3c80",
-      "createdAt": "2026-09-05T22:52:16.319Z",
-      "publishedAt": "2026-09-05T22:52:16.319Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_18bb478dd8ee",
-      "type": "signal",
-      "title": "LLMs as a Cognitive Virus",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "LLMs as a Cognitive Virus",
-          "url": "https://arxiv.org/abs/2609.03344",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: LLMs as a Cognitive Virus",
-          "url": "https://news.ycombinator.com/item?id=49580164",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “LLMs as a Cognitive Virus”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (115 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "LLMs as a Cognitive Virus",
-              "url": "https://arxiv.org/abs/2609.03344",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: LLMs as a Cognitive Virus",
-              "url": "https://news.ycombinator.com/item?id=49580164",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_301621771ec0",
-      "createdAt": "2026-09-05T22:52:16.314Z",
-      "publishedAt": "2026-09-05T22:52:16.315Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1bdf71e1dcee",
-      "type": "signal",
-      "title": "Actively exploited sandbox RCE in all Chromium versions",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Actively exploited sandbox RCE in all Chromium versions",
-          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85046",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Actively exploited sandbox RCE in all Chromium versions",
-          "url": "https://news.ycombinator.com/item?id=49570669",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Actively exploited sandbox RCE in all Chromium versions”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (716 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Actively exploited sandbox RCE in all Chromium versions",
-              "url": "https://nvd.nist.gov/vuln/detail/cve-2026-85046",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Actively exploited sandbox RCE in all Chromium versions",
-              "url": "https://news.ycombinator.com/item?id=49570669",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_db94874f43a3",
-      "createdAt": "2026-09-05T21:08:58.519Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"exploit\" — claims like this need human verification"
-      ]
     }
   ]
 }
