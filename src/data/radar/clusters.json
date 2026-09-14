@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-14T07:08:59.788Z",
+  "updatedAt": "2026-09-14T14:15:27.931Z",
   "items": [
     {
       "id": "clu_6d56f2eff7f4",
@@ -17,7 +17,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-10T17:39:00.000Z",
       "latestAt": "2026-09-10T17:39:00.000Z"
     },
@@ -98,7 +98,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-10T17:56:41.000Z",
       "latestAt": "2026-09-10T17:56:41.000Z"
     },
@@ -277,7 +277,7 @@
       ],
       "size": 1,
       "importance": 0.78,
-      "novelty": 0.82,
+      "novelty": 0.83,
       "firstSeenAt": "2026-09-12T00:16:10Z",
       "latestAt": "2026-09-12T00:16:10Z"
     },
@@ -372,7 +372,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-10T17:56:36.000Z",
       "latestAt": "2026-09-10T17:56:36.000Z"
     },
@@ -486,7 +486,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-10T17:44:23.000Z",
       "latestAt": "2026-09-10T17:44:23.000Z"
     },
@@ -524,7 +524,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-10T17:43:09.000Z",
       "latestAt": "2026-09-10T17:43:09.000Z"
     },
@@ -605,25 +605,6 @@
       "latestAt": "2026-09-11T23:17:42Z"
     },
     {
-      "id": "clu_909d76bddf50",
-      "title": "Shopify moves back to Native from React Native",
-      "leadId": "sig_e0bea100c91b",
-      "memberIds": [
-        "sig_e0bea100c91b"
-      ],
-      "tags": [
-        "react"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.67,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T14:09:31Z",
-      "latestAt": "2026-09-10T14:09:31Z"
-    },
-    {
       "id": "clu_36f0dfaf50f4",
       "title": "Why are AI agents lying, cheating and coordinating?",
       "leadId": "sig_ae1c0b143270",
@@ -681,11 +662,30 @@
       "latestAt": "2026-09-10T19:43:22Z"
     },
     {
-      "id": "clu_14a994cc3437",
-      "title": "Cognition launches new SWE-2 model, Rivaling Fable 5.1 and GPT-Astra",
-      "leadId": "sig_69669daef825",
+      "id": "clu_f3bb185e010c",
+      "title": "What a time to be alive – rouge AI agents attack RubyGems.org",
+      "leadId": "sig_dce815e05e9f",
       "memberIds": [
-        "sig_69669daef825"
+        "sig_dce815e05e9f"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-14T12:40:57Z",
+      "latestAt": "2026-09-14T12:40:57Z"
+    },
+    {
+      "id": "clu_e7aab8c3d18c",
+      "title": "Apple's Siri AI Can Be Swapped Out for Claude, ChatGPT, Code Shows",
+      "leadId": "sig_5d637772aa95",
+      "memberIds": [
+        "sig_5d637772aa95"
       ],
       "tags": [
         "llm"
@@ -694,10 +694,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.65,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T15:29:47Z",
-      "latestAt": "2026-09-10T15:29:47Z"
+      "importance": 0.62,
+      "novelty": 0.87,
+      "firstSeenAt": "2026-09-14T12:01:32Z",
+      "latestAt": "2026-09-14T12:01:32Z"
+    },
+    {
+      "id": "clu_2622113367b1",
+      "title": "OpenArch – PyTorch implementations of modern LLM architectures",
+      "leadId": "sig_b401eeebb1cd",
+      "memberIds": [
+        "sig_b401eeebb1cd"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-14T07:55:19Z",
+      "latestAt": "2026-09-14T07:55:19Z"
     },
     {
       "id": "clu_e376b7353951",
@@ -852,6 +871,25 @@
       "latestAt": "2026-09-12T14:45:28Z"
     },
     {
+      "id": "clu_a6fcdf165793",
+      "title": "Bad benchmarks and evals: Senior SWE-Bench, napkin math, and winter tires",
+      "leadId": "sig_2d0aff2903a7",
+      "memberIds": [
+        "sig_2d0aff2903a7"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-11T09:31:27Z",
+      "latestAt": "2026-09-11T09:31:27Z"
+    },
+    {
       "id": "clu_d276762be8e0",
       "title": "Ask HN: Are we losing our engineering literacy?",
       "leadId": "sig_56e09038ad7a",
@@ -904,7 +942,7 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.8,
+      "novelty": 0.86,
       "firstSeenAt": "2026-09-11T13:54:17Z",
       "latestAt": "2026-09-11T13:54:17Z"
     },
@@ -923,7 +961,7 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T02:51:51Z",
       "latestAt": "2026-09-11T02:51:51Z"
     },
@@ -945,25 +983,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-09-11T23:43:53Z",
       "latestAt": "2026-09-11T23:43:53Z"
-    },
-    {
-      "id": "clu_a6fcdf165793",
-      "title": "Bad benchmarks and evals: Senior SWE-Bench, napkin math, and winter tires",
-      "leadId": "sig_2d0aff2903a7",
-      "memberIds": [
-        "sig_2d0aff2903a7"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.56,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T09:31:27Z",
-      "latestAt": "2026-09-11T09:31:27Z"
     },
     {
       "id": "clu_1e91a7b4ed58",
@@ -1037,7 +1056,7 @@
       ],
       "size": 1,
       "importance": 0.51,
-      "novelty": 0.83,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-10T18:35:21Z",
       "latestAt": "2026-09-10T18:35:21Z"
     },
@@ -1071,7 +1090,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.93,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-11T04:00:00.000Z",
       "latestAt": "2026-09-11T04:00:00.000Z"
     },
@@ -1105,9 +1124,26 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-10T17:00:00.000Z",
       "latestAt": "2026-09-10T17:00:00.000Z"
+    },
+    {
+      "id": "clu_4d5050d1423a",
+      "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
+      "leadId": "sig_0fa77dcd1de2",
+      "memberIds": [
+        "sig_0fa77dcd1de2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-13T21:06:13Z",
+      "latestAt": "2026-09-13T21:06:13Z"
     },
     {
       "id": "clu_932a0a4a549b",
@@ -1122,26 +1158,9 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.8,
+      "novelty": 0.83,
       "firstSeenAt": "2026-09-11T17:45:12Z",
       "latestAt": "2026-09-11T17:45:12Z"
-    },
-    {
-      "id": "clu_4d5050d1423a",
-      "title": "Fable 5.1 Solves the Cyphral Distich, a 370-year-old cipher",
-      "leadId": "sig_0fa77dcd1de2",
-      "memberIds": [
-        "sig_0fa77dcd1de2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-09-13T21:06:13Z",
-      "latestAt": "2026-09-13T21:06:13Z"
     },
     {
       "id": "clu_7f32276fef05",
@@ -1280,38 +1299,21 @@
       "latestAt": "2026-09-11T18:24:55Z"
     },
     {
-      "id": "clu_1bb0bc5d33a8",
-      "title": "LG denies TV spying claims, says tracking and snooping concerns 'not true'",
-      "leadId": "sig_de6a287220a0",
+      "id": "clu_2e0217dd1a83",
+      "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
+      "leadId": "sig_4827a6903f84",
       "memberIds": [
-        "sig_de6a287220a0"
+        "sig_4827a6903f84"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T15:31:37Z",
-      "latestAt": "2026-09-10T15:31:37Z"
-    },
-    {
-      "id": "clu_3828ab976422",
-      "title": "Don't Let Anyone Take Away Your Big Box of Cables",
-      "leadId": "sig_09c7ffe7ea5e",
-      "memberIds": [
-        "sig_09c7ffe7ea5e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T15:27:22Z",
-      "latestAt": "2026-09-10T15:27:22Z"
+      "importance": 0.34,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-13T21:47:04Z",
+      "latestAt": "2026-09-13T21:47:04Z"
     },
     {
       "id": "clu_fb21216f4e8c",
@@ -1360,7 +1362,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-13T14:28:36Z",
       "latestAt": "2026-09-13T14:28:36Z"
     },
@@ -1411,7 +1413,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.91,
+      "novelty": 0.83,
       "firstSeenAt": "2026-09-12T11:42:32Z",
       "latestAt": "2026-09-12T11:42:32Z"
     },
@@ -1450,28 +1452,11 @@
       "latestAt": "2026-09-11T00:42:41Z"
     },
     {
-      "id": "clu_8f6cb5912207",
-      "title": "Technique for Manipulating Satellite Photos Now Reveals Ancient Images (2025)",
-      "leadId": "sig_8eca1292c273",
+      "id": "clu_ac0613c4ee30",
+      "title": "Nike exits the S&P 100 after 18 years and a $200B market-cap wipeout",
+      "leadId": "sig_8f9b9f0bfe83",
       "memberIds": [
-        "sig_8eca1292c273"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-10T15:29:30Z",
-      "latestAt": "2026-09-10T15:29:30Z"
-    },
-    {
-      "id": "clu_2e0217dd1a83",
-      "title": "Registration without a phone number on Signal will use zero-knowledge proofs",
-      "leadId": "sig_4827a6903f84",
-      "memberIds": [
-        "sig_4827a6903f84"
+        "sig_8f9b9f0bfe83"
       ],
       "tags": [],
       "sources": [
@@ -1480,8 +1465,59 @@
       "size": 1,
       "importance": 0.33,
       "novelty": 0.9,
-      "firstSeenAt": "2026-09-13T21:47:04Z",
-      "latestAt": "2026-09-13T21:47:04Z"
+      "firstSeenAt": "2026-09-14T02:50:40Z",
+      "latestAt": "2026-09-14T02:50:40Z"
+    },
+    {
+      "id": "clu_95a9f6a2daab",
+      "title": "The case against JPEG XL",
+      "leadId": "sig_2f61b197bc53",
+      "memberIds": [
+        "sig_2f61b197bc53"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-14T01:02:37Z",
+      "latestAt": "2026-09-14T01:02:37Z"
+    },
+    {
+      "id": "clu_df01ba53a87b",
+      "title": "Apple's Dimensional Drawings",
+      "leadId": "sig_9cc347bcfd80",
+      "memberIds": [
+        "sig_9cc347bcfd80"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-14T00:11:21Z",
+      "latestAt": "2026-09-14T00:11:21Z"
+    },
+    {
+      "id": "clu_565437a0e355",
+      "title": "Mullenweg has returned as CEO after attempted board ouster",
+      "leadId": "sig_6bc712f9cf4a",
+      "memberIds": [
+        "sig_6bc712f9cf4a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-13T20:19:06Z",
+      "latestAt": "2026-09-13T20:19:06Z"
     },
     {
       "id": "clu_5aaf60bc3140",
@@ -1499,6 +1535,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-13T20:08:45Z",
       "latestAt": "2026-09-13T20:08:45Z"
+    },
+    {
+      "id": "clu_2f4af4fbd33d",
+      "title": "Ask HN: What are you working on? (September 2026)",
+      "leadId": "sig_97e14b967a5d",
+      "memberIds": [
+        "sig_97e14b967a5d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-09-13T17:31:38Z",
+      "latestAt": "2026-09-13T17:31:38Z"
     },
     {
       "id": "clu_059486211d1b",
@@ -1547,7 +1600,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-12T21:51:43Z",
       "latestAt": "2026-09-12T21:51:43Z"
     },
@@ -1773,46 +1826,11 @@
       "latestAt": "2026-09-10T17:14:12Z"
     },
     {
-      "id": "clu_b54564b16518",
-      "title": "Neki",
-      "leadId": "sig_17adfa586ca5",
+      "id": "clu_4c206b9368eb",
+      "title": "XCancel suspended \"due to a new development in the ongoing legal proceedings\"",
+      "leadId": "sig_f272630afc41",
       "memberIds": [
-        "sig_17adfa586ca5",
-        "sig_7855ce20ae8c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T15:43:49Z",
-      "latestAt": "2026-09-10T15:48:14Z"
-    },
-    {
-      "id": "clu_07461799a49f",
-      "title": "NASA Color Trick Was Meant for Mars. Now It's Unveiling Rock Art on Earth",
-      "leadId": "sig_20455c8fab82",
-      "memberIds": [
-        "sig_20455c8fab82"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T15:29:30Z",
-      "latestAt": "2026-09-10T15:29:30Z"
-    },
-    {
-      "id": "clu_df01ba53a87b",
-      "title": "Apple's Dimensional Drawings",
-      "leadId": "sig_9cc347bcfd80",
-      "memberIds": [
-        "sig_9cc347bcfd80"
+        "sig_f272630afc41"
       ],
       "tags": [],
       "sources": [
@@ -1820,9 +1838,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-09-14T00:11:21Z",
-      "latestAt": "2026-09-14T00:11:21Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-14T12:05:52Z",
+      "latestAt": "2026-09-14T12:05:52Z"
+    },
+    {
+      "id": "clu_9b7106988b7d",
+      "title": "EuroBirdPortal – Live bird movements across Europe",
+      "leadId": "sig_81cc7ee830ef",
+      "memberIds": [
+        "sig_81cc7ee830ef"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-14T08:25:47Z",
+      "latestAt": "2026-09-14T08:25:47Z"
     },
     {
       "id": "clu_4f7433644a40",
@@ -1857,23 +1892,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-09-13T17:57:59Z",
       "latestAt": "2026-09-13T17:57:59Z"
-    },
-    {
-      "id": "clu_2f4af4fbd33d",
-      "title": "Ask HN: What are you working on? (September 2026)",
-      "leadId": "sig_97e14b967a5d",
-      "memberIds": [
-        "sig_97e14b967a5d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-09-13T17:31:38Z",
-      "latestAt": "2026-09-13T17:31:38Z"
     },
     {
       "id": "clu_c65fcb300b29",
@@ -1974,9 +1992,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-12T19:35:36Z",
       "latestAt": "2026-09-12T19:35:36Z"
+    },
+    {
+      "id": "clu_8aec2b0fa1fe",
+      "title": "An atlas of periodic solutions to the three-body problem",
+      "leadId": "sig_64c789458148",
+      "memberIds": [
+        "sig_64c789458148"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-12T10:13:24Z",
+      "latestAt": "2026-09-12T10:13:24Z"
     },
     {
       "id": "clu_a271b2871918",
@@ -2110,7 +2145,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-11T13:11:04Z",
       "latestAt": "2026-09-11T13:11:04Z"
     },
@@ -2127,7 +2162,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-11T11:17:50Z",
       "latestAt": "2026-09-11T11:17:50Z"
     },
@@ -2178,7 +2213,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-09-10T17:23:42Z",
       "latestAt": "2026-09-10T17:23:42Z"
     },
@@ -2217,28 +2252,11 @@
       "latestAt": "2026-09-10T15:57:40Z"
     },
     {
-      "id": "clu_6dfd5c842b3f",
-      "title": "Silicon Valley Is Transforming the Military-Industrial Complex",
-      "leadId": "sig_25a7e89934c3",
+      "id": "clu_277588559870",
+      "title": "A 386 PC for Your RP2350",
+      "leadId": "sig_d23febd8527a",
       "memberIds": [
-        "sig_25a7e89934c3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T15:47:50Z",
-      "latestAt": "2026-09-10T15:47:50Z"
-    },
-    {
-      "id": "clu_95a9f6a2daab",
-      "title": "The case against JPEG XL",
-      "leadId": "sig_2f61b197bc53",
-      "memberIds": [
-        "sig_2f61b197bc53"
+        "sig_d23febd8527a"
       ],
       "tags": [],
       "sources": [
@@ -2246,9 +2264,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-14T01:02:37Z",
-      "latestAt": "2026-09-14T01:02:37Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-14T08:25:57Z",
+      "latestAt": "2026-09-14T08:25:57Z"
     },
     {
       "id": "clu_e1c4b695e527",
@@ -2283,23 +2301,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-09-13T20:33:18Z",
       "latestAt": "2026-09-13T20:33:18Z"
-    },
-    {
-      "id": "clu_565437a0e355",
-      "title": "Mullenweg has returned as CEO after attempted board ouster",
-      "leadId": "sig_6bc712f9cf4a",
-      "memberIds": [
-        "sig_6bc712f9cf4a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-09-13T20:19:06Z",
-      "latestAt": "2026-09-13T20:19:06Z"
     },
     {
       "id": "clu_63f87c661c1e",
@@ -2523,6 +2524,23 @@
       "latestAt": "2026-09-11T18:30:07Z"
     },
     {
+      "id": "clu_ba695cc8d1bb",
+      "title": "Rope, twine and thread: Invisible technologies of the Stone Age",
+      "leadId": "sig_ec58d3601956",
+      "memberIds": [
+        "sig_ec58d3601956"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-11T17:38:11Z",
+      "latestAt": "2026-09-11T17:38:11Z"
+    },
+    {
       "id": "clu_aa4ec546625c",
       "title": "Show HN: Hacker News, Without AI",
       "leadId": "sig_31f2504fd88e",
@@ -2552,7 +2570,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.8,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-11T15:56:37Z",
       "latestAt": "2026-09-11T15:56:37Z"
     },
@@ -2569,7 +2587,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-11T15:29:35Z",
       "latestAt": "2026-09-11T15:29:35Z"
     },
@@ -2654,7 +2672,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-10T23:10:06Z",
       "latestAt": "2026-09-10T23:10:06Z"
     },
@@ -2688,9 +2706,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-10T19:44:15Z",
       "latestAt": "2026-09-10T19:44:15Z"
+    },
+    {
+      "id": "clu_2e21ccae733a",
+      "title": "The GDR and Vietnam: From Fake Coffee to Coffee Empire",
+      "leadId": "sig_b206c3e11140",
+      "memberIds": [
+        "sig_b206c3e11140"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-10T19:39:13Z",
+      "latestAt": "2026-09-10T19:39:13Z"
     },
     {
       "id": "clu_850ecf7d40b8",
@@ -2705,7 +2740,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-09-10T19:03:34Z",
       "latestAt": "2026-09-10T19:03:34Z"
     },
@@ -2727,11 +2762,11 @@
       "latestAt": "2026-09-10T17:30:39Z"
     },
     {
-      "id": "clu_ac0613c4ee30",
-      "title": "Nike exits the S&P 100 after 18 years and a $200B market-cap wipeout",
-      "leadId": "sig_8f9b9f0bfe83",
+      "id": "clu_fc1b1f9f8c1b",
+      "title": "Texas judge rules TikTok misled users on child safety feature",
+      "leadId": "sig_9051c895f6d5",
       "memberIds": [
-        "sig_8f9b9f0bfe83"
+        "sig_9051c895f6d5"
       ],
       "tags": [],
       "sources": [
@@ -2739,9 +2774,43 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-14T02:50:40Z",
-      "latestAt": "2026-09-14T02:50:40Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-14T12:37:42Z",
+      "latestAt": "2026-09-14T12:37:42Z"
+    },
+    {
+      "id": "clu_9698f76e7114",
+      "title": "Show HN: Kinesis – Control your Mac with the Meta Neural Band",
+      "leadId": "sig_98cab947ad65",
+      "memberIds": [
+        "sig_98cab947ad65"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-14T12:01:31Z",
+      "latestAt": "2026-09-14T12:01:31Z"
+    },
+    {
+      "id": "clu_4f266eb608e0",
+      "title": "Big AI sets out its terms for regulatory capture",
+      "leadId": "sig_4ae9bf02b2b4",
+      "memberIds": [
+        "sig_4ae9bf02b2b4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-14T10:28:28Z",
+      "latestAt": "2026-09-14T10:28:28Z"
     },
     {
       "id": "clu_9baecbd0f106",
@@ -2858,7 +2927,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-09-12T14:25:07Z",
       "latestAt": "2026-09-12T14:25:07Z"
     },
@@ -2943,7 +3012,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.85,
+      "novelty": 0.86,
       "firstSeenAt": "2026-09-11T21:48:00Z",
       "latestAt": "2026-09-11T21:48:00Z"
     },
@@ -2994,7 +3063,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.8,
+      "novelty": 0.82,
       "firstSeenAt": "2026-09-11T17:54:53Z",
       "latestAt": "2026-09-11T17:54:53Z"
     },
@@ -3028,7 +3097,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-11T17:00:17Z",
       "latestAt": "2026-09-11T17:00:17Z"
     },
@@ -3147,26 +3216,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-10T22:33:45Z",
       "latestAt": "2026-09-10T22:33:45Z"
-    },
-    {
-      "id": "clu_2e21ccae733a",
-      "title": "The GDR and Vietnam: From Fake Coffee to Coffee Empire",
-      "leadId": "sig_b206c3e11140",
-      "memberIds": [
-        "sig_b206c3e11140"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T19:39:13Z",
-      "latestAt": "2026-09-10T19:39:13Z"
     },
     {
       "id": "clu_8c0af438038a",
@@ -3181,26 +3233,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-09-10T16:52:11Z",
       "latestAt": "2026-09-10T16:52:11Z"
     },
     {
-      "id": "clu_7abdb0661811",
-      "title": "Amazon pilots ad services in ChatGPT",
-      "leadId": "sig_bbe2ba968330",
+      "id": "clu_9469252bcd21",
+      "title": "Rockstar had a mole in the union worker discord server",
+      "leadId": "sig_55ca2d8b2758",
       "memberIds": [
-        "sig_bbe2ba968330"
+        "sig_55ca2d8b2758"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T14:13:09Z",
-      "latestAt": "2026-09-10T14:13:09Z"
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-14T11:45:08Z",
+      "latestAt": "2026-09-14T11:45:08Z"
     },
     {
       "id": "clu_95457fac4905",
@@ -3356,23 +3408,6 @@
       "latestAt": "2026-09-12T09:08:54Z"
     },
     {
-      "id": "clu_ba695cc8d1bb",
-      "title": "Rope, twine and thread: Invisible technologies of the Stone Age",
-      "leadId": "sig_ec58d3601956",
-      "memberIds": [
-        "sig_ec58d3601956"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T17:38:11Z",
-      "latestAt": "2026-09-11T17:38:11Z"
-    },
-    {
       "id": "clu_094bb14e86f8",
       "title": "Remember Hong Kong",
       "leadId": "sig_16e584c8b21c",
@@ -3456,6 +3491,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-10T15:52:02Z",
       "latestAt": "2026-09-10T15:52:02Z"
+    },
+    {
+      "id": "clu_ed859f0dc6be",
+      "title": "Temporal raises $550M at a $12.55B valuation",
+      "leadId": "sig_8d0a4eff7714",
+      "memberIds": [
+        "sig_8d0a4eff7714"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-14T13:16:31Z",
+      "latestAt": "2026-09-14T13:16:31Z"
+    },
+    {
+      "id": "clu_66570a6fcf01",
+      "title": "'Offensively cheap': solar power is looking up",
+      "leadId": "sig_adc0e796413e",
+      "memberIds": [
+        "sig_adc0e796413e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-14T11:52:33Z",
+      "latestAt": "2026-09-14T11:52:33Z"
     },
     {
       "id": "clu_d3c941a8f7b2",
@@ -3589,7 +3658,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-09-12T15:33:48Z",
       "latestAt": "2026-09-12T15:33:48Z"
     },
@@ -3679,6 +3748,23 @@
       "latestAt": "2026-09-11T13:41:58Z"
     },
     {
+      "id": "clu_5aa7080c4c7c",
+      "title": "A Vacuum Diode for Make: Magazine",
+      "leadId": "sig_944fa2d9e0b2",
+      "memberIds": [
+        "sig_944fa2d9e0b2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-10T23:56:32Z",
+      "latestAt": "2026-09-10T23:56:32Z"
+    },
+    {
       "id": "clu_c7a946de7059",
       "title": "Secret systems used by Israel in mass killings of Gaza civilians revealed",
       "leadId": "sig_e1bcfda0574a",
@@ -3694,74 +3780,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-10T15:57:30Z",
       "latestAt": "2026-09-10T15:57:30Z"
-    },
-    {
-      "id": "clu_037d8122c787",
-      "title": "Show HN: EterDB, a Postgres fork that makes it easy to recover from incidents",
-      "leadId": "sig_a23e71f095f6",
-      "memberIds": [
-        "sig_a23e71f095f6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-09-10T15:41:36Z",
-      "latestAt": "2026-09-10T15:41:36Z"
-    },
-    {
-      "id": "clu_2cddab9c9197",
-      "title": "Show HN: Syq – copy files between machines fast (better than rsync)",
-      "leadId": "sig_4475ef74c3e2",
-      "memberIds": [
-        "sig_4475ef74c3e2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-09-10T15:01:27Z",
-      "latestAt": "2026-09-10T15:01:27Z"
-    },
-    {
-      "id": "clu_0a3d8d38d3fc",
-      "title": "Operation Smart Kettle – Börzels Blog",
-      "leadId": "sig_08a3677f5d45",
-      "memberIds": [
-        "sig_08a3677f5d45"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T14:53:30Z",
-      "latestAt": "2026-09-10T14:53:30Z"
-    },
-    {
-      "id": "clu_334b76a03824",
-      "title": "AI 2027 (2025)",
-      "leadId": "sig_863a6cf081af",
-      "memberIds": [
-        "sig_863a6cf081af"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T14:27:00Z",
-      "latestAt": "2026-09-10T14:27:00Z"
     },
     {
       "id": "clu_84d4e92c5672",
@@ -3912,7 +3930,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-11T16:50:51Z",
       "latestAt": "2026-09-11T16:50:51Z"
     },
@@ -3951,57 +3969,6 @@
       "latestAt": "2026-09-11T00:45:26Z"
     },
     {
-      "id": "clu_f0236b8e0d6c",
-      "title": "Show HN: MultiMatte, a Promptable Image Background Removal Model",
-      "leadId": "sig_ffa0805c9279",
-      "memberIds": [
-        "sig_ffa0805c9279"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-09-10T15:50:25Z",
-      "latestAt": "2026-09-10T15:50:25Z"
-    },
-    {
-      "id": "clu_89403ea55e94",
-      "title": "I build a mechanical watch face: a real gear train for a watch with no gears",
-      "leadId": "sig_91e4ace26249",
-      "memberIds": [
-        "sig_91e4ace26249"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T15:35:36Z",
-      "latestAt": "2026-09-10T15:35:36Z"
-    },
-    {
-      "id": "clu_f9ffd6778ba2",
-      "title": "Ode to Metadata",
-      "leadId": "sig_27823246ed9a",
-      "memberIds": [
-        "sig_27823246ed9a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T14:24:47Z",
-      "latestAt": "2026-09-10T14:24:47Z"
-    },
-    {
       "id": "clu_cc138d69cba8",
       "title": "Of Gods and Languages: On \"When God Spoke Greek\" (2013)",
       "leadId": "sig_ce095b76b3f0",
@@ -4031,7 +3998,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.82,
+      "novelty": 0.83,
       "firstSeenAt": "2026-09-14T01:14:25Z",
       "latestAt": "2026-09-14T01:14:25Z"
     },
@@ -4121,6 +4088,23 @@
       "latestAt": "2026-09-11T15:53:44Z"
     },
     {
+      "id": "clu_c172541c2cd6",
+      "title": "Devil's Arrows: Ancient builders hauled 55k-lb stones 11 miles for UK stone row",
+      "leadId": "sig_7f5fac417552",
+      "memberIds": [
+        "sig_7f5fac417552"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-11T14:55:41Z",
+      "latestAt": "2026-09-11T14:55:41Z"
+    },
+    {
       "id": "clu_a19d10f589ba",
       "title": "Reconstructing Concurrency Invariants Through Medieval East Asian Logic",
       "leadId": "sig_776ebf85b76f",
@@ -4189,23 +4173,6 @@
       "latestAt": "2026-09-10T16:08:54Z"
     },
     {
-      "id": "clu_d235769b804b",
-      "title": "Show HN: See Sounds on Your Webcam",
-      "leadId": "sig_27bb2dc4c24e",
-      "memberIds": [
-        "sig_27bb2dc4c24e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-10T14:43:49Z",
-      "latestAt": "2026-09-10T14:43:49Z"
-    },
-    {
       "id": "clu_74ebbd6f3fcd",
       "title": "Show HN: Liniora – Ever thought about replacing your project manager?",
       "leadId": "sig_0960fd3f5cd0",
@@ -4218,7 +4185,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.83,
+      "novelty": 0.85,
       "firstSeenAt": "2026-09-12T12:15:12Z",
       "latestAt": "2026-09-12T12:15:12Z"
     },
@@ -4240,6 +4207,23 @@
       "latestAt": "2026-09-11T16:13:51Z"
     },
     {
+      "id": "clu_a95b505dd227",
+      "title": "Optimizing Anamorphic Sculptures",
+      "leadId": "sig_42557cb851d1",
+      "memberIds": [
+        "sig_42557cb851d1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-11T12:25:37Z",
+      "latestAt": "2026-09-11T12:25:37Z"
+    },
+    {
       "id": "clu_31b1bbc42805",
       "title": "Anthropic blocks 'malicious use' of AI that could develop biological weapons",
       "leadId": "sig_10772c597888",
@@ -4252,7 +4236,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-11T06:19:06Z",
       "latestAt": "2026-09-11T06:19:06Z"
     },
@@ -4272,6 +4256,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-11T04:28:17Z",
       "latestAt": "2026-09-11T04:28:17Z"
+    },
+    {
+      "id": "clu_1a5477bc6417",
+      "title": "Ubuntu 26.10 completes transition to Rust-based coreutils",
+      "leadId": "sig_0cbcfb956928",
+      "memberIds": [
+        "sig_0cbcfb956928"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-14T13:38:58Z",
+      "latestAt": "2026-09-14T13:38:58Z"
+    },
+    {
+      "id": "clu_74e9b5a47bbc",
+      "title": "People Who Can't Picture Anything Are Rewriting the Science of Imagination",
+      "leadId": "sig_b3d081257b6b",
+      "memberIds": [
+        "sig_b3d081257b6b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-14T13:23:53Z",
+      "latestAt": "2026-09-14T13:23:53Z"
     },
     {
       "id": "clu_d4885c1ed602",
