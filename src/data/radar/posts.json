@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-09-15T01:22:58.867Z",
+  "updatedAt": "2026-09-15T07:38:29.164Z",
   "items": [
+    {
+      "id": "post_7449e9572bdc",
+      "type": "signal",
+      "title": "When LLM judges agree, should we believe them?",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "When LLM judges agree, should we believe them?",
+          "url": "https://www.amazon.science/blog/when-llm-judges-agree-should-we-believe-them",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: When LLM judges agree, should we believe them?",
+          "url": "https://news.ycombinator.com/item?id=49699590",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “When LLM judges agree, should we believe them?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (35 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "When LLM judges agree, should we believe them?",
+              "url": "https://www.amazon.science/blog/when-llm-judges-agree-should-we-believe-them",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: When LLM judges agree, should we believe them?",
+              "url": "https://news.ycombinator.com/item?id=49699590",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a7e0c28a4419",
+      "createdAt": "2026-09-15T07:38:29.160Z",
+      "publishedAt": "2026-09-15T07:38:29.162Z",
+      "autoPublished": true
+    },
     {
       "id": "post_dbef202b96ee",
       "type": "signal",
@@ -7300,69 +7361,6 @@
       "createdAt": "2026-09-06T05:50:29.856Z",
       "publishedAt": "2026-09-06T05:50:29.857Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_4668fdb21495",
-      "type": "signal",
-      "title": "Georgi Gerganov on llama.cpp/ggml future after Nvidia acquisition of HuggingFace",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Georgi Gerganov on llama.cpp/ggml future after Nvidia acquisition of HuggingFace",
-          "url": "https://twitter.com/ggerganov/status/2095897173376618881",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Georgi Gerganov on llama.cpp/ggml future after Nvidia acquisition of HuggingFace",
-          "url": "https://news.ycombinator.com/item?id=49567357",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Georgi Gerganov on llama.cpp/ggml future after Nvidia acquisition of HuggingFace”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Georgi Gerganov on llama.cpp/ggml future after Nvidia acquisition of HuggingFace",
-              "url": "https://twitter.com/ggerganov/status/2095897173376618881",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Georgi Gerganov on llama.cpp/ggml future after Nvidia acquisition of HuggingFace",
-              "url": "https://news.ycombinator.com/item?id=49567357",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_775d60107ff8",
-      "createdAt": "2026-09-06T00:50:54.963Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"acquisition\" — claims like this need human verification"
-      ]
     }
   ]
 }
