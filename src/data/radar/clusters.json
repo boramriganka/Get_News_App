@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-15T12:08:11.266Z",
+  "updatedAt": "2026-09-15T17:09:08.858Z",
   "items": [
     {
       "id": "clu_0b488ccbba8b",
@@ -157,7 +157,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T17:09:15.000Z",
       "latestAt": "2026-09-11T17:09:15.000Z"
     },
@@ -217,7 +217,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-11T16:41:22.000Z",
       "latestAt": "2026-09-11T16:41:22.000Z"
     },
@@ -374,7 +374,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T17:34:25.000Z",
       "latestAt": "2026-09-11T17:34:25.000Z"
     },
@@ -488,7 +488,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T16:57:02.000Z",
       "latestAt": "2026-09-11T16:57:02.000Z"
     },
@@ -626,25 +626,6 @@
       "latestAt": "2026-09-13T01:22:31Z"
     },
     {
-      "id": "clu_e1f5a5defafa",
-      "title": "Claude is no longer available for minors",
-      "leadId": "sig_8e10c98735ba",
-      "memberIds": [
-        "sig_8e10c98735ba"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.66,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T10:48:00Z",
-      "latestAt": "2026-09-11T10:48:00Z"
-    },
-    {
       "id": "clu_33ca9543cee1",
       "title": "Pion, an agent designed to run any company autonomously",
       "leadId": "sig_310d4fd0496b",
@@ -683,6 +664,25 @@
       "latestAt": "2026-09-14T16:32:23Z"
     },
     {
+      "id": "clu_43b8df9209a0",
+      "title": "How much of F-Droid is LLM generated?",
+      "leadId": "sig_9005c448cf68",
+      "memberIds": [
+        "sig_9005c448cf68"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-15T09:47:48Z",
+      "latestAt": "2026-09-15T09:47:48Z"
+    },
+    {
       "id": "clu_51f10883bdb4",
       "title": "GPT-5.6 Luna vs. GPT-6 Astra: Is a $1.20 Model Good Enough for Code Review?",
       "leadId": "sig_82404ffdc91b",
@@ -697,7 +697,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-14T19:56:20Z",
       "latestAt": "2026-09-14T19:56:20Z"
     },
@@ -716,7 +716,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.8,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-14T16:14:24Z",
       "latestAt": "2026-09-14T16:14:24Z"
     },
@@ -735,7 +735,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.87,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-14T12:01:32Z",
       "latestAt": "2026-09-14T12:01:32Z"
     },
@@ -797,44 +797,6 @@
       "latestAt": "2026-09-12T11:13:38Z"
     },
     {
-      "id": "clu_5e2812844905",
-      "title": "RTK reports token savings, but our cost benchmarks disagree",
-      "leadId": "sig_b19b71063ad7",
-      "memberIds": [
-        "sig_b19b71063ad7"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-11T11:15:13Z",
-      "latestAt": "2026-09-11T11:15:13Z"
-    },
-    {
-      "id": "clu_43b8df9209a0",
-      "title": "How much of F-Droid is LLM generated?",
-      "leadId": "sig_9005c448cf68",
-      "memberIds": [
-        "sig_9005c448cf68"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-09-15T09:47:48Z",
-      "latestAt": "2026-09-15T09:47:48Z"
-    },
-    {
       "id": "clu_b685cd516914",
       "title": "AgentsDock: An IDE designed for agentic AI research",
       "leadId": "sig_ffba553be462",
@@ -849,9 +811,66 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-12T23:45:58Z",
       "latestAt": "2026-09-12T23:45:58Z"
+    },
+    {
+      "id": "clu_960b2313dcec",
+      "title": "There's a 100% Chance AI Agents Are Ruining the Internet",
+      "leadId": "sig_03ae8bfda20c",
+      "memberIds": [
+        "sig_03ae8bfda20c"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-09-15T16:38:45Z",
+      "latestAt": "2026-09-15T16:38:45Z"
+    },
+    {
+      "id": "clu_fe745a9fb281",
+      "title": "Show HN: Panel – A research workspace where the agent can build its own panes",
+      "leadId": "sig_9ebc15d64c06",
+      "memberIds": [
+        "sig_9ebc15d64c06"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-15T13:58:37Z",
+      "latestAt": "2026-09-15T13:58:37Z"
+    },
+    {
+      "id": "clu_1b3c97345f63",
+      "title": "Show HN: Ordewell – turn one goal into an ordered plan of coding-agent tasks",
+      "leadId": "sig_ce5601e55584",
+      "memberIds": [
+        "sig_ce5601e55584"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-15T13:31:37Z",
+      "latestAt": "2026-09-15T13:31:37Z"
     },
     {
       "id": "clu_a7e0c28a4419",
@@ -873,25 +892,6 @@
       "latestAt": "2026-09-14T16:29:30Z"
     },
     {
-      "id": "clu_c2473e95f2b4",
-      "title": "Moonshot serves Claude instead of Kimi and collects exchanges for model training",
-      "leadId": "sig_da668dee4252",
-      "memberIds": [
-        "sig_da668dee4252"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-11T11:36:24Z",
-      "latestAt": "2026-09-11T11:36:24Z"
-    },
-    {
       "id": "clu_798f2c2da7af",
       "title": "I made a build visualizer to understand Bun's compile times",
       "leadId": "sig_b068269f0548",
@@ -911,23 +911,61 @@
       "latestAt": "2026-09-12T14:45:28Z"
     },
     {
-      "id": "clu_a6fcdf165793",
-      "title": "Bad benchmarks and evals: Senior SWE-Bench, napkin math, and winter tires",
-      "leadId": "sig_2d0aff2903a7",
+      "id": "clu_4a9aea489ac2",
+      "title": "What we have learned at OpenShell applying formal methods to control AI agents",
+      "leadId": "sig_772f5ce69330",
       "memberIds": [
-        "sig_2d0aff2903a7"
+        "sig_772f5ce69330"
       ],
       "tags": [
-        "ai-papers"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.59,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T09:31:27Z",
-      "latestAt": "2026-09-11T09:31:27Z"
+      "importance": 0.58,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-15T14:40:05Z",
+      "latestAt": "2026-09-15T14:40:05Z"
+    },
+    {
+      "id": "clu_6415e6d8f047",
+      "title": "The Inference Hardware Revolution of 2026",
+      "leadId": "sig_f8ac31063bfd",
+      "memberIds": [
+        "sig_f8ac31063bfd"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-15T14:24:08Z",
+      "latestAt": "2026-09-15T14:24:08Z"
+    },
+    {
+      "id": "clu_2621dfd8efda",
+      "title": "Show HN: Capsule – Single-file web apps that save their data into SQLite",
+      "leadId": "sig_b4f8812b4be5",
+      "memberIds": [
+        "sig_b4f8812b4be5"
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-15T13:31:40Z",
+      "latestAt": "2026-09-15T13:31:40Z"
     },
     {
       "id": "clu_d276762be8e0",
@@ -944,9 +982,28 @@
       ],
       "size": 1,
       "importance": 0.58,
-      "novelty": 0.83,
+      "novelty": 0.85,
       "firstSeenAt": "2026-09-13T15:23:57Z",
       "latestAt": "2026-09-13T15:23:57Z"
+    },
+    {
+      "id": "clu_f95fd425c4a5",
+      "title": "GRP-Obliteration: Unaligning LLMs with a Single Unlabeled Prompt",
+      "leadId": "sig_8a9d2531694c",
+      "memberIds": [
+        "sig_8a9d2531694c"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-15T14:31:23Z",
+      "latestAt": "2026-09-15T14:31:23Z"
     },
     {
       "id": "clu_8e26f70a976d",
@@ -963,28 +1020,9 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-09-13T16:17:07Z",
       "latestAt": "2026-09-13T16:17:07Z"
-    },
-    {
-      "id": "clu_57da4d5f2a10",
-      "title": "Show HN: Clawfight.ai MCP-driven agentic game play",
-      "leadId": "sig_02cae3a22c74",
-      "memberIds": [
-        "sig_02cae3a22c74"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-11T13:54:17Z",
-      "latestAt": "2026-09-11T13:54:17Z"
     },
     {
       "id": "clu_5ad317f3d5bb",
@@ -1057,10 +1095,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.51,
+      "importance": 0.54,
       "novelty": 1,
       "firstSeenAt": "2026-09-15T07:27:46Z",
       "latestAt": "2026-09-15T07:27:46Z"
+    },
+    {
+      "id": "clu_233b095d439e",
+      "title": "The CSS Zen Garden dream, finally shipped",
+      "leadId": "sig_d42508360879",
+      "memberIds": [
+        "sig_d42508360879"
+      ],
+      "tags": [
+        "design-systems"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.5,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-15T14:40:08Z",
+      "latestAt": "2026-09-15T14:40:08Z"
     },
     {
       "id": "clu_4d5050d1423a",
@@ -1095,6 +1152,57 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-09-11T17:45:12Z",
       "latestAt": "2026-09-11T17:45:12Z"
+    },
+    {
+      "id": "clu_097a2f1829af",
+      "title": "Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations",
+      "leadId": "sig_4e7ba9f5f04b",
+      "memberIds": [
+        "sig_4e7ba9f5f04b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-15T12:31:10Z",
+      "latestAt": "2026-09-15T12:31:10Z"
+    },
+    {
+      "id": "clu_c3611db9ca74",
+      "title": "25 years of mass surveillance is enough",
+      "leadId": "sig_d7845e38c425",
+      "memberIds": [
+        "sig_d7845e38c425"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-15T11:26:48Z",
+      "latestAt": "2026-09-15T11:26:48Z"
+    },
+    {
+      "id": "clu_f44e84bd87fb",
+      "title": "I can't stop thinking about Papua New Guinea",
+      "leadId": "sig_8410ab28b2f1",
+      "memberIds": [
+        "sig_8410ab28b2f1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-15T06:16:24Z",
+      "latestAt": "2026-09-15T06:16:24Z"
     },
     {
       "id": "clu_2539913ae67e",
@@ -1143,7 +1251,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-14T09:51:50Z",
       "latestAt": "2026-09-14T09:51:50Z"
     },
@@ -1262,7 +1370,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-12T03:14:20Z",
       "latestAt": "2026-09-12T03:14:20Z"
     },
@@ -1282,23 +1390,6 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-09-11T18:24:55Z",
       "latestAt": "2026-09-11T18:24:55Z"
-    },
-    {
-      "id": "clu_f44e84bd87fb",
-      "title": "I can't stop thinking about Papua New Guinea",
-      "leadId": "sig_8410ab28b2f1",
-      "memberIds": [
-        "sig_8410ab28b2f1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-15T06:16:24Z",
-      "latestAt": "2026-09-15T06:16:24Z"
     },
     {
       "id": "clu_3a8cc9194233",
@@ -1330,7 +1421,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-09-14T14:50:32Z",
       "latestAt": "2026-09-14T14:50:32Z"
     },
@@ -1505,6 +1596,23 @@
       "latestAt": "2026-09-11T18:05:21Z"
     },
     {
+      "id": "clu_d56294bbd8fc",
+      "title": "Java 27",
+      "leadId": "sig_2ad85f458f57",
+      "memberIds": [
+        "sig_2ad85f458f57"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-15T13:13:43Z",
+      "latestAt": "2026-09-15T13:13:43Z"
+    },
+    {
       "id": "clu_c0b1eee163f1",
       "title": "Linux from Scratch",
       "leadId": "sig_70139d9253c7",
@@ -1520,6 +1628,23 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-09-15T04:15:23Z",
       "latestAt": "2026-09-15T04:15:23Z"
+    },
+    {
+      "id": "clu_34b5c075d0dc",
+      "title": "US confirms for first time it has deployed space weapons",
+      "leadId": "sig_3a790bf32b8f",
+      "memberIds": [
+        "sig_3a790bf32b8f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-15T03:47:56Z",
+      "latestAt": "2026-09-15T03:47:56Z"
     },
     {
       "id": "clu_3e2da4ffe52e",
@@ -1704,7 +1829,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.8,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-13T20:19:06Z",
       "latestAt": "2026-09-13T20:19:06Z"
     },
@@ -1862,57 +1987,6 @@
       "latestAt": "2026-09-11T18:50:36Z"
     },
     {
-      "id": "clu_23ee7a0ead73",
-      "title": "Measuring the sloppiness of code",
-      "leadId": "sig_e9fa41919606",
-      "memberIds": [
-        "sig_e9fa41919606"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T13:42:28Z",
-      "latestAt": "2026-09-11T13:42:28Z"
-    },
-    {
-      "id": "clu_d155ec53dce0",
-      "title": "Houthis 'take control' of key island in global shipping route",
-      "leadId": "sig_1f7a9c71e8cb",
-      "memberIds": [
-        "sig_1f7a9c71e8cb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T13:41:38Z",
-      "latestAt": "2026-09-11T13:41:38Z"
-    },
-    {
-      "id": "clu_fbf3750b6fce",
-      "title": "Cherenkov Radiation - traveling faster than light",
-      "leadId": "sig_9e792b50e41b",
-      "memberIds": [
-        "sig_9e792b50e41b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T08:42:04Z",
-      "latestAt": "2026-09-11T08:42:04Z"
-    },
-    {
       "id": "clu_6d1cc9ea90dd",
       "title": "Suspected sabotage causes major Netherlands rail disruption",
       "leadId": "sig_7a7e08b5d834",
@@ -1928,6 +2002,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-15T10:22:46Z",
       "latestAt": "2026-09-15T10:22:46Z"
+    },
+    {
+      "id": "clu_1572c6a8150c",
+      "title": "Let's make quality the norm again",
+      "leadId": "sig_e87e5980f4b2",
+      "memberIds": [
+        "sig_e87e5980f4b2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-15T10:00:16Z",
+      "latestAt": "2026-09-15T10:00:16Z"
+    },
+    {
+      "id": "clu_cd5c82cea917",
+      "title": "Alternatives to MinIO for single-node local S3",
+      "leadId": "sig_35831c75c849",
+      "memberIds": [
+        "sig_35831c75c849"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-15T08:21:27Z",
+      "latestAt": "2026-09-15T08:21:27Z"
     },
     {
       "id": "clu_2b7186165afd",
@@ -2096,7 +2204,7 @@
       ],
       "size": 2,
       "importance": 0.32,
-      "novelty": 0.9,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-13T14:09:53Z",
       "latestAt": "2026-09-13T15:51:47Z"
     },
@@ -2116,6 +2224,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-13T14:25:13Z",
       "latestAt": "2026-09-13T14:25:13Z"
+    },
+    {
+      "id": "clu_647e29a18572",
+      "title": "OpenArm: An open-source 7DOF humanoid arm",
+      "leadId": "sig_621d5105d9d6",
+      "memberIds": [
+        "sig_621d5105d9d6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-13T14:17:49Z",
+      "latestAt": "2026-09-13T14:17:49Z"
     },
     {
       "id": "clu_77e4b8634761",
@@ -2283,7 +2408,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T17:25:23Z",
       "latestAt": "2026-09-11T17:25:23Z"
     },
@@ -2300,84 +2425,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T15:58:06Z",
       "latestAt": "2026-09-11T15:58:06Z"
     },
     {
-      "id": "clu_1df0b56ef96d",
-      "title": "Rune is now open source",
-      "leadId": "sig_276ab650ecdc",
+      "id": "clu_dc2a911495d2",
+      "title": "Show HN: Hacking a $20 4G wireless hotspot into a texting device",
+      "leadId": "sig_fee1ad50a626",
       "memberIds": [
-        "sig_276ab650ecdc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T15:31:47Z",
-      "latestAt": "2026-09-11T15:31:47Z"
-    },
-    {
-      "id": "clu_8f091a87bab1",
-      "title": "HuggingFace: Security.txt",
-      "leadId": "sig_8a5049d98b35",
-      "memberIds": [
-        "sig_8a5049d98b35"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T14:38:13Z",
-      "latestAt": "2026-09-11T14:38:13Z"
-    },
-    {
-      "id": "clu_0768655f503f",
-      "title": "Ask HN: Can we please limit the AI news flood?",
-      "leadId": "sig_9af4424a05ab",
-      "memberIds": [
-        "sig_9af4424a05ab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-11T13:11:04Z",
-      "latestAt": "2026-09-11T13:11:04Z"
-    },
-    {
-      "id": "clu_2e2ec64b321e",
-      "title": "The Waymo effect: how AI is quietly making research less collaborative",
-      "leadId": "sig_3b9f4e29d785",
-      "memberIds": [
-        "sig_3b9f4e29d785"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T11:17:50Z",
-      "latestAt": "2026-09-11T11:17:50Z"
-    },
-    {
-      "id": "clu_1572c6a8150c",
-      "title": "Let's make quality the norm again",
-      "leadId": "sig_e87e5980f4b2",
-      "memberIds": [
-        "sig_e87e5980f4b2"
+        "sig_fee1ad50a626"
       ],
       "tags": [],
       "sources": [
@@ -2385,9 +2442,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-09-15T10:00:16Z",
-      "latestAt": "2026-09-15T10:00:16Z"
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-15T13:20:24Z",
+      "latestAt": "2026-09-15T13:20:24Z"
     },
     {
       "id": "clu_35e29735c696",
@@ -2475,23 +2532,6 @@
       "latestAt": "2026-09-13T20:33:18Z"
     },
     {
-      "id": "clu_647e29a18572",
-      "title": "OpenArm: An open-source 7DOF humanoid arm",
-      "leadId": "sig_621d5105d9d6",
-      "memberIds": [
-        "sig_621d5105d9d6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-13T14:17:49Z",
-      "latestAt": "2026-09-13T14:17:49Z"
-    },
-    {
       "id": "clu_63f87c661c1e",
       "title": "US Customs supervisor busted for stealing hardware from Homeland Security PCs",
       "leadId": "sig_0dfdca4f9539",
@@ -2555,7 +2595,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-09-13T03:16:41Z",
       "latestAt": "2026-09-13T03:16:41Z"
     },
@@ -2725,7 +2765,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T18:30:07Z",
       "latestAt": "2026-09-11T18:30:07Z"
     },
@@ -2742,7 +2782,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T17:38:11Z",
       "latestAt": "2026-09-11T17:38:11Z"
     },
@@ -2759,7 +2799,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.7,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T16:08:50Z",
       "latestAt": "2026-09-11T16:08:50Z"
     },
@@ -2781,62 +2821,11 @@
       "latestAt": "2026-09-11T15:56:37Z"
     },
     {
-      "id": "clu_e5a8f60e2930",
-      "title": "Matt Mullenweg tells Automattic staff in Slack he's back in control after ouster",
-      "leadId": "sig_11e9c583bfdb",
+      "id": "clu_69d7ccd2f521",
+      "title": "Jiga (YC W21) Is Hiring Product Engineer (Remote/US)",
+      "leadId": "sig_c44bbe8f977a",
       "memberIds": [
-        "sig_11e9c583bfdb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-11T15:29:35Z",
-      "latestAt": "2026-09-11T15:29:35Z"
-    },
-    {
-      "id": "clu_61c5dbba12f1",
-      "title": "I Fixed a Tractor Using John Deere's Self-Repair Service. Farmers Aren't Sold",
-      "leadId": "sig_272b503a361c",
-      "memberIds": [
-        "sig_272b503a361c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T14:07:08Z",
-      "latestAt": "2026-09-11T14:07:08Z"
-    },
-    {
-      "id": "clu_9fe709c1f76b",
-      "title": "Neijuan",
-      "leadId": "sig_af46e38d8365",
-      "memberIds": [
-        "sig_af46e38d8365"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T08:26:56Z",
-      "latestAt": "2026-09-11T08:26:56Z"
-    },
-    {
-      "id": "clu_cd5c82cea917",
-      "title": "Alternatives to MinIO for single-node local S3",
-      "leadId": "sig_35831c75c849",
-      "memberIds": [
-        "sig_35831c75c849"
+        "sig_c44bbe8f977a"
       ],
       "tags": [],
       "sources": [
@@ -2844,9 +2833,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-09-15T08:21:27Z",
-      "latestAt": "2026-09-15T08:21:27Z"
+      "novelty": 0.69,
+      "firstSeenAt": "2026-09-15T17:00:31Z",
+      "latestAt": "2026-09-15T17:00:31Z"
     },
     {
       "id": "clu_0ad6d44af6d6",
@@ -3133,7 +3122,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-12T14:16:24Z",
       "latestAt": "2026-09-12T14:16:24Z"
     },
@@ -3184,7 +3173,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-09-12T09:43:44Z",
       "latestAt": "2026-09-12T09:43:44Z"
     },
@@ -3303,7 +3292,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-09-11T17:45:03Z",
       "latestAt": "2026-09-11T17:45:03Z"
     },
@@ -3342,72 +3331,21 @@
       "latestAt": "2026-09-11T16:03:05Z"
     },
     {
-      "id": "clu_3f20c31a5c2d",
-      "title": "Hacker News with reduced priority for AI driven content",
-      "leadId": "sig_b04c96053a96",
+      "id": "clu_1b913456f010",
+      "title": "Cartesian – AI 3D Modeling for Design",
+      "leadId": "sig_408dc4b1f282",
       "memberIds": [
-        "sig_b04c96053a96"
+        "sig_408dc4b1f282"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-09-11T15:52:49Z",
-      "latestAt": "2026-09-11T15:52:49Z"
-    },
-    {
-      "id": "clu_399c268089cd",
-      "title": "Alan's Random Insult Generator (1999)",
-      "leadId": "sig_cbbc4fbeed2c",
-      "memberIds": [
-        "sig_cbbc4fbeed2c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T15:34:53Z",
-      "latestAt": "2026-09-11T15:34:53Z"
-    },
-    {
-      "id": "clu_024445316f46",
-      "title": "New York thoracic surgeon: \"For many patients 9/11 is not over\"",
-      "leadId": "sig_58392d2b6110",
-      "memberIds": [
-        "sig_58392d2b6110"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T14:14:56Z",
-      "latestAt": "2026-09-11T14:14:56Z"
-    },
-    {
-      "id": "clu_acbec3a178f8",
-      "title": "Base84 deserves a place in file names",
-      "leadId": "sig_14a53e732c48",
-      "memberIds": [
-        "sig_14a53e732c48"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T09:06:45Z",
-      "latestAt": "2026-09-11T09:06:45Z"
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-15T15:26:45Z",
+      "latestAt": "2026-09-15T15:26:45Z"
     },
     {
       "id": "clu_5c8ffb94fbe2",
@@ -3425,6 +3363,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-14T16:00:33Z",
       "latestAt": "2026-09-14T16:00:33Z"
+    },
+    {
+      "id": "clu_e83b87a70177",
+      "title": "A rough guide for going back to the Moon",
+      "leadId": "sig_9e6cf054cf9e",
+      "memberIds": [
+        "sig_9e6cf054cf9e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-14T14:33:00Z",
+      "latestAt": "2026-09-14T14:33:00Z"
     },
     {
       "id": "clu_fc783760140f",
@@ -3459,6 +3414,40 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-14T11:45:08Z",
       "latestAt": "2026-09-14T11:45:08Z"
+    },
+    {
+      "id": "clu_42e6627aa7da",
+      "title": "Archiving pirate radio station Kool FM",
+      "leadId": "sig_7c8609c182a3",
+      "memberIds": [
+        "sig_7c8609c182a3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-14T10:01:05Z",
+      "latestAt": "2026-09-14T10:01:05Z"
+    },
+    {
+      "id": "clu_c5eeb4444c02",
+      "title": "Inverse-Square Law",
+      "leadId": "sig_db30d50e49f9",
+      "memberIds": [
+        "sig_db30d50e49f9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-14T04:45:43Z",
+      "latestAt": "2026-09-14T04:45:43Z"
     },
     {
       "id": "clu_95457fac4905",
@@ -3580,6 +3569,23 @@
       "latestAt": "2026-09-13T15:02:56Z"
     },
     {
+      "id": "clu_18422045fc54",
+      "title": "Sony's First Computer – The SMC-70 from 1982 [video]",
+      "leadId": "sig_2daa0d86d093",
+      "memberIds": [
+        "sig_2daa0d86d093"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-13T05:47:13Z",
+      "latestAt": "2026-09-13T05:47:13Z"
+    },
+    {
       "id": "clu_7c167026364d",
       "title": "A wandering black hole caught feeding on the run",
       "leadId": "sig_d38fa7e9e5e1",
@@ -3626,43 +3632,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-12T09:08:54Z",
       "latestAt": "2026-09-12T09:08:54Z"
     },
     {
-      "id": "clu_c172541c2cd6",
-      "title": "Devil's Arrows: Ancient builders hauled 55k-lb stones 11 miles for UK stone row",
-      "leadId": "sig_7f5fac417552",
+      "id": "clu_b53469b0053f",
+      "title": "Show HN: Check if your IP has appeared in a residential proxy network",
+      "leadId": "sig_23001e3f8887",
       "memberIds": [
-        "sig_7f5fac417552"
+        "sig_23001e3f8887"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-11T14:55:41Z",
-      "latestAt": "2026-09-11T14:55:41Z"
-    },
-    {
-      "id": "clu_094bb14e86f8",
-      "title": "Remember Hong Kong",
-      "leadId": "sig_16e584c8b21c",
-      "memberIds": [
-        "sig_16e584c8b21c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T12:34:25Z",
-      "latestAt": "2026-09-11T12:34:25Z"
+      "importance": 0.28,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-15T14:24:47Z",
+      "latestAt": "2026-09-15T14:24:47Z"
     },
     {
       "id": "clu_67e17c1e378d",
@@ -3813,9 +3802,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 0.82,
       "firstSeenAt": "2026-09-13T13:54:25Z",
       "latestAt": "2026-09-13T13:54:25Z"
+    },
+    {
+      "id": "clu_df757e2c05d2",
+      "title": "Giving up on smart rings",
+      "leadId": "sig_6c7b0ccc1704",
+      "memberIds": [
+        "sig_6c7b0ccc1704"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-12T22:00:20Z",
+      "latestAt": "2026-09-12T22:00:20Z"
     },
     {
       "id": "clu_822da57e6178",
@@ -3864,7 +3870,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-12T14:17:28Z",
       "latestAt": "2026-09-12T14:17:28Z"
     },
@@ -3903,21 +3909,21 @@
       "latestAt": "2026-09-12T02:01:53Z"
     },
     {
-      "id": "clu_ea3059ad6a4b",
-      "title": "Re-Engineering YouTube for the Living Room: Bringing \"Chrobalt\" to RDK",
-      "leadId": "sig_e882026d0136",
+      "id": "clu_13c8d9caecaf",
+      "title": "Closing the IPv6 first-packet gap with GRAND",
+      "leadId": "sig_20f7ad9eb66a",
       "memberIds": [
-        "sig_e882026d0136"
+        "sig_20f7ad9eb66a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
+      "importance": 0.27,
       "novelty": 1,
-      "firstSeenAt": "2026-09-11T13:41:58Z",
-      "latestAt": "2026-09-11T13:41:58Z"
+      "firstSeenAt": "2026-09-15T14:44:33Z",
+      "latestAt": "2026-09-15T14:44:33Z"
     },
     {
       "id": "clu_40a797edcdb9",
@@ -3937,11 +3943,11 @@
       "latestAt": "2026-09-14T16:00:56Z"
     },
     {
-      "id": "clu_e83b87a70177",
-      "title": "A rough guide for going back to the Moon",
-      "leadId": "sig_9e6cf054cf9e",
+      "id": "clu_bd384c847841",
+      "title": "Fixing an NZXT Signal 4K30 part 2: the green/pink video bug",
+      "leadId": "sig_5ee91ddbf769",
       "memberIds": [
-        "sig_9e6cf054cf9e"
+        "sig_5ee91ddbf769"
       ],
       "tags": [],
       "sources": [
@@ -3950,8 +3956,8 @@
       "size": 1,
       "importance": 0.27,
       "novelty": 0.93,
-      "firstSeenAt": "2026-09-14T14:33:00Z",
-      "latestAt": "2026-09-14T14:33:00Z"
+      "firstSeenAt": "2026-09-13T23:19:00Z",
+      "latestAt": "2026-09-13T23:19:00Z"
     },
     {
       "id": "clu_84d4e92c5672",
@@ -3966,7 +3972,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.87,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-13T11:47:23Z",
       "latestAt": "2026-09-13T11:47:23Z"
     },
@@ -4192,6 +4198,23 @@
       "latestAt": "2026-09-12T18:07:07Z"
     },
     {
+      "id": "clu_af12a34f40f9",
+      "title": "OrangePi Zero 3W Review: Tiny yet Powerful",
+      "leadId": "sig_e009b70741e6",
+      "memberIds": [
+        "sig_e009b70741e6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-12T17:27:06Z",
+      "latestAt": "2026-09-12T17:27:06Z"
+    },
+    {
       "id": "clu_039319ce2bea",
       "title": "Txt: A fast, keyboard-driven terminal text editor for engineers",
       "leadId": "sig_390262a53838",
@@ -4294,23 +4317,6 @@
       "latestAt": "2026-09-11T16:13:51Z"
     },
     {
-      "id": "clu_a95b505dd227",
-      "title": "Optimizing Anamorphic Sculptures",
-      "leadId": "sig_42557cb851d1",
-      "memberIds": [
-        "sig_42557cb851d1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-11T12:25:37Z",
-      "latestAt": "2026-09-11T12:25:37Z"
-    },
-    {
       "id": "clu_d4885c1ed602",
       "title": "Scientists Create a New Form of Ice at More Than 2000°C",
       "leadId": "sig_a74607c1ab02",
@@ -4323,7 +4329,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-13T01:12:04Z",
       "latestAt": "2026-09-13T01:12:04Z"
     },
