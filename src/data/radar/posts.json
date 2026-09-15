@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-09-15T07:38:29.164Z",
+  "updatedAt": "2026-09-15T13:27:52.718Z",
   "items": [
+    {
+      "id": "post_a1a712a7bbb7",
+      "type": "signal",
+      "title": "High-performance garbage collection for C++",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "High-performance garbage collection for C++",
+          "url": "https://v8.dev/blog/high-performance-cpp-gc",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: High-performance garbage collection for C++",
+          "url": "https://news.ycombinator.com/item?id=49695331",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “High-performance garbage collection for C++”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (54 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "High-performance garbage collection for C++",
+              "url": "https://v8.dev/blog/high-performance-cpp-gc",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: High-performance garbage collection for C++",
+              "url": "https://news.ycombinator.com/item?id=49695331",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5ad317f3d5bb",
+      "createdAt": "2026-09-15T13:27:52.717Z",
+      "publishedAt": "2026-09-15T13:27:52.717Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_61aaede3f927",
+      "type": "signal",
+      "title": "How much of F-Droid is LLM generated?",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "How much of F-Droid is LLM generated?",
+          "url": "https://tintotint.eu/whacky-corner/f-droid_slop",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How much of F-Droid is LLM generated?",
+          "url": "https://news.ycombinator.com/item?id=49710015",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How much of F-Droid is LLM generated?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (66 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How much of F-Droid is LLM generated?",
+              "url": "https://tintotint.eu/whacky-corner/f-droid_slop",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How much of F-Droid is LLM generated?",
+              "url": "https://news.ycombinator.com/item?id=49710015",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_43b8df9209a0",
+      "createdAt": "2026-09-15T13:27:52.712Z",
+      "publishedAt": "2026-09-15T13:27:52.714Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7449e9572bdc",
       "type": "signal",
@@ -7238,128 +7360,6 @@
       "clusterId": "clu_62a57de17714",
       "createdAt": "2026-09-06T05:50:29.860Z",
       "publishedAt": "2026-09-06T05:50:29.860Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_29688706498b",
-      "type": "signal",
-      "title": "OpenAI agents hijacked German website in previously undisclosed AI breakout",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "OpenAI agents hijacked German website in previously undisclosed AI breakout",
-          "url": "https://www.reuters.com/world/europe/openai-agents-hijacked-german-website-previously-undisclosed-ai-breakout-this-2026-09-04",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: OpenAI agents hijacked German website in previously undisclosed AI breakout",
-          "url": "https://news.ycombinator.com/item?id=49562744",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “OpenAI agents hijacked German website in previously undisclosed AI breakout”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OpenAI agents hijacked German website in previously undisclosed AI breakout",
-              "url": "https://www.reuters.com/world/europe/openai-agents-hijacked-german-website-previously-undisclosed-ai-breakout-this-2026-09-04",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: OpenAI agents hijacked German website in previously undisclosed AI breakout",
-              "url": "https://news.ycombinator.com/item?id=49562744",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5e38b2e3b4a6",
-      "createdAt": "2026-09-06T05:50:29.859Z",
-      "publishedAt": "2026-09-06T05:50:29.860Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3e83e62e1066",
-      "type": "signal",
-      "title": "Chrome again exempts Google from user site data settings",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Chrome again exempts Google from user site data settings",
-          "url": "https://lapcatsoftware.com/articles/2026/9/1.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Chrome again exempts Google from user site data settings",
-          "url": "https://news.ycombinator.com/item?id=49581870",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Chrome again exempts Google from user site data settings”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (235 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Chrome again exempts Google from user site data settings",
-              "url": "https://lapcatsoftware.com/articles/2026/9/1.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Chrome again exempts Google from user site data settings",
-              "url": "https://news.ycombinator.com/item?id=49581870",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_166c6885386a",
-      "createdAt": "2026-09-06T05:50:29.856Z",
-      "publishedAt": "2026-09-06T05:50:29.857Z",
       "autoPublished": true
     }
   ]
