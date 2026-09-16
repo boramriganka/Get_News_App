@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-09-16T20:02:24.214Z",
+  "updatedAt": "2026-09-16T22:52:50.869Z",
   "items": [
+    {
+      "id": "post_2c4855f5794d",
+      "type": "signal",
+      "title": "Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead",
+          "url": "https://arxiv.org/abs/2609.17394v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead",
+              "url": "https://arxiv.org/abs/2609.17394v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a27065add411",
+      "createdAt": "2026-09-16T22:52:50.869Z",
+      "publishedAt": "2026-09-16T22:52:50.869Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_57a9d3f242f9",
+      "type": "signal",
+      "title": "Enhancing Accessibility of Medical Texts through Large Language Model-Driven Plain Language Adaptation",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Enhancing Accessibility of Medical Texts through Large Language Model-Driven Plain Language Adaptation",
+          "url": "https://arxiv.org/abs/2609.17398v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "design-systems",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Enhancing Accessibility of Medical Texts through Large Language Model-Driven Plain Language Adaptation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Design systems, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Check the accessibility and theming implications before rolling into a shared component library.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Enhancing Accessibility of Medical Texts through Large Language Model-Driven Plain Language Adaptation",
+              "url": "https://arxiv.org/abs/2609.17398v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3a68529925b8",
+      "createdAt": "2026-09-16T22:52:50.868Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_809f592500ba",
+      "type": "signal",
+      "title": "Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",
+          "url": "https://arxiv.org/abs/2609.17435v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",
+              "url": "https://arxiv.org/abs/2609.17435v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_85307e6a6fc6",
+      "createdAt": "2026-09-16T22:52:50.863Z",
+      "publishedAt": "2026-09-16T22:52:50.864Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ef81e6246099",
       "type": "signal",
@@ -7018,168 +7188,6 @@
       "clusterId": "clu_afd7c979ec64",
       "createdAt": "2026-09-09T09:37:23.444Z",
       "publishedAt": "2026-09-09T09:37:23.444Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5ae7287b49d1",
-      "type": "signal",
-      "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
-          "url": "https://arxiv.org/abs/2609.09153v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Procedural Graphs: Self-Evolving Execution Structures for LLM Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
-              "url": "https://arxiv.org/abs/2609.09153v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2c8cd9514f43",
-      "createdAt": "2026-09-09T09:37:23.443Z",
-      "publishedAt": "2026-09-09T09:37:23.443Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_93ad927f95cd",
-      "type": "signal",
-      "title": "ReCite: Agentic Reasoning for Faithful Citation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "ReCite: Agentic Reasoning for Faithful Citation",
-          "url": "https://arxiv.org/abs/2609.09156v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ReCite: Agentic Reasoning for Faithful Citation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ReCite: Agentic Reasoning for Faithful Citation",
-              "url": "https://arxiv.org/abs/2609.09156v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_18fdb7d3d92d",
-      "createdAt": "2026-09-09T09:37:23.440Z",
-      "publishedAt": "2026-09-09T09:37:23.440Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e1f18c9005d8",
-      "type": "signal",
-      "title": "GPT Image 2.5 Flare and Sunburst now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "GPT Image 2.5 Flare and Sunburst now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gpt-image-2-5-flare-and-sunburst-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “GPT Image 2.5 Flare and Sunburst now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPT Image 2.5 Flare and Sunburst now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gpt-image-2-5-flare-and-sunburst-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d6ae1b0dd7f1",
-      "createdAt": "2026-09-09T04:33:59.188Z",
-      "publishedAt": "2026-09-09T04:33:59.189Z",
       "autoPublished": true
     }
   ]
