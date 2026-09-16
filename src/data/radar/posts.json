@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-09-16T16:45:46.284Z",
+  "updatedAt": "2026-09-16T17:42:58.187Z",
   "items": [
+    {
+      "id": "post_5e1b370451ac",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-16",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Agentic Societies Need a Social Harness",
+          "url": "https://arxiv.org/abs/2609.17527v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents",
+          "url": "https://arxiv.org/abs/2609.17523v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "When Should LLMs Abstain? Chain-of-Self-Questioning for Selective Risk Control",
+          "url": "https://arxiv.org/abs/2609.17516v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "What Breaks Under Pruning in Smart Homes, and When? Evaluating LLM Degradation Across Architectures and Task Complexity",
+          "url": "https://arxiv.org/abs/2609.17515v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Learning to solve hard problems in RL for LLMs by never giving up",
+          "url": "https://mnoukhov.github.io/posts/ngu",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Datamimic – don't let your coding agent invent its own test world",
+          "url": "https://github.com/rapiddweller/datamimic",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents",
+        "llm",
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 46 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agentic Societies Need a Social Harness — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "When Should LLMs Abstain? Chain-of-Self-Questioning for Selective Risk Control — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "What Breaks Under Pruning in Smart Homes, and When? Evaluating LLM Degradation Across Architectures and Task Complexity — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Learning to solve hard problems in RL for LLMs by never giving up — 1 source, importance 0.81, on the LLMs, AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Agentic Societies Need a Social Harness",
+              "url": "https://arxiv.org/abs/2609.17527v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents",
+              "url": "https://arxiv.org/abs/2609.17523v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "When Should LLMs Abstain? Chain-of-Self-Questioning for Selective Risk Control",
+              "url": "https://arxiv.org/abs/2609.17516v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "What Breaks Under Pruning in Smart Homes, and When? Evaluating LLM Degradation Across Architectures and Task Complexity",
+              "url": "https://arxiv.org/abs/2609.17515v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Learning to solve hard problems in RL for LLMs by never giving up",
+              "url": "https://mnoukhov.github.io/posts/ngu",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Datamimic – don't let your coding agent invent its own test world",
+              "url": "https://github.com/rapiddweller/datamimic",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-16",
+      "createdAt": "2026-09-16T17:42:58.185Z",
+      "publishedAt": "2026-09-16T17:42:58.187Z",
+      "autoPublished": true
+    },
     {
       "id": "post_cad888924597",
       "type": "signal",
@@ -7077,67 +7191,6 @@
       "clusterId": "clu_d5fc9b5ad861",
       "createdAt": "2026-09-08T21:48:23.432Z",
       "publishedAt": "2026-09-08T21:48:23.433Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5d71ddef81e8",
-      "type": "signal",
-      "title": "Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
-          "url": "https://quesma.com/blog/qwen38-27b-quantizations-benchmarked",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
-          "url": "https://news.ycombinator.com/item?id=49611128",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (80 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
-              "url": "https://quesma.com/blog/qwen38-27b-quantizations-benchmarked",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Benchmarking Qwen3.8 27B quantizations: 4-bit holds up, 1-bit collapses",
-              "url": "https://news.ycombinator.com/item?id=49611128",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_01affa4cd0d4",
-      "createdAt": "2026-09-08T18:34:07.885Z",
-      "publishedAt": "2026-09-08T18:34:07.885Z",
       "autoPublished": true
     }
   ]
