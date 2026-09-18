@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-09-17T21:18:31.145Z",
+  "updatedAt": "2026-09-18T00:09:10.313Z",
   "items": [
+    {
+      "id": "post_c10f436334b9",
+      "type": "signal",
+      "title": "DyMT-ESB: Dynamic Multi-Turn Evaluation of Social Bias in User-LLM Interactions",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "DyMT-ESB: Dynamic Multi-Turn Evaluation of Social Bias in User-LLM Interactions",
+          "url": "https://arxiv.org/abs/2609.18649v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “DyMT-ESB: Dynamic Multi-Turn Evaluation of Social Bias in User-LLM Interactions”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "DyMT-ESB: Dynamic Multi-Turn Evaluation of Social Bias in User-LLM Interactions",
+              "url": "https://arxiv.org/abs/2609.18649v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ea735e772c31",
+      "createdAt": "2026-09-18T00:09:10.313Z",
+      "publishedAt": "2026-09-18T00:09:10.313Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_2552f4c9c6af",
+      "type": "signal",
+      "title": "STRETCH the Boundaries: A Unified Self-Taught Framework for Progressive LLM Evolution",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "STRETCH the Boundaries: A Unified Self-Taught Framework for Progressive LLM Evolution",
+          "url": "https://arxiv.org/abs/2609.18642v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “STRETCH the Boundaries: A Unified Self-Taught Framework for Progressive LLM Evolution”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "STRETCH the Boundaries: A Unified Self-Taught Framework for Progressive LLM Evolution",
+              "url": "https://arxiv.org/abs/2609.18642v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_13d74c43e941",
+      "createdAt": "2026-09-18T00:09:10.313Z",
+      "publishedAt": "2026-09-18T00:09:10.313Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_5b643cc5e7bb",
+      "type": "signal",
+      "title": "Sub-second artifact deployments are now supported in Vercel CLI",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Sub-second artifact deployments are now supported in Vercel CLI",
+          "url": "https://vercel.com/changelog/sub-second-artifact-deployments-are-now-supported-in-vercel-cli",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Sub-second artifact deployments are now supported in Vercel CLI”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, AI agents, Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sub-second artifact deployments are now supported in Vercel CLI",
+              "url": "https://vercel.com/changelog/sub-second-artifact-deployments-are-now-supported-in-vercel-cli",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c4e93503415d",
+      "createdAt": "2026-09-18T00:09:10.309Z",
+      "publishedAt": "2026-09-18T00:09:10.310Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8d346690a897",
       "type": "signal",
@@ -7007,168 +7172,6 @@
       "clusterId": "clu_81a10bf0c4ac",
       "createdAt": "2026-09-10T09:36:24.340Z",
       "publishedAt": "2026-09-10T09:36:24.340Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8c062f8752d4",
-      "type": "signal",
-      "title": "Cross-Model Agreement as a Deployment-Time Reliability Signal for Automatic Polyp Segmentation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Cross-Model Agreement as a Deployment-Time Reliability Signal for Automatic Polyp Segmentation",
-          "url": "https://arxiv.org/abs/2609.10495v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Cross-Model Agreement as a Deployment-Time Reliability Signal for Automatic Polyp Segmentation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Cross-Model Agreement as a Deployment-Time Reliability Signal for Automatic Polyp Segmentation",
-              "url": "https://arxiv.org/abs/2609.10495v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c75733dea9a8",
-      "createdAt": "2026-09-10T09:36:24.340Z",
-      "publishedAt": "2026-09-10T09:36:24.340Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_68a6734644be",
-      "type": "signal",
-      "title": "Likelihood-free inference with nuisance parameters through normalizing flows",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Likelihood-free inference with nuisance parameters through normalizing flows",
-          "url": "https://arxiv.org/abs/2609.10534v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Likelihood-free inference with nuisance parameters through normalizing flows”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Likelihood-free inference with nuisance parameters through normalizing flows",
-              "url": "https://arxiv.org/abs/2609.10534v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1f3b3f5cb88e",
-      "createdAt": "2026-09-10T09:36:24.334Z",
-      "publishedAt": "2026-09-10T09:36:24.335Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_704eab05ed9d",
-      "type": "signal",
-      "title": "Beyond One-Size-Fits-All: Sample-Adaptive Strategy Routing for Vision Token Pruning in MLLMs",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Beyond One-Size-Fits-All: Sample-Adaptive Strategy Routing for Vision Token Pruning in MLLMs",
-          "url": "https://arxiv.org/abs/2609.10346v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Beyond One-Size-Fits-All: Sample-Adaptive Strategy Routing for Vision Token Pruning in MLLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Beyond One-Size-Fits-All: Sample-Adaptive Strategy Routing for Vision Token Pruning in MLLMs",
-              "url": "https://arxiv.org/abs/2609.10346v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e28958030c5b",
-      "createdAt": "2026-09-10T04:35:02.349Z",
-      "publishedAt": "2026-09-10T04:35:02.349Z",
       "autoPublished": true
     }
   ]
