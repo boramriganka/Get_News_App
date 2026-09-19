@@ -1,6 +1,181 @@
 {
-  "updatedAt": "2026-09-19T17:57:00.417Z",
+  "updatedAt": "2026-09-19T20:32:50.879Z",
   "items": [
+    {
+      "id": "post_4483baab93d6",
+      "type": "signal",
+      "title": "How to Write with an LLM",
+      "dek": "Signal note · 1 source · importance 0.66 · generated draft",
+      "sources": [
+        {
+          "title": "How to Write with an LLM",
+          "url": "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How to Write with an LLM",
+          "url": "https://news.ycombinator.com/item?id=49747070",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How to Write with an LLM”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (596 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How to Write with an LLM",
+              "url": "https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How to Write with an LLM",
+              "url": "https://news.ycombinator.com/item?id=49747070",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1754cd7900d5",
+      "createdAt": "2026-09-19T20:32:50.878Z",
+      "publishedAt": "2026-09-19T20:32:50.878Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_638ea70ed27c",
+      "type": "signal",
+      "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
+          "url": "https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GPT-6 Astra Solves a WWI German Radio Cipher",
+          "url": "https://news.ycombinator.com/item?id=49763987",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GPT-6 Astra Solves a WWI German Radio Cipher”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (313 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
+              "url": "https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GPT-6 Astra Solves a WWI German Radio Cipher",
+              "url": "https://news.ycombinator.com/item?id=49763987",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3542a9f7236c",
+      "createdAt": "2026-09-19T20:32:50.878Z",
+      "publishedAt": "2026-09-19T20:32:50.878Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_110f142ad864",
+      "type": "signal",
+      "title": "Reproducing, disclosing, and fixing the libheif vulnerability with Hacktron and the maintainers",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Reproducing, disclosing, and fixing the libheif vulnerability with Hacktron and the maintainers",
+          "url": "https://vercel.com/blog/reproducing-disclosing-and-fixing-the-libheif-vulnerability-with-hacktron-and-the-maintainers",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "react"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Reproducing, disclosing, and fixing the libheif vulnerability with Hacktron and the maintainers”. The radar grouped this as a single-source story from Vercel Blog on the React beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Skim the linked notes against your component patterns and React version before adopting anything."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Reproducing, disclosing, and fixing the libheif vulnerability with Hacktron and the maintainers",
+              "url": "https://vercel.com/blog/reproducing-disclosing-and-fixing-the-libheif-vulnerability-with-hacktron-and-the-maintainers",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_dc645f0d6883",
+      "createdAt": "2026-09-19T20:32:50.873Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"vulnerability\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_cb6ea4a8d143",
       "type": "signal",
@@ -7059,172 +7234,6 @@
       "clusterId": "clu_8e2c72ac5033",
       "createdAt": "2026-09-12T05:40:22.438Z",
       "publishedAt": "2026-09-12T05:40:22.438Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4cb6fa2e5cb1",
-      "type": "signal",
-      "title": "CausalArena: Benchmarking Causal Discovery in the Foundation Model Era",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "CausalArena: Benchmarking Causal Discovery in the Foundation Model Era",
-          "url": "https://arxiv.org/abs/2609.11897v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “CausalArena: Benchmarking Causal Discovery in the Foundation Model Era”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CausalArena: Benchmarking Causal Discovery in the Foundation Model Era",
-              "url": "https://arxiv.org/abs/2609.11897v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c3d4e41bfe72",
-      "createdAt": "2026-09-12T05:40:22.438Z",
-      "publishedAt": "2026-09-12T05:40:22.439Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c80ca00a04b0",
-      "type": "signal",
-      "title": "Show HN: Graphify C# – Compiler-accurate Find Usages for coding agents",
-      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Graphify C# – Compiler-accurate Find Usages for coding agents",
-          "url": "https://github.com/zachsaw/graphify-csharp",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Graphify C# – Compiler-accurate Find Usages for coding agents",
-          "url": "https://news.ycombinator.com/item?id=49667188",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Graphify C# – Compiler-accurate Find Usages for coding agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (27 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Graphify C# – Compiler-accurate Find Usages for coding agents",
-              "url": "https://github.com/zachsaw/graphify-csharp",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Graphify C# – Compiler-accurate Find Usages for coding agents",
-              "url": "https://news.ycombinator.com/item?id=49667188",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a6e2e9392bd1",
-      "createdAt": "2026-09-12T05:40:22.432Z",
-      "publishedAt": "2026-09-12T05:40:22.433Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_895395e9d021",
-      "type": "signal",
-      "title": "TART: A Modular Tool for Technique-Aware Audio-to-Tablature Guitar Transcription",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "TART: A Modular Tool for Technique-Aware Audio-to-Tablature Guitar Transcription",
-          "url": "https://arxiv.org/abs/2609.11904v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “TART: A Modular Tool for Technique-Aware Audio-to-Tablature Guitar Transcription”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TART: A Modular Tool for Technique-Aware Audio-to-Tablature Guitar Transcription",
-              "url": "https://arxiv.org/abs/2609.11904v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7ae93fa755d8",
-      "createdAt": "2026-09-12T00:11:32.985Z",
-      "publishedAt": "2026-09-12T00:11:32.985Z",
       "autoPublished": true
     }
   ]
