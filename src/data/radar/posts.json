@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-09-19T14:20:17.301Z",
+  "updatedAt": "2026-09-19T16:45:57.908Z",
   "items": [
+    {
+      "id": "post_9bacbb57e9a0",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-19",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "WebMCP support now available in mcp-handler",
+          "url": "https://vercel.com/changelog/webmcp-mcp-handler",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "v0 now reads npm credentials from shared environment variables",
+          "url": "https://vercel.com/changelog/v0-now-reads-npm-credentials-from-shared-environment-variables",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Claude Code now reads AGENTS.md if there is no Claude.md",
+          "url": "https://code.claude.com/docs/en/changelog",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
+          "url": "https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio",
+          "source": "Hacker News"
+        },
+        {
+          "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
+          "url": "https://spectrum.ieee.org/llms-for-chip-design",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Border agents can search cellphones without a warrant or reasonable suspicion",
+          "url": "https://lawandcrime.com/high-profile/the-government-was-entitled-trumps-border-agents-can-now-search-cellphones-without-a-warrant-probable-cause-or-reasonable-suspicion-2nd-circuit-rules",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "web-platform",
+        "javascript",
+        "design-systems",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 33 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "WebMCP support now available in mcp-handler — 1 source, importance 0.93, on the AI agents, Web platform beat.",
+            "v0 now reads npm credentials from shared environment variables — 1 source, importance 0.93, on the JavaScript, Design systems beat.",
+            "Claude Code now reads AGENTS.md if there is no Claude.md — 1 source, importance 0.85, on the AI coding tools, LLMs beat.",
+            "GPT-6 Astra Solves a WWI German Radio Cipher — 1 source, importance 0.64, on the LLMs beat.",
+            "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip — 1 source, importance 0.63, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "WebMCP support now available in mcp-handler",
+              "url": "https://vercel.com/changelog/webmcp-mcp-handler",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "v0 now reads npm credentials from shared environment variables",
+              "url": "https://vercel.com/changelog/v0-now-reads-npm-credentials-from-shared-environment-variables",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Claude Code now reads AGENTS.md if there is no Claude.md",
+              "url": "https://code.claude.com/docs/en/changelog",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
+              "url": "https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio",
+              "source": "Hacker News"
+            },
+            {
+              "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
+              "url": "https://spectrum.ieee.org/llms-for-chip-design",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Border agents can search cellphones without a warrant or reasonable suspicion",
+              "url": "https://lawandcrime.com/high-profile/the-government-was-entitled-trumps-border-agents-can-now-search-cellphones-without-a-warrant-probable-cause-or-reasonable-suspicion-2nd-circuit-rules",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Check Baseline/interop status before shipping reliance on the new capability.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-19",
+      "createdAt": "2026-09-19T16:45:57.906Z",
+      "publishedAt": "2026-09-19T16:45:57.908Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3664f8595957",
       "type": "signal",
@@ -7080,57 +7196,6 @@
       "generator": "template",
       "clusterId": "clu_823c765022d9",
       "createdAt": "2026-09-11T21:40:48.468Z",
-      "publishedAt": "2026-09-11T21:40:48.468Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1db9139d6738",
-      "type": "signal",
-      "title": "GPU-CFR: 80x Faster Counterfactual Regret Minimization by Compiling the Game to Static Dataflow and CUDA Graph Replay",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "GPU-CFR: 80x Faster Counterfactual Regret Minimization by Compiling the Game to Static Dataflow and CUDA Graph Replay",
-          "url": "https://arxiv.org/abs/2609.11923v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “GPU-CFR: 80x Faster Counterfactual Regret Minimization by Compiling the Game to Static Dataflow and CUDA Graph Replay”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GPU-CFR: 80x Faster Counterfactual Regret Minimization by Compiling the Game to Static Dataflow and CUDA Graph Replay",
-              "url": "https://arxiv.org/abs/2609.11923v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_22ac247196da",
-      "createdAt": "2026-09-11T21:40:48.467Z",
       "publishedAt": "2026-09-11T21:40:48.468Z",
       "autoPublished": true
     }
