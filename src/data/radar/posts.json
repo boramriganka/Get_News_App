@@ -1,6 +1,187 @@
 {
-  "updatedAt": "2026-09-19T16:45:57.908Z",
+  "updatedAt": "2026-09-19T17:57:00.417Z",
   "items": [
+    {
+      "id": "post_cb6ea4a8d143",
+      "type": "signal",
+      "title": "GLM 5.3 FlashX now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "GLM 5.3 FlashX now available on AI Gateway",
+          "url": "https://vercel.com/changelog/glm-5-3-flashx-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “GLM 5.3 FlashX now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GLM 5.3 FlashX now available on AI Gateway",
+              "url": "https://vercel.com/changelog/glm-5-3-flashx-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a24d359b09a6",
+      "createdAt": "2026-09-19T17:57:00.417Z",
+      "publishedAt": "2026-09-19T17:57:00.417Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_079b795bc5b3",
+      "type": "signal",
+      "title": "Plugin4Shell – Zero Click RCE Vulnerability found in top four coding agents",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Plugin4Shell – Zero Click RCE Vulnerability found in top four coding agents",
+          "url": "https://www.air.security/blog-posts/plugin4shell",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Plugin4Shell – Zero Click RCE Vulnerability found in top four coding agents",
+          "url": "https://news.ycombinator.com/item?id=49745809",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Plugin4Shell – Zero Click RCE Vulnerability found in top four coding agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (7 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Plugin4Shell – Zero Click RCE Vulnerability found in top four coding agents",
+              "url": "https://www.air.security/blog-posts/plugin4shell",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Plugin4Shell – Zero Click RCE Vulnerability found in top four coding agents",
+              "url": "https://news.ycombinator.com/item?id=49745809",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_12ae19747b44",
+      "createdAt": "2026-09-19T17:57:00.416Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"vulnerability\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_e800ded8fb84",
+      "type": "signal",
+      "title": "Show HN: Ax-check.com – Can agents use your product?",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Ax-check.com – Can agents use your product?",
+          "url": "https://www.ax-check.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Ax-check.com – Can agents use your product?",
+          "url": "https://news.ycombinator.com/item?id=49744416",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Ax-check.com – Can agents use your product?”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Ax-check.com – Can agents use your product?",
+              "url": "https://www.ax-check.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Ax-check.com – Can agents use your product?",
+              "url": "https://news.ycombinator.com/item?id=49744416",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fdb02b9254ad",
+      "createdAt": "2026-09-19T17:57:00.410Z",
+      "publishedAt": "2026-09-19T17:57:00.413Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9bacbb57e9a0",
       "type": "briefing",
@@ -7044,159 +7225,6 @@
       "clusterId": "clu_7ae93fa755d8",
       "createdAt": "2026-09-12T00:11:32.985Z",
       "publishedAt": "2026-09-12T00:11:32.985Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b02508ec67db",
-      "type": "signal",
-      "title": "From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good",
-          "url": "https://arxiv.org/abs/2609.11910v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good",
-              "url": "https://arxiv.org/abs/2609.11910v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_87cf93a5cad8",
-      "createdAt": "2026-09-12T00:11:32.984Z",
-      "publishedAt": "2026-09-12T00:11:32.985Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1aa57197ef79",
-      "type": "signal",
-      "title": "Can Edge-Deployable Vision-Language Models Identify Species?",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Can Edge-Deployable Vision-Language Models Identify Species?",
-          "url": "https://arxiv.org/abs/2609.11916v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Can Edge-Deployable Vision-Language Models Identify Species?”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Can Edge-Deployable Vision-Language Models Identify Species?",
-              "url": "https://arxiv.org/abs/2609.11916v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b85c25edd62c",
-      "createdAt": "2026-09-12T00:11:32.980Z",
-      "publishedAt": "2026-09-12T00:11:32.981Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ad45649e3ded",
-      "type": "signal",
-      "title": "General Quantification of Covariate and Concept Shifts",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "General Quantification of Covariate and Concept Shifts",
-          "url": "https://arxiv.org/abs/2609.11918v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “General Quantification of Covariate and Concept Shifts”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "General Quantification of Covariate and Concept Shifts",
-              "url": "https://arxiv.org/abs/2609.11918v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_823c765022d9",
-      "createdAt": "2026-09-11T21:40:48.468Z",
-      "publishedAt": "2026-09-11T21:40:48.468Z",
       "autoPublished": true
     }
   ]
