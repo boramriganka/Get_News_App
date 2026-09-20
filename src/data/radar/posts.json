@@ -1,6 +1,73 @@
 {
-  "updatedAt": "2026-09-20T06:06:45.290Z",
+  "updatedAt": "2026-09-20T11:15:40.972Z",
   "items": [
+    {
+      "id": "post_e5d7fc773597",
+      "type": "signal",
+      "title": "Orchestrating Claude Code Agents: The Chief of Staff Pattern",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "Orchestrating Claude Code Agents: The Chief of Staff Pattern",
+          "url": "https://asyncdot.com/blog/chief-of-staff-pattern-orchestrating-claude-code-sessions",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Orchestrating Claude Code Agents: The Chief of Staff Pattern",
+          "url": "https://news.ycombinator.com/item?id=49772806",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Orchestrating Claude Code Agents: The Chief of Staff Pattern”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, AI agents beat. It is drawing attention on Hacker News (21 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Orchestrating Claude Code Agents: The Chief of Staff Pattern",
+              "url": "https://asyncdot.com/blog/chief-of-staff-pattern-orchestrating-claude-code-sessions",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Orchestrating Claude Code Agents: The Chief of Staff Pattern",
+              "url": "https://news.ycombinator.com/item?id=49772806",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5bf51cc6f89f",
+      "createdAt": "2026-09-20T11:15:40.967Z",
+      "publishedAt": "2026-09-20T11:15:40.968Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b4869fba313c",
       "type": "signal",
@@ -7204,57 +7271,6 @@
       "clusterId": "clu_63464e76591c",
       "createdAt": "2026-09-12T17:01:43.753Z",
       "publishedAt": "2026-09-12T17:01:43.754Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_75ebb75f205f",
-      "type": "signal",
-      "title": "Epistemic orientation predicts legislative effectiveness among members of the US Congress",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Epistemic orientation predicts legislative effectiveness among members of the US Congress",
-          "url": "https://arxiv.org/abs/2609.11865v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Epistemic orientation predicts legislative effectiveness among members of the US Congress”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Epistemic orientation predicts legislative effectiveness among members of the US Congress",
-              "url": "https://arxiv.org/abs/2609.11865v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8db8f37b83b4",
-      "createdAt": "2026-09-12T17:01:43.749Z",
-      "publishedAt": "2026-09-12T17:01:43.750Z",
       "autoPublished": true
     }
   ]
