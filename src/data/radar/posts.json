@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-09-20T11:15:40.972Z",
+  "updatedAt": "2026-09-20T15:58:26.932Z",
   "items": [
+    {
+      "id": "post_2b442d16f48d",
+      "type": "signal",
+      "title": "Chat-based Large Language Models replicate the mechanisms of a psychic's con",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Chat-based Large Language Models replicate the mechanisms of a psychic's con",
+          "url": "https://softwarecrisis.dev/letters/llmentalist",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Chat-based Large Language Models replicate the mechanisms of a psychic's con",
+          "url": "https://news.ycombinator.com/item?id=49775104",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Chat-based Large Language Models replicate the mechanisms of a psychic's con”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (52 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Chat-based Large Language Models replicate the mechanisms of a psychic's con",
+              "url": "https://softwarecrisis.dev/letters/llmentalist",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Chat-based Large Language Models replicate the mechanisms of a psychic's con",
+              "url": "https://news.ycombinator.com/item?id=49775104",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2e9fc42bb87b",
+      "createdAt": "2026-09-20T15:58:26.927Z",
+      "publishedAt": "2026-09-20T15:58:26.928Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e5d7fc773597",
       "type": "signal",
@@ -7219,57 +7280,6 @@
       "generator": "template",
       "clusterId": "clu_88fc6e1a4881",
       "createdAt": "2026-09-12T17:01:43.754Z",
-      "publishedAt": "2026-09-12T17:01:43.754Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_446dad1080f4",
-      "type": "signal",
-      "title": "Explainability Assistant: A Conversational XAI Interface for Interpreting Energy Consumption Models",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Explainability Assistant: A Conversational XAI Interface for Interpreting Energy Consumption Models",
-          "url": "https://arxiv.org/abs/2609.11860v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Explainability Assistant: A Conversational XAI Interface for Interpreting Energy Consumption Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Explainability Assistant: A Conversational XAI Interface for Interpreting Energy Consumption Models",
-              "url": "https://arxiv.org/abs/2609.11860v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_63464e76591c",
-      "createdAt": "2026-09-12T17:01:43.753Z",
       "publishedAt": "2026-09-12T17:01:43.754Z",
       "autoPublished": true
     }
