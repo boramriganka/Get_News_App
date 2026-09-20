@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-09-20T16:56:43.219Z",
+  "updatedAt": "2026-09-20T18:42:57.770Z",
   "items": [
+    {
+      "id": "post_c9da68b7e158",
+      "type": "signal",
+      "title": "Pirate Face Rescues LLM Models from Deletion",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Pirate Face Rescues LLM Models from Deletion",
+          "url": "https://pirateface.co/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Pirate Face Rescues LLM Models from Deletion",
+          "url": "https://news.ycombinator.com/item?id=49776699",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Pirate Face Rescues LLM Models from Deletion”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (152 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Pirate Face Rescues LLM Models from Deletion",
+              "url": "https://pirateface.co/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Pirate Face Rescues LLM Models from Deletion",
+              "url": "https://news.ycombinator.com/item?id=49776699",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_28dc617e5302",
+      "createdAt": "2026-09-20T18:42:57.765Z",
+      "publishedAt": "2026-09-20T18:42:57.766Z",
+      "autoPublished": true
+    },
     {
       "id": "post_11b373b9d105",
       "type": "briefing",
@@ -7273,67 +7334,6 @@
       "clusterId": "clu_5e2812844905",
       "createdAt": "2026-09-12T19:13:28.530Z",
       "publishedAt": "2026-09-12T19:13:28.531Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8aaf4e816920",
-      "type": "signal",
-      "title": "Claude is no longer available for minors",
-      "dek": "Signal note · 1 source · importance 0.66 · generated draft",
-      "sources": [
-        {
-          "title": "Claude is no longer available for minors",
-          "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Claude is no longer available for minors",
-          "url": "https://news.ycombinator.com/item?id=49656225",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Claude is no longer available for minors”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (641 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude is no longer available for minors",
-              "url": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Claude is no longer available for minors",
-              "url": "https://news.ycombinator.com/item?id=49656225",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e1f5a5defafa",
-      "createdAt": "2026-09-12T19:13:28.525Z",
-      "publishedAt": "2026-09-12T19:13:28.526Z",
       "autoPublished": true
     }
   ]
