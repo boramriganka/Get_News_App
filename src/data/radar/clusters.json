@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-21T11:05:59.033Z",
+  "updatedAt": "2026-09-21T17:06:49.271Z",
   "items": [
     {
       "id": "clu_ed5263b80268",
@@ -37,7 +37,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-18T17:00:00.000Z",
       "latestAt": "2026-09-18T17:00:00.000Z"
     },
@@ -140,7 +140,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.83,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-18T17:46:28.000Z",
       "latestAt": "2026-09-18T17:46:28.000Z"
     },
@@ -161,7 +161,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-18T17:34:13.000Z",
       "latestAt": "2026-09-18T17:34:13.000Z"
     },
@@ -202,7 +202,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.83,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-18T16:57:14.000Z",
       "latestAt": "2026-09-18T16:57:14.000Z"
     },
@@ -222,7 +222,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.85,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-18T16:57:00.000Z",
       "latestAt": "2026-09-18T16:57:00.000Z"
     },
@@ -247,30 +247,6 @@
       "latestAt": "2026-09-18T16:56:45.000Z"
     },
     {
-      "id": "clu_6fe5a0442d1f",
-      "title": "An Empirical Study of Harness Design for Coding Agents",
-      "leadId": "sig_caaf99b87222",
-      "memberIds": [
-        "sig_caaf99b87222",
-        "sig_3f8ce213f8de"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "ai-coding",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai",
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.9,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-17T17:58:07.000Z",
-      "latestAt": "2026-09-18T13:06:30Z"
-    },
-    {
       "id": "clu_5dd8dd02f1da",
       "title": "Coding Agents with an Obstacle-Aware Harness for Safe Robot Manipulation",
       "leadId": "sig_8d2b464d81ab",
@@ -287,7 +263,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.7,
+      "novelty": 1,
       "firstSeenAt": "2026-09-17T17:59:58.000Z",
       "latestAt": "2026-09-17T17:59:58.000Z"
     },
@@ -307,213 +283,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-17T17:59:53.000Z",
       "latestAt": "2026-09-17T17:59:53.000Z"
-    },
-    {
-      "id": "clu_c0c82d4d6e00",
-      "title": "Quantifying Overclaiming Propensity in Frontier LLM Agents",
-      "leadId": "sig_e0eba9ff769b",
-      "memberIds": [
-        "sig_e0eba9ff769b"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-17T17:59:04.000Z",
-      "latestAt": "2026-09-17T17:59:04.000Z"
-    },
-    {
-      "id": "clu_06f264f65149",
-      "title": "Score Centering Stabilizes Off-policy Reinforcement Learning",
-      "leadId": "sig_9fe322a58993",
-      "memberIds": [
-        "sig_9fe322a58993"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-09-17T17:58:17.000Z",
-      "latestAt": "2026-09-17T17:58:17.000Z"
-    },
-    {
-      "id": "clu_ff7f0c8e416c",
-      "title": "RetireOPD: Self-Retiring On-Policy Distillation for Agentic Reinforcement Learning",
-      "leadId": "sig_2160140d5fbc",
-      "memberIds": [
-        "sig_2160140d5fbc"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-17T17:52:08.000Z",
-      "latestAt": "2026-09-17T17:52:08.000Z"
-    },
-    {
-      "id": "clu_96e42a0bc307",
-      "title": "Harm Laundering in GPT Models: Evidence That Gender Discrimination Is Transformed Rather Than Reduced Across Safety-Trained Generations",
-      "leadId": "sig_34a9b979631e",
-      "memberIds": [
-        "sig_34a9b979631e"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-17T17:49:28.000Z",
-      "latestAt": "2026-09-17T17:49:28.000Z"
-    },
-    {
-      "id": "clu_3ca8ecc488ee",
-      "title": "Semantic Action Graph: A Shared Representation for Agent Grounding and Human Interpretation of Sports Highlights",
-      "leadId": "sig_1d801f3b06de",
-      "memberIds": [
-        "sig_1d801f3b06de"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-09-17T17:46:03.000Z",
-      "latestAt": "2026-09-17T17:46:03.000Z"
-    },
-    {
-      "id": "clu_08e4e329eba6",
-      "title": "Prediction-Powered Smoothing and Validation for Disaggregated AI Evaluation",
-      "leadId": "sig_d6095cc5582e",
-      "memberIds": [
-        "sig_d6095cc5582e"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "agents",
-        "dev-productivity"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:42:29.000Z",
-      "latestAt": "2026-09-17T17:42:29.000Z"
-    },
-    {
-      "id": "clu_16fae45e6b17",
-      "title": "OPTED: On-Policy Fine-Tuning for End-to-End Driving using a Render-Free Teacher",
-      "leadId": "sig_ff15956fe1f0",
-      "memberIds": [
-        "sig_ff15956fe1f0"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:41:51.000Z",
-      "latestAt": "2026-09-17T17:41:51.000Z"
-    },
-    {
-      "id": "clu_bdc196493d87",
-      "title": "RAFT: A Stateful Retrieval-Augmented Framework for Troubleshooting Agents",
-      "leadId": "sig_38fd3b301f2a",
-      "memberIds": [
-        "sig_38fd3b301f2a"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:41:31.000Z",
-      "latestAt": "2026-09-17T17:41:31.000Z"
-    },
-    {
-      "id": "clu_492819d00cab",
-      "title": "Large Language Models as Falsifiers for Cyber-Physical Systems",
-      "leadId": "sig_900f997b1c7d",
-      "memberIds": [
-        "sig_900f997b1c7d"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-09-17T17:40:04.000Z",
-      "latestAt": "2026-09-17T17:40:04.000Z"
-    },
-    {
-      "id": "clu_d5aefa4da26a",
-      "title": "dQwen3.5: Hybrid-Attention Diffusion Language Models",
-      "leadId": "sig_09e5a785c8d0",
-      "memberIds": [
-        "sig_09e5a785c8d0"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:39:46.000Z",
-      "latestAt": "2026-09-17T17:39:46.000Z"
     },
     {
       "id": "clu_f63b11cfa7da",
@@ -555,6 +327,26 @@
       "novelty": 0.64,
       "firstSeenAt": "2026-09-18T10:35:28Z",
       "latestAt": "2026-09-18T10:35:28Z"
+    },
+    {
+      "id": "clu_4e04762a53b1",
+      "title": "An Empirical Study of Harness Design for Coding Agents",
+      "leadId": "sig_3f8ce213f8de",
+      "memberIds": [
+        "sig_3f8ce213f8de"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.82,
+      "novelty": 0.7,
+      "firstSeenAt": "2026-09-18T13:06:30Z",
+      "latestAt": "2026-09-18T13:06:30Z"
     },
     {
       "id": "clu_82224f68d475",
@@ -612,9 +404,29 @@
       ],
       "size": 1,
       "importance": 0.78,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-17T18:08:02Z",
       "latestAt": "2026-09-17T18:08:02Z"
+    },
+    {
+      "id": "clu_025e09cd4bb5",
+      "title": "Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+      "leadId": "sig_74913b77197e",
+      "memberIds": [
+        "sig_74913b77197e"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.76,
+      "novelty": 0.77,
+      "firstSeenAt": "2026-09-21T16:22:06Z",
+      "latestAt": "2026-09-21T16:22:06Z"
     },
     {
       "id": "clu_12ae19747b44",
@@ -632,7 +444,7 @@
       ],
       "size": 1,
       "importance": 0.76,
-      "novelty": 0.86,
+      "novelty": 0.87,
       "firstSeenAt": "2026-09-17T20:05:31Z",
       "latestAt": "2026-09-17T20:05:31Z"
     },
@@ -655,6 +467,25 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-09-19T23:03:55Z",
       "latestAt": "2026-09-19T23:03:55Z"
+    },
+    {
+      "id": "clu_e5c7d187f4dd",
+      "title": "Grok 4.7 now available and 40% off on AI Gateway, fx, and eve",
+      "leadId": "sig_f1e59e244672",
+      "memberIds": [
+        "sig_f1e59e244672"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-09-21T00:00:00.000Z",
+      "latestAt": "2026-09-21T00:00:00.000Z"
     },
     {
       "id": "clu_a24d359b09a6",
@@ -766,7 +597,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-18T17:54:32.000Z",
       "latestAt": "2026-09-18T17:54:32.000Z"
     },
@@ -880,7 +711,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-18T17:30:27.000Z",
       "latestAt": "2026-09-18T17:30:27.000Z"
     },
@@ -1032,7 +863,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-09-18T16:22:31.000Z",
       "latestAt": "2026-09-18T16:22:31.000Z"
     },
@@ -1051,7 +882,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-17T17:59:54.000Z",
       "latestAt": "2026-09-17T17:59:54.000Z"
     },
@@ -1089,7 +920,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-17T17:59:30.000Z",
       "latestAt": "2026-09-17T17:59:30.000Z"
     },
@@ -1111,139 +942,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-17T17:59:28.000Z",
       "latestAt": "2026-09-17T17:59:28.000Z"
-    },
-    {
-      "id": "clu_faed8a81c026",
-      "title": "How Does Distribution Shift Shape Pretraining Gains in Neural PDE Surrogates?",
-      "leadId": "sig_6d1d20000887",
-      "memberIds": [
-        "sig_6d1d20000887"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:59:24.000Z",
-      "latestAt": "2026-09-17T17:59:24.000Z"
-    },
-    {
-      "id": "clu_b6a887fa95ac",
-      "title": "Unifying Models of Intergroup Hostility in Online Discourse",
-      "leadId": "sig_9500976e7a1b",
-      "memberIds": [
-        "sig_9500976e7a1b"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-17T17:58:25.000Z",
-      "latestAt": "2026-09-17T17:58:25.000Z"
-    },
-    {
-      "id": "clu_51b50eea478a",
-      "title": "JEPA-Anything: Learning Predictive Models across Different Worlds",
-      "leadId": "sig_713807457a1b",
-      "memberIds": [
-        "sig_713807457a1b"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-09-17T17:55:57.000Z",
-      "latestAt": "2026-09-17T17:55:57.000Z"
-    },
-    {
-      "id": "clu_0e627dd822bc",
-      "title": "PosteriorBench: From Point Estimates to Posterior Matching in Evaluating Generative Inverse Solvers",
-      "leadId": "sig_b56c99d3cca4",
-      "memberIds": [
-        "sig_b56c99d3cca4"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:54:12.000Z",
-      "latestAt": "2026-09-17T17:54:12.000Z"
-    },
-    {
-      "id": "clu_bd056f6902bb",
-      "title": "GeoAAC: Geometry-Based Adaptive Action Chunking from Denoising Trajectories in VLA Policies",
-      "leadId": "sig_ddeffcacb4e7",
-      "memberIds": [
-        "sig_ddeffcacb4e7"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-17T17:48:07.000Z",
-      "latestAt": "2026-09-17T17:48:07.000Z"
-    },
-    {
-      "id": "clu_b585f0d7f566",
-      "title": "Calibrated RF-Fingerprinting Under Interference With Heterogeneous Transmission Protocols",
-      "leadId": "sig_3a567998eb99",
-      "memberIds": [
-        "sig_3a567998eb99"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:44:22.000Z",
-      "latestAt": "2026-09-17T17:44:22.000Z"
-    },
-    {
-      "id": "clu_1d0235af1c7d",
-      "title": "Agile-WAM: An Agile Tactile World Action Model for Contact-Rich Robot Control",
-      "leadId": "sig_078ec71bd807",
-      "memberIds": [
-        "sig_078ec71bd807"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:43:51.000Z",
-      "latestAt": "2026-09-17T17:43:51.000Z"
     },
     {
       "id": "clu_bd20f3e52510",
@@ -1298,7 +996,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-09-17T21:48:38Z",
       "latestAt": "2026-09-17T21:48:38Z"
     },
@@ -1355,7 +1053,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.73,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-20T12:20:13Z",
       "latestAt": "2026-09-20T12:20:13Z"
     },
@@ -1396,6 +1094,25 @@
       "novelty": 0.85,
       "firstSeenAt": "2026-09-18T18:08:32Z",
       "latestAt": "2026-09-18T18:08:32Z"
+    },
+    {
+      "id": "clu_5e5833479740",
+      "title": "Attention is all you have",
+      "leadId": "sig_dfd00f6ab151",
+      "memberIds": [
+        "sig_dfd00f6ab151"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-21T14:26:56Z",
+      "latestAt": "2026-09-21T14:26:56Z"
     },
     {
       "id": "clu_690e57975538",
@@ -1531,6 +1248,23 @@
       "latestAt": "2026-09-17T19:00:40Z"
     },
     {
+      "id": "clu_ea5ef72f1ebe",
+      "title": "Deployments now show billable duration and CPU minutes",
+      "leadId": "sig_029191da8535",
+      "memberIds": [
+        "sig_029191da8535"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-21T15:00:00.000Z",
+      "latestAt": "2026-09-21T15:00:00.000Z"
+    },
+    {
       "id": "clu_9b81ef539156",
       "title": "Spend Management expands to Enterprise Flexible Commitment plans",
       "leadId": "sig_2c23f7d128f5",
@@ -1648,6 +1382,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-18T14:18:41Z",
       "latestAt": "2026-09-18T14:18:41Z"
+    },
+    {
+      "id": "clu_312fe946379c",
+      "title": "What Happened to the Snowden Archive",
+      "leadId": "sig_8db79723e7ad",
+      "memberIds": [
+        "sig_8db79723e7ad"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-20T22:35:49Z",
+      "latestAt": "2026-09-20T22:35:49Z"
+    },
+    {
+      "id": "clu_74872f0b183e",
+      "title": "Samsung is expected to more than double output of its HBM4 and HBM4E DRAM",
+      "leadId": "sig_54422eea0235",
+      "memberIds": [
+        "sig_54422eea0235"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-20T17:38:50Z",
+      "latestAt": "2026-09-20T17:38:50Z"
     },
     {
       "id": "clu_fb32a6e66ce6",
@@ -1799,7 +1567,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-17T20:36:13Z",
       "latestAt": "2026-09-17T20:36:13Z"
     },
@@ -1819,40 +1587,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-17T20:17:48Z",
       "latestAt": "2026-09-17T20:17:48Z"
-    },
-    {
-      "id": "clu_312fe946379c",
-      "title": "What Happened to the Snowden Archive",
-      "leadId": "sig_8db79723e7ad",
-      "memberIds": [
-        "sig_8db79723e7ad"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-20T22:35:49Z",
-      "latestAt": "2026-09-20T22:35:49Z"
-    },
-    {
-      "id": "clu_74872f0b183e",
-      "title": "Samsung is expected to more than double output of its HBM4 and HBM4E DRAM",
-      "leadId": "sig_54422eea0235",
-      "memberIds": [
-        "sig_54422eea0235"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-20T17:38:50Z",
-      "latestAt": "2026-09-20T17:38:50Z"
     },
     {
       "id": "clu_f8e0a18e880b",
@@ -2008,6 +1742,57 @@
       "latestAt": "2026-09-17T18:31:56Z"
     },
     {
+      "id": "clu_f5a4cdf024ff",
+      "title": "What Sun got wrong",
+      "leadId": "sig_b30711547eb7",
+      "memberIds": [
+        "sig_b30711547eb7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-21T14:03:18Z",
+      "latestAt": "2026-09-21T14:03:18Z"
+    },
+    {
+      "id": "clu_790ce27f2627",
+      "title": "ZuckOff Is a Free App That Sees Meta Glasses Before They See You",
+      "leadId": "sig_d0d7c27ccb17",
+      "memberIds": [
+        "sig_d0d7c27ccb17"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-21T10:27:50Z",
+      "latestAt": "2026-09-21T10:27:50Z"
+    },
+    {
+      "id": "clu_0bacdc483ee9",
+      "title": "Kev: Tiny Jev-like family of decision models built on top of Qwen3.5",
+      "leadId": "sig_513f706570e2",
+      "memberIds": [
+        "sig_513f706570e2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-21T07:11:55Z",
+      "latestAt": "2026-09-21T07:11:55Z"
+    },
+    {
       "id": "clu_3404d450a336",
       "title": "Grim Fandango Puzzle Document (1996) [pdf]",
       "leadId": "sig_3b45c2112693",
@@ -2023,6 +1808,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-21T05:55:22Z",
       "latestAt": "2026-09-21T05:55:22Z"
+    },
+    {
+      "id": "clu_98913813aa0a",
+      "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
+      "leadId": "sig_08be31d1d2d2",
+      "memberIds": [
+        "sig_08be31d1d2d2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-09-21T04:42:37Z",
+      "latestAt": "2026-09-21T04:42:37Z"
     },
     {
       "id": "clu_d39b04328b0c",
@@ -2331,11 +2133,11 @@
       "latestAt": "2026-09-17T19:43:34Z"
     },
     {
-      "id": "clu_0bacdc483ee9",
-      "title": "Kev: Tiny Jev-like family of decision models built on top of Qwen3.5",
-      "leadId": "sig_513f706570e2",
+      "id": "clu_d8721b6f8831",
+      "title": "Grok 4.7",
+      "leadId": "sig_81104d8861cf",
       "memberIds": [
-        "sig_513f706570e2"
+        "sig_81104d8861cf"
       ],
       "tags": [],
       "sources": [
@@ -2343,9 +2145,60 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-21T07:11:55Z",
-      "latestAt": "2026-09-21T07:11:55Z"
+      "novelty": 0.78,
+      "firstSeenAt": "2026-09-21T15:50:15Z",
+      "latestAt": "2026-09-21T15:50:15Z"
+    },
+    {
+      "id": "clu_e472a8f3ccd0",
+      "title": "Raspberry Pi blocks changing RAM chips",
+      "leadId": "sig_ce15132ee96b",
+      "memberIds": [
+        "sig_ce15132ee96b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-21T12:54:24Z",
+      "latestAt": "2026-09-21T12:54:24Z"
+    },
+    {
+      "id": "clu_72275dea6a50",
+      "title": "Heretic removes restrictions from language models",
+      "leadId": "sig_d344b714c684",
+      "memberIds": [
+        "sig_d344b714c684"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-21T04:35:22Z",
+      "latestAt": "2026-09-21T04:35:22Z"
+    },
+    {
+      "id": "clu_059acea402ea",
+      "title": "Amiga Unix, Again",
+      "leadId": "sig_6e940cbdb2ef",
+      "memberIds": [
+        "sig_6e940cbdb2ef"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-20T23:57:10Z",
+      "latestAt": "2026-09-20T23:57:10Z"
     },
     {
       "id": "clu_4ef9252f5558",
@@ -2394,7 +2247,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.8,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-20T17:55:57Z",
       "latestAt": "2026-09-20T17:55:57Z"
     },
@@ -2683,7 +2536,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-17T21:15:52Z",
       "latestAt": "2026-09-17T21:15:52Z"
     },
@@ -2739,11 +2592,11 @@
       "latestAt": "2026-09-17T20:44:28Z"
     },
     {
-      "id": "clu_98913813aa0a",
-      "title": "Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM",
-      "leadId": "sig_08be31d1d2d2",
+      "id": "clu_e9752857aa08",
+      "title": "macOS 27: Workaround to avoid downloading AI models and save storage",
+      "leadId": "sig_a3a755f8b4e0",
       "memberIds": [
-        "sig_08be31d1d2d2"
+        "sig_a3a755f8b4e0"
       ],
       "tags": [],
       "sources": [
@@ -2751,16 +2604,16 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.79,
-      "firstSeenAt": "2026-09-21T04:42:37Z",
-      "latestAt": "2026-09-21T04:42:37Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-21T14:10:49Z",
+      "latestAt": "2026-09-21T14:10:49Z"
     },
     {
-      "id": "clu_059acea402ea",
-      "title": "Amiga Unix, Again",
-      "leadId": "sig_6e940cbdb2ef",
+      "id": "clu_c221ac5b0be9",
+      "title": "M5 Ultra Mac Studio Review",
+      "leadId": "sig_8b83fa6813fc",
       "memberIds": [
-        "sig_6e940cbdb2ef"
+        "sig_8b83fa6813fc"
       ],
       "tags": [],
       "sources": [
@@ -2768,9 +2621,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-20T23:57:10Z",
-      "latestAt": "2026-09-20T23:57:10Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-21T13:53:27Z",
+      "latestAt": "2026-09-21T13:53:27Z"
+    },
+    {
+      "id": "clu_a169f298e8ff",
+      "title": "Ask HN: Is it impossible to disable Siri on macOS 27?",
+      "leadId": "sig_0d0909702e80",
+      "memberIds": [
+        "sig_0d0909702e80"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-21T12:47:05Z",
+      "latestAt": "2026-09-21T12:47:05Z"
     },
     {
       "id": "clu_9302541fe84b",
@@ -2955,7 +2825,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-09-20T04:35:59Z",
       "latestAt": "2026-09-20T04:35:59Z"
     },
@@ -3215,6 +3085,23 @@
       "latestAt": "2026-09-17T20:33:00Z"
     },
     {
+      "id": "clu_6095f766edb7",
+      "title": "Apple Mac mini review",
+      "leadId": "sig_6159e1c26287",
+      "memberIds": [
+        "sig_6159e1c26287"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-09-21T14:11:45Z",
+      "latestAt": "2026-09-21T14:11:45Z"
+    },
+    {
       "id": "clu_84158c850bf7",
       "title": "Jev-Leftpad",
       "leadId": "sig_b30c5e350666",
@@ -3380,7 +3267,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-19T06:19:24Z",
       "latestAt": "2026-09-19T06:19:24Z"
     },
@@ -3504,11 +3391,11 @@
       "latestAt": "2026-09-18T01:05:03Z"
     },
     {
-      "id": "clu_72275dea6a50",
-      "title": "Heretic removes restrictions from language models",
-      "leadId": "sig_d344b714c684",
+      "id": "clu_56f7d12157a9",
+      "title": "Fable 5 – Median thinking declined in August",
+      "leadId": "sig_09131d9cd421",
       "memberIds": [
-        "sig_d344b714c684"
+        "sig_09131d9cd421"
       ],
       "tags": [],
       "sources": [
@@ -3516,9 +3403,43 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-09-21T04:35:22Z",
-      "latestAt": "2026-09-21T04:35:22Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-09-21T16:13:57Z",
+      "latestAt": "2026-09-21T16:13:57Z"
+    },
+    {
+      "id": "clu_641d6cd6d890",
+      "title": "Python Workers are now generally available",
+      "leadId": "sig_bf2ea8abc504",
+      "memberIds": [
+        "sig_bf2ea8abc504"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-21T13:38:19Z",
+      "latestAt": "2026-09-21T13:38:19Z"
+    },
+    {
+      "id": "clu_754082451ae0",
+      "title": "Show HN: Lossless-memory – a personal AI memory that never summarizes",
+      "leadId": "sig_b3a6ebf575f9",
+      "memberIds": [
+        "sig_b3a6ebf575f9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-09-21T12:28:17Z",
+      "latestAt": "2026-09-21T12:28:17Z"
     },
     {
       "id": "clu_697ec5c59ce3",
@@ -3742,23 +3663,6 @@
       "latestAt": "2026-09-17T23:15:57Z"
     },
     {
-      "id": "clu_6773052571c6",
-      "title": "The Farnese letter",
-      "leadId": "sig_fdb396d161c8",
-      "memberIds": [
-        "sig_fdb396d161c8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-17T17:39:01Z",
-      "latestAt": "2026-09-17T17:39:01Z"
-    },
-    {
       "id": "clu_6998feb9bae5",
       "title": "ZuckOff Know when a camera is in the room",
       "leadId": "sig_9ca9ebe60af4",
@@ -3774,23 +3678,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-09-21T10:33:14Z",
       "latestAt": "2026-09-21T10:33:14Z"
-    },
-    {
-      "id": "clu_790ce27f2627",
-      "title": "ZuckOff Is a Free App That Sees Meta Glasses Before They See You",
-      "leadId": "sig_d0d7c27ccb17",
-      "memberIds": [
-        "sig_d0d7c27ccb17"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-21T10:27:50Z",
-      "latestAt": "2026-09-21T10:27:50Z"
     },
     {
       "id": "clu_f81b11c9f485",
@@ -3873,7 +3760,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-20T13:32:14Z",
       "latestAt": "2026-09-20T13:32:14Z"
     },
@@ -3992,9 +3879,43 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-09-17T18:32:50Z",
       "latestAt": "2026-09-17T18:32:50Z"
+    },
+    {
+      "id": "clu_1440f61476d9",
+      "title": "A restored PDP-11/83 serving this page on 211BSD Unix",
+      "leadId": "sig_262e42d39707",
+      "memberIds": [
+        "sig_262e42d39707"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-21T15:45:06Z",
+      "latestAt": "2026-09-21T15:45:06Z"
+    },
+    {
+      "id": "clu_81abb77d283a",
+      "title": "Noodle Gallery- Open-source, self-hosted alternative to Google Photos and Immich",
+      "leadId": "sig_8777ad288991",
+      "memberIds": [
+        "sig_8777ad288991"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-21T14:22:58Z",
+      "latestAt": "2026-09-21T14:22:58Z"
     },
     {
       "id": "clu_0f558a295859",
@@ -4031,6 +3952,23 @@
       "latestAt": "2026-09-21T03:37:02Z"
     },
     {
+      "id": "clu_45a46fd6e340",
+      "title": "Whirlpool Washer Transmission Repair (2007)",
+      "leadId": "sig_0c8a40ca9cb8",
+      "memberIds": [
+        "sig_0c8a40ca9cb8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-20T21:24:33Z",
+      "latestAt": "2026-09-20T21:24:33Z"
+    },
+    {
       "id": "clu_73faee3284fb",
       "title": "OpenAI and Anthropic oversold AI security breaches",
       "leadId": "sig_6e56d47a5511",
@@ -4060,7 +3998,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-09-19T19:25:26Z",
       "latestAt": "2026-09-19T19:25:26Z"
     },
@@ -4133,6 +4071,23 @@
       "latestAt": "2026-09-17T18:16:38Z"
     },
     {
+      "id": "clu_719e1dfb73fa",
+      "title": "This Digital Radio Gets Messages to the World’s Remotest Locations",
+      "leadId": "sig_302637180583",
+      "memberIds": [
+        "sig_302637180583"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-21T16:14:16Z",
+      "latestAt": "2026-09-21T16:14:16Z"
+    },
+    {
       "id": "clu_7db840081f76",
       "title": "Nipple tattooist 'frustrated' by online censorship",
       "leadId": "sig_81579a4e1bcc",
@@ -4145,7 +4100,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-20T21:51:09Z",
       "latestAt": "2026-09-20T21:51:09Z"
     },
@@ -4284,6 +4239,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-09-18T16:31:43Z",
       "latestAt": "2026-09-18T16:31:43Z"
+    },
+    {
+      "id": "clu_9101a69da3a9",
+      "title": "How do Traffic Signals Work (2019)",
+      "leadId": "sig_2faaa8dfb498",
+      "memberIds": [
+        "sig_2faaa8dfb498"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-21T16:06:44Z",
+      "latestAt": "2026-09-21T16:06:44Z"
     },
     {
       "id": "clu_9f2ca9dee29d",
