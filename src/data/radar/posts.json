@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-09-21T06:12:54.533Z",
+  "updatedAt": "2026-09-21T18:53:04.394Z",
   "items": [
+    {
+      "id": "post_b4db3997c77c",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-21",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+          "url": "https://github.com/naw103/foremerge",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Grok 4.7 now available and 40% off on AI Gateway, fx, and eve",
+          "url": "https://vercel.com/changelog/grok-4-7-now-available-and-40-off-on-ai-gateway-fx-eve",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Google's Open Agentic Orchestrator",
+          "url": "https://agentexecutor.io/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Why MCP Was Always a Bad Idea?",
+          "url": "https://maharship.com/blog/why-mcp-was-always-a-bad-idea",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Attention is all you have",
+          "url": "https://alicegg.tech/2026/09/21/attention",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Deployments now show billable duration and CPU minutes",
+          "url": "https://vercel.com/changelog/deployments-now-show-billable-duration-and-cpu-minutes",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 44 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, AI coding tools, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents — 1 source, importance 0.76, on the AI coding tools, AI agents beat.",
+            "Grok 4.7 now available and 40% off on AI Gateway, fx, and eve — 1 source, importance 0.74, on the LLMs beat.",
+            "Google's Open Agentic Orchestrator — 1 source, importance 0.66, on the AI agents beat.",
+            "Why MCP Was Always a Bad Idea? — 1 source, importance 0.64, on the AI agents beat.",
+            "Attention is all you have — 1 source, importance 0.62, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+              "url": "https://github.com/naw103/foremerge",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Grok 4.7 now available and 40% off on AI Gateway, fx, and eve",
+              "url": "https://vercel.com/changelog/grok-4-7-now-available-and-40-off-on-ai-gateway-fx-eve",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Google's Open Agentic Orchestrator",
+              "url": "https://agentexecutor.io/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Why MCP Was Always a Bad Idea?",
+              "url": "https://maharship.com/blog/why-mcp-was-always-a-bad-idea",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Attention is all you have",
+              "url": "https://alicegg.tech/2026/09/21/attention",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Deployments now show billable duration and CPU minutes",
+              "url": "https://vercel.com/changelog/deployments-now-show-billable-duration-and-cpu-minutes",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-21",
+      "createdAt": "2026-09-21T18:53:04.392Z",
+      "publishedAt": "2026-09-21T18:53:04.394Z",
+      "autoPublished": true
+    },
     {
       "id": "post_672a40714e7a",
       "type": "signal",
@@ -7268,67 +7382,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_e376b7353951",
-      "createdAt": "2026-09-12T22:12:06.591Z",
-      "publishedAt": "2026-09-12T22:12:06.591Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b67223dd6c3e",
-      "type": "signal",
-      "title": "Moonshot serves Claude instead of Kimi and collects exchanges for model training",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "Moonshot serves Claude instead of Kimi and collects exchanges for model training",
-          "url": "https://twitter.com/DavidAgranovich/status/2098168522862215449",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Moonshot serves Claude instead of Kimi and collects exchanges for model training",
-          "url": "https://news.ycombinator.com/item?id=49656698",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Moonshot serves Claude instead of Kimi and collects exchanges for model training”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (36 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Moonshot serves Claude instead of Kimi and collects exchanges for model training",
-              "url": "https://twitter.com/DavidAgranovich/status/2098168522862215449",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Moonshot serves Claude instead of Kimi and collects exchanges for model training",
-              "url": "https://news.ycombinator.com/item?id=49656698",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c2473e95f2b4",
       "createdAt": "2026-09-12T22:12:06.591Z",
       "publishedAt": "2026-09-12T22:12:06.591Z",
       "autoPublished": true
