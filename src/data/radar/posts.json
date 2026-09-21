@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-09-21T18:53:04.394Z",
+  "updatedAt": "2026-09-21T19:19:40.895Z",
   "items": [
+    {
+      "id": "post_3483e2ad0046",
+      "type": "signal",
+      "title": "Attention is all you have",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Attention is all you have",
+          "url": "https://alicegg.tech/2026/09/21/attention",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Attention is all you have",
+          "url": "https://news.ycombinator.com/item?id=49787726",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Attention is all you have”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (147 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Attention is all you have",
+              "url": "https://alicegg.tech/2026/09/21/attention",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Attention is all you have",
+              "url": "https://news.ycombinator.com/item?id=49787726",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5e5833479740",
+      "createdAt": "2026-09-21T19:19:40.895Z",
+      "publishedAt": "2026-09-21T19:19:40.895Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_59a73b4ea1cf",
+      "type": "signal",
+      "title": "Grok 4.7 now available and 40% off on AI Gateway, fx, and eve",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Grok 4.7 now available and 40% off on AI Gateway, fx, and eve",
+          "url": "https://vercel.com/changelog/grok-4-7-now-available-and-40-off-on-ai-gateway-fx-eve",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Grok 4.7 now available and 40% off on AI Gateway, fx, and eve”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Grok 4.7 now available and 40% off on AI Gateway, fx, and eve",
+              "url": "https://vercel.com/changelog/grok-4-7-now-available-and-40-off-on-ai-gateway-fx-eve",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e5c7d187f4dd",
+      "createdAt": "2026-09-21T19:19:40.894Z",
+      "publishedAt": "2026-09-21T19:19:40.894Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e83414605371",
+      "type": "signal",
+      "title": "Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+          "url": "https://github.com/naw103/foremerge",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+          "url": "https://news.ycombinator.com/item?id=49789356",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+              "url": "https://github.com/naw103/foremerge",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Foremerge – Catch Intent Conflicts Between Parallel Coding Agents",
+              "url": "https://news.ycombinator.com/item?id=49789356",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_025e09cd4bb5",
+      "createdAt": "2026-09-21T19:19:40.889Z",
+      "publishedAt": "2026-09-21T19:19:40.890Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b4db3997c77c",
       "type": "briefing",
@@ -7201,189 +7377,6 @@
       "clusterId": "clu_798f2c2da7af",
       "createdAt": "2026-09-13T00:53:50.373Z",
       "publishedAt": "2026-09-13T00:53:50.373Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0a95ada71a2e",
-      "type": "signal",
-      "title": "Show HN: Clawfight.ai MCP-driven agentic game play",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Clawfight.ai MCP-driven agentic game play",
-          "url": "https://clawfight.ai/agents.md",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Clawfight.ai MCP-driven agentic game play",
-          "url": "https://news.ycombinator.com/item?id=49658483",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Clawfight.ai MCP-driven agentic game play”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (7 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Clawfight.ai MCP-driven agentic game play",
-              "url": "https://clawfight.ai/agents.md",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Clawfight.ai MCP-driven agentic game play",
-              "url": "https://news.ycombinator.com/item?id=49658483",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_57da4d5f2a10",
-      "createdAt": "2026-09-13T00:53:50.373Z",
-      "publishedAt": "2026-09-13T00:53:50.373Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0968699dc937",
-      "type": "signal",
-      "title": "The Gemini app is now available for Windows",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "The Gemini app is now available for Windows",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: The Gemini app is now available for Windows",
-          "url": "https://news.ycombinator.com/item?id=49653699",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “The Gemini app is now available for Windows”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (43 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Gemini app is now available for Windows",
-              "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: The Gemini app is now available for Windows",
-              "url": "https://news.ycombinator.com/item?id=49653699",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_21051348f3bc",
-      "createdAt": "2026-09-13T00:53:50.368Z",
-      "publishedAt": "2026-09-13T00:53:50.368Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9e818903532a",
-      "type": "signal",
-      "title": "A Mathematical Framework for Transformer Circuits (2021)",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "A Mathematical Framework for Transformer Circuits (2021)",
-          "url": "https://transformer-circuits.pub/2021/framework/index.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: A Mathematical Framework for Transformer Circuits (2021)",
-          "url": "https://news.ycombinator.com/item?id=49672365",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “A Mathematical Framework for Transformer Circuits (2021)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (66 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Mathematical Framework for Transformer Circuits (2021)",
-              "url": "https://transformer-circuits.pub/2021/framework/index.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: A Mathematical Framework for Transformer Circuits (2021)",
-              "url": "https://news.ycombinator.com/item?id=49672365",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e376b7353951",
-      "createdAt": "2026-09-12T22:12:06.591Z",
-      "publishedAt": "2026-09-12T22:12:06.591Z",
       "autoPublished": true
     }
   ]
