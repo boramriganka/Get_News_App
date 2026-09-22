@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-09-22T09:52:30.401Z",
+  "updatedAt": "2026-09-22T14:44:45.240Z",
   "items": [
+    {
+      "id": "post_5cfc9dd5f645",
+      "type": "signal",
+      "title": "Harness-Zero: Harness Distillation via Agent-as-Harness",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Harness-Zero: Harness Distillation via Agent-as-Harness",
+          "url": "https://arxiv.org/abs/2609.24974v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Harness-Zero: Harness Distillation via Agent-as-Harness”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Harness-Zero: Harness Distillation via Agent-as-Harness",
+              "url": "https://arxiv.org/abs/2609.24974v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b60564a23f54",
+      "createdAt": "2026-09-22T14:44:45.239Z",
+      "publishedAt": "2026-09-22T14:44:45.239Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_80f02b12bc9a",
+      "type": "signal",
+      "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+          "url": "https://arxiv.org/abs/2609.24972v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “RRSI: Regularized Recursive Self-Improvement of Agent Harnesses”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+              "url": "https://arxiv.org/abs/2609.24972v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ef7f1219559c",
+      "createdAt": "2026-09-22T14:44:45.239Z",
+      "publishedAt": "2026-09-22T14:44:45.240Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b484fc7f087c",
+      "type": "signal",
+      "title": "LoRA-generating hypernetworks for efficient on-device LLM generative personalization",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "LoRA-generating hypernetworks for efficient on-device LLM generative personalization",
+          "url": "https://arxiv.org/abs/2609.24979v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “LoRA-generating hypernetworks for efficient on-device LLM generative personalization”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LoRA-generating hypernetworks for efficient on-device LLM generative personalization",
+              "url": "https://arxiv.org/abs/2609.24979v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_73a0120b63ef",
+      "createdAt": "2026-09-22T14:44:45.234Z",
+      "publishedAt": "2026-09-22T14:44:45.236Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0869295b87d1",
       "type": "signal",
@@ -7124,179 +7293,6 @@
       "clusterId": "clu_e7aab8c3d18c",
       "createdAt": "2026-09-14T18:33:16.069Z",
       "publishedAt": "2026-09-14T18:33:16.069Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cdcc09049b0e",
-      "type": "signal",
-      "title": "What a time to be alive – rouge AI agents attack RubyGems.org",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "What a time to be alive – rouge AI agents attack RubyGems.org",
-          "url": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: What a time to be alive – rouge AI agents attack RubyGems.org",
-          "url": "https://news.ycombinator.com/item?id=49695876",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “What a time to be alive – rouge AI agents attack RubyGems.org”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (81 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "What a time to be alive – rouge AI agents attack RubyGems.org",
-              "url": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: What a time to be alive – rouge AI agents attack RubyGems.org",
-              "url": "https://news.ycombinator.com/item?id=49695876",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f3bb185e010c",
-      "createdAt": "2026-09-14T18:33:16.065Z",
-      "publishedAt": "2026-09-14T18:33:16.065Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8f289a74d73a",
-      "type": "signal",
-      "title": "Docket – Per-commit evidence records for agent-written code",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Docket – Per-commit evidence records for agent-written code",
-          "url": "https://github.com/Dillonsmart/docket",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Docket – Per-commit evidence records for agent-written code",
-          "url": "https://news.ycombinator.com/item?id=49685642",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Docket – Per-commit evidence records for agent-written code”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (7 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Docket – Per-commit evidence records for agent-written code",
-              "url": "https://github.com/Dillonsmart/docket",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Docket – Per-commit evidence records for agent-written code",
-              "url": "https://news.ycombinator.com/item?id=49685642",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8e26f70a976d",
-      "createdAt": "2026-09-13T19:23:11.002Z",
-      "publishedAt": "2026-09-13T19:23:11.002Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_175d6e71e3b3",
-      "type": "signal",
-      "title": "Ask HN: Are we losing our engineering literacy?",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Ask HN: Are we losing our engineering literacy?",
-          "url": "https://news.ycombinator.com/item?id=49685036",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Ask HN: Are we losing our engineering literacy?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (11 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Ask HN: Are we losing our engineering literacy?",
-              "url": "https://news.ycombinator.com/item?id=49685036",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d276762be8e0",
-      "createdAt": "2026-09-13T19:23:10.997Z",
-      "publishedAt": "2026-09-13T19:23:10.998Z",
       "autoPublished": true
     }
   ]
