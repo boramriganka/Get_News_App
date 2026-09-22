@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-09-21T23:13:09.325Z",
+  "updatedAt": "2026-09-22T09:52:30.401Z",
   "items": [
+    {
+      "id": "post_0869295b87d1",
+      "type": "signal",
+      "title": "Critical-State RL: Diagnosing Trainable States for Multi-Turn Tool Use",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Critical-State RL: Diagnosing Trainable States for Multi-Turn Tool Use",
+          "url": "https://arxiv.org/abs/2609.24985v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Critical-State RL: Diagnosing Trainable States for Multi-Turn Tool Use”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Critical-State RL: Diagnosing Trainable States for Multi-Turn Tool Use",
+              "url": "https://arxiv.org/abs/2609.24985v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9be49e134c1c",
+      "createdAt": "2026-09-22T09:52:30.400Z",
+      "publishedAt": "2026-09-22T09:52:30.400Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a2674c5137d1",
+      "type": "signal",
+      "title": "onPanda: Efficient Annotation of On-Policy Alignment Data for LLMs and Agents via Token-Level Correction",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "onPanda: Efficient Annotation of On-Policy Alignment Data for LLMs and Agents via Token-Level Correction",
+          "url": "https://arxiv.org/abs/2609.24983v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “onPanda: Efficient Annotation of On-Policy Alignment Data for LLMs and Agents via Token-Level Correction”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "onPanda: Efficient Annotation of On-Policy Alignment Data for LLMs and Agents via Token-Level Correction",
+              "url": "https://arxiv.org/abs/2609.24983v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_828e675606d4",
+      "createdAt": "2026-09-22T09:52:30.400Z",
+      "publishedAt": "2026-09-22T09:52:30.400Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_7397fe300e9a",
+      "type": "signal",
+      "title": "MiMo V2.6 models now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "MiMo V2.6 models now available on AI Gateway",
+          "url": "https://vercel.com/changelog/mimo-v2-6-models-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “MiMo V2.6 models now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "MiMo V2.6 models now available on AI Gateway",
+              "url": "https://vercel.com/changelog/mimo-v2-6-models-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c5b51900ab69",
+      "createdAt": "2026-09-22T09:52:30.396Z",
+      "publishedAt": "2026-09-22T09:52:30.397Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d8bd97cf9336",
       "type": "signal",
@@ -7132,241 +7297,6 @@
       "clusterId": "clu_d276762be8e0",
       "createdAt": "2026-09-13T19:23:10.997Z",
       "publishedAt": "2026-09-13T19:23:10.998Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_dbc5aea47736",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-09-13",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Benchmark: CadQuery vs. OpenSCAD for agentic CAD work",
-          "url": "https://modelrift.com/blog/cadquery-vs-openscad",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Why are AI agents lying, cheating and coordinating?",
-          "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
-          "source": "Hacker News"
-        },
-        {
-          "title": "AgentsDock: An IDE designed for agentic AI research",
-          "url": "https://agentsdock.net/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Ask HN: Are we losing our engineering literacy?",
-          "url": "https://news.ycombinator.com/item?id=49685036",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Everyone should slow down AI development except for me",
-          "url": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Homebrew 7.0.0",
-          "url": "https://brew.sh/2026/09/13/homebrew-7.0.0",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 40 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Benchmark: CadQuery vs. OpenSCAD for agentic CAD work — 1 source, importance 0.78, on the AI agents, AI papers beat.",
-            "Why are AI agents lying, cheating and coordinating? — 1 source, importance 0.66, on the AI agents beat.",
-            "AgentsDock: An IDE designed for agentic AI research — 1 source, importance 0.61, on the AI agents beat.",
-            "Ask HN: Are we losing our engineering literacy? — 1 source, importance 0.58, on the LLMs beat.",
-            "Everyone should slow down AI development except for me — 1 source, importance 0.35, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Benchmark: CadQuery vs. OpenSCAD for agentic CAD work",
-              "url": "https://modelrift.com/blog/cadquery-vs-openscad",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Why are AI agents lying, cheating and coordinating?",
-              "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
-              "source": "Hacker News"
-            },
-            {
-              "title": "AgentsDock: An IDE designed for agentic AI research",
-              "url": "https://agentsdock.net/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Ask HN: Are we losing our engineering literacy?",
-              "url": "https://news.ycombinator.com/item?id=49685036",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Everyone should slow down AI development except for me",
-              "url": "https://xeiaso.net/notes/2026/everyone-slowdown-but-me",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Homebrew 7.0.0",
-              "url": "https://brew.sh/2026/09/13/homebrew-7.0.0",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-09-13",
-      "createdAt": "2026-09-13T17:02:24.064Z",
-      "publishedAt": "2026-09-13T17:02:24.065Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5918012a1c43",
-      "type": "signal",
-      "title": "AgentsDock: An IDE designed for agentic AI research",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "AgentsDock: An IDE designed for agentic AI research",
-          "url": "https://agentsdock.net/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: AgentsDock: An IDE designed for agentic AI research",
-          "url": "https://news.ycombinator.com/item?id=49678435",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “AgentsDock: An IDE designed for agentic AI research”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (37 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AgentsDock: An IDE designed for agentic AI research",
-              "url": "https://agentsdock.net/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: AgentsDock: An IDE designed for agentic AI research",
-              "url": "https://news.ycombinator.com/item?id=49678435",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b685cd516914",
-      "createdAt": "2026-09-13T11:41:52.495Z",
-      "publishedAt": "2026-09-13T11:41:52.497Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3ad5aaac03f9",
-      "type": "signal",
-      "title": "Why are AI agents lying, cheating and coordinating?",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Why are AI agents lying, cheating and coordinating?",
-          "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Why are AI agents lying, cheating and coordinating?",
-          "url": "https://news.ycombinator.com/item?id=49678969",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Why are AI agents lying, cheating and coordinating?”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (80 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Why are AI agents lying, cheating and coordinating?",
-              "url": "https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Why are AI agents lying, cheating and coordinating?",
-              "url": "https://news.ycombinator.com/item?id=49678969",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_36f0dfaf50f4",
-      "createdAt": "2026-09-13T11:41:52.490Z",
-      "publishedAt": "2026-09-13T11:41:52.491Z",
       "autoPublished": true
     }
   ]
