@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-09-23T17:56:40.652Z",
+  "updatedAt": "2026-09-23T20:14:18.435Z",
   "items": [
+    {
+      "id": "post_94dd33dbd107",
+      "type": "signal",
+      "title": "The Sirens' Song: When Proximal Background Context Overshadows Distant Evidence",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "The Sirens' Song: When Proximal Background Context Overshadows Distant Evidence",
+          "url": "https://arxiv.org/abs/2609.26718v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “The Sirens' Song: When Proximal Background Context Overshadows Distant Evidence”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Sirens' Song: When Proximal Background Context Overshadows Distant Evidence",
+              "url": "https://arxiv.org/abs/2609.26718v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_128a0e7b8b79",
+      "createdAt": "2026-09-23T20:14:18.434Z",
+      "publishedAt": "2026-09-23T20:14:18.434Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d277168eba67",
+      "type": "signal",
+      "title": "Train Where the Quantized Model Goes: On-Policy Distillation for Low-Bit Reasoning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Train Where the Quantized Model Goes: On-Policy Distillation for Low-Bit Reasoning",
+          "url": "https://arxiv.org/abs/2609.26708v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Train Where the Quantized Model Goes: On-Policy Distillation for Low-Bit Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Train Where the Quantized Model Goes: On-Policy Distillation for Low-Bit Reasoning",
+              "url": "https://arxiv.org/abs/2609.26708v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8b12e2ce7187",
+      "createdAt": "2026-09-23T20:14:18.434Z",
+      "publishedAt": "2026-09-23T20:14:18.434Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_0d4a72cf21c0",
+      "type": "signal",
+      "title": "Rendering huge pull requests in the GitHub Copilot app",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Rendering huge pull requests in the GitHub Copilot app",
+          "url": "https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “Rendering huge pull requests in the GitHub Copilot app”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Rendering huge pull requests in the GitHub Copilot app",
+              "url": "https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7292b50da169",
+      "createdAt": "2026-09-23T20:14:18.430Z",
+      "publishedAt": "2026-09-23T20:14:18.431Z",
+      "autoPublished": true
+    },
     {
       "id": "post_fe973f04159f",
       "type": "briefing",
@@ -7072,172 +7237,6 @@
       "clusterId": "clu_4d01abfa6823",
       "createdAt": "2026-09-16T05:56:04.528Z",
       "publishedAt": "2026-09-16T05:56:04.529Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e385e4115002",
-      "type": "signal",
-      "title": "AI for Science with GPT-6 Astra: Thermal Design and Electrothermal Analysis of 2D CFET",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "AI for Science with GPT-6 Astra: Thermal Design and Electrothermal Analysis of 2D CFET",
-          "url": "https://arxiv.org/abs/2609.17123v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “AI for Science with GPT-6 Astra: Thermal Design and Electrothermal Analysis of 2D CFET”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI for Science with GPT-6 Astra: Thermal Design and Electrothermal Analysis of 2D CFET",
-              "url": "https://arxiv.org/abs/2609.17123v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fd8758e3ded2",
-      "createdAt": "2026-09-16T05:56:04.525Z",
-      "publishedAt": "2026-09-16T05:56:04.525Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a5edc047bd72",
-      "type": "signal",
-      "title": "Discovery Foundation Models: Toward Open-Ended Discovery Intelligence",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Discovery Foundation Models: Toward Open-Ended Discovery Intelligence",
-          "url": "https://arxiv.org/abs/2609.15973v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Discovery Foundation Models: Toward Open-Ended Discovery Intelligence”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Discovery Foundation Models: Toward Open-Ended Discovery Intelligence",
-              "url": "https://arxiv.org/abs/2609.15973v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cb29794a23a3",
-      "createdAt": "2026-09-16T00:12:17.742Z",
-      "publishedAt": "2026-09-16T00:12:17.742Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5f07f8b818eb",
-      "type": "signal",
-      "title": "Disentangling Representation Evolution in Transformers through Directional Decomposition",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Disentangling Representation Evolution in Transformers through Directional Decomposition",
-          "url": "https://arxiv.org/abs/2609.15975v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Disentangling Representation Evolution in Transformers through Directional Decomposition”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Disentangling Representation Evolution in Transformers through Directional Decomposition",
-              "url": "https://arxiv.org/abs/2609.15975v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_25deb185ad1a",
-      "createdAt": "2026-09-16T00:12:17.741Z",
-      "publishedAt": "2026-09-16T00:12:17.741Z",
       "autoPublished": true
     }
   ]
