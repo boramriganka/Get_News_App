@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-09-24T14:57:35.525Z",
+  "updatedAt": "2026-09-24T17:56:10.792Z",
   "items": [
+    {
+      "id": "post_e2f81deb4025",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-24",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.3.1",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.1",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Rendering huge pull requests in the GitHub Copilot app",
+          "url": "https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Node.js 2026-09-23, Version 22.23.3 'Jod' (LTS), @aduh95 prepared by @juanarbol",
+          "url": "https://github.com/nodejs/node/releases/tag/v22.23.3",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Vercel Connect now supports TanStack AI",
+          "url": "https://vercel.com/changelog/vercel-connect-tanstack-ai",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "On the Diffusibility of High-Dimensional Latents",
+          "url": "https://arxiv.org/abs/2609.28473v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Contrastive Learning for Authorship Verification",
+          "url": "https://arxiv.org/abs/2609.28471v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "ai-coding",
+        "javascript",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 51 signals from 6 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.3.1 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Rendering huge pull requests in the GitHub Copilot app — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
+            "Node.js 2026-09-23, Version 22.23.3 'Jod' (LTS), @aduh95 prepared by @juanarbol — 1 source, importance 0.76, on the JavaScript beat.",
+            "Vercel Connect now supports TanStack AI — 1 source, importance 0.74, on the AI agents beat.",
+            "On the Diffusibility of High-Dimensional Latents — 1 source, importance 0.7, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.1",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.1",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Rendering huge pull requests in the GitHub Copilot app",
+              "url": "https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Node.js 2026-09-23, Version 22.23.3 'Jod' (LTS), @aduh95 prepared by @juanarbol",
+              "url": "https://github.com/nodejs/node/releases/tag/v22.23.3",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Vercel Connect now supports TanStack AI",
+              "url": "https://vercel.com/changelog/vercel-connect-tanstack-ai",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "On the Diffusibility of High-Dimensional Latents",
+              "url": "https://arxiv.org/abs/2609.28473v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Contrastive Learning for Authorship Verification",
+              "url": "https://arxiv.org/abs/2609.28471v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-24",
+      "createdAt": "2026-09-24T17:56:10.791Z",
+      "publishedAt": "2026-09-24T17:56:10.792Z",
+      "autoPublished": true
+    },
     {
       "id": "post_201c821907ce",
       "type": "signal",
@@ -7160,60 +7276,6 @@
       "reviewReasons": [
         "mentions \"medical\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_809f592500ba",
-      "type": "signal",
-      "title": "Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",
-          "url": "https://arxiv.org/abs/2609.17435v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Right Tool, Right Job: Native-Language Evaluation, Tokenizer Sensitivity, and Methodological Findings from a French-Only BabyLM",
-              "url": "https://arxiv.org/abs/2609.17435v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_85307e6a6fc6",
-      "createdAt": "2026-09-16T22:52:50.863Z",
-      "publishedAt": "2026-09-16T22:52:50.864Z",
-      "autoPublished": true
     }
   ]
 }
