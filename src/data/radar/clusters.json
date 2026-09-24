@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-24T06:00:40.767Z",
+  "updatedAt": "2026-09-24T11:58:07.587Z",
   "items": [
     {
       "id": "clu_7292b50da169",
@@ -366,7 +366,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-22T17:13:07.000Z",
       "latestAt": "2026-09-22T17:13:07.000Z"
     },
@@ -694,7 +694,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-21T17:22:44.000Z",
       "latestAt": "2026-09-21T17:22:44.000Z"
     },
@@ -754,7 +754,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-21T16:59:06.000Z",
       "latestAt": "2026-09-21T16:59:06.000Z"
     },
@@ -835,7 +835,7 @@
       ],
       "size": 1,
       "importance": 0.79,
-      "novelty": 0.88,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-21T16:22:06Z",
       "latestAt": "2026-09-21T16:22:06Z"
     },
@@ -855,7 +855,7 @@
       ],
       "size": 1,
       "importance": 0.78,
-      "novelty": 0.79,
+      "novelty": 0.86,
       "firstSeenAt": "2026-09-22T16:15:06Z",
       "latestAt": "2026-09-22T16:15:06Z"
     },
@@ -1731,7 +1731,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-21T17:09:21.000Z",
       "latestAt": "2026-09-21T17:09:21.000Z"
     },
@@ -1926,6 +1926,44 @@
       "latestAt": "2026-09-22T18:15:53Z"
     },
     {
+      "id": "clu_5ea278100467",
+      "title": "Early rogue AI agent activity and attempts to hack found on urlquery.net",
+      "leadId": "sig_e82bf04022f6",
+      "memberIds": [
+        "sig_e82bf04022f6"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-09-24T05:21:10Z",
+      "latestAt": "2026-09-24T05:21:10Z"
+    },
+    {
+      "id": "clu_259d79861168",
+      "title": "Mercury 2.5 LLM hits 770 tokens per second",
+      "leadId": "sig_9c2f631dad34",
+      "memberIds": [
+        "sig_9c2f631dad34"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-23T22:16:19Z",
+      "latestAt": "2026-09-23T22:16:19Z"
+    },
+    {
       "id": "clu_849fafd3ea92",
       "title": "Once Claude can measure something, it can make it faster",
       "leadId": "sig_7d998d11cb8b",
@@ -1968,7 +2006,8 @@
       "title": "Australia says OpenAI agent hacked into government website",
       "leadId": "sig_2ff4f44e599d",
       "memberIds": [
-        "sig_2ff4f44e599d"
+        "sig_2ff4f44e599d",
+        "sig_58f5982d3852"
       ],
       "tags": [
         "agents"
@@ -1976,30 +2015,30 @@
       "sources": [
         "hn"
       ],
-      "size": 1,
+      "size": 2,
       "importance": 0.62,
       "novelty": 0.88,
       "firstSeenAt": "2026-09-24T01:24:00Z",
-      "latestAt": "2026-09-24T01:24:00Z"
+      "latestAt": "2026-09-24T02:44:48Z"
     },
     {
-      "id": "clu_259d79861168",
-      "title": "Mercury 2.5 LLM hits 770 tokens per second",
-      "leadId": "sig_9c2f631dad34",
+      "id": "clu_ab0393546212",
+      "title": "ArXiv receives multiyear commitments to support it as an independent nonprofit",
+      "leadId": "sig_25fe3d387314",
       "memberIds": [
-        "sig_9c2f631dad34"
+        "sig_25fe3d387314"
       ],
       "tags": [
-        "llm"
+        "ai-papers"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-23T22:16:19Z",
-      "latestAt": "2026-09-23T22:16:19Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-23T22:45:49Z",
+      "latestAt": "2026-09-23T22:45:49Z"
     },
     {
       "id": "clu_8979f109f506",
@@ -2019,25 +2058,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-22T15:07:03Z",
       "latestAt": "2026-09-22T15:07:03Z"
-    },
-    {
-      "id": "clu_ab0393546212",
-      "title": "ArXiv receives multiyear commitments to support it as an independent nonprofit",
-      "leadId": "sig_25fe3d387314",
-      "memberIds": [
-        "sig_25fe3d387314"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-23T22:45:49Z",
-      "latestAt": "2026-09-23T22:45:49Z"
     },
     {
       "id": "clu_2289a39768c3",
@@ -2130,7 +2150,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.88,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-22T17:26:36Z",
       "latestAt": "2026-09-22T17:26:36Z"
     },
@@ -2149,7 +2169,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.8,
+      "novelty": 0.81,
       "firstSeenAt": "2026-09-23T12:28:40Z",
       "latestAt": "2026-09-23T12:28:40Z"
     },
@@ -2190,6 +2210,25 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-09-22T04:02:09Z",
       "latestAt": "2026-09-22T04:02:09Z"
+    },
+    {
+      "id": "clu_0ecae3e3b390",
+      "title": "Looks promising for document editing with your agent",
+      "leadId": "sig_42db212bf518",
+      "memberIds": [
+        "sig_42db212bf518"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-24T09:19:47Z",
+      "latestAt": "2026-09-24T09:19:47Z"
     },
     {
       "id": "clu_1cc8ca45e1ef",
@@ -2295,7 +2334,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-21T15:00:00.000Z",
       "latestAt": "2026-09-21T15:00:00.000Z"
     },
@@ -2363,7 +2402,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-23T07:26:23Z",
       "latestAt": "2026-09-23T07:26:23Z"
     },
@@ -2470,23 +2509,6 @@
       "latestAt": "2026-09-21T15:50:15Z"
     },
     {
-      "id": "clu_f5a4cdf024ff",
-      "title": "What Sun got wrong",
-      "leadId": "sig_b30711547eb7",
-      "memberIds": [
-        "sig_b30711547eb7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-21T14:03:18Z",
-      "latestAt": "2026-09-21T14:03:18Z"
-    },
-    {
       "id": "clu_eff0ada16b83",
       "title": "Meta VR Glasses",
       "leadId": "sig_0f4cc22088a6",
@@ -2499,9 +2521,26 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.78,
+      "novelty": 0.83,
       "firstSeenAt": "2026-09-23T23:47:56Z",
       "latestAt": "2026-09-23T23:47:56Z"
+    },
+    {
+      "id": "clu_4d466531d448",
+      "title": "Linux support is coming to Snapdragon X2 Series",
+      "leadId": "sig_4de1641fc6e4",
+      "memberIds": [
+        "sig_4de1641fc6e4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-23T22:38:16Z",
+      "latestAt": "2026-09-23T22:38:16Z"
     },
     {
       "id": "clu_870320c15458",
@@ -2623,11 +2662,11 @@
       "latestAt": "2026-09-21T19:14:12Z"
     },
     {
-      "id": "clu_4d466531d448",
-      "title": "Linux support is coming to Snapdragon X2 Series",
-      "leadId": "sig_4de1641fc6e4",
+      "id": "clu_b515ffc73a66",
+      "title": "Meta takes down a critical video about meta AI Glasses after filming at Meta",
+      "leadId": "sig_2091cb5ac2f2",
       "memberIds": [
-        "sig_4de1641fc6e4"
+        "sig_2091cb5ac2f2"
       ],
       "tags": [],
       "sources": [
@@ -2635,9 +2674,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-09-23T22:38:16Z",
-      "latestAt": "2026-09-23T22:38:16Z"
+      "novelty": 0.82,
+      "firstSeenAt": "2026-09-24T08:23:03Z",
+      "latestAt": "2026-09-24T08:23:03Z"
     },
     {
       "id": "clu_7a80ef7d2b14",
@@ -2652,7 +2691,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-23T19:55:14Z",
       "latestAt": "2026-09-23T19:55:14Z"
     },
@@ -2737,7 +2776,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 1,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-22T17:12:51Z",
       "latestAt": "2026-09-22T17:12:51Z"
     },
@@ -2861,55 +2900,21 @@
       "latestAt": "2026-09-21T16:13:57Z"
     },
     {
-      "id": "clu_c221ac5b0be9",
-      "title": "M5 Ultra Mac Studio Review",
-      "leadId": "sig_8b83fa6813fc",
+      "id": "clu_36dfaced9bc5",
+      "title": "Ideas on modernizing the open-source desktop",
+      "leadId": "sig_5802a0bc714c",
       "memberIds": [
-        "sig_8b83fa6813fc"
+        "sig_5802a0bc714c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-21T13:53:27Z",
-      "latestAt": "2026-09-21T13:53:27Z"
-    },
-    {
-      "id": "clu_641d6cd6d890",
-      "title": "Python Workers are now generally available",
-      "leadId": "sig_bf2ea8abc504",
-      "memberIds": [
-        "sig_bf2ea8abc504"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-21T13:38:19Z",
-      "latestAt": "2026-09-21T13:38:19Z"
-    },
-    {
-      "id": "clu_790ce27f2627",
-      "title": "ZuckOff Is a Free App That Sees Meta Glasses Before They See You",
-      "leadId": "sig_d0d7c27ccb17",
-      "memberIds": [
-        "sig_d0d7c27ccb17"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-21T10:27:50Z",
-      "latestAt": "2026-09-21T10:27:50Z"
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-24T02:52:09Z",
+      "latestAt": "2026-09-24T02:52:09Z"
     },
     {
       "id": "clu_7a8ecc69278e",
@@ -3065,6 +3070,23 @@
       "latestAt": "2026-09-22T10:36:44Z"
     },
     {
+      "id": "clu_7cb10a102732",
+      "title": "The \"Windows XP Box\" (2003)",
+      "leadId": "sig_852c0f95df45",
+      "memberIds": [
+        "sig_852c0f95df45"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-22T03:09:04Z",
+      "latestAt": "2026-09-22T03:09:04Z"
+    },
+    {
       "id": "clu_95edf622a8f1",
       "title": "People hooked on vapes try a new way to quit: cigarettes",
       "leadId": "sig_8cd275039f8b",
@@ -3201,38 +3223,72 @@
       "latestAt": "2026-09-21T16:14:16Z"
     },
     {
-      "id": "clu_e9752857aa08",
-      "title": "macOS 27: Workaround to avoid downloading AI models and save storage",
-      "leadId": "sig_a3a755f8b4e0",
+      "id": "clu_b3ccb8f0ade1",
+      "title": "Starlink ground station in Poland hit by fire in suspected arson attack",
+      "leadId": "sig_dee3b7ada71e",
       "memberIds": [
-        "sig_a3a755f8b4e0"
+        "sig_dee3b7ada71e"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-09-21T14:10:49Z",
-      "latestAt": "2026-09-21T14:10:49Z"
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-24T09:52:29Z",
+      "latestAt": "2026-09-24T09:52:29Z"
     },
     {
-      "id": "clu_e472a8f3ccd0",
-      "title": "Raspberry Pi blocks changing RAM chips",
-      "leadId": "sig_ce15132ee96b",
+      "id": "clu_c2a2cfef36e1",
+      "title": "Nokia Design Archive (2025)",
+      "leadId": "sig_48a268c39141",
       "memberIds": [
-        "sig_ce15132ee96b"
+        "sig_48a268c39141"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-24T09:49:33Z",
+      "latestAt": "2026-09-24T09:49:33Z"
+    },
+    {
+      "id": "clu_faae62b65dc1",
+      "title": "Contrastive Language Models",
+      "leadId": "sig_61d94d659895",
+      "memberIds": [
+        "sig_61d94d659895"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-24T04:20:59Z",
+      "latestAt": "2026-09-24T04:20:59Z"
+    },
+    {
+      "id": "clu_f2c62dab5772",
+      "title": "Virtio-nvgpu: Near-native Nvidia GPU access inside a KVM guest",
+      "leadId": "sig_3f642246397e",
+      "memberIds": [
+        "sig_3f642246397e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
       "novelty": 0.93,
-      "firstSeenAt": "2026-09-21T12:54:24Z",
-      "latestAt": "2026-09-21T12:54:24Z"
+      "firstSeenAt": "2026-09-24T01:02:23Z",
+      "latestAt": "2026-09-24T01:02:23Z"
     },
     {
       "id": "clu_6214203fd8f5",
@@ -3298,7 +3354,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-23T03:49:28Z",
       "latestAt": "2026-09-23T03:49:28Z"
     },
@@ -3349,7 +3405,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T14:35:15Z",
       "latestAt": "2026-09-22T14:35:15Z"
     },
@@ -3386,23 +3442,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-22T12:00:11Z",
       "latestAt": "2026-09-22T12:00:11Z"
-    },
-    {
-      "id": "clu_7cb10a102732",
-      "title": "The \"Windows XP Box\" (2003)",
-      "leadId": "sig_852c0f95df45",
-      "memberIds": [
-        "sig_852c0f95df45"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T03:09:04Z",
-      "latestAt": "2026-09-22T03:09:04Z"
     },
     {
       "id": "clu_b350b4e19801",
@@ -3490,57 +3529,6 @@
       "latestAt": "2026-09-21T16:06:44Z"
     },
     {
-      "id": "clu_3e409aae4855",
-      "title": "George Lucas Returns to Earth, Bearing Gifts",
-      "leadId": "sig_70e3fccb61ae",
-      "memberIds": [
-        "sig_70e3fccb61ae"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-21T13:40:03Z",
-      "latestAt": "2026-09-21T13:40:03Z"
-    },
-    {
-      "id": "clu_a169f298e8ff",
-      "title": "Ask HN: Is it impossible to disable Siri on macOS 27?",
-      "leadId": "sig_0d0909702e80",
-      "memberIds": [
-        "sig_0d0909702e80"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-21T12:47:05Z",
-      "latestAt": "2026-09-21T12:47:05Z"
-    },
-    {
-      "id": "clu_f2c62dab5772",
-      "title": "Virtio-nvgpu: Near-native Nvidia GPU access inside a KVM guest",
-      "leadId": "sig_3f642246397e",
-      "memberIds": [
-        "sig_3f642246397e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-24T01:02:23Z",
-      "latestAt": "2026-09-24T01:02:23Z"
-    },
-    {
       "id": "clu_c12e0b71cf37",
       "title": "We just shipped support for the ugliest part of HTTP: Vary",
       "leadId": "sig_0c9c25568aa0",
@@ -3590,6 +3578,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-23T18:36:29Z",
       "latestAt": "2026-09-23T18:36:29Z"
+    },
+    {
+      "id": "clu_a6aea444c575",
+      "title": "Why 'What's Opera, Doc?' looks like that",
+      "leadId": "sig_552422f5dc8f",
+      "memberIds": [
+        "sig_552422f5dc8f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-23T15:37:47Z",
+      "latestAt": "2026-09-23T15:37:47Z"
     },
     {
       "id": "clu_f8b5f404fc05",
@@ -3711,6 +3716,23 @@
       "latestAt": "2026-09-22T09:36:31Z"
     },
     {
+      "id": "clu_d92759f65632",
+      "title": "Making portable my unportable transputer C compiler",
+      "leadId": "sig_0a91ea75e51b",
+      "memberIds": [
+        "sig_0a91ea75e51b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-22T01:07:46Z",
+      "latestAt": "2026-09-22T01:07:46Z"
+    },
+    {
       "id": "clu_887487993879",
       "title": "Did OpenAI solve the wrong Navier-Stokes problem?",
       "leadId": "sig_14e00078f3a3",
@@ -3723,7 +3745,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T00:24:00Z",
       "latestAt": "2026-09-22T00:24:00Z"
     },
@@ -3774,26 +3796,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.71,
+      "novelty": 1,
       "firstSeenAt": "2026-09-21T14:11:45Z",
       "latestAt": "2026-09-21T14:11:45Z"
-    },
-    {
-      "id": "clu_36dfaced9bc5",
-      "title": "Ideas on modernizing the open-source desktop",
-      "leadId": "sig_5802a0bc714c",
-      "memberIds": [
-        "sig_5802a0bc714c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-24T02:52:09Z",
-      "latestAt": "2026-09-24T02:52:09Z"
     },
     {
       "id": "clu_57e92436ce9c",
@@ -3845,6 +3850,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-22T19:02:37Z",
       "latestAt": "2026-09-22T19:02:37Z"
+    },
+    {
+      "id": "clu_35c00068faf9",
+      "title": "RAM: the forgotten history (2024)",
+      "leadId": "sig_2593855fb40c",
+      "memberIds": [
+        "sig_2593855fb40c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-22T15:12:17Z",
+      "latestAt": "2026-09-22T15:12:17Z"
     },
     {
       "id": "clu_77775b0f05ad",
@@ -3932,6 +3954,23 @@
       "latestAt": "2026-09-21T23:59:10Z"
     },
     {
+      "id": "clu_1040c5d46210",
+      "title": "Women Who Sold Books Door to Door",
+      "leadId": "sig_f5586e324803",
+      "memberIds": [
+        "sig_f5586e324803"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-21T20:52:52Z",
+      "latestAt": "2026-09-21T20:52:52Z"
+    },
+    {
       "id": "clu_958b6759ecd7",
       "title": "In Search of a Compositional Theory of Self-Stabilization",
       "leadId": "sig_47c9d6525399",
@@ -3966,6 +4005,23 @@
       "latestAt": "2026-09-21T18:58:26Z"
     },
     {
+      "id": "clu_a098eba79903",
+      "title": "Solving for faster SHA-1 collision detection",
+      "leadId": "sig_04aff176f200",
+      "memberIds": [
+        "sig_04aff176f200"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-21T18:46:17Z",
+      "latestAt": "2026-09-21T18:46:17Z"
+    },
+    {
       "id": "clu_81abb77d283a",
       "title": "Noodle Gallery- Open-source, self-hosted alternative to Google Photos and Immich",
       "leadId": "sig_8777ad288991",
@@ -3981,57 +4037,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-21T14:22:58Z",
       "latestAt": "2026-09-21T14:22:58Z"
-    },
-    {
-      "id": "clu_754082451ae0",
-      "title": "Show HN: Lossless-memory – a personal AI memory that never summarizes",
-      "leadId": "sig_b3a6ebf575f9",
-      "memberIds": [
-        "sig_b3a6ebf575f9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-09-21T12:28:17Z",
-      "latestAt": "2026-09-21T12:28:17Z"
-    },
-    {
-      "id": "clu_a49da882aa67",
-      "title": "First Shader from Zero in Godot 4",
-      "leadId": "sig_c54b367ca775",
-      "memberIds": [
-        "sig_c54b367ca775"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-21T10:57:44Z",
-      "latestAt": "2026-09-21T10:57:44Z"
-    },
-    {
-      "id": "clu_b1c9b905a456",
-      "title": "Engineering Memory: On learning to memorize first 100 digits of pi (2024)",
-      "leadId": "sig_fbc4ec83c5cd",
-      "memberIds": [
-        "sig_fbc4ec83c5cd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-21T09:56:34Z",
-      "latestAt": "2026-09-21T09:56:34Z"
     },
     {
       "id": "clu_ce7ad21dc427",
@@ -4083,23 +4088,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-09-23T18:07:04Z",
       "latestAt": "2026-09-23T18:07:04Z"
-    },
-    {
-      "id": "clu_a6aea444c575",
-      "title": "Why 'What's Opera, Doc?' looks like that",
-      "leadId": "sig_552422f5dc8f",
-      "memberIds": [
-        "sig_552422f5dc8f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-23T15:37:47Z",
-      "latestAt": "2026-09-23T15:37:47Z"
     },
     {
       "id": "clu_bf2cb097232a",
@@ -4204,23 +4192,6 @@
       "latestAt": "2026-09-22T04:14:47Z"
     },
     {
-      "id": "clu_d92759f65632",
-      "title": "Making portable my unportable transputer C compiler",
-      "leadId": "sig_0a91ea75e51b",
-      "memberIds": [
-        "sig_0a91ea75e51b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T01:07:46Z",
-      "latestAt": "2026-09-22T01:07:46Z"
-    },
-    {
       "id": "clu_20a567a3a365",
       "title": "Show HN: Conway's Game of Life in boot sector",
       "leadId": "sig_931db8132ff9",
@@ -4233,26 +4204,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.85,
+      "novelty": 0.87,
       "firstSeenAt": "2026-09-21T18:28:20Z",
       "latestAt": "2026-09-21T18:28:20Z"
     },
     {
-      "id": "clu_6998feb9bae5",
-      "title": "ZuckOff Know when a camera is in the room",
-      "leadId": "sig_9ca9ebe60af4",
+      "id": "clu_279cd7b3affb",
+      "title": "The newest ESP32 can run Linux and it's getting close to a Raspberry Pi",
+      "leadId": "sig_f032e7fe7e35",
       "memberIds": [
-        "sig_9ca9ebe60af4"
+        "sig_f032e7fe7e35"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-21T10:33:14Z",
-      "latestAt": "2026-09-21T10:33:14Z"
+      "importance": 0.27,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-24T11:08:39Z",
+      "latestAt": "2026-09-24T11:08:39Z"
     },
     {
       "id": "clu_84b32c1c0d51",
@@ -4306,23 +4277,6 @@
       "latestAt": "2026-09-23T05:32:51Z"
     },
     {
-      "id": "clu_a098eba79903",
-      "title": "Solving for faster SHA-1 collision detection",
-      "leadId": "sig_04aff176f200",
-      "memberIds": [
-        "sig_04aff176f200"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-21T18:46:17Z",
-      "latestAt": "2026-09-21T18:46:17Z"
-    },
-    {
       "id": "clu_a21cd778fc91",
       "title": "Avoiding the babbling-idiot failure in a time-triggered communication system",
       "leadId": "sig_c5ede8563c60",
@@ -4338,6 +4292,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-21T18:14:56Z",
       "latestAt": "2026-09-21T18:14:56Z"
+    },
+    {
+      "id": "clu_d851e73e6f8d",
+      "title": "The Year of Internal Tools",
+      "leadId": "sig_b6428d7e721a",
+      "memberIds": [
+        "sig_b6428d7e721a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-24T07:23:07Z",
+      "latestAt": "2026-09-24T07:23:07Z"
     },
     {
       "id": "clu_57c8a2b83abe",
@@ -4369,7 +4340,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T12:38:48Z",
       "latestAt": "2026-09-22T12:38:48Z"
     },
@@ -4386,7 +4357,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-09-21T23:29:42Z",
       "latestAt": "2026-09-21T23:29:42Z"
     },
@@ -4408,11 +4379,11 @@
       "latestAt": "2026-09-21T19:24:10Z"
     },
     {
-      "id": "clu_faae62b65dc1",
-      "title": "Contrastive Language Models",
-      "leadId": "sig_61d94d659895",
+      "id": "clu_7930193ed9a1",
+      "title": "Automated optimization of a molecular simulation program",
+      "leadId": "sig_160a7e00195f",
       "memberIds": [
-        "sig_61d94d659895"
+        "sig_160a7e00195f"
       ],
       "tags": [],
       "sources": [
@@ -4420,9 +4391,9 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-09-24T04:20:59Z",
-      "latestAt": "2026-09-24T04:20:59Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-22T16:38:28Z",
+      "latestAt": "2026-09-22T16:38:28Z"
     },
     {
       "id": "clu_51f6390b08d2",
@@ -4508,6 +4479,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-22T12:30:57Z",
       "latestAt": "2026-09-22T12:30:57Z"
+    },
+    {
+      "id": "clu_e31bf5510c77",
+      "title": "When the Debugger Lies",
+      "leadId": "sig_a57758304f61",
+      "memberIds": [
+        "sig_a57758304f61"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-22T11:02:43Z",
+      "latestAt": "2026-09-22T11:02:43Z"
     }
   ]
 }
