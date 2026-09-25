@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-09-25T12:58:15.617Z",
+  "updatedAt": "2026-09-25T17:54:10.369Z",
   "items": [
+    {
+      "id": "clu_ee2771dafab4",
+      "title": "Improving site performance by shipping more CSS",
+      "leadId": "sig_651aa80e0d5f",
+      "memberIds": [
+        "sig_651aa80e0d5f"
+      ],
+      "tags": [
+        "dev-productivity",
+        "performance",
+        "design-systems"
+      ],
+      "sources": [
+        "github-eng"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-25T15:00:00.000Z",
+      "latestAt": "2026-09-25T15:00:00.000Z"
+    },
     {
       "id": "clu_911e6a9f8f26",
       "title": "Vite v8.3.1",
@@ -301,7 +322,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-24T13:39:14.000Z",
       "latestAt": "2026-09-24T13:39:14.000Z"
     },
@@ -624,7 +645,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-09-23T16:54:25.000Z",
       "latestAt": "2026-09-23T16:54:25.000Z"
     },
@@ -748,7 +769,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T17:54:59.000Z",
       "latestAt": "2026-09-22T17:54:59.000Z"
     },
@@ -829,7 +850,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T17:32:05.000Z",
       "latestAt": "2026-09-22T17:32:05.000Z"
     },
@@ -874,88 +895,6 @@
       "latestAt": "2026-09-22T17:06:51.000Z"
     },
     {
-      "id": "clu_8b12e2ce7187",
-      "title": "Train Where the Quantized Model Goes: On-Policy Distillation for Low-Bit Reasoning",
-      "leadId": "sig_413bc7d9c899",
-      "memberIds": [
-        "sig_413bc7d9c899"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-22T17:01:09.000Z",
-      "latestAt": "2026-09-22T17:01:09.000Z"
-    },
-    {
-      "id": "clu_2d7fd0bf110b",
-      "title": "Beyond Repeated Sampling: Learning Search Policies for LLM Reasoning",
-      "leadId": "sig_0cc972a4fb7d",
-      "memberIds": [
-        "sig_0cc972a4fb7d"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T16:56:53.000Z",
-      "latestAt": "2026-09-22T16:56:53.000Z"
-    },
-    {
-      "id": "clu_468ed872a4b2",
-      "title": "Measuring the Serving Stack Instead of the Model: Hidden Confounds in Local Tool-Use Evaluation",
-      "leadId": "sig_e9a8797ffa97",
-      "memberIds": [
-        "sig_e9a8797ffa97"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T16:48:17.000Z",
-      "latestAt": "2026-09-22T16:48:17.000Z"
-    },
-    {
-      "id": "clu_00324c677e8a",
-      "title": "Detecting GPT-Assisted Writing Using Interpretable Stylometric Features",
-      "leadId": "sig_0e4c61e84710",
-      "memberIds": [
-        "sig_0e4c61e84710"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T16:44:26.000Z",
-      "latestAt": "2026-09-22T16:44:26.000Z"
-    },
-    {
       "id": "clu_6d241588249c",
       "title": "Claude Code reads AGENTS.md only when telemetry is on",
       "leadId": "sig_a877a4ca2131",
@@ -972,29 +911,9 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-23T12:15:33Z",
       "latestAt": "2026-09-23T12:15:33Z"
-    },
-    {
-      "id": "clu_4495b299cd0d",
-      "title": "Claude Opus 5.5 Intelligence, Performance and Price Analysis (Max)",
-      "leadId": "sig_cdb477377ba3",
-      "memberIds": [
-        "sig_cdb477377ba3"
-      ],
-      "tags": [
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.84,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T16:51:31Z",
-      "latestAt": "2026-09-22T16:51:31Z"
     },
     {
       "id": "clu_0708ec09e84a",
@@ -1015,6 +934,26 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-22T19:42:20Z",
       "latestAt": "2026-09-22T19:42:20Z"
+    },
+    {
+      "id": "clu_6891485773b9",
+      "title": "Jevmem – automatic project memory for Claude Code, built on Jev",
+      "leadId": "sig_80053acc608c",
+      "memberIds": [
+        "sig_80053acc608c"
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-09-25T16:04:04Z",
+      "latestAt": "2026-09-25T16:04:04Z"
     },
     {
       "id": "clu_a315538ad00e",
@@ -1054,6 +993,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-23T18:21:37.000Z",
       "latestAt": "2026-09-23T18:21:37.000Z"
+    },
+    {
+      "id": "clu_e74391c35ccd",
+      "title": "State of agent skills",
+      "leadId": "sig_9891eeb90b48",
+      "memberIds": [
+        "sig_9891eeb90b48"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-09-25T06:00:00.000Z",
+      "latestAt": "2026-09-25T06:00:00.000Z"
     },
     {
       "id": "clu_0b557862bf81",
@@ -1203,7 +1161,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-24T17:50:25.000Z",
       "latestAt": "2026-09-24T17:50:25.000Z"
     },
@@ -1317,7 +1275,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-24T17:43:45.000Z",
       "latestAt": "2026-09-24T17:43:45.000Z"
     },
@@ -1830,7 +1788,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-23T17:08:53.000Z",
       "latestAt": "2026-09-23T17:08:53.000Z"
     },
@@ -1868,7 +1826,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-23T17:01:36.000Z",
       "latestAt": "2026-09-23T17:01:36.000Z"
     },
@@ -1887,7 +1845,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-09-23T16:58:26.000Z",
       "latestAt": "2026-09-23T16:58:26.000Z"
     },
@@ -1906,7 +1864,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.95,
       "firstSeenAt": "2026-09-23T16:38:06.000Z",
       "latestAt": "2026-09-23T16:38:06.000Z"
     },
@@ -2039,85 +1997,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T17:25:55.000Z",
       "latestAt": "2026-09-22T17:25:55.000Z"
-    },
-    {
-      "id": "clu_ca73480396a4",
-      "title": "TraceVIC: Causal Reasoning over Code Evolution for Identifying Vulnerability-Inducing Commits",
-      "leadId": "sig_14644dc75688",
-      "memberIds": [
-        "sig_14644dc75688"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-22T17:02:42.000Z",
-      "latestAt": "2026-09-22T17:02:42.000Z"
-    },
-    {
-      "id": "clu_86c3cff25199",
-      "title": "Optimal Sequential Annotations for Off-Policy Evaluation",
-      "leadId": "sig_b386b6ea9b19",
-      "memberIds": [
-        "sig_b386b6ea9b19"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-22T17:00:22.000Z",
-      "latestAt": "2026-09-22T17:00:22.000Z"
-    },
-    {
-      "id": "clu_bb3b5af76297",
-      "title": "When are bosonic Gaussian states classical to learn?",
-      "leadId": "sig_172ea3213807",
-      "memberIds": [
-        "sig_172ea3213807"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T16:58:25.000Z",
-      "latestAt": "2026-09-22T16:58:25.000Z"
-    },
-    {
-      "id": "clu_1d53778c08bc",
-      "title": "PROSWIN: Probabilistic Solar Wind Speed Forecasting Using Deep Distributional Regression From Solar Images",
-      "leadId": "sig_5358d0ae378d",
-      "memberIds": [
-        "sig_5358d0ae378d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T16:42:24.000Z",
-      "latestAt": "2026-09-22T16:42:24.000Z"
     },
     {
       "id": "clu_7766f15d2f82",
@@ -2425,6 +2307,25 @@
       "latestAt": "2026-09-23T22:53:28Z"
     },
     {
+      "id": "clu_a907965f68f6",
+      "title": "Microsoft Abandons Personal AI Chatbot Race with Copilot Reboot",
+      "leadId": "sig_d1c1d864aa34",
+      "memberIds": [
+        "sig_d1c1d864aa34"
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-25T14:07:08Z",
+      "latestAt": "2026-09-25T14:07:08Z"
+    },
+    {
       "id": "clu_2289a39768c3",
       "title": "LLM Ass Bench",
       "leadId": "sig_3d17012b4288",
@@ -2439,7 +2340,7 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T20:34:19Z",
       "latestAt": "2026-09-22T20:34:19Z"
     },
@@ -2477,7 +2378,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.83,
+      "novelty": 0.87,
       "firstSeenAt": "2026-09-23T19:42:58Z",
       "latestAt": "2026-09-23T19:42:58Z"
     },
@@ -2496,7 +2397,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-22T17:26:36Z",
       "latestAt": "2026-09-22T17:26:36Z"
     },
@@ -2515,7 +2416,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.87,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-23T12:28:40Z",
       "latestAt": "2026-09-23T12:28:40Z"
     },
@@ -2610,7 +2511,7 @@
       ],
       "size": 1,
       "importance": 0.56,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-24T09:11:52Z",
       "latestAt": "2026-09-24T09:11:52Z"
     },
@@ -2648,7 +2549,7 @@
       ],
       "size": 1,
       "importance": 0.5,
-      "novelty": 0.87,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-23T19:15:55Z",
       "latestAt": "2026-09-23T19:15:55Z"
     },
@@ -2721,6 +2622,23 @@
       "latestAt": "2026-09-23T00:00:00.000Z"
     },
     {
+      "id": "clu_88f26114c918",
+      "title": "Dutch governments builds alternative for Microsoft based on NixOS",
+      "leadId": "sig_3e486f4c9d38",
+      "memberIds": [
+        "sig_3e486f4c9d38"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-09-25T08:06:49Z",
+      "latestAt": "2026-09-25T08:06:49Z"
+    },
+    {
       "id": "clu_dc8c911271f9",
       "title": "F-Droid 2.0: A New Chapter for Android Freedom",
       "leadId": "sig_50c0b912a0ed",
@@ -2736,6 +2654,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-24T15:26:12Z",
       "latestAt": "2026-09-24T15:26:12Z"
+    },
+    {
+      "id": "clu_97b65b77f5f5",
+      "title": "Why is the liver so weirdly regenerative?",
+      "leadId": "sig_6e8691490283",
+      "memberIds": [
+        "sig_6e8691490283"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-24T16:23:00Z",
+      "latestAt": "2026-09-24T16:23:00Z"
     },
     {
       "id": "clu_4d466531d448",
@@ -2840,11 +2775,11 @@
       "latestAt": "2026-09-22T17:46:02Z"
     },
     {
-      "id": "clu_88f26114c918",
-      "title": "Dutch governments builds alternative for Microsoft based on NixOS",
-      "leadId": "sig_3e486f4c9d38",
+      "id": "clu_d347ccea144d",
+      "title": "Opus 5.5 is good at explainer videos",
+      "leadId": "sig_84dd34d00590",
       "memberIds": [
-        "sig_3e486f4c9d38"
+        "sig_84dd34d00590"
       ],
       "tags": [],
       "sources": [
@@ -2852,26 +2787,9 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-09-25T08:06:49Z",
-      "latestAt": "2026-09-25T08:06:49Z"
-    },
-    {
-      "id": "clu_97b65b77f5f5",
-      "title": "Why is the liver so weirdly regenerative?",
-      "leadId": "sig_6e8691490283",
-      "memberIds": [
-        "sig_6e8691490283"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T16:23:00Z",
-      "latestAt": "2026-09-24T16:23:00Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-24T20:28:47Z",
+      "latestAt": "2026-09-24T20:28:47Z"
     },
     {
       "id": "clu_d63c181324b9",
@@ -3010,6 +2928,74 @@
       "latestAt": "2026-09-22T17:49:46Z"
     },
     {
+      "id": "clu_35881cc7f910",
+      "title": "Platform-Independent SIMD in Go",
+      "leadId": "sig_e0645c8a9048",
+      "memberIds": [
+        "sig_e0645c8a9048"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-25T11:47:06Z",
+      "latestAt": "2026-09-25T11:47:06Z"
+    },
+    {
+      "id": "clu_9fbf71d2c17e",
+      "title": "Git-bug: Distributed, offline-first bug tracker embedded in Git",
+      "leadId": "sig_8fc9916b0178",
+      "memberIds": [
+        "sig_8fc9916b0178"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-25T11:38:31Z",
+      "latestAt": "2026-09-25T11:38:31Z"
+    },
+    {
+      "id": "clu_5e3a856a3210",
+      "title": "Pentium II at 600Mhz with Voodoo 3 Emulated on 86Box with M6 Mac Mini",
+      "leadId": "sig_1a4285a59964",
+      "memberIds": [
+        "sig_1a4285a59964"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-25T07:27:45Z",
+      "latestAt": "2026-09-25T07:27:45Z"
+    },
+    {
+      "id": "clu_f71de3c16633",
+      "title": "What About Rails?",
+      "leadId": "sig_095e27364978",
+      "memberIds": [
+        "sig_095e27364978"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-25T02:50:16Z",
+      "latestAt": "2026-09-25T02:50:16Z"
+    },
+    {
       "id": "clu_89232e1a2fe8",
       "title": "California is chasing wealth that has feet",
       "leadId": "sig_33c8282a4c07",
@@ -3025,23 +3011,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-24T20:34:32Z",
       "latestAt": "2026-09-24T20:34:32Z"
-    },
-    {
-      "id": "clu_d347ccea144d",
-      "title": "Opus 5.5 is good at explainer videos",
-      "leadId": "sig_84dd34d00590",
-      "memberIds": [
-        "sig_84dd34d00590"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-09-24T20:28:47Z",
-      "latestAt": "2026-09-24T20:28:47Z"
     },
     {
       "id": "clu_1fa202405b7c",
@@ -3210,7 +3179,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-23T02:52:29Z",
       "latestAt": "2026-09-23T02:52:29Z"
     },
@@ -3230,6 +3199,74 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-22T17:12:51Z",
       "latestAt": "2026-09-22T17:12:51Z"
+    },
+    {
+      "id": "clu_4d13f9d26e21",
+      "title": "U.S. appeals court upholds designation of Anthropic as supply chain risk",
+      "leadId": "sig_5e8bd66ca873",
+      "memberIds": [
+        "sig_5e8bd66ca873"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-09-25T15:29:25Z",
+      "latestAt": "2026-09-25T15:29:25Z"
+    },
+    {
+      "id": "clu_e9d122f7ce40",
+      "title": "Factorio that you can touch",
+      "leadId": "sig_018be5fe2386",
+      "memberIds": [
+        "sig_018be5fe2386"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-25T14:24:42Z",
+      "latestAt": "2026-09-25T14:24:42Z"
+    },
+    {
+      "id": "clu_7aed0f549be4",
+      "title": "Allow Carriers on Planes",
+      "leadId": "sig_9fab7a385fdb",
+      "memberIds": [
+        "sig_9fab7a385fdb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-25T14:00:10Z",
+      "latestAt": "2026-09-25T14:00:10Z"
+    },
+    {
+      "id": "clu_90d8c9bd0d45",
+      "title": "Ink and Switch Interactive Homepage",
+      "leadId": "sig_5e2ca8fb62a2",
+      "memberIds": [
+        "sig_5e2ca8fb62a2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-25T09:50:25Z",
+      "latestAt": "2026-09-25T09:50:25Z"
     },
     {
       "id": "clu_b4eac0686cf9",
@@ -3453,6 +3490,57 @@
       "latestAt": "2026-09-22T18:19:25Z"
     },
     {
+      "id": "clu_b601c508d241",
+      "title": "Classified Estimates Show the NSA Is Paying Billions to Test AI Models",
+      "leadId": "sig_31c366282409",
+      "memberIds": [
+        "sig_31c366282409"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-25T15:27:35Z",
+      "latestAt": "2026-09-25T15:27:35Z"
+    },
+    {
+      "id": "clu_619dbeb597e1",
+      "title": "First Principles Thinking",
+      "leadId": "sig_75ec376ace4d",
+      "memberIds": [
+        "sig_75ec376ace4d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-25T13:55:37Z",
+      "latestAt": "2026-09-25T13:55:37Z"
+    },
+    {
+      "id": "clu_be52ba5f423a",
+      "title": "The Test",
+      "leadId": "sig_b3d36a1d4a2a",
+      "memberIds": [
+        "sig_b3d36a1d4a2a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-25T12:14:02Z",
+      "latestAt": "2026-09-25T12:14:02Z"
+    },
+    {
       "id": "clu_6808f715011f",
       "title": "The Mafia may be keeping fentanyl out of Italy",
       "leadId": "sig_333f3ea91713",
@@ -3470,11 +3558,11 @@
       "latestAt": "2026-09-25T10:20:20Z"
     },
     {
-      "id": "clu_5e3a856a3210",
-      "title": "Pentium II at 600Mhz with Voodoo 3 Emulated on 86Box with M6 Mac Mini",
-      "leadId": "sig_1a4285a59964",
+      "id": "clu_26bc118fadb4",
+      "title": "Amiga Screens: A Primer",
+      "leadId": "sig_0bda35ba3b30",
       "memberIds": [
-        "sig_1a4285a59964"
+        "sig_0bda35ba3b30"
       ],
       "tags": [],
       "sources": [
@@ -3483,15 +3571,15 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-09-25T07:27:45Z",
-      "latestAt": "2026-09-25T07:27:45Z"
+      "firstSeenAt": "2026-09-25T07:31:12Z",
+      "latestAt": "2026-09-25T07:31:12Z"
     },
     {
-      "id": "clu_f71de3c16633",
-      "title": "What About Rails?",
-      "leadId": "sig_095e27364978",
+      "id": "clu_ff5938532722",
+      "title": "CVE-2025-13032: Entering and Breaking the Avast Antivirus Sandbox Part 2",
+      "leadId": "sig_f2e164476530",
       "memberIds": [
-        "sig_095e27364978"
+        "sig_f2e164476530"
       ],
       "tags": [],
       "sources": [
@@ -3499,9 +3587,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-09-25T02:50:16Z",
-      "latestAt": "2026-09-25T02:50:16Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-25T07:03:46Z",
+      "latestAt": "2026-09-25T07:03:46Z"
     },
     {
       "id": "clu_6298e8510487",
@@ -3759,11 +3847,11 @@
       "latestAt": "2026-09-25T10:19:36Z"
     },
     {
-      "id": "clu_90d8c9bd0d45",
-      "title": "Ink and Switch Interactive Homepage",
-      "leadId": "sig_5e2ca8fb62a2",
+      "id": "clu_8a9052b1f072",
+      "title": "Boards of Casio",
+      "leadId": "sig_c37efb389eaa",
       "memberIds": [
-        "sig_5e2ca8fb62a2"
+        "sig_c37efb389eaa"
       ],
       "tags": [],
       "sources": [
@@ -3772,25 +3860,8 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-09-25T09:50:25Z",
-      "latestAt": "2026-09-25T09:50:25Z"
-    },
-    {
-      "id": "clu_ff5938532722",
-      "title": "CVE-2025-13032: Entering and Breaking the Avast Antivirus Sandbox Part 2",
-      "leadId": "sig_f2e164476530",
-      "memberIds": [
-        "sig_f2e164476530"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-25T07:03:46Z",
-      "latestAt": "2026-09-25T07:03:46Z"
+      "firstSeenAt": "2026-09-25T09:26:01Z",
+      "latestAt": "2026-09-25T09:26:01Z"
     },
     {
       "id": "clu_2cb5f652d81a",
@@ -4031,11 +4102,11 @@
       "latestAt": "2026-09-22T18:10:31Z"
     },
     {
-      "id": "clu_35881cc7f910",
-      "title": "Platform-Independent SIMD in Go",
-      "leadId": "sig_e0645c8a9048",
+      "id": "clu_eae0484bac9c",
+      "title": "Gravity Seems Holographic. What Does That Mean for Reality?",
+      "leadId": "sig_52d7032d3a86",
       "memberIds": [
-        "sig_e0645c8a9048"
+        "sig_52d7032d3a86"
       ],
       "tags": [],
       "sources": [
@@ -4043,26 +4114,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-25T11:47:06Z",
-      "latestAt": "2026-09-25T11:47:06Z"
-    },
-    {
-      "id": "clu_9fbf71d2c17e",
-      "title": "Git-bug: Distributed, offline-first bug tracker embedded in Git",
-      "leadId": "sig_8fc9916b0178",
-      "memberIds": [
-        "sig_8fc9916b0178"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-25T11:38:31Z",
-      "latestAt": "2026-09-25T11:38:31Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-25T15:31:02Z",
+      "latestAt": "2026-09-25T15:31:02Z"
     },
     {
       "id": "clu_c2d70fa9d2b4",
@@ -4111,7 +4165,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.8,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-23T13:08:59Z",
       "latestAt": "2026-09-23T13:08:59Z"
     },
@@ -4167,23 +4221,6 @@
       "latestAt": "2026-09-22T19:02:37Z"
     },
     {
-      "id": "clu_74d80a9273a1",
-      "title": "Show HN: Treepeat – Code similarity detection using Tree-sitter",
-      "leadId": "sig_231e49990919",
-      "memberIds": [
-        "sig_231e49990919"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-22T16:53:25Z",
-      "latestAt": "2026-09-22T16:53:25Z"
-    },
-    {
       "id": "clu_7d67694c3327",
       "title": "Topcoat is pushing the boundary of server applications with Rust",
       "leadId": "sig_24969eb239eb",
@@ -4199,23 +4236,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-09-25T09:59:40Z",
       "latestAt": "2026-09-25T09:59:40Z"
-    },
-    {
-      "id": "clu_26bc118fadb4",
-      "title": "Amiga Screens: A Primer",
-      "leadId": "sig_0bda35ba3b30",
-      "memberIds": [
-        "sig_0bda35ba3b30"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-25T07:31:12Z",
-      "latestAt": "2026-09-25T07:31:12Z"
     },
     {
       "id": "clu_9ae471dee7ea",
@@ -4371,23 +4391,6 @@
       "latestAt": "2026-09-23T14:22:54Z"
     },
     {
-      "id": "clu_8a9052b1f072",
-      "title": "Boards of Casio",
-      "leadId": "sig_c37efb389eaa",
-      "memberIds": [
-        "sig_c37efb389eaa"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-25T09:26:01Z",
-      "latestAt": "2026-09-25T09:26:01Z"
-    },
-    {
       "id": "clu_84b32c1c0d51",
       "title": "Six-year-old breaks women's world Rubik's Cube record [video]",
       "leadId": "sig_37c760608199",
@@ -4417,7 +4420,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.87,
+      "novelty": 0.89,
       "firstSeenAt": "2026-09-23T12:36:01Z",
       "latestAt": "2026-09-23T12:36:01Z"
     },
@@ -4437,23 +4440,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-09-23T05:32:51Z",
       "latestAt": "2026-09-23T05:32:51Z"
-    },
-    {
-      "id": "clu_be52ba5f423a",
-      "title": "The Test",
-      "leadId": "sig_b3d36a1d4a2a",
-      "memberIds": [
-        "sig_b3d36a1d4a2a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-25T12:14:02Z",
-      "latestAt": "2026-09-25T12:14:02Z"
     },
     {
       "id": "clu_b19f12b4c44f",
