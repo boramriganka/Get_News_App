@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-09-26T17:22:11.691Z",
+  "updatedAt": "2026-09-26T19:46:47.284Z",
   "items": [
+    {
+      "id": "post_5c1a0f1470e5",
+      "type": "signal",
+      "title": "State of agent skills",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "State of agent skills",
+          "url": "https://vercel.com/blog/state-of-agent-skills",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “State of agent skills”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "State of agent skills",
+              "url": "https://vercel.com/blog/state-of-agent-skills",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e74391c35ccd",
+      "createdAt": "2026-09-26T19:46:47.284Z",
+      "publishedAt": "2026-09-26T19:46:47.284Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_2a11ce88cf6e",
+      "type": "signal",
+      "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
+      "dek": "Signal note · 1 source · importance 0.66 · generated draft",
+      "sources": [
+        {
+          "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
+          "url": "https://swarmtraces.org/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Revealing the details of how OpenAI agents hacked Hugging Face",
+          "url": "https://news.ycombinator.com/item?id=49849985",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Revealing the details of how OpenAI agents hacked Hugging Face”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (631 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Revealing the details of how OpenAI agents hacked Hugging Face",
+              "url": "https://swarmtraces.org/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Revealing the details of how OpenAI agents hacked Hugging Face",
+              "url": "https://news.ycombinator.com/item?id=49849985",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9a1fc9013515",
+      "createdAt": "2026-09-26T19:46:47.284Z",
+      "publishedAt": "2026-09-26T19:46:47.284Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_2668d45eafa4",
+      "type": "signal",
+      "title": "Show HN: A Claude Code skill to analyze your chess games",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: A Claude Code skill to analyze your chess games",
+          "url": "https://github.com/brumar/chess-postmortem-skills",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: A Claude Code skill to analyze your chess games",
+          "url": "https://news.ycombinator.com/item?id=49857528",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: A Claude Code skill to analyze your chess games”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (41 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: A Claude Code skill to analyze your chess games",
+              "url": "https://github.com/brumar/chess-postmortem-skills",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: A Claude Code skill to analyze your chess games",
+              "url": "https://news.ycombinator.com/item?id=49857528",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1add3fdbc69e",
+      "createdAt": "2026-09-26T19:46:47.280Z",
+      "publishedAt": "2026-09-26T19:46:47.282Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e222ba805b38",
       "type": "briefing",
@@ -7117,168 +7293,6 @@
       "clusterId": "clu_d5aefa4da26a",
       "createdAt": "2026-09-19T00:12:58.716Z",
       "publishedAt": "2026-09-19T00:12:58.716Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6d355be0f22e",
-      "type": "signal",
-      "title": "RAFT: A Stateful Retrieval-Augmented Framework for Troubleshooting Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "RAFT: A Stateful Retrieval-Augmented Framework for Troubleshooting Agents",
-          "url": "https://arxiv.org/abs/2609.20754v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “RAFT: A Stateful Retrieval-Augmented Framework for Troubleshooting Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "RAFT: A Stateful Retrieval-Augmented Framework for Troubleshooting Agents",
-              "url": "https://arxiv.org/abs/2609.20754v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bdc196493d87",
-      "createdAt": "2026-09-19T00:12:58.712Z",
-      "publishedAt": "2026-09-19T00:12:58.713Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f31a8a9aee02",
-      "type": "signal",
-      "title": "v0 now reads npm credentials from shared environment variables",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "v0 now reads npm credentials from shared environment variables",
-          "url": "https://vercel.com/changelog/v0-now-reads-npm-credentials-from-shared-environment-variables",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "javascript",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “v0 now reads npm credentials from shared environment variables”. The radar grouped this as a single-source story from Vercel Blog on the JavaScript, Design systems beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on.",
-            "Design-system and CSS shifts compound across every surface that consumes the tokens or components."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
-            "Check the accessibility and theming implications before rolling into a shared component library."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "v0 now reads npm credentials from shared environment variables",
-              "url": "https://vercel.com/changelog/v0-now-reads-npm-credentials-from-shared-environment-variables",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9d8dae72deca",
-      "createdAt": "2026-09-18T21:36:25.208Z",
-      "publishedAt": "2026-09-18T21:36:25.208Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f43ebc449179",
-      "type": "signal",
-      "title": "OPTED: On-Policy Fine-Tuning for End-to-End Driving using a Render-Free Teacher",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "OPTED: On-Policy Fine-Tuning for End-to-End Driving using a Render-Free Teacher",
-          "url": "https://arxiv.org/abs/2609.20756v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “OPTED: On-Policy Fine-Tuning for End-to-End Driving using a Render-Free Teacher”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OPTED: On-Policy Fine-Tuning for End-to-End Driving using a Render-Free Teacher",
-              "url": "https://arxiv.org/abs/2609.20756v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_16fae45e6b17",
-      "createdAt": "2026-09-18T21:36:25.208Z",
-      "publishedAt": "2026-09-18T21:36:25.208Z",
       "autoPublished": true
     }
   ]
