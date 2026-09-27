@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-09-27T08:02:02.458Z",
+  "updatedAt": "2026-09-27T13:52:16.877Z",
   "items": [
+    {
+      "id": "post_82d6238bf9ee",
+      "type": "signal",
+      "title": "OpenAI agents tried to bruteforce a UN website's API fields",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "OpenAI agents tried to bruteforce a UN website's API fields",
+          "url": "https://swarmcha.se/posts/openai-unctad",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: OpenAI agents tried to bruteforce a UN website's API fields",
+          "url": "https://news.ycombinator.com/item?id=49862299",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “OpenAI agents tried to bruteforce a UN website's API fields”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OpenAI agents tried to bruteforce a UN website's API fields",
+              "url": "https://swarmcha.se/posts/openai-unctad",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: OpenAI agents tried to bruteforce a UN website's API fields",
+              "url": "https://news.ycombinator.com/item?id=49862299",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_318ffe99213f",
+      "createdAt": "2026-09-27T13:52:16.876Z",
+      "publishedAt": "2026-09-27T13:52:16.876Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1c387f568983",
+      "type": "signal",
+      "title": "FTC chair suggests AI developers should be liable for conduct of agents",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "FTC chair suggests AI developers should be liable for conduct of agents",
+          "url": "https://www.reuters.com/business/ftc-chair-pushes-back-treating-ai-agents-independent-actors-2026-09-25",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: FTC chair suggests AI developers should be liable for conduct of agents",
+          "url": "https://news.ycombinator.com/item?id=49850999",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “FTC chair suggests AI developers should be liable for conduct of agents”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "FTC chair suggests AI developers should be liable for conduct of agents",
+              "url": "https://www.reuters.com/business/ftc-chair-pushes-back-treating-ai-agents-independent-actors-2026-09-25",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: FTC chair suggests AI developers should be liable for conduct of agents",
+              "url": "https://news.ycombinator.com/item?id=49850999",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d7a86e74d659",
+      "createdAt": "2026-09-27T13:52:16.876Z",
+      "publishedAt": "2026-09-27T13:52:16.877Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b373eb25f62c",
+      "type": "signal",
+      "title": "Generate fonts where every LLM token is the same width",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Generate fonts where every LLM token is the same width",
+          "url": "https://ampdot.mesh.host/token-space-fonts.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Generate fonts where every LLM token is the same width",
+          "url": "https://news.ycombinator.com/item?id=49851883",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Generate fonts where every LLM token is the same width”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (64 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Generate fonts where every LLM token is the same width",
+              "url": "https://ampdot.mesh.host/token-space-fonts.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Generate fonts where every LLM token is the same width",
+              "url": "https://news.ycombinator.com/item?id=49851883",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_59a6030fafd9",
+      "createdAt": "2026-09-27T13:52:16.871Z",
+      "publishedAt": "2026-09-27T13:52:16.872Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8f505508d7a5",
       "type": "signal",
@@ -7112,237 +7295,6 @@
       "clusterId": "clu_fdb02b9254ad",
       "createdAt": "2026-09-19T17:57:00.410Z",
       "publishedAt": "2026-09-19T17:57:00.413Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9bacbb57e9a0",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-09-19",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "WebMCP support now available in mcp-handler",
-          "url": "https://vercel.com/changelog/webmcp-mcp-handler",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "v0 now reads npm credentials from shared environment variables",
-          "url": "https://vercel.com/changelog/v0-now-reads-npm-credentials-from-shared-environment-variables",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Claude Code now reads AGENTS.md if there is no Claude.md",
-          "url": "https://code.claude.com/docs/en/changelog",
-          "source": "Hacker News"
-        },
-        {
-          "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
-          "url": "https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio",
-          "source": "Hacker News"
-        },
-        {
-          "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-          "url": "https://spectrum.ieee.org/llms-for-chip-design",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Border agents can search cellphones without a warrant or reasonable suspicion",
-          "url": "https://lawandcrime.com/high-profile/the-government-was-entitled-trumps-border-agents-can-now-search-cellphones-without-a-warrant-probable-cause-or-reasonable-suspicion-2nd-circuit-rules",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "web-platform",
-        "javascript",
-        "design-systems",
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 33 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "WebMCP support now available in mcp-handler — 1 source, importance 0.93, on the AI agents, Web platform beat.",
-            "v0 now reads npm credentials from shared environment variables — 1 source, importance 0.93, on the JavaScript, Design systems beat.",
-            "Claude Code now reads AGENTS.md if there is no Claude.md — 1 source, importance 0.85, on the AI coding tools, LLMs beat.",
-            "GPT-6 Astra Solves a WWI German Radio Cipher — 1 source, importance 0.64, on the LLMs beat.",
-            "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip — 1 source, importance 0.63, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "WebMCP support now available in mcp-handler",
-              "url": "https://vercel.com/changelog/webmcp-mcp-handler",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "v0 now reads npm credentials from shared environment variables",
-              "url": "https://vercel.com/changelog/v0-now-reads-npm-credentials-from-shared-environment-variables",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Claude Code now reads AGENTS.md if there is no Claude.md",
-              "url": "https://code.claude.com/docs/en/changelog",
-              "source": "Hacker News"
-            },
-            {
-              "title": "GPT-6 Astra Solves a WWI German Radio Cipher",
-              "url": "https://www.prinzai.com/p/gpt-6-astra-solves-a-wwi-german-radio",
-              "source": "Hacker News"
-            },
-            {
-              "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-              "url": "https://spectrum.ieee.org/llms-for-chip-design",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Border agents can search cellphones without a warrant or reasonable suspicion",
-              "url": "https://lawandcrime.com/high-profile/the-government-was-entitled-trumps-border-agents-can-now-search-cellphones-without-a-warrant-probable-cause-or-reasonable-suspicion-2nd-circuit-rules",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Check Baseline/interop status before shipping reliance on the new capability.",
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-09-19",
-      "createdAt": "2026-09-19T16:45:57.906Z",
-      "publishedAt": "2026-09-19T16:45:57.908Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3664f8595957",
-      "type": "signal",
-      "title": "ZCode, the GLM coding agent, silently uploads your Git history",
-      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
-      "sources": [
-        {
-          "title": "ZCode, the GLM coding agent, silently uploads your Git history",
-          "url": "https://tokenstead.ai/guides/zcode-silent-git-history-upload",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: ZCode, the GLM coding agent, silently uploads your Git history",
-          "url": "https://news.ycombinator.com/item?id=49752422",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “ZCode, the GLM coding agent, silently uploads your Git history”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (219 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ZCode, the GLM coding agent, silently uploads your Git history",
-              "url": "https://tokenstead.ai/guides/zcode-silent-git-history-upload",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: ZCode, the GLM coding agent, silently uploads your Git history",
-              "url": "https://news.ycombinator.com/item?id=49752422",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8124cbf8ccb6",
-      "createdAt": "2026-09-19T14:20:17.301Z",
-      "publishedAt": "2026-09-19T14:20:17.301Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9fc807d8b9e9",
-      "type": "signal",
-      "title": "Vue v3.6.0-rc.9",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Vue v3.6.0-rc.9",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.9",
-          "source": "Vue releases"
-        }
-      ],
-      "tags": [
-        "vue"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vue releases published “Vue v3.6.0-rc.9”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.6.0-rc.9",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.9",
-              "source": "Vue releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_82224f68d475",
-      "createdAt": "2026-09-19T14:20:17.301Z",
-      "publishedAt": "2026-09-19T14:20:17.301Z",
       "autoPublished": true
     }
   ]
