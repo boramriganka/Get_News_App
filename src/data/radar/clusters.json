@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-09-27T19:05:37.630Z",
+  "updatedAt": "2026-09-27T22:21:08.465Z",
   "items": [
     {
       "id": "clu_911e6a9f8f26",
@@ -281,7 +281,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-24T13:39:14.000Z",
       "latestAt": "2026-09-24T13:39:14.000Z"
     },
@@ -402,7 +402,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-09-24T13:17:57.000Z",
       "latestAt": "2026-09-24T13:17:57.000Z"
     },
@@ -522,7 +522,7 @@
         "github-eng"
       ],
       "size": 1,
-      "importance": 0.88,
+      "importance": 0.89,
       "novelty": 0.91,
       "firstSeenAt": "2026-09-25T15:00:00.000Z",
       "latestAt": "2026-09-25T15:00:00.000Z"
@@ -542,7 +542,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.8,
+      "importance": 0.81,
       "novelty": 0.73,
       "firstSeenAt": "2026-09-27T15:51:28Z",
       "latestAt": "2026-09-27T15:51:28Z"
@@ -662,7 +662,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-25T06:00:00.000Z",
       "latestAt": "2026-09-25T06:00:00.000Z"
     },
@@ -1213,7 +1213,7 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-24T17:21:36Z",
       "latestAt": "2026-09-24T17:21:36Z"
     },
@@ -1408,6 +1408,25 @@
       "latestAt": "2026-09-24T11:54:38Z"
     },
     {
+      "id": "clu_87021caa67dd",
+      "title": "Faster prompt lookup drafting in llama.cpp",
+      "leadId": "sig_e6f2eebb259b",
+      "memberIds": [
+        "sig_e6f2eebb259b"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-26T19:57:24Z",
+      "latestAt": "2026-09-26T19:57:24Z"
+    },
+    {
       "id": "clu_59a6030fafd9",
       "title": "Generate fonts where every LLM token is the same width",
       "leadId": "sig_3ea73acf27b4",
@@ -1444,25 +1463,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-24T12:03:35Z",
       "latestAt": "2026-09-24T12:03:35Z"
-    },
-    {
-      "id": "clu_87021caa67dd",
-      "title": "Faster prompt lookup drafting in llama.cpp",
-      "leadId": "sig_e6f2eebb259b",
-      "memberIds": [
-        "sig_e6f2eebb259b"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-26T19:57:24Z",
-      "latestAt": "2026-09-26T19:57:24Z"
     },
     {
       "id": "clu_7b4997b9760c",
@@ -1555,66 +1555,9 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-24T12:10:53Z",
       "latestAt": "2026-09-24T12:10:53Z"
-    },
-    {
-      "id": "clu_0ecae3e3b390",
-      "title": "Looks promising for document editing with your agent",
-      "leadId": "sig_42db212bf518",
-      "memberIds": [
-        "sig_42db212bf518"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T09:19:47Z",
-      "latestAt": "2026-09-24T09:19:47Z"
-    },
-    {
-      "id": "clu_90e52a3d82d0",
-      "title": "Show HN: Air-gapped file encryption as self-decrypting HTML page",
-      "leadId": "sig_0cf7108bc36c",
-      "memberIds": [
-        "sig_0cf7108bc36c"
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T07:22:17Z",
-      "latestAt": "2026-09-24T07:22:17Z"
-    },
-    {
-      "id": "clu_8f8674c20628",
-      "title": "Search – A small, fast WebKit browser for macOS",
-      "leadId": "sig_ecb4cdf2a3f0",
-      "memberIds": [
-        "sig_ecb4cdf2a3f0"
-      ],
-      "tags": [
-        "browser"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.56,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T09:11:52Z",
-      "latestAt": "2026-09-24T09:11:52Z"
     },
     {
       "id": "clu_09e6f22d4476",
@@ -1665,7 +1608,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-09-25T00:00:00.000Z",
       "latestAt": "2026-09-25T00:00:00.000Z"
     },
@@ -1685,23 +1628,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-09-25T00:00:00.000Z",
       "latestAt": "2026-09-25T00:00:00.000Z"
-    },
-    {
-      "id": "clu_052ab6c5e18d",
-      "title": "The Vercel Bug Bounty Program is now publicly available",
-      "leadId": "sig_c6bcfff27582",
-      "memberIds": [
-        "sig_c6bcfff27582"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T07:00:00.000Z",
-      "latestAt": "2026-09-24T07:00:00.000Z"
     },
     {
       "id": "clu_88f26114c918",
@@ -1823,6 +1749,40 @@
       "latestAt": "2026-09-24T16:23:00Z"
     },
     {
+      "id": "clu_b984beb3ce54",
+      "title": "When did Google get so weird?",
+      "leadId": "sig_3bd40c5dcc31",
+      "memberIds": [
+        "sig_3bd40c5dcc31"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-27T20:12:54Z",
+      "latestAt": "2026-09-27T20:12:54Z"
+    },
+    {
+      "id": "clu_341aa10572ea",
+      "title": "\"They had no concept of a duty of care to their users.\"",
+      "leadId": "sig_adab374e680b",
+      "memberIds": [
+        "sig_adab374e680b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-27T14:45:07Z",
+      "latestAt": "2026-09-27T14:45:07Z"
+    },
+    {
       "id": "clu_8a8e7fa9671b",
       "title": "Meta Blocks President Lula's Facebook Page, Campaign Ads 2 Weeks from Election",
       "leadId": "sig_17e50c89f6cc",
@@ -1908,6 +1868,23 @@
       "latestAt": "2026-09-26T09:13:41Z"
     },
     {
+      "id": "clu_873b0c17783f",
+      "title": "Flip Fluid on Flip Dots",
+      "leadId": "sig_22fb81d30b15",
+      "memberIds": [
+        "sig_22fb81d30b15"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-26T07:50:24Z",
+      "latestAt": "2026-09-26T07:50:24Z"
+    },
+    {
       "id": "clu_91a5e6235ef2",
       "title": "We're gonna need a lot more mathematicians",
       "leadId": "sig_1113e051551f",
@@ -1954,7 +1931,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 1,
+      "novelty": 0.9,
       "firstSeenAt": "2026-09-25T13:49:06Z",
       "latestAt": "2026-09-25T13:49:06Z"
     },
@@ -2039,16 +2016,16 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-09-24T10:39:19Z",
       "latestAt": "2026-09-24T10:39:19Z"
     },
     {
-      "id": "clu_341aa10572ea",
-      "title": "\"They had no concept of a duty of care to their users.\"",
-      "leadId": "sig_adab374e680b",
+      "id": "clu_5939345d8dba",
+      "title": "Ember-1",
+      "leadId": "sig_a365d26f319b",
       "memberIds": [
-        "sig_adab374e680b"
+        "sig_a365d26f319b"
       ],
       "tags": [],
       "sources": [
@@ -2056,9 +2033,26 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-27T14:45:07Z",
-      "latestAt": "2026-09-27T14:45:07Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-09-27T17:31:53Z",
+      "latestAt": "2026-09-27T17:31:53Z"
+    },
+    {
+      "id": "clu_b10266bf31af",
+      "title": "The Normalization of Inexplicable Failures",
+      "leadId": "sig_f94c0a1e56c7",
+      "memberIds": [
+        "sig_f94c0a1e56c7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-27T15:26:40Z",
+      "latestAt": "2026-09-27T15:26:40Z"
     },
     {
       "id": "clu_d3836225a6a6",
@@ -2076,23 +2070,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-26T18:22:41Z",
       "latestAt": "2026-09-26T18:22:41Z"
-    },
-    {
-      "id": "clu_873b0c17783f",
-      "title": "Flip Fluid on Flip Dots",
-      "leadId": "sig_22fb81d30b15",
-      "memberIds": [
-        "sig_22fb81d30b15"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-09-26T07:50:24Z",
-      "latestAt": "2026-09-26T07:50:24Z"
     },
     {
       "id": "clu_bb3629363e8d",
@@ -2294,7 +2271,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-09-25T02:50:16Z",
       "latestAt": "2026-09-25T02:50:16Z"
     },
@@ -2311,7 +2288,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-09-24T20:51:50Z",
       "latestAt": "2026-09-24T20:51:50Z"
     },
@@ -2345,7 +2322,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-09-24T15:50:26Z",
       "latestAt": "2026-09-24T15:50:26Z"
     },
@@ -2367,46 +2344,11 @@
       "latestAt": "2026-09-24T13:53:29Z"
     },
     {
-      "id": "clu_c2a2cfef36e1",
-      "title": "Nokia Design Archive (2025)",
-      "leadId": "sig_e6d3d3e02999",
+      "id": "clu_dcaf96af80f1",
+      "title": "PostmarketOS is rebranding as Nura",
+      "leadId": "sig_6c665e8770a4",
       "memberIds": [
-        "sig_48a268c39141",
-        "sig_e6d3d3e02999"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T09:49:33Z",
-      "latestAt": "2026-09-24T09:49:33Z"
-    },
-    {
-      "id": "clu_b515ffc73a66",
-      "title": "Meta takes down a critical video about meta AI Glasses after filming at Meta",
-      "leadId": "sig_2091cb5ac2f2",
-      "memberIds": [
-        "sig_2091cb5ac2f2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T08:23:03Z",
-      "latestAt": "2026-09-24T08:23:03Z"
-    },
-    {
-      "id": "clu_b10266bf31af",
-      "title": "The Normalization of Inexplicable Failures",
-      "leadId": "sig_f94c0a1e56c7",
-      "memberIds": [
-        "sig_f94c0a1e56c7"
+        "sig_6c665e8770a4"
       ],
       "tags": [],
       "sources": [
@@ -2415,8 +2357,8 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-09-27T15:26:40Z",
-      "latestAt": "2026-09-27T15:26:40Z"
+      "firstSeenAt": "2026-09-27T15:31:15Z",
+      "latestAt": "2026-09-27T15:31:15Z"
     },
     {
       "id": "clu_a2a09426d807",
@@ -2567,7 +2509,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-09-24T21:33:03Z",
       "latestAt": "2026-09-24T21:33:03Z"
     },
@@ -2623,6 +2565,40 @@
       "latestAt": "2026-09-24T11:08:39Z"
     },
     {
+      "id": "clu_c2a2cfef36e1",
+      "title": "Nokia Design Archive (2025)",
+      "leadId": "sig_48a268c39141",
+      "memberIds": [
+        "sig_48a268c39141"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-24T09:49:33Z",
+      "latestAt": "2026-09-24T09:49:33Z"
+    },
+    {
+      "id": "clu_8bffa1ca53b0",
+      "title": "Show HN: Lofi Cities – Pixel-art city nights with browser-generated lofi",
+      "leadId": "sig_e7cec350da66",
+      "memberIds": [
+        "sig_e7cec350da66"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-27T18:44:30Z",
+      "latestAt": "2026-09-27T18:44:30Z"
+    },
+    {
       "id": "clu_3ea23bb560a2",
       "title": "SNL Weekend Update: Anthropic CEO Dario Amodei on A.I.'S Threat to Humanity [video]",
       "leadId": "sig_c6f1dde94675",
@@ -2640,11 +2616,11 @@
       "latestAt": "2026-09-27T17:32:02Z"
     },
     {
-      "id": "clu_5939345d8dba",
-      "title": "Ember-1",
-      "leadId": "sig_a365d26f319b",
+      "id": "clu_712dfbeb15e2",
+      "title": "Don't couple your Go code to GitHub",
+      "leadId": "sig_66af25621bdf",
       "memberIds": [
-        "sig_a365d26f319b"
+        "sig_66af25621bdf"
       ],
       "tags": [],
       "sources": [
@@ -2652,26 +2628,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-27T17:31:53Z",
-      "latestAt": "2026-09-27T17:31:53Z"
-    },
-    {
-      "id": "clu_dcaf96af80f1",
-      "title": "PostmarketOS is rebranding as Nura",
-      "leadId": "sig_6c665e8770a4",
-      "memberIds": [
-        "sig_6c665e8770a4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-27T15:31:15Z",
-      "latestAt": "2026-09-27T15:31:15Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-27T16:50:58Z",
+      "latestAt": "2026-09-27T16:50:58Z"
     },
     {
       "id": "clu_2f879058e8c2",
@@ -2774,6 +2733,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-09-26T15:40:27Z",
       "latestAt": "2026-09-26T15:40:27Z"
+    },
+    {
+      "id": "clu_a840929a7a1f",
+      "title": "Fakecloud: Local AWS cloud emulator for integration tests",
+      "leadId": "sig_30c61fdcf4d7",
+      "memberIds": [
+        "sig_30c61fdcf4d7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-09-26T14:25:16Z",
+      "latestAt": "2026-09-26T14:25:16Z"
     },
     {
       "id": "clu_7ae0e2bdb5f2",
@@ -3184,23 +3160,6 @@
       "latestAt": "2026-09-24T09:52:29Z"
     },
     {
-      "id": "clu_2a22c0a85065",
-      "title": "The Lost Atomic Update on Loongson CPU",
-      "leadId": "sig_b3cf39f5cc93",
-      "memberIds": [
-        "sig_b3cf39f5cc93"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T08:36:40Z",
-      "latestAt": "2026-09-24T08:36:40Z"
-    },
-    {
       "id": "clu_1040367ab329",
       "title": "10 Tells of a Slop UI",
       "leadId": "sig_c219fe8f6b6a",
@@ -3286,11 +3245,11 @@
       "latestAt": "2026-09-26T20:08:50Z"
     },
     {
-      "id": "clu_a840929a7a1f",
-      "title": "Fakecloud: Local AWS cloud emulator for integration tests",
-      "leadId": "sig_30c61fdcf4d7",
+      "id": "clu_704b267b205d",
+      "title": "Video CDs Break Windows Explorer",
+      "leadId": "sig_dd92bc66843c",
       "memberIds": [
-        "sig_30c61fdcf4d7"
+        "sig_dd92bc66843c"
       ],
       "tags": [],
       "sources": [
@@ -3298,9 +3257,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-09-26T14:25:16Z",
-      "latestAt": "2026-09-26T14:25:16Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-26T19:30:39Z",
+      "latestAt": "2026-09-26T19:30:39Z"
     },
     {
       "id": "clu_d0dde99c63f4",
@@ -3420,6 +3379,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-25T16:25:08Z",
       "latestAt": "2026-09-25T16:25:08Z"
+    },
+    {
+      "id": "clu_1235fd3918d3",
+      "title": "C's Flexible Integer Sizes Were Not a Design Mistake",
+      "leadId": "sig_335f79e708cd",
+      "memberIds": [
+        "sig_335f79e708cd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-25T14:23:33Z",
+      "latestAt": "2026-09-25T14:23:33Z"
+    },
+    {
+      "id": "clu_43434ad4b2c7",
+      "title": "The state of SIMD in Rust in 2026",
+      "leadId": "sig_d685d4fb0820",
+      "memberIds": [
+        "sig_d685d4fb0820"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-09-25T13:46:34Z",
+      "latestAt": "2026-09-25T13:46:34Z"
     },
     {
       "id": "clu_dd225e079cbb",
@@ -3558,21 +3551,55 @@
       "latestAt": "2026-09-24T14:26:32Z"
     },
     {
-      "id": "clu_d851e73e6f8d",
-      "title": "The Year of Internal Tools",
-      "leadId": "sig_b6428d7e721a",
+      "id": "clu_02a83c66404c",
+      "title": "Alan Kay's answer to \"Did the ENIAC have a BIOS\"?",
+      "leadId": "sig_08749a2165eb",
       "memberIds": [
-        "sig_b6428d7e721a"
+        "sig_08749a2165eb"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-09-27T19:37:05Z",
+      "latestAt": "2026-09-27T19:37:05Z"
+    },
+    {
+      "id": "clu_31fa6cf517c2",
+      "title": "Oral history of John Chowning, inventor of FM synthesis [video]",
+      "leadId": "sig_bc9171366981",
+      "memberIds": [
+        "sig_bc9171366981"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-09-27T18:02:43Z",
+      "latestAt": "2026-09-27T18:02:43Z"
+    },
+    {
+      "id": "clu_6d61463589df",
+      "title": "Fragment of oldest known peace treaty found in Turkey",
+      "leadId": "sig_b6c53409864c",
+      "memberIds": [
+        "sig_b6c53409864c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-09-24T07:23:07Z",
-      "latestAt": "2026-09-24T07:23:07Z"
+      "firstSeenAt": "2026-09-27T14:35:10Z",
+      "latestAt": "2026-09-27T14:35:10Z"
     },
     {
       "id": "clu_b153e599768f",
@@ -3592,23 +3619,6 @@
       "latestAt": "2026-09-27T13:44:45Z"
     },
     {
-      "id": "clu_704b267b205d",
-      "title": "Video CDs Break Windows Explorer",
-      "leadId": "sig_dd92bc66843c",
-      "memberIds": [
-        "sig_dd92bc66843c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-26T19:30:39Z",
-      "latestAt": "2026-09-26T19:30:39Z"
-    },
-    {
       "id": "clu_9e5e2d89615e",
       "title": "New Satellite Engine Could Use Earth's Atmosphere to Stay in Orbit Indefinitely",
       "leadId": "sig_9b8fc449d38e",
@@ -3624,6 +3634,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-09-26T15:10:29Z",
       "latestAt": "2026-09-26T15:10:29Z"
+    },
+    {
+      "id": "clu_b677df05b3d9",
+      "title": "The Cartesian Hand: In-Hand Manipulation with All-Linear Fingers",
+      "leadId": "sig_03536fe6ca0c",
+      "memberIds": [
+        "sig_03536fe6ca0c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-26T05:27:39Z",
+      "latestAt": "2026-09-26T05:27:39Z"
     },
     {
       "id": "clu_efb88c92f294",
@@ -3655,7 +3682,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-09-25T19:27:37Z",
       "latestAt": "2026-09-25T19:27:37Z"
     },
@@ -3728,11 +3755,11 @@
       "latestAt": "2026-09-25T16:51:28Z"
     },
     {
-      "id": "clu_1235fd3918d3",
-      "title": "C's Flexible Integer Sizes Were Not a Design Mistake",
-      "leadId": "sig_335f79e708cd",
+      "id": "clu_b06c253dca3c",
+      "title": "John Coltrane Centenary's – Impulse Records Release the Legendary Tiberi Tapes",
+      "leadId": "sig_c6bc88838369",
       "memberIds": [
-        "sig_335f79e708cd"
+        "sig_c6bc88838369"
       ],
       "tags": [],
       "sources": [
@@ -3740,9 +3767,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-09-25T14:23:33Z",
-      "latestAt": "2026-09-25T14:23:33Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-09-25T14:38:06Z",
+      "latestAt": "2026-09-25T14:38:06Z"
     },
     {
       "id": "clu_085617e25ea7",
@@ -3828,6 +3855,57 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-24T12:21:16Z",
       "latestAt": "2026-09-24T12:21:16Z"
+    },
+    {
+      "id": "clu_104149c99135",
+      "title": "Lunar Terminator Paradox",
+      "leadId": "sig_13524bf38b9d",
+      "memberIds": [
+        "sig_13524bf38b9d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-27T21:06:17Z",
+      "latestAt": "2026-09-27T21:06:17Z"
+    },
+    {
+      "id": "clu_be856a66d35e",
+      "title": "Imp is a full port of DSPy to the BEAM",
+      "leadId": "sig_22159f2ce872",
+      "memberIds": [
+        "sig_22159f2ce872"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-09-27T19:28:23Z",
+      "latestAt": "2026-09-27T19:28:23Z"
+    },
+    {
+      "id": "clu_ae82872c84b2",
+      "title": "What I did at Recurse Center",
+      "leadId": "sig_b234a83c652b",
+      "memberIds": [
+        "sig_b234a83c652b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-27T19:04:19Z",
+      "latestAt": "2026-09-27T19:04:19Z"
     },
     {
       "id": "clu_d6ec050b6041",
@@ -4051,23 +4129,6 @@
       "latestAt": "2026-09-24T13:25:11Z"
     },
     {
-      "id": "clu_6d61463589df",
-      "title": "Fragment of oldest known peace treaty found in Turkey",
-      "leadId": "sig_b6c53409864c",
-      "memberIds": [
-        "sig_b6c53409864c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-27T14:35:10Z",
-      "latestAt": "2026-09-27T14:35:10Z"
-    },
-    {
       "id": "clu_2997d6492194",
       "title": "Show HN: Trail – new kind of logic game",
       "leadId": "sig_ff8adc1786ff",
@@ -4102,6 +4163,23 @@
       "latestAt": "2026-09-27T01:01:18Z"
     },
     {
+      "id": "clu_59da92d2c323",
+      "title": "There is more to code review than (automatable) detection",
+      "leadId": "sig_b12145b30c9e",
+      "memberIds": [
+        "sig_b12145b30c9e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-09-26T15:06:28Z",
+      "latestAt": "2026-09-26T15:06:28Z"
+    },
+    {
       "id": "clu_4c21b18c56e9",
       "title": "The far side of the Moon provides clues to a previous magnetic field",
       "leadId": "sig_b53ae414a25a",
@@ -4117,23 +4195,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-26T07:49:50Z",
       "latestAt": "2026-09-26T07:49:50Z"
-    },
-    {
-      "id": "clu_b677df05b3d9",
-      "title": "The Cartesian Hand: In-Hand Manipulation with All-Linear Fingers",
-      "leadId": "sig_03536fe6ca0c",
-      "memberIds": [
-        "sig_03536fe6ca0c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-26T05:27:39Z",
-      "latestAt": "2026-09-26T05:27:39Z"
     },
     {
       "id": "clu_c2abfd0a276e",
@@ -4153,6 +4214,23 @@
       "latestAt": "2026-09-26T00:11:33Z"
     },
     {
+      "id": "clu_cba6593c5ac4",
+      "title": "KICKI: a DECsystem1060",
+      "leadId": "sig_82210b14f8a5",
+      "memberIds": [
+        "sig_82210b14f8a5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-09-25T22:11:57Z",
+      "latestAt": "2026-09-25T22:11:57Z"
+    },
+    {
       "id": "clu_6d2a81e4a303",
       "title": "Too AI; Didn't Read",
       "leadId": "sig_ac36ea0c48c7",
@@ -4170,23 +4248,6 @@
       "latestAt": "2026-09-25T20:37:56Z"
     },
     {
-      "id": "clu_b06c253dca3c",
-      "title": "John Coltrane Centenary's – Impulse Records Release the Legendary Tiberi Tapes",
-      "leadId": "sig_c6bc88838369",
-      "memberIds": [
-        "sig_c6bc88838369"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-09-25T14:38:06Z",
-      "latestAt": "2026-09-25T14:38:06Z"
-    },
-    {
       "id": "clu_05c051dd7044",
       "title": "Two and a half years without a gallbladder",
       "leadId": "sig_e78d654abfad",
@@ -4202,23 +4263,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-24T13:40:03Z",
       "latestAt": "2026-09-24T13:40:03Z"
-    },
-    {
-      "id": "clu_2be6a3e95d12",
-      "title": "Initial DIY Cleanroom Experimentation",
-      "leadId": "sig_b0789da6b44c",
-      "memberIds": [
-        "sig_b0789da6b44c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-09-24T07:02:46Z",
-      "latestAt": "2026-09-24T07:02:46Z"
     },
     {
       "id": "clu_55f6016c469d",
@@ -4321,40 +4365,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-09-25T12:13:55Z",
       "latestAt": "2026-09-25T12:13:55Z"
-    },
-    {
-      "id": "clu_8bffa1ca53b0",
-      "title": "Show HN: Lofi Cities – Pixel-art city nights with browser-generated lofi",
-      "leadId": "sig_e7cec350da66",
-      "memberIds": [
-        "sig_e7cec350da66"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-09-27T18:44:30Z",
-      "latestAt": "2026-09-27T18:44:30Z"
-    },
-    {
-      "id": "clu_31fa6cf517c2",
-      "title": "Oral history of John Chowning, inventor of FM synthesis [video]",
-      "leadId": "sig_bc9171366981",
-      "memberIds": [
-        "sig_bc9171366981"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-09-27T18:02:43Z",
-      "latestAt": "2026-09-27T18:02:43Z"
     },
     {
       "id": "clu_6c8724d7ef2d",
