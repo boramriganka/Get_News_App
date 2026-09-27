@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-09-27T13:52:16.877Z",
+  "updatedAt": "2026-09-27T17:55:12.861Z",
   "items": [
+    {
+      "id": "post_14b5f2d4c082",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-27",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "\"As a Language Model\": Chat Template Switches LLM Self-Referential Voice",
+          "url": "https://arxiv.org/abs/2609.25021",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenAI agents tried to bruteforce a UN website's API fields",
+          "url": "https://swarmcha.se/posts/openai-unctad",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenAI Feared \"Optics\" of what might appear on Hacker News",
+          "url": "https://authorsguild.org/news/ag-v-openai-top-execs-knew-mass-book-piracy-was-illegal",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Meta Blocks President Lula's Facebook Page, Campaign Ads 2 Weeks from Election",
+          "url": "https://www.reddit.com/r/worldnews/comments/1wr3id3/meta_blocks_president_lulas_facebook_page_and",
+          "source": "Hacker News"
+        },
+        {
+          "title": "DeepSeek Elastic Compute (DSec)",
+          "url": "https://arxiv.org/abs/2609.22978",
+          "source": "Hacker News"
+        },
+        {
+          "title": "What is the size of Yemen? (2024)",
+          "url": "https://theborys.substack.com/p/what-is-the-size-of-yemen",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 16 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "\"As a Language Model\": Chat Template Switches LLM Self-Referential Voice — 1 source, importance 0.62, on the LLMs beat.",
+            "OpenAI agents tried to bruteforce a UN website's API fields — 1 source, importance 0.58, on the AI agents beat.",
+            "OpenAI Feared \"Optics\" of what might appear on Hacker News — 1 source, importance 0.35, on the engineering beat.",
+            "Meta Blocks President Lula's Facebook Page, Campaign Ads 2 Weeks from Election — 1 source, importance 0.34, on the engineering beat.",
+            "DeepSeek Elastic Compute (DSec) — 1 source, importance 0.33, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "\"As a Language Model\": Chat Template Switches LLM Self-Referential Voice",
+              "url": "https://arxiv.org/abs/2609.25021",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI agents tried to bruteforce a UN website's API fields",
+              "url": "https://swarmcha.se/posts/openai-unctad",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI Feared \"Optics\" of what might appear on Hacker News",
+              "url": "https://authorsguild.org/news/ag-v-openai-top-execs-knew-mass-book-piracy-was-illegal",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Meta Blocks President Lula's Facebook Page, Campaign Ads 2 Weeks from Election",
+              "url": "https://www.reddit.com/r/worldnews/comments/1wr3id3/meta_blocks_president_lulas_facebook_page_and",
+              "source": "Hacker News"
+            },
+            {
+              "title": "DeepSeek Elastic Compute (DSec)",
+              "url": "https://arxiv.org/abs/2609.22978",
+              "source": "Hacker News"
+            },
+            {
+              "title": "What is the size of Yemen? (2024)",
+              "url": "https://theborys.substack.com/p/what-is-the-size-of-yemen",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-27",
+      "createdAt": "2026-09-27T17:55:12.860Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"election\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_82d6238bf9ee",
       "type": "signal",
@@ -7232,70 +7345,6 @@
       "reviewReasons": [
         "mentions \"vulnerability\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_e800ded8fb84",
-      "type": "signal",
-      "title": "Show HN: Ax-check.com – Can agents use your product?",
-      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Ax-check.com – Can agents use your product?",
-          "url": "https://www.ax-check.com/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Ax-check.com – Can agents use your product?",
-          "url": "https://news.ycombinator.com/item?id=49744416",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Ax-check.com – Can agents use your product?”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Ax-check.com – Can agents use your product?",
-              "url": "https://www.ax-check.com/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Ax-check.com – Can agents use your product?",
-              "url": "https://news.ycombinator.com/item?id=49744416",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fdb02b9254ad",
-      "createdAt": "2026-09-19T17:57:00.410Z",
-      "publishedAt": "2026-09-19T17:57:00.413Z",
-      "autoPublished": true
     }
   ]
 }
