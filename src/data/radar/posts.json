@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-09-28T15:20:20.783Z",
+  "updatedAt": "2026-09-28T20:12:50.160Z",
   "items": [
+    {
+      "id": "post_94b9ffa73420",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-28",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Jensen Huang says AI distillation is 'competition.'",
+          "url": "https://www.cnbc.com/2026/09/28/nvidias-jensen-huang-ai-distillation-china.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Free alternative to graphics design giants",
+          "url": "https://scissor.studio/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Owed a billion dollars in Nvidia stock",
+          "url": "https://colo.to/nvidia-stock-narrative.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "When did Google get so weird?",
+          "url": "https://sancho.bearblog.dev/google-weird",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Coding Is Not Solved",
+          "url": "https://blog.alexewerlof.com/p/coding-is-not-solved",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Parley: Federated, decentralised chat that speaks plain IRC",
+          "url": "https://git.mills.io/prologic/parley",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 20 signals from 1 source in the last 24 hours. The strongest activity sits on the AI papers, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Jensen Huang says AI distillation is 'competition.' — 1 source, importance 0.59, on the AI papers beat.",
+            "Show HN: Free alternative to graphics design giants — 1 source, importance 0.55, on the Browser internals beat.",
+            "Owed a billion dollars in Nvidia stock — 1 source, importance 0.36, on the engineering beat.",
+            "When did Google get so weird? — 1 source, importance 0.36, on the engineering beat.",
+            "Coding Is Not Solved — 1 source, importance 0.32, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Jensen Huang says AI distillation is 'competition.'",
+              "url": "https://www.cnbc.com/2026/09/28/nvidias-jensen-huang-ai-distillation-china.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Free alternative to graphics design giants",
+              "url": "https://scissor.studio/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Owed a billion dollars in Nvidia stock",
+              "url": "https://colo.to/nvidia-stock-narrative.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "When did Google get so weird?",
+              "url": "https://sancho.bearblog.dev/google-weird",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Coding Is Not Solved",
+              "url": "https://blog.alexewerlof.com/p/coding-is-not-solved",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Parley: Federated, decentralised chat that speaks plain IRC",
+              "url": "https://git.mills.io/prologic/parley",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-28",
+      "createdAt": "2026-09-28T20:12:50.159Z",
+      "publishedAt": "2026-09-28T20:12:50.160Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7a111eb26774",
       "type": "signal",
@@ -7292,67 +7403,6 @@
       "clusterId": "clu_c6ae5ac296e5",
       "createdAt": "2026-09-19T22:55:35.390Z",
       "publishedAt": "2026-09-19T22:55:35.390Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5b0f9e21ee21",
-      "type": "signal",
-      "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-          "url": "https://spectrum.ieee.org/llms-for-chip-design",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-          "url": "https://news.ycombinator.com/item?id=49761432",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (178 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-              "url": "https://spectrum.ieee.org/llms-for-chip-design",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip",
-              "url": "https://news.ycombinator.com/item?id=49761432",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_22098cb89aaf",
-      "createdAt": "2026-09-19T22:55:35.383Z",
-      "publishedAt": "2026-09-19T22:55:35.386Z",
       "autoPublished": true
     }
   ]
