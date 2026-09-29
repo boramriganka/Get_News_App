@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-09-28T21:52:18.928Z",
+  "updatedAt": "2026-09-29T01:50:10.129Z",
   "items": [
+    {
+      "id": "post_db65da5b0e14",
+      "type": "signal",
+      "title": "Nvidia wants to put a watchdog chip next to every AI agent",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Nvidia wants to put a watchdog chip next to every AI agent",
+          "url": "https://www.cnbc.com/2026/09/28/nvidia-releases.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Nvidia wants to put a watchdog chip next to every AI agent",
+          "url": "https://news.ycombinator.com/item?id=49879883",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Nvidia wants to put a watchdog chip next to every AI agent”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (97 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Nvidia wants to put a watchdog chip next to every AI agent",
+              "url": "https://www.cnbc.com/2026/09/28/nvidia-releases.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Nvidia wants to put a watchdog chip next to every AI agent",
+              "url": "https://news.ycombinator.com/item?id=49879883",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_23338d9e0f89",
+      "createdAt": "2026-09-29T01:50:10.129Z",
+      "publishedAt": "2026-09-29T01:50:10.129Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_608c041f75b2",
+      "type": "signal",
+      "title": "TypeScript vscode-typescript/v1.0.0",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "TypeScript vscode-typescript/v1.0.0",
+          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
+          "source": "TypeScript releases"
+        }
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "TypeScript releases published “TypeScript vscode-typescript/v1.0.0”. The radar grouped this as a single-source story from TypeScript releases on the TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "TypeScript vscode-typescript/v1.0.0",
+              "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
+              "source": "TypeScript releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_216f5217bc45",
+      "createdAt": "2026-09-29T01:50:10.128Z",
+      "publishedAt": "2026-09-29T01:50:10.129Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e679fd42c989",
+      "type": "signal",
+      "title": "Show HN: HN.watch – Videos of all Hacker News posts",
+      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: HN.watch – Videos of all Hacker News posts",
+          "url": "https://hn.watch/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: HN.watch – Videos of all Hacker News posts",
+          "url": "https://news.ycombinator.com/item?id=49879401",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: HN.watch – Videos of all Hacker News posts”. The radar grouped this as a single-source story from Hacker News on the LLMs, Web platform beat. It is drawing attention on Hacker News (124 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: HN.watch – Videos of all Hacker News posts",
+              "url": "https://hn.watch/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: HN.watch – Videos of all Hacker News posts",
+              "url": "https://news.ycombinator.com/item?id=49879401",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_70ac4bead331",
+      "createdAt": "2026-09-29T01:50:10.123Z",
+      "publishedAt": "2026-09-29T01:50:10.124Z",
+      "autoPublished": true
+    },
     {
       "id": "post_aa94611bdb6c",
       "type": "signal",
@@ -7207,189 +7383,6 @@
       "clusterId": "clu_c7cff8209de5",
       "createdAt": "2026-09-20T06:06:45.289Z",
       "publishedAt": "2026-09-20T06:06:45.289Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b0966dc60e9a",
-      "type": "signal",
-      "title": "Btrfs/ZFS/bcachefs under workloads classic benchmarks skip",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Btrfs/ZFS/bcachefs under workloads classic benchmarks skip",
-          "url": "https://bartosz.fenski.pl/modern-fs-benchmark",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Btrfs/ZFS/bcachefs under workloads classic benchmarks skip",
-          "url": "https://news.ycombinator.com/item?id=49768833",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Btrfs/ZFS/bcachefs under workloads classic benchmarks skip”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (102 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Btrfs/ZFS/bcachefs under workloads classic benchmarks skip",
-              "url": "https://bartosz.fenski.pl/modern-fs-benchmark",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Btrfs/ZFS/bcachefs under workloads classic benchmarks skip",
-              "url": "https://news.ycombinator.com/item?id=49768833",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_690e57975538",
-      "createdAt": "2026-09-20T06:06:45.284Z",
-      "publishedAt": "2026-09-20T06:06:45.285Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_79cc4df12f5f",
-      "type": "signal",
-      "title": "Show HN: CUA-S1 – A System One Model for Computer Use",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: CUA-S1 – A System One Model for Computer Use",
-          "url": "https://github.com/trycua/cua",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: CUA-S1 – A System One Model for Computer Use",
-          "url": "https://news.ycombinator.com/item?id=49767564",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: CUA-S1 – A System One Model for Computer Use”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (58 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: CUA-S1 – A System One Model for Computer Use",
-              "url": "https://github.com/trycua/cua",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: CUA-S1 – A System One Model for Computer Use",
-              "url": "https://news.ycombinator.com/item?id=49767564",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8074b0c91810",
-      "createdAt": "2026-09-20T01:00:26.278Z",
-      "publishedAt": "2026-09-20T01:00:26.278Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_26958419e944",
-      "type": "signal",
-      "title": "The Implications of Linguistic Illegibility for LLM Security",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "The Implications of Linguistic Illegibility for LLM Security",
-          "url": "https://arxiv.org/abs/2609.02852",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: The Implications of Linguistic Illegibility for LLM Security",
-          "url": "https://news.ycombinator.com/item?id=49758689",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “The Implications of Linguistic Illegibility for LLM Security”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (52 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Implications of Linguistic Illegibility for LLM Security",
-              "url": "https://arxiv.org/abs/2609.02852",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: The Implications of Linguistic Illegibility for LLM Security",
-              "url": "https://news.ycombinator.com/item?id=49758689",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bcbed38856ae",
-      "createdAt": "2026-09-20T01:00:26.278Z",
-      "publishedAt": "2026-09-20T01:00:26.279Z",
       "autoPublished": true
     }
   ]
