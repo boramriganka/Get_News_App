@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-09-29T01:50:10.129Z",
+  "updatedAt": "2026-09-29T08:21:38.999Z",
   "items": [
+    {
+      "id": "post_9024342d3ff8",
+      "type": "signal",
+      "title": "How to Loop MoE: Flatten the Experts, Untie the Attention",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "How to Loop MoE: Flatten the Experts, Untie the Attention",
+          "url": "https://arxiv.org/abs/2609.35751v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “How to Loop MoE: Flatten the Experts, Untie the Attention”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How to Loop MoE: Flatten the Experts, Untie the Attention",
+              "url": "https://arxiv.org/abs/2609.35751v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_125145da81c8",
+      "createdAt": "2026-09-29T08:21:38.999Z",
+      "publishedAt": "2026-09-29T08:21:38.999Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_811787cf8b28",
+      "type": "signal",
+      "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution",
+          "url": "https://arxiv.org/abs/2609.35760v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “TokenCast: Forecasting Token Consumption During LLM Agent Execution”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution",
+              "url": "https://arxiv.org/abs/2609.35760v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9140dee99e17",
+      "createdAt": "2026-09-29T08:21:38.998Z",
+      "publishedAt": "2026-09-29T08:21:38.998Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a8db891c0acc",
+      "type": "signal",
+      "title": "Scaling Long-Form Story Generation via Narrative State Tracking",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Scaling Long-Form Story Generation via Narrative State Tracking",
+          "url": "https://arxiv.org/abs/2609.35759v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Scaling Long-Form Story Generation via Narrative State Tracking”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Scaling Long-Form Story Generation via Narrative State Tracking",
+              "url": "https://arxiv.org/abs/2609.35759v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_99bc0318553c",
+      "createdAt": "2026-09-29T08:21:38.993Z",
+      "publishedAt": "2026-09-29T08:21:38.994Z",
+      "autoPublished": true
+    },
     {
       "id": "post_db65da5b0e14",
       "type": "signal",
@@ -7194,195 +7359,6 @@
       "digestDate": "2026-09-20",
       "createdAt": "2026-09-20T16:56:43.217Z",
       "publishedAt": "2026-09-20T16:56:43.219Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2b442d16f48d",
-      "type": "signal",
-      "title": "Chat-based Large Language Models replicate the mechanisms of a psychic's con",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Chat-based Large Language Models replicate the mechanisms of a psychic's con",
-          "url": "https://softwarecrisis.dev/letters/llmentalist",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Chat-based Large Language Models replicate the mechanisms of a psychic's con",
-          "url": "https://news.ycombinator.com/item?id=49775104",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Chat-based Large Language Models replicate the mechanisms of a psychic's con”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (52 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Chat-based Large Language Models replicate the mechanisms of a psychic's con",
-              "url": "https://softwarecrisis.dev/letters/llmentalist",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Chat-based Large Language Models replicate the mechanisms of a psychic's con",
-              "url": "https://news.ycombinator.com/item?id=49775104",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2e9fc42bb87b",
-      "createdAt": "2026-09-20T15:58:26.927Z",
-      "publishedAt": "2026-09-20T15:58:26.928Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e5d7fc773597",
-      "type": "signal",
-      "title": "Orchestrating Claude Code Agents: The Chief of Staff Pattern",
-      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
-      "sources": [
-        {
-          "title": "Orchestrating Claude Code Agents: The Chief of Staff Pattern",
-          "url": "https://asyncdot.com/blog/chief-of-staff-pattern-orchestrating-claude-code-sessions",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Orchestrating Claude Code Agents: The Chief of Staff Pattern",
-          "url": "https://news.ycombinator.com/item?id=49772806",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Orchestrating Claude Code Agents: The Chief of Staff Pattern”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, AI agents beat. It is drawing attention on Hacker News (21 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Orchestrating Claude Code Agents: The Chief of Staff Pattern",
-              "url": "https://asyncdot.com/blog/chief-of-staff-pattern-orchestrating-claude-code-sessions",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Orchestrating Claude Code Agents: The Chief of Staff Pattern",
-              "url": "https://news.ycombinator.com/item?id=49772806",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5bf51cc6f89f",
-      "createdAt": "2026-09-20T11:15:40.967Z",
-      "publishedAt": "2026-09-20T11:15:40.968Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b4869fba313c",
-      "type": "signal",
-      "title": "GrassLobster: AI Agentic Generation of Parametric Geometry Workflows",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "GrassLobster: AI Agentic Generation of Parametric Geometry Workflows",
-          "url": "https://www.miro.vision/index.php/2026/09/17/grasslobbster",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: GrassLobster: AI Agentic Generation of Parametric Geometry Workflows",
-          "url": "https://news.ycombinator.com/item?id=49755431",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “GrassLobster: AI Agentic Generation of Parametric Geometry Workflows”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (23 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GrassLobster: AI Agentic Generation of Parametric Geometry Workflows",
-              "url": "https://www.miro.vision/index.php/2026/09/17/grasslobbster",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: GrassLobster: AI Agentic Generation of Parametric Geometry Workflows",
-              "url": "https://news.ycombinator.com/item?id=49755431",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c7cff8209de5",
-      "createdAt": "2026-09-20T06:06:45.289Z",
-      "publishedAt": "2026-09-20T06:06:45.289Z",
       "autoPublished": true
     }
   ]
