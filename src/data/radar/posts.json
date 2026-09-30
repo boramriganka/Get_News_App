@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-09-30T13:36:31.198Z",
+  "updatedAt": "2026-09-30T18:32:27.995Z",
   "items": [
+    {
+      "id": "post_b27123f83e25",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-09-30",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.10",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.10",
+          "source": "Vue releases"
+        },
+        {
+          "title": "TypeScript vscode-typescript/v1.0.0",
+          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
+          "source": "TypeScript releases"
+        },
+        {
+          "title": "Pi.dev: You Said No MCP",
+          "url": "https://earendil.com/posts/you-said-no-mcp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "PSSA: A non-transformer language model written from scratch in Rust",
+          "url": "https://github.com/Sparticle62ops/pssa",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: TurboGPT: train 22KiB transformer in 13s",
+          "url": "https://github.com/lostmsu/TurboGPT",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Vercel Connect now accepts service submissions",
+          "url": "https://vercel.com/changelog/vercel-connect-service-submissions",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "vue",
+        "typescript",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 20 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Vue beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vue v3.6.0-rc.10 — 1 source, importance 0.79, on the Vue beat.",
+            "TypeScript vscode-typescript/v1.0.0 — 2 sources, importance 0.76, on the TypeScript beat.",
+            "Pi.dev: You Said No MCP — 1 source, importance 0.65, on the AI agents beat.",
+            "PSSA: A non-transformer language model written from scratch in Rust — 1 source, importance 0.62, on the LLMs beat.",
+            "Show HN: TurboGPT: train 22KiB transformer in 13s — 1 source, importance 0.6, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.10",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.10",
+              "source": "Vue releases"
+            },
+            {
+              "title": "TypeScript vscode-typescript/v1.0.0",
+              "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
+              "source": "TypeScript releases"
+            },
+            {
+              "title": "Pi.dev: You Said No MCP",
+              "url": "https://earendil.com/posts/you-said-no-mcp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "PSSA: A non-transformer language model written from scratch in Rust",
+              "url": "https://github.com/Sparticle62ops/pssa",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: TurboGPT: train 22KiB transformer in 13s",
+              "url": "https://github.com/lostmsu/TurboGPT",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Vercel Connect now accepts service submissions",
+              "url": "https://vercel.com/changelog/vercel-connect-service-submissions",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-09-30",
+      "createdAt": "2026-09-30T18:32:27.993Z",
+      "publishedAt": "2026-09-30T18:32:27.995Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2fee03af7105",
       "type": "signal",
@@ -7189,64 +7303,6 @@
       "clusterId": "clu_b60564a23f54",
       "createdAt": "2026-09-22T14:44:45.239Z",
       "publishedAt": "2026-09-22T14:44:45.239Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_80f02b12bc9a",
-      "type": "signal",
-      "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
-          "url": "https://arxiv.org/abs/2609.24972v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “RRSI: Regularized Recursive Self-Improvement of Agent Harnesses”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
-              "url": "https://arxiv.org/abs/2609.24972v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ef7f1219559c",
-      "createdAt": "2026-09-22T14:44:45.239Z",
-      "publishedAt": "2026-09-22T14:44:45.240Z",
       "autoPublished": true
     }
   ]
