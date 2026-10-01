@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-10-01T13:02:57.673Z",
+  "updatedAt": "2026-10-01T18:49:05.749Z",
   "items": [
+    {
+      "id": "post_0457bf980b03",
+      "type": "signal",
+      "title": "Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?",
+          "url": "https://arxiv.org/abs/2609.40335v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?",
+              "url": "https://arxiv.org/abs/2609.40335v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a12b644850a6",
+      "createdAt": "2026-10-01T18:49:05.748Z",
+      "publishedAt": "2026-10-01T18:49:05.748Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d715425cd7e2",
+      "type": "signal",
+      "title": "Turbo Harness: Instance-Adaptive Harness Optimization",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Turbo Harness: Instance-Adaptive Harness Optimization",
+          "url": "https://arxiv.org/abs/2609.40330v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Turbo Harness: Instance-Adaptive Harness Optimization”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Turbo Harness: Instance-Adaptive Harness Optimization",
+              "url": "https://arxiv.org/abs/2609.40330v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_00efa8bc0b59",
+      "createdAt": "2026-10-01T18:49:05.748Z",
+      "publishedAt": "2026-10-01T18:49:05.749Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_638feb16d4bb",
+      "type": "signal",
+      "title": "Vite v8.3.2",
+      "dek": "Signal note · 1 source · importance 0.95 · generated draft",
+      "sources": [
+        {
+          "title": "Vite v8.3.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.2",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite v8.3.2”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals, Design systems beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Check the accessibility and theming implications before rolling into a shared component library."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.2",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a441cbe07a33",
+      "createdAt": "2026-10-01T18:49:05.744Z",
+      "publishedAt": "2026-10-01T18:49:05.745Z",
+      "autoPublished": true
+    },
     {
       "id": "post_894e94d535c4",
       "type": "signal",
@@ -7055,175 +7220,6 @@
       "clusterId": "clu_8d61619567ff",
       "createdAt": "2026-09-23T11:25:32.355Z",
       "publishedAt": "2026-09-23T11:25:32.356Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_27563e8d119d",
-      "type": "signal",
-      "title": "SWE-Serve: Benchmarking Agentic Engineering For Production Inference Serving",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SWE-Serve: Benchmarking Agentic Engineering For Production Inference Serving",
-          "url": "https://arxiv.org/abs/2609.26777v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SWE-Serve: Benchmarking Agentic Engineering For Production Inference Serving”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SWE-Serve: Benchmarking Agentic Engineering For Production Inference Serving",
-              "url": "https://arxiv.org/abs/2609.26777v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_897694cd315a",
-      "createdAt": "2026-09-23T11:25:32.350Z",
-      "publishedAt": "2026-09-23T11:25:32.351Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4674fa00110a",
-      "type": "signal",
-      "title": "Agensh: Scaling Organizational Intelligence to 1,024 Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Agensh: Scaling Organizational Intelligence to 1,024 Agents",
-          "url": "https://arxiv.org/abs/2609.26781v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Agensh: Scaling Organizational Intelligence to 1,024 Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Agensh: Scaling Organizational Intelligence to 1,024 Agents",
-              "url": "https://arxiv.org/abs/2609.26781v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_82520280db27",
-      "createdAt": "2026-09-23T05:52:39.734Z",
-      "publishedAt": "2026-09-23T05:52:39.734Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_de25eb4437a6",
-      "type": "signal",
-      "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
-          "url": "https://arxiv.org/abs/2609.26779v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents",
-              "url": "https://arxiv.org/abs/2609.26779v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e26dadaff218",
-      "createdAt": "2026-09-23T05:52:39.734Z",
-      "publishedAt": "2026-09-23T05:52:39.735Z",
       "autoPublished": true
     }
   ]
