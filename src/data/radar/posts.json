@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-03T17:12:22.113Z",
+  "updatedAt": "2026-10-03T17:33:55.186Z",
   "items": [
+    {
+      "id": "post_f85b77f754fa",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-03",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: Offrun – manage every coding agent from one workspace",
+          "url": "https://offrun.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "From the creator of Redis; run LLM locally with ds4",
+          "url": "https://dwarfstar.sh/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Made an open-source Lego AI generator",
+          "url": "https://github.com/anteloc/ldraw-nova",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GrapheneOS has fixed the Android 17 QPR1 kernel performance regression",
+          "url": "https://discuss.grapheneos.org/d/42511-grapheneos-has-fixed-the-massive-android-17-qpr1-kernel-performance-regression",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Extra Big Ass Intelligence",
+          "url": "https://www.extrabigassintelligence.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Newgrounds.com – A community of games, music, and art",
+          "url": "https://www.newgrounds.com/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: Offrun – manage every coding agent from one workspace — 1 source, importance 0.79, on the AI coding tools, LLMs beat.",
+            "From the creator of Redis; run LLM locally with ds4 — 1 source, importance 0.65, on the LLMs beat.",
+            "Show HN: Made an open-source Lego AI generator — 1 source, importance 0.62, on the LLMs beat.",
+            "GrapheneOS has fixed the Android 17 QPR1 kernel performance regression — 1 source, importance 0.56, on the Frontend performance beat.",
+            "Extra Big Ass Intelligence — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Offrun – manage every coding agent from one workspace",
+              "url": "https://offrun.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "From the creator of Redis; run LLM locally with ds4",
+              "url": "https://dwarfstar.sh/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Made an open-source Lego AI generator",
+              "url": "https://github.com/anteloc/ldraw-nova",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GrapheneOS has fixed the Android 17 QPR1 kernel performance regression",
+              "url": "https://discuss.grapheneos.org/d/42511-grapheneos-has-fixed-the-massive-android-17-qpr1-kernel-performance-regression",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Extra Big Ass Intelligence",
+              "url": "https://www.extrabigassintelligence.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Newgrounds.com – A community of games, music, and art",
+              "url": "https://www.newgrounds.com/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-03",
+      "createdAt": "2026-10-03T17:33:55.186Z",
+      "publishedAt": "2026-10-03T17:33:55.186Z",
+      "autoPublished": true
+    },
     {
       "id": "post_913f67b6a2ed",
       "type": "signal",
@@ -7114,57 +7228,6 @@
       "generator": "template",
       "clusterId": "clu_f19a05592194",
       "createdAt": "2026-09-25T01:24:52.499Z",
-      "publishedAt": "2026-09-25T01:24:52.499Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4c53f5ca872f",
-      "type": "signal",
-      "title": "Contrastive Learning for Authorship Verification",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Contrastive Learning for Authorship Verification",
-          "url": "https://arxiv.org/abs/2609.28471v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Contrastive Learning for Authorship Verification”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Contrastive Learning for Authorship Verification",
-              "url": "https://arxiv.org/abs/2609.28471v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6002d6e8af4d",
-      "createdAt": "2026-09-25T01:24:52.498Z",
       "publishedAt": "2026-09-25T01:24:52.499Z",
       "autoPublished": true
     }
