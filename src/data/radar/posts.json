@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-10-03T23:45:38.289Z",
+  "updatedAt": "2026-10-04T05:42:46.617Z",
   "items": [
+    {
+      "id": "post_6cd79cdea0cc",
+      "type": "signal",
+      "title": "GrapheneOS has fixed the Android 17 QPR1 kernel performance regression",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "GrapheneOS has fixed the Android 17 QPR1 kernel performance regression",
+          "url": "https://discuss.grapheneos.org/d/42511-grapheneos-has-fixed-the-massive-android-17-qpr1-kernel-performance-regression",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: GrapheneOS has fixed the Android 17 QPR1 kernel performance regression",
+          "url": "https://news.ycombinator.com/item?id=49937718",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “GrapheneOS has fixed the Android 17 QPR1 kernel performance regression”. The radar grouped this as a single-source story from Hacker News on the Frontend performance beat. It is drawing attention on Hacker News (42 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GrapheneOS has fixed the Android 17 QPR1 kernel performance regression",
+              "url": "https://discuss.grapheneos.org/d/42511-grapheneos-has-fixed-the-massive-android-17-qpr1-kernel-performance-regression",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: GrapheneOS has fixed the Android 17 QPR1 kernel performance regression",
+              "url": "https://news.ycombinator.com/item?id=49937718",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6354d96a449a",
+      "createdAt": "2026-10-04T05:42:46.617Z",
+      "publishedAt": "2026-10-04T05:42:46.617Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_0cc3345e5ea7",
+      "type": "signal",
+      "title": "Agents don't need memory, they need documentation",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Agents don't need memory, they need documentation",
+          "url": "https://liao.gg/blog/agents-dont-need-memory",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Agents don't need memory, they need documentation",
+          "url": "https://news.ycombinator.com/item?id=49945933",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Agents don't need memory, they need documentation”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (32 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Agents don't need memory, they need documentation",
+              "url": "https://liao.gg/blog/agents-dont-need-memory",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Agents don't need memory, they need documentation",
+              "url": "https://news.ycombinator.com/item?id=49945933",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1df44dec9291",
+      "createdAt": "2026-10-04T05:42:46.612Z",
+      "publishedAt": "2026-10-04T05:42:46.613Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9c466e14bd3e",
       "type": "signal",
@@ -7097,180 +7219,6 @@
       "clusterId": "clu_ee2771dafab4",
       "createdAt": "2026-09-25T18:30:38.495Z",
       "publishedAt": "2026-09-25T18:30:38.496Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4fee726d8950",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-09-25",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Improving site performance by shipping more CSS",
-          "url": "https://github.blog/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css",
-          "source": "GitHub Engineering"
-        },
-        {
-          "title": "Jevmem – automatic project memory for Claude Code, built on Jev",
-          "url": "https://github.com/Avinash-jetwani/jevmem",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Agentic CUDA Kernel Optimizer",
-          "url": "https://github.com/bertaye/agentic-cuda-optimizer",
-          "source": "Hacker News"
-        },
-        {
-          "title": "State of agent skills",
-          "url": "https://vercel.com/blog/state-of-agent-skills",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Using LLMs to trace alchemical knowledge and decode 17th century letters",
-          "url": "https://resobscura.substack.com/p/ai-labs-need-to-start-funding-historical",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Microsoft Abandons Personal AI Chatbot Race with Copilot Reboot",
-          "url": "https://www.bloomberg.com/news/articles/2026-09-25/microsoft-abandons-personal-ai-chatbot-race-with-copilot-reboot",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "performance",
-        "design-systems",
-        "ai-coding",
-        "llm",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 40 signals from 3 sources in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Improving site performance by shipping more CSS — 1 source, importance 0.93, on the Developer productivity, Frontend performance beat.",
-            "Jevmem – automatic project memory for Claude Code, built on Jev — 1 source, importance 0.79, on the AI coding tools, LLMs beat.",
-            "Show HN: Agentic CUDA Kernel Optimizer — 1 source, importance 0.78, on the AI agents, AI papers beat.",
-            "State of agent skills — 1 source, importance 0.74, on the AI agents beat.",
-            "Using LLMs to trace alchemical knowledge and decode 17th century letters — 1 source, importance 0.63, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Improving site performance by shipping more CSS",
-              "url": "https://github.blog/engineering/architecture-optimization/improving-site-performance-by-shipping-more-css",
-              "source": "GitHub Engineering"
-            },
-            {
-              "title": "Jevmem – automatic project memory for Claude Code, built on Jev",
-              "url": "https://github.com/Avinash-jetwani/jevmem",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Agentic CUDA Kernel Optimizer",
-              "url": "https://github.com/bertaye/agentic-cuda-optimizer",
-              "source": "Hacker News"
-            },
-            {
-              "title": "State of agent skills",
-              "url": "https://vercel.com/blog/state-of-agent-skills",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Using LLMs to trace alchemical knowledge and decode 17th century letters",
-              "url": "https://resobscura.substack.com/p/ai-labs-need-to-start-funding-historical",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Microsoft Abandons Personal AI Chatbot Race with Copilot Reboot",
-              "url": "https://www.bloomberg.com/news/articles/2026-09-25/microsoft-abandons-personal-ai-chatbot-race-with-copilot-reboot",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
-            "Check the accessibility and theming implications before rolling into a shared component library."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-09-25",
-      "createdAt": "2026-09-25T18:02:51.841Z",
-      "publishedAt": "2026-09-25T18:02:51.843Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d90c563be966",
-      "type": "signal",
-      "title": "Coding Agents for Generalized Task and Motion Planning Problems",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Coding Agents for Generalized Task and Motion Planning Problems",
-          "url": "https://arxiv.org/abs/2609.30233v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Coding Agents for Generalized Task and Motion Planning Problems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Coding Agents for Generalized Task and Motion Planning Problems",
-              "url": "https://arxiv.org/abs/2609.30233v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_939005cec53b",
-      "createdAt": "2026-09-25T13:39:36.499Z",
-      "publishedAt": "2026-09-25T13:39:36.499Z",
       "autoPublished": true
     }
   ]
