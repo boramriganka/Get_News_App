@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-10-04T12:14:56.579Z",
+  "updatedAt": "2026-10-04T17:48:08.090Z",
   "items": [
+    {
+      "id": "post_a5066b49f2e1",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-04",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
+          "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
+          "source": "Hacker News"
+        },
+        {
+          "title": "I stopped reviewing my agents' code. Here's what I do instead",
+          "url": "https://alexeyindeev.substack.com/p/i-stopped-reviewing-my-agents-code",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Tell HN: Bob Cringely has died",
+          "url": "https://news.ycombinator.com/item?id=49949438",
+          "source": "Hacker News"
+        },
+        {
+          "title": "We're going to need default hard budget caps on pretty much everything",
+          "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The work by Valve's Timur Kristóf on improving old AMD GPUs on Linux",
+          "url": "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Hole Punch: Sling your spaceship around gravitational fields",
+          "url": "https://notoriousbfg.com/hole-punch",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 32 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, AI coding tools, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Getting the most out of Opus 5.5 in Claude and Claude Code — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
+            "I stopped reviewing my agents' code. Here's what I do instead — 1 source, importance 0.56, on the AI agents beat.",
+            "Tell HN: Bob Cringely has died — 1 source, importance 0.35, on the engineering beat.",
+            "We're going to need default hard budget caps on pretty much everything — 1 source, importance 0.35, on the engineering beat.",
+            "The work by Valve's Timur Kristóf on improving old AMD GPUs on Linux — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
+              "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
+              "source": "Hacker News"
+            },
+            {
+              "title": "I stopped reviewing my agents' code. Here's what I do instead",
+              "url": "https://alexeyindeev.substack.com/p/i-stopped-reviewing-my-agents-code",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Tell HN: Bob Cringely has died",
+              "url": "https://news.ycombinator.com/item?id=49949438",
+              "source": "Hacker News"
+            },
+            {
+              "title": "We're going to need default hard budget caps on pretty much everything",
+              "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The work by Valve's Timur Kristóf on improving old AMD GPUs on Linux",
+              "url": "https://www.phoronix.com/news/XDC-2026-Valve-Timur-AMDGPU",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Hole Punch: Sling your spaceship around gravitational fields",
+              "url": "https://notoriousbfg.com/hole-punch",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-04",
+      "createdAt": "2026-10-04T17:48:08.089Z",
+      "publishedAt": "2026-10-04T17:48:08.090Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f4e0af3a20ad",
       "type": "signal",
@@ -7176,60 +7289,6 @@
       "clusterId": "clu_8d92aecb53a6",
       "createdAt": "2026-09-25T22:14:06.153Z",
       "publishedAt": "2026-09-25T22:14:06.155Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fbe7d66f6478",
-      "type": "signal",
-      "title": "The Alignment Illusion in Multimodal Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "The Alignment Illusion in Multimodal Large Language Models",
-          "url": "https://arxiv.org/abs/2609.30210v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Alignment Illusion in Multimodal Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Alignment Illusion in Multimodal Large Language Models",
-              "url": "https://arxiv.org/abs/2609.30210v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c565dfd6076f",
-      "createdAt": "2026-09-25T18:30:38.498Z",
-      "publishedAt": "2026-09-25T18:30:38.498Z",
       "autoPublished": true
     }
   ]
