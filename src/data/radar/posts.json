@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-10-05T21:23:01.804Z",
+  "updatedAt": "2026-10-05T22:33:29.555Z",
   "items": [
+    {
+      "id": "post_2c6c475a1fb6",
+      "type": "signal",
+      "title": "OpenAI \"rogue\" agent activities found on Wikimedia projects",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "OpenAI \"rogue\" agent activities found on Wikimedia projects",
+          "url": "https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: OpenAI \"rogue\" agent activities found on Wikimedia projects",
+          "url": "https://news.ycombinator.com/item?id=49968105",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “OpenAI \"rogue\" agent activities found on Wikimedia projects”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (57 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OpenAI \"rogue\" agent activities found on Wikimedia projects",
+              "url": "https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: OpenAI \"rogue\" agent activities found on Wikimedia projects",
+              "url": "https://news.ycombinator.com/item?id=49968105",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cde199c38bb1",
+      "createdAt": "2026-10-05T22:33:29.549Z",
+      "publishedAt": "2026-10-05T22:33:29.550Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a6c4175107d8",
       "type": "briefing",
@@ -7292,60 +7353,6 @@
       "clusterId": "clu_a55e2f3dcc18",
       "createdAt": "2026-09-25T22:14:06.158Z",
       "publishedAt": "2026-09-25T22:14:06.158Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_340291f08596",
-      "type": "signal",
-      "title": "Hard Stop: Kernel-Level Preemption and Containment for Rogue Agentic Execution",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Hard Stop: Kernel-Level Preemption and Containment for Rogue Agentic Execution",
-          "url": "https://arxiv.org/abs/2609.29808v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Hard Stop: Kernel-Level Preemption and Containment for Rogue Agentic Execution”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Hard Stop: Kernel-Level Preemption and Containment for Rogue Agentic Execution",
-              "url": "https://arxiv.org/abs/2609.29808v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1a84c59b5c39",
-      "createdAt": "2026-09-25T22:14:06.158Z",
-      "publishedAt": "2026-09-25T22:14:06.159Z",
       "autoPublished": true
     }
   ]
