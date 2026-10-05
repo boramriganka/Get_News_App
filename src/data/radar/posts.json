@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-10-04T17:48:08.090Z",
+  "updatedAt": "2026-10-05T21:23:01.804Z",
   "items": [
+    {
+      "id": "post_a6c4175107d8",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-05",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "OpenAI \"rogue\" agent activities found on Wikimedia projects",
+          "url": "https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Pixel 11 doesn't yet meet the GrapheneOS security standards and may be skipped",
+          "url": "https://discuss.grapheneos.org/d/41564-pixel-11-doesnt-yet-meet-the-grapheneos-security-standards-and-may-be-skipped",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Germany’s RobCo hits $1B valuation",
+          "url": "https://techfundingnews.com/europes-new-robotics-unicorn-germanys-robco-hits-1b-valuation",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Web Search API",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-10-02-introducing-web-search-api",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Denmark Data Breach Exposes 8.8M People's Personal Data",
+          "url": "https://www.cpr.dk/cpr-nyt/nyhedsarkiv/2026/okt/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Anthropic reported diary entry to police, woman faces felony charge",
+          "url": "https://www.techspot.com/news/114091-florida-woman-used-claude-diary-anthropic-reported-shoot.html",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 22 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents beat. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "OpenAI \"rogue\" agent activities found on Wikimedia projects — 1 source, importance 0.61, on the AI agents beat.",
+            "Pixel 11 doesn't yet meet the GrapheneOS security standards and may be skipped — 1 source, importance 0.34, on the engineering beat.",
+            "Germany’s RobCo hits $1B valuation — 1 source, importance 0.34, on the engineering beat.",
+            "Web Search API — 1 source, importance 0.34, on the engineering beat.",
+            "Denmark Data Breach Exposes 8.8M People's Personal Data — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OpenAI \"rogue\" agent activities found on Wikimedia projects",
+              "url": "https://diff.wikimedia.org/2026/10/05/openai-rogue-agent-activities-found-on-wikimedia-projects",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Pixel 11 doesn't yet meet the GrapheneOS security standards and may be skipped",
+              "url": "https://discuss.grapheneos.org/d/41564-pixel-11-doesnt-yet-meet-the-grapheneos-security-standards-and-may-be-skipped",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Germany’s RobCo hits $1B valuation",
+              "url": "https://techfundingnews.com/europes-new-robotics-unicorn-germanys-robco-hits-1b-valuation",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Web Search API",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-10-02-introducing-web-search-api",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Denmark Data Breach Exposes 8.8M People's Personal Data",
+              "url": "https://www.cpr.dk/cpr-nyt/nyhedsarkiv/2026/okt/omfattende-uautoriseret-adgang-til-borgeres-cpr-oplysninger",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic reported diary entry to police, woman faces felony charge",
+              "url": "https://www.techspot.com/news/114091-florida-woman-used-claude-diary-anthropic-reported-shoot.html",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-05",
+      "createdAt": "2026-10-05T21:23:01.803Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"breach\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_a5066b49f2e1",
       "type": "briefing",
@@ -7235,60 +7346,6 @@
       "clusterId": "clu_1a84c59b5c39",
       "createdAt": "2026-09-25T22:14:06.158Z",
       "publishedAt": "2026-09-25T22:14:06.159Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d8094d38b590",
-      "type": "signal",
-      "title": "SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
-          "url": "https://arxiv.org/abs/2609.30192v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SAGE: Mitigating Long-Horizon Reasoning Biases via Topological Guidance",
-              "url": "https://arxiv.org/abs/2609.30192v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8d92aecb53a6",
-      "createdAt": "2026-09-25T22:14:06.153Z",
-      "publishedAt": "2026-09-25T22:14:06.155Z",
       "autoPublished": true
     }
   ]
