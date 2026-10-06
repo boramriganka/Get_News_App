@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-10-05T22:33:29.555Z",
+  "updatedAt": "2026-10-06T02:54:11.609Z",
   "items": [
+    {
+      "id": "post_fede3a4d2f99",
+      "type": "signal",
+      "title": "Learning Jazz Pianist Style with Cross-Attention Conditioning",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Learning Jazz Pianist Style with Cross-Attention Conditioning",
+          "url": "https://almostimplemented.github.io/jazz-pianist-style",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Learning Jazz Pianist Style with Cross-Attention Conditioning",
+          "url": "https://news.ycombinator.com/item?id=49971726",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Learning Jazz Pianist Style with Cross-Attention Conditioning”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (9 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Learning Jazz Pianist Style with Cross-Attention Conditioning",
+              "url": "https://almostimplemented.github.io/jazz-pianist-style",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Learning Jazz Pianist Style with Cross-Attention Conditioning",
+              "url": "https://news.ycombinator.com/item?id=49971726",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_454e0dc7b1e6",
+      "createdAt": "2026-10-06T02:54:11.608Z",
+      "publishedAt": "2026-10-06T02:54:11.609Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_653cad27396c",
+      "type": "signal",
+      "title": "Dust: Pretraining Transformers Without Backpropagation",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Dust: Pretraining Transformers Without Backpropagation",
+          "url": "https://qlabs.sh/research/dust",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Dust: Pretraining Transformers Without Backpropagation",
+          "url": "https://news.ycombinator.com/item?id=49970871",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Dust: Pretraining Transformers Without Backpropagation”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (84 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Dust: Pretraining Transformers Without Backpropagation",
+              "url": "https://qlabs.sh/research/dust",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Dust: Pretraining Transformers Without Backpropagation",
+              "url": "https://news.ycombinator.com/item?id=49970871",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f7ec11d275b5",
+      "createdAt": "2026-10-06T02:54:11.607Z",
+      "publishedAt": "2026-10-06T02:54:11.608Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_8d59ca62380b",
+      "type": "signal",
+      "title": "Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
+          "url": "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
+          "url": "https://news.ycombinator.com/item?id=49970667",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (190 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
+              "url": "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
+              "url": "https://news.ycombinator.com/item?id=49970667",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f287fe3c2b9a",
+      "createdAt": "2026-10-06T02:54:11.604Z",
+      "publishedAt": "2026-10-06T02:54:11.604Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2c6c475a1fb6",
       "type": "signal",
@@ -7191,168 +7374,6 @@
       "clusterId": "clu_f7a32d07326c",
       "createdAt": "2026-09-26T01:28:09.151Z",
       "publishedAt": "2026-09-26T01:28:09.151Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_916ff172fd54",
-      "type": "signal",
-      "title": "Learning to Ideate for Scientific Impact",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Learning to Ideate for Scientific Impact",
-          "url": "https://arxiv.org/abs/2609.29802v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Learning to Ideate for Scientific Impact”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Learning to Ideate for Scientific Impact",
-              "url": "https://arxiv.org/abs/2609.29802v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f3565c9862e8",
-      "createdAt": "2026-09-26T01:28:09.151Z",
-      "publishedAt": "2026-09-26T01:28:09.151Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5f4ce2432998",
-      "type": "signal",
-      "title": "CORDIAL: Calibrating Ordinal LLM Outputs from Few Labels",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "CORDIAL: Calibrating Ordinal LLM Outputs from Few Labels",
-          "url": "https://arxiv.org/abs/2609.29807v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “CORDIAL: Calibrating Ordinal LLM Outputs from Few Labels”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CORDIAL: Calibrating Ordinal LLM Outputs from Few Labels",
-              "url": "https://arxiv.org/abs/2609.29807v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1e48869f0d5c",
-      "createdAt": "2026-09-26T01:28:09.146Z",
-      "publishedAt": "2026-09-26T01:28:09.147Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fd10b5df8154",
-      "type": "signal",
-      "title": "Jev-Mobile: Jev as an Executor for Mobile GUI Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Jev-Mobile: Jev as an Executor for Mobile GUI Agents",
-          "url": "https://arxiv.org/abs/2609.30186v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Jev-Mobile: Jev as an Executor for Mobile GUI Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Jev-Mobile: Jev as an Executor for Mobile GUI Agents",
-              "url": "https://arxiv.org/abs/2609.30186v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a55e2f3dcc18",
-      "createdAt": "2026-09-25T22:14:06.158Z",
-      "publishedAt": "2026-09-25T22:14:06.158Z",
       "autoPublished": true
     }
   ]
