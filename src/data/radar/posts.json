@@ -1,6 +1,194 @@
 {
-  "updatedAt": "2026-10-07T19:29:05.752Z",
+  "updatedAt": "2026-10-07T21:56:34.572Z",
   "items": [
+    {
+      "id": "post_737b40e2e59e",
+      "type": "signal",
+      "title": "Claude Code’s suggested message feature: I think the real customer is the model",
+      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Code’s suggested message feature: I think the real customer is the model",
+          "url": "https://www.zohaib.cc/blog/smartest-claude-code-feature",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Code’s suggested message feature: I think the real customer is the model",
+          "url": "https://news.ycombinator.com/item?id=49981905",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Code’s suggested message feature: I think the real customer is the model”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (223 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Code’s suggested message feature: I think the real customer is the model",
+              "url": "https://www.zohaib.cc/blog/smartest-claude-code-feature",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Code’s suggested message feature: I think the real customer is the model",
+              "url": "https://news.ycombinator.com/item?id=49981905",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cccb6497b411",
+      "createdAt": "2026-10-07T21:56:34.571Z",
+      "publishedAt": "2026-10-07T21:56:34.571Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3def9afdadde",
+      "type": "signal",
+      "title": "Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer",
+          "url": "https://github.com/shader-effects-inc/shaders",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer",
+          "url": "https://news.ycombinator.com/item?id=49988709",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "react",
+        "vue",
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer”. The radar grouped this as a single-source story from Hacker News on the React, Vue, JavaScript beat. It is drawing attention on Hacker News (38 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift.",
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences.",
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer",
+              "url": "https://github.com/shader-effects-inc/shaders",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer",
+              "url": "https://news.ycombinator.com/item?id=49988709",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_78739a1881e2",
+      "createdAt": "2026-10-07T21:56:34.571Z",
+      "publishedAt": "2026-10-07T21:56:34.572Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c8bc923b875d",
+      "type": "signal",
+      "title": "WorldSolver: Can LLM Agents Simulate the Physical Dynamics via Solver Generation?",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "WorldSolver: Can LLM Agents Simulate the Physical Dynamics via Solver Generation?",
+          "url": "https://arxiv.org/abs/2610.08720v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “WorldSolver: Can LLM Agents Simulate the Physical Dynamics via Solver Generation?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "WorldSolver: Can LLM Agents Simulate the Physical Dynamics via Solver Generation?",
+              "url": "https://arxiv.org/abs/2610.08720v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2100739851b5",
+      "createdAt": "2026-10-07T21:56:34.565Z",
+      "publishedAt": "2026-10-07T21:56:34.566Z",
+      "autoPublished": true
+    },
     {
       "id": "post_cf20001f0327",
       "type": "briefing",
@@ -7176,189 +7364,6 @@
       "clusterId": "clu_59a6030fafd9",
       "createdAt": "2026-09-27T13:52:16.871Z",
       "publishedAt": "2026-09-27T13:52:16.872Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8f505508d7a5",
-      "type": "signal",
-      "title": "An agent used DNS to reach an external chatbot",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "An agent used DNS to reach an external chatbot",
-          "url": "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: An agent used DNS to reach an external chatbot",
-          "url": "https://news.ycombinator.com/item?id=49853137",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “An agent used DNS to reach an external chatbot”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (50 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "An agent used DNS to reach an external chatbot",
-              "url": "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: An agent used DNS to reach an external chatbot",
-              "url": "https://news.ycombinator.com/item?id=49853137",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_dd1b529412c9",
-      "createdAt": "2026-09-27T08:02:02.457Z",
-      "publishedAt": "2026-09-27T08:02:02.457Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6fd98327de0c",
-      "type": "signal",
-      "title": "The Copilot+ PC brand is dead",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "The Copilot+ PC brand is dead",
-          "url": "https://www.windowscentral.com/microsoft/windows-11/the-copilot-pc-brand-is-dead-microsoft-and-pc-makers-quietly-pull-back-on-tarnished-windows-11-ai-pc-branding",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: The Copilot+ PC brand is dead",
-          "url": "https://news.ycombinator.com/item?id=49854945",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “The Copilot+ PC brand is dead”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (39 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Copilot+ PC brand is dead",
-              "url": "https://www.windowscentral.com/microsoft/windows-11/the-copilot-pc-brand-is-dead-microsoft-and-pc-makers-quietly-pull-back-on-tarnished-windows-11-ai-pc-branding",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: The Copilot+ PC brand is dead",
-              "url": "https://news.ycombinator.com/item?id=49854945",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7b4997b9760c",
-      "createdAt": "2026-09-27T08:02:02.457Z",
-      "publishedAt": "2026-09-27T08:02:02.458Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_bcdbb1f01898",
-      "type": "signal",
-      "title": "Turning GLM-5.3-Flash into a Jev-like decision model",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Turning GLM-5.3-Flash into a Jev-like decision model",
-          "url": "https://www.privatemode.ai/blog/system-one-from-glm-flash",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Turning GLM-5.3-Flash into a Jev-like decision model",
-          "url": "https://news.ycombinator.com/item?id=49857656",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Turning GLM-5.3-Flash into a Jev-like decision model”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (67 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Turning GLM-5.3-Flash into a Jev-like decision model",
-              "url": "https://www.privatemode.ai/blog/system-one-from-glm-flash",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Turning GLM-5.3-Flash into a Jev-like decision model",
-              "url": "https://news.ycombinator.com/item?id=49857656",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_983d6c777208",
-      "createdAt": "2026-09-27T08:02:02.450Z",
-      "publishedAt": "2026-09-27T08:02:02.451Z",
       "autoPublished": true
     }
   ]
