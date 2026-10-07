@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-10-07T16:22:07.113Z",
+  "updatedAt": "2026-10-07T19:29:05.752Z",
   "items": [
+    {
+      "id": "post_cf20001f0327",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-07",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Building Git infrastructure for agent-scale development",
+          "url": "https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer",
+          "url": "https://github.com/shader-effects-inc/shaders",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.11.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Claude Haiku 5.5 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/claude-haiku-5-5-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "OpenAI Decisions API now available on AI Gateway",
+          "url": "https://vercel.com/changelog/openai-decisions-api-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Glyph Cluster is now available in stealth for free on AI Gateway",
+          "url": "https://vercel.com/changelog/glyph-cluster-is-now-available-in-stealth-for-free-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "agents",
+        "react",
+        "vue",
+        "javascript",
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 54 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, JavaScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Building Git infrastructure for agent-scale development — 1 source, importance 0.93, on the Developer productivity, AI agents beat.",
+            "Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer — 1 source, importance 0.79, on the React, Vue beat.",
+            "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95 — 1 source, importance 0.76, on the JavaScript beat.",
+            "Claude Haiku 5.5 now available on AI Gateway — 2 sources, importance 0.74, on the LLMs beat.",
+            "OpenAI Decisions API now available on AI Gateway — 1 source, importance 0.74, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Building Git infrastructure for agent-scale development",
+              "url": "https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Shaders, WebGPU Components for React, Vue, Svelte, Solid, JavaScript and Framer",
+              "url": "https://github.com/shader-effects-inc/shaders",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v26.11.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Claude Haiku 5.5 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/claude-haiku-5-5-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "OpenAI Decisions API now available on AI Gateway",
+              "url": "https://vercel.com/changelog/openai-decisions-api-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Glyph Cluster is now available in stealth for free on AI Gateway",
+              "url": "https://vercel.com/changelog/glyph-cluster-is-now-available-in-stealth-for-free-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Skim the linked notes against your component patterns and React version before adopting anything."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-07",
+      "createdAt": "2026-10-07T19:29:05.750Z",
+      "publishedAt": "2026-10-07T19:29:05.752Z",
+      "autoPublished": true
+    },
     {
       "id": "post_47c2ce0506fb",
       "type": "signal",
@@ -7242,67 +7359,6 @@
       "clusterId": "clu_983d6c777208",
       "createdAt": "2026-09-27T08:02:02.450Z",
       "publishedAt": "2026-09-27T08:02:02.451Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2eb3f69d0766",
-      "type": "signal",
-      "title": "Make Claude your assistant in excalidraw",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Make Claude your assistant in excalidraw",
-          "url": "https://tangled.org/yanndegat.tngl.sh/drawgent",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Make Claude your assistant in excalidraw",
-          "url": "https://news.ycombinator.com/item?id=49857729",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Make Claude your assistant in excalidraw”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (96 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Make Claude your assistant in excalidraw",
-              "url": "https://tangled.org/yanndegat.tngl.sh/drawgent",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Make Claude your assistant in excalidraw",
-              "url": "https://news.ycombinator.com/item?id=49857729",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0a32e0a3ba53",
-      "createdAt": "2026-09-27T01:20:56.514Z",
-      "publishedAt": "2026-09-27T01:20:56.514Z",
       "autoPublished": true
     }
   ]
