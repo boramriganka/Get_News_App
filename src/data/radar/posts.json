@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-10-07T01:27:27.084Z",
+  "updatedAt": "2026-10-07T08:33:40.262Z",
   "items": [
+    {
+      "id": "post_f57440a8e803",
+      "type": "signal",
+      "title": "Sherpa: Teaching LLMs to Teach Adaptively",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Sherpa: Teaching LLMs to Teach Adaptively",
+          "url": "https://arxiv.org/abs/2610.08778v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Sherpa: Teaching LLMs to Teach Adaptively”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sherpa: Teaching LLMs to Teach Adaptively",
+              "url": "https://arxiv.org/abs/2610.08778v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3cc3be785eed",
+      "createdAt": "2026-10-07T08:33:40.262Z",
+      "publishedAt": "2026-10-07T08:33:40.262Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_29c7ec4d8338",
+      "type": "signal",
+      "title": "Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?",
+          "url": "https://arxiv.org/abs/2610.08775v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?",
+              "url": "https://arxiv.org/abs/2610.08775v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_eaa5087a90de",
+      "createdAt": "2026-10-07T08:33:40.262Z",
+      "publishedAt": "2026-10-07T08:33:40.262Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_75539cd3d915",
+      "type": "signal",
+      "title": "IdeaAnchor: Teaching LLMs to Turn Literature into Research Ideas",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "IdeaAnchor: Teaching LLMs to Turn Literature into Research Ideas",
+          "url": "https://arxiv.org/abs/2610.08781v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “IdeaAnchor: Teaching LLMs to Turn Literature into Research Ideas”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "IdeaAnchor: Teaching LLMs to Turn Literature into Research Ideas",
+              "url": "https://arxiv.org/abs/2610.08781v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8fddf7edaf80",
+      "createdAt": "2026-10-07T08:33:40.256Z",
+      "publishedAt": "2026-10-07T08:33:40.257Z",
+      "autoPublished": true
+    },
     {
       "id": "post_c50c892da1d0",
       "type": "signal",
@@ -7162,179 +7327,6 @@
       "clusterId": "clu_a907965f68f6",
       "createdAt": "2026-09-26T22:41:53.875Z",
       "publishedAt": "2026-09-26T22:41:53.875Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_97558d397abf",
-      "type": "signal",
-      "title": "A single function Jev-like wrapper for LLMs, including vision models",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "A single function Jev-like wrapper for LLMs, including vision models",
-          "url": "http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: A single function Jev-like wrapper for LLMs, including vision models",
-          "url": "https://news.ycombinator.com/item?id=49853175",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “A single function Jev-like wrapper for LLMs, including vision models”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (120 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A single function Jev-like wrapper for LLMs, including vision models",
-              "url": "http://allanrbo.blogspot.com/2026/09/a-jev-like-wrapper-for-llms-including.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: A single function Jev-like wrapper for LLMs, including vision models",
-              "url": "https://news.ycombinator.com/item?id=49853175",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a213c3dbe9bb",
-      "createdAt": "2026-09-26T22:41:53.874Z",
-      "publishedAt": "2026-09-26T22:41:53.874Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5847b788c7a1",
-      "type": "signal",
-      "title": "How to keep enjoying programming in a world of LLMs",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "How to keep enjoying programming in a world of LLMs",
-          "url": "https://discourse.haskell.org/t/how-to-keep-enjoying-programming-in-a-world-of-llms/14705",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: How to keep enjoying programming in a world of LLMs",
-          "url": "https://news.ycombinator.com/item?id=49854875",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “How to keep enjoying programming in a world of LLMs”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (112 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How to keep enjoying programming in a world of LLMs",
-              "url": "https://discourse.haskell.org/t/how-to-keep-enjoying-programming-in-a-world-of-llms/14705",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: How to keep enjoying programming in a world of LLMs",
-              "url": "https://news.ycombinator.com/item?id=49854875",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fb16e5b67ad9",
-      "createdAt": "2026-09-26T22:41:53.869Z",
-      "publishedAt": "2026-09-26T22:41:53.870Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5c1a0f1470e5",
-      "type": "signal",
-      "title": "State of agent skills",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "State of agent skills",
-          "url": "https://vercel.com/blog/state-of-agent-skills",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “State of agent skills”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "State of agent skills",
-              "url": "https://vercel.com/blog/state-of-agent-skills",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e74391c35ccd",
-      "createdAt": "2026-09-26T19:46:47.284Z",
-      "publishedAt": "2026-09-26T19:46:47.284Z",
       "autoPublished": true
     }
   ]
