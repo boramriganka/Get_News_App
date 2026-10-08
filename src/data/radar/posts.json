@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-10-08T16:24:00.729Z",
+  "updatedAt": "2026-10-08T19:23:47.478Z",
   "items": [
+    {
+      "id": "post_0a7d6cef4726",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-08",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.3.4",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.4",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Step 5 Preview now available on AI Gateway",
+          "url": "https://vercel.com/changelog/step-5-preview-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Port of the TypeScript compiler, checker and lsp to Rust, by LLM",
+          "url": "https://github.com/pingdotgg/ts-rust",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.11.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Sub-1-Bit LLM Compression via Latent Factorization",
+          "url": "https://github.com/SamsungLabs/LittleBit",
+          "source": "Hacker News"
+        },
+        {
+          "title": "2027 Web Platform Feature Ranking",
+          "url": "https://interop-rank.fxdx.dev/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "agents",
+        "typescript",
+        "llm",
+        "javascript",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 28 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, Web platform beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.3.4 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Step 5 Preview now available on AI Gateway — 1 source, importance 0.93, on the AI agents, Developer productivity beat.",
+            "Port of the TypeScript compiler, checker and lsp to Rust, by LLM — 1 source, importance 0.8, on the TypeScript, LLMs beat.",
+            "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95 — 2 sources, importance 0.76, on the JavaScript beat.",
+            "Sub-1-Bit LLM Compression via Latent Factorization — 1 source, importance 0.61, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.4",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.4",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Step 5 Preview now available on AI Gateway",
+              "url": "https://vercel.com/changelog/step-5-preview-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Port of the TypeScript compiler, checker and lsp to Rust, by LLM",
+              "url": "https://github.com/pingdotgg/ts-rust",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v26.11.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Sub-1-Bit LLM Compression via Latent Factorization",
+              "url": "https://github.com/SamsungLabs/LittleBit",
+              "source": "Hacker News"
+            },
+            {
+              "title": "2027 Web Platform Feature Ranking",
+              "url": "https://interop-rank.fxdx.dev/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-08",
+      "createdAt": "2026-10-08T19:23:47.477Z",
+      "publishedAt": "2026-10-08T19:23:47.478Z",
+      "autoPublished": true
+    },
     {
       "id": "post_271267e47236",
       "type": "signal",
@@ -7162,117 +7279,6 @@
       "clusterId": "clu_b0b7666d1a42",
       "createdAt": "2026-09-28T21:52:18.922Z",
       "publishedAt": "2026-09-28T21:52:18.923Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_94b9ffa73420",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-09-28",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Jensen Huang says AI distillation is 'competition.'",
-          "url": "https://www.cnbc.com/2026/09/28/nvidias-jensen-huang-ai-distillation-china.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Free alternative to graphics design giants",
-          "url": "https://scissor.studio/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Owed a billion dollars in Nvidia stock",
-          "url": "https://colo.to/nvidia-stock-narrative.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "When did Google get so weird?",
-          "url": "https://sancho.bearblog.dev/google-weird",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Coding Is Not Solved",
-          "url": "https://blog.alexewerlof.com/p/coding-is-not-solved",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Parley: Federated, decentralised chat that speaks plain IRC",
-          "url": "https://git.mills.io/prologic/parley",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 20 signals from 1 source in the last 24 hours. The strongest activity sits on the AI papers, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Jensen Huang says AI distillation is 'competition.' — 1 source, importance 0.59, on the AI papers beat.",
-            "Show HN: Free alternative to graphics design giants — 1 source, importance 0.55, on the Browser internals beat.",
-            "Owed a billion dollars in Nvidia stock — 1 source, importance 0.36, on the engineering beat.",
-            "When did Google get so weird? — 1 source, importance 0.36, on the engineering beat.",
-            "Coding Is Not Solved — 1 source, importance 0.32, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Jensen Huang says AI distillation is 'competition.'",
-              "url": "https://www.cnbc.com/2026/09/28/nvidias-jensen-huang-ai-distillation-china.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Free alternative to graphics design giants",
-              "url": "https://scissor.studio/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Owed a billion dollars in Nvidia stock",
-              "url": "https://colo.to/nvidia-stock-narrative.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "When did Google get so weird?",
-              "url": "https://sancho.bearblog.dev/google-weird",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Coding Is Not Solved",
-              "url": "https://blog.alexewerlof.com/p/coding-is-not-solved",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Parley: Federated, decentralised chat that speaks plain IRC",
-              "url": "https://git.mills.io/prologic/parley",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-09-28",
-      "createdAt": "2026-09-28T20:12:50.159Z",
-      "publishedAt": "2026-09-28T20:12:50.160Z",
       "autoPublished": true
     }
   ]
