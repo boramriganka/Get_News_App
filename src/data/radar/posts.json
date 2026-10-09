@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-10-09T16:07:09.364Z",
+  "updatedAt": "2026-10-09T18:57:26.358Z",
   "items": [
+    {
+      "id": "post_d37ccf1cc5e9",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-09",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Let your AI agents paint big arrows, boxes and text on your screen",
+          "url": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Deno Is Joining Cloudflare",
+          "url": "https://deno.com/blog/cloudflare",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Edi Life OS – self-hosted life dashboard with an MCP server for AI",
+          "url": "https://github.com/edrisranjbar/lifeos",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Our $445M Series D",
+          "url": "https://oxide.computer/blog/our-445m-series-d",
+          "source": "Hacker News"
+        },
+        {
+          "title": "I'm in a Meeting",
+          "url": "https://iminafleeting.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "US imposes sanctions on ICC hours after former judge wins Nobel Peace Prize",
+          "url": "https://www.reuters.com/world/us-imposes-sanctions-international-criminal-court-hours-after-former-judge-wins-2026-10-09",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 34 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, JavaScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Let your AI agents paint big arrows, boxes and text on your screen — 1 source, importance 0.64, on the AI agents beat.",
+            "Deno Is Joining Cloudflare — 1 source, importance 0.63, on the JavaScript beat.",
+            "Show HN: Edi Life OS – self-hosted life dashboard with an MCP server for AI — 1 source, importance 0.59, on the AI agents beat.",
+            "Our $445M Series D — 1 source, importance 0.34, on the engineering beat.",
+            "I'm in a Meeting — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Let your AI agents paint big arrows, boxes and text on your screen",
+              "url": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Deno Is Joining Cloudflare",
+              "url": "https://deno.com/blog/cloudflare",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Edi Life OS – self-hosted life dashboard with an MCP server for AI",
+              "url": "https://github.com/edrisranjbar/lifeos",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Our $445M Series D",
+              "url": "https://oxide.computer/blog/our-445m-series-d",
+              "source": "Hacker News"
+            },
+            {
+              "title": "I'm in a Meeting",
+              "url": "https://iminafleeting.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "US imposes sanctions on ICC hours after former judge wins Nobel Peace Prize",
+              "url": "https://www.reuters.com/world/us-imposes-sanctions-international-criminal-court-hours-after-former-judge-wins-2026-10-09",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-09",
+      "createdAt": "2026-10-09T18:57:26.357Z",
+      "publishedAt": "2026-10-09T18:57:26.358Z",
+      "autoPublished": true
+    },
     {
       "id": "post_75dcc4cb59ef",
       "type": "signal",
@@ -7149,121 +7260,6 @@
       "clusterId": "clu_f48a2e42572a",
       "createdAt": "2026-09-29T20:41:32.282Z",
       "publishedAt": "2026-09-29T20:41:32.282Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0b9f42a7c688",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-09-29",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Show HN: Pac-Bench – How well can models one-shot a Pac-Man game?",
-          "url": "https://jonclegg.github.io/pacman-bakeoff",
-          "source": "Hacker News"
-        },
-        {
-          "title": "TypeScript vscode-typescript/v1.0.0",
-          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
-          "source": "TypeScript releases"
-        },
-        {
-          "title": "MicroLLM Lab – Try 7 tiny LLM's in the browser",
-          "url": "https://stateofutopia.com/experiments/microllmlab",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Jeeves. Reasoning improves Jev-like decision models",
-          "url": "https://github.com/PostHog/jeeves",
-          "source": "Hacker News"
-        },
-        {
-          "title": "The new Firefox design is here",
-          "url": "https://blog.mozilla.org/en/firefox/new-firefox-design-is-here",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Jeff – Jev-compatible 0.8B decision models, trained at home, ~30 ms",
-          "url": "https://github.com/firelex/jeff",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "web-platform",
-        "typescript",
-        "llm",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 33 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI papers, Browser internals, TypeScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Show HN: Pac-Bench – How well can models one-shot a Pac-Man game? — 1 source, importance 0.79, on the AI papers, Web platform beat.",
-            "TypeScript vscode-typescript/v1.0.0 — 1 source, importance 0.76, on the TypeScript beat.",
-            "MicroLLM Lab – Try 7 tiny LLM's in the browser — 1 source, importance 0.64, on the LLMs beat.",
-            "Jeeves. Reasoning improves Jev-like decision models — 1 source, importance 0.61, on the AI papers beat.",
-            "The new Firefox design is here — 1 source, importance 0.55, on the Browser internals beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Pac-Bench – How well can models one-shot a Pac-Man game?",
-              "url": "https://jonclegg.github.io/pacman-bakeoff",
-              "source": "Hacker News"
-            },
-            {
-              "title": "TypeScript vscode-typescript/v1.0.0",
-              "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
-              "source": "TypeScript releases"
-            },
-            {
-              "title": "MicroLLM Lab – Try 7 tiny LLM's in the browser",
-              "url": "https://stateofutopia.com/experiments/microllmlab",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Jeeves. Reasoning improves Jev-like decision models",
-              "url": "https://github.com/PostHog/jeeves",
-              "source": "Hacker News"
-            },
-            {
-              "title": "The new Firefox design is here",
-              "url": "https://blog.mozilla.org/en/firefox/new-firefox-design-is-here",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Jeff – Jev-compatible 0.8B decision models, trained at home, ~30 ms",
-              "url": "https://github.com/firelex/jeff",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Check Baseline/interop status before shipping reliance on the new capability.",
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-09-29",
-      "createdAt": "2026-09-29T18:50:20.807Z",
-      "publishedAt": "2026-09-29T18:50:20.808Z",
       "autoPublished": true
     }
   ]
