@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-10T13:34:01.937Z",
+  "updatedAt": "2026-10-10T17:57:55.457Z",
   "items": [
+    {
+      "id": "post_5628a21a9d50",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-10",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "New Pro teams now default to 30-day deployment retention",
+          "url": "https://vercel.com/changelog/new-pro-teams-now-default-to-30-day-deployment-retention",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Vue v3.6.0-rc.11",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.11",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Agents can now buy domains with the Vercel CLI",
+          "url": "https://vercel.com/changelog/agents-can-now-buy-domains-with-the-vercel-cli",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
+          "url": "https://github.com/rociiu/talorys",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Next.js 16.4",
+          "url": "https://nextjs.org/blog/next-16-4",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Rewriting Prime Agent in Rust",
+          "url": "https://www.primeintellect.ai/blog/prime-agent-rust",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "vue",
+        "react"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 33 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, Vue, React beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "New Pro teams now default to 30-day deployment retention — 1 source, importance 0.93, on the AI coding tools, AI agents beat.",
+            "Vue v3.6.0-rc.11 — 1 source, importance 0.79, on the Vue beat.",
+            "Agents can now buy domains with the Vercel CLI — 1 source, importance 0.74, on the AI agents beat.",
+            "Talorys – A self-hosted personal AI agent on Cloudflare's free tier — 1 source, importance 0.62, on the AI agents beat.",
+            "Next.js 16.4 — 1 source, importance 0.59, on the React beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "New Pro teams now default to 30-day deployment retention",
+              "url": "https://vercel.com/changelog/new-pro-teams-now-default-to-30-day-deployment-retention",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Vue v3.6.0-rc.11",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.11",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Agents can now buy domains with the Vercel CLI",
+              "url": "https://vercel.com/changelog/agents-can-now-buy-domains-with-the-vercel-cli",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Talorys – A self-hosted personal AI agent on Cloudflare's free tier",
+              "url": "https://github.com/rociiu/talorys",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Next.js 16.4",
+              "url": "https://nextjs.org/blog/next-16-4",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Rewriting Prime Agent in Rust",
+              "url": "https://www.primeintellect.ai/blog/prime-agent-rust",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-10",
+      "createdAt": "2026-10-10T17:57:55.456Z",
+      "publishedAt": "2026-10-10T17:57:55.457Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7edb9332e895",
       "type": "signal",
@@ -7147,120 +7261,6 @@
       "clusterId": "clu_d7ca1773cc8b",
       "createdAt": "2026-09-30T19:09:44.166Z",
       "publishedAt": "2026-09-30T19:09:44.167Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b27123f83e25",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-09-30",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vue v3.6.0-rc.10",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.10",
-          "source": "Vue releases"
-        },
-        {
-          "title": "TypeScript vscode-typescript/v1.0.0",
-          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
-          "source": "TypeScript releases"
-        },
-        {
-          "title": "Pi.dev: You Said No MCP",
-          "url": "https://earendil.com/posts/you-said-no-mcp",
-          "source": "Hacker News"
-        },
-        {
-          "title": "PSSA: A non-transformer language model written from scratch in Rust",
-          "url": "https://github.com/Sparticle62ops/pssa",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: TurboGPT: train 22KiB transformer in 13s",
-          "url": "https://github.com/lostmsu/TurboGPT",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Vercel Connect now accepts service submissions",
-          "url": "https://vercel.com/changelog/vercel-connect-service-submissions",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "vue",
-        "typescript",
-        "agents",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 20 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Vue beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vue v3.6.0-rc.10 — 1 source, importance 0.79, on the Vue beat.",
-            "TypeScript vscode-typescript/v1.0.0 — 2 sources, importance 0.76, on the TypeScript beat.",
-            "Pi.dev: You Said No MCP — 1 source, importance 0.65, on the AI agents beat.",
-            "PSSA: A non-transformer language model written from scratch in Rust — 1 source, importance 0.62, on the LLMs beat.",
-            "Show HN: TurboGPT: train 22KiB transformer in 13s — 1 source, importance 0.6, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.6.0-rc.10",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.10",
-              "source": "Vue releases"
-            },
-            {
-              "title": "TypeScript vscode-typescript/v1.0.0",
-              "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.0",
-              "source": "TypeScript releases"
-            },
-            {
-              "title": "Pi.dev: You Said No MCP",
-              "url": "https://earendil.com/posts/you-said-no-mcp",
-              "source": "Hacker News"
-            },
-            {
-              "title": "PSSA: A non-transformer language model written from scratch in Rust",
-              "url": "https://github.com/Sparticle62ops/pssa",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: TurboGPT: train 22KiB transformer in 13s",
-              "url": "https://github.com/lostmsu/TurboGPT",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Vercel Connect now accepts service submissions",
-              "url": "https://vercel.com/changelog/vercel-connect-service-submissions",
-              "source": "Vercel Blog"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-09-30",
-      "createdAt": "2026-09-30T18:32:27.993Z",
-      "publishedAt": "2026-09-30T18:32:27.995Z",
       "autoPublished": true
     }
   ]
