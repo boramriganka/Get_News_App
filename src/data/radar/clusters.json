@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-10T13:52:40.292Z",
+  "updatedAt": "2026-10-10T18:24:15.690Z",
   "items": [
     {
       "id": "clu_06c64acbf5fc",
@@ -520,7 +520,7 @@
       ],
       "size": 1,
       "importance": 0.8,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-08T00:46:00Z",
       "latestAt": "2026-10-08T00:46:00Z"
     },
@@ -678,7 +678,7 @@
       ],
       "size": 2,
       "importance": 0.74,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T00:00:00.000Z",
       "latestAt": "2026-10-08T00:00:00.000Z"
     },
@@ -699,7 +699,7 @@
       ],
       "size": 2,
       "importance": 0.74,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T00:00:00.000Z",
       "latestAt": "2026-10-07T18:01:32Z"
     },
@@ -718,7 +718,7 @@
       ],
       "size": 1,
       "importance": 0.72,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T00:00:00.000Z",
       "latestAt": "2026-10-07T00:00:00.000Z"
     },
@@ -1193,7 +1193,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-07T17:29:14.000Z",
       "latestAt": "2026-10-07T17:29:14.000Z"
     },
@@ -1363,10 +1363,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.62,
+      "importance": 0.63,
       "novelty": 0.85,
       "firstSeenAt": "2026-10-10T10:52:09Z",
       "latestAt": "2026-10-10T10:52:09Z"
+    },
+    {
+      "id": "clu_f770943f0ce6",
+      "title": "Can you use autoregressive diffusion to generate market data?",
+      "leadId": "sig_0d21a1081175",
+      "memberIds": [
+        "sig_0d21a1081175"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-09T14:56:13Z",
+      "latestAt": "2026-10-09T14:56:13Z"
     },
     {
       "id": "clu_214320af8638",
@@ -1386,25 +1405,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-07T12:04:36Z",
       "latestAt": "2026-10-07T12:04:36Z"
-    },
-    {
-      "id": "clu_f770943f0ce6",
-      "title": "Can you use autoregressive diffusion to generate market data?",
-      "leadId": "sig_0d21a1081175",
-      "memberIds": [
-        "sig_0d21a1081175"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-09T14:56:13Z",
-      "latestAt": "2026-10-09T14:56:13Z"
     },
     {
       "id": "clu_6d7def1f062f",
@@ -1521,6 +1521,25 @@
       "latestAt": "2026-10-08T16:34:13Z"
     },
     {
+      "id": "clu_fe5dcc53c5c7",
+      "title": "WSL3 Performance is about 5-60% faster than WSL2 depending on the workload",
+      "leadId": "sig_a7b5455c12f3",
+      "memberIds": [
+        "sig_a7b5455c12f3"
+      ],
+      "tags": [
+        "performance"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-10-07T21:06:54Z",
+      "latestAt": "2026-10-07T21:06:54Z"
+    },
+    {
       "id": "clu_aa3a655961e5",
       "title": "God of War on PSP, recompiled to WebAssembly and running in the browser",
       "leadId": "sig_437cdfb12863",
@@ -1576,25 +1595,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-10-09T23:06:25Z",
       "latestAt": "2026-10-09T23:06:25Z"
-    },
-    {
-      "id": "clu_fe5dcc53c5c7",
-      "title": "WSL3 Performance is about 5-60% faster than WSL2 depending on the workload",
-      "leadId": "sig_a7b5455c12f3",
-      "memberIds": [
-        "sig_a7b5455c12f3"
-      ],
-      "tags": [
-        "performance"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-10-07T21:06:54Z",
-      "latestAt": "2026-10-07T21:06:54Z"
     },
     {
       "id": "clu_a3bd2239f320",
@@ -1926,23 +1926,6 @@
       "latestAt": "2026-10-07T01:41:03Z"
     },
     {
-      "id": "clu_d4ce62d8e7ec",
-      "title": "Sharing AI Progress in Mathematics",
-      "leadId": "sig_47b9255d8fa0",
-      "memberIds": [
-        "sig_47b9255d8fa0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.36,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-06T22:17:21Z",
-      "latestAt": "2026-10-06T22:17:21Z"
-    },
-    {
       "id": "clu_6f224735416a",
       "title": "REA Reverse – Engineer Anything",
       "leadId": "sig_8b699584fcc9",
@@ -2057,7 +2040,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-08T05:14:14Z",
       "latestAt": "2026-10-08T05:14:14Z"
     },
@@ -2077,6 +2060,40 @@
       "novelty": 0.87,
       "firstSeenAt": "2026-10-07T15:44:21Z",
       "latestAt": "2026-10-07T15:44:21Z"
+    },
+    {
+      "id": "clu_04068745bf40",
+      "title": "`123456' password used in Danish CPR data breach",
+      "leadId": "sig_3d9270bdc4bb",
+      "memberIds": [
+        "sig_3d9270bdc4bb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-10T09:51:49Z",
+      "latestAt": "2026-10-10T09:51:49Z"
+    },
+    {
+      "id": "clu_bc9168bb6d08",
+      "title": "Telegram Desktop vulnerability allowed any user's file to be stolen",
+      "leadId": "sig_19faa179f05c",
+      "memberIds": [
+        "sig_19faa179f05c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-10T03:02:47Z",
+      "latestAt": "2026-10-10T03:02:47Z"
     },
     {
       "id": "clu_2006ebbc3a04",
@@ -2233,28 +2250,11 @@
       "latestAt": "2026-10-07T09:17:55Z"
     },
     {
-      "id": "clu_9f321f042ef5",
-      "title": "Ask HN: What do you run on a $5 VPS that's worth keeping online 24/7?",
-      "leadId": "sig_e9a30f53c0ed",
+      "id": "clu_de0ccbade493",
+      "title": "Bitwarden Dual License Model",
+      "leadId": "sig_77a6fe42b025",
       "memberIds": [
-        "sig_e9a30f53c0ed"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-06T23:16:56Z",
-      "latestAt": "2026-10-06T23:16:56Z"
-    },
-    {
-      "id": "clu_04068745bf40",
-      "title": "`123456' password used in Danish CPR data breach",
-      "leadId": "sig_3d9270bdc4bb",
-      "memberIds": [
-        "sig_3d9270bdc4bb"
+        "sig_77a6fe42b025"
       ],
       "tags": [],
       "sources": [
@@ -2262,26 +2262,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-10T09:51:49Z",
-      "latestAt": "2026-10-10T09:51:49Z"
-    },
-    {
-      "id": "clu_bc9168bb6d08",
-      "title": "Telegram Desktop vulnerability allowed any user's file to be stolen",
-      "leadId": "sig_19faa179f05c",
-      "memberIds": [
-        "sig_19faa179f05c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-10T03:02:47Z",
-      "latestAt": "2026-10-10T03:02:47Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-10T14:32:50Z",
+      "latestAt": "2026-10-10T14:32:50Z"
     },
     {
       "id": "clu_a537f867fb89",
@@ -2466,7 +2449,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T19:15:57Z",
       "latestAt": "2026-10-07T19:15:57Z"
     },
@@ -2534,7 +2517,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T13:58:05Z",
       "latestAt": "2026-10-07T13:58:05Z"
     },
@@ -2585,7 +2568,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T09:51:43Z",
       "latestAt": "2026-10-07T09:51:43Z"
     },
@@ -2607,38 +2590,21 @@
       "latestAt": "2026-10-07T02:02:11Z"
     },
     {
-      "id": "clu_37638aed5cb2",
-      "title": "AnyPS5: Port PS5 binaries to PC without emulation (87% system libraries mapped)",
-      "leadId": "sig_4e21b25c3f63",
+      "id": "clu_ee92cefefa18",
+      "title": "Apple/macOS silently removed from official Unix registry",
+      "leadId": "sig_6d8c08c19457",
       "memberIds": [
-        "sig_4e21b25c3f63"
+        "sig_6d8c08c19457"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-10-06T23:28:08Z",
-      "latestAt": "2026-10-06T23:28:08Z"
-    },
-    {
-      "id": "clu_e7bfe469c5d9",
-      "title": "Penguin Mail – open-source Rust email client for Linux with AI",
-      "leadId": "sig_455499dd8d4c",
-      "memberIds": [
-        "sig_455499dd8d4c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-06T21:59:43Z",
-      "latestAt": "2026-10-06T21:59:43Z"
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-10T10:57:31Z",
+      "latestAt": "2026-10-10T10:57:31Z"
     },
     {
       "id": "clu_7f28bd973ee3",
@@ -2656,6 +2622,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-10-10T05:47:46Z",
       "latestAt": "2026-10-10T05:47:46Z"
+    },
+    {
+      "id": "clu_3201a5818ec0",
+      "title": "Clinical trial of a prion disease drug candidate begins enrolling participants",
+      "leadId": "sig_e225f316603d",
+      "memberIds": [
+        "sig_e225f316603d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-09T23:53:08Z",
+      "latestAt": "2026-10-09T23:53:08Z"
     },
     {
       "id": "clu_98b2b95216d3",
@@ -2823,7 +2806,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-09T05:51:29Z",
       "latestAt": "2026-10-09T05:51:29Z"
     },
@@ -2857,7 +2840,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-08T23:29:43Z",
       "latestAt": "2026-10-08T23:29:43Z"
     },
@@ -3015,21 +2998,21 @@
       "latestAt": "2026-10-07T15:09:33Z"
     },
     {
-      "id": "clu_71ecb8cc1ec8",
-      "title": "State of Devs 2026",
-      "leadId": "sig_c2c6124ba417",
+      "id": "clu_a3827b8609f0",
+      "title": "I Would Like the Value of My Home to Rise, While My Property Taxes Fall",
+      "leadId": "sig_aa1828d42874",
       "memberIds": [
-        "sig_c2c6124ba417"
+        "sig_aa1828d42874"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-06T23:26:30Z",
-      "latestAt": "2026-10-06T23:26:30Z"
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-10T13:29:03Z",
+      "latestAt": "2026-10-10T13:29:03Z"
     },
     {
       "id": "clu_06ef28821361",
@@ -3047,40 +3030,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-10T13:05:58Z",
       "latestAt": "2026-10-10T13:05:58Z"
-    },
-    {
-      "id": "clu_ee92cefefa18",
-      "title": "Apple/macOS silently removed from official Unix registry",
-      "leadId": "sig_6d8c08c19457",
-      "memberIds": [
-        "sig_6d8c08c19457"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-10T10:57:31Z",
-      "latestAt": "2026-10-10T10:57:31Z"
-    },
-    {
-      "id": "clu_3201a5818ec0",
-      "title": "Clinical trial of a prion disease drug candidate begins enrolling participants",
-      "leadId": "sig_e225f316603d",
-      "memberIds": [
-        "sig_e225f316603d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-09T23:53:08Z",
-      "latestAt": "2026-10-09T23:53:08Z"
     },
     {
       "id": "clu_f34bc3cd1e55",
@@ -3180,7 +3129,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-10-09T14:35:42Z",
       "latestAt": "2026-10-09T14:35:42Z"
     },
@@ -3200,6 +3149,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-09T09:43:06Z",
       "latestAt": "2026-10-09T09:43:06Z"
+    },
+    {
+      "id": "clu_8eaeccd9e9a0",
+      "title": "Mxc: Microsoft Execution Containers version 1.0.0",
+      "leadId": "sig_0d06585bc057",
+      "memberIds": [
+        "sig_0d06585bc057"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-10-09T06:52:49Z",
+      "latestAt": "2026-10-09T06:52:49Z"
     },
     {
       "id": "clu_7cb0186380ba",
@@ -3423,6 +3389,23 @@
       "latestAt": "2026-10-07T03:43:14Z"
     },
     {
+      "id": "clu_c1629250141e",
+      "title": "Chernobyl particles reveal unexpectedly stable nuclear fuel after 40 years",
+      "leadId": "sig_f5776c512dc8",
+      "memberIds": [
+        "sig_f5776c512dc8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-07T01:44:59Z",
+      "latestAt": "2026-10-07T01:44:59Z"
+    },
+    {
       "id": "clu_bd320a13dcea",
       "title": "ESP32-C3 Adblock",
       "leadId": "sig_7abe34959799",
@@ -3440,21 +3423,89 @@
       "latestAt": "2026-10-07T01:39:21Z"
     },
     {
-      "id": "clu_1d2b757bbe76",
-      "title": "The role of cat eye narrowing movements in cat–human communication (2020)",
-      "leadId": "sig_dc6b8966cb0c",
+      "id": "clu_eb89ab1791c7",
+      "title": "Weave (YC W25) is hiring ML, AI, product, & design engineers",
+      "leadId": "sig_9e1cda786270",
       "memberIds": [
-        "sig_dc6b8966cb0c"
+        "sig_9e1cda786270"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-10T18:16:19Z",
+      "latestAt": "2026-10-10T18:16:19Z"
+    },
+    {
+      "id": "clu_89a3e1070a33",
+      "title": "Knuth Reward Check",
+      "leadId": "sig_8424dce0c66f",
+      "memberIds": [
+        "sig_8424dce0c66f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-10-06T22:10:59Z",
-      "latestAt": "2026-10-06T22:10:59Z"
+      "firstSeenAt": "2026-10-10T15:47:01Z",
+      "latestAt": "2026-10-10T15:47:01Z"
+    },
+    {
+      "id": "clu_a39db33b1376",
+      "title": "PVX-001: open-source Covid-19 vaccine starts Phase 1 trial",
+      "leadId": "sig_f90050f84f8a",
+      "memberIds": [
+        "sig_f90050f84f8a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-10T15:10:24Z",
+      "latestAt": "2026-10-10T15:10:24Z"
+    },
+    {
+      "id": "clu_a3ea2aad9413",
+      "title": "Tom Brown used GOP ties to broker a $1.25B/month SpaceX compute deal",
+      "leadId": "sig_1e9dd88c3c5b",
+      "memberIds": [
+        "sig_1e9dd88c3c5b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-10-10T15:04:38Z",
+      "latestAt": "2026-10-10T15:04:38Z"
+    },
+    {
+      "id": "clu_458ec42f794f",
+      "title": "FDA may allow some toxic chemicals to be added to food without safety review",
+      "leadId": "sig_84857320a1d0",
+      "memberIds": [
+        "sig_84857320a1d0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-10-10T15:00:36Z",
+      "latestAt": "2026-10-10T15:00:36Z"
     },
     {
       "id": "clu_1d8e5424c92f",
@@ -3678,23 +3729,6 @@
       "latestAt": "2026-10-07T03:16:45Z"
     },
     {
-      "id": "clu_0bba010cc07f",
-      "title": "How Fast is Python 3.15?",
-      "leadId": "sig_efa6b0aed9f1",
-      "memberIds": [
-        "sig_efa6b0aed9f1"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-06T21:52:57Z",
-      "latestAt": "2026-10-06T21:52:57Z"
-    },
-    {
       "id": "clu_d025d0186be3",
       "title": "Atari Falcon",
       "leadId": "sig_ac8b8ede9185",
@@ -3729,6 +3763,23 @@
       "latestAt": "2026-10-09T18:39:47Z"
     },
     {
+      "id": "clu_9a744a0f83b5",
+      "title": "Rampart: Browser native on-device PII radaction",
+      "leadId": "sig_56372b8155f1",
+      "memberIds": [
+        "sig_56372b8155f1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-09T17:52:07Z",
+      "latestAt": "2026-10-09T17:52:07Z"
+    },
+    {
       "id": "clu_7d8bc9df6fbb",
       "title": "OTel-Native by Design – Building Products That Export to Any Observability Stack",
       "leadId": "sig_b88103398bef",
@@ -3744,6 +3795,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-10-09T06:54:45Z",
       "latestAt": "2026-10-09T06:54:45Z"
+    },
+    {
+      "id": "clu_75b3291e1cb0",
+      "title": "Timestamping a Giant Record of the Web",
+      "leadId": "sig_387a0b7db674",
+      "memberIds": [
+        "sig_387a0b7db674"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-09T00:29:01Z",
+      "latestAt": "2026-10-09T00:29:01Z"
     },
     {
       "id": "clu_1ba22f133026",
@@ -3865,28 +3933,11 @@
       "latestAt": "2026-10-07T04:22:04Z"
     },
     {
-      "id": "clu_c1629250141e",
-      "title": "Chernobyl particles reveal unexpectedly stable nuclear fuel after 40 years",
-      "leadId": "sig_f5776c512dc8",
+      "id": "clu_c53d28927bac",
+      "title": "AI Is Throwing a Roadside Picnic",
+      "leadId": "sig_65fb79de01ca",
       "memberIds": [
-        "sig_f5776c512dc8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-07T01:44:59Z",
-      "latestAt": "2026-10-07T01:44:59Z"
-    },
-    {
-      "id": "clu_a3827b8609f0",
-      "title": "I Would Like the Value of My Home to Rise, While My Property Taxes Fall",
-      "leadId": "sig_aa1828d42874",
-      "memberIds": [
-        "sig_aa1828d42874"
+        "sig_65fb79de01ca"
       ],
       "tags": [],
       "sources": [
@@ -3894,9 +3945,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-10T13:29:03Z",
-      "latestAt": "2026-10-10T13:29:03Z"
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-10T16:19:23Z",
+      "latestAt": "2026-10-10T16:19:23Z"
     },
     {
       "id": "clu_c363691f34be",
@@ -3914,6 +3965,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-09T12:26:12Z",
       "latestAt": "2026-10-09T12:26:12Z"
+    },
+    {
+      "id": "clu_0fde275e6211",
+      "title": "Whooping Cranes Learned to Migrate by Following Costumed Pilots",
+      "leadId": "sig_5b8ae16f5223",
+      "memberIds": [
+        "sig_5b8ae16f5223"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-10-09T06:21:36Z",
+      "latestAt": "2026-10-09T06:21:36Z"
     },
     {
       "id": "clu_7a4c330303b7",
@@ -3996,7 +4064,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-07T13:51:11Z",
       "latestAt": "2026-10-07T13:51:11Z"
     },
@@ -4033,40 +4101,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-07T02:22:42Z",
       "latestAt": "2026-10-07T02:22:42Z"
-    },
-    {
-      "id": "clu_ccc32942cd0e",
-      "title": "VECOS – A windows-like operating system for the Vectrex for the UVMC2 [video]",
-      "leadId": "sig_a8e57d6b051b",
-      "memberIds": [
-        "sig_a8e57d6b051b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-06T22:23:04Z",
-      "latestAt": "2026-10-06T22:23:04Z"
-    },
-    {
-      "id": "clu_4852a6991351",
-      "title": "Ask HN: Why is Ask HN only showing me 14 posts?",
-      "leadId": "sig_3a2716c0797b",
-      "memberIds": [
-        "sig_3a2716c0797b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-06T21:37:01Z",
-      "latestAt": "2026-10-06T21:37:01Z"
     },
     {
       "id": "clu_5d3323d0c70d",
@@ -4166,7 +4200,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T01:24:17Z",
       "latestAt": "2026-10-07T01:24:17Z"
     },
@@ -4217,7 +4251,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-07T18:08:38Z",
       "latestAt": "2026-10-07T18:08:38Z"
     },
@@ -4234,7 +4268,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-07T10:24:19Z",
       "latestAt": "2026-10-07T10:24:19Z"
     },
@@ -4256,23 +4290,6 @@
       "latestAt": "2026-10-10T00:38:18Z"
     },
     {
-      "id": "clu_75b3291e1cb0",
-      "title": "Timestamping a Giant Record of the Web",
-      "leadId": "sig_387a0b7db674",
-      "memberIds": [
-        "sig_387a0b7db674"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-09T00:29:01Z",
-      "latestAt": "2026-10-09T00:29:01Z"
-    },
-    {
       "id": "clu_5bd37777516f",
       "title": "As We Become Cameras (2016)",
       "leadId": "sig_ee067073f66b",
@@ -4288,23 +4305,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-07T19:28:52Z",
       "latestAt": "2026-10-07T19:28:52Z"
-    },
-    {
-      "id": "clu_59b2d9ead75c",
-      "title": "The Query Transformation Pipeline",
-      "leadId": "sig_530e18add08c",
-      "memberIds": [
-        "sig_530e18add08c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-06T22:09:14Z",
-      "latestAt": "2026-10-06T22:09:14Z"
     },
     {
       "id": "clu_524356fa6510",
@@ -4336,7 +4336,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-08T17:15:57Z",
       "latestAt": "2026-10-08T17:15:57Z"
     },
