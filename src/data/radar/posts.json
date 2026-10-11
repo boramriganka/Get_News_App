@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-10-11T15:35:21.042Z",
+  "updatedAt": "2026-10-11T18:24:31.884Z",
   "items": [
+    {
+      "id": "post_c43e9d0f57fd",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-11",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter",
+          "url": "https://momo5502.com/posts/2026-10-09-game-decompilation",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Anthropic Bans Cruelty to Claude, Still Won't Say What It Protects",
+          "url": "https://rews.cc/a/anthropic-bans-cruelty-to-claude-still-won-t-say-what-it-pro-bd99f6",
+          "source": "Hacker News"
+        },
+        {
+          "title": "AI agents in a stand-up call",
+          "url": "https://atoll92.github.io/agent-standup",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GameBoy on E-Paper ESP32 at 30FPS [video]",
+          "url": "https://www.youtube.com/watch?v=XiZmM6hwwAU",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Hackers abuse Google Ads, Bing redirects to push Claude ClickFix attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-abuse-google-ads-bing-redirects-to-push-claude-clickfix-attacks",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Sudden drop in Cloudflare bot traffic after strike on Yandex datacenter",
+          "url": "https://radar.cloudflare.com/bots/as13238?dateRange=7d",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 25 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter — 1 source, importance 0.62, on the AI agents beat.",
+            "Anthropic Bans Cruelty to Claude, Still Won't Say What It Protects — 1 source, importance 0.6, on the LLMs beat.",
+            "AI agents in a stand-up call — 1 source, importance 0.59, on the AI agents beat.",
+            "GameBoy on E-Paper ESP32 at 30FPS [video] — 1 source, importance 0.59, on the AI papers beat.",
+            "Hackers abuse Google Ads, Bing redirects to push Claude ClickFix attacks — 1 source, importance 0.57, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter",
+              "url": "https://momo5502.com/posts/2026-10-09-game-decompilation",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic Bans Cruelty to Claude, Still Won't Say What It Protects",
+              "url": "https://rews.cc/a/anthropic-bans-cruelty-to-claude-still-won-t-say-what-it-pro-bd99f6",
+              "source": "Hacker News"
+            },
+            {
+              "title": "AI agents in a stand-up call",
+              "url": "https://atoll92.github.io/agent-standup",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GameBoy on E-Paper ESP32 at 30FPS [video]",
+              "url": "https://www.youtube.com/watch?v=XiZmM6hwwAU",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Hackers abuse Google Ads, Bing redirects to push Claude ClickFix attacks",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-abuse-google-ads-bing-redirects-to-push-claude-clickfix-attacks",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Sudden drop in Cloudflare bot traffic after strike on Yandex datacenter",
+              "url": "https://radar.cloudflare.com/bots/as13238?dateRange=7d",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-11",
+      "createdAt": "2026-10-11T18:24:31.883Z",
+      "publishedAt": "2026-10-11T18:24:31.884Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0ecbb9a8e7e3",
       "type": "signal",
@@ -7289,60 +7402,6 @@
       "digestDate": "2026-10-01",
       "createdAt": "2026-10-01T19:00:09.611Z",
       "publishedAt": "2026-10-01T19:00:09.613Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0457bf980b03",
-      "type": "signal",
-      "title": "Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?",
-          "url": "https://arxiv.org/abs/2609.40335v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Is Weight Tying Still Beneficial for Decoder-Only LLMs in Private Settings Under DP-SGD?",
-              "url": "https://arxiv.org/abs/2609.40335v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a12b644850a6",
-      "createdAt": "2026-10-01T18:49:05.748Z",
-      "publishedAt": "2026-10-01T18:49:05.748Z",
       "autoPublished": true
     }
   ]
