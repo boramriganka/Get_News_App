@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-12T17:47:16.985Z",
+  "updatedAt": "2026-10-12T21:50:30.847Z",
   "items": [
+    {
+      "id": "post_7dc00d36f1b5",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-12",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "AI coding agents generate more code, but not more software",
+          "url": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Muse Wonder now available on AI Gateway",
+          "url": "https://vercel.com/changelog/muse-wonder-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
+          "url": "https://news.ycombinator.com/item?id=50059096",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Reverse engineer anything with agents, from app behavior down to native binaries",
+          "url": "https://github.com/morluto/rea",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: PS2 games statically recompiled to WebAssembly",
+          "url": "https://github.com/snuri00/ps2-web-recomp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Type-safe HTML templating in Zig",
+          "url": "https://lalinsky.com/2026/10/11/type-safe-html-templating-in-zig.html",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "browser",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 44 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, AI coding tools, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding agents generate more code, but not more software — 1 source, importance 0.82, on the AI coding tools, AI agents beat.",
+            "Muse Wonder now available on AI Gateway — 1 source, importance 0.74, on the AI agents beat.",
+            "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents — 1 source, importance 0.61, on the AI agents beat.",
+            "Reverse engineer anything with agents, from app behavior down to native binaries — 1 source, importance 0.6, on the AI agents beat.",
+            "Show HN: PS2 games statically recompiled to WebAssembly — 1 source, importance 0.59, on the Browser internals beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI coding agents generate more code, but not more software",
+              "url": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Muse Wonder now available on AI Gateway",
+              "url": "https://vercel.com/changelog/muse-wonder-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
+              "url": "https://news.ycombinator.com/item?id=50059096",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Reverse engineer anything with agents, from app behavior down to native binaries",
+              "url": "https://github.com/morluto/rea",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: PS2 games statically recompiled to WebAssembly",
+              "url": "https://github.com/snuri00/ps2-web-recomp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Type-safe HTML templating in Zig",
+              "url": "https://lalinsky.com/2026/10/11/type-safe-html-templating-in-zig.html",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-12",
+      "createdAt": "2026-10-12T21:50:30.846Z",
+      "publishedAt": "2026-10-12T21:50:30.847Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b956b1afdd25",
       "type": "signal",
@@ -7313,60 +7427,6 @@
       "clusterId": "clu_e0a47d789707",
       "createdAt": "2026-10-02T02:10:19.596Z",
       "publishedAt": "2026-10-02T02:10:19.597Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2d272c20b6e5",
-      "type": "signal",
-      "title": "DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents",
-          "url": "https://arxiv.org/abs/2609.40306v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DynaHarness: A Dynamic Physical Harness for Self-Evolving Robot Agents",
-              "url": "https://arxiv.org/abs/2609.40306v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5455b151cd57",
-      "createdAt": "2026-10-02T02:10:19.591Z",
-      "publishedAt": "2026-10-02T02:10:19.592Z",
       "autoPublished": true
     }
   ]
