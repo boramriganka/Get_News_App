@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-13T15:53:25.231Z",
+  "updatedAt": "2026-10-13T19:56:14.694Z",
   "items": [
+    {
+      "id": "post_da5a0a5b4115",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-13",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Gemini 4 Argon now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-4-argon-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Vue v3.5.44",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.5.44",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Janas: Run LLMs larger than RAM by streaming experts from SSD",
+          "url": "https://github.com/prabanta-dev/janas",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Gemini 4 Argon",
+          "url": "https://deepmind.google/models/gemini",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT-6 Astra Helped Me Jailbreak My Kindle",
+          "url": "https://nirajrajgor.com/blog/kindle-photo-frame-with-ai",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: SolidCraft – Open-Source Parametric CAD in Rust (With MCP Support)",
+          "url": "https://github.com/bherbruck/solidcraft",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers",
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 37 signals from 3 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Gemini 4 Argon now available on AI Gateway — 1 source, importance 0.93, on the LLMs, AI agents beat.",
+            "Vue v3.5.44 — 1 source, importance 0.79, on the Vue beat.",
+            "Janas: Run LLMs larger than RAM by streaming experts from SSD — 1 source, importance 0.64, on the LLMs beat.",
+            "Gemini 4 Argon — 1 source, importance 0.62, on the LLMs beat.",
+            "GPT-6 Astra Helped Me Jailbreak My Kindle — 1 source, importance 0.62, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Gemini 4 Argon now available on AI Gateway",
+              "url": "https://vercel.com/changelog/gemini-4-argon-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Vue v3.5.44",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.5.44",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Janas: Run LLMs larger than RAM by streaming experts from SSD",
+              "url": "https://github.com/prabanta-dev/janas",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Gemini 4 Argon",
+              "url": "https://deepmind.google/models/gemini",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT-6 Astra Helped Me Jailbreak My Kindle",
+              "url": "https://nirajrajgor.com/blog/kindle-photo-frame-with-ai",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: SolidCraft – Open-Source Parametric CAD in Rust (With MCP Support)",
+              "url": "https://github.com/bherbruck/solidcraft",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-13",
+      "createdAt": "2026-10-13T19:56:14.693Z",
+      "publishedAt": "2026-10-13T19:56:14.694Z",
+      "autoPublished": true
+    },
     {
       "id": "post_fdb7daf70c7c",
       "type": "signal",
@@ -7344,60 +7458,6 @@
       "clusterId": "clu_c7afec9dbeff",
       "createdAt": "2026-10-02T21:17:15.424Z",
       "publishedAt": "2026-10-02T21:17:15.425Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a2fa0f5985c8",
-      "type": "signal",
-      "title": "Trust the Direction, Search the Step: Zero-and-First-Order Methods for LLM Fine-Tuning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Trust the Direction, Search the Step: Zero-and-First-Order Methods for LLM Fine-Tuning",
-          "url": "https://arxiv.org/abs/2610.02190v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Trust the Direction, Search the Step: Zero-and-First-Order Methods for LLM Fine-Tuning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Trust the Direction, Search the Step: Zero-and-First-Order Methods for LLM Fine-Tuning",
-              "url": "https://arxiv.org/abs/2610.02190v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_10c47e8f1b9f",
-      "createdAt": "2026-10-02T21:17:15.419Z",
-      "publishedAt": "2026-10-02T21:17:15.420Z",
       "autoPublished": true
     }
   ]
