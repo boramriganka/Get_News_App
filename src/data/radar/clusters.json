@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-13T01:29:32.801Z",
+  "updatedAt": "2026-10-13T08:25:38.730Z",
   "items": [
     {
       "id": "clu_06c64acbf5fc",
@@ -163,6 +163,25 @@
       "latestAt": "2026-10-09T15:26:33Z"
     },
     {
+      "id": "clu_9cf1672db7f8",
+      "title": "Vue v3.5.44",
+      "leadId": "sig_787e1042ebd0",
+      "memberIds": [
+        "sig_787e1042ebd0"
+      ],
+      "tags": [
+        "vue"
+      ],
+      "sources": [
+        "rel-vue"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-10-13T07:43:25.000Z",
+      "latestAt": "2026-10-13T07:43:25.000Z"
+    },
+    {
       "id": "clu_67e281a3003f",
       "title": "Vue v3.6.0-rc.11",
       "leadId": "sig_fd90870cc5b8",
@@ -216,7 +235,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.57,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-12T00:00:00.000Z",
       "latestAt": "2026-10-12T00:00:00.000Z"
     },
@@ -254,7 +273,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-09T04:00:00.000Z",
       "latestAt": "2026-10-09T04:00:00.000Z"
     },
@@ -715,6 +734,44 @@
       "latestAt": "2026-10-09T13:03:48Z"
     },
     {
+      "id": "clu_64d5c24f2151",
+      "title": "Janas: Run LLMs larger than RAM by streaming experts from SSD",
+      "leadId": "sig_9ca2bcd34e54",
+      "memberIds": [
+        "sig_9ca2bcd34e54"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-12T22:05:43Z",
+      "latestAt": "2026-10-12T22:05:43Z"
+    },
+    {
+      "id": "clu_70661e754961",
+      "title": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
+      "leadId": "sig_1a36455d359d",
+      "memberIds": [
+        "sig_1a36455d359d"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-12T16:46:34Z",
+      "latestAt": "2026-10-12T16:46:34Z"
+    },
+    {
       "id": "clu_5f28639bf900",
       "title": "500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter",
       "leadId": "sig_821afa65ec96",
@@ -753,23 +810,23 @@
       "latestAt": "2026-10-12T23:07:25Z"
     },
     {
-      "id": "clu_70661e754961",
-      "title": "Launch HN: Agent37 (YC F26) – Low-cost agent sandboxes for running agents",
-      "leadId": "sig_1a36455d359d",
+      "id": "clu_cb561482408e",
+      "title": "Show HN: Atticus – Hold-to-talk voice assistant for macOS that runs on Claude -p",
+      "leadId": "sig_ce7cbe0fa785",
       "memberIds": [
-        "sig_1a36455d359d"
+        "sig_ce7cbe0fa785"
       ],
       "tags": [
-        "agents"
+        "llm"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-12T16:46:34Z",
-      "latestAt": "2026-10-12T16:46:34Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-12T00:15:12Z",
+      "latestAt": "2026-10-12T00:15:12Z"
     },
     {
       "id": "clu_f770943f0ce6",
@@ -791,23 +848,42 @@
       "latestAt": "2026-10-09T14:56:13Z"
     },
     {
-      "id": "clu_cb561482408e",
-      "title": "Show HN: Atticus – Hold-to-talk voice assistant for macOS that runs on Claude -p",
-      "leadId": "sig_ce7cbe0fa785",
+      "id": "clu_c7791ba6263f",
+      "title": "Show HN: SolidCraft – Open-Source Parametric CAD in Rust (With MCP Support)",
+      "leadId": "sig_68185f838dbf",
       "memberIds": [
-        "sig_ce7cbe0fa785"
+        "sig_68185f838dbf"
       ],
       "tags": [
-        "llm"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-12T00:15:12Z",
-      "latestAt": "2026-10-12T00:15:12Z"
+      "novelty": 0.77,
+      "firstSeenAt": "2026-10-13T00:11:04Z",
+      "latestAt": "2026-10-13T00:11:04Z"
+    },
+    {
+      "id": "clu_370d649a86ab",
+      "title": "Show HN: An experimental pattern-first DAW that supports MCP",
+      "leadId": "sig_8a465f85258e",
+      "memberIds": [
+        "sig_8a465f85258e"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-12T23:21:12Z",
+      "latestAt": "2026-10-12T23:21:12Z"
     },
     {
       "id": "clu_1f95882c7f43",
@@ -867,23 +943,23 @@
       "latestAt": "2026-10-11T00:08:31Z"
     },
     {
-      "id": "clu_64d5c24f2151",
-      "title": "Janas: Run LLMs larger than RAM by streaming experts from SSD",
-      "leadId": "sig_9ca2bcd34e54",
+      "id": "clu_f32605d451df",
+      "title": "Making big downloads resumable in Firefox",
+      "leadId": "sig_91172d3fd9e4",
       "memberIds": [
-        "sig_9ca2bcd34e54"
+        "sig_91172d3fd9e4"
       ],
       "tags": [
-        "llm"
+        "browser"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-12T22:05:43Z",
-      "latestAt": "2026-10-12T22:05:43Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-12T19:36:02Z",
+      "latestAt": "2026-10-12T19:36:02Z"
     },
     {
       "id": "clu_6709fd90e606",
@@ -962,44 +1038,6 @@
       "latestAt": "2026-10-10T02:13:44Z"
     },
     {
-      "id": "clu_d18173bcb69c",
-      "title": "Show HN: Edi Life OS – self-hosted life dashboard with an MCP server for AI",
-      "leadId": "sig_bc645e50c62e",
-      "memberIds": [
-        "sig_bc645e50c62e"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-09T00:02:19Z",
-      "latestAt": "2026-10-09T00:02:19Z"
-    },
-    {
-      "id": "clu_370d649a86ab",
-      "title": "Show HN: An experimental pattern-first DAW that supports MCP",
-      "leadId": "sig_8a465f85258e",
-      "memberIds": [
-        "sig_8a465f85258e"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.58,
-      "novelty": 0.79,
-      "firstSeenAt": "2026-10-12T23:21:12Z",
-      "latestAt": "2026-10-12T23:21:12Z"
-    },
-    {
       "id": "clu_48008f3caa7d",
       "title": "Show HN: Plimsoll, a self-hosted sandbox for code your AI agent writes",
       "leadId": "sig_b1802d1de5ce",
@@ -1014,7 +1052,7 @@
       ],
       "size": 1,
       "importance": 0.58,
-      "novelty": 0.73,
+      "novelty": 0.79,
       "firstSeenAt": "2026-10-11T23:47:59Z",
       "latestAt": "2026-10-11T23:47:59Z"
     },
@@ -1036,25 +1074,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-10-09T23:06:25Z",
       "latestAt": "2026-10-09T23:06:25Z"
-    },
-    {
-      "id": "clu_f32605d451df",
-      "title": "Making big downloads resumable in Firefox",
-      "leadId": "sig_91172d3fd9e4",
-      "memberIds": [
-        "sig_91172d3fd9e4"
-      ],
-      "tags": [
-        "browser"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-12T19:36:02Z",
-      "latestAt": "2026-10-12T19:36:02Z"
     },
     {
       "id": "clu_43bb913fbf39",
@@ -1150,40 +1169,6 @@
       "latestAt": "2026-10-09T18:00:00.000Z"
     },
     {
-      "id": "clu_d25ead058a84",
-      "title": "Liquid AI's d1 is available on AI Gateway",
-      "leadId": "sig_8bbfde4eec66",
-      "memberIds": [
-        "sig_8bbfde4eec66"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-09T00:00:00.000Z",
-      "latestAt": "2026-10-09T00:00:00.000Z"
-    },
-    {
-      "id": "clu_6eaea4af9578",
-      "title": "Microsoft Decision-1 now available on AI Gateway",
-      "leadId": "sig_84f0e3fa3584",
-      "memberIds": [
-        "sig_84f0e3fa3584"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-09T00:00:00.000Z",
-      "latestAt": "2026-10-09T00:00:00.000Z"
-    },
-    {
       "id": "clu_84a723d2e4ec",
       "title": "Triple-A Minesweeper",
       "leadId": "sig_6b2cafd968c1",
@@ -1218,6 +1203,23 @@
       "latestAt": "2026-10-09T09:21:48Z"
     },
     {
+      "id": "clu_42452e44f8ca",
+      "title": "Codex CLI installs a persistent, self-updating background daemon by default",
+      "leadId": "sig_6001ee7ed96b",
+      "memberIds": [
+        "sig_6001ee7ed96b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-12T18:29:04Z",
+      "latestAt": "2026-10-12T18:29:04Z"
+    },
+    {
       "id": "clu_84d5adf1c65a",
       "title": "Muse Wonder",
       "leadId": "sig_31ba1e7c3abd",
@@ -1233,6 +1235,57 @@
       "novelty": 0.6,
       "firstSeenAt": "2026-10-12T16:48:01Z",
       "latestAt": "2026-10-12T16:48:01Z"
+    },
+    {
+      "id": "clu_7c1f7f28e8bc",
+      "title": "A Modern Web App in C",
+      "leadId": "sig_4aaf92f254c0",
+      "memberIds": [
+        "sig_4aaf92f254c0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-12T16:13:10Z",
+      "latestAt": "2026-10-12T16:13:10Z"
+    },
+    {
+      "id": "clu_022bfeca1080",
+      "title": "GLM-Legal",
+      "leadId": "sig_b6603a0a4aa6",
+      "memberIds": [
+        "sig_b6603a0a4aa6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-12T16:11:45Z",
+      "latestAt": "2026-10-12T16:11:45Z"
+    },
+    {
+      "id": "clu_24bd648e712c",
+      "title": "Hackers activate automatic defrosting accross European supermarket fridges",
+      "leadId": "sig_ca43aef1e636",
+      "memberIds": [
+        "sig_ca43aef1e636"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-10-12T12:16:42Z",
+      "latestAt": "2026-10-12T12:16:42Z"
     },
     {
       "id": "clu_ff0238a4015c",
@@ -1371,11 +1424,11 @@
       "latestAt": "2026-10-09T13:12:47Z"
     },
     {
-      "id": "clu_42452e44f8ca",
-      "title": "Codex CLI installs a persistent, self-updating background daemon by default",
-      "leadId": "sig_6001ee7ed96b",
+      "id": "clu_44af3c748403",
+      "title": "AI is a tool and using it well takes skill",
+      "leadId": "sig_9202dbf6eedd",
       "memberIds": [
-        "sig_6001ee7ed96b"
+        "sig_9202dbf6eedd"
       ],
       "tags": [],
       "sources": [
@@ -1383,16 +1436,16 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-12T18:29:04Z",
-      "latestAt": "2026-10-12T18:29:04Z"
+      "novelty": 0.71,
+      "firstSeenAt": "2026-10-12T21:40:18Z",
+      "latestAt": "2026-10-12T21:40:18Z"
     },
     {
-      "id": "clu_7c1f7f28e8bc",
-      "title": "A Modern Web App in C",
-      "leadId": "sig_4aaf92f254c0",
+      "id": "clu_3a9886a0071b",
+      "title": "Turn a WiFi 7 Router into a 320Msps Software Defined Radio Receiver",
+      "leadId": "sig_d268e81a3a1d",
       "memberIds": [
-        "sig_4aaf92f254c0"
+        "sig_d268e81a3a1d"
       ],
       "tags": [],
       "sources": [
@@ -1400,16 +1453,16 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-10-12T16:13:10Z",
-      "latestAt": "2026-10-12T16:13:10Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-12T12:41:58Z",
+      "latestAt": "2026-10-12T12:41:58Z"
     },
     {
-      "id": "clu_022bfeca1080",
-      "title": "GLM-Legal",
-      "leadId": "sig_b6603a0a4aa6",
+      "id": "clu_1fb718ee004e",
+      "title": "Citroen revives the 2CV for an electric age",
+      "leadId": "sig_a9f16f38cad6",
       "memberIds": [
-        "sig_b6603a0a4aa6"
+        "sig_a9f16f38cad6"
       ],
       "tags": [],
       "sources": [
@@ -1418,25 +1471,8 @@
       "size": 1,
       "importance": 0.34,
       "novelty": 1,
-      "firstSeenAt": "2026-10-12T16:11:45Z",
-      "latestAt": "2026-10-12T16:11:45Z"
-    },
-    {
-      "id": "clu_24bd648e712c",
-      "title": "Hackers activate automatic defrosting accross European supermarket fridges",
-      "leadId": "sig_ca43aef1e636",
-      "memberIds": [
-        "sig_ca43aef1e636"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-10-12T12:16:42Z",
-      "latestAt": "2026-10-12T12:16:42Z"
+      "firstSeenAt": "2026-10-12T12:09:09Z",
+      "latestAt": "2026-10-12T12:09:09Z"
     },
     {
       "id": "clu_5bfbf508a737",
@@ -1706,7 +1742,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-09T17:02:31Z",
       "latestAt": "2026-10-09T17:02:31Z"
     },
@@ -1727,23 +1763,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-09T09:05:40Z",
       "latestAt": "2026-10-09T10:12:11Z"
-    },
-    {
-      "id": "clu_44af3c748403",
-      "title": "AI is a tool and using it well takes skill",
-      "leadId": "sig_9202dbf6eedd",
-      "memberIds": [
-        "sig_9202dbf6eedd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.71,
-      "firstSeenAt": "2026-10-12T21:40:18Z",
-      "latestAt": "2026-10-12T21:40:18Z"
     },
     {
       "id": "clu_3b67ce37344f",
@@ -1780,11 +1799,11 @@
       "latestAt": "2026-10-12T16:54:08Z"
     },
     {
-      "id": "clu_3a9886a0071b",
-      "title": "Turn a WiFi 7 Router into a 320Msps Software Defined Radio Receiver",
-      "leadId": "sig_d268e81a3a1d",
+      "id": "clu_c89f2bdfc886",
+      "title": "I Found a $90k Remote Code Execution Vulnerability in Google",
+      "leadId": "sig_3cbe75ba0f77",
       "memberIds": [
-        "sig_d268e81a3a1d"
+        "sig_3cbe75ba0f77"
       ],
       "tags": [],
       "sources": [
@@ -1792,26 +1811,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-12T12:41:58Z",
-      "latestAt": "2026-10-12T12:41:58Z"
-    },
-    {
-      "id": "clu_1fb718ee004e",
-      "title": "Citroen revives the 2CV for an electric age",
-      "leadId": "sig_a9f16f38cad6",
-      "memberIds": [
-        "sig_a9f16f38cad6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-12T12:09:09Z",
-      "latestAt": "2026-10-12T12:09:09Z"
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-12T07:28:53Z",
+      "latestAt": "2026-10-12T07:28:53Z"
     },
     {
       "id": "clu_1dce8ec77ae9",
@@ -1863,6 +1865,23 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-10-11T12:13:13Z",
       "latestAt": "2026-10-11T12:13:13Z"
+    },
+    {
+      "id": "clu_2d287a8de408",
+      "title": "The baffling intelligence of a single cell (2024)",
+      "leadId": "sig_0fd1ce199ac5",
+      "memberIds": [
+        "sig_0fd1ce199ac5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-11T11:02:30Z",
+      "latestAt": "2026-10-11T11:02:30Z"
     },
     {
       "id": "clu_d865cce1a3d3",
@@ -2047,7 +2066,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-09T10:00:26Z",
       "latestAt": "2026-10-09T10:00:26Z"
     },
@@ -2103,6 +2122,40 @@
       "latestAt": "2026-10-09T03:08:05Z"
     },
     {
+      "id": "clu_d371eeef8cf4",
+      "title": "AI models can provably hide arbitrary capabilities",
+      "leadId": "sig_224c102190be",
+      "memberIds": [
+        "sig_224c102190be"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0,
+      "firstSeenAt": "2026-10-13T02:07:08Z",
+      "latestAt": "2026-10-13T02:07:08Z"
+    },
+    {
+      "id": "clu_d903da0de155",
+      "title": "Blood cells from 80-year-old donor become stem cells with molecular age under 20",
+      "leadId": "sig_9eb6e50af8e4",
+      "memberIds": [
+        "sig_9eb6e50af8e4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-12T23:34:22Z",
+      "latestAt": "2026-10-12T23:34:22Z"
+    },
+    {
       "id": "clu_a4c51144858b",
       "title": "RJ Mitte has died",
       "leadId": "sig_271c8f22cf1d",
@@ -2118,6 +2171,57 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-12T22:15:29Z",
       "latestAt": "2026-10-12T22:15:29Z"
+    },
+    {
+      "id": "clu_c54739d45e65",
+      "title": "Phreak.ing – Internet Phone Switch",
+      "leadId": "sig_0e42b9639860",
+      "memberIds": [
+        "sig_0e42b9639860"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-12T21:39:32Z",
+      "latestAt": "2026-10-12T21:39:32Z"
+    },
+    {
+      "id": "clu_15a23d8a9560",
+      "title": "Intel D270 GPU AI Accelerator–Up to 480 GB LPDDR5X",
+      "leadId": "sig_657a150f08e4",
+      "memberIds": [
+        "sig_657a150f08e4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-12T21:35:35Z",
+      "latestAt": "2026-10-12T21:35:35Z"
+    },
+    {
+      "id": "clu_0c61888a7bf7",
+      "title": "Who Is Vfmaddrnd231pd?",
+      "leadId": "sig_f605e50c377f",
+      "memberIds": [
+        "sig_f605e50c377f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-12T21:12:43Z",
+      "latestAt": "2026-10-12T21:12:43Z"
     },
     {
       "id": "clu_79b7030c3eb1",
@@ -2137,6 +2241,23 @@
       "latestAt": "2026-10-12T15:16:45Z"
     },
     {
+      "id": "clu_4bb6098a845b",
+      "title": "Solar panels that plug into your wall",
+      "leadId": "sig_fa3eb4d480ab",
+      "memberIds": [
+        "sig_fa3eb4d480ab"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-12T14:19:04Z",
+      "latestAt": "2026-10-12T14:19:04Z"
+    },
+    {
       "id": "clu_c60058cf1e82",
       "title": "Incident with Actions, Pull Requests and Issues",
       "leadId": "sig_d2c8da485349",
@@ -2152,23 +2273,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-10-12T12:23:51Z",
       "latestAt": "2026-10-12T12:23:51Z"
-    },
-    {
-      "id": "clu_c89f2bdfc886",
-      "title": "I Found a $90k Remote Code Execution Vulnerability in Google",
-      "leadId": "sig_3cbe75ba0f77",
-      "memberIds": [
-        "sig_3cbe75ba0f77"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-10-12T07:28:53Z",
-      "latestAt": "2026-10-12T07:28:53Z"
     },
     {
       "id": "clu_78c2f72c8c3d",
@@ -2557,33 +2661,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.87,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-09T05:22:58Z",
       "latestAt": "2026-10-09T05:22:58Z"
     },
     {
-      "id": "clu_3547118d5eca",
-      "title": "OpenAI, the Partition Principle, and Mathematics",
-      "leadId": "sig_dfc861ef0f35",
+      "id": "clu_bfa657a5c01e",
+      "title": "A look at the math that OpenAI claims computes faster Fourier transforms",
+      "leadId": "sig_411a156b713b",
       "memberIds": [
-        "sig_dfc861ef0f35"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-08T23:29:43Z",
-      "latestAt": "2026-10-08T23:29:43Z"
-    },
-    {
-      "id": "clu_d903da0de155",
-      "title": "Blood cells from 80-year-old donor become stem cells with molecular age under 20",
-      "leadId": "sig_9eb6e50af8e4",
-      "memberIds": [
-        "sig_9eb6e50af8e4"
+        "sig_411a156b713b"
       ],
       "tags": [],
       "sources": [
@@ -2591,16 +2678,16 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-12T23:34:22Z",
-      "latestAt": "2026-10-12T23:34:22Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-13T02:46:43Z",
+      "latestAt": "2026-10-13T02:46:43Z"
     },
     {
-      "id": "clu_0c61888a7bf7",
-      "title": "Who Is Vfmaddrnd231pd?",
-      "leadId": "sig_f605e50c377f",
+      "id": "clu_eb99d01dc4af",
+      "title": "Writing a Demoscene Intro for the ZX Spectrum",
+      "leadId": "sig_5b14c033e9f5",
       "memberIds": [
-        "sig_f605e50c377f"
+        "sig_5b14c033e9f5"
       ],
       "tags": [],
       "sources": [
@@ -2609,8 +2696,8 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-10-12T21:12:43Z",
-      "latestAt": "2026-10-12T21:12:43Z"
+      "firstSeenAt": "2026-10-12T19:40:00Z",
+      "latestAt": "2026-10-12T19:40:00Z"
     },
     {
       "id": "clu_9d5e3f918fd0",
@@ -2645,23 +2732,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-10-12T15:08:53Z",
       "latestAt": "2026-10-12T15:08:53Z"
-    },
-    {
-      "id": "clu_4bb6098a845b",
-      "title": "Solar panels that plug into your wall",
-      "leadId": "sig_fa3eb4d480ab",
-      "memberIds": [
-        "sig_fa3eb4d480ab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-12T14:19:04Z",
-      "latestAt": "2026-10-12T14:19:04Z"
     },
     {
       "id": "clu_01544fd32e88",
@@ -2987,11 +3057,11 @@
       "latestAt": "2026-10-09T02:02:53Z"
     },
     {
-      "id": "clu_c54739d45e65",
-      "title": "Phreak.ing – Internet Phone Switch",
-      "leadId": "sig_0e42b9639860",
+      "id": "clu_b5010fc45307",
+      "title": "Denmark set to allow return of 'physical force' in school",
+      "leadId": "sig_ae3662c88c96",
       "memberIds": [
-        "sig_0e42b9639860"
+        "sig_ae3662c88c96"
       ],
       "tags": [],
       "sources": [
@@ -2999,16 +3069,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-12T21:39:32Z",
-      "latestAt": "2026-10-12T21:39:32Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-10-13T06:27:03Z",
+      "latestAt": "2026-10-13T06:27:03Z"
     },
     {
-      "id": "clu_15a23d8a9560",
-      "title": "Intel D270 GPU AI Accelerator–Up to 480 GB LPDDR5X",
-      "leadId": "sig_657a150f08e4",
+      "id": "clu_72e1d5763e60",
+      "title": "Show HN: Brickbrag – A multiplayer brick-building world in the browser",
+      "leadId": "sig_7bfe3958883c",
       "memberIds": [
-        "sig_657a150f08e4"
+        "sig_7bfe3958883c"
       ],
       "tags": [],
       "sources": [
@@ -3016,26 +3086,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-12T21:35:35Z",
-      "latestAt": "2026-10-12T21:35:35Z"
-    },
-    {
-      "id": "clu_eb99d01dc4af",
-      "title": "Writing a Demoscene Intro for the ZX Spectrum",
-      "leadId": "sig_5b14c033e9f5",
-      "memberIds": [
-        "sig_5b14c033e9f5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-12T19:40:00Z",
-      "latestAt": "2026-10-12T19:40:00Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-10-12T21:03:36Z",
+      "latestAt": "2026-10-12T21:03:36Z"
     },
     {
       "id": "clu_5adee49a69fc",
@@ -3155,6 +3208,23 @@
       "novelty": 0.78,
       "firstSeenAt": "2026-10-11T22:22:10Z",
       "latestAt": "2026-10-11T22:22:10Z"
+    },
+    {
+      "id": "clu_bd74d001d5e3",
+      "title": "Auto Research: Integer multiplication below n log n",
+      "leadId": "sig_ee04c7081020",
+      "memberIds": [
+        "sig_ee04c7081020"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-11T20:48:30Z",
+      "latestAt": "2026-10-11T20:48:30Z"
     },
     {
       "id": "clu_851e99abfa64",
@@ -3340,7 +3410,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.75,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-09T21:25:09Z",
       "latestAt": "2026-10-09T21:25:09Z"
     },
@@ -3391,7 +3461,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-09T15:18:59Z",
       "latestAt": "2026-10-09T15:18:59Z"
     },
@@ -3510,7 +3580,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-10-09T03:58:16Z",
       "latestAt": "2026-10-09T03:58:16Z"
     },
@@ -3782,7 +3852,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-09T06:54:45Z",
       "latestAt": "2026-10-09T06:54:45Z"
     },
@@ -3802,23 +3872,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-09T00:29:01Z",
       "latestAt": "2026-10-09T00:29:01Z"
-    },
-    {
-      "id": "clu_72e1d5763e60",
-      "title": "Show HN: Brickbrag – A multiplayer brick-building world in the browser",
-      "leadId": "sig_7bfe3958883c",
-      "memberIds": [
-        "sig_7bfe3958883c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-10-12T21:03:36Z",
-      "latestAt": "2026-10-12T21:03:36Z"
     },
     {
       "id": "clu_b9f32a0922fa",
@@ -3870,23 +3923,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-10-11T17:56:13Z",
       "latestAt": "2026-10-11T17:56:13Z"
-    },
-    {
-      "id": "clu_2d287a8de408",
-      "title": "The baffling intelligence of a single cell (2024)",
-      "leadId": "sig_0fd1ce199ac5",
-      "memberIds": [
-        "sig_0fd1ce199ac5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-11T11:02:30Z",
-      "latestAt": "2026-10-11T11:02:30Z"
     },
     {
       "id": "clu_b6c2e883b5d1",
@@ -3989,23 +4025,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-09T12:26:12Z",
       "latestAt": "2026-10-09T12:26:12Z"
-    },
-    {
-      "id": "clu_7a4c330303b7",
-      "title": "Show HN: SVG Spark – 10 client-side SVG design and dev tools",
-      "leadId": "sig_a9e1b223ddb8",
-      "memberIds": [
-        "sig_a9e1b223ddb8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-08T23:32:49Z",
-      "latestAt": "2026-10-08T23:32:49Z"
     },
     {
       "id": "clu_7ec7c525922c",
@@ -4227,23 +4246,6 @@
       "novelty": 0.77,
       "firstSeenAt": "2026-10-09T06:40:14Z",
       "latestAt": "2026-10-09T06:40:14Z"
-    },
-    {
-      "id": "clu_bd74d001d5e3",
-      "title": "Auto Research: Integer multiplication below n log n",
-      "leadId": "sig_ee04c7081020",
-      "memberIds": [
-        "sig_ee04c7081020"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-11T20:48:30Z",
-      "latestAt": "2026-10-11T20:48:30Z"
     },
     {
       "id": "clu_51c09992ba5a",
