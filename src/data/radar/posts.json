@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-14T17:02:55.817Z",
+  "updatedAt": "2026-10-14T18:09:12.412Z",
   "items": [
+    {
+      "id": "post_ccf07f166935",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-14",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Node.js 2026-10-14, Version 26.12.0 (Current), @richardlau",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.12.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Node.js 2026-10-14, Version 24.22.0 'Krypton' (LTS), @richardlau prepared by @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v24.22.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "TV4 postpones show after AI agent erases edited material",
+          "url": "https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Is 'Attention' the Essence of Intelligence?",
+          "url": "https://www.quantamagazine.org/is-attention-the-essence-of-intelligence-20261012",
+          "source": "Hacker News"
+        },
+        {
+          "title": "What agents mean for Rust (and vice versa)",
+          "url": "https://smallcultfollowing.com/babysteps/blog/2026/10/14/agentic-dev-and-rust",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Parsimony – an open-source benchmark for how much code AI models add",
+          "url": "https://parsimony.lasu.dev/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "browser",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 37 signals from 2 sources in the last 24 hours. The strongest activity sits on the Browser internals, JavaScript, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Node.js 2026-10-14, Version 26.12.0 (Current), @richardlau — 1 source, importance 0.98, on the JavaScript, Browser internals beat.",
+            "Node.js 2026-10-14, Version 24.22.0 'Krypton' (LTS), @richardlau prepared by @aduh95 — 1 source, importance 0.76, on the JavaScript beat.",
+            "TV4 postpones show after AI agent erases edited material — 1 source, importance 0.62, on the AI agents beat.",
+            "Is 'Attention' the Essence of Intelligence? — 1 source, importance 0.59, on the AI papers beat.",
+            "What agents mean for Rust (and vice versa) — 1 source, importance 0.58, on the AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-10-14, Version 26.12.0 (Current), @richardlau",
+              "url": "https://github.com/nodejs/node/releases/tag/v26.12.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Node.js 2026-10-14, Version 24.22.0 'Krypton' (LTS), @richardlau prepared by @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v24.22.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "TV4 postpones show after AI agent erases edited material",
+              "url": "https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Is 'Attention' the Essence of Intelligence?",
+              "url": "https://www.quantamagazine.org/is-attention-the-essence-of-intelligence-20261012",
+              "source": "Hacker News"
+            },
+            {
+              "title": "What agents mean for Rust (and vice versa)",
+              "url": "https://smallcultfollowing.com/babysteps/blog/2026/10/14/agentic-dev-and-rust",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Parsimony – an open-source benchmark for how much code AI models add",
+              "url": "https://parsimony.lasu.dev/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-14",
+      "createdAt": "2026-10-14T18:09:12.405Z",
+      "publishedAt": "2026-10-14T18:09:12.411Z",
+      "autoPublished": true
+    },
     {
       "id": "post_391f3059749a",
       "type": "signal",
@@ -7390,67 +7504,6 @@
       "clusterId": "clu_ea6352485b18",
       "createdAt": "2026-10-03T21:08:30.818Z",
       "publishedAt": "2026-10-03T21:08:30.818Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4b1d18f5ffc1",
-      "type": "signal",
-      "title": "From the creator of Redis; run LLM locally with ds4",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "From the creator of Redis; run LLM locally with ds4",
-          "url": "https://dwarfstar.sh/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: From the creator of Redis; run LLM locally with ds4",
-          "url": "https://news.ycombinator.com/item?id=49936575",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “From the creator of Redis; run LLM locally with ds4”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (318 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "From the creator of Redis; run LLM locally with ds4",
-              "url": "https://dwarfstar.sh/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: From the creator of Redis; run LLM locally with ds4",
-              "url": "https://news.ycombinator.com/item?id=49936575",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_437a007b9625",
-      "createdAt": "2026-10-03T21:08:30.814Z",
-      "publishedAt": "2026-10-03T21:08:30.815Z",
       "autoPublished": true
     }
   ]
