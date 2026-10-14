@@ -1,6 +1,170 @@
 {
-  "updatedAt": "2026-10-14T18:09:12.412Z",
+  "updatedAt": "2026-10-14T20:37:18.864Z",
   "items": [
+    {
+      "id": "post_1730fb53273b",
+      "type": "signal",
+      "title": "Read the Room Before Your Model Generates",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Read the Room Before Your Model Generates",
+          "url": "https://arxiv.org/abs/2610.18820v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Read the Room Before Your Model Generates”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Read the Room Before Your Model Generates",
+              "url": "https://arxiv.org/abs/2610.18820v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_26e52b3aa769",
+      "createdAt": "2026-10-14T20:37:18.864Z",
+      "publishedAt": "2026-10-14T20:37:18.864Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_087ff47f78fc",
+      "type": "signal",
+      "title": "Joint Neural Posterior Estimation and Model Selection for Chemical Reaction Networks",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Joint Neural Posterior Estimation and Model Selection for Chemical Reaction Networks",
+          "url": "https://arxiv.org/abs/2610.18825v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Joint Neural Posterior Estimation and Model Selection for Chemical Reaction Networks”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Joint Neural Posterior Estimation and Model Selection for Chemical Reaction Networks",
+              "url": "https://arxiv.org/abs/2610.18825v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_18428edd46d8",
+      "createdAt": "2026-10-14T20:37:18.863Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"election\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_6b29a124ed39",
+      "type": "signal",
+      "title": "Nemotron 3.5 Lightning now available on AI Gateway for free",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Nemotron 3.5 Lightning now available on AI Gateway for free",
+          "url": "https://vercel.com/changelog/nemotron-3-5-lightning-now-available-on-ai-gateway-for-free",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Nemotron 3.5 Lightning now available on AI Gateway for free”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Nemotron 3.5 Lightning now available on AI Gateway for free",
+              "url": "https://vercel.com/changelog/nemotron-3-5-lightning-now-available-on-ai-gateway-for-free",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3f52501284bc",
+      "createdAt": "2026-10-14T20:37:18.858Z",
+      "publishedAt": "2026-10-14T20:37:18.859Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ccf07f166935",
       "type": "briefing",
@@ -7318,192 +7482,6 @@
       "clusterId": "clu_0d9d4d8f330e",
       "createdAt": "2026-10-03T23:45:38.289Z",
       "publishedAt": "2026-10-03T23:45:38.289Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a6cf440a4e2c",
-      "type": "signal",
-      "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
-      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
-      "sources": [
-        {
-          "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
-          "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Getting the most out of Opus 5.5 in Claude and Claude Code",
-          "url": "https://news.ycombinator.com/item?id=49946567",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Getting the most out of Opus 5.5 in Claude and Claude Code”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (79 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Getting the most out of Opus 5.5 in Claude and Claude Code",
-              "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-5",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Getting the most out of Opus 5.5 in Claude and Claude Code",
-              "url": "https://news.ycombinator.com/item?id=49946567",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5f9de9453286",
-      "createdAt": "2026-10-03T23:45:38.285Z",
-      "publishedAt": "2026-10-03T23:45:38.286Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4063fab1698c",
-      "type": "signal",
-      "title": "Greg Kroah-Hartman – Security in the LLM Age [video]",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Greg Kroah-Hartman – Security in the LLM Age [video]",
-          "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Greg Kroah-Hartman – Security in the LLM Age [video]",
-          "url": "https://news.ycombinator.com/item?id=49929391",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Greg Kroah-Hartman – Security in the LLM Age [video]”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (304 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Greg Kroah-Hartman – Security in the LLM Age [video]",
-              "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Greg Kroah-Hartman – Security in the LLM Age [video]",
-              "url": "https://news.ycombinator.com/item?id=49929391",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b325b1ccfdb5",
-      "createdAt": "2026-10-03T21:08:30.818Z",
-      "publishedAt": "2026-10-03T21:08:30.818Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b0e6d64f95da",
-      "type": "signal",
-      "title": "With most information hidden, the game Stratego had stumped AI until now",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "With most information hidden, the game Stratego had stumped AI until now",
-          "url": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: With most information hidden, the game Stratego had stumped AI until now",
-          "url": "https://news.ycombinator.com/item?id=49933740",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “With most information hidden, the game Stratego had stumped AI until now”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (267 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "With most information hidden, the game Stratego had stumped AI until now",
-              "url": "https://arstechnica.com/science/2026/10/ai-finally-beat-the-best-stratego-player-in-history-and-did-it-on-a-budget",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: With most information hidden, the game Stratego had stumped AI until now",
-              "url": "https://news.ycombinator.com/item?id=49933740",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ea6352485b18",
-      "createdAt": "2026-10-03T21:08:30.818Z",
-      "publishedAt": "2026-10-03T21:08:30.818Z",
       "autoPublished": true
     }
   ]
