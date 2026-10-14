@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-10-13T21:10:54.643Z",
+  "updatedAt": "2026-10-14T01:08:52.592Z",
   "items": [
+    {
+      "id": "post_5c002ee6a769",
+      "type": "signal",
+      "title": "Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data",
+          "url": "https://news.ycombinator.com/item?id=50073471",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (30 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data",
+              "url": "https://news.ycombinator.com/item?id=50073471",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d5ae48d38000",
+      "createdAt": "2026-10-14T01:08:52.592Z",
+      "publishedAt": "2026-10-14T01:08:52.592Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c488f3db584a",
+      "type": "signal",
+      "title": "Making big downloads resumable in Firefox",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Making big downloads resumable in Firefox",
+          "url": "https://lunarwatcher.codeberg.page/til/firefox/resumable-big-downloads.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Making big downloads resumable in Firefox",
+          "url": "https://news.ycombinator.com/item?id=50061791",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Making big downloads resumable in Firefox”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (264 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Making big downloads resumable in Firefox",
+              "url": "https://lunarwatcher.codeberg.page/til/firefox/resumable-big-downloads.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Making big downloads resumable in Firefox",
+              "url": "https://news.ycombinator.com/item?id=50061791",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f32605d451df",
+      "createdAt": "2026-10-14T01:08:52.592Z",
+      "publishedAt": "2026-10-14T01:08:52.592Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a58a1d04b5fb",
+      "type": "signal",
+      "title": "Mozilla Introduces Firefox Enterprise",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Mozilla Introduces Firefox Enterprise",
+          "url": "https://www.firefox.com/en-US/enterprise",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Mozilla Introduces Firefox Enterprise",
+          "url": "https://news.ycombinator.com/item?id=50070302",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Mozilla Introduces Firefox Enterprise”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (628 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mozilla Introduces Firefox Enterprise",
+              "url": "https://www.firefox.com/en-US/enterprise",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Mozilla Introduces Firefox Enterprise",
+              "url": "https://news.ycombinator.com/item?id=50070302",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7320137bc2f8",
+      "createdAt": "2026-10-14T01:08:52.587Z",
+      "publishedAt": "2026-10-14T01:08:52.588Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7d58a84adbf8",
       "type": "signal",
@@ -7321,159 +7494,6 @@
       "clusterId": "clu_fffbcbead3a3",
       "createdAt": "2026-10-03T06:25:20.363Z",
       "publishedAt": "2026-10-03T06:25:20.363Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1d8936751e01",
-      "type": "signal",
-      "title": "VISTA: A Visual Harness for Reasoning in an Interactive World",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "VISTA: A Visual Harness for Reasoning in an Interactive World",
-          "url": "https://arxiv.org/abs/2610.02200v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “VISTA: A Visual Harness for Reasoning in an Interactive World”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "VISTA: A Visual Harness for Reasoning in an Interactive World",
-              "url": "https://arxiv.org/abs/2610.02200v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_96555c387ea0",
-      "createdAt": "2026-10-03T06:25:20.360Z",
-      "publishedAt": "2026-10-03T06:25:20.360Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_62bcb60438e4",
-      "type": "signal",
-      "title": "ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research",
-          "url": "https://arxiv.org/abs/2610.02202v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research",
-              "url": "https://arxiv.org/abs/2610.02202v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_09ac2ce245e5",
-      "createdAt": "2026-10-03T01:06:09.132Z",
-      "publishedAt": "2026-10-03T01:06:09.132Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_212776380654",
-      "type": "signal",
-      "title": "SILSA: Sliding-Window Slice Latents for Topology-Preserving High-Resolution 3D Generation",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "SILSA: Sliding-Window Slice Latents for Topology-Preserving High-Resolution 3D Generation",
-          "url": "https://arxiv.org/abs/2610.02201v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SILSA: Sliding-Window Slice Latents for Topology-Preserving High-Resolution 3D Generation”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SILSA: Sliding-Window Slice Latents for Topology-Preserving High-Resolution 3D Generation",
-              "url": "https://arxiv.org/abs/2610.02201v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b8278758ffa2",
-      "createdAt": "2026-10-03T01:06:09.132Z",
-      "publishedAt": "2026-10-03T01:06:09.132Z",
       "autoPublished": true
     }
   ]
