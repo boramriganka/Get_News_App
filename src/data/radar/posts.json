@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-10-15T14:54:12.170Z",
+  "updatedAt": "2026-10-15T17:51:54.753Z",
   "items": [
+    {
+      "id": "post_4f50ae4f3eb4",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-15",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Hierarchical Residual Policy Learning for Real-World Mobile Manipulation with Sparse Human Guidance",
+          "url": "https://arxiv.org/abs/2610.20607v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Co-Evolving Acting and Forecasting for Language Agents",
+          "url": "https://arxiv.org/abs/2610.20597v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Your Transformer Is Secretly Elastic",
+          "url": "https://arxiv.org/abs/2610.20588v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Price of Anarchy of First-Price Auctions in Agentic Markets",
+          "url": "https://arxiv.org/abs/2610.20587v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Continuum Attention",
+          "url": "https://arxiv.org/abs/2610.20586v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Player-1: Learning to Play from Synthetic Experience",
+          "url": "https://arxiv.org/abs/2610.20584v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 55 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Hierarchical Residual Policy Learning for Real-World Mobile Manipulation with Sparse Human Guidance — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Co-Evolving Acting and Forecasting for Language Agents — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Your Transformer Is Secretly Elastic — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Price of Anarchy of First-Price Auctions in Agentic Markets — 1 source, importance 0.9, on the AI papers, AI agents beat.",
+            "Continuum Attention — 1 source, importance 0.9, on the AI papers, LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Hierarchical Residual Policy Learning for Real-World Mobile Manipulation with Sparse Human Guidance",
+              "url": "https://arxiv.org/abs/2610.20607v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Co-Evolving Acting and Forecasting for Language Agents",
+              "url": "https://arxiv.org/abs/2610.20597v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Your Transformer Is Secretly Elastic",
+              "url": "https://arxiv.org/abs/2610.20588v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Price of Anarchy of First-Price Auctions in Agentic Markets",
+              "url": "https://arxiv.org/abs/2610.20587v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Continuum Attention",
+              "url": "https://arxiv.org/abs/2610.20586v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Player-1: Learning to Play from Synthetic Experience",
+              "url": "https://arxiv.org/abs/2610.20584v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-15",
+      "createdAt": "2026-10-15T17:51:54.750Z",
+      "publishedAt": "2026-10-15T17:51:54.753Z",
+      "autoPublished": true
+    },
     {
       "id": "post_732f2053d823",
       "type": "signal",
@@ -7236,63 +7349,6 @@
       "clusterId": "clu_3fbf00185dc7",
       "createdAt": "2026-10-06T10:07:00.267Z",
       "publishedAt": "2026-10-06T10:07:00.267Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c266c024a2c1",
-      "type": "signal",
-      "title": "Vite v8.3.3",
-      "dek": "Signal note · 1 source · importance 0.95 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.3.3",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.3",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.3.3”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals, Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
-            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Check Baseline/interop status before shipping reliance on the new capability."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.3.3",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.3",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5a8d791b2c07",
-      "createdAt": "2026-10-06T10:07:00.262Z",
-      "publishedAt": "2026-10-06T10:07:00.263Z",
       "autoPublished": true
     }
   ]
