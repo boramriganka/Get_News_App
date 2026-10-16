@@ -1,6 +1,197 @@
 {
-  "updatedAt": "2026-10-15T22:10:21.294Z",
+  "updatedAt": "2026-10-16T01:13:13.382Z",
   "items": [
+    {
+      "id": "post_27bad14a72fa",
+      "type": "signal",
+      "title": "Scaling Discovery Requires Forgetting",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Scaling Discovery Requires Forgetting",
+          "url": "https://arxiv.org/abs/2610.20563v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Scaling Discovery Requires Forgetting”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Scaling Discovery Requires Forgetting",
+              "url": "https://arxiv.org/abs/2610.20563v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ed756c544a8b",
+      "createdAt": "2026-10-16T01:13:13.382Z",
+      "publishedAt": "2026-10-16T01:13:13.382Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_8746bbda86bf",
+      "type": "signal",
+      "title": "PhySGA: A Physics-Space Grounded Agentic Framework for Generalizable and Interactive 3D Composition",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "PhySGA: A Physics-Space Grounded Agentic Framework for Generalizable and Interactive 3D Composition",
+          "url": "https://arxiv.org/abs/2610.20560v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “PhySGA: A Physics-Space Grounded Agentic Framework for Generalizable and Interactive 3D Composition”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "PhySGA: A Physics-Space Grounded Agentic Framework for Generalizable and Interactive 3D Composition",
+              "url": "https://arxiv.org/abs/2610.20560v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_383b103026af",
+      "createdAt": "2026-10-16T01:13:13.382Z",
+      "publishedAt": "2026-10-16T01:13:13.382Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_64452cc11893",
+      "type": "signal",
+      "title": "Muse Spark Open now available on AI Gateway",
+      "dek": "Signal note · 2 sources · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Muse Spark Open now available on AI Gateway",
+          "url": "https://vercel.com/changelog/muse-spark-open-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Muse Spark Open",
+          "url": "https://research.meta.ai/blog/muse-spark-open",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Muse Spark Open",
+          "url": "https://news.ycombinator.com/item?id=50107379",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Muse Spark Open now available on AI Gateway”. The radar grouped this as 2 related items across 2 sources on the AI agents, AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Muse Spark Open now available on AI Gateway",
+              "url": "https://vercel.com/changelog/muse-spark-open-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Muse Spark Open",
+              "url": "https://research.meta.ai/blog/muse-spark-open",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Muse Spark Open",
+              "url": "https://news.ycombinator.com/item?id=50107379",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ac122f15659e",
+      "createdAt": "2026-10-16T01:13:13.377Z",
+      "publishedAt": "2026-10-16T01:13:13.378Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d31937ba20f5",
       "type": "signal",
@@ -7149,171 +7340,6 @@
       "clusterId": "clu_958fb9b6ba79",
       "createdAt": "2026-10-07T01:27:27.078Z",
       "publishedAt": "2026-10-07T01:27:27.079Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_bd6dfcf2fc4a",
-      "type": "signal",
-      "title": "CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling",
-          "url": "https://arxiv.org/abs/2610.06829v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling",
-              "url": "https://arxiv.org/abs/2610.06829v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f21cae5f3d5c",
-      "createdAt": "2026-10-06T21:35:24.662Z",
-      "publishedAt": "2026-10-06T21:35:24.662Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e473b6c6eafd",
-      "type": "signal",
-      "title": "MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents",
-          "url": "https://arxiv.org/abs/2610.06830v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents",
-              "url": "https://arxiv.org/abs/2610.06830v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d1d7226eb873",
-      "createdAt": "2026-10-06T21:35:24.661Z",
-      "publishedAt": "2026-10-06T21:35:24.662Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_efad75144f66",
-      "type": "signal",
-      "title": "Mistral Large 4 now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Mistral Large 4 now available on AI Gateway",
-          "url": "https://vercel.com/changelog/mistral-large-4-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Mistral Large 4 now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mistral Large 4 now available on AI Gateway",
-              "url": "https://vercel.com/changelog/mistral-large-4-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4e1253605cdb",
-      "createdAt": "2026-10-06T21:35:24.656Z",
-      "publishedAt": "2026-10-06T21:35:24.657Z",
       "autoPublished": true
     }
   ]
