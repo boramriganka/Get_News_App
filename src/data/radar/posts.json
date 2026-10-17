@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-17T13:39:31.959Z",
+  "updatedAt": "2026-10-17T16:37:26.108Z",
   "items": [
+    {
+      "id": "post_3fc3b7e40b73",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-17",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "How the Claude Code team does code review",
+          "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude reveals ECDSA curve origins",
+          "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+          "source": "Hacker News"
+        },
+        {
+          "title": "You could have invented transformers from memory",
+          "url": "https://alexwang.ai/posts/associative-memory",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
+          "url": "https://github.com/cobanov/PS5LM",
+          "source": "Hacker News"
+        },
+        {
+          "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
+          "url": "https://www.mercor.com/research/labor-index/benchmark-map",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "DeepSeek V4.1 Flash 1017 now available on AI Gateway — 2 sources, importance 0.93, on the AI agents, AI papers beat.",
+            "How the Claude Code team does code review — 1 source, importance 0.84, on the AI coding tools, LLMs beat.",
+            "Claude reveals ECDSA curve origins — 1 source, importance 0.67, on the LLMs beat.",
+            "You could have invented transformers from memory — 1 source, importance 0.65, on the LLMs beat.",
+            "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console — 1 source, importance 0.65, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "How the Claude Code team does code review",
+              "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude reveals ECDSA curve origins",
+              "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
+              "source": "Hacker News"
+            },
+            {
+              "title": "You could have invented transformers from memory",
+              "url": "https://alexwang.ai/posts/associative-memory",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
+              "url": "https://github.com/cobanov/PS5LM",
+              "source": "Hacker News"
+            },
+            {
+              "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
+              "url": "https://www.mercor.com/research/labor-index/benchmark-map",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-17",
+      "createdAt": "2026-10-17T16:37:26.107Z",
+      "publishedAt": "2026-10-17T16:37:26.108Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3301691ee88b",
       "type": "signal",
@@ -7233,63 +7347,6 @@
       "clusterId": "clu_3f0c4af6b513",
       "createdAt": "2026-10-09T02:03:02.925Z",
       "publishedAt": "2026-10-09T02:03:02.926Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0544d6b862f1",
-      "type": "signal",
-      "title": "Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models",
-          "url": "https://arxiv.org/abs/2610.10478v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models",
-              "url": "https://arxiv.org/abs/2610.10478v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5764118350d7",
-      "createdAt": "2026-10-08T22:00:43.260Z",
-      "publishedAt": "2026-10-08T22:00:43.260Z",
       "autoPublished": true
     }
   ]
