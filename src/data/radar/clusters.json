@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-16T22:43:45.350Z",
+  "updatedAt": "2026-10-17T01:12:58.038Z",
   "items": [
     {
       "id": "clu_4ff6c3236164",
@@ -245,7 +245,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.73,
+      "novelty": 0.83,
       "firstSeenAt": "2026-10-15T17:52:31.000Z",
       "latestAt": "2026-10-15T17:52:31.000Z"
     },
@@ -388,7 +388,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-15T09:38:11.000Z",
       "latestAt": "2026-10-15T09:38:11.000Z"
     },
@@ -470,7 +470,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-15T09:23:45.000Z",
       "latestAt": "2026-10-15T09:23:45.000Z"
     },
@@ -956,7 +956,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-14T09:27:36.000Z",
       "latestAt": "2026-10-14T09:27:36.000Z"
     },
@@ -981,66 +981,6 @@
       "latestAt": "2026-10-14T09:24:05.000Z"
     },
     {
-      "id": "clu_f03e7d838ac1",
-      "title": "Lost in the Fallback: How Reliably Do Typed Decision Models Use Fallback Options?",
-      "leadId": "sig_a33a8164a46d",
-      "memberIds": [
-        "sig_a33a8164a46d"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-14T09:21:25.000Z",
-      "latestAt": "2026-10-14T09:21:25.000Z"
-    },
-    {
-      "id": "clu_20c93e3c5be4",
-      "title": "Energy Consumption Analysis of Discrete Diffusion and Autoregressive Language Models",
-      "leadId": "sig_bfb812696c46",
-      "memberIds": [
-        "sig_bfb812696c46"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-14T09:21:13.000Z",
-      "latestAt": "2026-10-14T09:21:13.000Z"
-    },
-    {
-      "id": "clu_5edbd82b449a",
-      "title": "DeltaStreamer: Towards Human-Like Agentic Streaming Video Understanding",
-      "leadId": "sig_ad99714bfa8d",
-      "memberIds": [
-        "sig_ad99714bfa8d"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-14T09:19:15.000Z",
-      "latestAt": "2026-10-14T09:19:15.000Z"
-    },
-    {
       "id": "clu_2a0f56468bde",
       "title": "How the Claude Code team does code review",
       "leadId": "sig_7fd7e06ab2f4",
@@ -1055,7 +995,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.82,
+      "importance": 0.83,
       "novelty": 0.89,
       "firstSeenAt": "2026-10-16T19:04:47Z",
       "latestAt": "2026-10-16T19:04:47Z"
@@ -1461,7 +1401,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.89,
       "firstSeenAt": "2026-10-15T17:55:21.000Z",
       "latestAt": "2026-10-15T17:55:21.000Z"
     },
@@ -1998,6 +1938,44 @@
       "latestAt": "2026-10-16T18:55:59Z"
     },
     {
+      "id": "clu_1fb829ce96fa",
+      "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
+      "leadId": "sig_0342f39befa1",
+      "memberIds": [
+        "sig_0342f39befa1"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-16T18:32:35Z",
+      "latestAt": "2026-10-16T18:32:35Z"
+    },
+    {
+      "id": "clu_a4da9f8eea80",
+      "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
+      "leadId": "sig_32239fe1b8b1",
+      "memberIds": [
+        "sig_32239fe1b8b1"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-16T17:08:38Z",
+      "latestAt": "2026-10-16T17:08:38Z"
+    },
+    {
       "id": "clu_1c80e9e6566c",
       "title": "Staying Evergreen: How we automated secure access and repo hygiene in a shared org",
       "leadId": "sig_f118bcb568c3",
@@ -2031,7 +2009,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.89,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-14T23:59:37Z",
       "latestAt": "2026-10-14T23:59:37Z"
     },
@@ -2055,11 +2033,11 @@
       "latestAt": "2026-10-14T19:11:33.000Z"
     },
     {
-      "id": "clu_1fb829ce96fa",
-      "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-      "leadId": "sig_0342f39befa1",
+      "id": "clu_001e57cf73ce",
+      "title": "You could have invented transformers from memory",
+      "leadId": "sig_c19e7ef010f7",
       "memberIds": [
-        "sig_0342f39befa1"
+        "sig_c19e7ef010f7"
       ],
       "tags": [
         "llm"
@@ -2069,28 +2047,9 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-16T18:32:35Z",
-      "latestAt": "2026-10-16T18:32:35Z"
-    },
-    {
-      "id": "clu_a4da9f8eea80",
-      "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
-      "leadId": "sig_32239fe1b8b1",
-      "memberIds": [
-        "sig_32239fe1b8b1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-16T17:08:38Z",
-      "latestAt": "2026-10-16T17:08:38Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-16T19:01:17Z",
+      "latestAt": "2026-10-16T19:01:17Z"
     },
     {
       "id": "clu_c3d851bf3e8c",
@@ -2129,25 +2088,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-10-16T18:00:18Z",
       "latestAt": "2026-10-16T18:00:18Z"
-    },
-    {
-      "id": "clu_001e57cf73ce",
-      "title": "You could have invented transformers from memory",
-      "leadId": "sig_c19e7ef010f7",
-      "memberIds": [
-        "sig_c19e7ef010f7"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-16T19:01:17Z",
-      "latestAt": "2026-10-16T19:01:17Z"
     },
     {
       "id": "clu_8932591ea856",
@@ -2334,7 +2274,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.51,
+      "importance": 0.52,
       "novelty": 0.88,
       "firstSeenAt": "2026-10-16T18:52:39Z",
       "latestAt": "2026-10-16T18:52:39Z"
@@ -3141,6 +3081,23 @@
       "latestAt": "2026-10-14T16:29:33Z"
     },
     {
+      "id": "clu_e07956959400",
+      "title": "I never authorized an integration that scans my secrets",
+      "leadId": "sig_70d10452e1ce",
+      "memberIds": [
+        "sig_70d10452e1ce"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-16T20:33:41Z",
+      "latestAt": "2026-10-16T20:33:41Z"
+    },
+    {
       "id": "clu_9bc62328c4ae",
       "title": "Anthropic assigned highest junk credit rating in June",
       "leadId": "sig_a0696e415e0e",
@@ -3447,11 +3404,11 @@
       "latestAt": "2026-10-14T11:47:53Z"
     },
     {
-      "id": "clu_e07956959400",
-      "title": "I never authorized an integration that scans my secrets",
-      "leadId": "sig_70d10452e1ce",
+      "id": "clu_5ed5772b6bb4",
+      "title": "FLUX 3 Image Klein",
+      "leadId": "sig_d0a00342ca12",
       "memberIds": [
-        "sig_70d10452e1ce"
+        "sig_d0a00342ca12"
       ],
       "tags": [],
       "sources": [
@@ -3460,8 +3417,8 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 0.9,
-      "firstSeenAt": "2026-10-16T20:33:41Z",
-      "latestAt": "2026-10-16T20:33:41Z"
+      "firstSeenAt": "2026-10-16T19:47:13Z",
+      "latestAt": "2026-10-16T19:47:13Z"
     },
     {
       "id": "clu_e6cb508c5aa2",
@@ -3496,6 +3453,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-10-16T14:31:43Z",
       "latestAt": "2026-10-16T14:31:43Z"
+    },
+    {
+      "id": "clu_3c0d99300475",
+      "title": "What was a Token Ring network?",
+      "leadId": "sig_3fb145befc7c",
+      "memberIds": [
+        "sig_3fb145befc7c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-16T13:43:30Z",
+      "latestAt": "2026-10-16T13:43:30Z"
     },
     {
       "id": "clu_7a1ae1ed0936",
@@ -3685,11 +3659,11 @@
       "latestAt": "2026-10-14T09:32:09Z"
     },
     {
-      "id": "clu_5ed5772b6bb4",
-      "title": "FLUX 3 Image Klein",
-      "leadId": "sig_d0a00342ca12",
+      "id": "clu_49eecf8e38d8",
+      "title": "Flexport Is Hiring a Biz Ops Leader in Office of CEO",
+      "leadId": "sig_a73fb8e0def2",
       "memberIds": [
-        "sig_d0a00342ca12"
+        "sig_a73fb8e0def2"
       ],
       "tags": [],
       "sources": [
@@ -3697,9 +3671,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-16T19:47:13Z",
-      "latestAt": "2026-10-16T19:47:13Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-17T01:01:51Z",
+      "latestAt": "2026-10-17T01:01:51Z"
+    },
+    {
+      "id": "clu_cad32768b88b",
+      "title": "GifCities",
+      "leadId": "sig_9aae4e078c48",
+      "memberIds": [
+        "sig_9aae4e078c48"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-16T17:35:07Z",
+      "latestAt": "2026-10-16T17:35:07Z"
     },
     {
       "id": "clu_6d21c700e385",
@@ -3734,23 +3725,6 @@
       "novelty": 0.71,
       "firstSeenAt": "2026-10-16T14:12:15Z",
       "latestAt": "2026-10-16T14:12:15Z"
-    },
-    {
-      "id": "clu_3c0d99300475",
-      "title": "What was a Token Ring network?",
-      "leadId": "sig_3fb145befc7c",
-      "memberIds": [
-        "sig_3fb145befc7c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-10-16T13:43:30Z",
-      "latestAt": "2026-10-16T13:43:30Z"
     },
     {
       "id": "clu_9d23b62fc96b",
@@ -3940,6 +3914,23 @@
       "latestAt": "2026-10-14T10:00:24Z"
     },
     {
+      "id": "clu_fc9c0f1bca17",
+      "title": "Why harnesses matter for energy (and token) efficiency",
+      "leadId": "sig_e06c7afeb771",
+      "memberIds": [
+        "sig_e06c7afeb771"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-16T21:01:23Z",
+      "latestAt": "2026-10-16T21:01:23Z"
+    },
+    {
       "id": "clu_4296c5d2684f",
       "title": "The Fatal Flaw of 911",
       "leadId": "sig_1c63eeff273a",
@@ -3955,23 +3946,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-16T19:33:00Z",
       "latestAt": "2026-10-16T19:33:00Z"
-    },
-    {
-      "id": "clu_cad32768b88b",
-      "title": "GifCities",
-      "leadId": "sig_9aae4e078c48",
-      "memberIds": [
-        "sig_9aae4e078c48"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-16T17:35:07Z",
-      "latestAt": "2026-10-16T17:35:07Z"
     },
     {
       "id": "clu_59e185247a52",
@@ -4020,7 +3994,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-15T15:20:04Z",
       "latestAt": "2026-10-15T15:20:04Z"
     },
@@ -4088,7 +4062,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-14T13:20:44Z",
       "latestAt": "2026-10-14T13:20:44Z"
     },
@@ -4178,11 +4152,11 @@
       "latestAt": "2026-10-14T10:13:39Z"
     },
     {
-      "id": "clu_fc9c0f1bca17",
-      "title": "Why harnesses matter for energy (and token) efficiency",
-      "leadId": "sig_e06c7afeb771",
+      "id": "clu_c4bffafdb8d3",
+      "title": "Nine-Inch Snails",
+      "leadId": "sig_d65903244be8",
       "memberIds": [
-        "sig_e06c7afeb771"
+        "sig_d65903244be8"
       ],
       "tags": [],
       "sources": [
@@ -4190,9 +4164,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-16T21:01:23Z",
-      "latestAt": "2026-10-16T21:01:23Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-10-16T22:21:05Z",
+      "latestAt": "2026-10-16T22:21:05Z"
     },
     {
       "id": "clu_56e58342274c",
@@ -4365,6 +4339,23 @@
       "latestAt": "2026-10-15T19:58:33Z"
     },
     {
+      "id": "clu_53070a9474bc",
+      "title": "PGO or not PGO this is the dilemma. Step 2",
+      "leadId": "sig_144c8392fac3",
+      "memberIds": [
+        "sig_144c8392fac3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-14T16:33:48Z",
+      "latestAt": "2026-10-14T16:33:48Z"
+    },
+    {
       "id": "clu_4353af088e03",
       "title": "America's Wumao: Inside Polymarket's Paid Quote-Retweet Esports Program",
       "leadId": "sig_a54e106d2148",
@@ -4416,23 +4407,6 @@
       "latestAt": "2026-10-16T14:41:24Z"
     },
     {
-      "id": "clu_53070a9474bc",
-      "title": "PGO or not PGO this is the dilemma. Step 2",
-      "leadId": "sig_144c8392fac3",
-      "memberIds": [
-        "sig_144c8392fac3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-14T16:33:48Z",
-      "latestAt": "2026-10-14T16:33:48Z"
-    },
-    {
       "id": "clu_bea5af3f18c2",
       "title": "Problems with the Rust Language",
       "leadId": "sig_ac9db35b645c",
@@ -4448,6 +4422,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-10-14T22:37:54Z",
       "latestAt": "2026-10-14T22:37:54Z"
+    },
+    {
+      "id": "clu_733185cc2e20",
+      "title": "I built the RealWorld app in Lean 4",
+      "leadId": "sig_7b06e379cf81",
+      "memberIds": [
+        "sig_7b06e379cf81"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-14T15:03:14Z",
+      "latestAt": "2026-10-14T15:03:14Z"
     },
     {
       "id": "clu_562403c35341",
