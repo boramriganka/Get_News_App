@@ -1,6 +1,208 @@
 {
-  "updatedAt": "2026-10-17T09:13:37.070Z",
+  "updatedAt": "2026-10-17T13:39:31.959Z",
   "items": [
+    {
+      "id": "post_3301691ee88b",
+      "type": "signal",
+      "title": "How the Claude Code team does code review",
+      "dek": "Signal note · 1 source · importance 0.84 · generated draft",
+      "sources": [
+        {
+          "title": "How the Claude Code team does code review",
+          "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: How the Claude Code team does code review",
+          "url": "https://news.ycombinator.com/item?id=50122951",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “How the Claude Code team does code review”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (350 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "How the Claude Code team does code review",
+              "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: How the Claude Code team does code review",
+              "url": "https://news.ycombinator.com/item?id=50122951",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2a0f56468bde",
+      "createdAt": "2026-10-17T13:39:31.958Z",
+      "publishedAt": "2026-10-17T13:39:31.958Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_56ba1678bebb",
+      "type": "signal",
+      "title": "Show HN: Gemini 4 Argon plays StarCraft",
+      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Gemini 4 Argon plays StarCraft",
+          "url": "https://starskirmish.com/bench/v0-2",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Gemini 4 Argon plays StarCraft",
+          "url": "https://news.ycombinator.com/item?id=50118688",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Gemini 4 Argon plays StarCraft”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (224 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Gemini 4 Argon plays StarCraft",
+              "url": "https://starskirmish.com/bench/v0-2",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Gemini 4 Argon plays StarCraft",
+              "url": "https://news.ycombinator.com/item?id=50118688",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9e9c86f7a420",
+      "createdAt": "2026-10-17T13:39:31.958Z",
+      "publishedAt": "2026-10-17T13:39:31.959Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b357d9250941",
+      "type": "signal",
+      "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
+      "dek": "Signal note · 2 sources · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "DeepSeek: DeepSeek v4.1 Flash 1017",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: DeepSeek: DeepSeek v4.1 Flash 1017",
+          "url": "https://news.ycombinator.com/item?id=50129121",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “DeepSeek V4.1 Flash 1017 now available on AI Gateway”. The radar grouped this as 2 related items across 2 sources on the AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "DeepSeek: DeepSeek v4.1 Flash 1017",
+              "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: DeepSeek: DeepSeek v4.1 Flash 1017",
+              "url": "https://news.ycombinator.com/item?id=50129121",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7453f4edbf42",
+      "createdAt": "2026-10-17T13:39:31.955Z",
+      "publishedAt": "2026-10-17T13:39:31.956Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b79431613a8a",
       "type": "signal",
@@ -7088,231 +7290,6 @@
       "clusterId": "clu_5764118350d7",
       "createdAt": "2026-10-08T22:00:43.260Z",
       "publishedAt": "2026-10-08T22:00:43.260Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_bc5f61c093b7",
-      "type": "signal",
-      "title": "Step 5 Preview now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Step 5 Preview now available on AI Gateway",
-          "url": "https://vercel.com/changelog/step-5-preview-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Step 5 Preview now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Step 5 Preview now available on AI Gateway",
-              "url": "https://vercel.com/changelog/step-5-preview-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5891b67edf58",
-      "createdAt": "2026-10-08T22:00:43.259Z",
-      "publishedAt": "2026-10-08T22:00:43.260Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3dfa1c322154",
-      "type": "signal",
-      "title": "Vite v8.3.4",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.3.4",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.4",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.3.4”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.3.4",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.4",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d8dc92f0619f",
-      "createdAt": "2026-10-08T22:00:43.255Z",
-      "publishedAt": "2026-10-08T22:00:43.255Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0a7d6cef4726",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-10-08",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vite v8.3.4",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.4",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Step 5 Preview now available on AI Gateway",
-          "url": "https://vercel.com/changelog/step-5-preview-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Port of the TypeScript compiler, checker and lsp to Rust, by LLM",
-          "url": "https://github.com/pingdotgg/ts-rust",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95",
-          "url": "https://github.com/nodejs/node/releases/tag/v26.11.0",
-          "source": "Node.js releases"
-        },
-        {
-          "title": "Sub-1-Bit LLM Compression via Latent Factorization",
-          "url": "https://github.com/SamsungLabs/LittleBit",
-          "source": "Hacker News"
-        },
-        {
-          "title": "2027 Web Platform Feature Ranking",
-          "url": "https://interop-rank.fxdx.dev/",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "agents",
-        "typescript",
-        "llm",
-        "javascript",
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 28 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, Web platform beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vite v8.3.4 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "Step 5 Preview now available on AI Gateway — 1 source, importance 0.93, on the AI agents, Developer productivity beat.",
-            "Port of the TypeScript compiler, checker and lsp to Rust, by LLM — 1 source, importance 0.8, on the TypeScript, LLMs beat.",
-            "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95 — 2 sources, importance 0.76, on the JavaScript beat.",
-            "Sub-1-Bit LLM Compression via Latent Factorization — 1 source, importance 0.61, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.3.4",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.4",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Step 5 Preview now available on AI Gateway",
-              "url": "https://vercel.com/changelog/step-5-preview-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Port of the TypeScript compiler, checker and lsp to Rust, by LLM",
-              "url": "https://github.com/pingdotgg/ts-rust",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Node.js 2026-10-07, Version 26.11.0 (Current), @aduh95",
-              "url": "https://github.com/nodejs/node/releases/tag/v26.11.0",
-              "source": "Node.js releases"
-            },
-            {
-              "title": "Sub-1-Bit LLM Compression via Latent Factorization",
-              "url": "https://github.com/SamsungLabs/LittleBit",
-              "source": "Hacker News"
-            },
-            {
-              "title": "2027 Web Platform Feature Ranking",
-              "url": "https://interop-rank.fxdx.dev/",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-10-08",
-      "createdAt": "2026-10-08T19:23:47.477Z",
-      "publishedAt": "2026-10-08T19:23:47.478Z",
       "autoPublished": true
     }
   ]
