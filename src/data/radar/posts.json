@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-10-17T19:16:37.191Z",
+  "updatedAt": "2026-10-17T22:13:04.344Z",
   "items": [
+    {
+      "id": "post_e18692f2efbc",
+      "type": "signal",
+      "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
+          "url": "https://www.mercor.com/research/labor-index/benchmark-map",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: 90% of US working hours are spent on tasks not covered well by AI benchmarks",
+          "url": "https://news.ycombinator.com/item?id=50121179",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “90% of US working hours are spent on tasks not covered well by AI benchmarks”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (544 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
+              "url": "https://www.mercor.com/research/labor-index/benchmark-map",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: 90% of US working hours are spent on tasks not covered well by AI benchmarks",
+              "url": "https://news.ycombinator.com/item?id=50121179",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a4da9f8eea80",
+      "createdAt": "2026-10-17T22:13:04.344Z",
+      "publishedAt": "2026-10-17T22:13:04.344Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9941659399fd",
+      "type": "signal",
+      "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+          "url": "https://llmspeed.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+          "url": "https://news.ycombinator.com/item?id=50127979",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (224 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+              "url": "https://llmspeed.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
+              "url": "https://news.ycombinator.com/item?id=50127979",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7dd840df0a9c",
+      "createdAt": "2026-10-17T22:13:04.343Z",
+      "publishedAt": "2026-10-17T22:13:04.343Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c85b940470dd",
+      "type": "signal",
+      "title": "AI Gateway logs now show session affinity",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "AI Gateway logs now show session affinity",
+          "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “AI Gateway logs now show session affinity”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI Gateway logs now show session affinity",
+              "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_52eec4086cf1",
+      "createdAt": "2026-10-17T22:13:04.339Z",
+      "publishedAt": "2026-10-17T22:13:04.341Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5e646373aa9d",
       "type": "signal",
@@ -7184,171 +7363,6 @@
       "digestDate": "2026-10-09",
       "createdAt": "2026-10-09T18:57:26.357Z",
       "publishedAt": "2026-10-09T18:57:26.358Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_75dcc4cb59ef",
-      "type": "signal",
-      "title": "Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization",
-          "url": "https://arxiv.org/abs/2610.12444v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization",
-              "url": "https://arxiv.org/abs/2610.12444v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_66a9b205923f",
-      "createdAt": "2026-10-09T16:07:09.363Z",
-      "publishedAt": "2026-10-09T16:07:09.363Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3b06050aaa02",
-      "type": "signal",
-      "title": "Ecology of AI Agents: Collaboration Creates a Population Threshold for Takeoff",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Ecology of AI Agents: Collaboration Creates a Population Threshold for Takeoff",
-          "url": "https://arxiv.org/abs/2610.12436v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Ecology of AI Agents: Collaboration Creates a Population Threshold for Takeoff”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Ecology of AI Agents: Collaboration Creates a Population Threshold for Takeoff",
-              "url": "https://arxiv.org/abs/2610.12436v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_35082b5257cb",
-      "createdAt": "2026-10-09T16:07:09.363Z",
-      "publishedAt": "2026-10-09T16:07:09.364Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_813a7d0e50b6",
-      "type": "signal",
-      "title": "Caught in the Act: Probes Effectively Detect Sabotage and Catch Unverbalized Deception",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Caught in the Act: Probes Effectively Detect Sabotage and Catch Unverbalized Deception",
-          "url": "https://arxiv.org/abs/2610.12445v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Caught in the Act: Probes Effectively Detect Sabotage and Catch Unverbalized Deception”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Caught in the Act: Probes Effectively Detect Sabotage and Catch Unverbalized Deception",
-              "url": "https://arxiv.org/abs/2610.12445v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5c5144a7d7b0",
-      "createdAt": "2026-10-09T16:07:09.358Z",
-      "publishedAt": "2026-10-09T16:07:09.360Z",
       "autoPublished": true
     }
   ]
