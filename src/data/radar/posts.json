@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-10-18T14:30:31.854Z",
+  "updatedAt": "2026-10-18T16:49:14.851Z",
   "items": [
+    {
+      "id": "post_635ffdb25a5f",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-18",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "AI Gateway logs now show session affinity",
+          "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Show HN: Sphinx – a hook that quizzes you on your AI's code before shipping",
+          "url": "https://sphinx-six-theta.vercel.app/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5",
+          "url": "https://tkgally.github.io/500-clocks",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Websites are closing their doors to AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Pattern Matching Beats Narrative Reasoning",
+          "url": "https://blog.scottstevenson.net/p/pattern-matching-beats-narrative",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Chrome and Edge are removing XSLT: what breaks and what does not",
+          "url": "https://doctor-seo.net/en/blog/news/chrome-edge-removing-xslt",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents",
+        "dev-productivity",
+        "web-platform",
+        "ai-papers",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 38 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, AI coding tools, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI Gateway logs now show session affinity — 1 source, importance 0.93, on the AI coding tools, LLMs beat.",
+            "Show HN: Sphinx – a hook that quizzes you on your AI's code before shipping — 1 source, importance 0.83, on the AI coding tools, AI agents beat.",
+            "Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5 — 1 source, importance 0.76, on the Developer productivity, Web platform beat.",
+            "Websites are closing their doors to AI agents — 1 source, importance 0.6, on the AI agents beat.",
+            "Pattern Matching Beats Narrative Reasoning — 1 source, importance 0.58, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI Gateway logs now show session affinity",
+              "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Show HN: Sphinx – a hook that quizzes you on your AI's code before shipping",
+              "url": "https://sphinx-six-theta.vercel.app/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5",
+              "url": "https://tkgally.github.io/500-clocks",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Websites are closing their doors to AI agents",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Pattern Matching Beats Narrative Reasoning",
+              "url": "https://blog.scottstevenson.net/p/pattern-matching-beats-narrative",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Chrome and Edge are removing XSLT: what breaks and what does not",
+              "url": "https://doctor-seo.net/en/blog/news/chrome-edge-removing-xslt",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-18",
+      "createdAt": "2026-10-18T16:49:14.849Z",
+      "publishedAt": "2026-10-18T16:49:14.851Z",
+      "autoPublished": true
+    },
     {
       "id": "post_49ecaae94eda",
       "type": "signal",
@@ -7329,57 +7446,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_14edd84fff0b",
-      "createdAt": "2026-10-10T13:34:01.936Z",
-      "publishedAt": "2026-10-10T13:34:01.936Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c21878da8bee",
-      "type": "signal",
-      "title": "CSF: Contextual Safety Filtering for Motion Generators",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "CSF: Contextual Safety Filtering for Motion Generators",
-          "url": "https://arxiv.org/abs/2610.12467v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “CSF: Contextual Safety Filtering for Motion Generators”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CSF: Contextual Safety Filtering for Motion Generators",
-              "url": "https://arxiv.org/abs/2610.12467v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bda3c34e2532",
       "createdAt": "2026-10-10T13:34:01.936Z",
       "publishedAt": "2026-10-10T13:34:01.936Z",
       "autoPublished": true
