@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-10-18T23:02:45.940Z",
+  "updatedAt": "2026-10-19T01:07:18.802Z",
   "items": [
+    {
+      "id": "post_74e84c0286ab",
+      "type": "signal",
+      "title": "Show HN: WhatsApp MCP running free on Cloudflare",
+      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: WhatsApp MCP running free on Cloudflare",
+          "url": "https://github.com/finereli/whatsapp-mcp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: WhatsApp MCP running free on Cloudflare",
+          "url": "https://news.ycombinator.com/item?id=50145715",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: WhatsApp MCP running free on Cloudflare”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (16 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: WhatsApp MCP running free on Cloudflare",
+              "url": "https://github.com/finereli/whatsapp-mcp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: WhatsApp MCP running free on Cloudflare",
+              "url": "https://news.ycombinator.com/item?id=50145715",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_68c756272e37",
+      "createdAt": "2026-10-19T01:07:18.798Z",
+      "publishedAt": "2026-10-19T01:07:18.799Z",
+      "autoPublished": true
+    },
     {
       "id": "post_24ac20ec755d",
       "type": "signal",
@@ -7360,57 +7424,6 @@
       "clusterId": "clu_3fa2f564b3d6",
       "createdAt": "2026-10-10T18:29:23.760Z",
       "publishedAt": "2026-10-10T18:29:23.761Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7dc0155f5aba",
-      "type": "signal",
-      "title": "Vue v3.6.0-rc.11",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Vue v3.6.0-rc.11",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.11",
-          "source": "Vue releases"
-        }
-      ],
-      "tags": [
-        "vue"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vue releases published “Vue v3.6.0-rc.11”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.6.0-rc.11",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.11",
-              "source": "Vue releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_67e281a3003f",
-      "createdAt": "2026-10-10T18:29:23.755Z",
-      "publishedAt": "2026-10-10T18:29:23.756Z",
       "autoPublished": true
     }
   ]
