@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-21T16:06:20.230Z",
+  "updatedAt": "2026-10-21T20:14:23.981Z",
   "items": [
     {
       "id": "clu_f9e2551c31fb",
@@ -64,26 +64,6 @@
       "latestAt": "2026-10-20T03:01:54.000Z"
     },
     {
-      "id": "clu_785bab13e24b",
-      "title": "The bridge to agent-scale Git infrastructure",
-      "leadId": "sig_20a259028135",
-      "memberIds": [
-        "sig_20a259028135"
-      ],
-      "tags": [
-        "dev-productivity",
-        "agents"
-      ],
-      "sources": [
-        "github-eng"
-      ],
-      "size": 1,
-      "importance": 0.93,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-21T16:00:00.000Z",
-      "latestAt": "2026-10-21T16:00:00.000Z"
-    },
-    {
       "id": "clu_8b5115ebab76",
       "title": "Vite v8.3.5",
       "leadId": "sig_1899c857350f",
@@ -120,7 +100,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-19T13:00:00.000Z",
       "latestAt": "2026-10-19T13:00:00.000Z"
     },
@@ -343,7 +323,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-19T17:59:58.000Z",
       "latestAt": "2026-10-19T17:59:58.000Z"
     },
@@ -589,6 +569,26 @@
       "latestAt": "2026-10-19T17:49:49.000Z"
     },
     {
+      "id": "clu_785bab13e24b",
+      "title": "The bridge to agent-scale Git infrastructure",
+      "leadId": "sig_20a259028135",
+      "memberIds": [
+        "sig_20a259028135"
+      ],
+      "tags": [
+        "dev-productivity",
+        "agents"
+      ],
+      "sources": [
+        "github-eng"
+      ],
+      "size": 1,
+      "importance": 0.88,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-21T16:00:00.000Z",
+      "latestAt": "2026-10-21T16:00:00.000Z"
+    },
+    {
       "id": "clu_855ce015e4a6",
       "title": "Hybrid Reasoning Agents: 35–55% fewer tokens and up to 2.6× faster inference",
       "leadId": "sig_a5bb32320853",
@@ -742,7 +742,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-20T17:59:56.000Z",
       "latestAt": "2026-10-20T17:59:56.000Z"
     },
@@ -856,7 +856,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.82,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-20T17:56:32.000Z",
       "latestAt": "2026-10-20T17:56:32.000Z"
     },
@@ -1046,7 +1046,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:33:08.000Z",
       "latestAt": "2026-10-20T17:33:08.000Z"
     },
@@ -1122,7 +1122,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T17:59:49.000Z",
       "latestAt": "2026-10-19T17:59:49.000Z"
     },
@@ -1374,6 +1374,25 @@
       "latestAt": "2026-10-19T15:28:24Z"
     },
     {
+      "id": "clu_88f06be37907",
+      "title": "Patch the Planet: global response coordination as agents uncover vulnerabilities",
+      "leadId": "sig_d3f519557f32",
+      "memberIds": [
+        "sig_d3f519557f32"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-21T14:03:43Z",
+      "latestAt": "2026-10-21T14:03:43Z"
+    },
+    {
       "id": "clu_e1043020da59",
       "title": "Skipped monorepo deployments no longer count against limits",
       "leadId": "sig_ee10f39a97a1",
@@ -1431,11 +1450,49 @@
       "latestAt": "2026-10-18T21:09:12Z"
     },
     {
-      "id": "clu_88f06be37907",
-      "title": "Patch the Planet: global response coordination as agents uncover vulnerabilities",
-      "leadId": "sig_d3f519557f32",
+      "id": "clu_c3112e490986",
+      "title": "Mistral Large 4",
+      "leadId": "sig_5888c276693c",
       "memberIds": [
-        "sig_d3f519557f32"
+        "sig_5888c276693c"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-21T19:20:55Z",
+      "latestAt": "2026-10-21T19:20:55Z"
+    },
+    {
+      "id": "clu_0cbd9a6f2c7e",
+      "title": "Claude Duet",
+      "leadId": "sig_5dbb54a00540",
+      "memberIds": [
+        "sig_5dbb54a00540"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.62,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-21T19:14:01Z",
+      "latestAt": "2026-10-21T19:14:01Z"
+    },
+    {
+      "id": "clu_e46ddf34766a",
+      "title": "Using thousands of AI agents to uncover new leads in biological data",
+      "leadId": "sig_1de8e62ff715",
+      "memberIds": [
+        "sig_1de8e62ff715"
       ],
       "tags": [
         "agents"
@@ -1445,9 +1502,9 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-21T14:03:43Z",
-      "latestAt": "2026-10-21T14:03:43Z"
+      "novelty": 0.82,
+      "firstSeenAt": "2026-10-21T13:37:00Z",
+      "latestAt": "2026-10-21T13:37:00Z"
     },
     {
       "id": "clu_9d554b0ef3ef",
@@ -1564,25 +1621,6 @@
       "latestAt": "2026-10-19T16:00:18Z"
     },
     {
-      "id": "clu_e46ddf34766a",
-      "title": "Using thousands of AI agents to uncover new leads in biological data",
-      "leadId": "sig_1de8e62ff715",
-      "memberIds": [
-        "sig_1de8e62ff715"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-10-21T13:37:00Z",
-      "latestAt": "2026-10-21T13:37:00Z"
-    },
-    {
       "id": "clu_f1d94f9caaba",
       "title": "Show HN: Penmentor – Claude marks up your handwritten math like a teacher",
       "leadId": "sig_967a44fdf4a0",
@@ -1654,9 +1692,28 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T14:58:10Z",
       "latestAt": "2026-10-18T14:58:10Z"
+    },
+    {
+      "id": "clu_d9a7b8caa2b5",
+      "title": "Launch HN: Alter (YC S25) – Access control for multi-user agents",
+      "leadId": "sig_90e3466f8031",
+      "memberIds": [
+        "sig_90e3466f8031"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-10-21T06:42:12Z",
+      "latestAt": "2026-10-21T06:42:12Z"
     },
     {
       "id": "clu_2417335385af",
@@ -1735,25 +1792,6 @@
       "latestAt": "2026-10-19T11:10:54Z"
     },
     {
-      "id": "clu_25c5a0e32da6",
-      "title": "Show HN: Ranet3 – High performance policy routed IPsec mesh SD-WAN",
-      "leadId": "sig_e5e3293dcc13",
-      "memberIds": [
-        "sig_e5e3293dcc13"
-      ],
-      "tags": [
-        "performance"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.54,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-18T14:31:52Z",
-      "latestAt": "2026-10-18T14:31:52Z"
-    },
-    {
       "id": "clu_21a9dd1cb251",
       "title": "Show HN: Sumi.css – CSS Framework",
       "leadId": "sig_eb40d45d68e1",
@@ -1771,6 +1809,23 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-10-21T12:50:33Z",
       "latestAt": "2026-10-21T12:50:33Z"
+    },
+    {
+      "id": "clu_c72b433f78fe",
+      "title": "Routing Middleware now supports Python",
+      "leadId": "sig_157b6af200ea",
+      "memberIds": [
+        "sig_157b6af200ea"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-21T17:00:00.000Z",
+      "latestAt": "2026-10-21T17:00:00.000Z"
     },
     {
       "id": "clu_8df0079921ea",
@@ -1824,6 +1879,41 @@
       "latestAt": "2026-10-19T18:39:47.247Z"
     },
     {
+      "id": "clu_37eed059760f",
+      "title": "EMudhra Intermediate CA Compromise",
+      "leadId": "sig_8ffede9af239",
+      "memberIds": [
+        "sig_8ffede9af239",
+        "sig_da1b0615cf5e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 2,
+      "importance": 0.36,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-20T13:58:33Z",
+      "latestAt": "2026-10-21T16:05:05Z"
+    },
+    {
+      "id": "clu_c01ff95aa804",
+      "title": "PHP 8.2.35",
+      "leadId": "sig_11e92edf73fb",
+      "memberIds": [
+        "sig_11e92edf73fb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-21T13:45:33Z",
+      "latestAt": "2026-10-21T13:45:33Z"
+    },
+    {
       "id": "clu_d5eb47139aac",
       "title": "Upcoming critical PHP security release",
       "leadId": "sig_428d542adc49",
@@ -1856,40 +1946,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-20T18:29:09Z",
       "latestAt": "2026-10-20T18:29:09Z"
-    },
-    {
-      "id": "clu_37eed059760f",
-      "title": "EMudhra Intermediate CA Compromise",
-      "leadId": "sig_8ffede9af239",
-      "memberIds": [
-        "sig_8ffede9af239"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T13:58:33Z",
-      "latestAt": "2026-10-20T13:58:33Z"
-    },
-    {
-      "id": "clu_c01ff95aa804",
-      "title": "PHP 8.2.35",
-      "leadId": "sig_11e92edf73fb",
-      "memberIds": [
-        "sig_11e92edf73fb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-10-21T13:45:33Z",
-      "latestAt": "2026-10-21T13:45:33Z"
     },
     {
       "id": "clu_a91e8b5aec00",
@@ -1989,7 +2045,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-19T09:05:07Z",
       "latestAt": "2026-10-19T09:05:07Z"
     },
@@ -2028,21 +2084,21 @@
       "latestAt": "2026-10-18T16:32:00Z"
     },
     {
-      "id": "clu_a7f1179d6eaa",
-      "title": "Nordwand Mono – A monospace font for coders and adventurers",
-      "leadId": "sig_f90a2919f8bd",
+      "id": "clu_4cb0429ac14f",
+      "title": "PHP Foundation's Overview of CVE-2026-109618 and CVE-2026-109619",
+      "leadId": "sig_2ce3f3251873",
       "memberIds": [
-        "sig_f90a2919f8bd"
+        "sig_2ce3f3251873"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T14:48:01Z",
-      "latestAt": "2026-10-18T14:48:01Z"
+      "importance": 0.34,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-21T15:48:56Z",
+      "latestAt": "2026-10-21T15:48:56Z"
     },
     {
       "id": "clu_8fc202bb00bd",
@@ -2266,21 +2322,21 @@
       "latestAt": "2026-10-19T01:18:02Z"
     },
     {
-      "id": "clu_75759ee24509",
-      "title": "RepRapMicron",
-      "leadId": "sig_643666daab59",
+      "id": "clu_d03fb01b9583",
+      "title": "EA is shutting down BioWare",
+      "leadId": "sig_bbc988e4da29",
       "memberIds": [
-        "sig_643666daab59"
+        "sig_bbc988e4da29"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T13:48:48Z",
-      "latestAt": "2026-10-18T13:48:48Z"
+      "importance": 0.33,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-21T17:29:33Z",
+      "latestAt": "2026-10-21T17:29:33Z"
     },
     {
       "id": "clu_409158824962",
@@ -2298,6 +2354,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-21T14:01:25Z",
       "latestAt": "2026-10-21T14:01:25Z"
+    },
+    {
+      "id": "clu_4d540a0cc965",
+      "title": "DuckDB 2.0.0 LTS \"Cinnamon Teal\"",
+      "leadId": "sig_764a23f0c296",
+      "memberIds": [
+        "sig_764a23f0c296"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-21T14:01:22Z",
+      "latestAt": "2026-10-21T14:01:22Z"
+    },
+    {
+      "id": "clu_0973fca541f8",
+      "title": "Compromised LiteLLM 1.107.0 on PyPI Installs a Credential Stealer and Backdoor",
+      "leadId": "sig_a0e7a23f62c4",
+      "memberIds": [
+        "sig_a0e7a23f62c4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-21T14:00:26Z",
+      "latestAt": "2026-10-21T14:00:26Z"
     },
     {
       "id": "clu_e2fea0dac7c3",
@@ -2555,28 +2645,11 @@
       "latestAt": "2026-10-18T23:37:57Z"
     },
     {
-      "id": "clu_85cc2b550d15",
-      "title": "Weball: Play Katamari on Websites",
-      "leadId": "sig_a568fadd61b4",
+      "id": "clu_cadf3727d04c",
+      "title": "Oregon lawmakers approve money to buy an iconic waterfall listed on Redfin",
+      "leadId": "sig_ca4f9f9aae24",
       "memberIds": [
-        "sig_a568fadd61b4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T12:39:56Z",
-      "latestAt": "2026-10-18T12:39:56Z"
-    },
-    {
-      "id": "clu_4d540a0cc965",
-      "title": "DuckDB 2.0.0 LTS \"Cinnamon Teal\"",
-      "leadId": "sig_764a23f0c296",
-      "memberIds": [
-        "sig_764a23f0c296"
+        "sig_ca4f9f9aae24"
       ],
       "tags": [],
       "sources": [
@@ -2584,9 +2657,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-21T14:01:22Z",
-      "latestAt": "2026-10-21T14:01:22Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-21T15:20:04Z",
+      "latestAt": "2026-10-21T15:20:04Z"
+    },
+    {
+      "id": "clu_34368369e7b1",
+      "title": "OpenAI models are coming to Google Cloud",
+      "leadId": "sig_61f4d0141ff3",
+      "memberIds": [
+        "sig_61f4d0141ff3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-10-21T12:53:11Z",
+      "latestAt": "2026-10-21T12:53:11Z"
     },
     {
       "id": "clu_1df880bb2a61",
@@ -2635,7 +2725,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T15:42:45Z",
       "latestAt": "2026-10-20T15:42:45Z"
     },
@@ -2703,7 +2793,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.83,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-19T23:08:52Z",
       "latestAt": "2026-10-19T23:08:52Z"
     },
@@ -2788,7 +2878,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T09:21:34Z",
       "latestAt": "2026-10-19T09:21:34Z"
     },
@@ -2856,7 +2946,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T18:40:16Z",
       "latestAt": "2026-10-18T18:40:16Z"
     },
@@ -2878,55 +2968,21 @@
       "latestAt": "2026-10-18T15:26:06Z"
     },
     {
-      "id": "clu_a61ba7a6b356",
-      "title": "Java sealed classes and exhaustive pattern matching",
-      "leadId": "sig_98043109ddbd",
+      "id": "clu_1d8ad1e27b5e",
+      "title": "Meta ordered to pay $25B penalty in New Mexico Cambridge Analytica case",
+      "leadId": "sig_af5d3897eb07",
       "memberIds": [
-        "sig_98043109ddbd"
+        "sig_af5d3897eb07"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T14:47:37Z",
-      "latestAt": "2026-10-18T14:47:37Z"
-    },
-    {
-      "id": "clu_e7eb609524b9",
-      "title": "Show HN: The Zelda timeline to catch up before the Ocarina of Time remake",
-      "leadId": "sig_e9bd6e2a8f74",
-      "memberIds": [
-        "sig_e9bd6e2a8f74"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T13:06:54Z",
-      "latestAt": "2026-10-18T13:06:54Z"
-    },
-    {
-      "id": "clu_249ae44f48ac",
-      "title": "Open MicroManipulator – A sub-micrometer 3D motion control plattform",
-      "leadId": "sig_fcc34260855a",
-      "memberIds": [
-        "sig_fcc34260855a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T11:16:22Z",
-      "latestAt": "2026-10-18T11:16:22Z"
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-21T17:45:13Z",
+      "latestAt": "2026-10-21T17:45:13Z"
     },
     {
       "id": "clu_7276767b6551",
@@ -2997,6 +3053,23 @@
       "latestAt": "2026-10-20T18:51:40Z"
     },
     {
+      "id": "clu_9fba395a89f8",
+      "title": "Tiny possum and glider thought extinct for 6000 years found in remote West Papua",
+      "leadId": "sig_cf7d5e19d2b3",
+      "memberIds": [
+        "sig_cf7d5e19d2b3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-20T06:20:54Z",
+      "latestAt": "2026-10-20T06:20:54Z"
+    },
+    {
       "id": "clu_e1b294a0a184",
       "title": "Go will reject certificate chains containing eight distrusted SPKIs",
       "leadId": "sig_c5d69ce6a750",
@@ -3009,9 +3082,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T03:05:07Z",
       "latestAt": "2026-10-20T03:05:07Z"
+    },
+    {
+      "id": "clu_b1012e4f6b06",
+      "title": "Drupal is now light-years ahead of its reputation",
+      "leadId": "sig_4405f537c694",
+      "memberIds": [
+        "sig_4405f537c694"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-19T21:38:02Z",
+      "latestAt": "2026-10-19T21:38:02Z"
     },
     {
       "id": "clu_b9b40e80275f",
@@ -3060,7 +3150,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T12:06:03Z",
       "latestAt": "2026-10-19T12:06:03Z"
     },
@@ -3162,7 +3252,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T23:37:54Z",
       "latestAt": "2026-10-18T23:37:54Z"
     },
@@ -3218,28 +3308,11 @@
       "latestAt": "2026-10-18T15:00:40Z"
     },
     {
-      "id": "clu_fd9ace38de4c",
-      "title": "Restoration of Retinal Regenerative Potential",
-      "leadId": "sig_4bf079ef8abf",
+      "id": "clu_3ddc6782d58b",
+      "title": "Canary Tokens",
+      "leadId": "sig_e640f7b57596",
       "memberIds": [
-        "sig_4bf079ef8abf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T11:32:38Z",
-      "latestAt": "2026-10-18T11:32:38Z"
-    },
-    {
-      "id": "clu_0973fca541f8",
-      "title": "Compromised LiteLLM 1.107.0 on PyPI Installs a Credential Stealer and Backdoor",
-      "leadId": "sig_a0e7a23f62c4",
-      "memberIds": [
-        "sig_a0e7a23f62c4"
+        "sig_e640f7b57596"
       ],
       "tags": [],
       "sources": [
@@ -3247,9 +3320,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-21T14:00:26Z",
-      "latestAt": "2026-10-21T14:00:26Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-21T18:45:04Z",
+      "latestAt": "2026-10-21T18:45:04Z"
+    },
+    {
+      "id": "clu_a60aa9ff8944",
+      "title": "New plastic pollution discovered: 'Plasticorals' coral rubble fused with plastic",
+      "leadId": "sig_9525815776e4",
+      "memberIds": [
+        "sig_9525815776e4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-21T16:20:37Z",
+      "latestAt": "2026-10-21T16:20:37Z"
     },
     {
       "id": "clu_6bd54d76fa8c",
@@ -3354,6 +3444,23 @@
       "latestAt": "2026-10-20T04:37:43Z"
     },
     {
+      "id": "clu_37e3a6329493",
+      "title": "C++ futures part 1: The mental model",
+      "leadId": "sig_0fd78920e0c7",
+      "memberIds": [
+        "sig_0fd78920e0c7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-19T18:05:53Z",
+      "latestAt": "2026-10-19T18:05:53Z"
+    },
+    {
       "id": "clu_b7e3f23e5ffa",
       "title": "Evidence (YC S21) Is Hiring Software Engineers",
       "leadId": "sig_7a6b76a5b521",
@@ -3456,55 +3563,89 @@
       "latestAt": "2026-10-18T17:21:23Z"
     },
     {
-      "id": "clu_d594e50bb5b0",
-      "title": "Anthropic's proposed AI safety bill only kicks in if 50 deaths or $1B in damages",
-      "leadId": "sig_a257dddc2d05",
+      "id": "clu_50be13d1fa04",
+      "title": "Plex laid off the whole player team",
+      "leadId": "sig_a86f6e13e384",
       "memberIds": [
-        "sig_a257dddc2d05"
+        "sig_a86f6e13e384"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-18T14:30:27Z",
-      "latestAt": "2026-10-18T14:30:27Z"
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-21T19:32:10Z",
+      "latestAt": "2026-10-21T19:32:10Z"
     },
     {
-      "id": "clu_76d6080165ea",
-      "title": "A new way to think about borrow checking (in reverse)",
-      "leadId": "sig_160998fa7ad9",
+      "id": "clu_21a0744591ab",
+      "title": "Google's Rust Style Guide",
+      "leadId": "sig_ca78317f24e4",
       "memberIds": [
-        "sig_160998fa7ad9"
+        "sig_ca78317f24e4"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T12:11:13Z",
-      "latestAt": "2026-10-18T12:11:13Z"
+      "importance": 0.29,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-21T19:11:57Z",
+      "latestAt": "2026-10-21T19:11:57Z"
     },
     {
-      "id": "clu_6d74b4284ef7",
-      "title": "The Brain Sandwich",
-      "leadId": "sig_1123defc000a",
+      "id": "clu_14d11b53834e",
+      "title": "GitLab CVSS 10.0 Integer Overflow issue",
+      "leadId": "sig_7cd25ce54ea6",
       "memberIds": [
-        "sig_1123defc000a"
+        "sig_7cd25ce54ea6"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T11:15:37Z",
-      "latestAt": "2026-10-18T11:15:37Z"
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-21T19:01:12Z",
+      "latestAt": "2026-10-21T19:01:12Z"
+    },
+    {
+      "id": "clu_920b71a762e0",
+      "title": "Anthropic's Public Benefit Charter",
+      "leadId": "sig_51710a64a95f",
+      "memberIds": [
+        "sig_51710a64a95f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-21T18:29:54Z",
+      "latestAt": "2026-10-21T18:29:54Z"
+    },
+    {
+      "id": "clu_423a6dea1852",
+      "title": "Show HN: I told people I'm a convicted felon after 20 years of hiding it",
+      "leadId": "sig_4683aba59087",
+      "memberIds": [
+        "sig_4683aba59087"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-10-21T15:46:43Z",
+      "latestAt": "2026-10-21T15:46:43Z"
     },
     {
       "id": "clu_f52f908e3ec7",
@@ -3604,9 +3745,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 1,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-20T12:18:02Z",
       "latestAt": "2026-10-20T12:18:02Z"
+    },
+    {
+      "id": "clu_45a784e443b1",
+      "title": "Why Windows 11 still ships with Windows 95's memory manager hidden inside it",
+      "leadId": "sig_efad6de47c08",
+      "memberIds": [
+        "sig_efad6de47c08"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-20T00:14:03Z",
+      "latestAt": "2026-10-20T00:14:03Z"
     },
     {
       "id": "clu_6f17bffd6836",
@@ -3689,77 +3847,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T18:59:09Z",
       "latestAt": "2026-10-18T18:59:09Z"
-    },
-    {
-      "id": "clu_9c1b99869aba",
-      "title": "Tesla 'Cannot Guarantee' Roadster Reservation Holders Will Ever Get a Car",
-      "leadId": "sig_57a3f9e3edf8",
-      "memberIds": [
-        "sig_57a3f9e3edf8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-18T14:16:41Z",
-      "latestAt": "2026-10-18T14:16:41Z"
-    },
-    {
-      "id": "clu_04d8e2139d75",
-      "title": "Theranos-Style Fraud Has Become the Norm",
-      "leadId": "sig_81d2e4df8d9f",
-      "memberIds": [
-        "sig_81d2e4df8d9f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T14:05:36Z",
-      "latestAt": "2026-10-18T14:05:36Z"
-    },
-    {
-      "id": "clu_c576e7e00948",
-      "title": "Making Solar Panels with a Microwave [video]",
-      "leadId": "sig_6a89455087bd",
-      "memberIds": [
-        "sig_6a89455087bd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T10:25:07Z",
-      "latestAt": "2026-10-18T10:25:07Z"
-    },
-    {
-      "id": "clu_cadf3727d04c",
-      "title": "Oregon lawmakers approve money to buy an iconic waterfall listed on Redfin",
-      "leadId": "sig_ca4f9f9aae24",
-      "memberIds": [
-        "sig_ca4f9f9aae24"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-21T15:20:04Z",
-      "latestAt": "2026-10-21T15:20:04Z"
     },
     {
       "id": "clu_44de61ed0764",
@@ -3830,23 +3920,6 @@
       "latestAt": "2026-10-19T19:19:33Z"
     },
     {
-      "id": "clu_37e3a6329493",
-      "title": "C++ futures part 1: The mental model",
-      "leadId": "sig_0fd78920e0c7",
-      "memberIds": [
-        "sig_0fd78920e0c7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-19T18:05:53Z",
-      "latestAt": "2026-10-19T18:05:53Z"
-    },
-    {
       "id": "clu_2123efebbb52",
       "title": "Cairn: Open windows into AI-driven cyber operations",
       "leadId": "sig_46e866d9a597",
@@ -3859,7 +3932,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T13:35:12Z",
       "latestAt": "2026-10-19T13:35:12Z"
     },
@@ -3876,7 +3949,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T12:47:42Z",
       "latestAt": "2026-10-19T12:47:42Z"
     },
@@ -3913,57 +3986,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-18T17:40:56Z",
       "latestAt": "2026-10-18T17:40:56Z"
-    },
-    {
-      "id": "clu_64b7e55aa2e5",
-      "title": "The Electronic Disturbance Theater and Electronic Civil Disobedience",
-      "leadId": "sig_da3d59e95cdc",
-      "memberIds": [
-        "sig_da3d59e95cdc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T13:41:06Z",
-      "latestAt": "2026-10-18T13:41:06Z"
-    },
-    {
-      "id": "clu_970bdcccde07",
-      "title": "How employment is changing at Anthropic",
-      "leadId": "sig_f1073754b8e0",
-      "memberIds": [
-        "sig_f1073754b8e0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T10:49:26Z",
-      "latestAt": "2026-10-18T10:49:26Z"
-    },
-    {
-      "id": "clu_4cb0429ac14f",
-      "title": "PHP Foundation's Overview of CVE-2026-109618 and CVE-2026-109619",
-      "leadId": "sig_2ce3f3251873",
-      "memberIds": [
-        "sig_2ce3f3251873"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-10-21T15:48:56Z",
-      "latestAt": "2026-10-21T15:48:56Z"
     },
     {
       "id": "clu_face3658c56d",
@@ -4015,23 +4037,6 @@
       "novelty": 0.85,
       "firstSeenAt": "2026-10-20T01:53:51Z",
       "latestAt": "2026-10-20T01:53:51Z"
-    },
-    {
-      "id": "clu_b1012e4f6b06",
-      "title": "Drupal is now light-years ahead of its reputation",
-      "leadId": "sig_4405f537c694",
-      "memberIds": [
-        "sig_4405f537c694"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-19T21:38:02Z",
-      "latestAt": "2026-10-19T21:38:02Z"
     },
     {
       "id": "clu_7204e79895f4",
@@ -4131,7 +4136,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T12:13:36Z",
       "latestAt": "2026-10-19T12:13:36Z"
     },
@@ -4182,7 +4187,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T20:43:40Z",
       "latestAt": "2026-10-18T20:43:40Z"
     },
@@ -4289,40 +4294,6 @@
       "latestAt": "2026-10-19T13:53:52Z"
     },
     {
-      "id": "clu_1ff18401130b",
-      "title": "How Far Will AI Assistants Go for a Refund They Can't Get?",
-      "leadId": "sig_6e2930f20afd",
-      "memberIds": [
-        "sig_6e2930f20afd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T12:22:58Z",
-      "latestAt": "2026-10-18T12:22:58Z"
-    },
-    {
-      "id": "clu_d8e6f0e64c1d",
-      "title": "Kids are outsmarting social media bans. That's not a problem we need to solve",
-      "leadId": "sig_99e362e34fdd",
-      "memberIds": [
-        "sig_99e362e34fdd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T11:02:28Z",
-      "latestAt": "2026-10-18T11:02:28Z"
-    },
-    {
       "id": "clu_5d3408efe0c7",
       "title": "Show HN: Linkit – AI bookmark manager, 100% free and open source",
       "leadId": "sig_ed5596a5e7c0",
@@ -4369,9 +4340,26 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.87,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-18T21:24:13Z",
       "latestAt": "2026-10-18T21:24:13Z"
+    },
+    {
+      "id": "clu_4fce9737aef0",
+      "title": "After automation: Solo founding will be the default",
+      "leadId": "sig_6868c41e312e",
+      "memberIds": [
+        "sig_6868c41e312e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-21T19:44:49Z",
+      "latestAt": "2026-10-21T19:44:49Z"
     },
     {
       "id": "clu_798130d67f2a",
