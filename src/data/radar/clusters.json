@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-21T11:35:24.087Z",
+  "updatedAt": "2026-10-21T16:06:20.230Z",
   "items": [
     {
       "id": "clu_f9e2551c31fb",
@@ -18,7 +18,7 @@
       ],
       "size": 2,
       "importance": 0.98,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-21T10:38:20.000Z",
       "latestAt": "2026-10-21T10:38:25.000Z"
     },
@@ -62,6 +62,26 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-19T08:05:45.000Z",
       "latestAt": "2026-10-20T03:01:54.000Z"
+    },
+    {
+      "id": "clu_785bab13e24b",
+      "title": "The bridge to agent-scale Git infrastructure",
+      "leadId": "sig_20a259028135",
+      "memberIds": [
+        "sig_20a259028135"
+      ],
+      "tags": [
+        "dev-productivity",
+        "agents"
+      ],
+      "sources": [
+        "github-eng"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-21T16:00:00.000Z",
+      "latestAt": "2026-10-21T16:00:00.000Z"
     },
     {
       "id": "clu_8b5115ebab76",
@@ -120,9 +140,30 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.91,
+      "novelty": 0.82,
       "firstSeenAt": "2026-10-19T00:00:00.000Z",
       "latestAt": "2026-10-19T00:00:00.000Z"
+    },
+    {
+      "id": "clu_52eec4086cf1",
+      "title": "AI Gateway logs now show session affinity",
+      "leadId": "sig_f3b4b96b5bbd",
+      "memberIds": [
+        "sig_f3b4b96b5bbd"
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-18T20:03:00.000Z",
+      "latestAt": "2026-10-18T20:03:00.000Z"
     },
     {
       "id": "clu_6a58acb786c3",
@@ -302,7 +343,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-19T17:59:58.000Z",
       "latestAt": "2026-10-19T17:59:58.000Z"
     },
@@ -483,7 +524,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-19T17:55:35.000Z",
       "latestAt": "2026-10-19T17:55:35.000Z"
     },
@@ -569,26 +610,6 @@
       "latestAt": "2026-10-18T20:48:14Z"
     },
     {
-      "id": "clu_d338e3991fa9",
-      "title": "Show HN: Sphinx – a hook that quizzes you on your AI's code before shipping",
-      "leadId": "sig_d3c35db34ec3",
-      "memberIds": [
-        "sig_d3c35db34ec3"
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.83,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-18T04:33:49Z",
-      "latestAt": "2026-10-18T04:33:49Z"
-    },
-    {
       "id": "clu_68c756272e37",
       "title": "Show HN: WhatsApp MCP running free on Cloudflare",
       "leadId": "sig_6f2aca72a3fc",
@@ -604,7 +625,7 @@
       ],
       "size": 1,
       "importance": 0.82,
-      "novelty": 0.83,
+      "novelty": 0.85,
       "firstSeenAt": "2026-10-18T21:36:10Z",
       "latestAt": "2026-10-18T21:36:10Z"
     },
@@ -624,9 +645,29 @@
       ],
       "size": 1,
       "importance": 0.81,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T05:55:31Z",
       "latestAt": "2026-10-19T05:55:31Z"
+    },
+    {
+      "id": "clu_916c35cd0a47",
+      "title": "LayerFS: The filesystem for AI coding agents",
+      "leadId": "sig_398039592228",
+      "memberIds": [
+        "sig_398039592228"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-10-21T12:34:46Z",
+      "latestAt": "2026-10-21T12:34:46Z"
     },
     {
       "id": "clu_75dbab9f94e4",
@@ -646,26 +687,6 @@
       "novelty": 0.64,
       "firstSeenAt": "2026-10-21T10:38:29.000Z",
       "latestAt": "2026-10-21T10:38:29.000Z"
-    },
-    {
-      "id": "clu_da3ea34bfcbd",
-      "title": "Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5",
-      "leadId": "sig_ad69629782d0",
-      "memberIds": [
-        "sig_ad69629782d0"
-      ],
-      "tags": [
-        "dev-productivity",
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.76,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-10-18T04:04:58Z",
-      "latestAt": "2026-10-18T04:04:58Z"
     },
     {
       "id": "clu_63a5162f22f3",
@@ -702,7 +723,7 @@
       ],
       "size": 1,
       "importance": 0.72,
-      "novelty": 0.88,
+      "novelty": 0.75,
       "firstSeenAt": "2026-10-19T00:00:00.000Z",
       "latestAt": "2026-10-19T00:00:00.000Z"
     },
@@ -1063,7 +1084,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-19T17:59:59.000Z",
       "latestAt": "2026-10-19T17:59:59.000Z"
     },
@@ -1353,6 +1374,25 @@
       "latestAt": "2026-10-19T15:28:24Z"
     },
     {
+      "id": "clu_e1043020da59",
+      "title": "Skipped monorepo deployments no longer count against limits",
+      "leadId": "sig_ee10f39a97a1",
+      "memberIds": [
+        "sig_ee10f39a97a1"
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-21T00:00:00.000Z",
+      "latestAt": "2026-10-21T00:00:00.000Z"
+    },
+    {
       "id": "clu_442a4a1c38f2",
       "title": "Publish fake stats, get cited in LLMs",
       "leadId": "sig_6a01ce2d8f26",
@@ -1367,7 +1407,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-20T13:06:22Z",
       "latestAt": "2026-10-20T13:06:22Z"
     },
@@ -1386,16 +1426,16 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T21:09:12Z",
       "latestAt": "2026-10-18T21:09:12Z"
     },
     {
-      "id": "clu_c6d807373fa6",
-      "title": "RuneScape Bench: MMOs for Agents [video]",
-      "leadId": "sig_18c6e7c34c39",
+      "id": "clu_88f06be37907",
+      "title": "Patch the Planet: global response coordination as agents uncover vulnerabilities",
+      "leadId": "sig_d3f519557f32",
       "memberIds": [
-        "sig_18c6e7c34c39"
+        "sig_d3f519557f32"
       ],
       "tags": [
         "agents"
@@ -1404,29 +1444,10 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.64,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-17T23:24:05Z",
-      "latestAt": "2026-10-17T23:24:05Z"
-    },
-    {
-      "id": "clu_8d77c9b31053",
-      "title": "I built a programming language that LLMs can't use",
-      "leadId": "sig_768304b3cd48",
-      "memberIds": [
-        "sig_768304b3cd48"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-17T22:26:47Z",
-      "latestAt": "2026-10-17T22:26:47Z"
+      "importance": 0.62,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-21T14:03:43Z",
+      "latestAt": "2026-10-21T14:03:43Z"
     },
     {
       "id": "clu_9d554b0ef3ef",
@@ -1541,6 +1562,25 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-10-19T16:00:18Z",
       "latestAt": "2026-10-19T16:00:18Z"
+    },
+    {
+      "id": "clu_e46ddf34766a",
+      "title": "Using thousands of AI agents to uncover new leads in biological data",
+      "leadId": "sig_1de8e62ff715",
+      "memberIds": [
+        "sig_1de8e62ff715"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-10-21T13:37:00Z",
+      "latestAt": "2026-10-21T13:37:00Z"
     },
     {
       "id": "clu_f1d94f9caaba",
@@ -1714,6 +1754,25 @@
       "latestAt": "2026-10-18T14:31:52Z"
     },
     {
+      "id": "clu_21a9dd1cb251",
+      "title": "Show HN: Sumi.css – CSS Framework",
+      "leadId": "sig_eb40d45d68e1",
+      "memberIds": [
+        "sig_eb40d45d68e1"
+      ],
+      "tags": [
+        "design-systems"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.5,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-21T12:50:33Z",
+      "latestAt": "2026-10-21T12:50:33Z"
+    },
+    {
       "id": "clu_8df0079921ea",
       "title": "WebSocket support is now generally available",
       "leadId": "sig_066e84ea5638",
@@ -1816,6 +1875,40 @@
       "latestAt": "2026-10-20T13:58:33Z"
     },
     {
+      "id": "clu_c01ff95aa804",
+      "title": "PHP 8.2.35",
+      "leadId": "sig_11e92edf73fb",
+      "memberIds": [
+        "sig_11e92edf73fb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-21T13:45:33Z",
+      "latestAt": "2026-10-21T13:45:33Z"
+    },
+    {
+      "id": "clu_a91e8b5aec00",
+      "title": "Eight Bits of Trust; eMudhra's CA keys cracked in milliseconds",
+      "leadId": "sig_14e022775599",
+      "memberIds": [
+        "sig_14e022775599"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-21T09:08:08Z",
+      "latestAt": "2026-10-21T09:08:08Z"
+    },
+    {
       "id": "clu_24dc19bb74f1",
       "title": "Voxtral 3",
       "leadId": "sig_afe5d96a9d46",
@@ -1896,7 +1989,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.82,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-19T09:05:07Z",
       "latestAt": "2026-10-19T09:05:07Z"
     },
@@ -1950,23 +2043,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-18T14:48:01Z",
       "latestAt": "2026-10-18T14:48:01Z"
-    },
-    {
-      "id": "clu_9c3a07730e56",
-      "title": "DeepSeek search and fetch – $0.75 per 1000 successful requests",
-      "leadId": "sig_48479cd7194a",
-      "memberIds": [
-        "sig_48479cd7194a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T06:50:36Z",
-      "latestAt": "2026-10-18T06:50:36Z"
     },
     {
       "id": "clu_8fc202bb00bd",
@@ -2151,7 +2227,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.79,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-19T11:24:34Z",
       "latestAt": "2026-10-19T11:24:34Z"
     },
@@ -2207,55 +2283,72 @@
       "latestAt": "2026-10-18T13:48:48Z"
     },
     {
-      "id": "clu_29ee2bab8e15",
-      "title": "How the Elizabeth Holmes documentary “You Can See Everything” is deceiving",
-      "leadId": "sig_32b83c7f52bb",
+      "id": "clu_409158824962",
+      "title": "The No Kings Takedown Is Why You Shouldn't Rent Your Megaphone from Zuck",
+      "leadId": "sig_744c04908177",
       "memberIds": [
-        "sig_32b83c7f52bb"
+        "sig_744c04908177"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-18T03:19:49Z",
-      "latestAt": "2026-10-18T03:19:49Z"
-    },
-    {
-      "id": "clu_37eb7856e62b",
-      "title": "NY announces game ownership bill requiring ownership rather than licensing",
-      "leadId": "sig_1b57e911f336",
-      "memberIds": [
-        "sig_1b57e911f336"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-10-18T00:14:22Z",
-      "latestAt": "2026-10-18T00:14:22Z"
+      "firstSeenAt": "2026-10-21T14:01:25Z",
+      "latestAt": "2026-10-21T14:01:25Z"
     },
     {
-      "id": "clu_b4379e1fd405",
-      "title": "There's never been a better time to go into math (by: 3blue1brown) [video]",
-      "leadId": "sig_f39dc488c779",
+      "id": "clu_e2fea0dac7c3",
+      "title": "PHP2Shell: AI uncovers critical RCE in PHP",
+      "leadId": "sig_d31a18ead424",
       "memberIds": [
-        "sig_f39dc488c779"
+        "sig_d31a18ead424"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-10-21T13:43:19Z",
+      "latestAt": "2026-10-21T13:43:19Z"
+    },
+    {
+      "id": "clu_25582e101ba3",
+      "title": "Dutch National Cyber Security Center is Offline because it uses PHP",
+      "leadId": "sig_deffc0ecd428",
+      "memberIds": [
+        "sig_deffc0ecd428"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-21T12:31:28Z",
+      "latestAt": "2026-10-21T12:31:28Z"
+    },
+    {
+      "id": "clu_7de1fd594609",
+      "title": "Qwen3-Coder writes less secure code when told it's for a US persona",
+      "leadId": "sig_44c0eb768600",
+      "memberIds": [
+        "sig_44c0eb768600"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
       "novelty": 0.92,
-      "firstSeenAt": "2026-10-17T23:26:35Z",
-      "latestAt": "2026-10-17T23:26:35Z"
+      "firstSeenAt": "2026-10-21T12:22:39Z",
+      "latestAt": "2026-10-21T12:22:39Z"
     },
     {
       "id": "clu_3305d12fb5c1",
@@ -2270,7 +2363,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.94,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-21T09:07:49Z",
       "latestAt": "2026-10-21T09:07:49Z"
     },
@@ -2355,7 +2448,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T13:39:24Z",
       "latestAt": "2026-10-20T13:39:24Z"
     },
@@ -2479,62 +2572,11 @@
       "latestAt": "2026-10-18T12:39:56Z"
     },
     {
-      "id": "clu_22f66d31aa32",
-      "title": "Legal experts warn Meta's new terms still grant broad scraping permissions",
-      "leadId": "sig_7b51d2f54a77",
+      "id": "clu_4d540a0cc965",
+      "title": "DuckDB 2.0.0 LTS \"Cinnamon Teal\"",
+      "leadId": "sig_764a23f0c296",
       "memberIds": [
-        "sig_7b51d2f54a77"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T10:21:51Z",
-      "latestAt": "2026-10-18T10:21:51Z"
-    },
-    {
-      "id": "clu_ef6c6262a487",
-      "title": "Parser Combinators",
-      "leadId": "sig_3337df1b3bee",
-      "memberIds": [
-        "sig_3337df1b3bee"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T08:19:53Z",
-      "latestAt": "2026-10-18T08:19:53Z"
-    },
-    {
-      "id": "clu_11aaa86960ca",
-      "title": "Dogs seem to agree with humans that 'bouba' is round and 'kiki' is spiky",
-      "leadId": "sig_66eb35d524c0",
-      "memberIds": [
-        "sig_66eb35d524c0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T01:38:08Z",
-      "latestAt": "2026-10-18T01:38:08Z"
-    },
-    {
-      "id": "clu_a91e8b5aec00",
-      "title": "Eight Bits of Trust; eMudhra's CA keys cracked in milliseconds",
-      "leadId": "sig_14e022775599",
-      "memberIds": [
-        "sig_14e022775599"
+        "sig_764a23f0c296"
       ],
       "tags": [],
       "sources": [
@@ -2542,9 +2584,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-10-21T09:08:08Z",
-      "latestAt": "2026-10-21T09:08:08Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-21T14:01:22Z",
+      "latestAt": "2026-10-21T14:01:22Z"
+    },
+    {
+      "id": "clu_1df880bb2a61",
+      "title": "Whatever Happened to Fire Escapes",
+      "leadId": "sig_c450ef4df328",
+      "memberIds": [
+        "sig_c450ef4df328"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-21T10:14:43Z",
+      "latestAt": "2026-10-21T10:14:43Z"
     },
     {
       "id": "clu_afd975cf5d8b",
@@ -2717,6 +2776,40 @@
       "latestAt": "2026-10-19T13:36:43Z"
     },
     {
+      "id": "clu_98fa9e444684",
+      "title": "Way to Play Super Mario 64: On Apple Vision Pro",
+      "leadId": "sig_311a599fff01",
+      "memberIds": [
+        "sig_311a599fff01"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-19T09:21:34Z",
+      "latestAt": "2026-10-19T09:21:34Z"
+    },
+    {
+      "id": "clu_6a10d3f81ee3",
+      "title": "The Decoherence Trap",
+      "leadId": "sig_d9426ea60ed9",
+      "memberIds": [
+        "sig_d9426ea60ed9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-19T08:35:44Z",
+      "latestAt": "2026-10-19T08:35:44Z"
+    },
+    {
       "id": "clu_f13a3fddf4fc",
       "title": "Superlite: A Faster Alternatie to Superpowers",
       "leadId": "sig_16d9e0c947ef",
@@ -2746,7 +2839,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T18:48:04Z",
       "latestAt": "2026-10-18T18:48:04Z"
     },
@@ -2814,7 +2907,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T13:06:54Z",
       "latestAt": "2026-10-18T13:06:54Z"
     },
@@ -2834,6 +2927,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-18T11:16:22Z",
       "latestAt": "2026-10-18T11:16:22Z"
+    },
+    {
+      "id": "clu_7276767b6551",
+      "title": "Most advice is right for the person giving it",
+      "leadId": "sig_b90e345ae05a",
+      "memberIds": [
+        "sig_b90e345ae05a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-21T13:17:33Z",
+      "latestAt": "2026-10-21T13:17:33Z"
     },
     {
       "id": "clu_19e778cc9c7e",
@@ -3018,7 +3128,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T01:55:03Z",
       "latestAt": "2026-10-19T01:55:03Z"
     },
@@ -3035,7 +3145,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T00:43:01Z",
       "latestAt": "2026-10-19T00:43:01Z"
     },
@@ -3052,7 +3162,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-18T23:37:54Z",
       "latestAt": "2026-10-18T23:37:54Z"
     },
@@ -3125,21 +3235,38 @@
       "latestAt": "2026-10-18T11:32:38Z"
     },
     {
-      "id": "clu_0135ed85f6c3",
-      "title": "JAXA is about to perform a Phobos sample return mission",
-      "leadId": "sig_6e661f954ff9",
+      "id": "clu_0973fca541f8",
+      "title": "Compromised LiteLLM 1.107.0 on PyPI Installs a Credential Stealer and Backdoor",
+      "leadId": "sig_a0e7a23f62c4",
       "memberIds": [
-        "sig_6e661f954ff9"
+        "sig_a0e7a23f62c4"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
+      "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-10-18T06:40:55Z",
-      "latestAt": "2026-10-18T06:40:55Z"
+      "firstSeenAt": "2026-10-21T14:00:26Z",
+      "latestAt": "2026-10-21T14:00:26Z"
+    },
+    {
+      "id": "clu_6bd54d76fa8c",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "leadId": "sig_d60159c1cc86",
+      "memberIds": [
+        "sig_d60159c1cc86"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-10-21T12:00:24Z",
+      "latestAt": "2026-10-21T12:00:24Z"
     },
     {
       "id": "clu_588aec320e97",
@@ -3171,7 +3298,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-20T17:43:11Z",
       "latestAt": "2026-10-20T17:43:11Z"
     },
@@ -3256,7 +3383,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T14:23:55Z",
       "latestAt": "2026-10-19T14:23:55Z"
     },
@@ -3273,26 +3400,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.77,
+      "novelty": 0.82,
       "firstSeenAt": "2026-10-19T13:00:47Z",
       "latestAt": "2026-10-19T13:00:47Z"
-    },
-    {
-      "id": "clu_6a10d3f81ee3",
-      "title": "The Decoherence Trap",
-      "leadId": "sig_d9426ea60ed9",
-      "memberIds": [
-        "sig_d9426ea60ed9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-19T08:35:44Z",
-      "latestAt": "2026-10-19T08:35:44Z"
     },
     {
       "id": "clu_9a0f74a596f5",
@@ -3375,7 +3485,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T12:11:13Z",
       "latestAt": "2026-10-18T12:11:13Z"
     },
@@ -3397,72 +3507,21 @@
       "latestAt": "2026-10-18T11:15:37Z"
     },
     {
-      "id": "clu_c13b755f427d",
-      "title": "A Mole Infiltrated the Highest Ranks of American Militias",
-      "leadId": "sig_320589ac2dc2",
+      "id": "clu_f52f908e3ec7",
+      "title": "Delays for Pull Requests and Webhook deliveries",
+      "leadId": "sig_42973795d056",
       "memberIds": [
-        "sig_320589ac2dc2"
+        "sig_42973795d056"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-10-18T04:59:24Z",
-      "latestAt": "2026-10-18T04:59:24Z"
-    },
-    {
-      "id": "clu_5d54c807fafa",
-      "title": "Beyond Tetris: The Other Games of Alexey Pajitnov [video]",
-      "leadId": "sig_25e004d5415a",
-      "memberIds": [
-        "sig_25e004d5415a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-10-17T23:08:30Z",
-      "latestAt": "2026-10-17T23:08:30Z"
-    },
-    {
-      "id": "clu_4285145f0bf6",
-      "title": "JDK 28",
-      "leadId": "sig_e168843b18ab",
-      "memberIds": [
-        "sig_e168843b18ab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-17T21:37:07Z",
-      "latestAt": "2026-10-17T21:37:07Z"
-    },
-    {
-      "id": "clu_f493f023278a",
-      "title": "How Do Fungi Keep the Planet Healthy?",
-      "leadId": "sig_175468068a42",
-      "memberIds": [
-        "sig_175468068a42"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-17T20:27:22Z",
-      "latestAt": "2026-10-17T20:27:22Z"
+      "firstSeenAt": "2026-10-21T14:56:57Z",
+      "latestAt": "2026-10-21T14:56:57Z"
     },
     {
       "id": "clu_6f8276d1a1c4",
@@ -3494,7 +3553,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-20T15:19:19Z",
       "latestAt": "2026-10-20T15:19:19Z"
     },
@@ -3565,6 +3624,23 @@
       "novelty": 0.87,
       "firstSeenAt": "2026-10-19T13:07:07Z",
       "latestAt": "2026-10-19T13:07:07Z"
+    },
+    {
+      "id": "clu_a79a305c18b6",
+      "title": "The Lucrative World of Literary Scams",
+      "leadId": "sig_cda2eeeb2b52",
+      "memberIds": [
+        "sig_cda2eeeb2b52"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-19T11:43:35Z",
+      "latestAt": "2026-10-19T11:43:35Z"
     },
     {
       "id": "clu_107866a70368",
@@ -3664,67 +3740,16 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T10:25:07Z",
       "latestAt": "2026-10-18T10:25:07Z"
     },
     {
-      "id": "clu_325fef692f6b",
-      "title": "Matthew Prince on why Cloudflare offers a free version and always will",
-      "leadId": "sig_be5a6f6ecfd9",
+      "id": "clu_cadf3727d04c",
+      "title": "Oregon lawmakers approve money to buy an iconic waterfall listed on Redfin",
+      "leadId": "sig_ca4f9f9aae24",
       "memberIds": [
-        "sig_be5a6f6ecfd9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T05:09:14Z",
-      "latestAt": "2026-10-18T05:09:14Z"
-    },
-    {
-      "id": "clu_0297fcd6dccb",
-      "title": "The ovary doesn't retire after menopause",
-      "leadId": "sig_b0c9cfd9bbfc",
-      "memberIds": [
-        "sig_b0c9cfd9bbfc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T03:48:10Z",
-      "latestAt": "2026-10-18T03:48:10Z"
-    },
-    {
-      "id": "clu_996dfe6d6385",
-      "title": "What If Video Games Came on VHS? One Modder Is Finding Out",
-      "leadId": "sig_3146a38d84af",
-      "memberIds": [
-        "sig_3146a38d84af"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-17T21:12:16Z",
-      "latestAt": "2026-10-17T21:12:16Z"
-    },
-    {
-      "id": "clu_1df880bb2a61",
-      "title": "Whatever Happened to Fire Escapes",
-      "leadId": "sig_c450ef4df328",
-      "memberIds": [
-        "sig_c450ef4df328"
+        "sig_ca4f9f9aae24"
       ],
       "tags": [],
       "sources": [
@@ -3732,9 +3757,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-21T10:14:43Z",
-      "latestAt": "2026-10-21T10:14:43Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-21T15:20:04Z",
+      "latestAt": "2026-10-21T15:20:04Z"
+    },
+    {
+      "id": "clu_44de61ed0764",
+      "title": "PHP2Shell",
+      "leadId": "sig_85c56256dc87",
+      "memberIds": [
+        "sig_85c56256dc87"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-21T13:57:19Z",
+      "latestAt": "2026-10-21T13:57:19Z"
     },
     {
       "id": "clu_a64b108ec3f1",
@@ -3788,6 +3830,23 @@
       "latestAt": "2026-10-19T19:19:33Z"
     },
     {
+      "id": "clu_37e3a6329493",
+      "title": "C++ futures part 1: The mental model",
+      "leadId": "sig_0fd78920e0c7",
+      "memberIds": [
+        "sig_0fd78920e0c7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-19T18:05:53Z",
+      "latestAt": "2026-10-19T18:05:53Z"
+    },
+    {
       "id": "clu_2123efebbb52",
       "title": "Cairn: Open windows into AI-driven cyber operations",
       "leadId": "sig_46e866d9a597",
@@ -3820,23 +3879,6 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-10-19T12:47:42Z",
       "latestAt": "2026-10-19T12:47:42Z"
-    },
-    {
-      "id": "clu_98fa9e444684",
-      "title": "Way to Play Super Mario 64: On Apple Vision Pro",
-      "leadId": "sig_311a599fff01",
-      "memberIds": [
-        "sig_311a599fff01"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-19T09:21:34Z",
-      "latestAt": "2026-10-19T09:21:34Z"
     },
     {
       "id": "clu_6c066b0c96c8",
@@ -3905,6 +3947,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-18T10:49:26Z",
       "latestAt": "2026-10-18T10:49:26Z"
+    },
+    {
+      "id": "clu_4cb0429ac14f",
+      "title": "PHP Foundation's Overview of CVE-2026-109618 and CVE-2026-109619",
+      "leadId": "sig_2ce3f3251873",
+      "memberIds": [
+        "sig_2ce3f3251873"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-21T15:48:56Z",
+      "latestAt": "2026-10-21T15:48:56Z"
+    },
+    {
+      "id": "clu_face3658c56d",
+      "title": "Cloudflare deploys protections against php2shell vulnerability",
+      "leadId": "sig_dedbc374478f",
+      "memberIds": [
+        "sig_dedbc374478f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-21T14:11:14Z",
+      "latestAt": "2026-10-21T14:11:14Z"
     },
     {
       "id": "clu_c7ec39e49310",
@@ -4038,7 +4114,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-19T14:31:11Z",
       "latestAt": "2026-10-19T14:31:11Z"
     },
@@ -4128,23 +4204,6 @@
       "latestAt": "2026-10-18T17:19:34Z"
     },
     {
-      "id": "clu_0a6dc35d6d4d",
-      "title": "It's time to talk about TEEs",
-      "leadId": "sig_891768218378",
-      "memberIds": [
-        "sig_891768218378"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-18T10:14:42Z",
-      "latestAt": "2026-10-18T10:14:42Z"
-    },
-    {
       "id": "clu_d88bcf8ea0eb",
       "title": "Setting Up SSH Keys on macOS with Touch ID",
       "leadId": "sig_b8e65b94e56a",
@@ -4208,7 +4267,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-10-19T14:06:10Z",
       "latestAt": "2026-10-19T14:06:10Z"
     },
@@ -4242,7 +4301,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-18T12:22:58Z",
       "latestAt": "2026-10-18T12:22:58Z"
     },
@@ -4262,23 +4321,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-18T11:02:28Z",
       "latestAt": "2026-10-18T11:02:28Z"
-    },
-    {
-      "id": "clu_a40d0c99d5b0",
-      "title": "The game industry is broken – can we fix it?",
-      "leadId": "sig_627293222ff5",
-      "memberIds": [
-        "sig_627293222ff5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-18T05:27:58Z",
-      "latestAt": "2026-10-18T05:27:58Z"
     },
     {
       "id": "clu_5d3408efe0c7",
@@ -4398,40 +4440,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-10-19T22:53:38Z",
       "latestAt": "2026-10-19T22:53:38Z"
-    },
-    {
-      "id": "clu_33cfc150ec45",
-      "title": "Notes on the Complex Roots of Unity",
-      "leadId": "sig_8a37e687a280",
-      "memberIds": [
-        "sig_8a37e687a280"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T04:49:31Z",
-      "latestAt": "2026-10-18T04:49:31Z"
-    },
-    {
-      "id": "clu_c8d7ee918465",
-      "title": "Refurb weekend II: Alpha Micro Eagle 300 and friends",
-      "leadId": "sig_a0d6cec804e6",
-      "memberIds": [
-        "sig_a0d6cec804e6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-18T04:48:47Z",
-      "latestAt": "2026-10-18T04:48:47Z"
     }
   ]
 }
