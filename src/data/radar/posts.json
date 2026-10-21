@@ -1,6 +1,178 @@
 {
-  "updatedAt": "2026-10-21T07:28:57.279Z",
+  "updatedAt": "2026-10-21T13:42:05.658Z",
   "items": [
+    {
+      "id": "post_bec4904e261b",
+      "type": "signal",
+      "title": "Vite v8.3.5",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Vite v8.3.5",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.5",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite v8.3.5”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.5",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.5",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8b5115ebab76",
+      "createdAt": "2026-10-21T13:42:05.658Z",
+      "publishedAt": "2026-10-21T13:42:05.658Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_bd150e285816",
+      "type": "signal",
+      "title": "Evolving Agent Interfaces",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Evolving Agent Interfaces",
+          "url": "https://arxiv.org/abs/2610.28601v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Evolving Agent Interfaces”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Evolving Agent Interfaces",
+              "url": "https://arxiv.org/abs/2610.28601v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4814493dcb94",
+      "createdAt": "2026-10-21T13:42:05.658Z",
+      "publishedAt": "2026-10-21T13:42:05.658Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_eeec1ef278ad",
+      "type": "signal",
+      "title": "Node.js 2026-10-21, Version 22.23.4 'Jod' (LTS), @aduh95",
+      "dek": "Signal note · 2 sources · importance 0.98 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-10-21, Version 22.23.4 'Jod' (LTS), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v22.23.4",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Node.js 2026-10-21, Version 24.22.1 'Krypton' (LTS), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v24.22.1",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-10-21, Version 22.23.4 'Jod' (LTS), @aduh95”. The radar grouped this as 2 related items across 1 source on the JavaScript, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-10-21, Version 22.23.4 'Jod' (LTS), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v22.23.4",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Node.js 2026-10-21, Version 24.22.1 'Krypton' (LTS), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v24.22.1",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f9e2551c31fb",
+      "createdAt": "2026-10-21T13:42:05.654Z",
+      "publishedAt": "2026-10-21T13:42:05.655Z",
+      "autoPublished": true
+    },
     {
       "id": "post_44780615fb8c",
       "type": "signal",
@@ -7064,179 +7236,6 @@
       "clusterId": "clu_7d9ddd2d0747",
       "createdAt": "2026-10-14T06:06:15.989Z",
       "publishedAt": "2026-10-14T06:06:15.989Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5c002ee6a769",
-      "type": "signal",
-      "title": "Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data",
-          "url": "https://news.ycombinator.com/item?id=50073471",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (30 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Launch HN: Consus (YC F24) – LLM gateway for companies handling sensitive data",
-              "url": "https://news.ycombinator.com/item?id=50073471",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d5ae48d38000",
-      "createdAt": "2026-10-14T01:08:52.592Z",
-      "publishedAt": "2026-10-14T01:08:52.592Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c488f3db584a",
-      "type": "signal",
-      "title": "Making big downloads resumable in Firefox",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "Making big downloads resumable in Firefox",
-          "url": "https://lunarwatcher.codeberg.page/til/firefox/resumable-big-downloads.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Making big downloads resumable in Firefox",
-          "url": "https://news.ycombinator.com/item?id=50061791",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Making big downloads resumable in Firefox”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (264 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Making big downloads resumable in Firefox",
-              "url": "https://lunarwatcher.codeberg.page/til/firefox/resumable-big-downloads.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Making big downloads resumable in Firefox",
-              "url": "https://news.ycombinator.com/item?id=50061791",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f32605d451df",
-      "createdAt": "2026-10-14T01:08:52.592Z",
-      "publishedAt": "2026-10-14T01:08:52.592Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a58a1d04b5fb",
-      "type": "signal",
-      "title": "Mozilla Introduces Firefox Enterprise",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Mozilla Introduces Firefox Enterprise",
-          "url": "https://www.firefox.com/en-US/enterprise",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Mozilla Introduces Firefox Enterprise",
-          "url": "https://news.ycombinator.com/item?id=50070302",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Mozilla Introduces Firefox Enterprise”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (628 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mozilla Introduces Firefox Enterprise",
-              "url": "https://www.firefox.com/en-US/enterprise",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Mozilla Introduces Firefox Enterprise",
-              "url": "https://news.ycombinator.com/item?id=50070302",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7320137bc2f8",
-      "createdAt": "2026-10-14T01:08:52.587Z",
-      "publishedAt": "2026-10-14T01:08:52.588Z",
       "autoPublished": true
     }
   ]
