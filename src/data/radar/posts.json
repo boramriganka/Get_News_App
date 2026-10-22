@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-10-21T22:16:46.061Z",
+  "updatedAt": "2026-10-22T01:26:26.752Z",
   "items": [
+    {
+      "id": "post_c27854a9caa8",
+      "type": "signal",
+      "title": "Nexus-CLI – Pure Go Bridge to DeepSeek R1/V3 with Claude Code and Ollama Support",
+      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
+      "sources": [
+        {
+          "title": "Nexus-CLI – Pure Go Bridge to DeepSeek R1/V3 with Claude Code and Ollama Support",
+          "url": "https://github.com/xamrayev/nexus-cli",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Nexus-CLI – Pure Go Bridge to DeepSeek R1/V3 with Claude Code and Ollama Support",
+          "url": "https://news.ycombinator.com/item?id=50176129",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Nexus-CLI – Pure Go Bridge to DeepSeek R1/V3 with Claude Code and Ollama Support”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Nexus-CLI – Pure Go Bridge to DeepSeek R1/V3 with Claude Code and Ollama Support",
+              "url": "https://github.com/xamrayev/nexus-cli",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Nexus-CLI – Pure Go Bridge to DeepSeek R1/V3 with Claude Code and Ollama Support",
+              "url": "https://news.ycombinator.com/item?id=50176129",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_63a5162f22f3",
+      "createdAt": "2026-10-22T01:26:26.751Z",
+      "publishedAt": "2026-10-22T01:26:26.751Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a50776b4cef2",
+      "type": "signal",
+      "title": "Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs",
+          "url": "https://arxiv.org/abs/2610.28632v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs",
+              "url": "https://arxiv.org/abs/2610.28632v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_def646338b45",
+      "createdAt": "2026-10-22T01:26:26.751Z",
+      "publishedAt": "2026-10-22T01:26:26.751Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6866ba354c9c",
+      "type": "signal",
+      "title": "Show HN: Omnara – Open-Source Alternative to Claude Managed Agents",
+      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Omnara – Open-Source Alternative to Claude Managed Agents",
+          "url": "https://github.com/omnara-ai/omnara",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Omnara – Open-Source Alternative to Claude Managed Agents",
+          "url": "https://news.ycombinator.com/item?id=50183892",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Omnara – Open-Source Alternative to Claude Managed Agents”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Omnara – Open-Source Alternative to Claude Managed Agents",
+              "url": "https://github.com/omnara-ai/omnara",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Omnara – Open-Source Alternative to Claude Managed Agents",
+              "url": "https://news.ycombinator.com/item?id=50183892",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7546abf1e789",
+      "createdAt": "2026-10-22T01:26:26.746Z",
+      "publishedAt": "2026-10-22T01:26:26.746Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d847ae2e25d2",
       "type": "signal",
@@ -7074,228 +7253,6 @@
       "clusterId": "clu_3f52501284bc",
       "createdAt": "2026-10-14T20:37:18.858Z",
       "publishedAt": "2026-10-14T20:37:18.859Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ccf07f166935",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-10-14",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Node.js 2026-10-14, Version 26.12.0 (Current), @richardlau",
-          "url": "https://github.com/nodejs/node/releases/tag/v26.12.0",
-          "source": "Node.js releases"
-        },
-        {
-          "title": "Node.js 2026-10-14, Version 24.22.0 'Krypton' (LTS), @richardlau prepared by @aduh95",
-          "url": "https://github.com/nodejs/node/releases/tag/v24.22.0",
-          "source": "Node.js releases"
-        },
-        {
-          "title": "TV4 postpones show after AI agent erases edited material",
-          "url": "https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Is 'Attention' the Essence of Intelligence?",
-          "url": "https://www.quantamagazine.org/is-attention-the-essence-of-intelligence-20261012",
-          "source": "Hacker News"
-        },
-        {
-          "title": "What agents mean for Rust (and vice versa)",
-          "url": "https://smallcultfollowing.com/babysteps/blog/2026/10/14/agentic-dev-and-rust",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Parsimony – an open-source benchmark for how much code AI models add",
-          "url": "https://parsimony.lasu.dev/",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "javascript",
-        "browser",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 37 signals from 2 sources in the last 24 hours. The strongest activity sits on the Browser internals, JavaScript, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Node.js 2026-10-14, Version 26.12.0 (Current), @richardlau — 1 source, importance 0.98, on the JavaScript, Browser internals beat.",
-            "Node.js 2026-10-14, Version 24.22.0 'Krypton' (LTS), @richardlau prepared by @aduh95 — 1 source, importance 0.76, on the JavaScript beat.",
-            "TV4 postpones show after AI agent erases edited material — 1 source, importance 0.62, on the AI agents beat.",
-            "Is 'Attention' the Essence of Intelligence? — 1 source, importance 0.59, on the AI papers beat.",
-            "What agents mean for Rust (and vice versa) — 1 source, importance 0.58, on the AI agents beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Node.js 2026-10-14, Version 26.12.0 (Current), @richardlau",
-              "url": "https://github.com/nodejs/node/releases/tag/v26.12.0",
-              "source": "Node.js releases"
-            },
-            {
-              "title": "Node.js 2026-10-14, Version 24.22.0 'Krypton' (LTS), @richardlau prepared by @aduh95",
-              "url": "https://github.com/nodejs/node/releases/tag/v24.22.0",
-              "source": "Node.js releases"
-            },
-            {
-              "title": "TV4 postpones show after AI agent erases edited material",
-              "url": "https://swedenherald.com/article/tv4-postpones-the-challenge-until-2027-after-technical-failure-erases-edited-footage",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Is 'Attention' the Essence of Intelligence?",
-              "url": "https://www.quantamagazine.org/is-attention-the-essence-of-intelligence-20261012",
-              "source": "Hacker News"
-            },
-            {
-              "title": "What agents mean for Rust (and vice versa)",
-              "url": "https://smallcultfollowing.com/babysteps/blog/2026/10/14/agentic-dev-and-rust",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Parsimony – an open-source benchmark for how much code AI models add",
-              "url": "https://parsimony.lasu.dev/",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-10-14",
-      "createdAt": "2026-10-14T18:09:12.405Z",
-      "publishedAt": "2026-10-14T18:09:12.411Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_391f3059749a",
-      "type": "signal",
-      "title": "The Last Remote Sensing Model Built by Humans? Casting Any Earth Observation Task as Recursive Self-Improvement",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "The Last Remote Sensing Model Built by Humans? Casting Any Earth Observation Task as Recursive Self-Improvement",
-          "url": "https://arxiv.org/abs/2610.18845v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “The Last Remote Sensing Model Built by Humans? Casting Any Earth Observation Task as Recursive Self-Improvement”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Last Remote Sensing Model Built by Humans? Casting Any Earth Observation Task as Recursive Self-Improvement",
-              "url": "https://arxiv.org/abs/2610.18845v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_160e64361f4b",
-      "createdAt": "2026-10-14T17:02:55.816Z",
-      "publishedAt": "2026-10-14T17:02:55.816Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cdefcb783662",
-      "type": "signal",
-      "title": "OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding",
-          "url": "https://arxiv.org/abs/2610.18829v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding",
-              "url": "https://arxiv.org/abs/2610.18829v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a714f3cbb6bb",
-      "createdAt": "2026-10-14T17:02:55.816Z",
-      "publishedAt": "2026-10-14T17:02:55.816Z",
       "autoPublished": true
     }
   ]
