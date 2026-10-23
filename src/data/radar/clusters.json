@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-23T05:22:23.365Z",
+  "updatedAt": "2026-10-23T10:30:23.412Z",
   "items": [
     {
       "id": "clu_f9e2551c31fb",
@@ -341,7 +341,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-10-21T17:54:01.000Z",
       "latestAt": "2026-10-21T17:54:01.000Z"
     },
@@ -683,7 +683,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-21T10:06:29.000Z",
       "latestAt": "2026-10-21T10:06:29.000Z"
     },
@@ -844,7 +844,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:39:42.000Z",
       "latestAt": "2026-10-20T17:39:42.000Z"
     },
@@ -884,9 +884,28 @@
       ],
       "size": 1,
       "importance": 0.8,
-      "novelty": 0.79,
+      "novelty": 0.82,
       "firstSeenAt": "2026-10-21T16:44:53Z",
       "latestAt": "2026-10-21T16:44:53Z"
+    },
+    {
+      "id": "clu_92da6c474bd1",
+      "title": "Vue v3.6.0-rc.13",
+      "leadId": "sig_ed6e82c8e920",
+      "memberIds": [
+        "sig_ed6e82c8e920"
+      ],
+      "tags": [
+        "vue"
+      ],
+      "sources": [
+        "rel-vue"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T07:59:39.000Z",
+      "latestAt": "2026-10-23T07:59:39.000Z"
     },
     {
       "id": "clu_916c35cd0a47",
@@ -1401,7 +1420,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-21T17:50:22.000Z",
       "latestAt": "2026-10-21T17:50:22.000Z"
     },
@@ -1800,7 +1819,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-20T17:59:56.000Z",
       "latestAt": "2026-10-20T17:59:56.000Z"
     },
@@ -1952,7 +1971,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:53:32.000Z",
       "latestAt": "2026-10-20T17:53:32.000Z"
     },
@@ -1971,7 +1990,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:50:13.000Z",
       "latestAt": "2026-10-20T17:50:13.000Z"
     },
@@ -1990,7 +2009,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:47:51.000Z",
       "latestAt": "2026-10-20T17:47:51.000Z"
     },
@@ -2028,7 +2047,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-20T17:45:57.000Z",
       "latestAt": "2026-10-20T17:45:57.000Z"
     },
@@ -2066,7 +2085,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:40:21.000Z",
       "latestAt": "2026-10-20T17:40:21.000Z"
     },
@@ -2167,6 +2186,25 @@
       "latestAt": "2026-10-21T19:40:18Z"
     },
     {
+      "id": "clu_7e811de93ebb",
+      "title": "LLMs are making formal software verification feasible at a much larger scale",
+      "leadId": "sig_1360bd8eb5a8",
+      "memberIds": [
+        "sig_1360bd8eb5a8"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.65,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-22T22:54:43Z",
+      "latestAt": "2026-10-22T22:54:43Z"
+    },
+    {
       "id": "clu_1d5fa3363d70",
       "title": "OpenShell – A safe, private runtime for fleets of autonomous AI agents",
       "leadId": "sig_4dcdb9557827",
@@ -2184,25 +2222,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-10-22T17:44:06Z",
       "latestAt": "2026-10-22T17:44:06Z"
-    },
-    {
-      "id": "clu_7e811de93ebb",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "leadId": "sig_1360bd8eb5a8",
-      "memberIds": [
-        "sig_1360bd8eb5a8"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-22T22:54:43Z",
-      "latestAt": "2026-10-22T22:54:43Z"
     },
     {
       "id": "clu_88f06be37907",
@@ -2314,7 +2333,7 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.83,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-21T06:42:12Z",
       "latestAt": "2026-10-21T06:42:12Z"
     },
@@ -2352,7 +2371,7 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:48:29Z",
       "latestAt": "2026-10-20T17:48:29Z"
     },
@@ -2376,44 +2395,6 @@
       "latestAt": "2026-10-20T22:24:23Z"
     },
     {
-      "id": "clu_f1d94f9caaba",
-      "title": "Show HN: Penmentor – Claude marks up your handwritten math like a teacher",
-      "leadId": "sig_967a44fdf4a0",
-      "memberIds": [
-        "sig_967a44fdf4a0"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-10-20T15:10:54Z",
-      "latestAt": "2026-10-20T15:10:54Z"
-    },
-    {
-      "id": "clu_f1f035b3d6df",
-      "title": "Launch HN: Respan (YC W24) – Open-source Rust AI gateway built around plugins",
-      "leadId": "sig_8603bde2a27b",
-      "memberIds": [
-        "sig_8603bde2a27b"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T15:09:29Z",
-      "latestAt": "2026-10-20T15:09:29Z"
-    },
-    {
       "id": "clu_670a754263e7",
       "title": "Claude Now Works with Google Docs, Sheets, and Slides",
       "leadId": "sig_25cef879a7c3",
@@ -2433,23 +2414,42 @@
       "latestAt": "2026-10-22T02:17:58Z"
     },
     {
-      "id": "clu_2417335385af",
-      "title": "Benchmarking Bot Detection Systems Against Modern AI Agents in 2026",
-      "leadId": "sig_9db297d256fa",
+      "id": "clu_652f70556226",
+      "title": "Jank – The native Clojure dialect with seamless C++ interop",
+      "leadId": "sig_ee67c9da92cb",
       "memberIds": [
-        "sig_9db297d256fa"
+        "sig_ee67c9da92cb"
       ],
       "tags": [
-        "agents"
+        "web-platform"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.59,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-10-20T17:10:31Z",
-      "latestAt": "2026-10-20T17:10:31Z"
+      "importance": 0.58,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-22T23:56:36Z",
+      "latestAt": "2026-10-22T23:56:36Z"
+    },
+    {
+      "id": "clu_677747af7cbe",
+      "title": "France needs to read my paper",
+      "leadId": "sig_9f5e18e2e7f3",
+      "memberIds": [
+        "sig_9f5e18e2e7f3"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.57,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-23T09:54:40Z",
+      "latestAt": "2026-10-23T09:54:40Z"
     },
     {
       "id": "clu_1ca0b008a4a1",
@@ -2466,16 +2466,16 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-21T02:53:47Z",
       "latestAt": "2026-10-21T02:53:47Z"
     },
     {
-      "id": "clu_652f70556226",
-      "title": "Jank – The native Clojure dialect with seamless C++ interop",
-      "leadId": "sig_ee67c9da92cb",
+      "id": "clu_99b99e089652",
+      "title": "The HTML-in-Canvas API origin trial",
+      "leadId": "sig_5c6a065c01b5",
       "memberIds": [
-        "sig_ee67c9da92cb"
+        "sig_5c6a065c01b5"
       ],
       "tags": [
         "web-platform"
@@ -2485,9 +2485,9 @@
       ],
       "size": 1,
       "importance": 0.56,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-22T23:56:36Z",
-      "latestAt": "2026-10-22T23:56:36Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-10-22T19:54:04Z",
+      "latestAt": "2026-10-22T19:54:04Z"
     },
     {
       "id": "clu_b4162280855f",
@@ -2523,7 +2523,7 @@
       ],
       "size": 1,
       "importance": 0.56,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-20T21:32:23Z",
       "latestAt": "2026-10-20T21:32:23Z"
     },
@@ -2595,7 +2595,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-22T04:00:00.000Z",
       "latestAt": "2026-10-22T04:00:00.000Z"
     },
@@ -2753,6 +2753,23 @@
       "latestAt": "2026-10-20T18:29:09Z"
     },
     {
+      "id": "clu_4a1fa8fb4171",
+      "title": "Docker Is Weird",
+      "leadId": "sig_46a214f27141",
+      "memberIds": [
+        "sig_46a214f27141"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-22T23:45:56Z",
+      "latestAt": "2026-10-22T23:45:56Z"
+    },
+    {
       "id": "clu_0b7f4ce66568",
       "title": "Woman charged with computer fraud due to scam CashApp account being in her name",
       "leadId": "sig_672b6dc09108",
@@ -2770,6 +2787,23 @@
       "latestAt": "2026-10-22T13:11:00Z"
     },
     {
+      "id": "clu_b48bbe469c5b",
+      "title": "Tell HN: I unknowingly broke the PHP RCE embargo. I am sorry.",
+      "leadId": "sig_f0a7e0798313",
+      "memberIds": [
+        "sig_f0a7e0798313"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-10-22T10:11:44Z",
+      "latestAt": "2026-10-22T10:11:44Z"
+    },
+    {
       "id": "clu_7871e2f3a801",
       "title": "Jailbreaking the Switch 2",
       "leadId": "sig_49bb51281ca6",
@@ -2785,6 +2819,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-22T08:01:52Z",
       "latestAt": "2026-10-22T08:01:52Z"
+    },
+    {
+      "id": "clu_074fbf7c3f70",
+      "title": "WorldTUI: I trained a 360M model to pretend to be a terminal",
+      "leadId": "sig_8802a7899044",
+      "memberIds": [
+        "sig_8802a7899044"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-22T02:18:41Z",
+      "latestAt": "2026-10-22T02:18:41Z"
     },
     {
       "id": "clu_d4e5642afa9c",
@@ -2833,7 +2884,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-21T17:45:13Z",
       "latestAt": "2026-10-21T17:45:13Z"
     },
@@ -2889,21 +2940,38 @@
       "latestAt": "2026-10-21T14:00:26Z"
     },
     {
-      "id": "clu_24dc19bb74f1",
-      "title": "Voxtral 3",
-      "leadId": "sig_afe5d96a9d46",
+      "id": "clu_57e32d0fa76f",
+      "title": "Local Wikipedia: Wikipedia, but only for things a half hour walk from you",
+      "leadId": "sig_9498ce0d340b",
       "memberIds": [
-        "sig_afe5d96a9d46"
+        "sig_9498ce0d340b"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T16:02:07Z",
-      "latestAt": "2026-10-20T16:02:07Z"
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-22T23:01:18Z",
+      "latestAt": "2026-10-22T23:01:18Z"
+    },
+    {
+      "id": "clu_6d1c03b75184",
+      "title": "Every AI model has the same \"controversial\" take on humans",
+      "leadId": "sig_36b89264973f",
+      "memberIds": [
+        "sig_36b89264973f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-22T16:08:00Z",
+      "latestAt": "2026-10-22T16:08:00Z"
     },
     {
       "id": "clu_55b4264ba46e",
@@ -2957,40 +3025,6 @@
       "latestAt": "2026-10-22T13:11:00Z"
     },
     {
-      "id": "clu_b48bbe469c5b",
-      "title": "Tell HN: I unknowingly broke the PHP RCE embargo. I am sorry.",
-      "leadId": "sig_f0a7e0798313",
-      "memberIds": [
-        "sig_f0a7e0798313"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-10-22T10:11:44Z",
-      "latestAt": "2026-10-22T10:11:44Z"
-    },
-    {
-      "id": "clu_074fbf7c3f70",
-      "title": "WorldTUI: I trained a 360M model to pretend to be a terminal",
-      "leadId": "sig_8802a7899044",
-      "memberIds": [
-        "sig_8802a7899044"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-22T02:18:41Z",
-      "latestAt": "2026-10-22T02:18:41Z"
-    },
-    {
       "id": "clu_9be0b6677891",
       "title": "There isn't an easy exploit for this PHP vulnerability",
       "leadId": "sig_aab263018991",
@@ -3020,7 +3054,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-10-21T19:11:57Z",
       "latestAt": "2026-10-21T19:11:57Z"
     },
@@ -3093,74 +3127,6 @@
       "latestAt": "2026-10-20T17:25:07Z"
     },
     {
-      "id": "clu_0dd83c143b5c",
-      "title": "Google open-sources TorchTPU, a native PyTorch back end for TPUs",
-      "leadId": "sig_2f990e26e9ae",
-      "memberIds": [
-        "sig_2f990e26e9ae"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T16:40:24Z",
-      "latestAt": "2026-10-20T16:40:24Z"
-    },
-    {
-      "id": "clu_e9e5d3352663",
-      "title": "Facebook Pages require paid subscription to post more than two links per month",
-      "leadId": "sig_485bd8b965fc",
-      "memberIds": [
-        "sig_485bd8b965fc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T15:06:08Z",
-      "latestAt": "2026-10-20T15:06:08Z"
-    },
-    {
-      "id": "clu_4acefbe97f1e",
-      "title": "Ofcom concedes defeat in 4chan case",
-      "leadId": "sig_e236ed9f729d",
-      "memberIds": [
-        "sig_e236ed9f729d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T14:30:31Z",
-      "latestAt": "2026-10-20T14:30:31Z"
-    },
-    {
-      "id": "clu_4a1fa8fb4171",
-      "title": "Docker Is Weird",
-      "leadId": "sig_46a214f27141",
-      "memberIds": [
-        "sig_46a214f27141"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-22T23:45:56Z",
-      "latestAt": "2026-10-22T23:45:56Z"
-    },
-    {
       "id": "clu_4a4cb407c4a6",
       "title": "Jared Kushner Hacked Phone Reveals Secret Negotiations, Millions in Transactions",
       "leadId": "sig_afd83717337b",
@@ -3173,9 +3139,26 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 1,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-22T21:24:41Z",
       "latestAt": "2026-10-22T21:24:41Z"
+    },
+    {
+      "id": "clu_37951cbd3472",
+      "title": "Hedra is a 3D open world game I wrote from scratch while in highschool",
+      "leadId": "sig_9eefcb402ccc",
+      "memberIds": [
+        "sig_9eefcb402ccc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-22T18:44:36Z",
+      "latestAt": "2026-10-22T18:44:36Z"
     },
     {
       "id": "clu_6e7b92a51d3e",
@@ -3210,23 +3193,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-10-22T16:14:31Z",
       "latestAt": "2026-10-22T16:14:31Z"
-    },
-    {
-      "id": "clu_6d1c03b75184",
-      "title": "Every AI model has the same \"controversial\" take on humans",
-      "leadId": "sig_36b89264973f",
-      "memberIds": [
-        "sig_36b89264973f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-22T16:08:00Z",
-      "latestAt": "2026-10-22T16:08:00Z"
     },
     {
       "id": "clu_9a018576c4f3",
@@ -3484,21 +3450,38 @@
       "latestAt": "2026-10-20T22:21:05Z"
     },
     {
-      "id": "clu_77560daf261e",
-      "title": "Sixteen Years After Deepwater Horizon, Deep Sea Life Shows Few Signs of Recovery",
-      "leadId": "sig_b77bcbccfd34",
+      "id": "clu_53e1e24fde2d",
+      "title": "The foolishness of \"natural language programming\" (1978)",
+      "leadId": "sig_562092bac9df",
       "memberIds": [
-        "sig_b77bcbccfd34"
+        "sig_562092bac9df"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
+      "importance": 0.32,
       "novelty": 0.89,
-      "firstSeenAt": "2026-10-20T15:59:06Z",
-      "latestAt": "2026-10-20T15:59:06Z"
+      "firstSeenAt": "2026-10-23T00:52:01Z",
+      "latestAt": "2026-10-23T00:52:01Z"
+    },
+    {
+      "id": "clu_58b37049047a",
+      "title": "Ask HN: If the models are so good, why doesn't OpenAI just start 100 companies?",
+      "leadId": "sig_ce7fed74f496",
+      "memberIds": [
+        "sig_ce7fed74f496"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-10-22T21:03:55Z",
+      "latestAt": "2026-10-22T21:03:55Z"
     },
     {
       "id": "clu_0bef4b2a2166",
@@ -3516,23 +3499,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-10-22T19:14:01Z",
       "latestAt": "2026-10-22T19:14:01Z"
-    },
-    {
-      "id": "clu_37951cbd3472",
-      "title": "Hedra is a 3D open world game I wrote from scratch while in highschool",
-      "leadId": "sig_9eefcb402ccc",
-      "memberIds": [
-        "sig_9eefcb402ccc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-22T18:44:36Z",
-      "latestAt": "2026-10-22T18:44:36Z"
     },
     {
       "id": "clu_f926827d3190",
@@ -3654,28 +3620,11 @@
       "latestAt": "2026-10-21T01:45:07Z"
     },
     {
-      "id": "clu_3791ee99a3ab",
-      "title": "IKEA – 3D Guide",
-      "leadId": "sig_b803a95f35cc",
+      "id": "clu_c34d60b002ec",
+      "title": "This I Believe",
+      "leadId": "sig_385d3a65ec1c",
       "memberIds": [
-        "sig_b803a95f35cc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T15:42:45Z",
-      "latestAt": "2026-10-20T15:42:45Z"
-    },
-    {
-      "id": "clu_53e1e24fde2d",
-      "title": "The foolishness of \"natural language programming\" (1978)",
-      "leadId": "sig_562092bac9df",
-      "memberIds": [
-        "sig_562092bac9df"
+        "sig_385d3a65ec1c"
       ],
       "tags": [],
       "sources": [
@@ -3683,9 +3632,43 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-23T00:52:01Z",
-      "latestAt": "2026-10-23T00:52:01Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T02:19:38Z",
+      "latestAt": "2026-10-23T02:19:38Z"
+    },
+    {
+      "id": "clu_9e6e40ce6d11",
+      "title": "How does Fable 5.1 hide messages in images?",
+      "leadId": "sig_af01d772051a",
+      "memberIds": [
+        "sig_af01d772051a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-22T21:41:13Z",
+      "latestAt": "2026-10-22T21:41:13Z"
+    },
+    {
+      "id": "clu_07b78de94c50",
+      "title": "Railpass",
+      "leadId": "sig_76e529b8b912",
+      "memberIds": [
+        "sig_76e529b8b912"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-22T21:38:32Z",
+      "latestAt": "2026-10-22T21:38:32Z"
     },
     {
       "id": "clu_93693db42ea4",
@@ -3734,7 +3717,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-21T23:38:32Z",
       "latestAt": "2026-10-21T23:38:32Z"
     },
@@ -3875,23 +3858,6 @@
       "latestAt": "2026-10-20T18:51:40Z"
     },
     {
-      "id": "clu_07b78de94c50",
-      "title": "Railpass",
-      "leadId": "sig_76e529b8b912",
-      "memberIds": [
-        "sig_76e529b8b912"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-22T21:38:32Z",
-      "latestAt": "2026-10-22T21:38:32Z"
-    },
-    {
       "id": "clu_5c98a287b5c1",
       "title": "Show HN: UI micro interactions prompts for AI",
       "leadId": "sig_5521316bcdc5",
@@ -3926,6 +3892,40 @@
       "latestAt": "2026-10-22T18:02:54Z"
     },
     {
+      "id": "clu_568cc08564ce",
+      "title": "Show HN: OnKey – I'm a bad singer, so I built an app to show where I'm off-key",
+      "leadId": "sig_111f1c3f741e",
+      "memberIds": [
+        "sig_111f1c3f741e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-10-22T14:04:44Z",
+      "latestAt": "2026-10-22T14:04:44Z"
+    },
+    {
+      "id": "clu_3d824ed0d8e6",
+      "title": "The alien space of science: Coherent but cognitively unavailable directions",
+      "leadId": "sig_015ffcc2b162",
+      "memberIds": [
+        "sig_015ffcc2b162"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-22T13:25:01Z",
+      "latestAt": "2026-10-22T13:25:01Z"
+    },
+    {
       "id": "clu_6bd54d76fa8c",
       "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
       "leadId": "sig_d60159c1cc86",
@@ -3955,7 +3955,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-20T19:55:11Z",
       "latestAt": "2026-10-20T19:55:11Z"
     },
@@ -3975,6 +3975,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-20T17:43:11Z",
       "latestAt": "2026-10-20T17:43:11Z"
+    },
+    {
+      "id": "clu_b175ee02d18e",
+      "title": "I Did This Without Your Knowledge",
+      "leadId": "sig_a92c34ab0336",
+      "memberIds": [
+        "sig_a92c34ab0336"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-23T05:51:45Z",
+      "latestAt": "2026-10-23T05:51:45Z"
     },
     {
       "id": "clu_f40539c90f31",
@@ -4009,6 +4026,23 @@
       "novelty": 0.75,
       "firstSeenAt": "2026-10-22T18:28:26Z",
       "latestAt": "2026-10-22T18:28:26Z"
+    },
+    {
+      "id": "clu_9c514d3435ca",
+      "title": "A lost Schrödinger manuscript reveals a twist in quantum physics",
+      "leadId": "sig_48e99f4fba62",
+      "memberIds": [
+        "sig_48e99f4fba62"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-22T07:41:29Z",
+      "latestAt": "2026-10-22T07:41:29Z"
     },
     {
       "id": "clu_50be13d1fa04",
@@ -4096,6 +4130,23 @@
       "latestAt": "2026-10-21T14:56:57Z"
     },
     {
+      "id": "clu_1f2c30621da7",
+      "title": "I reverse engineered a board game",
+      "leadId": "sig_60279f1cfddb",
+      "memberIds": [
+        "sig_60279f1cfddb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-21T13:40:31Z",
+      "latestAt": "2026-10-21T13:40:31Z"
+    },
+    {
       "id": "clu_6f8276d1a1c4",
       "title": "Battlezone Online: BZFlag in the Browser",
       "leadId": "sig_874e0f01d7f4",
@@ -4130,38 +4181,21 @@
       "latestAt": "2026-10-20T23:09:43Z"
     },
     {
-      "id": "clu_9882729ebd51",
-      "title": "Why do we have so many meetings?",
-      "leadId": "sig_91b27acb5f21",
+      "id": "clu_550205b5f882",
+      "title": "Show HN: Making a smart TV dumb and then smart",
+      "leadId": "sig_a406e7659f49",
       "memberIds": [
-        "sig_91b27acb5f21"
+        "sig_a406e7659f49"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T15:19:19Z",
-      "latestAt": "2026-10-20T15:19:19Z"
-    },
-    {
-      "id": "clu_9252739ceb6a",
-      "title": "Show HN: Jev Cards, Can you beat a vision model at a picture quiz?",
-      "leadId": "sig_7d4f999a5746",
-      "memberIds": [
-        "sig_7d4f999a5746"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-20T15:11:56Z",
-      "latestAt": "2026-10-20T15:11:56Z"
+      "importance": 0.28,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-10-23T00:10:45Z",
+      "latestAt": "2026-10-23T00:10:45Z"
     },
     {
       "id": "clu_48aa8efa66ab",
@@ -4179,6 +4213,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-10-22T23:56:39Z",
       "latestAt": "2026-10-22T23:56:39Z"
+    },
+    {
+      "id": "clu_e1c5ab48ced7",
+      "title": "We have traits at home",
+      "leadId": "sig_536166bc9f6a",
+      "memberIds": [
+        "sig_536166bc9f6a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-22T23:24:17Z",
+      "latestAt": "2026-10-22T23:24:17Z"
     },
     {
       "id": "clu_f144a308818d",
@@ -4227,7 +4278,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-21T22:33:08Z",
       "latestAt": "2026-10-21T22:33:08Z"
     },
@@ -4266,23 +4317,6 @@
       "latestAt": "2026-10-20T21:05:16Z"
     },
     {
-      "id": "clu_a64b108ec3f1",
-      "title": "Making a VGA Driver in SystemVerilog",
-      "leadId": "sig_8954464df019",
-      "memberIds": [
-        "sig_8954464df019"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T16:00:15Z",
-      "latestAt": "2026-10-20T16:00:15Z"
-    },
-    {
       "id": "clu_fa29792e958e",
       "title": "Median product \"lifespan\" has fallen from ~4y down to ~1.5y",
       "leadId": "sig_09d7a53e7dde",
@@ -4300,23 +4334,6 @@
       "latestAt": "2026-10-23T03:20:38Z"
     },
     {
-      "id": "clu_c34d60b002ec",
-      "title": "This I Believe",
-      "leadId": "sig_385d3a65ec1c",
-      "memberIds": [
-        "sig_385d3a65ec1c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-23T02:19:38Z",
-      "latestAt": "2026-10-23T02:19:38Z"
-    },
-    {
       "id": "clu_c627febe771e",
       "title": "When Do We Become the Person We Ought to Be?",
       "leadId": "sig_8c3f4470bc62",
@@ -4329,7 +4346,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-21T23:57:41Z",
       "latestAt": "2026-10-21T23:57:41Z"
     },
@@ -4453,21 +4470,21 @@
       "latestAt": "2026-10-21T09:51:41Z"
     },
     {
-      "id": "clu_fed7cb2fe484",
-      "title": "Solving the 1950 cipher meant to test life after death",
-      "leadId": "sig_95d7d393df96",
+      "id": "clu_ebdbac897bdc",
+      "title": "The Rise and Fall of Jev",
+      "leadId": "sig_7a18b24f21ac",
       "memberIds": [
-        "sig_95d7d393df96"
+        "sig_7a18b24f21ac"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.25,
+      "importance": 0.24,
       "novelty": 1,
-      "firstSeenAt": "2026-10-20T14:48:34Z",
-      "latestAt": "2026-10-20T14:48:34Z"
+      "firstSeenAt": "2026-10-23T09:21:00Z",
+      "latestAt": "2026-10-23T09:21:00Z"
     },
     {
       "id": "clu_4fce9737aef0",
@@ -4482,7 +4499,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-21T19:44:49Z",
       "latestAt": "2026-10-21T19:44:49Z"
     },
@@ -4519,23 +4536,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-10-21T00:11:30Z",
       "latestAt": "2026-10-21T00:11:30Z"
-    },
-    {
-      "id": "clu_108b5d1b5f3b",
-      "title": "Color Names",
-      "leadId": "sig_f82024ae65cf",
-      "memberIds": [
-        "sig_f82024ae65cf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T16:27:56Z",
-      "latestAt": "2026-10-20T16:27:56Z"
     }
   ]
 }
