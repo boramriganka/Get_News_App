@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-23T19:31:58.253Z",
+  "updatedAt": "2026-10-23T22:37:32.228Z",
   "items": [
     {
       "id": "clu_f9e2551c31fb",
@@ -362,7 +362,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-21T17:52:48.000Z",
       "latestAt": "2026-10-21T17:52:48.000Z"
     },
@@ -504,7 +504,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-21T17:25:08.000Z",
       "latestAt": "2026-10-21T17:25:08.000Z"
     },
@@ -784,7 +784,7 @@
       ],
       "size": 1,
       "importance": 0.79,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-21T12:34:46Z",
       "latestAt": "2026-10-21T12:34:46Z"
     },
@@ -847,6 +847,25 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-10-21T04:37:18Z",
       "latestAt": "2026-10-21T04:37:18Z"
+    },
+    {
+      "id": "clu_31993d304f11",
+      "title": "Vercel CLI adds Spend Management",
+      "leadId": "sig_2482b3033af0",
+      "memberIds": [
+        "sig_2482b3033af0"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-10-23T21:44:00.000Z",
+      "latestAt": "2026-10-23T21:44:00.000Z"
     },
     {
       "id": "clu_6da2de20db74",
@@ -920,7 +939,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-22T17:59:51.000Z",
       "latestAt": "2026-10-22T17:59:51.000Z"
     },
@@ -1857,25 +1876,6 @@
       "latestAt": "2026-10-21T04:27:51Z"
     },
     {
-      "id": "clu_e1043020da59",
-      "title": "Skipped monorepo deployments no longer count against limits",
-      "leadId": "sig_ee10f39a97a1",
-      "memberIds": [
-        "sig_ee10f39a97a1"
-      ],
-      "tags": [
-        "dev-productivity"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-21T00:00:00.000Z",
-      "latestAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
       "id": "clu_c3112e490986",
       "title": "Mistral Large 4",
       "leadId": "sig_5888c276693c",
@@ -1930,7 +1930,7 @@
       ],
       "size": 2,
       "importance": 0.61,
-      "novelty": 0.73,
+      "novelty": 0.89,
       "firstSeenAt": "2026-10-23T00:00:00.000Z",
       "latestAt": "2026-10-23T16:59:08Z"
     },
@@ -1973,25 +1973,6 @@
       "latestAt": "2026-10-21T03:36:43Z"
     },
     {
-      "id": "clu_757c32b793b7",
-      "title": "Mortality Among People with Attention-Deficit/Hyperactivity Disorder",
-      "leadId": "sig_f97b02100b1c",
-      "memberIds": [
-        "sig_f97b02100b1c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T22:24:23Z",
-      "latestAt": "2026-10-20T22:24:23Z"
-    },
-    {
       "id": "clu_670a754263e7",
       "title": "Claude Now Works with Google Docs, Sheets, and Slides",
       "leadId": "sig_25cef879a7c3",
@@ -2009,6 +1990,25 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-10-22T02:17:58Z",
       "latestAt": "2026-10-22T02:17:58Z"
+    },
+    {
+      "id": "clu_2e8ab584bf26",
+      "title": "Can we replace a $150k Looker with a bucket of HTML files?",
+      "leadId": "sig_658e0fcfe459",
+      "memberIds": [
+        "sig_658e0fcfe459"
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-23T17:15:03Z",
+      "latestAt": "2026-10-23T17:15:03Z"
     },
     {
       "id": "clu_652f70556226",
@@ -2087,42 +2087,23 @@
       "latestAt": "2026-10-21T02:53:47Z"
     },
     {
-      "id": "clu_2e8ab584bf26",
-      "title": "Can we replace a $150k Looker with a bucket of HTML files?",
-      "leadId": "sig_658e0fcfe459",
+      "id": "clu_cec4bb6b9cc5",
+      "title": "Rune 1.3: adds TypeScript, a Helix editor, Kitty graphics and OSC-7501",
+      "leadId": "sig_47d23b4bbd73",
       "memberIds": [
-        "sig_658e0fcfe459"
+        "sig_47d23b4bbd73"
       ],
       "tags": [
-        "web-platform"
+        "typescript"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.56,
+      "importance": 0.55,
       "novelty": 0.92,
-      "firstSeenAt": "2026-10-23T17:15:03Z",
-      "latestAt": "2026-10-23T17:15:03Z"
-    },
-    {
-      "id": "clu_b4162280855f",
-      "title": "The Future of CSS",
-      "leadId": "sig_d549b64b708f",
-      "memberIds": [
-        "sig_d549b64b708f"
-      ],
-      "tags": [
-        "design-systems"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.56,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-21T01:47:28Z",
-      "latestAt": "2026-10-21T01:47:28Z"
+      "firstSeenAt": "2026-10-23T19:42:01Z",
+      "latestAt": "2026-10-23T19:42:01Z"
     },
     {
       "id": "clu_f14b72f32b89",
@@ -2158,7 +2139,7 @@
       ],
       "size": 1,
       "importance": 0.5,
-      "novelty": 0.83,
+      "novelty": 0.85,
       "firstSeenAt": "2026-10-21T12:50:33Z",
       "latestAt": "2026-10-21T12:50:33Z"
     },
@@ -2231,23 +2212,6 @@
       "latestAt": "2026-10-21T17:00:00.000Z"
     },
     {
-      "id": "clu_20111e8de846",
-      "title": "Baseten's Mammoth-1 and Elephant-1 now available on AI Gateway for free",
-      "leadId": "sig_2ab07a8a3b56",
-      "memberIds": [
-        "sig_2ab07a8a3b56"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-21T00:00:00.000Z",
-      "latestAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
       "id": "clu_57e32d0fa76f",
       "title": "Local Wikipedia: Wikipedia, but only for things a half hour walk from you",
       "leadId": "sig_9498ce0d340b",
@@ -2260,7 +2224,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-22T23:01:18Z",
       "latestAt": "2026-10-22T23:01:18Z"
     },
@@ -2333,6 +2297,23 @@
       "latestAt": "2026-10-21T09:08:08Z"
     },
     {
+      "id": "clu_26b3196c7db8",
+      "title": "Today, we hacked what we'd set out to hack: the iPhone",
+      "leadId": "sig_46834880ed25",
+      "memberIds": [
+        "sig_46834880ed25"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-23T16:21:50Z",
+      "latestAt": "2026-10-23T16:21:50Z"
+    },
+    {
       "id": "clu_4a1fa8fb4171",
       "title": "Docker Is Weird",
       "leadId": "sig_46a214f27141",
@@ -2348,6 +2329,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-22T23:45:56Z",
       "latestAt": "2026-10-22T23:45:56Z"
+    },
+    {
+      "id": "clu_58b37049047a",
+      "title": "Ask HN: If the models are so good, why doesn't OpenAI just start 100 companies?",
+      "leadId": "sig_ce7fed74f496",
+      "memberIds": [
+        "sig_ce7fed74f496"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-10-22T21:03:55Z",
+      "latestAt": "2026-10-22T21:03:55Z"
     },
     {
       "id": "clu_6d1c03b75184",
@@ -2537,23 +2535,6 @@
       "latestAt": "2026-10-21T14:00:26Z"
     },
     {
-      "id": "clu_26b3196c7db8",
-      "title": "Today, we hacked what we'd set out to hack: the iPhone",
-      "leadId": "sig_46834880ed25",
-      "memberIds": [
-        "sig_46834880ed25"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-23T16:21:50Z",
-      "latestAt": "2026-10-23T16:21:50Z"
-    },
-    {
       "id": "clu_14852800eed9",
       "title": "Investor-owned utilities charge 23% more for electricity than public providers",
       "leadId": "sig_c94c980716b6",
@@ -2571,6 +2552,23 @@
       "latestAt": "2026-10-23T13:41:10Z"
     },
     {
+      "id": "clu_caeaaffca6c3",
+      "title": "Apple Music 404 Not Found",
+      "leadId": "sig_adb9608fdcbc",
+      "memberIds": [
+        "sig_adb9608fdcbc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T12:28:47Z",
+      "latestAt": "2026-10-23T12:28:47Z"
+    },
+    {
       "id": "clu_53e1e24fde2d",
       "title": "The foolishness of \"natural language programming\" (1978)",
       "leadId": "sig_562092bac9df",
@@ -2586,23 +2584,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-10-23T00:52:01Z",
       "latestAt": "2026-10-23T00:52:01Z"
-    },
-    {
-      "id": "clu_58b37049047a",
-      "title": "Ask HN: If the models are so good, why doesn't OpenAI just start 100 companies?",
-      "leadId": "sig_ce7fed74f496",
-      "memberIds": [
-        "sig_ce7fed74f496"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-10-22T21:03:55Z",
-      "latestAt": "2026-10-22T21:03:55Z"
     },
     {
       "id": "clu_8e4bea549048",
@@ -2758,23 +2739,6 @@
       "latestAt": "2026-10-21T14:01:22Z"
     },
     {
-      "id": "clu_80d693a1eb2d",
-      "title": "PingCap TiDB Leaks",
-      "leadId": "sig_978228b9babb",
-      "memberIds": [
-        "sig_978228b9babb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T22:45:39Z",
-      "latestAt": "2026-10-20T22:45:39Z"
-    },
-    {
       "id": "clu_07d358da93ba",
       "title": "Disney Raising Prices Days After Confirming Ads Will Now Show Up on Every Tier",
       "leadId": "sig_739788d7a944",
@@ -2790,6 +2754,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-10-23T08:21:29Z",
       "latestAt": "2026-10-23T08:21:29Z"
+    },
+    {
+      "id": "clu_7a28e409dbea",
+      "title": "Canadians are running out of time to oppose Bill C-22",
+      "leadId": "sig_22abd3e4334d",
+      "memberIds": [
+        "sig_22abd3e4334d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-22T22:43:19Z",
+      "latestAt": "2026-10-22T22:43:19Z"
     },
     {
       "id": "clu_4a4cb407c4a6",
@@ -2841,6 +2822,23 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-10-22T16:27:47Z",
       "latestAt": "2026-10-22T16:27:47Z"
+    },
+    {
+      "id": "clu_568cc08564ce",
+      "title": "Show HN: OnKey – I'm a bad singer, so I built an app to show where I'm off-key",
+      "leadId": "sig_111f1c3f741e",
+      "memberIds": [
+        "sig_111f1c3f741e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-10-22T14:04:44Z",
+      "latestAt": "2026-10-22T14:04:44Z"
     },
     {
       "id": "clu_9a018576c4f3",
@@ -3025,50 +3023,16 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-21T09:07:49Z",
       "latestAt": "2026-10-21T09:07:49Z"
     },
     {
-      "id": "clu_af1735478eae",
-      "title": "Muse exposes users' personal and business secrets when they share conversations",
-      "leadId": "sig_add383da2fc0",
+      "id": "clu_92068c014cda",
+      "title": "Now Google says it might use your Gmail and Google Photos data to target ads",
+      "leadId": "sig_55f38e2b0de9",
       "memberIds": [
-        "sig_add383da2fc0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-21T00:45:59Z",
-      "latestAt": "2026-10-21T00:45:59Z"
-    },
-    {
-      "id": "clu_002083be110e",
-      "title": "The Other Epidemic: Trying to get off benzodiazepines",
-      "leadId": "sig_3ce7834bc951",
-      "memberIds": [
-        "sig_3ce7834bc951"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T23:04:09Z",
-      "latestAt": "2026-10-20T23:04:09Z"
-    },
-    {
-      "id": "clu_caeaaffca6c3",
-      "title": "Apple Music 404 Not Found",
-      "leadId": "sig_adb9608fdcbc",
-      "memberIds": [
-        "sig_adb9608fdcbc"
+        "sig_55f38e2b0de9"
       ],
       "tags": [],
       "sources": [
@@ -3076,9 +3040,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-23T12:28:47Z",
-      "latestAt": "2026-10-23T12:28:47Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-23T19:34:15Z",
+      "latestAt": "2026-10-23T19:34:15Z"
+    },
+    {
+      "id": "clu_28a8c8c2ac68",
+      "title": "Dessa: the most authentic full-duplex speech model ever built",
+      "leadId": "sig_2ca67924f9fc",
+      "memberIds": [
+        "sig_2ca67924f9fc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-23T19:09:54Z",
+      "latestAt": "2026-10-23T19:09:54Z"
     },
     {
       "id": "clu_499ef1b013e5",
@@ -3113,23 +3094,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-23T08:05:33Z",
       "latestAt": "2026-10-23T08:05:33Z"
-    },
-    {
-      "id": "clu_7a28e409dbea",
-      "title": "Canadians are running out of time to oppose Bill C-22",
-      "leadId": "sig_22abd3e4334d",
-      "memberIds": [
-        "sig_22abd3e4334d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-22T22:43:19Z",
-      "latestAt": "2026-10-22T22:43:19Z"
     },
     {
       "id": "clu_9e6e40ce6d11",
@@ -3200,23 +3164,6 @@
       "latestAt": "2026-10-22T15:32:46Z"
     },
     {
-      "id": "clu_568cc08564ce",
-      "title": "Show HN: OnKey – I'm a bad singer, so I built an app to show where I'm off-key",
-      "leadId": "sig_111f1c3f741e",
-      "memberIds": [
-        "sig_111f1c3f741e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.81,
-      "firstSeenAt": "2026-10-22T14:04:44Z",
-      "latestAt": "2026-10-22T14:04:44Z"
-    },
-    {
       "id": "clu_3d824ed0d8e6",
       "title": "The alien space of science: Coherent but cognitively unavailable directions",
       "leadId": "sig_015ffcc2b162",
@@ -3229,7 +3176,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-10-22T13:25:01Z",
       "latestAt": "2026-10-22T13:25:01Z"
     },
@@ -3302,21 +3249,38 @@
       "latestAt": "2026-10-21T10:14:43Z"
     },
     {
-      "id": "clu_afd975cf5d8b",
-      "title": "Good type against all odds",
-      "leadId": "sig_ca55d2a79966",
+      "id": "clu_2512fc46d8ed",
+      "title": "UUIDv7 doesn't have the properties you think it does",
+      "leadId": "sig_530d412031fe",
       "memberIds": [
-        "sig_ca55d2a79966"
+        "sig_530d412031fe"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-21T01:45:07Z",
-      "latestAt": "2026-10-21T01:45:07Z"
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-23T16:39:45Z",
+      "latestAt": "2026-10-23T16:39:45Z"
+    },
+    {
+      "id": "clu_17cf5c7424c0",
+      "title": "Gemma-4-26B-A4B with 39-69% less thinking at same accuracy",
+      "leadId": "sig_3085ac189655",
+      "memberIds": [
+        "sig_3085ac189655"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-23T14:43:02Z",
+      "latestAt": "2026-10-23T14:43:02Z"
     },
     {
       "id": "clu_15037129e7e8",
@@ -3557,28 +3521,11 @@
       "latestAt": "2026-10-21T04:26:56Z"
     },
     {
-      "id": "clu_96f210aea76d",
-      "title": "In Hilbert space, all things are quantumly possible",
-      "leadId": "sig_bdb88679f529",
+      "id": "clu_03197ef35e1c",
+      "title": "Sony Retires Its Last 4K Blu-ray Player in Japan, PS5 Is All That's Left",
+      "leadId": "sig_eed9013c252f",
       "memberIds": [
-        "sig_bdb88679f529"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-21T02:04:15Z",
-      "latestAt": "2026-10-21T02:04:15Z"
-    },
-    {
-      "id": "clu_2512fc46d8ed",
-      "title": "UUIDv7 doesn't have the properties you think it does",
-      "leadId": "sig_530d412031fe",
-      "memberIds": [
-        "sig_530d412031fe"
+        "sig_eed9013c252f"
       ],
       "tags": [],
       "sources": [
@@ -3586,16 +3533,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-23T16:39:45Z",
-      "latestAt": "2026-10-23T16:39:45Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-23T19:53:55Z",
+      "latestAt": "2026-10-23T19:53:55Z"
     },
     {
-      "id": "clu_17cf5c7424c0",
-      "title": "Gemma-4-26B-A4B with 39-69% less thinking at same accuracy",
-      "leadId": "sig_3085ac189655",
+      "id": "clu_b707d7c92256",
+      "title": "We are all living inside of an obscure sci-fi film from 1970",
+      "leadId": "sig_c4f73e1a6e79",
       "memberIds": [
-        "sig_3085ac189655"
+        "sig_c4f73e1a6e79"
       ],
       "tags": [],
       "sources": [
@@ -3604,8 +3551,42 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 0.92,
-      "firstSeenAt": "2026-10-23T14:43:02Z",
-      "latestAt": "2026-10-23T14:43:02Z"
+      "firstSeenAt": "2026-10-23T19:41:59Z",
+      "latestAt": "2026-10-23T19:41:59Z"
+    },
+    {
+      "id": "clu_8ccf8f70ecbe",
+      "title": "I turned my TV into a Game Boy Color with a Pokemon town as my home screen",
+      "leadId": "sig_a321e92a967b",
+      "memberIds": [
+        "sig_a321e92a967b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-23T17:40:22Z",
+      "latestAt": "2026-10-23T17:40:22Z"
+    },
+    {
+      "id": "clu_acaa50eed6eb",
+      "title": "The Missed Opportunities of Sonic 06",
+      "leadId": "sig_84ddf7326c49",
+      "memberIds": [
+        "sig_84ddf7326c49"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T16:38:35Z",
+      "latestAt": "2026-10-23T16:38:35Z"
     },
     {
       "id": "clu_550205b5f882",
@@ -3623,6 +3604,23 @@
       "novelty": 0.78,
       "firstSeenAt": "2026-10-23T00:10:45Z",
       "latestAt": "2026-10-23T00:10:45Z"
+    },
+    {
+      "id": "clu_57aaea0077d8",
+      "title": "LISP Comes of Age (1980)",
+      "leadId": "sig_cdf2687cdc90",
+      "memberIds": [
+        "sig_cdf2687cdc90"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-22T19:08:09Z",
+      "latestAt": "2026-10-22T19:08:09Z"
     },
     {
       "id": "clu_5c98a287b5c1",
@@ -3676,6 +3674,23 @@
       "latestAt": "2026-10-21T12:00:24Z"
     },
     {
+      "id": "clu_5815b458a895",
+      "title": "OpenAI: Securing our frontier model training environment",
+      "leadId": "sig_48e2274fdf2b",
+      "memberIds": [
+        "sig_48e2274fdf2b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-23T19:50:56Z",
+      "latestAt": "2026-10-23T19:50:56Z"
+    },
+    {
       "id": "clu_3c8c5ff930e6",
       "title": "Kimi K3.1 scores 55 on Artificial Analysis, placed on the Pareto line",
       "leadId": "sig_fe92d46aed82",
@@ -3693,23 +3708,6 @@
       "latestAt": "2026-10-23T18:24:54Z"
     },
     {
-      "id": "clu_acaa50eed6eb",
-      "title": "The Missed Opportunities of Sonic 06",
-      "leadId": "sig_84ddf7326c49",
-      "memberIds": [
-        "sig_84ddf7326c49"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-23T16:38:35Z",
-      "latestAt": "2026-10-23T16:38:35Z"
-    },
-    {
       "id": "clu_aa75b45b9cf1",
       "title": "How Is Music Possible",
       "leadId": "sig_83676c2473c5",
@@ -3725,6 +3723,23 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-10-23T16:38:17Z",
       "latestAt": "2026-10-23T16:38:17Z"
+    },
+    {
+      "id": "clu_d4d7be468aa8",
+      "title": "Show HN: Swurf – Swipe through the real web",
+      "leadId": "sig_f9a8ffb1d681",
+      "memberIds": [
+        "sig_f9a8ffb1d681"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-23T06:54:52Z",
+      "latestAt": "2026-10-23T06:54:52Z"
     },
     {
       "id": "clu_b175ee02d18e",
@@ -3795,23 +3810,6 @@
       "latestAt": "2026-10-22T23:24:17Z"
     },
     {
-      "id": "clu_57aaea0077d8",
-      "title": "LISP Comes of Age (1980)",
-      "leadId": "sig_cdf2687cdc90",
-      "memberIds": [
-        "sig_cdf2687cdc90"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-22T19:08:09Z",
-      "latestAt": "2026-10-22T19:08:09Z"
-    },
-    {
       "id": "clu_20f7fed21b9a",
       "title": "Award-winning AI literature",
       "leadId": "sig_6786e7b5eab1",
@@ -3858,7 +3856,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-21T19:32:10Z",
       "latestAt": "2026-10-21T19:32:10Z"
     },
@@ -3965,40 +3963,6 @@
       "latestAt": "2026-10-21T05:05:19Z"
     },
     {
-      "id": "clu_1134f9c66749",
-      "title": "The painter behind Manhattan’s Gilded Age interiors",
-      "leadId": "sig_e809cc0aaee4",
-      "memberIds": [
-        "sig_e809cc0aaee4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T23:09:43Z",
-      "latestAt": "2026-10-20T23:09:43Z"
-    },
-    {
-      "id": "clu_8ccf8f70ecbe",
-      "title": "I turned my TV into a Game Boy Color with a Pokemon town as my home screen",
-      "leadId": "sig_a321e92a967b",
-      "memberIds": [
-        "sig_a321e92a967b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-23T17:40:22Z",
-      "latestAt": "2026-10-23T17:40:22Z"
-    },
-    {
       "id": "clu_887aa19b217d",
       "title": "Time Nuts (2005)",
       "leadId": "sig_64135f5b21e3",
@@ -4016,11 +3980,11 @@
       "latestAt": "2026-10-23T17:12:51Z"
     },
     {
-      "id": "clu_d4d7be468aa8",
-      "title": "Show HN: Swurf – Swipe through the real web",
-      "leadId": "sig_f9a8ffb1d681",
+      "id": "clu_69d52a44040a",
+      "title": "Animations for System Builders",
+      "leadId": "sig_8008d01b0711",
       "memberIds": [
-        "sig_f9a8ffb1d681"
+        "sig_8008d01b0711"
       ],
       "tags": [],
       "sources": [
@@ -4028,9 +3992,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-10-23T06:54:52Z",
-      "latestAt": "2026-10-23T06:54:52Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-23T17:02:24Z",
+      "latestAt": "2026-10-23T17:02:24Z"
     },
     {
       "id": "clu_48aa8efa66ab",
@@ -4116,6 +4080,57 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-10-21T13:57:19Z",
       "latestAt": "2026-10-21T13:57:19Z"
+    },
+    {
+      "id": "clu_48a9c82f6e10",
+      "title": "CVE Tracker",
+      "leadId": "sig_f91eeafcc1ba",
+      "memberIds": [
+        "sig_f91eeafcc1ba"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T21:21:47Z",
+      "latestAt": "2026-10-23T21:21:47Z"
+    },
+    {
+      "id": "clu_791d20cf28b1",
+      "title": "A whirlwind tour of systemd-nspawn containers",
+      "leadId": "sig_471d1b991116",
+      "memberIds": [
+        "sig_471d1b991116"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T20:37:12Z",
+      "latestAt": "2026-10-23T20:37:12Z"
+    },
+    {
+      "id": "clu_63d30f668f98",
+      "title": "DNS: A Replacement for Finger",
+      "leadId": "sig_82f501195509",
+      "memberIds": [
+        "sig_82f501195509"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-23T19:00:04Z",
+      "latestAt": "2026-10-23T19:00:04Z"
     },
     {
       "id": "clu_f9d9bf43e4d3",
@@ -4254,6 +4269,23 @@
       "latestAt": "2026-10-21T05:05:37Z"
     },
     {
+      "id": "clu_99e975861a52",
+      "title": "No Source Code? No Problem",
+      "leadId": "sig_286f92fd01fb",
+      "memberIds": [
+        "sig_286f92fd01fb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-23T20:38:06Z",
+      "latestAt": "2026-10-23T20:38:06Z"
+    },
+    {
       "id": "clu_e57bee760d77",
       "title": "Show HN: Searching for optimal strategies in a puzzle game with chance (Drop7)",
       "leadId": "sig_39784b9bd901",
@@ -4269,23 +4301,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-10-23T17:13:27Z",
       "latestAt": "2026-10-23T17:13:27Z"
-    },
-    {
-      "id": "clu_69d52a44040a",
-      "title": "Animations for System Builders",
-      "leadId": "sig_8008d01b0711",
-      "memberIds": [
-        "sig_8008d01b0711"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-23T17:02:24Z",
-      "latestAt": "2026-10-23T17:02:24Z"
     },
     {
       "id": "clu_eb0dfe879f25",
@@ -4339,23 +4354,6 @@
       "latestAt": "2026-10-21T03:51:25Z"
     },
     {
-      "id": "clu_d6a8d70e0925",
-      "title": "LabRobotBench v0.1: Benchmarking wet lab robotics",
-      "leadId": "sig_c83bfa87c922",
-      "memberIds": [
-        "sig_c83bfa87c922"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T23:55:03Z",
-      "latestAt": "2026-10-20T23:55:03Z"
-    },
-    {
       "id": "clu_d68d628d09ad",
       "title": "Reforming English Spelling",
       "leadId": "sig_ae2af94d08fb",
@@ -4385,9 +4383,26 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.87,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-21T09:51:41Z",
       "latestAt": "2026-10-21T09:51:41Z"
+    },
+    {
+      "id": "clu_70bc883ee212",
+      "title": "A Bicycle Journey Across Brazil to Find a Vanishing Savanna",
+      "leadId": "sig_73294a8adccd",
+      "memberIds": [
+        "sig_73294a8adccd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-21T08:17:35Z",
+      "latestAt": "2026-10-21T08:17:35Z"
     },
     {
       "id": "clu_ebdbac897bdc",
@@ -4439,23 +4454,6 @@
       "novelty": 0.95,
       "firstSeenAt": "2026-10-21T05:17:15Z",
       "latestAt": "2026-10-21T05:17:15Z"
-    },
-    {
-      "id": "clu_df03e81d81e4",
-      "title": "Microagi: Accelerating Embodied AGI",
-      "leadId": "sig_2bd40a05aa36",
-      "memberIds": [
-        "sig_2bd40a05aa36"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-21T00:11:30Z",
-      "latestAt": "2026-10-21T00:11:30Z"
     }
   ]
 }
