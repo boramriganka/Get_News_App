@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-23T10:30:23.412Z",
+  "updatedAt": "2026-10-23T15:27:46.642Z",
   "items": [
     {
       "id": "clu_f9e2551c31fb",
@@ -381,7 +381,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.85,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-21T17:50:31.000Z",
       "latestAt": "2026-10-21T17:50:31.000Z"
     },
@@ -483,7 +483,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-21T17:26:53.000Z",
       "latestAt": "2026-10-21T17:26:53.000Z"
     },
@@ -724,7 +724,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:59:40.000Z",
       "latestAt": "2026-10-20T17:59:40.000Z"
     },
@@ -744,7 +744,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:56:05.000Z",
       "latestAt": "2026-10-20T17:56:05.000Z"
     },
@@ -787,66 +787,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-20T17:47:37.000Z",
       "latestAt": "2026-10-20T17:47:37.000Z"
-    },
-    {
-      "id": "clu_f449e4f41519",
-      "title": "PaPi: Parallel Picard-Duhamel Integration for Fast Neuro-Spectral Architectures",
-      "leadId": "sig_35f35072a3d1",
-      "memberIds": [
-        "sig_35f35072a3d1"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:42:52.000Z",
-      "latestAt": "2026-10-20T17:42:52.000Z"
-    },
-    {
-      "id": "clu_bba7729ed96c",
-      "title": "Capable Teacher, Myopic Scorer: Reward-Free Teacher Repair for Agentic On-Policy Distillation",
-      "leadId": "sig_47156bda7f15",
-      "memberIds": [
-        "sig_47156bda7f15"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-10-20T17:40:08.000Z",
-      "latestAt": "2026-10-20T17:40:08.000Z"
-    },
-    {
-      "id": "clu_03d716201e34",
-      "title": "SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images",
-      "leadId": "sig_235e9bb1d27c",
-      "memberIds": [
-        "sig_235e9bb1d27c"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:39:42.000Z",
-      "latestAt": "2026-10-20T17:39:42.000Z"
     },
     {
       "id": "clu_785bab13e24b",
@@ -986,6 +926,25 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-10-21T04:37:18Z",
       "latestAt": "2026-10-21T04:37:18Z"
+    },
+    {
+      "id": "clu_6da2de20db74",
+      "title": "How Vercel Agent accesses production safely",
+      "leadId": "sig_fc24742163c9",
+      "memberIds": [
+        "sig_fc24742163c9"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-23T20:29:00.000Z",
+      "latestAt": "2026-10-23T20:29:00.000Z"
     },
     {
       "id": "clu_ab4431f10bde",
@@ -1838,7 +1797,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-20T17:59:32.000Z",
       "latestAt": "2026-10-20T17:59:32.000Z"
     },
@@ -2033,120 +1992,6 @@
       "latestAt": "2026-10-20T17:47:07.000Z"
     },
     {
-      "id": "clu_b6c9b4accea4",
-      "title": "What Do RTL Repair Benchmarks Actually Measure?",
-      "leadId": "sig_1f7d2366933c",
-      "memberIds": [
-        "sig_1f7d2366933c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-20T17:45:57.000Z",
-      "latestAt": "2026-10-20T17:45:57.000Z"
-    },
-    {
-      "id": "clu_61b44b9bd835",
-      "title": "WildMAE: Structure-Aware Masked Autoencoding for Wildlife Image Reconstruction",
-      "leadId": "sig_ab6efb6c7604",
-      "memberIds": [
-        "sig_ab6efb6c7604"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-20T17:41:31.000Z",
-      "latestAt": "2026-10-20T17:41:31.000Z"
-    },
-    {
-      "id": "clu_466d307815c1",
-      "title": "Two $\\operatorname{ReLU}$ Layers is All You Need",
-      "leadId": "sig_6e5e320a9a56",
-      "memberIds": [
-        "sig_6e5e320a9a56"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:40:21.000Z",
-      "latestAt": "2026-10-20T17:40:21.000Z"
-    },
-    {
-      "id": "clu_1048c670250c",
-      "title": "Beyond the Sequentiality Bottleneck: A Hybrid Diffusion-Autoregressive Framework for Efficient Multimodal Reasoning",
-      "leadId": "sig_1ea88fe3667b",
-      "memberIds": [
-        "sig_1ea88fe3667b"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:39:41.000Z",
-      "latestAt": "2026-10-20T17:39:41.000Z"
-    },
-    {
-      "id": "clu_bd531509186e",
-      "title": "Continuous-Time Policy Gradient from Discrete Data: Convergence Analysis and Model-Free Algorithms",
-      "leadId": "sig_49c7f793706c",
-      "memberIds": [
-        "sig_49c7f793706c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:33:08.000Z",
-      "latestAt": "2026-10-20T17:33:08.000Z"
-    },
-    {
-      "id": "clu_a3f6b5cd875e",
-      "title": "Spatially Informed and Direction Sensitive Representation Learning for Spatial Transcriptomics",
-      "leadId": "sig_06b44d9ffeee",
-      "memberIds": [
-        "sig_06b44d9ffeee"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:32:57.000Z",
-      "latestAt": "2026-10-20T17:32:57.000Z"
-    },
-    {
       "id": "clu_4d71a26c3fe1",
       "title": "Vite v6.4.5",
       "leadId": "sig_7d7c950a7e19",
@@ -2164,6 +2009,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-21T05:31:06.000Z",
       "latestAt": "2026-10-21T05:31:06.000Z"
+    },
+    {
+      "id": "clu_1d5fa3363d70",
+      "title": "OpenShell – A safe, private runtime for fleets of autonomous AI agents",
+      "leadId": "sig_4dcdb9557827",
+      "memberIds": [
+        "sig_4dcdb9557827"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.66,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-10-22T17:44:06Z",
+      "latestAt": "2026-10-22T17:44:06Z"
     },
     {
       "id": "clu_0cbd9a6f2c7e",
@@ -2205,23 +2069,23 @@
       "latestAt": "2026-10-22T22:54:43Z"
     },
     {
-      "id": "clu_1d5fa3363d70",
-      "title": "OpenShell – A safe, private runtime for fleets of autonomous AI agents",
-      "leadId": "sig_4dcdb9557827",
+      "id": "clu_c3a2608af63d",
+      "title": "Swedish government offices to ban ChatGPT and Claude",
+      "leadId": "sig_1f9eddacbb7d",
       "memberIds": [
-        "sig_4dcdb9557827"
+        "sig_1f9eddacbb7d"
       ],
       "tags": [
-        "agents"
+        "llm"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.65,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-10-22T17:44:06Z",
-      "latestAt": "2026-10-22T17:44:06Z"
+      "importance": 0.64,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-23T11:39:54Z",
+      "latestAt": "2026-10-23T11:39:54Z"
     },
     {
       "id": "clu_88f06be37907",
@@ -2433,6 +2297,25 @@
       "latestAt": "2026-10-22T23:56:36Z"
     },
     {
+      "id": "clu_99b99e089652",
+      "title": "The HTML-in-Canvas API origin trial",
+      "leadId": "sig_5c6a065c01b5",
+      "memberIds": [
+        "sig_5c6a065c01b5"
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-22T19:54:04Z",
+      "latestAt": "2026-10-22T19:54:04Z"
+    },
+    {
       "id": "clu_677747af7cbe",
       "title": "France needs to read my paper",
       "leadId": "sig_9f5e18e2e7f3",
@@ -2447,7 +2330,7 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-10-23T09:54:40Z",
       "latestAt": "2026-10-23T09:54:40Z"
     },
@@ -2469,25 +2352,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-21T02:53:47Z",
       "latestAt": "2026-10-21T02:53:47Z"
-    },
-    {
-      "id": "clu_99b99e089652",
-      "title": "The HTML-in-Canvas API origin trial",
-      "leadId": "sig_5c6a065c01b5",
-      "memberIds": [
-        "sig_5c6a065c01b5"
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.56,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-22T19:54:04Z",
-      "latestAt": "2026-10-22T19:54:04Z"
     },
     {
       "id": "clu_b4162280855f",
@@ -2651,6 +2515,23 @@
       "latestAt": "2026-10-20T20:00:00.000Z"
     },
     {
+      "id": "clu_57e32d0fa76f",
+      "title": "Local Wikipedia: Wikipedia, but only for things a half hour walk from you",
+      "leadId": "sig_9498ce0d340b",
+      "memberIds": [
+        "sig_9498ce0d340b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-22T23:01:18Z",
+      "latestAt": "2026-10-22T23:01:18Z"
+    },
+    {
       "id": "clu_2a87e0f1df1d",
       "title": "Quad9 (DNS Resolver) to Exit France",
       "leadId": "sig_d2f362921d45",
@@ -2768,6 +2649,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-22T23:45:56Z",
       "latestAt": "2026-10-22T23:45:56Z"
+    },
+    {
+      "id": "clu_6d1c03b75184",
+      "title": "Every AI model has the same \"controversial\" take on humans",
+      "leadId": "sig_36b89264973f",
+      "memberIds": [
+        "sig_36b89264973f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-22T16:08:00Z",
+      "latestAt": "2026-10-22T16:08:00Z"
     },
     {
       "id": "clu_0b7f4ce66568",
@@ -2940,11 +2838,11 @@
       "latestAt": "2026-10-21T14:00:26Z"
     },
     {
-      "id": "clu_57e32d0fa76f",
-      "title": "Local Wikipedia: Wikipedia, but only for things a half hour walk from you",
-      "leadId": "sig_9498ce0d340b",
+      "id": "clu_14852800eed9",
+      "title": "Investor-owned utilities charge 23% more for electricity than public providers",
+      "leadId": "sig_c94c980716b6",
       "memberIds": [
-        "sig_9498ce0d340b"
+        "sig_c94c980716b6"
       ],
       "tags": [],
       "sources": [
@@ -2952,16 +2850,16 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-22T23:01:18Z",
-      "latestAt": "2026-10-22T23:01:18Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-23T13:41:10Z",
+      "latestAt": "2026-10-23T13:41:10Z"
     },
     {
-      "id": "clu_6d1c03b75184",
-      "title": "Every AI model has the same \"controversial\" take on humans",
-      "leadId": "sig_36b89264973f",
+      "id": "clu_58b37049047a",
+      "title": "Ask HN: If the models are so good, why doesn't OpenAI just start 100 companies?",
+      "leadId": "sig_ce7fed74f496",
       "memberIds": [
-        "sig_36b89264973f"
+        "sig_ce7fed74f496"
       ],
       "tags": [],
       "sources": [
@@ -2969,9 +2867,26 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-10-22T16:08:00Z",
-      "latestAt": "2026-10-22T16:08:00Z"
+      "novelty": 0.85,
+      "firstSeenAt": "2026-10-22T21:03:55Z",
+      "latestAt": "2026-10-22T21:03:55Z"
+    },
+    {
+      "id": "clu_8e4bea549048",
+      "title": "Getting ready to operate GNU Taler in Germany",
+      "leadId": "sig_a816b657efa8",
+      "memberIds": [
+        "sig_a816b657efa8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-22T16:14:31Z",
+      "latestAt": "2026-10-22T16:14:31Z"
     },
     {
       "id": "clu_55b4264ba46e",
@@ -3023,6 +2938,23 @@
       "novelty": 0.95,
       "firstSeenAt": "2026-10-22T13:11:00Z",
       "latestAt": "2026-10-22T13:11:00Z"
+    },
+    {
+      "id": "clu_9f37b761adf5",
+      "title": "Xbox wants you to pay 24 to 40 cents per hour to stream games you bought",
+      "leadId": "sig_72a8cd99f947",
+      "memberIds": [
+        "sig_72a8cd99f947"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.95,
+      "firstSeenAt": "2026-10-22T11:42:03Z",
+      "latestAt": "2026-10-22T11:42:03Z"
     },
     {
       "id": "clu_9be0b6677891",
@@ -3110,21 +3042,38 @@
       "latestAt": "2026-10-20T22:45:39Z"
     },
     {
-      "id": "clu_8fc202bb00bd",
-      "title": "What shall I teach my son?",
-      "leadId": "sig_c6afd5cf7a3f",
+      "id": "clu_07d358da93ba",
+      "title": "Disney Raising Prices Days After Confirming Ads Will Now Show Up on Every Tier",
+      "leadId": "sig_739788d7a944",
       "memberIds": [
-        "sig_c6afd5cf7a3f"
+        "sig_739788d7a944"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:25:07Z",
-      "latestAt": "2026-10-20T17:25:07Z"
+      "importance": 0.33,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-23T08:21:29Z",
+      "latestAt": "2026-10-23T08:21:29Z"
+    },
+    {
+      "id": "clu_53e1e24fde2d",
+      "title": "The foolishness of \"natural language programming\" (1978)",
+      "leadId": "sig_562092bac9df",
+      "memberIds": [
+        "sig_562092bac9df"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-23T00:52:01Z",
+      "latestAt": "2026-10-23T00:52:01Z"
     },
     {
       "id": "clu_4a4cb407c4a6",
@@ -3178,23 +3127,6 @@
       "latestAt": "2026-10-22T16:27:47Z"
     },
     {
-      "id": "clu_8e4bea549048",
-      "title": "Getting ready to operate GNU Taler in Germany",
-      "leadId": "sig_a816b657efa8",
-      "memberIds": [
-        "sig_a816b657efa8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-22T16:14:31Z",
-      "latestAt": "2026-10-22T16:14:31Z"
-    },
-    {
       "id": "clu_9a018576c4f3",
       "title": "Amazon identifies Oct 17 PHP2Shell exploitation prior to public disclosure",
       "leadId": "sig_cb2f457f1dd8",
@@ -3210,23 +3142,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-10-22T11:50:36Z",
       "latestAt": "2026-10-22T11:50:36Z"
-    },
-    {
-      "id": "clu_9f37b761adf5",
-      "title": "Xbox wants you to pay 24 to 40 cents per hour to stream games you bought",
-      "leadId": "sig_72a8cd99f947",
-      "memberIds": [
-        "sig_72a8cd99f947"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-10-22T11:42:03Z",
-      "latestAt": "2026-10-22T11:42:03Z"
     },
     {
       "id": "clu_47a6173d4db5",
@@ -3450,11 +3365,11 @@
       "latestAt": "2026-10-20T22:21:05Z"
     },
     {
-      "id": "clu_53e1e24fde2d",
-      "title": "The foolishness of \"natural language programming\" (1978)",
-      "leadId": "sig_562092bac9df",
+      "id": "clu_57e7ac0b8839",
+      "title": "Remove pgrust: the entry is cheating",
+      "leadId": "sig_46558c101eff",
       "memberIds": [
-        "sig_562092bac9df"
+        "sig_46558c101eff"
       ],
       "tags": [],
       "sources": [
@@ -3462,16 +3377,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-23T00:52:01Z",
-      "latestAt": "2026-10-23T00:52:01Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T08:05:33Z",
+      "latestAt": "2026-10-23T08:05:33Z"
     },
     {
-      "id": "clu_58b37049047a",
-      "title": "Ask HN: If the models are so good, why doesn't OpenAI just start 100 companies?",
-      "leadId": "sig_ce7fed74f496",
+      "id": "clu_9e6e40ce6d11",
+      "title": "How does Fable 5.1 hide messages in images?",
+      "leadId": "sig_af01d772051a",
       "memberIds": [
-        "sig_ce7fed74f496"
+        "sig_af01d772051a"
       ],
       "tags": [],
       "sources": [
@@ -3479,9 +3394,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-10-22T21:03:55Z",
-      "latestAt": "2026-10-22T21:03:55Z"
+      "novelty": 0.95,
+      "firstSeenAt": "2026-10-22T21:41:13Z",
+      "latestAt": "2026-10-22T21:41:13Z"
     },
     {
       "id": "clu_0bef4b2a2166",
@@ -3533,6 +3448,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-10-22T15:32:46Z",
       "latestAt": "2026-10-22T15:32:46Z"
+    },
+    {
+      "id": "clu_3d824ed0d8e6",
+      "title": "The alien space of science: Coherent but cognitively unavailable directions",
+      "leadId": "sig_015ffcc2b162",
+      "memberIds": [
+        "sig_015ffcc2b162"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-22T13:25:01Z",
+      "latestAt": "2026-10-22T13:25:01Z"
     },
     {
       "id": "clu_9cf14636c377",
@@ -3615,9 +3547,60 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-21T01:45:07Z",
       "latestAt": "2026-10-21T01:45:07Z"
+    },
+    {
+      "id": "clu_15037129e7e8",
+      "title": "Shitter – A Nitter Fork",
+      "leadId": "sig_6f6392a843df",
+      "memberIds": [
+        "sig_6f6392a843df"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T13:02:23Z",
+      "latestAt": "2026-10-23T13:02:23Z"
+    },
+    {
+      "id": "clu_e52f286c8dee",
+      "title": "OpenSSL 4.1.0",
+      "leadId": "sig_653084f2277b",
+      "memberIds": [
+        "sig_653084f2277b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T12:42:44Z",
+      "latestAt": "2026-10-23T12:42:44Z"
+    },
+    {
+      "id": "clu_c678a14ec537",
+      "title": "Is this the new cyber normal?",
+      "leadId": "sig_38c321ce3380",
+      "memberIds": [
+        "sig_38c321ce3380"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-23T11:04:53Z",
+      "latestAt": "2026-10-23T11:04:53Z"
     },
     {
       "id": "clu_c34d60b002ec",
@@ -3635,23 +3618,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-23T02:19:38Z",
       "latestAt": "2026-10-23T02:19:38Z"
-    },
-    {
-      "id": "clu_9e6e40ce6d11",
-      "title": "How does Fable 5.1 hide messages in images?",
-      "leadId": "sig_af01d772051a",
-      "memberIds": [
-        "sig_af01d772051a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-22T21:41:13Z",
-      "latestAt": "2026-10-22T21:41:13Z"
     },
     {
       "id": "clu_07b78de94c50",
@@ -3688,6 +3654,23 @@
       "latestAt": "2026-10-22T14:26:40Z"
     },
     {
+      "id": "clu_568cc08564ce",
+      "title": "Show HN: OnKey – I'm a bad singer, so I built an app to show where I'm off-key",
+      "leadId": "sig_111f1c3f741e",
+      "memberIds": [
+        "sig_111f1c3f741e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-10-22T14:04:44Z",
+      "latestAt": "2026-10-22T14:04:44Z"
+    },
+    {
       "id": "clu_b9c97e41f018",
       "title": "The Last Museum: Semantic search across 5.8M artworks from major museums",
       "leadId": "sig_25bb82080b68",
@@ -3717,7 +3700,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-21T23:38:32Z",
       "latestAt": "2026-10-21T23:38:32Z"
     },
@@ -3858,6 +3841,40 @@
       "latestAt": "2026-10-20T18:51:40Z"
     },
     {
+      "id": "clu_499ef1b013e5",
+      "title": "Job Loss and Cortisone Mania",
+      "leadId": "sig_886f8cb4200d",
+      "memberIds": [
+        "sig_886f8cb4200d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-23T10:31:24Z",
+      "latestAt": "2026-10-23T10:31:24Z"
+    },
+    {
+      "id": "clu_550205b5f882",
+      "title": "Show HN: Making a smart TV dumb and then smart",
+      "leadId": "sig_a406e7659f49",
+      "memberIds": [
+        "sig_a406e7659f49"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-10-23T00:10:45Z",
+      "latestAt": "2026-10-23T00:10:45Z"
+    },
+    {
       "id": "clu_5c98a287b5c1",
       "title": "Show HN: UI micro interactions prompts for AI",
       "leadId": "sig_5521316bcdc5",
@@ -3892,40 +3909,6 @@
       "latestAt": "2026-10-22T18:02:54Z"
     },
     {
-      "id": "clu_568cc08564ce",
-      "title": "Show HN: OnKey – I'm a bad singer, so I built an app to show where I'm off-key",
-      "leadId": "sig_111f1c3f741e",
-      "memberIds": [
-        "sig_111f1c3f741e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.81,
-      "firstSeenAt": "2026-10-22T14:04:44Z",
-      "latestAt": "2026-10-22T14:04:44Z"
-    },
-    {
-      "id": "clu_3d824ed0d8e6",
-      "title": "The alien space of science: Coherent but cognitively unavailable directions",
-      "leadId": "sig_015ffcc2b162",
-      "memberIds": [
-        "sig_015ffcc2b162"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-22T13:25:01Z",
-      "latestAt": "2026-10-22T13:25:01Z"
-    },
-    {
       "id": "clu_6bd54d76fa8c",
       "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
       "leadId": "sig_d60159c1cc86",
@@ -3958,23 +3941,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-10-20T19:55:11Z",
       "latestAt": "2026-10-20T19:55:11Z"
-    },
-    {
-      "id": "clu_465bcbf91f3b",
-      "title": "Advanced coding in low-resource programming languages",
-      "leadId": "sig_7a364f356aab",
-      "memberIds": [
-        "sig_7a364f356aab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-20T17:43:11Z",
-      "latestAt": "2026-10-20T17:43:11Z"
     },
     {
       "id": "clu_b175ee02d18e",
@@ -4181,23 +4147,6 @@
       "latestAt": "2026-10-20T23:09:43Z"
     },
     {
-      "id": "clu_550205b5f882",
-      "title": "Show HN: Making a smart TV dumb and then smart",
-      "leadId": "sig_a406e7659f49",
-      "memberIds": [
-        "sig_a406e7659f49"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-10-23T00:10:45Z",
-      "latestAt": "2026-10-23T00:10:45Z"
-    },
-    {
       "id": "clu_48aa8efa66ab",
       "title": "Mapping the Northern Sky",
       "leadId": "sig_3e4546c58dab",
@@ -4317,6 +4266,23 @@
       "latestAt": "2026-10-20T21:05:16Z"
     },
     {
+      "id": "clu_5c6e710eb740",
+      "title": "When the Term \"Heatwave\" Is No Longer Enough",
+      "leadId": "sig_69359f1dbeff",
+      "memberIds": [
+        "sig_69359f1dbeff"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-23T14:46:26Z",
+      "latestAt": "2026-10-23T14:46:26Z"
+    },
+    {
       "id": "clu_fa29792e958e",
       "title": "Median product \"lifespan\" has fallen from ~4y down to ~1.5y",
       "leadId": "sig_09d7a53e7dde",
@@ -4400,6 +4366,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-21T05:05:37Z",
       "latestAt": "2026-10-21T05:05:37Z"
+    },
+    {
+      "id": "clu_eb0dfe879f25",
+      "title": "Show HN: We had AI write a wiki from 45k Enron emails, every fact cited",
+      "leadId": "sig_3a31f90e7a0d",
+      "memberIds": [
+        "sig_3a31f90e7a0d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-10-23T12:02:53Z",
+      "latestAt": "2026-10-23T12:02:53Z"
     },
     {
       "id": "clu_771304084e5b",
