@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-10-24T20:40:41.027Z",
+  "updatedAt": "2026-10-24T23:06:57.495Z",
   "items": [
+    {
+      "id": "post_2f0a774897a4",
+      "type": "signal",
+      "title": "Can we replace a $150k Looker with a bucket of HTML files?",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Can we replace a $150k Looker with a bucket of HTML files?",
+          "url": "https://david.lequin.dev/blog/bi-software-is-dead",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Can we replace a $150k Looker with a bucket of HTML files?",
+          "url": "https://news.ycombinator.com/item?id=50212320",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Can we replace a $150k Looker with a bucket of HTML files?”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (100 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Can we replace a $150k Looker with a bucket of HTML files?",
+              "url": "https://david.lequin.dev/blog/bi-software-is-dead",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Can we replace a $150k Looker with a bucket of HTML files?",
+              "url": "https://news.ycombinator.com/item?id=50212320",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2e8ab584bf26",
+      "createdAt": "2026-10-24T23:06:57.494Z",
+      "publishedAt": "2026-10-24T23:06:57.494Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_8039c5bbc4b0",
+      "type": "signal",
+      "title": "Jank – The native Clojure dialect with seamless C++ interop",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Jank – The native Clojure dialect with seamless C++ interop",
+          "url": "https://jank-lang.org/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Jank – The native Clojure dialect with seamless C++ interop",
+          "url": "https://news.ycombinator.com/item?id=50202762",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Jank – The native Clojure dialect with seamless C++ interop”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (141 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Jank – The native Clojure dialect with seamless C++ interop",
+              "url": "https://jank-lang.org/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Jank – The native Clojure dialect with seamless C++ interop",
+              "url": "https://news.ycombinator.com/item?id=50202762",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_652f70556226",
+      "createdAt": "2026-10-24T23:06:57.494Z",
+      "publishedAt": "2026-10-24T23:06:57.494Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b27cbcc219c3",
+      "type": "signal",
+      "title": "Rune 1.3: adds TypeScript, a Helix editor, Kitty graphics and OSC-7501",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Rune 1.3: adds TypeScript, a Helix editor, Kitty graphics and OSC-7501",
+          "url": "https://rune.build/blog/rune-1-3-release",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Rune 1.3: adds TypeScript, a Helix editor, Kitty graphics and OSC-7501",
+          "url": "https://news.ycombinator.com/item?id=50214325",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Rune 1.3: adds TypeScript, a Helix editor, Kitty graphics and OSC-7501”. The radar grouped this as a single-source story from Hacker News on the TypeScript beat. It is drawing attention on Hacker News (47 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Rune 1.3: adds TypeScript, a Helix editor, Kitty graphics and OSC-7501",
+              "url": "https://rune.build/blog/rune-1-3-release",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Rune 1.3: adds TypeScript, a Helix editor, Kitty graphics and OSC-7501",
+              "url": "https://news.ycombinator.com/item?id=50214325",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cec4bb6b9cc5",
+      "createdAt": "2026-10-24T23:06:57.489Z",
+      "publishedAt": "2026-10-24T23:06:57.490Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2444b6e3daa2",
       "type": "signal",
@@ -7019,248 +7202,6 @@
       "clusterId": "clu_14544ccdab11",
       "createdAt": "2026-10-17T17:03:20.168Z",
       "publishedAt": "2026-10-17T17:03:20.169Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3fc3b7e40b73",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-10-17",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
-          "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "How the Claude Code team does code review",
-          "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Claude reveals ECDSA curve origins",
-          "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-          "source": "Hacker News"
-        },
-        {
-          "title": "You could have invented transformers from memory",
-          "url": "https://alexwang.ai/posts/associative-memory",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-          "url": "https://github.com/cobanov/PS5LM",
-          "source": "Hacker News"
-        },
-        {
-          "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
-          "url": "https://www.mercor.com/research/labor-index/benchmark-map",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "ai-papers",
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 30 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "DeepSeek V4.1 Flash 1017 now available on AI Gateway — 2 sources, importance 0.93, on the AI agents, AI papers beat.",
-            "How the Claude Code team does code review — 1 source, importance 0.84, on the AI coding tools, LLMs beat.",
-            "Claude reveals ECDSA curve origins — 1 source, importance 0.67, on the LLMs beat.",
-            "You could have invented transformers from memory — 1 source, importance 0.65, on the LLMs beat.",
-            "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console — 1 source, importance 0.65, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DeepSeek V4.1 Flash 1017 now available on AI Gateway",
-              "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1017-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "How the Claude Code team does code review",
-              "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Claude reveals ECDSA curve origins",
-              "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-              "source": "Hacker News"
-            },
-            {
-              "title": "You could have invented transformers from memory",
-              "url": "https://alexwang.ai/posts/associative-memory",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-              "url": "https://github.com/cobanov/PS5LM",
-              "source": "Hacker News"
-            },
-            {
-              "title": "90% of US working hours are spent on tasks not covered well by AI benchmarks",
-              "url": "https://www.mercor.com/research/labor-index/benchmark-map",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-10-17",
-      "createdAt": "2026-10-17T16:37:26.107Z",
-      "publishedAt": "2026-10-17T16:37:26.108Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3301691ee88b",
-      "type": "signal",
-      "title": "How the Claude Code team does code review",
-      "dek": "Signal note · 1 source · importance 0.84 · generated draft",
-      "sources": [
-        {
-          "title": "How the Claude Code team does code review",
-          "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: How the Claude Code team does code review",
-          "url": "https://news.ycombinator.com/item?id=50122951",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “How the Claude Code team does code review”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (350 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How the Claude Code team does code review",
-              "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: How the Claude Code team does code review",
-              "url": "https://news.ycombinator.com/item?id=50122951",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2a0f56468bde",
-      "createdAt": "2026-10-17T13:39:31.958Z",
-      "publishedAt": "2026-10-17T13:39:31.958Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_56ba1678bebb",
-      "type": "signal",
-      "title": "Show HN: Gemini 4 Argon plays StarCraft",
-      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Gemini 4 Argon plays StarCraft",
-          "url": "https://starskirmish.com/bench/v0-2",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Gemini 4 Argon plays StarCraft",
-          "url": "https://news.ycombinator.com/item?id=50118688",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Gemini 4 Argon plays StarCraft”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (224 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Gemini 4 Argon plays StarCraft",
-              "url": "https://starskirmish.com/bench/v0-2",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Gemini 4 Argon plays StarCraft",
-              "url": "https://news.ycombinator.com/item?id=50118688",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9e9c86f7a420",
-      "createdAt": "2026-10-17T13:39:31.958Z",
-      "publishedAt": "2026-10-17T13:39:31.959Z",
       "autoPublished": true
     }
   ]
