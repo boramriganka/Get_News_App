@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-10-25T17:11:59.199Z",
+  "updatedAt": "2026-10-25T18:56:43.773Z",
   "items": [
+    {
+      "id": "post_47978bce1b85",
+      "type": "signal",
+      "title": "Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
+          "url": "https://broccoli2shell.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
+          "url": "https://news.ycombinator.com/item?id=50219177",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more”. The radar grouped this as a single-source story from Hacker News on the JavaScript beat. It is drawing attention on Hacker News (376 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
+              "url": "https://broccoli2shell.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Broccoli2Shell: Brotli decoder RCE in Node.js, Python and more",
+              "url": "https://news.ycombinator.com/item?id=50219177",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3042c5f63381",
+      "createdAt": "2026-10-25T18:56:43.768Z",
+      "publishedAt": "2026-10-25T18:56:43.770Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1a1bd9b1c48b",
       "type": "briefing",
@@ -7219,67 +7280,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_001e57cf73ce",
-      "createdAt": "2026-10-17T19:16:37.191Z",
-      "publishedAt": "2026-10-17T19:16:37.191Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5d1c5d4c1727",
-      "type": "signal",
-      "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-          "url": "https://github.com/cobanov/PS5LM",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-          "url": "https://news.ycombinator.com/item?id=50122431",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (342 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-              "url": "https://github.com/cobanov/PS5LM",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Llama.cpp on a jailbroken PS5: run any GGUF model natively on the console",
-              "url": "https://news.ycombinator.com/item?id=50122431",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1fb829ce96fa",
       "createdAt": "2026-10-17T19:16:37.191Z",
       "publishedAt": "2026-10-17T19:16:37.191Z",
       "autoPublished": true
