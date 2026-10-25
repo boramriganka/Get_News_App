@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-10-25T18:56:43.773Z",
+  "updatedAt": "2026-10-25T21:41:02.376Z",
   "items": [
+    {
+      "id": "post_efab635b796d",
+      "type": "signal",
+      "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
+          "url": "https://lynchlab.net/llm-skin-cancer",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
+          "url": "https://news.ycombinator.com/item?id=50233779",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (270 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
+              "url": "https://lynchlab.net/llm-skin-cancer",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
+              "url": "https://news.ycombinator.com/item?id=50233779",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_35c92c7dd66b",
+      "createdAt": "2026-10-25T21:41:02.373Z",
+      "publishedAt": "2026-10-25T21:41:02.374Z",
+      "autoPublished": true
+    },
     {
       "id": "post_47978bce1b85",
       "type": "signal",
@@ -7221,67 +7282,6 @@
       "clusterId": "clu_52eec4086cf1",
       "createdAt": "2026-10-17T22:13:04.339Z",
       "publishedAt": "2026-10-17T22:13:04.341Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5e646373aa9d",
-      "type": "signal",
-      "title": "You could have invented transformers from memory",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "You could have invented transformers from memory",
-          "url": "https://alexwang.ai/posts/associative-memory",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: You could have invented transformers from memory",
-          "url": "https://news.ycombinator.com/item?id=50122878",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “You could have invented transformers from memory”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (436 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "You could have invented transformers from memory",
-              "url": "https://alexwang.ai/posts/associative-memory",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: You could have invented transformers from memory",
-              "url": "https://news.ycombinator.com/item?id=50122878",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_001e57cf73ce",
-      "createdAt": "2026-10-17T19:16:37.191Z",
-      "publishedAt": "2026-10-17T19:16:37.191Z",
       "autoPublished": true
     }
   ]
