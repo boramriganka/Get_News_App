@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-10-25T05:59:35.111Z",
+  "updatedAt": "2026-10-25T17:11:59.199Z",
   "items": [
+    {
+      "id": "post_1a1bd9b1c48b",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-25",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Argus – a free, open-source agentic security operations platform – MIT",
+          "url": "https://thomasunise.com/argus",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Argus- open source security platform to protect against agentic attacks",
+          "url": "https://github.com/thomasunise/argus",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Attention people who think UB is fine",
+          "url": "https://blog.habets.se/2026/10/Attention-people-who-think-UB-is-fine.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "We should be more ambitious with the software we build",
+          "url": "https://danluu.com/ambitious",
+          "source": "Hacker News"
+        },
+        {
+          "title": "America Has Lost 200k of Jobs in Media, Film and the Arts. How Much Is AI?",
+          "url": "https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Steal My Bitcoin",
+          "url": "https://stealmybitcoin.com/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 36 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Argus – a free, open-source agentic security operations platform – MIT — 1 source, importance 0.59, on the AI agents beat.",
+            "Show HN: Argus- open source security platform to protect against agentic attacks — 1 source, importance 0.58, on the AI agents beat.",
+            "Attention people who think UB is fine — 1 source, importance 0.56, on the AI papers beat.",
+            "We should be more ambitious with the software we build — 1 source, importance 0.35, on the engineering beat.",
+            "America Has Lost 200k of Jobs in Media, Film and the Arts. How Much Is AI? — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Argus – a free, open-source agentic security operations platform – MIT",
+              "url": "https://thomasunise.com/argus",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Argus- open source security platform to protect against agentic attacks",
+              "url": "https://github.com/thomasunise/argus",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Attention people who think UB is fine",
+              "url": "https://blog.habets.se/2026/10/Attention-people-who-think-UB-is-fine.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "We should be more ambitious with the software we build",
+              "url": "https://danluu.com/ambitious",
+              "source": "Hacker News"
+            },
+            {
+              "title": "America Has Lost 200k of Jobs in Media, Film and the Arts. How Much Is AI?",
+              "url": "https://www.apricitas.io/p/ai-and-the-fall-of-the-creative-class",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Steal My Bitcoin",
+              "url": "https://stealmybitcoin.com/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-25",
+      "createdAt": "2026-10-25T17:11:59.199Z",
+      "publishedAt": "2026-10-25T17:11:59.199Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5234b649789b",
       "type": "signal",
@@ -7171,67 +7282,6 @@
       "clusterId": "clu_1fb829ce96fa",
       "createdAt": "2026-10-17T19:16:37.191Z",
       "publishedAt": "2026-10-17T19:16:37.191Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6ac6597e8885",
-      "type": "signal",
-      "title": "Claude reveals ECDSA curve origins",
-      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
-      "sources": [
-        {
-          "title": "Claude reveals ECDSA curve origins",
-          "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Claude reveals ECDSA curve origins",
-          "url": "https://news.ycombinator.com/item?id=50122800",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Claude reveals ECDSA curve origins”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (976 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude reveals ECDSA curve origins",
-              "url": "https://www.anthropic.com/research/ecdsa-curve-origins",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Claude reveals ECDSA curve origins",
-              "url": "https://news.ycombinator.com/item?id=50122800",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f146723ed4d5",
-      "createdAt": "2026-10-17T19:16:37.187Z",
-      "publishedAt": "2026-10-17T19:16:37.188Z",
       "autoPublished": true
     }
   ]
