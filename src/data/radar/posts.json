@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-10-25T21:41:02.376Z",
+  "updatedAt": "2026-10-26T00:11:19.804Z",
   "items": [
+    {
+      "id": "post_7c13f1768670",
+      "type": "signal",
+      "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
+          "url": "https://minimaxir.com/2026/10/cheap-llms",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
+          "url": "https://news.ycombinator.com/item?id=50236102",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (45 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
+              "url": "https://minimaxir.com/2026/10/cheap-llms",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
+              "url": "https://news.ycombinator.com/item?id=50236102",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_479cfa038c2d",
+      "createdAt": "2026-10-26T00:11:19.802Z",
+      "publishedAt": "2026-10-26T00:11:19.802Z",
+      "autoPublished": true
+    },
     {
       "id": "post_efab635b796d",
       "type": "signal",
@@ -7225,63 +7286,6 @@
       "clusterId": "clu_7dd840df0a9c",
       "createdAt": "2026-10-17T22:13:04.343Z",
       "publishedAt": "2026-10-17T22:13:04.343Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c85b940470dd",
-      "type": "signal",
-      "title": "AI Gateway logs now show session affinity",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "AI Gateway logs now show session affinity",
-          "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “AI Gateway logs now show session affinity”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI Gateway logs now show session affinity",
-              "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_52eec4086cf1",
-      "createdAt": "2026-10-17T22:13:04.339Z",
-      "publishedAt": "2026-10-17T22:13:04.341Z",
       "autoPublished": true
     }
   ]
