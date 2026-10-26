@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-10-26T00:11:19.804Z",
+  "updatedAt": "2026-10-26T06:02:35.038Z",
   "items": [
+    {
+      "id": "post_d2b8d447c61e",
+      "type": "signal",
+      "title": "Attention Is Not What You Need",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Attention Is Not What You Need",
+          "url": "https://arxiv.org/abs/2512.19428",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Attention Is Not What You Need",
+          "url": "https://news.ycombinator.com/item?id=50237224",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Attention Is Not What You Need”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Attention Is Not What You Need",
+              "url": "https://arxiv.org/abs/2512.19428",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Attention Is Not What You Need",
+              "url": "https://news.ycombinator.com/item?id=50237224",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e68e26e9e7b0",
+      "createdAt": "2026-10-26T06:02:35.034Z",
+      "publishedAt": "2026-10-26T06:02:35.035Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7c13f1768670",
       "type": "signal",
@@ -7225,67 +7286,6 @@
       "clusterId": "clu_a4da9f8eea80",
       "createdAt": "2026-10-17T22:13:04.344Z",
       "publishedAt": "2026-10-17T22:13:04.344Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9941659399fd",
-      "type": "signal",
-      "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
-          "url": "https://llmspeed.dev/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
-          "url": "https://news.ycombinator.com/item?id=50127979",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (224 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
-              "url": "https://llmspeed.dev/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Llmspeed – feel how fast a local LLM runs before you buy the hardware",
-              "url": "https://news.ycombinator.com/item?id=50127979",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7dd840df0a9c",
-      "createdAt": "2026-10-17T22:13:04.343Z",
-      "publishedAt": "2026-10-17T22:13:04.343Z",
       "autoPublished": true
     }
   ]
