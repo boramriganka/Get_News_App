@@ -1,6 +1,178 @@
 {
-  "updatedAt": "2026-10-27T04:53:13.072Z",
+  "updatedAt": "2026-10-27T10:25:47.120Z",
   "items": [
+    {
+      "id": "post_04cc19327fb1",
+      "type": "signal",
+      "title": "Auto-Research Arena: Benchmarking and Advancing Auto-Research in Language Modeling",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Auto-Research Arena: Benchmarking and Advancing Auto-Research in Language Modeling",
+          "url": "https://arxiv.org/abs/2610.35866v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Auto-Research Arena: Benchmarking and Advancing Auto-Research in Language Modeling”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Auto-Research Arena: Benchmarking and Advancing Auto-Research in Language Modeling",
+              "url": "https://arxiv.org/abs/2610.35866v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5ab30b2d7c4f",
+      "createdAt": "2026-10-27T10:25:47.119Z",
+      "publishedAt": "2026-10-27T10:25:47.119Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_168e617787de",
+      "type": "signal",
+      "title": "Patient-specific rubric-based evaluation of large language models across longitudinal cancer care",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Patient-specific rubric-based evaluation of large language models across longitudinal cancer care",
+          "url": "https://arxiv.org/abs/2610.35847v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Patient-specific rubric-based evaluation of large language models across longitudinal cancer care”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Patient-specific rubric-based evaluation of large language models across longitudinal cancer care",
+              "url": "https://arxiv.org/abs/2610.35847v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_89fe74374a18",
+      "createdAt": "2026-10-27T10:25:47.119Z",
+      "publishedAt": "2026-10-27T10:25:47.120Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_401eb46eb799",
+      "type": "signal",
+      "title": "Vite create-vite@9.3.2",
+      "dek": "Signal note · 2 sources · importance 0.95 · generated draft",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.3.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.2",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Vite create-vite@9.3.3",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.3",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite create-vite@9.3.2”. The radar grouped this as 2 related items across 1 source on the Developer productivity, TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.3.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.2",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Vite create-vite@9.3.3",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.3",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3f77d17cf68b",
+      "createdAt": "2026-10-27T10:25:47.113Z",
+      "publishedAt": "2026-10-27T10:25:47.114Z",
+      "autoPublished": true
+    },
     {
       "id": "post_51999ebbf193",
       "type": "signal",
@@ -7048,245 +7220,6 @@
       "clusterId": "clu_c7f823738048",
       "createdAt": "2026-10-18T18:01:19.166Z",
       "publishedAt": "2026-10-18T18:01:19.166Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_635ffdb25a5f",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-10-18",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "AI Gateway logs now show session affinity",
-          "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Show HN: Sphinx – a hook that quizzes you on your AI's code before shipping",
-          "url": "https://sphinx-six-theta.vercel.app/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5",
-          "url": "https://tkgally.github.io/500-clocks",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Websites are closing their doors to AI agents",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Pattern Matching Beats Narrative Reasoning",
-          "url": "https://blog.scottstevenson.net/p/pattern-matching-beats-narrative",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Chrome and Edge are removing XSLT: what breaks and what does not",
-          "url": "https://doctor-seo.net/en/blog/news/chrome-edge-removing-xslt",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents",
-        "dev-productivity",
-        "web-platform",
-        "ai-papers",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 38 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, AI coding tools, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI Gateway logs now show session affinity — 1 source, importance 0.93, on the AI coding tools, LLMs beat.",
-            "Show HN: Sphinx – a hook that quizzes you on your AI's code before shipping — 1 source, importance 0.83, on the AI coding tools, AI agents beat.",
-            "Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5 — 1 source, importance 0.76, on the Developer productivity, Web platform beat.",
-            "Websites are closing their doors to AI agents — 1 source, importance 0.6, on the AI agents beat.",
-            "Pattern Matching Beats Narrative Reasoning — 1 source, importance 0.58, on the AI papers beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI Gateway logs now show session affinity",
-              "url": "https://vercel.com/changelog/ai-gateway-logs-now-show-session-affinity",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Show HN: Sphinx – a hook that quizzes you on your AI's code before shipping",
-              "url": "https://sphinx-six-theta.vercel.app/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5",
-              "url": "https://tkgally.github.io/500-clocks",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Websites are closing their doors to AI agents",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Pattern Matching Beats Narrative Reasoning",
-              "url": "https://blog.scottstevenson.net/p/pattern-matching-beats-narrative",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Chrome and Edge are removing XSLT: what breaks and what does not",
-              "url": "https://doctor-seo.net/en/blog/news/chrome-edge-removing-xslt",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-10-18",
-      "createdAt": "2026-10-18T16:49:14.849Z",
-      "publishedAt": "2026-10-18T16:49:14.851Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_49ecaae94eda",
-      "type": "signal",
-      "title": "Show HN: Stoke Money – Personal finance app built around a cash flow forecast",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Stoke Money – Personal finance app built around a cash flow forecast",
-          "url": "https://stoke.money/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Stoke Money – Personal finance app built around a cash flow forecast",
-          "url": "https://news.ycombinator.com/item?id=50122776",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Stoke Money – Personal finance app built around a cash flow forecast”. The radar grouped this as a single-source story from Hacker News on the AI coding tools beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Stoke Money – Personal finance app built around a cash flow forecast",
-              "url": "https://stoke.money/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Stoke Money – Personal finance app built around a cash flow forecast",
-              "url": "https://news.ycombinator.com/item?id=50122776",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bdffd2740a92",
-      "createdAt": "2026-10-18T14:30:31.853Z",
-      "publishedAt": "2026-10-18T14:30:31.854Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_145f9c5c78cf",
-      "type": "signal",
-      "title": "tsc-ts: TypeScript written in TypeScript",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "tsc-ts: TypeScript written in TypeScript",
-          "url": "https://github.com/vercel-labs/tsc-ts",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: tsc-ts: TypeScript written in TypeScript",
-          "url": "https://news.ycombinator.com/item?id=50132911",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "typescript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “tsc-ts: TypeScript written in TypeScript”. The radar grouped this as a single-source story from Hacker News on the TypeScript beat. It is drawing attention on Hacker News (18 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "tsc-ts: TypeScript written in TypeScript",
-              "url": "https://github.com/vercel-labs/tsc-ts",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: tsc-ts: TypeScript written in TypeScript",
-              "url": "https://news.ycombinator.com/item?id=50132911",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ed4c8a194416",
-      "createdAt": "2026-10-18T14:30:31.849Z",
-      "publishedAt": "2026-10-18T14:30:31.849Z",
       "autoPublished": true
     }
   ]
