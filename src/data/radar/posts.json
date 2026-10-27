@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-27T16:28:19.552Z",
+  "updatedAt": "2026-10-27T18:53:50.844Z",
   "items": [
+    {
+      "id": "post_bc2c6d89446f",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-27",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.3.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.2",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Run Scale AI’s AgentEnv evals on Vercel Sandbox",
+          "url": "https://vercel.com/changelog/run-scale-ais-agentenv-evals-on-vercel-sandbox",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Discover 1000+ services on Vercel Connect from the CLI",
+          "url": "https://vercel.com/changelog/discover-1000-services-on-vercel-connect-from-the-cli",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Here Be Monsters: What Do You Still Need to Know When Agents Do the Work?",
+          "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Anthropic illegally trained Claude with Stanford professors' books",
+          "url": "https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Specification First Agentic Development Plugin and Prove",
+          "url": "https://spec-first.dev/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "typescript",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 34 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, Developer productivity, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite create-vite@9.3.2 — 2 sources, importance 0.95, on the Developer productivity, TypeScript beat.",
+            "Run Scale AI’s AgentEnv evals on Vercel Sandbox — 1 source, importance 0.93, on the AI agents, Developer productivity beat.",
+            "Discover 1000+ services on Vercel Connect from the CLI — 1 source, importance 0.74, on the AI agents beat.",
+            "Here Be Monsters: What Do You Still Need to Know When Agents Do the Work? — 1 source, importance 0.62, on the AI agents beat.",
+            "Anthropic illegally trained Claude with Stanford professors' books — 1 source, importance 0.58, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.3.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.2",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Run Scale AI’s AgentEnv evals on Vercel Sandbox",
+              "url": "https://vercel.com/changelog/run-scale-ais-agentenv-evals-on-vercel-sandbox",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Discover 1000+ services on Vercel Connect from the CLI",
+              "url": "https://vercel.com/changelog/discover-1000-services-on-vercel-connect-from-the-cli",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Here Be Monsters: What Do You Still Need to Know When Agents Do the Work?",
+              "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic illegally trained Claude with Stanford professors' books",
+              "url": "https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Specification First Agentic Development Plugin and Prove",
+              "url": "https://spec-first.dev/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-27",
+      "createdAt": "2026-10-27T18:53:50.842Z",
+      "publishedAt": "2026-10-27T18:53:50.844Z",
+      "autoPublished": true
+    },
     {
       "id": "post_04ef5f8afd24",
       "type": "signal",
@@ -7129,67 +7243,6 @@
       "clusterId": "clu_5cd833c57aa0",
       "createdAt": "2026-10-19T06:07:42.103Z",
       "publishedAt": "2026-10-19T06:07:42.104Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_de1620d0909a",
-      "type": "signal",
-      "title": "I built a programming language that LLMs can't use",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "I built a programming language that LLMs can't use",
-          "url": "https://blog.picheta.me/post/killswitch-lang",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: I built a programming language that LLMs can't use",
-          "url": "https://news.ycombinator.com/item?id=50135762",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “I built a programming language that LLMs can't use”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (74 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "I built a programming language that LLMs can't use",
-              "url": "https://blog.picheta.me/post/killswitch-lang",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: I built a programming language that LLMs can't use",
-              "url": "https://news.ycombinator.com/item?id=50135762",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8d77c9b31053",
-      "createdAt": "2026-10-19T06:07:42.098Z",
-      "publishedAt": "2026-10-19T06:07:42.099Z",
       "autoPublished": true
     }
   ]
