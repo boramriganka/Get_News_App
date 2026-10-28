@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-10-28T08:19:42.528Z",
+  "updatedAt": "2026-10-28T15:56:21.749Z",
   "items": [
+    {
+      "id": "post_7e20143b475c",
+      "type": "signal",
+      "title": "Multi-State Linear Attention with Generalized Second-Order Routing",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Multi-State Linear Attention with Generalized Second-Order Routing",
+          "url": "https://arxiv.org/abs/2610.37645v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Multi-State Linear Attention with Generalized Second-Order Routing”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Multi-State Linear Attention with Generalized Second-Order Routing",
+              "url": "https://arxiv.org/abs/2610.37645v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_561c1c6834fc",
+      "createdAt": "2026-10-28T15:56:21.748Z",
+      "publishedAt": "2026-10-28T15:56:21.748Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1aa58214f90f",
+      "type": "signal",
+      "title": "Metacognitive Decoding: Efficient Inference for Diffusion Language Agents",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Metacognitive Decoding: Efficient Inference for Diffusion Language Agents",
+          "url": "https://arxiv.org/abs/2610.37642v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Metacognitive Decoding: Efficient Inference for Diffusion Language Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Metacognitive Decoding: Efficient Inference for Diffusion Language Agents",
+              "url": "https://arxiv.org/abs/2610.37642v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_71c1ce885f19",
+      "createdAt": "2026-10-28T15:56:21.748Z",
+      "publishedAt": "2026-10-28T15:56:21.749Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_0073002cada3",
+      "type": "signal",
+      "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
+          "url": "https://arxiv.org/abs/2610.37647v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
+              "url": "https://arxiv.org/abs/2610.37647v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7effc62905b3",
+      "createdAt": "2026-10-28T15:56:21.744Z",
+      "publishedAt": "2026-10-28T15:56:21.745Z",
+      "autoPublished": true
+    },
     {
       "id": "post_82e8d6d497dc",
       "type": "signal",
@@ -6995,174 +7163,6 @@
       "clusterId": "clu_ee3bd2309478",
       "createdAt": "2026-10-20T09:57:55.856Z",
       "publishedAt": "2026-10-20T09:57:55.857Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c76557b23b51",
-      "type": "signal",
-      "title": "Can It Actually Work? Synthesizing Functional CAD Mechanisms",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Can It Actually Work? Synthesizing Functional CAD Mechanisms",
-          "url": "https://arxiv.org/abs/2610.26861v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Can It Actually Work? Synthesizing Functional CAD Mechanisms”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Can It Actually Work? Synthesizing Functional CAD Mechanisms",
-              "url": "https://arxiv.org/abs/2610.26861v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_01ab38f57691",
-      "createdAt": "2026-10-20T04:39:55.004Z",
-      "publishedAt": "2026-10-20T04:39:55.004Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4caba0e90266",
-      "type": "signal",
-      "title": "Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy",
-          "url": "https://arxiv.org/abs/2610.26848v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-policy",
-              "url": "https://arxiv.org/abs/2610.26848v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2bcdd4ead3d4",
-      "createdAt": "2026-10-20T04:39:55.004Z",
-      "publishedAt": "2026-10-20T04:39:55.004Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1166656bc091",
-      "type": "signal",
-      "title": "OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory",
-          "url": "https://arxiv.org/abs/2610.26860v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory",
-              "url": "https://arxiv.org/abs/2610.26860v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a184ac13265b",
-      "createdAt": "2026-10-20T04:39:54.999Z",
-      "publishedAt": "2026-10-20T04:39:55.000Z",
       "autoPublished": true
     }
   ]
