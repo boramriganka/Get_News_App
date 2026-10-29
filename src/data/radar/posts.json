@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-10-29T06:58:08.234Z",
+  "updatedAt": "2026-10-29T14:09:31.381Z",
   "items": [
+    {
+      "id": "post_2eda90dd7a0b",
+      "type": "signal",
+      "title": "Node.js 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.13.0",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau”. The radar grouped this as a single-source story from Node.js releases on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau",
+              "url": "https://github.com/nodejs/node/releases/tag/v26.13.0",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_feaa39c42685",
+      "createdAt": "2026-10-29T14:09:31.380Z",
+      "publishedAt": "2026-10-29T14:09:31.380Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_61d8538e013e",
+      "type": "signal",
+      "title": "Box Mount now runs in Vercel Sandbox",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Box Mount now runs in Vercel Sandbox",
+          "url": "https://vercel.com/changelog/box-mount-now-runs-in-vercel-sandbox",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Box Mount now runs in Vercel Sandbox”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Box Mount now runs in Vercel Sandbox",
+              "url": "https://vercel.com/changelog/box-mount-now-runs-in-vercel-sandbox",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5b67340e1f7c",
+      "createdAt": "2026-10-29T14:09:31.380Z",
+      "publishedAt": "2026-10-29T14:09:31.380Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9694bf7cba5d",
+      "type": "signal",
+      "title": "Claude Code regularly sends each background agent’s transcript to its model",
+      "dek": "Signal note · 1 source · importance 0.84 · generated draft",
+      "sources": [
+        {
+          "title": "Claude Code regularly sends each background agent’s transcript to its model",
+          "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude Code regularly sends each background agent’s transcript to its model",
+          "url": "https://news.ycombinator.com/item?id=50284255",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude Code regularly sends each background agent’s transcript to its model”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs, AI agents beat. It is drawing attention on Hacker News (321 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Code regularly sends each background agent’s transcript to its model",
+              "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude Code regularly sends each background agent’s transcript to its model",
+              "url": "https://news.ycombinator.com/item?id=50284255",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8df726d69df4",
+      "createdAt": "2026-10-29T14:09:31.377Z",
+      "publishedAt": "2026-10-29T14:09:31.378Z",
+      "autoPublished": true
+    },
     {
       "id": "post_efd118124cc3",
       "type": "signal",
@@ -7012,171 +7181,6 @@
       "clusterId": "clu_2d744a1000e5",
       "createdAt": "2026-10-21T01:31:50.934Z",
       "publishedAt": "2026-10-21T01:31:50.935Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0aa1aadfab74",
-      "type": "signal",
-      "title": "AfriBED: a Speech Recognition Bias Evaluation Dataset for Low Resource African Languages",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "AfriBED: a Speech Recognition Bias Evaluation Dataset for Low Resource African Languages",
-          "url": "https://arxiv.org/abs/2610.26821v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “AfriBED: a Speech Recognition Bias Evaluation Dataset for Low Resource African Languages”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AfriBED: a Speech Recognition Bias Evaluation Dataset for Low Resource African Languages",
-              "url": "https://arxiv.org/abs/2610.26821v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8cb0348b40c3",
-      "createdAt": "2026-10-20T23:08:23.349Z",
-      "publishedAt": "2026-10-20T23:08:23.349Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_05d8d310d38d",
-      "type": "signal",
-      "title": "RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development",
-          "url": "https://arxiv.org/abs/2610.26826v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development",
-              "url": "https://arxiv.org/abs/2610.26826v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fa740bae0e39",
-      "createdAt": "2026-10-20T23:08:23.348Z",
-      "publishedAt": "2026-10-20T23:08:23.349Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c3e455ef9a75",
-      "type": "signal",
-      "title": "Making every harness durable",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Making every harness durable",
-          "url": "https://vercel.com/blog/making-every-harness-durable",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Making every harness durable”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Making every harness durable",
-              "url": "https://vercel.com/blog/making-every-harness-durable",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f24aa8eae869",
-      "createdAt": "2026-10-20T23:08:23.343Z",
-      "publishedAt": "2026-10-20T23:08:23.344Z",
       "autoPublished": true
     }
   ]
