@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-29T14:09:31.381Z",
+  "updatedAt": "2026-10-29T19:10:09.639Z",
   "items": [
+    {
+      "id": "post_f8cf7754dee2",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-29",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Claude Code regularly sends each background agent’s transcript to its model",
+          "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Mistral Large 4 (Le Chonk) is now Open Weight",
+          "url": "https://mistral.ai/news/mistral-large-4-oss",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
+          "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents",
+          "url": "https://www.wired.com/story/massive-leak-exposes-41000-homeland-security-workers-including-undercover-ice-agents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "MicroZig to Adopt Strict No LLM / No AI Policy",
+          "url": "https://github.com/ZigEmbeddedGroup/microzig/blob/main/CODE_OF_CONDUCT.md",
+          "source": "Hacker News"
+        },
+        {
+          "title": "React.lazy, Suspense and the Hidden 300 ms Delay",
+          "url": "https://tabwidgets.com/blog/react-lazy-suspense-delay",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents",
+        "react"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 29 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents, React beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Claude Code regularly sends each background agent’s transcript to its model — 1 source, importance 0.84, on the AI coding tools, LLMs beat.",
+            "Mistral Large 4 (Le Chonk) is now Open Weight — 1 source, importance 0.65, on the LLMs beat.",
+            "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5 — 1 source, importance 0.64, on the LLMs beat.",
+            "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents — 1 source, importance 0.64, on the AI agents beat.",
+            "MicroZig to Adopt Strict No LLM / No AI Policy — 1 source, importance 0.6, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude Code regularly sends each background agent’s transcript to its model",
+              "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Mistral Large 4 (Le Chonk) is now Open Weight",
+              "url": "https://mistral.ai/news/mistral-large-4-oss",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
+              "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents",
+              "url": "https://www.wired.com/story/massive-leak-exposes-41000-homeland-security-workers-including-undercover-ice-agents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "MicroZig to Adopt Strict No LLM / No AI Policy",
+              "url": "https://github.com/ZigEmbeddedGroup/microzig/blob/main/CODE_OF_CONDUCT.md",
+              "source": "Hacker News"
+            },
+            {
+              "title": "React.lazy, Suspense and the Hidden 300 ms Delay",
+              "url": "https://tabwidgets.com/blog/react-lazy-suspense-delay",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-29",
+      "createdAt": "2026-10-29T19:10:09.637Z",
+      "publishedAt": "2026-10-29T19:10:09.639Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2eda90dd7a0b",
       "type": "signal",
@@ -7127,60 +7241,6 @@
       "clusterId": "clu_0c6c10ab3d94",
       "createdAt": "2026-10-21T01:31:50.939Z",
       "publishedAt": "2026-10-21T01:31:50.939Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_94fae3a8a7fc",
-      "type": "signal",
-      "title": "Safety Mid-Training: Internalizing LLM Safety as a Foundational Capability",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Safety Mid-Training: Internalizing LLM Safety as a Foundational Capability",
-          "url": "https://arxiv.org/abs/2610.26809v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Safety Mid-Training: Internalizing LLM Safety as a Foundational Capability”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Safety Mid-Training: Internalizing LLM Safety as a Foundational Capability",
-              "url": "https://arxiv.org/abs/2610.26809v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2d744a1000e5",
-      "createdAt": "2026-10-21T01:31:50.934Z",
-      "publishedAt": "2026-10-21T01:31:50.935Z",
       "autoPublished": true
     }
   ]
