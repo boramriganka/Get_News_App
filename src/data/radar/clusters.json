@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-29T08:39:50.560Z",
+  "updatedAt": "2026-10-29T15:35:33.961Z",
   "items": [
     {
       "id": "clu_a5ec565c7904",
@@ -83,7 +83,7 @@
       ],
       "size": 4,
       "importance": 0.93,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-26T00:00:00.000Z",
       "latestAt": "2026-10-28T07:25:00.000Z"
     },
@@ -675,7 +675,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-10-26T17:12:02.000Z",
       "latestAt": "2026-10-26T17:12:02.000Z"
     },
@@ -1444,6 +1444,25 @@
       "latestAt": "2026-10-26T18:01:17Z"
     },
     {
+      "id": "clu_251bdf777d61",
+      "title": "Mistral Large 4 (Le Chonk) is now Open Weight",
+      "leadId": "sig_8ccea7e89b70",
+      "memberIds": [
+        "sig_8ccea7e89b70"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.65,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-10-29T14:13:21Z",
+      "latestAt": "2026-10-29T14:13:21Z"
+    },
+    {
       "id": "clu_0f00e0f9cd44",
       "title": "Early progress on accelerating drug development with Claude",
       "leadId": "sig_fdf27bf9960b",
@@ -1482,6 +1501,25 @@
       "latestAt": "2026-10-27T15:28:26Z"
     },
     {
+      "id": "clu_549c583f2e01",
+      "title": "OpenAI's agents talked to each other through the CPU Cache",
+      "leadId": "sig_a720d84afe9d",
+      "memberIds": [
+        "sig_a720d84afe9d"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.65,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-26T21:24:18Z",
+      "latestAt": "2026-10-26T21:24:18Z"
+    },
+    {
       "id": "clu_6ae1faffee2a",
       "title": "Sebastian Raschka's from-scratch video course on building reasoning models",
       "leadId": "sig_d1a3b4fa5d93",
@@ -1496,9 +1534,28 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-26T15:11:59Z",
       "latestAt": "2026-10-26T15:11:59Z"
+    },
+    {
+      "id": "clu_66088d6f6152",
+      "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
+      "leadId": "sig_eebb63f2228b",
+      "memberIds": [
+        "sig_eebb63f2228b"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-10-29T12:41:56Z",
+      "latestAt": "2026-10-29T12:41:56Z"
     },
     {
       "id": "clu_675cb57af0de",
@@ -1539,25 +1596,6 @@
       "latestAt": "2026-10-28T15:46:30Z"
     },
     {
-      "id": "clu_479cfa038c2d",
-      "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-      "leadId": "sig_c45c68dc9fe2",
-      "memberIds": [
-        "sig_c45c68dc9fe2"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-10-25T21:11:31Z",
-      "latestAt": "2026-10-25T21:11:31Z"
-    },
-    {
       "id": "clu_02027a25760c",
       "title": "The Agent SDK",
       "leadId": "sig_f40066880a48",
@@ -1594,25 +1632,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-10-27T13:23:22Z",
       "latestAt": "2026-10-27T13:23:22Z"
-    },
-    {
-      "id": "clu_549c583f2e01",
-      "title": "OpenAI's agents talked to each other through the CPU Cache",
-      "leadId": "sig_a720d84afe9d",
-      "memberIds": [
-        "sig_a720d84afe9d"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-26T21:24:18Z",
-      "latestAt": "2026-10-26T21:24:18Z"
     },
     {
       "id": "clu_1dbfa3bdd063",
@@ -1746,6 +1765,25 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-10-26T17:58:24Z",
       "latestAt": "2026-10-26T17:58:24Z"
+    },
+    {
+      "id": "clu_4d9b23a5dbc5",
+      "title": "React.lazy, Suspense and the Hidden 300 ms Delay",
+      "leadId": "sig_3c23ceb05ce1",
+      "memberIds": [
+        "sig_3c23ceb05ce1"
+      ],
+      "tags": [
+        "react"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-29T14:50:17Z",
+      "latestAt": "2026-10-29T14:50:17Z"
     },
     {
       "id": "clu_9ed09b09f6aa",
@@ -2036,9 +2074,43 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-26T13:04:50Z",
       "latestAt": "2026-10-26T13:04:50Z"
+    },
+    {
+      "id": "clu_a72264dd321b",
+      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
+      "leadId": "sig_44e3e5f137f8",
+      "memberIds": [
+        "sig_44e3e5f137f8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-29T00:25:45Z",
+      "latestAt": "2026-10-29T00:25:45Z"
+    },
+    {
+      "id": "clu_12faae4e9455",
+      "title": "StackOverflow now gets fewer than 1000 questions a month",
+      "leadId": "sig_34bccb07b60f",
+      "memberIds": [
+        "sig_34bccb07b60f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-28T23:35:02Z",
+      "latestAt": "2026-10-28T23:35:02Z"
     },
     {
       "id": "clu_cdacdf6b37c6",
@@ -2058,6 +2130,23 @@
       "latestAt": "2026-10-28T17:10:37Z"
     },
     {
+      "id": "clu_e44efa9cfd73",
+      "title": "CNC Stone Carving",
+      "leadId": "sig_dc6480c52959",
+      "memberIds": [
+        "sig_dc6480c52959"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-28T14:38:22Z",
+      "latestAt": "2026-10-28T14:38:22Z"
+    },
+    {
       "id": "clu_4a6b7b2f0745",
       "title": "Python's experimental JIT to be removed",
       "leadId": "sig_1688335f378e",
@@ -2070,7 +2159,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-27T11:17:57Z",
       "latestAt": "2026-10-27T11:17:57Z"
     },
@@ -2109,55 +2198,38 @@
       "latestAt": "2026-10-26T17:56:55Z"
     },
     {
-      "id": "clu_a72264dd321b",
-      "title": "Qwenputer: A functioning, deterministic RISC-V CPU inside Qwen3.5",
-      "leadId": "sig_44e3e5f137f8",
+      "id": "clu_1893a1713355",
+      "title": "The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand",
+      "leadId": "sig_304226c3ef1a",
       "memberIds": [
-        "sig_44e3e5f137f8"
+        "sig_304226c3ef1a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-29T00:25:45Z",
-      "latestAt": "2026-10-29T00:25:45Z"
-    },
-    {
-      "id": "clu_12faae4e9455",
-      "title": "StackOverflow now gets fewer than 1000 questions a month",
-      "leadId": "sig_34bccb07b60f",
-      "memberIds": [
-        "sig_34bccb07b60f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-28T23:35:02Z",
-      "latestAt": "2026-10-28T23:35:02Z"
-    },
-    {
-      "id": "clu_e44efa9cfd73",
-      "title": "CNC Stone Carving",
-      "leadId": "sig_dc6480c52959",
-      "memberIds": [
-        "sig_dc6480c52959"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
+      "importance": 0.35,
       "novelty": 1,
-      "firstSeenAt": "2026-10-28T14:38:22Z",
-      "latestAt": "2026-10-28T14:38:22Z"
+      "firstSeenAt": "2026-10-26T13:13:31Z",
+      "latestAt": "2026-10-26T13:13:31Z"
+    },
+    {
+      "id": "clu_dc1f9f40543d",
+      "title": "A Health Update",
+      "leadId": "sig_efddadad9dd2",
+      "memberIds": [
+        "sig_efddadad9dd2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-10-28T21:13:21Z",
+      "latestAt": "2026-10-28T21:13:21Z"
     },
     {
       "id": "clu_7690e1145f64",
@@ -2347,23 +2419,6 @@
       "latestAt": "2026-10-26T15:26:17Z"
     },
     {
-      "id": "clu_1893a1713355",
-      "title": "The Grid, a factory-scale robot in Massachusetts that builds PCBs on demand",
-      "leadId": "sig_304226c3ef1a",
-      "memberIds": [
-        "sig_304226c3ef1a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-26T13:13:31Z",
-      "latestAt": "2026-10-26T13:13:31Z"
-    },
-    {
       "id": "clu_9e10fdf94659",
       "title": "Websites Should Be Printable",
       "leadId": "sig_f32074034d76",
@@ -2410,7 +2465,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-26T01:47:46Z",
       "latestAt": "2026-10-26T01:47:46Z"
     },
@@ -2427,33 +2482,16 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-26T00:31:07Z",
       "latestAt": "2026-10-26T00:31:07Z"
     },
     {
-      "id": "clu_62dd384f8e33",
-      "title": "Ink droplets in motion snag top prize in Nikon Small World contest",
-      "leadId": "sig_55fbeed2b08e",
+      "id": "clu_593934642bed",
+      "title": "Read the letter the FBI sent MLK to try to convince him to kill himself (2014)",
+      "leadId": "sig_132f6324df25",
       "memberIds": [
-        "sig_55fbeed2b08e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T18:49:48Z",
-      "latestAt": "2026-10-25T18:49:48Z"
-    },
-    {
-      "id": "clu_dc1f9f40543d",
-      "title": "A Health Update",
-      "leadId": "sig_efddadad9dd2",
-      "memberIds": [
-        "sig_efddadad9dd2"
+        "sig_132f6324df25"
       ],
       "tags": [],
       "sources": [
@@ -2461,9 +2499,60 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-10-28T21:13:21Z",
-      "latestAt": "2026-10-28T21:13:21Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-10-29T13:40:04Z",
+      "latestAt": "2026-10-29T13:40:04Z"
+    },
+    {
+      "id": "clu_6c04ca205984",
+      "title": "The US added a record 20.2 GWh of battery storage in just 3 months",
+      "leadId": "sig_e813585790af",
+      "memberIds": [
+        "sig_e813585790af"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-29T10:44:49Z",
+      "latestAt": "2026-10-29T10:44:49Z"
+    },
+    {
+      "id": "clu_22d243621c59",
+      "title": "Zero click, silent, remote Android DoS",
+      "leadId": "sig_fdf5c75d4a40",
+      "memberIds": [
+        "sig_fdf5c75d4a40"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-29T07:08:50Z",
+      "latestAt": "2026-10-29T07:08:50Z"
+    },
+    {
+      "id": "clu_2fdb32c853f9",
+      "title": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
+      "leadId": "sig_c6d25904346f",
+      "memberIds": [
+        "sig_c6d25904346f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-28T23:45:46Z",
+      "latestAt": "2026-10-28T23:45:46Z"
     },
     {
       "id": "clu_899853940072",
@@ -2631,7 +2720,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-26T17:54:00Z",
       "latestAt": "2026-10-26T17:54:00Z"
     },
@@ -2649,7 +2738,7 @@
       ],
       "size": 2,
       "importance": 0.33,
-      "novelty": 1,
+      "novelty": 0.89,
       "firstSeenAt": "2026-10-26T13:13:36Z",
       "latestAt": "2026-10-26T13:47:33Z"
     },
@@ -2688,79 +2777,28 @@
       "latestAt": "2026-10-26T03:23:57Z"
     },
     {
-      "id": "clu_40fcc3c7b772",
-      "title": "SIMD-accelerated computer vision on a $2 microcontroller",
-      "leadId": "sig_18c1c9261a90",
+      "id": "clu_e8d912f4924a",
+      "title": "Hackers expose the identities of more than 40k DHS employees",
+      "leadId": "sig_b8568a0a8eb6",
       "memberIds": [
-        "sig_18c1c9261a90"
+        "sig_b8568a0a8eb6"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T22:29:47Z",
-      "latestAt": "2026-10-25T22:29:47Z"
+      "importance": 0.32,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-10-29T12:31:09Z",
+      "latestAt": "2026-10-29T12:31:09Z"
     },
     {
-      "id": "clu_06bef0a831e7",
-      "title": "Serbia's Vucic concedes election defeat in historic win for student movement",
-      "leadId": "sig_ae2ca87a8fe4",
+      "id": "clu_2c432298a740",
+      "title": "If IPv4 Were Land",
+      "leadId": "sig_55721d6c562b",
       "memberIds": [
-        "sig_ae2ca87a8fe4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T21:08:28Z",
-      "latestAt": "2026-10-25T21:08:28Z"
-    },
-    {
-      "id": "clu_454120b43846",
-      "title": "The State of Context Engineering",
-      "leadId": "sig_27bbc3c05afb",
-      "memberIds": [
-        "sig_27bbc3c05afb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T20:32:31Z",
-      "latestAt": "2026-10-25T20:32:31Z"
-    },
-    {
-      "id": "clu_ccdd9b42dc90",
-      "title": "Why I Am a Programmer",
-      "leadId": "sig_e8ae932c5621",
-      "memberIds": [
-        "sig_e8ae932c5621"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T19:11:31Z",
-      "latestAt": "2026-10-25T19:11:31Z"
-    },
-    {
-      "id": "clu_2fdb32c853f9",
-      "title": "GitLab Security Incident: Attempted Exploitation of CVE-2026-97229",
-      "leadId": "sig_c6d25904346f",
-      "memberIds": [
-        "sig_c6d25904346f"
+        "sig_55721d6c562b"
       ],
       "tags": [],
       "sources": [
@@ -2769,8 +2807,42 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 0.9,
-      "firstSeenAt": "2026-10-28T23:45:46Z",
-      "latestAt": "2026-10-28T23:45:46Z"
+      "firstSeenAt": "2026-10-29T12:19:00Z",
+      "latestAt": "2026-10-29T12:19:00Z"
+    },
+    {
+      "id": "clu_76df9d0b27c0",
+      "title": "Google determines the names for bodies of water in Google Earth (2008)",
+      "leadId": "sig_70ae37717506",
+      "memberIds": [
+        "sig_70ae37717506"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-29T11:41:18Z",
+      "latestAt": "2026-10-29T11:41:18Z"
+    },
+    {
+      "id": "clu_574d126b0f00",
+      "title": "Forging a Microsoft Edge Full Chain with Logic Bugs Only",
+      "leadId": "sig_68f7c17af787",
+      "memberIds": [
+        "sig_68f7c17af787"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-29T06:47:28Z",
+      "latestAt": "2026-10-29T06:47:28Z"
     },
     {
       "id": "clu_73fe58686d0c",
@@ -2870,7 +2942,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-10-27T20:13:27Z",
       "latestAt": "2026-10-27T20:13:27Z"
     },
@@ -2941,6 +3013,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-27T10:23:21Z",
       "latestAt": "2026-10-27T10:23:21Z"
+    },
+    {
+      "id": "clu_e983fee9be9b",
+      "title": "A new faster algorithm to compute 64-bit signed floor division",
+      "leadId": "sig_d272a19a3aa1",
+      "memberIds": [
+        "sig_d272a19a3aa1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-27T09:13:12Z",
+      "latestAt": "2026-10-27T09:13:12Z"
     },
     {
       "id": "clu_d9fafcdac16a",
@@ -3074,9 +3163,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-26T15:05:04Z",
       "latestAt": "2026-10-26T15:05:04Z"
+    },
+    {
+      "id": "clu_4971267a035b",
+      "title": "Getting debug access on a Brother printer over Telnet",
+      "leadId": "sig_3d208d169813",
+      "memberIds": [
+        "sig_3d208d169813"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-26T13:54:39Z",
+      "latestAt": "2026-10-26T13:54:39Z"
     },
     {
       "id": "clu_9ee122f53545",
@@ -3142,7 +3248,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-10-26T03:31:11Z",
       "latestAt": "2026-10-26T03:31:11Z"
     },
@@ -3181,55 +3287,38 @@
       "latestAt": "2026-10-25T23:27:30Z"
     },
     {
-      "id": "clu_b5b94a183093",
-      "title": "Nvidia and Micron Make Up 34% of America's Earnings Boom",
-      "leadId": "sig_522ec05ea608",
+      "id": "clu_7468b1b96c5a",
+      "title": "NetBSD adds a new beginner-friendly text editor called atto",
+      "leadId": "sig_f059dcc02bfe",
       "memberIds": [
-        "sig_522ec05ea608"
+        "sig_f059dcc02bfe"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T21:07:38Z",
-      "latestAt": "2026-10-25T21:07:38Z"
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-29T11:59:01Z",
+      "latestAt": "2026-10-29T11:59:01Z"
     },
     {
-      "id": "clu_68e2522e543f",
-      "title": "What goes into making an animated film?",
-      "leadId": "sig_ae9bbece1657",
+      "id": "clu_c9c7cc166546",
+      "title": "Chained PHP2Shell Exploit Roots 25 Servers, Including US Government Servers",
+      "leadId": "sig_482dcd575b14",
       "memberIds": [
-        "sig_ae9bbece1657"
+        "sig_482dcd575b14"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T20:27:09Z",
-      "latestAt": "2026-10-25T20:27:09Z"
-    },
-    {
-      "id": "clu_820d43f56bf7",
-      "title": "Moderna and Merck say their mRNA cancer vaccine cut death, recurrence by 42%",
-      "leadId": "sig_95f235603e5b",
-      "memberIds": [
-        "sig_95f235603e5b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T19:29:16Z",
-      "latestAt": "2026-10-25T19:29:16Z"
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-10-29T10:42:41Z",
+      "latestAt": "2026-10-29T10:42:41Z"
     },
     {
       "id": "clu_ae9ba9d9d146",
@@ -3521,11 +3610,11 @@
       "latestAt": "2026-10-27T17:48:15Z"
     },
     {
-      "id": "clu_e983fee9be9b",
-      "title": "A new faster algorithm to compute 64-bit signed floor division",
-      "leadId": "sig_d272a19a3aa1",
+      "id": "clu_3ed85162f56e",
+      "title": "MiniLake Is a Local Databricks API Emulator with SQL, Delta Lake and Spark",
+      "leadId": "sig_95d2b6f2fa33",
       "memberIds": [
-        "sig_d272a19a3aa1"
+        "sig_95d2b6f2fa33"
       ],
       "tags": [],
       "sources": [
@@ -3533,9 +3622,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-27T09:13:12Z",
-      "latestAt": "2026-10-27T09:13:12Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-10-27T14:12:59Z",
+      "latestAt": "2026-10-27T14:12:59Z"
     },
     {
       "id": "clu_edd480f2c94a",
@@ -3572,28 +3661,11 @@
       "latestAt": "2026-10-26T15:00:05Z"
     },
     {
-      "id": "clu_47bd8ca194b7",
-      "title": "Proton Flock Camera Map",
-      "leadId": "sig_ff8a303098d2",
+      "id": "clu_5074da692281",
+      "title": "Requests, Please",
+      "leadId": "sig_455293eaa8c6",
       "memberIds": [
-        "sig_ff8a303098d2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-25T22:39:42Z",
-      "latestAt": "2026-10-25T22:39:42Z"
-    },
-    {
-      "id": "clu_b99088794ec5",
-      "title": "Eunice is almost here (William Gibson, Agency)",
-      "leadId": "sig_bb292756bb5d",
-      "memberIds": [
-        "sig_bb292756bb5d"
+        "sig_455293eaa8c6"
       ],
       "tags": [],
       "sources": [
@@ -3602,25 +3674,42 @@
       "size": 1,
       "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-10-25T19:40:27Z",
-      "latestAt": "2026-10-25T19:40:27Z"
+      "firstSeenAt": "2026-10-26T09:23:43Z",
+      "latestAt": "2026-10-26T09:23:43Z"
     },
     {
-      "id": "clu_dee613e1c98f",
-      "title": "Where the Romans Fought (interactive map)",
-      "leadId": "sig_04b7086ca02a",
+      "id": "clu_a415066f2fd1",
+      "title": "Finland investigate Google over destruction of 250k trees",
+      "leadId": "sig_cff79d505455",
       "memberIds": [
-        "sig_04b7086ca02a"
+        "sig_cff79d505455"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-29T14:57:41Z",
+      "latestAt": "2026-10-29T14:57:41Z"
+    },
+    {
+      "id": "clu_bc23533b18b5",
+      "title": "DoorDash is acquiring Instacart for $17B",
+      "leadId": "sig_7d7fff6eeb19",
+      "memberIds": [
+        "sig_7d7fff6eeb19"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-10-25T18:58:14Z",
-      "latestAt": "2026-10-25T18:58:14Z"
+      "firstSeenAt": "2026-10-29T14:40:43Z",
+      "latestAt": "2026-10-29T14:40:43Z"
     },
     {
       "id": "clu_76072a64b4e9",
@@ -3793,6 +3882,23 @@
       "latestAt": "2026-10-26T13:00:03Z"
     },
     {
+      "id": "clu_80f92f6d1f5a",
+      "title": "Java's new AOT cache feature is in a rough state",
+      "leadId": "sig_4ce322b33751",
+      "memberIds": [
+        "sig_4ce322b33751"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-26T12:27:44Z",
+      "latestAt": "2026-10-26T12:27:44Z"
+    },
+    {
       "id": "clu_2c16f7d99093",
       "title": "Tasks as Code: Move Your Tickets into the Repository",
       "leadId": "sig_ca922d363a65",
@@ -3861,40 +3967,6 @@
       "latestAt": "2026-10-25T23:18:42Z"
     },
     {
-      "id": "clu_08da581bbe07",
-      "title": "A Stackless Floodfill Automaton",
-      "leadId": "sig_3d768712d44f",
-      "memberIds": [
-        "sig_3d768712d44f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T20:18:57Z",
-      "latestAt": "2026-10-25T20:18:57Z"
-    },
-    {
-      "id": "clu_92f3a57209bc",
-      "title": "Gheist campaign plants secret-dumping workflows using stolen GitHub tokens",
-      "leadId": "sig_d91f0b108ecf",
-      "memberIds": [
-        "sig_d91f0b108ecf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T19:10:36Z",
-      "latestAt": "2026-10-25T19:10:36Z"
-    },
-    {
       "id": "clu_de081eecaeb4",
       "title": "About the compromised eMudhra intermediate CAs",
       "leadId": "sig_efc9440cd0fa",
@@ -3944,6 +4016,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-27T14:49:30Z",
       "latestAt": "2026-10-27T14:49:30Z"
+    },
+    {
+      "id": "clu_9da5999e1dbd",
+      "title": "Southern Africa's first known stenciled rock art found hiding in plain sight",
+      "leadId": "sig_888a3c689ce7",
+      "memberIds": [
+        "sig_888a3c689ce7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-27T00:18:58Z",
+      "latestAt": "2026-10-27T00:18:58Z"
     },
     {
       "id": "clu_7d04a04ed480",
@@ -4029,40 +4118,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-10-26T11:19:31Z",
       "latestAt": "2026-10-26T11:19:31Z"
-    },
-    {
-      "id": "clu_d50d46e712f6",
-      "title": "Focused Company Operating Principles",
-      "leadId": "sig_2e0859405bae",
-      "memberIds": [
-        "sig_2e0859405bae"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T20:16:51Z",
-      "latestAt": "2026-10-25T20:16:51Z"
-    },
-    {
-      "id": "clu_99dd87f3a091",
-      "title": "Kauldron: Modular, scalable library to train ML models",
-      "leadId": "sig_1df31f002b9c",
-      "memberIds": [
-        "sig_1df31f002b9c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T19:53:33Z",
-      "latestAt": "2026-10-25T19:53:33Z"
     },
     {
       "id": "clu_e4bf25a8b3eb",
@@ -4167,11 +4222,11 @@
       "latestAt": "2026-10-26T18:56:03Z"
     },
     {
-      "id": "clu_4971267a035b",
-      "title": "Getting debug access on a Brother printer over Telnet",
-      "leadId": "sig_3d208d169813",
+      "id": "clu_7bf2f26649f6",
+      "title": "Open Sound Connect – Control Sony Headphones from Your Mac",
+      "leadId": "sig_6c943bdcbb74",
       "memberIds": [
-        "sig_3d208d169813"
+        "sig_6c943bdcbb74"
       ],
       "tags": [],
       "sources": [
@@ -4179,9 +4234,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-26T13:54:39Z",
-      "latestAt": "2026-10-26T13:54:39Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-26T17:23:42Z",
+      "latestAt": "2026-10-26T17:23:42Z"
     },
     {
       "id": "clu_b27bce87152b",
@@ -4252,11 +4307,11 @@
       "latestAt": "2026-10-26T03:14:49Z"
     },
     {
-      "id": "clu_22d243621c59",
-      "title": "Zero click, silent, remote Android DoS",
-      "leadId": "sig_fdf5c75d4a40",
+      "id": "clu_259b7a282f22",
+      "title": "Keplearn: Extract Equations from Data in Seconds",
+      "leadId": "sig_7026960b106a",
       "memberIds": [
-        "sig_fdf5c75d4a40"
+        "sig_7026960b106a"
       ],
       "tags": [],
       "sources": [
@@ -4264,26 +4319,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-29T07:08:50Z",
-      "latestAt": "2026-10-29T07:08:50Z"
-    },
-    {
-      "id": "clu_574d126b0f00",
-      "title": "Forging a Microsoft Edge Full Chain with Logic Bugs Only",
-      "leadId": "sig_68f7c17af787",
-      "memberIds": [
-        "sig_68f7c17af787"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-29T06:47:28Z",
-      "latestAt": "2026-10-29T06:47:28Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-29T14:22:53Z",
+      "latestAt": "2026-10-29T14:22:53Z"
     },
     {
       "id": "clu_bcc54fc9b526",
@@ -4332,43 +4370,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-26T19:37:59Z",
       "latestAt": "2026-10-26T19:37:59Z"
-    },
-    {
-      "id": "clu_06e98eb4c9bf",
-      "title": "Why the Rich Are Getting Richer and the Poor Are Further Removed from Prosperity",
-      "leadId": "sig_5fdc3bf7b9ec",
-      "memberIds": [
-        "sig_5fdc3bf7b9ec"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T19:52:37Z",
-      "latestAt": "2026-10-25T19:52:37Z"
-    },
-    {
-      "id": "clu_ee952aab3974",
-      "title": "Apollo says AI has delivered 'zero financial payoff' outside the tech industry",
-      "leadId": "sig_600522d60bd8",
-      "memberIds": [
-        "sig_600522d60bd8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.25,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-25T22:49:06Z",
-      "latestAt": "2026-10-25T22:49:06Z"
     },
     {
       "id": "clu_8367597c2217",
