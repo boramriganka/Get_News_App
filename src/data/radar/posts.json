@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-10-30T14:01:27.609Z",
+  "updatedAt": "2026-10-30T18:48:06.105Z",
   "items": [
+    {
+      "id": "post_2a0b4605b07b",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-10-30",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Backdoors in official Claude Code extensions",
+          "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Vue v3.6.0-rc.14",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.14",
+          "source": "Vue releases"
+        },
+        {
+          "title": "We ran AI agent swarms in Minecraft and Mindustry",
+          "url": "https://labs.ycombinator.com/projects/games/index.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: I Turned DOOM into a Transformer",
+          "url": "https://github.com/mottopanikeiku/doomformer",
+          "source": "Hacker News"
+        },
+        {
+          "title": "IgE disruptor for food allergy with Claude-enabled antibody design [pdf]",
+          "url": "https://divergencelabs.com/publications/ige-preprint.pdf",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Lasm – Write formally verified webapps in Lean for Node/serverless/edge",
+          "url": "https://github.com/Millillion/lasm",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "vue",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 31 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, Vue beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Backdoors in official Claude Code extensions — 1 source, importance 0.84, on the AI coding tools, LLMs beat.",
+            "Vue v3.6.0-rc.14 — 1 source, importance 0.79, on the Vue beat.",
+            "We ran AI agent swarms in Minecraft and Mindustry — 1 source, importance 0.65, on the AI agents beat.",
+            "Show HN: I Turned DOOM into a Transformer — 1 source, importance 0.62, on the LLMs beat.",
+            "IgE disruptor for food allergy with Claude-enabled antibody design [pdf] — 1 source, importance 0.6, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Backdoors in official Claude Code extensions",
+              "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Vue v3.6.0-rc.14",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.14",
+              "source": "Vue releases"
+            },
+            {
+              "title": "We ran AI agent swarms in Minecraft and Mindustry",
+              "url": "https://labs.ycombinator.com/projects/games/index.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: I Turned DOOM into a Transformer",
+              "url": "https://github.com/mottopanikeiku/doomformer",
+              "source": "Hacker News"
+            },
+            {
+              "title": "IgE disruptor for food allergy with Claude-enabled antibody design [pdf]",
+              "url": "https://divergencelabs.com/publications/ige-preprint.pdf",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Lasm – Write formally verified webapps in Lean for Node/serverless/edge",
+              "url": "https://github.com/Millillion/lasm",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-10-30",
+      "createdAt": "2026-10-30T18:48:06.103Z",
+      "publishedAt": "2026-10-30T18:48:06.105Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ff61eac1ade9",
       "type": "signal",
@@ -7144,60 +7258,6 @@
       "clusterId": "clu_75dbab9f94e4",
       "createdAt": "2026-10-21T22:16:46.061Z",
       "publishedAt": "2026-10-21T22:16:46.061Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_efa17283602f",
-      "type": "signal",
-      "title": "SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images",
-          "url": "https://arxiv.org/abs/2610.28585v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SceneRig: An Agentic System for Simulation-Ready 3D Scene Reconstruction from Single Images",
-              "url": "https://arxiv.org/abs/2610.28585v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_03d716201e34",
-      "createdAt": "2026-10-21T22:16:46.057Z",
-      "publishedAt": "2026-10-21T22:16:46.058Z",
       "autoPublished": true
     }
   ]
