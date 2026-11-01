@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-01T15:17:31.821Z",
+  "updatedAt": "2026-11-01T19:48:10.779Z",
   "items": [
     {
       "id": "clu_d5948779e311",
@@ -37,7 +37,7 @@
       ],
       "size": 1,
       "importance": 0.98,
-      "novelty": 0.6,
+      "novelty": 1,
       "firstSeenAt": "2026-10-28T18:39:09.000Z",
       "latestAt": "2026-10-28T18:39:09.000Z"
     },
@@ -98,7 +98,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-10-28T19:00:00.000Z",
       "latestAt": "2026-10-28T19:00:00.000Z"
     },
@@ -339,7 +339,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-29T17:42:32.000Z",
       "latestAt": "2026-10-29T17:42:32.000Z"
     },
@@ -464,25 +464,6 @@
       "latestAt": "2026-10-30T08:01:40.000Z"
     },
     {
-      "id": "clu_feaa39c42685",
-      "title": "Node.js 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau",
-      "leadId": "sig_42a5d9b77dd0",
-      "memberIds": [
-        "sig_42a5d9b77dd0"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "rel-node"
-      ],
-      "size": 1,
-      "importance": 0.76,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T16:57:41.000Z",
-      "latestAt": "2026-10-28T16:57:41.000Z"
-    },
-    {
       "id": "clu_c451ebf6ca46",
       "title": "Simplifying runtime caching on Vercel",
       "leadId": "sig_50643e98e194",
@@ -540,25 +521,6 @@
       "latestAt": "2026-10-29T00:00:00.000Z"
     },
     {
-      "id": "clu_5b67340e1f7c",
-      "title": "Box Mount now runs in Vercel Sandbox",
-      "leadId": "sig_e54f187dc4e4",
-      "memberIds": [
-        "sig_e54f187dc4e4"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T18:00:00.000Z",
-      "latestAt": "2026-10-28T18:00:00.000Z"
-    },
-    {
       "id": "clu_209b735002f8",
       "title": "The fx adapter now runs the harness on the host",
       "leadId": "sig_4a543f006c51",
@@ -573,7 +535,7 @@
       ],
       "size": 1,
       "importance": 0.71,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-29T06:00:00.000Z",
       "latestAt": "2026-10-29T06:00:00.000Z"
     },
@@ -630,7 +592,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-29T17:59:49.000Z",
       "latestAt": "2026-10-29T17:59:49.000Z"
     },
@@ -825,11 +787,11 @@
       "latestAt": "2026-10-29T14:13:21Z"
     },
     {
-      "id": "clu_41585a2da295",
-      "title": "Gemini 4 Carbon",
-      "leadId": "sig_6318bf62f2c5",
+      "id": "clu_82bccb08d44e",
+      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+      "leadId": "sig_eeaedb8347d0",
       "memberIds": [
-        "sig_6318bf62f2c5"
+        "sig_eeaedb8347d0"
       ],
       "tags": [
         "llm"
@@ -838,10 +800,10 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.67,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T17:01:23Z",
-      "latestAt": "2026-10-28T17:01:23Z"
+      "importance": 0.66,
+      "novelty": 0.73,
+      "firstSeenAt": "2026-11-01T15:58:28Z",
+      "latestAt": "2026-11-01T15:58:28Z"
     },
     {
       "id": "clu_598e6cc891ab",
@@ -934,7 +896,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.75,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-29T12:41:56Z",
       "latestAt": "2026-10-29T12:41:56Z"
     },
@@ -1015,6 +977,44 @@
       "latestAt": "2026-10-29T15:56:32Z"
     },
     {
+      "id": "clu_675059e1ea91",
+      "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
+      "leadId": "sig_89307f734cfd",
+      "memberIds": [
+        "sig_89307f734cfd"
+      ],
+      "tags": [
+        "ai-coding"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-01T13:02:30Z",
+      "latestAt": "2026-11-01T13:02:30Z"
+    },
+    {
+      "id": "clu_72788e079db1",
+      "title": "The AI cost of JavaScript frameworks",
+      "leadId": "sig_761e5e0baaa4",
+      "memberIds": [
+        "sig_761e5e0baaa4"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-01T06:06:19Z",
+      "latestAt": "2026-11-01T06:06:19Z"
+    },
+    {
       "id": "clu_125101ba7d6d",
       "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
       "leadId": "sig_8f7e0709d34e",
@@ -1032,25 +1032,6 @@
       "novelty": 0.64,
       "firstSeenAt": "2026-11-01T13:47:24Z",
       "latestAt": "2026-11-01T13:47:24Z"
-    },
-    {
-      "id": "clu_72788e079db1",
-      "title": "The AI cost of JavaScript frameworks",
-      "leadId": "sig_761e5e0baaa4",
-      "memberIds": [
-        "sig_761e5e0baaa4"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-11-01T06:06:19Z",
-      "latestAt": "2026-11-01T06:06:19Z"
     },
     {
       "id": "clu_d3144565e370",
@@ -1204,6 +1185,25 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-10-30T17:03:12Z",
       "latestAt": "2026-10-30T17:03:12Z"
+    },
+    {
+      "id": "clu_a2849e898540",
+      "title": "Parchment Paper History: How We Got Paper Perfect for Baking (2019)",
+      "leadId": "sig_fb20320b8a67",
+      "memberIds": [
+        "sig_fb20320b8a67"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.55,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-10-31T04:31:06Z",
+      "latestAt": "2026-10-31T04:31:06Z"
     },
     {
       "id": "clu_782bcb74de85",
@@ -1414,23 +1414,6 @@
       "latestAt": "2026-10-29T19:41:39Z"
     },
     {
-      "id": "clu_b5ba562f6abf",
-      "title": "Why Is This Fingerprinting Script Creating Bioweapons?",
-      "leadId": "sig_2365cd15a328",
-      "memberIds": [
-        "sig_2365cd15a328"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T17:13:29Z",
-      "latestAt": "2026-10-28T17:13:29Z"
-    },
-    {
       "id": "clu_22ec1f7f4592",
       "title": "Norway makes shithouses great again",
       "leadId": "sig_d6e3252c8f31",
@@ -1550,21 +1533,21 @@
       "latestAt": "2026-10-28T23:35:02Z"
     },
     {
-      "id": "clu_cdacdf6b37c6",
-      "title": "MacBook Pro with PROLED XDR Display and Touch",
-      "leadId": "sig_d76d59f8ae2e",
+      "id": "clu_467ef5069aca",
+      "title": "Police chief unplugs Flock cameras after company ignores contract cancellation",
+      "leadId": "sig_bac90f15faa0",
       "memberIds": [
-        "sig_d76d59f8ae2e"
+        "sig_bac90f15faa0"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T17:10:37Z",
-      "latestAt": "2026-10-28T17:10:37Z"
+      "importance": 0.34,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-01T14:36:13Z",
+      "latestAt": "2026-11-01T14:36:13Z"
     },
     {
       "id": "clu_614deee1cc96",
@@ -1752,6 +1735,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-28T21:13:21Z",
       "latestAt": "2026-10-28T21:13:21Z"
+    },
+    {
+      "id": "clu_b9143245ac5a",
+      "title": "Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case",
+      "leadId": "sig_8cb5e1eef3d6",
+      "memberIds": [
+        "sig_8cb5e1eef3d6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-01T14:34:43Z",
+      "latestAt": "2026-11-01T14:34:43Z"
     },
     {
       "id": "clu_9e2732e76bdc",
@@ -1959,6 +1959,23 @@
       "latestAt": "2026-10-30T14:08:20Z"
     },
     {
+      "id": "clu_7772cbf459aa",
+      "title": "Running a bootstrapped SaaS for 20 years with my brother",
+      "leadId": "sig_65857fb07bf7",
+      "memberIds": [
+        "sig_65857fb07bf7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-30T13:58:42Z",
+      "latestAt": "2026-10-30T13:58:42Z"
+    },
+    {
       "id": "clu_1c43d7052a80",
       "title": "Anthropic hacked to deliver remote access trojan",
       "leadId": "sig_a510883f6a1b",
@@ -2163,21 +2180,21 @@
       "latestAt": "2026-10-28T23:45:46Z"
     },
     {
-      "id": "clu_272e7633dbf2",
-      "title": "Cloudflare Turnstile solver library (no headless browser required)",
-      "leadId": "sig_4ea719f27d0f",
+      "id": "clu_9877b009b8ef",
+      "title": "Patrick Stewart taught us what good men do with power",
+      "leadId": "sig_dbe709a7c6a9",
       "memberIds": [
-        "sig_4ea719f27d0f"
+        "sig_dbe709a7c6a9"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-28T17:29:23Z",
-      "latestAt": "2026-10-28T17:29:23Z"
+      "importance": 0.32,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-11-01T17:28:16Z",
+      "latestAt": "2026-11-01T17:28:16Z"
     },
     {
       "id": "clu_27ede8cc394f",
@@ -2452,23 +2469,6 @@
       "latestAt": "2026-10-30T16:13:02Z"
     },
     {
-      "id": "clu_7772cbf459aa",
-      "title": "Running a bootstrapped SaaS for 20 years with my brother",
-      "leadId": "sig_65857fb07bf7",
-      "memberIds": [
-        "sig_65857fb07bf7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-30T13:58:42Z",
-      "latestAt": "2026-10-30T13:58:42Z"
-    },
-    {
       "id": "clu_d629f8a0e988",
       "title": "Building an AI-native engineering org",
       "leadId": "sig_2f083e35c49b",
@@ -2639,6 +2639,57 @@
       "latestAt": "2026-10-28T21:19:30Z"
     },
     {
+      "id": "clu_534661423827",
+      "title": "Frontier Airlines Likely Breached",
+      "leadId": "sig_40bae784ea51",
+      "memberIds": [
+        "sig_40bae784ea51"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-01T16:46:33Z",
+      "latestAt": "2026-11-01T16:46:33Z"
+    },
+    {
+      "id": "clu_6738bd29adc0",
+      "title": "Seoul Viosys begins production of rare-earth-free white light emitter",
+      "leadId": "sig_df26b03e602d",
+      "memberIds": [
+        "sig_df26b03e602d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-01T16:23:26Z",
+      "latestAt": "2026-11-01T16:23:26Z"
+    },
+    {
+      "id": "clu_df812db9d39d",
+      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+      "leadId": "sig_3f8fd93989d8",
+      "memberIds": [
+        "sig_3f8fd93989d8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-01T13:24:49Z",
+      "latestAt": "2026-11-01T13:24:49Z"
+    },
+    {
       "id": "clu_e15905812167",
       "title": "ChatGPT and Codex usage limits merging",
       "leadId": "sig_85c82f0a9571",
@@ -2690,6 +2741,23 @@
       "latestAt": "2026-10-31T19:07:36Z"
     },
     {
+      "id": "clu_8e5bec1c7e61",
+      "title": "One-minute frequency disturbances from synchronization in power systems",
+      "leadId": "sig_dd824b87621d",
+      "memberIds": [
+        "sig_dd824b87621d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-31T10:14:08Z",
+      "latestAt": "2026-10-31T10:14:08Z"
+    },
+    {
       "id": "clu_f1288895694a",
       "title": "AO3 Down for Maintenance",
       "leadId": "sig_17f28afc2517",
@@ -2705,6 +2773,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-30T21:17:23Z",
       "latestAt": "2026-10-30T21:17:23Z"
+    },
+    {
+      "id": "clu_fb8f13dbe09f",
+      "title": "Understanding Email Encryption",
+      "leadId": "sig_42ff34e8c607",
+      "memberIds": [
+        "sig_42ff34e8c607"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-30T20:55:56Z",
+      "latestAt": "2026-10-30T20:55:56Z"
     },
     {
       "id": "clu_8228777b38ef",
@@ -2770,7 +2855,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-29T20:56:39Z",
       "latestAt": "2026-10-29T20:56:39Z"
     },
@@ -2860,6 +2945,23 @@
       "latestAt": "2026-10-29T15:45:05Z"
     },
     {
+      "id": "clu_0446ac31fda9",
+      "title": "Show HN: Point your camera at a landscape to learn about its geology",
+      "leadId": "sig_5293b8f5a649",
+      "memberIds": [
+        "sig_5293b8f5a649"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-29T15:22:41Z",
+      "latestAt": "2026-10-29T15:22:41Z"
+    },
+    {
       "id": "clu_9e9a48e0f6e8",
       "title": "No AI, 52 min. Build all Linux Files utils in C by Hand [video]",
       "leadId": "sig_790b37efd76c",
@@ -2894,6 +2996,74 @@
       "latestAt": "2026-10-28T20:51:44Z"
     },
     {
+      "id": "clu_bbfbd3b05038",
+      "title": "Radiation Map of the World",
+      "leadId": "sig_9d4ce5953e53",
+      "memberIds": [
+        "sig_9d4ce5953e53"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-28T20:06:27Z",
+      "latestAt": "2026-10-28T20:06:27Z"
+    },
+    {
+      "id": "clu_88c165d01e3e",
+      "title": "Mathematics has changed. Let's act like it",
+      "leadId": "sig_280630936cfd",
+      "memberIds": [
+        "sig_280630936cfd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-01T18:28:42Z",
+      "latestAt": "2026-11-01T18:28:42Z"
+    },
+    {
+      "id": "clu_0ee49cbb640b",
+      "title": "Landline phones will switch off across Britland in 100 days, no extensions",
+      "leadId": "sig_f8c2482ea301",
+      "memberIds": [
+        "sig_f8c2482ea301"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-01T15:33:49Z",
+      "latestAt": "2026-11-01T15:33:49Z"
+    },
+    {
+      "id": "clu_386ae20269c9",
+      "title": "Novellas with Groff",
+      "leadId": "sig_7f0049f66117",
+      "memberIds": [
+        "sig_7f0049f66117"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-01T13:51:41Z",
+      "latestAt": "2026-11-01T13:51:41Z"
+    },
+    {
       "id": "clu_1710aac7c6d3",
       "title": "With 86% of the words, you might understand only 38% of an anime's lines",
       "leadId": "sig_80c31d0598a5",
@@ -2909,6 +3079,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-10-31T20:46:39Z",
       "latestAt": "2026-10-31T20:46:39Z"
+    },
+    {
+      "id": "clu_fa471b173e89",
+      "title": "Bidirectional charging during grid outages",
+      "leadId": "sig_c5541129ad32",
+      "memberIds": [
+        "sig_c5541129ad32"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-31T20:21:55Z",
+      "latestAt": "2026-10-31T20:21:55Z"
     },
     {
       "id": "clu_2064073b0c37",
@@ -2979,11 +3166,11 @@
       "latestAt": "2026-10-31T12:58:29Z"
     },
     {
-      "id": "clu_fb8f13dbe09f",
-      "title": "Understanding Email Encryption",
-      "leadId": "sig_42ff34e8c607",
+      "id": "clu_6d52978b9c38",
+      "title": "Show HN: I rebuilt my old canvas 3D library as a small WebGL 2 library – phoria2",
+      "leadId": "sig_11821d4fd95a",
       "memberIds": [
-        "sig_42ff34e8c607"
+        "sig_11821d4fd95a"
       ],
       "tags": [],
       "sources": [
@@ -2991,9 +3178,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T20:55:56Z",
-      "latestAt": "2026-10-30T20:55:56Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-31T09:49:42Z",
+      "latestAt": "2026-10-31T09:49:42Z"
     },
     {
       "id": "clu_329a6d7961ba",
@@ -3011,6 +3198,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-10-30T19:26:39Z",
       "latestAt": "2026-10-30T19:26:39Z"
+    },
+    {
+      "id": "clu_6b14ddceb8ab",
+      "title": "Copper – A minimal low-level programming language with OOP and generics",
+      "leadId": "sig_9d8e8a11135a",
+      "memberIds": [
+        "sig_9d8e8a11135a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-30T19:09:33Z",
+      "latestAt": "2026-10-30T19:09:33Z"
     },
     {
       "id": "clu_205b1f078052",
@@ -3110,7 +3314,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.85,
+      "novelty": 0.87,
       "firstSeenAt": "2026-10-30T07:00:35Z",
       "latestAt": "2026-10-30T07:00:35Z"
     },
@@ -3127,7 +3331,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-30T00:31:00Z",
       "latestAt": "2026-10-30T00:31:00Z"
     },
@@ -3200,23 +3404,6 @@
       "latestAt": "2026-10-29T17:42:22Z"
     },
     {
-      "id": "clu_0446ac31fda9",
-      "title": "Show HN: Point your camera at a landscape to learn about its geology",
-      "leadId": "sig_5293b8f5a649",
-      "memberIds": [
-        "sig_5293b8f5a649"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-29T15:22:41Z",
-      "latestAt": "2026-10-29T15:22:41Z"
-    },
-    {
       "id": "clu_3b9e2fb2d6f9",
       "title": "A brief history of just-in-time: forty years of JIT work, from 1960–2000",
       "leadId": "sig_3b9a6c7e8a86",
@@ -3263,7 +3450,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-10-28T21:00:06Z",
       "latestAt": "2026-10-28T21:00:06Z"
     },
@@ -3285,96 +3472,11 @@
       "latestAt": "2026-10-28T20:46:52Z"
     },
     {
-      "id": "clu_8b2270316fad",
-      "title": "Scaling Hierarchical Networks",
-      "leadId": "sig_def3d17f3c12",
+      "id": "clu_63ed7ac8849e",
+      "title": "Nurses Sound Alarm as 'Uber for Nursing' Apps Push to Deregulate Healthcare",
+      "leadId": "sig_77e366aaa59c",
       "memberIds": [
-        "sig_def3d17f3c12"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T18:07:41Z",
-      "latestAt": "2026-10-28T18:07:41Z"
-    },
-    {
-      "id": "clu_f1c577e2bda4",
-      "title": "Spiders Spin 'Silk Dope' into Nature's Toughest Material",
-      "leadId": "sig_eca5bc916dac",
-      "memberIds": [
-        "sig_eca5bc916dac"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T17:45:24Z",
-      "latestAt": "2026-10-28T17:45:24Z"
-    },
-    {
-      "id": "clu_cc00d2d29562",
-      "title": "Show HN: SlideBySide – Present slides without sharing your screen",
-      "leadId": "sig_9b21feb75bde",
-      "memberIds": [
-        "sig_9b21feb75bde"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T17:07:09Z",
-      "latestAt": "2026-10-28T17:07:09Z"
-    },
-    {
-      "id": "clu_ab9da85ceb42",
-      "title": "Converge (YC S23) Is Hiring a Founding Platform Engineer",
-      "leadId": "sig_5a6a8c9a2257",
-      "memberIds": [
-        "sig_5a6a8c9a2257"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T17:00:24Z",
-      "latestAt": "2026-10-28T17:00:24Z"
-    },
-    {
-      "id": "clu_b9143245ac5a",
-      "title": "Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case",
-      "leadId": "sig_8cb5e1eef3d6",
-      "memberIds": [
-        "sig_8cb5e1eef3d6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-01T14:34:43Z",
-      "latestAt": "2026-11-01T14:34:43Z"
-    },
-    {
-      "id": "clu_df812db9d39d",
-      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
-      "leadId": "sig_3f8fd93989d8",
-      "memberIds": [
-        "sig_3f8fd93989d8"
+        "sig_77e366aaa59c"
       ],
       "tags": [],
       "sources": [
@@ -3383,8 +3485,8 @@
       "size": 1,
       "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-11-01T13:24:49Z",
-      "latestAt": "2026-11-01T13:24:49Z"
+      "firstSeenAt": "2026-11-01T18:53:46Z",
+      "latestAt": "2026-11-01T18:53:46Z"
     },
     {
       "id": "clu_37f6e13b662f",
@@ -3642,74 +3744,6 @@
       "latestAt": "2026-10-28T23:45:19Z"
     },
     {
-      "id": "clu_bbfbd3b05038",
-      "title": "Radiation Map of the World",
-      "leadId": "sig_9d4ce5953e53",
-      "memberIds": [
-        "sig_9d4ce5953e53"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T20:06:27Z",
-      "latestAt": "2026-10-28T20:06:27Z"
-    },
-    {
-      "id": "clu_0f70c634a133",
-      "title": "Double Buffering with Cloudflare Queues",
-      "leadId": "sig_db36e668ad80",
-      "memberIds": [
-        "sig_db36e668ad80"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T16:48:23Z",
-      "latestAt": "2026-10-28T16:48:23Z"
-    },
-    {
-      "id": "clu_40483da10a91",
-      "title": "Trapped in the Technologist Factory",
-      "leadId": "sig_5d309dd0a60a",
-      "memberIds": [
-        "sig_5d309dd0a60a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T16:30:38Z",
-      "latestAt": "2026-10-28T16:30:38Z"
-    },
-    {
-      "id": "clu_386ae20269c9",
-      "title": "Novellas with Groff",
-      "leadId": "sig_7f0049f66117",
-      "memberIds": [
-        "sig_7f0049f66117"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T13:51:41Z",
-      "latestAt": "2026-11-01T13:51:41Z"
-    },
-    {
       "id": "clu_a2f45198436c",
       "title": "OTape",
       "leadId": "sig_dc54ff713ecc",
@@ -3846,23 +3880,6 @@
       "latestAt": "2026-10-31T12:57:31Z"
     },
     {
-      "id": "clu_8e5bec1c7e61",
-      "title": "One-minute frequency disturbances from synchronization in power systems",
-      "leadId": "sig_dd824b87621d",
-      "memberIds": [
-        "sig_dd824b87621d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-31T10:14:08Z",
-      "latestAt": "2026-10-31T10:14:08Z"
-    },
-    {
       "id": "clu_6ff74180fb8c",
       "title": "First response from the Project Suncatcher prototype satellite",
       "leadId": "sig_c350724d4712",
@@ -3994,7 +4011,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-10-28T18:30:53Z",
       "latestAt": "2026-10-28T18:30:53Z"
     },
@@ -4050,23 +4067,6 @@
       "latestAt": "2026-10-31T18:08:24Z"
     },
     {
-      "id": "clu_6d52978b9c38",
-      "title": "Show HN: I rebuilt my old canvas 3D library as a small WebGL 2 library – phoria2",
-      "leadId": "sig_11821d4fd95a",
-      "memberIds": [
-        "sig_11821d4fd95a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-10-31T09:49:42Z",
-      "latestAt": "2026-10-31T09:49:42Z"
-    },
-    {
       "id": "clu_1bdacca58aa7",
       "title": "France is getting download tax for content providers (€0.055/GB)",
       "leadId": "sig_95e0b10aaf4d",
@@ -4096,7 +4096,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-30T20:18:18Z",
       "latestAt": "2026-10-30T20:18:18Z"
     },
@@ -4203,11 +4203,11 @@
       "latestAt": "2026-10-29T07:52:32Z"
     },
     {
-      "id": "clu_467ef5069aca",
-      "title": "Police chief unplugs Flock cameras after company ignores contract cancellation",
-      "leadId": "sig_bac90f15faa0",
+      "id": "clu_19e20fb68b36",
+      "title": "Proposed data centre will release 23 Hiroshima atomic bomb worth of energy a day",
+      "leadId": "sig_b9307bbb27f8",
       "memberIds": [
-        "sig_bac90f15faa0"
+        "sig_b9307bbb27f8"
       ],
       "tags": [],
       "sources": [
@@ -4215,9 +4215,26 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-01T14:36:13Z",
-      "latestAt": "2026-11-01T14:36:13Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-01T19:00:52Z",
+      "latestAt": "2026-11-01T19:00:52Z"
+    },
+    {
+      "id": "clu_1d78a226572c",
+      "title": "US Jobs Pickup May Keep Fed on Track to Hike Rates Again",
+      "leadId": "sig_bb2e88199bc3",
+      "memberIds": [
+        "sig_bb2e88199bc3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-01T18:51:29Z",
+      "latestAt": "2026-11-01T18:51:29Z"
     },
     {
       "id": "clu_af99212ea502",
@@ -4266,26 +4283,9 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.8,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-29T17:48:17Z",
       "latestAt": "2026-10-29T17:48:17Z"
-    },
-    {
-      "id": "clu_09f206e5626d",
-      "title": "Wonderful Weather: Floods and Foreboding in 17th-Century Britain",
-      "leadId": "sig_ecceb85050c7",
-      "memberIds": [
-        "sig_ecceb85050c7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T17:34:59Z",
-      "latestAt": "2026-10-28T17:34:59Z"
     },
     {
       "id": "clu_b3d63144027e",
