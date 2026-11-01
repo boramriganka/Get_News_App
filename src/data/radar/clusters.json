@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-01T08:08:14.035Z",
+  "updatedAt": "2026-11-01T15:17:31.821Z",
   "items": [
     {
       "id": "clu_d5948779e311",
@@ -78,7 +78,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-29T00:00:00.000Z",
       "latestAt": "2026-10-29T00:00:00.000Z"
     },
@@ -158,7 +158,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-29T17:58:23.000Z",
       "latestAt": "2026-10-29T17:58:23.000Z"
     },
@@ -259,7 +259,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.87,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-29T17:47:50.000Z",
       "latestAt": "2026-10-29T17:47:50.000Z"
     },
@@ -279,7 +279,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-29T17:47:40.000Z",
       "latestAt": "2026-10-29T17:47:40.000Z"
     },
@@ -379,7 +379,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-29T17:41:59.000Z",
       "latestAt": "2026-10-29T17:41:59.000Z"
     },
@@ -440,7 +440,7 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-10-29T03:33:42Z",
       "latestAt": "2026-10-29T03:33:42Z"
     },
@@ -877,7 +877,7 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-29T21:40:28Z",
       "latestAt": "2026-10-29T21:40:28Z"
     },
@@ -934,7 +934,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.7,
+      "novelty": 0.75,
       "firstSeenAt": "2026-10-29T12:41:56Z",
       "latestAt": "2026-10-29T12:41:56Z"
     },
@@ -958,25 +958,6 @@
       "latestAt": "2026-10-28T21:03:24Z"
     },
     {
-      "id": "clu_f359c48523af",
-      "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
-      "leadId": "sig_97373eedda74",
-      "memberIds": [
-        "sig_97373eedda74"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-28T15:46:30Z",
-      "latestAt": "2026-10-28T15:46:30Z"
-    },
-    {
       "id": "clu_db34e3b43eeb",
       "title": "GPT-5.6 Sol can beat Factorio on peaceful mode",
       "leadId": "sig_82785ab4f152",
@@ -994,25 +975,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-10-31T18:50:34Z",
       "latestAt": "2026-10-31T18:50:34Z"
-    },
-    {
-      "id": "clu_02027a25760c",
-      "title": "The Agent SDK",
-      "leadId": "sig_f40066880a48",
-      "memberIds": [
-        "sig_f40066880a48"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T14:02:20Z",
-      "latestAt": "2026-10-28T14:02:20Z"
     },
     {
       "id": "clu_3456f8610969",
@@ -1048,9 +1010,47 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.87,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-29T15:56:32Z",
       "latestAt": "2026-10-29T15:56:32Z"
+    },
+    {
+      "id": "clu_125101ba7d6d",
+      "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+      "leadId": "sig_8f7e0709d34e",
+      "memberIds": [
+        "sig_8f7e0709d34e"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.64,
+      "firstSeenAt": "2026-11-01T13:47:24Z",
+      "latestAt": "2026-11-01T13:47:24Z"
+    },
+    {
+      "id": "clu_72788e079db1",
+      "title": "The AI cost of JavaScript frameworks",
+      "leadId": "sig_761e5e0baaa4",
+      "memberIds": [
+        "sig_761e5e0baaa4"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-01T06:06:19Z",
+      "latestAt": "2026-11-01T06:06:19Z"
     },
     {
       "id": "clu_d3144565e370",
@@ -1204,25 +1204,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-10-30T17:03:12Z",
       "latestAt": "2026-10-30T17:03:12Z"
-    },
-    {
-      "id": "clu_72788e079db1",
-      "title": "The AI cost of JavaScript frameworks",
-      "leadId": "sig_761e5e0baaa4",
-      "memberIds": [
-        "sig_761e5e0baaa4"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.55,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-11-01T06:06:19Z",
-      "latestAt": "2026-11-01T06:06:19Z"
     },
     {
       "id": "clu_782bcb74de85",
@@ -1394,7 +1375,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.91,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-31T10:21:30Z",
       "latestAt": "2026-10-31T10:21:30Z"
     },
@@ -1448,6 +1429,57 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-28T17:13:29Z",
       "latestAt": "2026-10-28T17:13:29Z"
+    },
+    {
+      "id": "clu_22ec1f7f4592",
+      "title": "Norway makes shithouses great again",
+      "leadId": "sig_d6e3252c8f31",
+      "memberIds": [
+        "sig_d6e3252c8f31"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-01T10:47:58Z",
+      "latestAt": "2026-11-01T10:47:58Z"
+    },
+    {
+      "id": "clu_c33955f81e4d",
+      "title": "An Italian farmer found some unknown seeds in his attic and planted them",
+      "leadId": "sig_a5cafb824bf7",
+      "memberIds": [
+        "sig_a5cafb824bf7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-10-31T22:41:06Z",
+      "latestAt": "2026-10-31T22:41:06Z"
+    },
+    {
+      "id": "clu_e7cbfa132ea7",
+      "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
+      "leadId": "sig_6bd209feefbe",
+      "memberIds": [
+        "sig_6bd209feefbe"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-10-31T19:16:30Z",
+      "latestAt": "2026-10-31T19:16:30Z"
     },
     {
       "id": "clu_ea707fc889dd",
@@ -1535,28 +1567,11 @@
       "latestAt": "2026-10-28T17:10:37Z"
     },
     {
-      "id": "clu_e44efa9cfd73",
-      "title": "CNC Stone Carving",
-      "leadId": "sig_dc6480c52959",
+      "id": "clu_614deee1cc96",
+      "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
+      "leadId": "sig_f9b8a9efbf26",
       "memberIds": [
-        "sig_dc6480c52959"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T14:38:22Z",
-      "latestAt": "2026-10-28T14:38:22Z"
-    },
-    {
-      "id": "clu_c33955f81e4d",
-      "title": "An Italian farmer found some unknown seeds in his attic and planted them",
-      "leadId": "sig_a5cafb824bf7",
-      "memberIds": [
-        "sig_a5cafb824bf7"
+        "sig_f9b8a9efbf26"
       ],
       "tags": [],
       "sources": [
@@ -1564,9 +1579,9 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-10-31T22:41:06Z",
-      "latestAt": "2026-10-31T22:41:06Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-31T22:46:12Z",
+      "latestAt": "2026-10-31T22:46:12Z"
     },
     {
       "id": "clu_b84bf9b0d097",
@@ -1584,23 +1599,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-10-31T19:39:19Z",
       "latestAt": "2026-10-31T19:39:19Z"
-    },
-    {
-      "id": "clu_e7cbfa132ea7",
-      "title": "TCP Use-After-Free: CVE-2026-98432 / CVSS 9.8",
-      "leadId": "sig_6bd209feefbe",
-      "memberIds": [
-        "sig_6bd209feefbe"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-10-31T19:16:30Z",
-      "latestAt": "2026-10-31T19:16:30Z"
     },
     {
       "id": "clu_07a56c451456",
@@ -1756,45 +1754,11 @@
       "latestAt": "2026-10-28T21:13:21Z"
     },
     {
-      "id": "clu_7690e1145f64",
-      "title": "Kentucky man becomes the first humanist granted religious exemption from AI",
-      "leadId": "sig_31ebe027e441",
+      "id": "clu_9e2732e76bdc",
+      "title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
+      "leadId": "sig_2a10a176a3e7",
       "memberIds": [
-        "sig_31ebe027e441"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T13:41:30Z",
-      "latestAt": "2026-10-28T13:41:30Z"
-    },
-    {
-      "id": "clu_c9ce5d56b001",
-      "title": "Emacs Turns 50",
-      "leadId": "sig_6527866099b3",
-      "memberIds": [
-        "sig_6527866099b3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T13:25:11Z",
-      "latestAt": "2026-10-28T13:25:11Z"
-    },
-    {
-      "id": "clu_614deee1cc96",
-      "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
-      "leadId": "sig_f9b8a9efbf26",
-      "memberIds": [
-        "sig_f9b8a9efbf26"
+        "sig_2a10a176a3e7"
       ],
       "tags": [],
       "sources": [
@@ -1802,9 +1766,26 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-31T22:46:12Z",
-      "latestAt": "2026-10-31T22:46:12Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-11-01T02:19:53Z",
+      "latestAt": "2026-11-01T02:19:53Z"
+    },
+    {
+      "id": "clu_91c072ee6f04",
+      "title": "It's the Memory Latency, Stupid",
+      "leadId": "sig_c58cd229056d",
+      "memberIds": [
+        "sig_c58cd229056d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-31T18:38:16Z",
+      "latestAt": "2026-10-31T18:38:16Z"
     },
     {
       "id": "clu_47be7b4a189c",
@@ -2041,7 +2022,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-29T20:32:28Z",
       "latestAt": "2026-10-29T20:32:28Z"
     },
@@ -2058,7 +2039,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-29T17:43:48Z",
       "latestAt": "2026-10-29T17:43:48Z"
     },
@@ -2199,28 +2180,11 @@
       "latestAt": "2026-10-28T17:29:23Z"
     },
     {
-      "id": "clu_899853940072",
-      "title": "AlpineBSD",
-      "leadId": "sig_5eac007a022b",
+      "id": "clu_27ede8cc394f",
+      "title": "Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)",
+      "leadId": "sig_d7e241d7cf24",
       "memberIds": [
-        "sig_5eac007a022b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T14:30:26Z",
-      "latestAt": "2026-10-28T14:30:26Z"
-    },
-    {
-      "id": "clu_91c072ee6f04",
-      "title": "It's the Memory Latency, Stupid",
-      "leadId": "sig_c58cd229056d",
-      "memberIds": [
-        "sig_c58cd229056d"
+        "sig_d7e241d7cf24"
       ],
       "tags": [],
       "sources": [
@@ -2228,9 +2192,43 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T18:38:16Z",
-      "latestAt": "2026-10-31T18:38:16Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-01T01:46:29Z",
+      "latestAt": "2026-11-01T01:46:29Z"
+    },
+    {
+      "id": "clu_fdd5cf4e56a2",
+      "title": "Altoids Project",
+      "leadId": "sig_daeae1bce20a",
+      "memberIds": [
+        "sig_daeae1bce20a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-31T22:54:55Z",
+      "latestAt": "2026-10-31T22:54:55Z"
+    },
+    {
+      "id": "clu_eb3f13ba2db6",
+      "title": "Electrification Could Cut Global Energy Use in Half",
+      "leadId": "sig_7be82fece5a3",
+      "memberIds": [
+        "sig_7be82fece5a3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-31T19:13:34Z",
+      "latestAt": "2026-10-31T19:13:34Z"
     },
     {
       "id": "clu_f7843027ed25",
@@ -2301,6 +2299,23 @@
       "latestAt": "2026-10-31T08:02:26Z"
     },
     {
+      "id": "clu_3936f2cb3d5b",
+      "title": "Zinc creep in cable spelter sockets brought down the Arecibo telescope in 2020",
+      "leadId": "sig_4ee14c2c4bb7",
+      "memberIds": [
+        "sig_4ee14c2c4bb7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-30T22:41:03Z",
+      "latestAt": "2026-10-30T22:41:03Z"
+    },
+    {
       "id": "clu_f08c394fcd54",
       "title": "Linode Security Incident",
       "leadId": "sig_231cdb4da663",
@@ -2364,7 +2379,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-30T19:51:33Z",
       "latestAt": "2026-10-30T19:51:33Z"
     },
@@ -2435,6 +2450,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-10-30T16:13:02Z",
       "latestAt": "2026-10-30T16:13:02Z"
+    },
+    {
+      "id": "clu_7772cbf459aa",
+      "title": "Running a bootstrapped SaaS for 20 years with my brother",
+      "leadId": "sig_65857fb07bf7",
+      "memberIds": [
+        "sig_65857fb07bf7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-30T13:58:42Z",
+      "latestAt": "2026-10-30T13:58:42Z"
     },
     {
       "id": "clu_d629f8a0e988",
@@ -2607,91 +2639,6 @@
       "latestAt": "2026-10-28T21:19:30Z"
     },
     {
-      "id": "clu_a2e4a999ce78",
-      "title": "Meta censored the No Kings Instagram account during a nationwide campaign",
-      "leadId": "sig_47800b94f814",
-      "memberIds": [
-        "sig_47800b94f814"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T16:01:53Z",
-      "latestAt": "2026-10-28T16:01:53Z"
-    },
-    {
-      "id": "clu_91a028320695",
-      "title": "Archive.today links going forward",
-      "leadId": "sig_949d7f1751b6",
-      "memberIds": [
-        "sig_949d7f1751b6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T15:31:58Z",
-      "latestAt": "2026-10-28T15:31:58Z"
-    },
-    {
-      "id": "clu_61e3a39f0ee3",
-      "title": "I'm so bad at billiards that I ended up in the hyperbolic plane [video]",
-      "leadId": "sig_1bcb144cf6f8",
-      "memberIds": [
-        "sig_1bcb144cf6f8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T13:20:05Z",
-      "latestAt": "2026-10-28T13:20:05Z"
-    },
-    {
-      "id": "clu_9e2732e76bdc",
-      "title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
-      "leadId": "sig_2a10a176a3e7",
-      "memberIds": [
-        "sig_2a10a176a3e7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T02:19:53Z",
-      "latestAt": "2026-11-01T02:19:53Z"
-    },
-    {
-      "id": "clu_fdd5cf4e56a2",
-      "title": "Altoids Project",
-      "leadId": "sig_daeae1bce20a",
-      "memberIds": [
-        "sig_daeae1bce20a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-10-31T22:54:55Z",
-      "latestAt": "2026-10-31T22:54:55Z"
-    },
-    {
       "id": "clu_e15905812167",
       "title": "ChatGPT and Codex usage limits merging",
       "leadId": "sig_85c82f0a9571",
@@ -2726,23 +2673,6 @@
       "latestAt": "2026-10-31T20:02:06Z"
     },
     {
-      "id": "clu_eb3f13ba2db6",
-      "title": "Electrification Could Cut Global Energy Use in Half",
-      "leadId": "sig_7be82fece5a3",
-      "memberIds": [
-        "sig_7be82fece5a3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-10-31T19:13:34Z",
-      "latestAt": "2026-10-31T19:13:34Z"
-    },
-    {
       "id": "clu_8192926042c2",
       "title": "The Duty of a Scholar",
       "leadId": "sig_3fb536a91a4f",
@@ -2758,23 +2688,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-31T19:07:36Z",
       "latestAt": "2026-10-31T19:07:36Z"
-    },
-    {
-      "id": "clu_3936f2cb3d5b",
-      "title": "Zinc creep in cable spelter sockets brought down the Arecibo telescope in 2020",
-      "leadId": "sig_4ee14c2c4bb7",
-      "memberIds": [
-        "sig_4ee14c2c4bb7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-30T22:41:03Z",
-      "latestAt": "2026-10-30T22:41:03Z"
     },
     {
       "id": "clu_f1288895694a",
@@ -2947,6 +2860,23 @@
       "latestAt": "2026-10-29T15:45:05Z"
     },
     {
+      "id": "clu_9e9a48e0f6e8",
+      "title": "No AI, 52 min. Build all Linux Files utils in C by Hand [video]",
+      "leadId": "sig_790b37efd76c",
+      "memberIds": [
+        "sig_790b37efd76c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-29T15:20:04Z",
+      "latestAt": "2026-10-29T15:20:04Z"
+    },
+    {
       "id": "clu_ae9ba9d9d146",
       "title": "The case of the 9 bit AES key",
       "leadId": "sig_743771232c40",
@@ -2962,40 +2892,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-28T20:51:44Z",
       "latestAt": "2026-10-28T20:51:44Z"
-    },
-    {
-      "id": "clu_d2348fd4d147",
-      "title": "Nvidia Nemotron 3.5 Transcribe: open ASR for 40 languages",
-      "leadId": "sig_7ae8eb20550e",
-      "memberIds": [
-        "sig_7ae8eb20550e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T15:17:53Z",
-      "latestAt": "2026-10-28T15:17:53Z"
-    },
-    {
-      "id": "clu_27ede8cc394f",
-      "title": "Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)",
-      "leadId": "sig_d7e241d7cf24",
-      "memberIds": [
-        "sig_d7e241d7cf24"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-01T01:46:29Z",
-      "latestAt": "2026-11-01T01:46:29Z"
     },
     {
       "id": "clu_1710aac7c6d3",
@@ -3083,6 +2979,23 @@
       "latestAt": "2026-10-31T12:58:29Z"
     },
     {
+      "id": "clu_fb8f13dbe09f",
+      "title": "Understanding Email Encryption",
+      "leadId": "sig_42ff34e8c607",
+      "memberIds": [
+        "sig_42ff34e8c607"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-30T20:55:56Z",
+      "latestAt": "2026-10-30T20:55:56Z"
+    },
+    {
       "id": "clu_329a6d7961ba",
       "title": "A Pickpocket's Guide to New York",
       "leadId": "sig_b61920b4d9f6",
@@ -3149,6 +3062,23 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-10-30T15:23:41Z",
       "latestAt": "2026-10-30T15:23:41Z"
+    },
+    {
+      "id": "clu_1e981a2fce5d",
+      "title": "A 1580 Map Shows Why Data Visualization Is Never Neutral",
+      "leadId": "sig_f9af676388ea",
+      "memberIds": [
+        "sig_f9af676388ea"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-10-30T14:46:16Z",
+      "latestAt": "2026-10-30T14:46:16Z"
     },
     {
       "id": "clu_72e50347f536",
@@ -3270,6 +3200,40 @@
       "latestAt": "2026-10-29T17:42:22Z"
     },
     {
+      "id": "clu_0446ac31fda9",
+      "title": "Show HN: Point your camera at a landscape to learn about its geology",
+      "leadId": "sig_5293b8f5a649",
+      "memberIds": [
+        "sig_5293b8f5a649"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-29T15:22:41Z",
+      "latestAt": "2026-10-29T15:22:41Z"
+    },
+    {
+      "id": "clu_3b9e2fb2d6f9",
+      "title": "A brief history of just-in-time: forty years of JIT work, from 1960–2000",
+      "leadId": "sig_3b9a6c7e8a86",
+      "memberIds": [
+        "sig_3b9a6c7e8a86"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-10-29T14:30:25Z",
+      "latestAt": "2026-10-29T14:30:25Z"
+    },
+    {
       "id": "clu_259b7a282f22",
       "title": "Keplearn: Extract Equations from Data in Seconds",
       "leadId": "sig_7026960b106a",
@@ -3389,55 +3353,38 @@
       "latestAt": "2026-10-28T17:00:24Z"
     },
     {
-      "id": "clu_472124adf2e7",
-      "title": "Longitudinal Changes InWearable-Captured PhysiologyBefore Sudden Cardiac Death",
-      "leadId": "sig_41d95f4480ff",
+      "id": "clu_b9143245ac5a",
+      "title": "Lenovo's 'encrypted' fingerprint USB is just an unencrypted SD card in a case",
+      "leadId": "sig_8cb5e1eef3d6",
       "memberIds": [
-        "sig_41d95f4480ff"
+        "sig_8cb5e1eef3d6"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T15:04:12Z",
-      "latestAt": "2026-10-28T15:04:12Z"
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-01T14:34:43Z",
+      "latestAt": "2026-11-01T14:34:43Z"
     },
     {
-      "id": "clu_3e9fd7fe4ed8",
-      "title": "Redox: Ring Buffers Project Summary",
-      "leadId": "sig_82fe7f922f75",
+      "id": "clu_df812db9d39d",
+      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+      "leadId": "sig_3f8fd93989d8",
       "memberIds": [
-        "sig_82fe7f922f75"
+        "sig_3f8fd93989d8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-10-28T14:27:12Z",
-      "latestAt": "2026-10-28T14:27:12Z"
-    },
-    {
-      "id": "clu_188e984f8e30",
-      "title": "Finding Panics with Call Graph Analyzer",
-      "leadId": "sig_de828194c13f",
-      "memberIds": [
-        "sig_de828194c13f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T13:48:26Z",
-      "latestAt": "2026-10-28T13:48:26Z"
+      "firstSeenAt": "2026-11-01T13:24:49Z",
+      "latestAt": "2026-11-01T13:24:49Z"
     },
     {
       "id": "clu_37f6e13b662f",
@@ -3469,9 +3416,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.85,
+      "novelty": 0.83,
       "firstSeenAt": "2026-10-31T15:56:41Z",
       "latestAt": "2026-10-31T15:56:41Z"
+    },
+    {
+      "id": "clu_12b9a83808a9",
+      "title": "The Ocean 'Was the Color of Chocolate.' Mexico Declares War on Seaweed.",
+      "leadId": "sig_c5196c377062",
+      "memberIds": [
+        "sig_c5196c377062"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-10-31T13:41:18Z",
+      "latestAt": "2026-10-31T13:41:18Z"
     },
     {
       "id": "clu_13b37e517226",
@@ -3489,40 +3453,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-10-30T15:29:40Z",
       "latestAt": "2026-10-30T15:29:40Z"
-    },
-    {
-      "id": "clu_1e981a2fce5d",
-      "title": "A 1580 Map Shows Why Data Visualization Is Never Neutral",
-      "leadId": "sig_f9af676388ea",
-      "memberIds": [
-        "sig_f9af676388ea"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-10-30T14:46:16Z",
-      "latestAt": "2026-10-30T14:46:16Z"
-    },
-    {
-      "id": "clu_7772cbf459aa",
-      "title": "Running a bootstrapped SaaS for 20 years with my brother",
-      "leadId": "sig_65857fb07bf7",
-      "memberIds": [
-        "sig_65857fb07bf7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-30T13:58:42Z",
-      "latestAt": "2026-10-30T13:58:42Z"
     },
     {
       "id": "clu_7b8a5b60c04e",
@@ -3588,7 +3518,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 0.88,
       "firstSeenAt": "2026-10-30T01:19:02Z",
       "latestAt": "2026-10-30T01:19:02Z"
     },
@@ -3605,7 +3535,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.88,
+      "novelty": 0.83,
       "firstSeenAt": "2026-10-29T21:49:28Z",
       "latestAt": "2026-10-29T21:49:28Z"
     },
@@ -3707,9 +3637,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-10-28T23:45:19Z",
       "latestAt": "2026-10-28T23:45:19Z"
+    },
+    {
+      "id": "clu_bbfbd3b05038",
+      "title": "Radiation Map of the World",
+      "leadId": "sig_9d4ce5953e53",
+      "memberIds": [
+        "sig_9d4ce5953e53"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-10-28T20:06:27Z",
+      "latestAt": "2026-10-28T20:06:27Z"
     },
     {
       "id": "clu_0f70c634a133",
@@ -3746,21 +3693,21 @@
       "latestAt": "2026-10-28T16:30:38Z"
     },
     {
-      "id": "clu_d9fc419f495a",
-      "title": "Artificial Analysis v5 and the benchmarker's dilemma",
-      "leadId": "sig_45f878f3f6da",
+      "id": "clu_386ae20269c9",
+      "title": "Novellas with Groff",
+      "leadId": "sig_7f0049f66117",
       "memberIds": [
-        "sig_45f878f3f6da"
+        "sig_7f0049f66117"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
+      "importance": 0.28,
       "novelty": 1,
-      "firstSeenAt": "2026-10-28T13:38:04Z",
-      "latestAt": "2026-10-28T13:38:04Z"
+      "firstSeenAt": "2026-11-01T13:51:41Z",
+      "latestAt": "2026-11-01T13:51:41Z"
     },
     {
       "id": "clu_a2f45198436c",
@@ -3894,9 +3841,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.87,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-31T12:57:31Z",
       "latestAt": "2026-10-31T12:57:31Z"
+    },
+    {
+      "id": "clu_8e5bec1c7e61",
+      "title": "One-minute frequency disturbances from synchronization in power systems",
+      "leadId": "sig_dd824b87621d",
+      "memberIds": [
+        "sig_dd824b87621d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-10-31T10:14:08Z",
+      "latestAt": "2026-10-31T10:14:08Z"
     },
     {
       "id": "clu_6ff74180fb8c",
@@ -3911,7 +3875,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-31T03:54:00Z",
       "latestAt": "2026-10-31T03:54:00Z"
     },
@@ -3962,7 +3926,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 0.9,
       "firstSeenAt": "2026-10-30T11:16:15Z",
       "latestAt": "2026-10-30T11:16:15Z"
     },
@@ -3982,23 +3946,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-10-29T21:56:31Z",
       "latestAt": "2026-10-29T21:56:31Z"
-    },
-    {
-      "id": "clu_3b9e2fb2d6f9",
-      "title": "A brief history of just-in-time: forty years of JIT work, from 1960–2000",
-      "leadId": "sig_3b9a6c7e8a86",
-      "memberIds": [
-        "sig_3b9a6c7e8a86"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-10-29T14:30:25Z",
-      "latestAt": "2026-10-29T14:30:25Z"
     },
     {
       "id": "clu_43f469281ea7",
@@ -4052,6 +3999,23 @@
       "latestAt": "2026-10-28T18:30:53Z"
     },
     {
+      "id": "clu_1e2eb16fcd2a",
+      "title": "The \"Moon Trees\"",
+      "leadId": "sig_35b0450d88dd",
+      "memberIds": [
+        "sig_35b0450d88dd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-01T13:20:23Z",
+      "latestAt": "2026-11-01T13:20:23Z"
+    },
+    {
       "id": "clu_66ded4f877df",
       "title": "AI text watermarking and quality loss",
       "leadId": "sig_567c750dad41",
@@ -4084,6 +4048,23 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-10-31T18:08:24Z",
       "latestAt": "2026-10-31T18:08:24Z"
+    },
+    {
+      "id": "clu_6d52978b9c38",
+      "title": "Show HN: I rebuilt my old canvas 3D library as a small WebGL 2 library – phoria2",
+      "leadId": "sig_11821d4fd95a",
+      "memberIds": [
+        "sig_11821d4fd95a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-10-31T09:49:42Z",
+      "latestAt": "2026-10-31T09:49:42Z"
     },
     {
       "id": "clu_1bdacca58aa7",
@@ -4222,6 +4203,23 @@
       "latestAt": "2026-10-29T07:52:32Z"
     },
     {
+      "id": "clu_467ef5069aca",
+      "title": "Police chief unplugs Flock cameras after company ignores contract cancellation",
+      "leadId": "sig_bac90f15faa0",
+      "memberIds": [
+        "sig_bac90f15faa0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-01T14:36:13Z",
+      "latestAt": "2026-11-01T14:36:13Z"
+    },
+    {
       "id": "clu_af99212ea502",
       "title": "Show HN: Jointter – A daily word puzzle using dots and lines",
       "leadId": "sig_8e75ef2dddf0",
@@ -4290,23 +4288,6 @@
       "latestAt": "2026-10-28T17:34:59Z"
     },
     {
-      "id": "clu_4502f26c1917",
-      "title": "Keep the changelog, avoid the conflicts",
-      "leadId": "sig_9c0854d9e4f5",
-      "memberIds": [
-        "sig_9c0854d9e4f5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-28T14:45:58Z",
-      "latestAt": "2026-10-28T14:45:58Z"
-    },
-    {
       "id": "clu_b3d63144027e",
       "title": "Hackers hijack Egypt highway billboard and Malaysian screens to show porn",
       "leadId": "sig_58814e6b027b",
@@ -4339,6 +4320,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-31T14:00:12Z",
       "latestAt": "2026-10-31T14:00:12Z"
+    },
+    {
+      "id": "clu_2ea244b40f55",
+      "title": "Pi Is the Last Harness",
+      "leadId": "sig_d0d61c0d8c2d",
+      "memberIds": [
+        "sig_d0d61c0d8c2d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-01T14:27:29Z",
+      "latestAt": "2026-11-01T14:27:29Z"
     },
     {
       "id": "clu_01c3d3176c42",
