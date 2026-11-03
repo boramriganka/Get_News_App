@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-11-03T15:00:12.817Z",
+  "updatedAt": "2026-11-03T20:15:51.119Z",
   "items": [
+    {
+      "id": "post_c65c124b0e0d",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-03",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+          "url": "https://news.ycombinator.com/item?id=50352757",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Open-Source 5G Ran Platforms: A Dual Perspective on Performance and Capabilities",
+          "url": "https://arxiv.org/abs/2608.25820",
+          "source": "Hacker News"
+        },
+        {
+          "title": "How Zapier turns ideas into working software in hours with Vercel",
+          "url": "https://vercel.com/blog/how-zapier-turns-ideas-into-working-software-in-hours-with-vercel",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "How Mercor ships internal apps and billions of production tokens on one platform",
+          "url": "https://vercel.com/blog/how-mercor-ships-internal-apps-and-billions-of-production-tokens-on-one-platform",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "How OpenEvidence scales medical search for 650K doctors",
+          "url": "https://vercel.com/blog/how-openevidence-scales-medical-search-for-doctors",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Projects can now be configured with vercel.toml",
+          "url": "https://vercel.com/changelog/projects-can-now-be-configured-with-vercel-toml",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 41 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI coding tools, LLMs, Frontend performance beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "OpenAI seems to be silently re-enabling model training on Codex chats — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
+            "Open-Source 5G Ran Platforms: A Dual Perspective on Performance and Capabilities — 1 source, importance 0.56, on the Frontend performance beat.",
+            "How Zapier turns ideas into working software in hours with Vercel — 1 source, importance 0.43, on the engineering beat.",
+            "How Mercor ships internal apps and billions of production tokens on one platform — 1 source, importance 0.43, on the engineering beat.",
+            "How OpenEvidence scales medical search for 650K doctors — 1 source, importance 0.43, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
+              "url": "https://news.ycombinator.com/item?id=50352757",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Open-Source 5G Ran Platforms: A Dual Perspective on Performance and Capabilities",
+              "url": "https://arxiv.org/abs/2608.25820",
+              "source": "Hacker News"
+            },
+            {
+              "title": "How Zapier turns ideas into working software in hours with Vercel",
+              "url": "https://vercel.com/blog/how-zapier-turns-ideas-into-working-software-in-hours-with-vercel",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "How Mercor ships internal apps and billions of production tokens on one platform",
+              "url": "https://vercel.com/blog/how-mercor-ships-internal-apps-and-billions-of-production-tokens-on-one-platform",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "How OpenEvidence scales medical search for 650K doctors",
+              "url": "https://vercel.com/blog/how-openevidence-scales-medical-search-for-doctors",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Projects can now be configured with vercel.toml",
+              "url": "https://vercel.com/changelog/projects-can-now-be-configured-with-vercel-toml",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-03",
+      "createdAt": "2026-11-03T20:15:51.117Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_9e651275dd6c",
       "type": "signal",
@@ -7356,57 +7471,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_119399268039",
-      "createdAt": "2026-10-24T10:49:33.355Z",
-      "publishedAt": "2026-10-24T10:49:33.355Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4a1eeac0c1be",
-      "type": "signal",
-      "title": "Reliable AI-Assisted Decisions via Selective Auditing",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Reliable AI-Assisted Decisions via Selective Auditing",
-          "url": "https://arxiv.org/abs/2610.31662v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Reliable AI-Assisted Decisions via Selective Auditing”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Reliable AI-Assisted Decisions via Selective Auditing",
-              "url": "https://arxiv.org/abs/2610.31662v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1d700f61b0df",
       "createdAt": "2026-10-24T10:49:33.355Z",
       "publishedAt": "2026-10-24T10:49:33.355Z",
       "autoPublished": true
