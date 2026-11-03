@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-03T18:19:46.897Z",
+  "updatedAt": "2026-11-03T23:31:41.577Z",
   "items": [
     {
       "id": "clu_00720c099e9b",
@@ -160,7 +160,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:40:47.000Z",
       "latestAt": "2026-11-02T18:40:47.000Z"
     },
@@ -300,7 +300,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.83,
+      "novelty": 0.93,
       "firstSeenAt": "2026-10-31T04:41:02.000Z",
       "latestAt": "2026-10-31T04:41:02.000Z"
     },
@@ -400,7 +400,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-10-31T03:42:53.000Z",
       "latestAt": "2026-10-31T03:42:53.000Z"
     },
@@ -445,26 +445,6 @@
       "latestAt": "2026-10-31T03:31:48.000Z"
     },
     {
-      "id": "clu_f013a58f8d80",
-      "title": "Conic Certification of Transformer Attention",
-      "leadId": "sig_10d586d69825",
-      "memberIds": [
-        "sig_10d586d69825"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T03:28:37.000Z",
-      "latestAt": "2026-10-31T03:28:37.000Z"
-    },
-    {
       "id": "clu_110ad6194fc4",
       "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
       "leadId": "sig_605a80a50559",
@@ -480,9 +460,29 @@
       ],
       "size": 1,
       "importance": 0.82,
-      "novelty": 0.9,
+      "novelty": 0.82,
       "firstSeenAt": "2026-11-03T14:53:41Z",
       "latestAt": "2026-11-03T14:53:41Z"
+    },
+    {
+      "id": "clu_252336ec92c2",
+      "title": "Introducing Vercel Security Review",
+      "leadId": "sig_42299793b678",
+      "memberIds": [
+        "sig_42299793b678",
+        "sig_f537ef361e9d"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 2,
+      "importance": 0.74,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-02T13:00:00.000Z",
+      "latestAt": "2026-11-03T20:00:00.000Z"
     },
     {
       "id": "clu_d7a65bfe8f40",
@@ -518,7 +518,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.91,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-02T17:05:00.000Z",
       "latestAt": "2026-11-02T17:05:00.000Z"
     },
@@ -803,7 +803,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-02T18:30:00.000Z",
       "latestAt": "2026-11-02T18:30:00.000Z"
     },
@@ -879,7 +879,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-10-31T04:39:06.000Z",
       "latestAt": "2026-10-31T04:39:06.000Z"
     },
@@ -898,7 +898,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-31T04:33:26.000Z",
       "latestAt": "2026-10-31T04:33:26.000Z"
     },
@@ -1053,25 +1053,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-31T03:34:05.000Z",
       "latestAt": "2026-10-31T03:34:05.000Z"
-    },
-    {
-      "id": "clu_83c7ad04aaa4",
-      "title": "Dataset Mismatch Matters in Group Relative Policy Optimization for Reinforcement Learning from Verifiable Rewards",
-      "leadId": "sig_b361f010dd6c",
-      "memberIds": [
-        "sig_b361f010dd6c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T03:28:56.000Z",
-      "latestAt": "2026-10-31T03:28:56.000Z"
     },
     {
       "id": "clu_82bccb08d44e",
@@ -1264,6 +1245,25 @@
       "latestAt": "2026-11-01T13:47:24Z"
     },
     {
+      "id": "clu_157cdee5b12a",
+      "title": "Safari introduces Adaptive Dark Mode in 27.3",
+      "leadId": "sig_7da3b08fd70d",
+      "memberIds": [
+        "sig_7da3b08fd70d"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-03T21:39:05Z",
+      "latestAt": "2026-11-03T21:39:05Z"
+    },
+    {
       "id": "clu_a2849e898540",
       "title": "Parchment Paper History: How We Got Paper Perfect for Baking (2019)",
       "leadId": "sig_fb20320b8a67",
@@ -1321,25 +1321,6 @@
       "latestAt": "2026-10-31T19:18:48Z"
     },
     {
-      "id": "clu_f8033a6cf09f",
-      "title": "Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL",
-      "leadId": "sig_eb8d18a16e57",
-      "memberIds": [
-        "sig_eb8d18a16e57"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.57,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T20:09:47Z",
-      "latestAt": "2026-10-30T20:09:47Z"
-    },
-    {
       "id": "clu_c4f1aa3a1e57",
       "title": "Open-Source 5G Ran Platforms: A Dual Perspective on Performance and Capabilities",
       "leadId": "sig_25e7697eca0b",
@@ -1378,6 +1359,23 @@
       "latestAt": "2026-11-02T09:29:16Z"
     },
     {
+      "id": "clu_147a73d7d2e1",
+      "title": "Vercel CI no longer requires a linked Vercel project",
+      "leadId": "sig_52e9b971e813",
+      "memberIds": [
+        "sig_52e9b971e813"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-11-03T18:00:00.000Z",
+      "latestAt": "2026-11-03T18:00:00.000Z"
+    },
+    {
       "id": "clu_9e44553ac08f",
       "title": "How Zapier turns ideas into working software in hours with Vercel",
       "leadId": "sig_4782b364a7f8",
@@ -1390,7 +1388,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.92,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-03T04:00:00.000Z",
       "latestAt": "2026-11-03T04:00:00.000Z"
     },
@@ -1425,6 +1423,23 @@
       "size": 1,
       "importance": 0.43,
       "novelty": 1,
+      "firstSeenAt": "2026-11-03T00:00:00.000Z",
+      "latestAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "clu_b28d0e4e8a34",
+      "title": "Diagnose Vercel CLI setup problems with vercel doctor",
+      "leadId": "sig_72f374bbc28e",
+      "memberIds": [
+        "sig_72f374bbc28e"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-03T00:00:00.000Z",
       "latestAt": "2026-11-03T00:00:00.000Z"
     },
@@ -1475,7 +1490,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.93,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-02T16:39:00.000Z",
       "latestAt": "2026-11-02T16:39:00.000Z"
     },
@@ -1495,6 +1510,23 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-11-02T16:00:00.000Z",
       "latestAt": "2026-11-02T16:00:00.000Z"
+    },
+    {
+      "id": "clu_c0be4ac4dcc8",
+      "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
+      "leadId": "sig_da9a5824109f",
+      "memberIds": [
+        "sig_da9a5824109f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-03T17:22:37Z",
+      "latestAt": "2026-11-03T17:22:37Z"
     },
     {
       "id": "clu_1b3708d92860",
@@ -1561,7 +1593,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-10-31T19:56:53Z",
       "latestAt": "2026-10-31T19:56:53Z"
     },
@@ -1617,6 +1649,23 @@
       "latestAt": "2026-11-02T17:16:17Z"
     },
     {
+      "id": "clu_a808d99de05d",
+      "title": "Jailbreaking my car's navigation system just so I can change the time",
+      "leadId": "sig_1d0799c05bb0",
+      "memberIds": [
+        "sig_1d0799c05bb0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-02T16:29:19Z",
+      "latestAt": "2026-11-02T16:29:19Z"
+    },
+    {
       "id": "clu_b2110e41ae85",
       "title": "If you love a website, back it up",
       "leadId": "sig_cec5ad59914d",
@@ -1666,6 +1715,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-31T19:16:30Z",
       "latestAt": "2026-10-31T19:16:30Z"
+    },
+    {
+      "id": "clu_024a01ae787f",
+      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+      "leadId": "sig_9b0f1b3870f8",
+      "memberIds": [
+        "sig_9b0f1b3870f8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-11-03T17:40:00Z",
+      "latestAt": "2026-11-03T17:40:00Z"
+    },
+    {
+      "id": "clu_e0da670681c3",
+      "title": "Kalshi and its co-founders face felony charges for violating Utah gambling laws",
+      "leadId": "sig_ac00eb49c451",
+      "memberIds": [
+        "sig_ac00eb49c451"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-03T15:29:15Z",
+      "latestAt": "2026-11-03T15:29:15Z"
     },
     {
       "id": "clu_e5aa46067551",
@@ -1719,6 +1802,23 @@
       "latestAt": "2026-11-02T16:34:36Z"
     },
     {
+      "id": "clu_5b81f441e7ef",
+      "title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
+      "leadId": "sig_09484dfee9e7",
+      "memberIds": [
+        "sig_09484dfee9e7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-02T14:02:42Z",
+      "latestAt": "2026-11-02T14:02:42Z"
+    },
+    {
       "id": "clu_18408a3938a4",
       "title": "Ask HN: Which TV do you recommend for privacy?",
       "leadId": "sig_242d15603b74",
@@ -1731,7 +1831,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-01T19:35:27Z",
       "latestAt": "2026-11-01T19:35:27Z"
     },
@@ -1765,7 +1865,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.71,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-01T17:28:16Z",
       "latestAt": "2026-11-01T17:28:16Z"
     },
@@ -1855,28 +1955,11 @@
       "latestAt": "2026-10-31T10:30:11Z"
     },
     {
-      "id": "clu_5926de733c6d",
-      "title": "Postgres 19 is late, and it's AI's fault",
-      "leadId": "sig_bb0036b97413",
+      "id": "clu_aec7c4fb01e3",
+      "title": "Stringman, an $800 open-source room scale gripper robot",
+      "leadId": "sig_95dce5da618a",
       "memberIds": [
-        "sig_bb0036b97413"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T01:38:56Z",
-      "latestAt": "2026-10-31T01:38:56Z"
-    },
-    {
-      "id": "clu_c0be4ac4dcc8",
-      "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-      "leadId": "sig_da9a5824109f",
-      "memberIds": [
-        "sig_da9a5824109f"
+        "sig_95dce5da618a"
       ],
       "tags": [],
       "sources": [
@@ -1884,9 +1967,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-03T17:22:37Z",
-      "latestAt": "2026-11-03T17:22:37Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-03T16:47:29Z",
+      "latestAt": "2026-11-03T16:47:29Z"
     },
     {
       "id": "clu_80ce32f2f34b",
@@ -1906,6 +1989,23 @@
       "latestAt": "2026-11-03T15:25:47Z"
     },
     {
+      "id": "clu_6a092362bf5e",
+      "title": "Mac at Any Scale",
+      "leadId": "sig_0093518f68d3",
+      "memberIds": [
+        "sig_0093518f68d3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-03T14:53:42Z",
+      "latestAt": "2026-11-03T14:53:42Z"
+    },
+    {
       "id": "clu_ad5e2ebe48f0",
       "title": "Show HN: Hacker Times, a New York Times-Inspired Version Hacker News",
       "leadId": "sig_01025415992b",
@@ -1918,7 +2018,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.82,
+      "novelty": 0.85,
       "firstSeenAt": "2026-11-03T01:53:34Z",
       "latestAt": "2026-11-03T01:53:34Z"
     },
@@ -1969,7 +2069,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-02T17:47:40Z",
       "latestAt": "2026-11-02T17:47:40Z"
     },
@@ -1989,23 +2089,6 @@
       "novelty": 0.71,
       "firstSeenAt": "2026-11-02T16:40:29Z",
       "latestAt": "2026-11-02T16:40:29Z"
-    },
-    {
-      "id": "clu_a808d99de05d",
-      "title": "Jailbreaking my car's navigation system just so I can change the time",
-      "leadId": "sig_1d0799c05bb0",
-      "memberIds": [
-        "sig_1d0799c05bb0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-11-02T16:29:19Z",
-      "latestAt": "2026-11-02T16:29:19Z"
     },
     {
       "id": "clu_01a07e873dff",
@@ -2040,23 +2123,6 @@
       "novelty": 0.78,
       "firstSeenAt": "2026-11-02T16:01:37Z",
       "latestAt": "2026-11-02T16:01:37Z"
-    },
-    {
-      "id": "clu_5b81f441e7ef",
-      "title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
-      "leadId": "sig_09484dfee9e7",
-      "memberIds": [
-        "sig_09484dfee9e7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-02T14:02:42Z",
-      "latestAt": "2026-11-02T14:02:42Z"
     },
     {
       "id": "clu_22067051ffdc",
@@ -2212,62 +2278,11 @@
       "latestAt": "2026-10-31T06:16:36Z"
     },
     {
-      "id": "clu_5cbae291092a",
-      "title": "Tell HN: Scribd Breached",
-      "leadId": "sig_c80cb208774f",
+      "id": "clu_0c7a4b7220ac",
+      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+      "leadId": "sig_edbf4ed1a954",
       "memberIds": [
-        "sig_c80cb208774f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-10-31T02:46:36Z",
-      "latestAt": "2026-10-31T02:46:36Z"
-    },
-    {
-      "id": "clu_9f95ad7aaa88",
-      "title": "Show HN: To Honor Sir Patrick Stewart, Enjoy the TNG Episode Guessing Game",
-      "leadId": "sig_9f4589b36190",
-      "memberIds": [
-        "sig_9f4589b36190"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-10-30T23:51:24Z",
-      "latestAt": "2026-10-30T23:51:24Z"
-    },
-    {
-      "id": "clu_b5e1ca2c3284",
-      "title": "Through Captain Jean-Luc Picard, Patrick Stewart taught us the measure of a man",
-      "leadId": "sig_2638e7ac2619",
-      "memberIds": [
-        "sig_2638e7ac2619"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T20:23:30Z",
-      "latestAt": "2026-10-30T20:23:30Z"
-    },
-    {
-      "id": "clu_e0da670681c3",
-      "title": "Kalshi and its co-founders face felony charges for violating Utah gambling laws",
-      "leadId": "sig_ac00eb49c451",
-      "memberIds": [
-        "sig_ac00eb49c451"
+        "sig_edbf4ed1a954"
       ],
       "tags": [],
       "sources": [
@@ -2275,16 +2290,33 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:29:15Z",
-      "latestAt": "2026-11-03T15:29:15Z"
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-03T21:40:53Z",
+      "latestAt": "2026-11-03T21:40:53Z"
     },
     {
-      "id": "clu_6a092362bf5e",
-      "title": "Mac at Any Scale",
-      "leadId": "sig_0093518f68d3",
+      "id": "clu_cec160d7e649",
+      "title": "Preparing for the Flipper One Kickstarter and opening pre-orders",
+      "leadId": "sig_a010bae6b2ed",
       "memberIds": [
-        "sig_0093518f68d3"
+        "sig_a010bae6b2ed"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-03T19:32:13Z",
+      "latestAt": "2026-11-03T19:32:13Z"
+    },
+    {
+      "id": "clu_ff2ad8914407",
+      "title": "Gitbook Breached",
+      "leadId": "sig_ee9a96438970",
+      "memberIds": [
+        "sig_ee9a96438970"
       ],
       "tags": [],
       "sources": [
@@ -2293,8 +2325,8 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 0.8,
-      "firstSeenAt": "2026-11-03T14:53:42Z",
-      "latestAt": "2026-11-03T14:53:42Z"
+      "firstSeenAt": "2026-11-03T16:45:49Z",
+      "latestAt": "2026-11-03T16:45:49Z"
     },
     {
       "id": "clu_f3e249929b34",
@@ -2462,7 +2494,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-01T16:46:33Z",
       "latestAt": "2026-11-01T16:46:33Z"
     },
@@ -2632,7 +2664,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-31T11:54:59Z",
       "latestAt": "2026-10-31T11:54:59Z"
     },
@@ -2688,106 +2720,21 @@
       "latestAt": "2026-10-31T08:02:26Z"
     },
     {
-      "id": "clu_3936f2cb3d5b",
-      "title": "Zinc creep in cable spelter sockets brought down the Arecibo telescope in 2020",
-      "leadId": "sig_4ee14c2c4bb7",
+      "id": "clu_0314f5cb95d3",
+      "title": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
+      "leadId": "sig_f3900be82c6f",
       "memberIds": [
-        "sig_4ee14c2c4bb7"
+        "sig_f3900be82c6f"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
       "novelty": 0.92,
-      "firstSeenAt": "2026-10-30T22:41:03Z",
-      "latestAt": "2026-10-30T22:41:03Z"
-    },
-    {
-      "id": "clu_f08c394fcd54",
-      "title": "Linode Security Incident",
-      "leadId": "sig_231cdb4da663",
-      "memberIds": [
-        "sig_231cdb4da663"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T21:57:40Z",
-      "latestAt": "2026-10-30T21:57:40Z"
-    },
-    {
-      "id": "clu_ce9d375747b8",
-      "title": "Sanstun: A sans-IO, parallel-friendly WireGuard implementation in Rust",
-      "leadId": "sig_17e634c433c0",
-      "memberIds": [
-        "sig_17e634c433c0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T21:30:00Z",
-      "latestAt": "2026-10-30T21:30:00Z"
-    },
-    {
-      "id": "clu_ba22b61b5051",
-      "title": "Jules Verne's Lost Novel",
-      "leadId": "sig_0fabae75d6e7",
-      "memberIds": [
-        "sig_0fabae75d6e7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T19:55:10Z",
-      "latestAt": "2026-10-30T19:55:10Z"
-    },
-    {
-      "id": "clu_8be36ccc23f7",
-      "title": "The oldest ice disappears and the Stone Age emerges from it",
-      "leadId": "sig_b18ed8fdf2c4",
-      "memberIds": [
-        "sig_b18ed8fdf2c4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T19:51:33Z",
-      "latestAt": "2026-10-30T19:51:33Z"
-    },
-    {
-      "id": "clu_af543299a880",
-      "title": "Infinite Mac: BeOS",
-      "leadId": "sig_703293e3c51b",
-      "memberIds": [
-        "sig_703293e3c51b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T19:30:09Z",
-      "latestAt": "2026-10-30T19:30:09Z"
+      "firstSeenAt": "2026-11-03T21:26:44Z",
+      "latestAt": "2026-11-03T21:26:44Z"
     },
     {
       "id": "clu_897632bdb236",
@@ -2841,6 +2788,23 @@
       "latestAt": "2026-11-03T07:36:47Z"
     },
     {
+      "id": "clu_8d98ed0a697a",
+      "title": "Show HN: HackerTV – HN's most-recommended Youtube videos as 24/7 TV channels",
+      "leadId": "sig_634c9435c427",
+      "memberIds": [
+        "sig_634c9435c427"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-11-03T01:18:09Z",
+      "latestAt": "2026-11-03T01:18:09Z"
+    },
+    {
       "id": "clu_e9264de233f1",
       "title": "Intel stock collapse worsens as $3.5T chip rout spreads",
       "leadId": "sig_fc62d69d866a",
@@ -2856,6 +2820,23 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-11-03T00:08:53Z",
       "latestAt": "2026-11-03T00:08:53Z"
+    },
+    {
+      "id": "clu_aedeb9557473",
+      "title": "Writing seen in PHerc. 306B, for the first time in 2000 years",
+      "leadId": "sig_9be4bc9b359a",
+      "memberIds": [
+        "sig_9be4bc9b359a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-02T19:18:46Z",
+      "latestAt": "2026-11-02T19:18:46Z"
     },
     {
       "id": "clu_79248f5b8e93",
@@ -2907,6 +2888,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-02T08:58:33Z",
       "latestAt": "2026-11-02T08:58:33Z"
+    },
+    {
+      "id": "clu_92c4339fd46e",
+      "title": "Antimony: CAD Software Evolved from Lisp Machines and Not Drafting Tables",
+      "leadId": "sig_ac0654c07809",
+      "memberIds": [
+        "sig_ac0654c07809"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-02T08:29:40Z",
+      "latestAt": "2026-11-02T08:29:40Z"
     },
     {
       "id": "clu_f04e7b1db26c",
@@ -3057,50 +3055,16 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-10-31T09:49:42Z",
       "latestAt": "2026-10-31T09:49:42Z"
     },
     {
-      "id": "clu_f1288895694a",
-      "title": "AO3 Down for Maintenance",
-      "leadId": "sig_17f28afc2517",
+      "id": "clu_9913760c2a69",
+      "title": "macOS 27 does not support CoreStorage volumes",
+      "leadId": "sig_1b35b6c8242f",
       "memberIds": [
-        "sig_17f28afc2517"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T21:17:23Z",
-      "latestAt": "2026-10-30T21:17:23Z"
-    },
-    {
-      "id": "clu_fb8f13dbe09f",
-      "title": "Understanding Email Encryption",
-      "leadId": "sig_42ff34e8c607",
-      "memberIds": [
-        "sig_42ff34e8c607"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T20:55:56Z",
-      "latestAt": "2026-10-30T20:55:56Z"
-    },
-    {
-      "id": "clu_024a01ae787f",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "leadId": "sig_9b0f1b3870f8",
-      "memberIds": [
-        "sig_9b0f1b3870f8"
+        "sig_1b35b6c8242f"
       ],
       "tags": [],
       "sources": [
@@ -3108,9 +3072,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.79,
-      "firstSeenAt": "2026-11-03T17:40:00Z",
-      "latestAt": "2026-11-03T17:40:00Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-03T19:27:53Z",
+      "latestAt": "2026-11-03T19:27:53Z"
+    },
+    {
+      "id": "clu_684f0aaefb78",
+      "title": "How I use AI (Oct 2026)",
+      "leadId": "sig_a959325bd7be",
+      "memberIds": [
+        "sig_a959325bd7be"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-03T18:11:11Z",
+      "latestAt": "2026-11-03T18:11:11Z"
     },
     {
       "id": "clu_f07332082581",
@@ -3130,23 +3111,6 @@
       "latestAt": "2026-11-03T17:00:53Z"
     },
     {
-      "id": "clu_ff2ad8914407",
-      "title": "Gitbook Breached",
-      "leadId": "sig_ee9a96438970",
-      "memberIds": [
-        "sig_ee9a96438970"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-11-03T16:45:49Z",
-      "latestAt": "2026-11-03T16:45:49Z"
-    },
-    {
       "id": "clu_7bc2d19978d5",
       "title": "Bear turns 10, and it still feels like day one",
       "leadId": "sig_1acfbb4e9547",
@@ -3162,6 +3126,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-11-03T15:41:46Z",
       "latestAt": "2026-11-03T15:41:46Z"
+    },
+    {
+      "id": "clu_9d2990cd323c",
+      "title": "Tiny Basic for Arduino",
+      "leadId": "sig_60d509013177",
+      "memberIds": [
+        "sig_60d509013177"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-03T15:17:07Z",
+      "latestAt": "2026-11-03T15:17:07Z"
     },
     {
       "id": "clu_91386f5fea74",
@@ -3210,26 +3191,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-02T21:42:25Z",
       "latestAt": "2026-11-02T21:42:25Z"
-    },
-    {
-      "id": "clu_aedeb9557473",
-      "title": "Writing seen in PHerc. 306B, for the first time in 2000 years",
-      "leadId": "sig_9be4bc9b359a",
-      "memberIds": [
-        "sig_9be4bc9b359a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-02T19:18:46Z",
-      "latestAt": "2026-11-02T19:18:46Z"
     },
     {
       "id": "clu_210f58c1b2e6",
@@ -3300,23 +3264,6 @@
       "latestAt": "2026-11-02T13:55:45Z"
     },
     {
-      "id": "clu_92c4339fd46e",
-      "title": "Antimony: CAD Software Evolved from Lisp Machines and Not Drafting Tables",
-      "leadId": "sig_ac0654c07809",
-      "memberIds": [
-        "sig_ac0654c07809"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T08:29:40Z",
-      "latestAt": "2026-11-02T08:29:40Z"
-    },
-    {
       "id": "clu_a4271ea3e8d4",
       "title": "Why Don't We Live in an Art Nouveau World?",
       "leadId": "sig_1e70f5fbee7b",
@@ -3332,6 +3279,23 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-11-02T05:05:11Z",
       "latestAt": "2026-11-02T05:05:11Z"
+    },
+    {
+      "id": "clu_fd0f111c59e1",
+      "title": "Japan's Jimi 'Mundane' Halloween Costumes of 2026",
+      "leadId": "sig_a3cc189440a8",
+      "memberIds": [
+        "sig_a3cc189440a8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-02T04:31:20Z",
+      "latestAt": "2026-11-02T04:31:20Z"
     },
     {
       "id": "clu_fda5b43dd210",
@@ -3431,7 +3395,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-10-31T13:25:10Z",
       "latestAt": "2026-10-31T13:25:10Z"
     },
@@ -3453,21 +3417,72 @@
       "latestAt": "2026-10-31T12:58:29Z"
     },
     {
-      "id": "clu_329a6d7961ba",
-      "title": "A Pickpocket's Guide to New York",
-      "leadId": "sig_b61920b4d9f6",
+      "id": "clu_a9fb588414f3",
+      "title": "The Internals of PostgreSQL",
+      "leadId": "sig_67bf24197a0c",
       "memberIds": [
-        "sig_b61920b4d9f6"
+        "sig_67bf24197a0c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-10-30T19:26:39Z",
-      "latestAt": "2026-10-30T19:26:39Z"
+      "firstSeenAt": "2026-11-03T21:51:06Z",
+      "latestAt": "2026-11-03T21:51:06Z"
+    },
+    {
+      "id": "clu_341ce41a518d",
+      "title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
+      "leadId": "sig_78da873c3350",
+      "memberIds": [
+        "sig_78da873c3350"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-03T21:16:48Z",
+      "latestAt": "2026-11-03T21:16:48Z"
+    },
+    {
+      "id": "clu_d0c3f1d6cdf6",
+      "title": "Introduction to Programming in ATS",
+      "leadId": "sig_bcdf1947b217",
+      "memberIds": [
+        "sig_bcdf1947b217"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-03T19:25:18Z",
+      "latestAt": "2026-11-03T19:25:18Z"
+    },
+    {
+      "id": "clu_f4ec092f0fe4",
+      "title": "USDB: Scaling Storage for Next-Generation Recommender Systems at ByteDance",
+      "leadId": "sig_a0bc910aca12",
+      "memberIds": [
+        "sig_a0bc910aca12"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-03T16:40:02Z",
+      "latestAt": "2026-11-03T16:40:02Z"
     },
     {
       "id": "clu_348633bb1f37",
@@ -3485,23 +3500,6 @@
       "novelty": 0.82,
       "firstSeenAt": "2026-11-03T15:41:52Z",
       "latestAt": "2026-11-03T15:41:52Z"
-    },
-    {
-      "id": "clu_9d2990cd323c",
-      "title": "Tiny Basic for Arduino",
-      "leadId": "sig_60d509013177",
-      "memberIds": [
-        "sig_60d509013177"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-03T15:17:07Z",
-      "latestAt": "2026-11-03T15:17:07Z"
     },
     {
       "id": "clu_d4119bdf1418",
@@ -3533,7 +3531,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.82,
+      "novelty": 0.85,
       "firstSeenAt": "2026-11-03T03:10:04Z",
       "latestAt": "2026-11-03T03:10:04Z"
     },
@@ -3550,7 +3548,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-02T23:30:59Z",
       "latestAt": "2026-11-02T23:30:59Z"
     },
@@ -3640,6 +3638,23 @@
       "latestAt": "2026-11-01T18:53:46Z"
     },
     {
+      "id": "clu_86cd1b41c1e0",
+      "title": "We're Training a Figma-Fluent Editing Model",
+      "leadId": "sig_ef6b9dae2557",
+      "memberIds": [
+        "sig_ef6b9dae2557"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-01T04:05:23Z",
+      "latestAt": "2026-11-01T04:05:23Z"
+    },
+    {
       "id": "clu_37f6e13b662f",
       "title": "The Impact of Generative AI on Critical Thinking",
       "leadId": "sig_aa4997f9eba1",
@@ -3652,7 +3667,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-10-31T18:02:29Z",
       "latestAt": "2026-10-31T18:02:29Z"
     },
@@ -3689,6 +3704,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-31T13:41:18Z",
       "latestAt": "2026-10-31T13:41:18Z"
+    },
+    {
+      "id": "clu_039198495926",
+      "title": "Pratt parsing is a black box",
+      "leadId": "sig_55ad78933df4",
+      "memberIds": [
+        "sig_55ad78933df4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-03T20:07:41Z",
+      "latestAt": "2026-11-03T20:07:41Z"
     },
     {
       "id": "clu_4a1d3b602dad",
@@ -3757,6 +3789,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-03T09:53:59Z",
       "latestAt": "2026-11-03T09:53:59Z"
+    },
+    {
+      "id": "clu_b2c1c0ac727a",
+      "title": "Curiosity Traps",
+      "leadId": "sig_f7a0532359ab",
+      "memberIds": [
+        "sig_f7a0532359ab"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-02T15:40:04Z",
+      "latestAt": "2026-11-02T15:40:04Z"
     },
     {
       "id": "clu_11602e034b12",
@@ -3941,7 +3990,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-10-31T12:57:31Z",
       "latestAt": "2026-10-31T12:57:31Z"
     },
@@ -3961,40 +4010,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-10-31T03:54:00Z",
       "latestAt": "2026-10-31T03:54:00Z"
-    },
-    {
-      "id": "clu_5e9af6d46164",
-      "title": "Pilot-wave hydrodynamics (Quantum phenomena in macroscopic hydrodynamic systems)",
-      "leadId": "sig_b9eafcbb59d2",
-      "memberIds": [
-        "sig_b9eafcbb59d2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T19:52:56Z",
-      "latestAt": "2026-10-30T19:52:56Z"
-    },
-    {
-      "id": "clu_f4ec092f0fe4",
-      "title": "USDB: Scaling Storage for Next-Generation Recommender Systems at ByteDance",
-      "leadId": "sig_a0bc910aca12",
-      "memberIds": [
-        "sig_a0bc910aca12"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-11-03T16:40:02Z",
-      "latestAt": "2026-11-03T16:40:02Z"
     },
     {
       "id": "clu_85a4b7221ce2",
@@ -4116,57 +4131,6 @@
       "latestAt": "2026-10-31T18:08:24Z"
     },
     {
-      "id": "clu_1bdacca58aa7",
-      "title": "France is getting download tax for content providers (€0.055/GB)",
-      "leadId": "sig_95e0b10aaf4d",
-      "memberIds": [
-        "sig_95e0b10aaf4d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T22:10:12Z",
-      "latestAt": "2026-10-30T22:10:12Z"
-    },
-    {
-      "id": "clu_89ffc39e4934",
-      "title": "Embraer's Atech aims to double in size by 2030 with drone traffic control",
-      "leadId": "sig_5498597a1c33",
-      "memberIds": [
-        "sig_5498597a1c33"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T20:18:18Z",
-      "latestAt": "2026-10-30T20:18:18Z"
-    },
-    {
-      "id": "clu_998d6e0410fd",
-      "title": "An Arrogant Way of Killing (2016)",
-      "leadId": "sig_cb72dd139a09",
-      "memberIds": [
-        "sig_cb72dd139a09"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-30T20:08:52Z",
-      "latestAt": "2026-10-30T20:08:52Z"
-    },
-    {
       "id": "clu_9a7a8af4d68b",
       "title": "GUI64 – GUI for the Commodore 64 running on top of the built-in ROM",
       "leadId": "sig_892526e03475",
@@ -4199,6 +4163,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-02T22:30:13Z",
       "latestAt": "2026-11-02T22:30:13Z"
+    },
+    {
+      "id": "clu_52542b7e037e",
+      "title": "Union Types and Option Types (2025)",
+      "leadId": "sig_22f2dd3abbbb",
+      "memberIds": [
+        "sig_22f2dd3abbbb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-02T20:08:33Z",
+      "latestAt": "2026-11-02T20:08:33Z"
     },
     {
       "id": "clu_aa0ad51ae81c",
@@ -4298,7 +4279,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.79,
+      "novelty": 0.85,
       "firstSeenAt": "2026-10-31T16:24:24Z",
       "latestAt": "2026-10-31T16:24:24Z"
     },
