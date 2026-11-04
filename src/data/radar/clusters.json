@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-04T11:13:20.594Z",
+  "updatedAt": "2026-11-04T18:42:30.096Z",
   "items": [
     {
       "id": "clu_ea78624eafda",
@@ -37,7 +37,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-03T18:59:52.000Z",
       "latestAt": "2026-11-03T18:59:52.000Z"
     },
@@ -262,7 +262,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-03T04:33:47.000Z",
       "latestAt": "2026-11-03T04:33:47.000Z"
     },
@@ -706,7 +706,7 @@
       ],
       "size": 1,
       "importance": 0.82,
-      "novelty": 0.82,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-03T14:53:41Z",
       "latestAt": "2026-11-03T14:53:41Z"
     },
@@ -783,7 +783,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.88,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-02T00:00:00.000Z",
       "latestAt": "2026-11-02T00:00:00.000Z"
     },
@@ -1543,7 +1543,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-02T18:34:50.000Z",
       "latestAt": "2026-11-02T18:34:50.000Z"
     },
@@ -1581,7 +1581,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:30:00.000Z",
       "latestAt": "2026-11-02T18:30:00.000Z"
     },
@@ -1619,28 +1619,47 @@
       ],
       "size": 1,
       "importance": 0.67,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-01T15:58:28Z",
       "latestAt": "2026-11-01T15:58:28Z"
     },
     {
-      "id": "clu_675059e1ea91",
-      "title": "Show HN: OmniDiff – Opensource, super fast, content aware Git difftool, in Rust",
-      "leadId": "sig_89307f734cfd",
+      "id": "clu_7b7c270cd77f",
+      "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)",
+      "leadId": "sig_150a39b9eb9a",
       "memberIds": [
-        "sig_89307f734cfd"
+        "sig_150a39b9eb9a"
       ],
       "tags": [
-        "ai-coding"
+        "llm"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.64,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-11-01T13:02:30Z",
-      "latestAt": "2026-11-01T13:02:30Z"
+      "importance": 0.66,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-04T10:10:27Z",
+      "latestAt": "2026-11-04T10:10:27Z"
+    },
+    {
+      "id": "clu_1f413777e27f",
+      "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+      "leadId": "sig_88c23216a431",
+      "memberIds": [
+        "sig_88c23216a431"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.66,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-04T08:46:29Z",
+      "latestAt": "2026-11-04T08:46:29Z"
     },
     {
       "id": "clu_821a344cacbd",
@@ -1662,11 +1681,11 @@
       "latestAt": "2026-11-02T17:05:25Z"
     },
     {
-      "id": "clu_1f413777e27f",
-      "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
-      "leadId": "sig_88c23216a431",
+      "id": "clu_9130c393190f",
+      "title": "Progress on provable inference for large language models",
+      "leadId": "sig_d94c9f77ddaf",
       "memberIds": [
-        "sig_88c23216a431"
+        "sig_d94c9f77ddaf"
       ],
       "tags": [
         "llm"
@@ -1676,9 +1695,9 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-04T08:46:29Z",
-      "latestAt": "2026-11-04T08:46:29Z"
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-04T17:17:46Z",
+      "latestAt": "2026-11-04T17:17:46Z"
     },
     {
       "id": "clu_53b37aed1574",
@@ -1698,25 +1717,6 @@
       "novelty": 0.81,
       "firstSeenAt": "2026-11-03T21:20:03Z",
       "latestAt": "2026-11-03T21:20:03Z"
-    },
-    {
-      "id": "clu_72788e079db1",
-      "title": "The AI cost of JavaScript frameworks",
-      "leadId": "sig_761e5e0baaa4",
-      "memberIds": [
-        "sig_761e5e0baaa4"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T06:06:19Z",
-      "latestAt": "2026-11-01T06:06:19Z"
     },
     {
       "id": "clu_157cdee5b12a",
@@ -1795,11 +1795,11 @@
       "latestAt": "2026-11-01T21:49:04Z"
     },
     {
-      "id": "clu_125101ba7d6d",
-      "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
-      "leadId": "sig_8f7e0709d34e",
+      "id": "clu_f54a44099235",
+      "title": "Letting users trust their own MCP clients, without opening a phishing hole",
+      "leadId": "sig_cfea5628a667",
       "memberIds": [
-        "sig_8f7e0709d34e"
+        "sig_cfea5628a667"
       ],
       "tags": [
         "agents"
@@ -1808,29 +1808,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.6,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-01T13:47:24Z",
-      "latestAt": "2026-11-01T13:47:24Z"
+      "importance": 0.59,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-04T15:30:57Z",
+      "latestAt": "2026-11-04T15:30:57Z"
     },
     {
-      "id": "clu_7b7c270cd77f",
-      "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)",
-      "leadId": "sig_150a39b9eb9a",
+      "id": "clu_a3b13c7f3262",
+      "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
+      "leadId": "sig_2b5f926b26c1",
       "memberIds": [
-        "sig_150a39b9eb9a"
+        "sig_2b5f926b26c1"
       ],
       "tags": [
-        "llm"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.59,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-04T10:10:27Z",
-      "latestAt": "2026-11-04T10:10:27Z"
+      "importance": 0.58,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-11-04T17:31:53Z",
+      "latestAt": "2026-11-04T17:31:53Z"
     },
     {
       "id": "clu_a98e394672c9",
@@ -1888,6 +1888,23 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-11-02T09:29:16Z",
       "latestAt": "2026-11-02T09:29:16Z"
+    },
+    {
+      "id": "clu_e95ab9de3f88",
+      "title": "Kimi K3.1 Pro now has more ZDR providers on AI Gateway",
+      "leadId": "sig_16f9590165b2",
+      "memberIds": [
+        "sig_16f9590165b2"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-11-04T17:00:00.000Z",
+      "latestAt": "2026-11-04T17:00:00.000Z"
     },
     {
       "id": "clu_147a73d7d2e1",
@@ -2038,7 +2055,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-02T16:00:00.000Z",
       "latestAt": "2026-11-02T16:00:00.000Z"
     },
@@ -2112,21 +2129,21 @@
       "latestAt": "2026-11-02T14:52:00Z"
     },
     {
-      "id": "clu_c33955f81e4d",
-      "title": "An Italian farmer found some unknown seeds in his attic and planted them",
-      "leadId": "sig_a5cafb824bf7",
+      "id": "clu_29ae54b4024a",
+      "title": "AI is forcing us to pay off 40 years of technical debt",
+      "leadId": "sig_68c44263a0af",
       "memberIds": [
-        "sig_a5cafb824bf7"
+        "sig_68c44263a0af"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T22:41:06Z",
-      "latestAt": "2026-10-31T22:41:06Z"
+      "importance": 0.35,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-11-04T11:52:17Z",
+      "latestAt": "2026-11-04T11:52:17Z"
     },
     {
       "id": "clu_024a01ae787f",
@@ -2192,7 +2209,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.8,
+      "novelty": 0.83,
       "firstSeenAt": "2026-11-02T17:16:17Z",
       "latestAt": "2026-11-02T17:16:17Z"
     },
@@ -2214,21 +2231,72 @@
       "latestAt": "2026-11-02T13:25:35Z"
     },
     {
-      "id": "clu_22ec1f7f4592",
-      "title": "Norway makes shithouses great again",
-      "leadId": "sig_d6e3252c8f31",
+      "id": "clu_d98a2c86fedb",
+      "title": "North Korean fake job interview led to $6.3B Binance heist",
+      "leadId": "sig_7f80142f2f1d",
       "memberIds": [
-        "sig_d6e3252c8f31"
+        "sig_7f80142f2f1d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
+      "importance": 0.34,
       "novelty": 1,
-      "firstSeenAt": "2026-11-01T10:47:58Z",
-      "latestAt": "2026-11-01T10:47:58Z"
+      "firstSeenAt": "2026-11-04T14:09:55Z",
+      "latestAt": "2026-11-04T14:09:55Z"
+    },
+    {
+      "id": "clu_9bb5c1cdd4f1",
+      "title": "Kitty 0.50",
+      "leadId": "sig_3f989514aa0d",
+      "memberIds": [
+        "sig_3f989514aa0d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-04T08:57:10Z",
+      "latestAt": "2026-11-04T08:57:10Z"
+    },
+    {
+      "id": "clu_319d746304df",
+      "title": "Jelly Sheet",
+      "leadId": "sig_5ded7db5c84b",
+      "memberIds": [
+        "sig_5ded7db5c84b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-04T03:40:50Z",
+      "latestAt": "2026-11-04T03:40:50Z"
+    },
+    {
+      "id": "clu_a9fb588414f3",
+      "title": "The Internals of PostgreSQL",
+      "leadId": "sig_67bf24197a0c",
+      "memberIds": [
+        "sig_67bf24197a0c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-03T21:51:06Z",
+      "latestAt": "2026-11-03T21:51:06Z"
     },
     {
       "id": "clu_0c7a4b7220ac",
@@ -2435,28 +2503,11 @@
       "latestAt": "2026-11-01T14:34:43Z"
     },
     {
-      "id": "clu_614deee1cc96",
-      "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
-      "leadId": "sig_f9b8a9efbf26",
+      "id": "clu_2b96c78b60df",
+      "title": "AMD expects to outsell Intel in Q4 for the first time in history",
+      "leadId": "sig_5b592f80e93a",
       "memberIds": [
-        "sig_f9b8a9efbf26"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T22:46:12Z",
-      "latestAt": "2026-10-31T22:46:12Z"
-    },
-    {
-      "id": "clu_319d746304df",
-      "title": "Jelly Sheet",
-      "leadId": "sig_5ded7db5c84b",
-      "memberIds": [
-        "sig_5ded7db5c84b"
+        "sig_5b592f80e93a"
       ],
       "tags": [],
       "sources": [
@@ -2464,9 +2515,26 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T03:40:50Z",
-      "latestAt": "2026-11-04T03:40:50Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-04T15:38:34Z",
+      "latestAt": "2026-11-04T15:38:34Z"
+    },
+    {
+      "id": "clu_06f82793bb70",
+      "title": "Incident with Pull Requests, Git Operations and Issues",
+      "leadId": "sig_3257ffecc3ac",
+      "memberIds": [
+        "sig_3257ffecc3ac"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-04T10:00:06Z",
+      "latestAt": "2026-11-04T10:00:06Z"
     },
     {
       "id": "clu_2cccd838e343",
@@ -2484,23 +2552,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-04T00:33:22Z",
       "latestAt": "2026-11-04T00:33:22Z"
-    },
-    {
-      "id": "clu_a9fb588414f3",
-      "title": "The Internals of PostgreSQL",
-      "leadId": "sig_67bf24197a0c",
-      "memberIds": [
-        "sig_67bf24197a0c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T21:51:06Z",
-      "latestAt": "2026-11-03T21:51:06Z"
     },
     {
       "id": "clu_0314f5cb95d3",
@@ -2634,7 +2685,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-02T16:40:29Z",
       "latestAt": "2026-11-02T16:40:29Z"
     },
@@ -2651,7 +2702,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.81,
+      "novelty": 0.85,
       "firstSeenAt": "2026-11-02T16:25:26Z",
       "latestAt": "2026-11-02T16:25:26Z"
     },
@@ -2741,28 +2792,62 @@
       "latestAt": "2026-11-02T00:17:27Z"
     },
     {
-      "id": "clu_9e2732e76bdc",
-      "title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
-      "leadId": "sig_2a10a176a3e7",
+      "id": "clu_5cd282e40471",
+      "title": "Kimi K3.1 Pro model weights are out",
+      "leadId": "sig_7838c87736f9",
       "memberIds": [
-        "sig_2a10a176a3e7"
+        "sig_7838c87736f9"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T02:19:53Z",
-      "latestAt": "2026-11-01T02:19:53Z"
+      "importance": 0.32,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-11-04T15:30:30Z",
+      "latestAt": "2026-11-04T15:30:30Z"
     },
     {
-      "id": "clu_9bb5c1cdd4f1",
-      "title": "Kitty 0.50",
-      "leadId": "sig_3f989514aa0d",
+      "id": "clu_1a64593538b0",
+      "title": "Guerrilla bike lanes: San Francisco makes illicit infrastructure permanent (2016)",
+      "leadId": "sig_fef31214013a",
       "memberIds": [
-        "sig_3f989514aa0d"
+        "sig_fef31214013a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-04T15:01:44Z",
+      "latestAt": "2026-11-04T15:01:44Z"
+    },
+    {
+      "id": "clu_7d4278b3369c",
+      "title": "Synaptics Appears to Use Legal Threats to Block Open-Source DisplayLink Driver",
+      "leadId": "sig_26ac3ad10ebe",
+      "memberIds": [
+        "sig_26ac3ad10ebe"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-04T11:14:12Z",
+      "latestAt": "2026-11-04T11:14:12Z"
+    },
+    {
+      "id": "clu_ac416e6fa7b3",
+      "title": "Verification Is Not Knowledge: Science needs more than answers",
+      "leadId": "sig_6908611519fc",
+      "memberIds": [
+        "sig_6908611519fc"
       ],
       "tags": [],
       "sources": [
@@ -2771,8 +2856,25 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-11-04T08:57:10Z",
-      "latestAt": "2026-11-04T08:57:10Z"
+      "firstSeenAt": "2026-11-04T09:01:58Z",
+      "latestAt": "2026-11-04T09:01:58Z"
+    },
+    {
+      "id": "clu_fe2a2f45a730",
+      "title": "The lost malloc()",
+      "leadId": "sig_37c6b9eb8edd",
+      "memberIds": [
+        "sig_37c6b9eb8edd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-04T07:37:30Z",
+      "latestAt": "2026-11-04T07:37:30Z"
     },
     {
       "id": "clu_cec160d7e649",
@@ -2855,7 +2957,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-02T18:54:44Z",
       "latestAt": "2026-11-02T18:54:44Z"
     },
@@ -2923,7 +3025,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T14:47:28Z",
       "latestAt": "2026-11-02T14:47:28Z"
     },
@@ -2991,7 +3093,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-01T22:10:45Z",
       "latestAt": "2026-11-01T22:10:45Z"
     },
@@ -3030,89 +3132,21 @@
       "latestAt": "2026-11-01T16:23:26Z"
     },
     {
-      "id": "clu_df812db9d39d",
-      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
-      "leadId": "sig_3f8fd93989d8",
+      "id": "clu_be132b1e927f",
+      "title": "Debian apt security update (man-in-the-middle)",
+      "leadId": "sig_58ee32e1464e",
       "memberIds": [
-        "sig_3f8fd93989d8"
+        "sig_58ee32e1464e"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-01T13:24:49Z",
-      "latestAt": "2026-11-01T13:24:49Z"
-    },
-    {
-      "id": "clu_a79d89a7e471",
-      "title": "Resisting Cognitive Surrender",
-      "leadId": "sig_3667d93c816c",
-      "memberIds": [
-        "sig_3667d93c816c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T06:13:30Z",
-      "latestAt": "2026-11-01T06:13:30Z"
-    },
-    {
-      "id": "clu_27ede8cc394f",
-      "title": "Leaking Secrets from Air-Gap Computers by Spelling Radio Signals from RAM (2024)",
-      "leadId": "sig_d7e241d7cf24",
-      "memberIds": [
-        "sig_d7e241d7cf24"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T01:46:29Z",
-      "latestAt": "2026-11-01T01:46:29Z"
-    },
-    {
-      "id": "clu_014910830ccc",
-      "title": "Toit v2.0.0",
-      "leadId": "sig_1c093a7ffb32",
-      "memberIds": [
-        "sig_1c093a7ffb32"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T00:25:04Z",
-      "latestAt": "2026-11-01T00:25:04Z"
-    },
-    {
-      "id": "clu_fdd5cf4e56a2",
-      "title": "Altoids Project",
-      "leadId": "sig_daeae1bce20a",
-      "memberIds": [
-        "sig_daeae1bce20a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T22:54:55Z",
-      "latestAt": "2026-10-31T22:54:55Z"
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-04T15:04:14Z",
+      "latestAt": "2026-11-04T15:04:14Z"
     },
     {
       "id": "clu_a14e7e394cd7",
@@ -3161,7 +3195,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T12:42:30Z",
       "latestAt": "2026-11-03T12:42:30Z"
     },
@@ -3319,62 +3353,11 @@
       "latestAt": "2026-11-01T15:33:49Z"
     },
     {
-      "id": "clu_386ae20269c9",
-      "title": "Novellas with Groff",
-      "leadId": "sig_7f0049f66117",
+      "id": "clu_81425ede8486",
+      "title": "Evergreen: A Provably Safe Systems Language",
+      "leadId": "sig_0444b4a9f4d5",
       "memberIds": [
-        "sig_7f0049f66117"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T13:51:41Z",
-      "latestAt": "2026-11-01T13:51:41Z"
-    },
-    {
-      "id": "clu_1b4b84a08eef",
-      "title": "Domain hacks with unusual Unicode characters (2018)",
-      "leadId": "sig_dd97233edd3e",
-      "memberIds": [
-        "sig_dd97233edd3e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T10:44:20Z",
-      "latestAt": "2026-11-01T10:44:20Z"
-    },
-    {
-      "id": "clu_86cd1b41c1e0",
-      "title": "We're Training a Figma-Fluent Editing Model",
-      "leadId": "sig_ef6b9dae2557",
-      "memberIds": [
-        "sig_ef6b9dae2557"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T04:05:23Z",
-      "latestAt": "2026-11-01T04:05:23Z"
-    },
-    {
-      "id": "clu_06f82793bb70",
-      "title": "Incident with Pull Requests, Git Operations and Issues",
-      "leadId": "sig_3257ffecc3ac",
-      "memberIds": [
-        "sig_3257ffecc3ac"
+        "sig_0444b4a9f4d5"
       ],
       "tags": [],
       "sources": [
@@ -3382,16 +3365,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-11-04T10:00:06Z",
-      "latestAt": "2026-11-04T10:00:06Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-04T15:25:04Z",
+      "latestAt": "2026-11-04T15:25:04Z"
     },
     {
-      "id": "clu_ac416e6fa7b3",
-      "title": "Verification Is Not Knowledge: Science needs more than answers",
-      "leadId": "sig_6908611519fc",
+      "id": "clu_3184d7ad4200",
+      "title": "Pierre Computer is being acquired by OpenAI",
+      "leadId": "sig_bac6032ee652",
       "memberIds": [
-        "sig_6908611519fc"
+        "sig_bac6032ee652"
       ],
       "tags": [],
       "sources": [
@@ -3399,16 +3382,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T09:01:58Z",
-      "latestAt": "2026-11-04T09:01:58Z"
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-04T15:21:21Z",
+      "latestAt": "2026-11-04T15:21:21Z"
     },
     {
-      "id": "clu_fe2a2f45a730",
-      "title": "The lost malloc()",
-      "leadId": "sig_37c6b9eb8edd",
+      "id": "clu_ae023834913e",
+      "title": "Tencent Hy4",
+      "leadId": "sig_07dbf5f156f1",
       "memberIds": [
-        "sig_37c6b9eb8edd"
+        "sig_07dbf5f156f1"
       ],
       "tags": [],
       "sources": [
@@ -3416,9 +3399,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T07:37:30Z",
-      "latestAt": "2026-11-04T07:37:30Z"
+      "novelty": 0.6,
+      "firstSeenAt": "2026-11-04T14:11:26Z",
+      "latestAt": "2026-11-04T14:11:26Z"
     },
     {
       "id": "clu_c04240fe7882",
@@ -3705,7 +3688,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T13:55:45Z",
       "latestAt": "2026-11-02T13:55:45Z"
     },
@@ -3739,26 +3722,60 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-01T14:52:05Z",
       "latestAt": "2026-11-01T14:52:05Z"
     },
     {
-      "id": "clu_c696d7de251b",
-      "title": "Efficient algorithms, the Exponential Time Hypothesis, and losing the plot",
-      "leadId": "sig_d7eaf2b35a71",
+      "id": "clu_0ea59759e17e",
+      "title": "BYD doubles its Brazil market share to 9.7% a year after opening its local plant",
+      "leadId": "sig_aa6b4d81a71e",
       "memberIds": [
-        "sig_d7eaf2b35a71"
+        "sig_aa6b4d81a71e"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T22:31:49Z",
-      "latestAt": "2026-10-31T22:31:49Z"
+      "importance": 0.29,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-04T17:55:29Z",
+      "latestAt": "2026-11-04T17:55:29Z"
+    },
+    {
+      "id": "clu_53810a0eefaa",
+      "title": "An end to buggy web apps",
+      "leadId": "sig_14e5e38790fe",
+      "memberIds": [
+        "sig_14e5e38790fe"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-04T17:01:44Z",
+      "latestAt": "2026-11-04T17:01:44Z"
+    },
+    {
+      "id": "clu_40b1a8f58b42",
+      "title": "Show HN: I built a tool that prices a prebuilt PC part by part",
+      "leadId": "sig_fa315682243b",
+      "memberIds": [
+        "sig_fa315682243b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-11-04T15:25:33Z",
+      "latestAt": "2026-11-04T15:25:33Z"
     },
     {
       "id": "clu_039198495926",
@@ -3982,6 +3999,57 @@
       "latestAt": "2026-11-01T18:53:46Z"
     },
     {
+      "id": "clu_6682deaf94c8",
+      "title": "This Month in Ladybird – October 2026",
+      "leadId": "sig_a377aac66fd2",
+      "memberIds": [
+        "sig_a377aac66fd2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-04T17:59:35Z",
+      "latestAt": "2026-11-04T17:59:35Z"
+    },
+    {
+      "id": "clu_d00c82c748c3",
+      "title": "Adding Window Functions to a Spreadsheet",
+      "leadId": "sig_fdd74105cae0",
+      "memberIds": [
+        "sig_fdd74105cae0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-04T15:21:12Z",
+      "latestAt": "2026-11-04T15:21:12Z"
+    },
+    {
+      "id": "clu_f2c601a34006",
+      "title": "Mocktastic: A Meshtastic Node on Arduino",
+      "leadId": "sig_dced5fd7ea4d",
+      "memberIds": [
+        "sig_dced5fd7ea4d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-04T13:51:52Z",
+      "latestAt": "2026-11-04T13:51:52Z"
+    },
+    {
       "id": "clu_de50875a7bce",
       "title": "Milkman – The Better Alternative to Postman",
       "leadId": "sig_c31ccc00d9f0",
@@ -4028,7 +4096,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T14:54:30Z",
       "latestAt": "2026-11-03T14:54:30Z"
     },
@@ -4101,55 +4169,21 @@
       "latestAt": "2026-11-01T20:48:04Z"
     },
     {
-      "id": "clu_a2f45198436c",
-      "title": "OTape",
-      "leadId": "sig_dc54ff713ecc",
+      "id": "clu_aa104f483c3f",
+      "title": "A New Go API for JSON",
+      "leadId": "sig_aed4d9c60c01",
       "memberIds": [
-        "sig_dc54ff713ecc"
+        "sig_aed4d9c60c01"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T02:18:46Z",
-      "latestAt": "2026-11-01T02:18:46Z"
-    },
-    {
-      "id": "clu_0ef4abe31b80",
-      "title": "Show HN: BBRouter – Ben Eater's 8-bit computer, simulated on 3D breadboards",
-      "leadId": "sig_2b639ec43620",
-      "memberIds": [
-        "sig_2b639ec43620"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T00:10:30Z",
-      "latestAt": "2026-11-01T00:10:30Z"
-    },
-    {
-      "id": "clu_05450b3df244",
-      "title": "When electric cars were for women",
-      "leadId": "sig_062f94d6c1c8",
-      "memberIds": [
-        "sig_062f94d6c1c8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-10-31T23:08:12Z",
-      "latestAt": "2026-10-31T23:08:12Z"
+      "importance": 0.27,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-04T17:52:11Z",
+      "latestAt": "2026-11-04T17:52:11Z"
     },
     {
       "id": "clu_be17db00e5d6",
@@ -4215,7 +4249,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-02T01:35:02Z",
       "latestAt": "2026-11-02T01:35:02Z"
     },
@@ -4235,23 +4269,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-02T01:11:19Z",
       "latestAt": "2026-11-02T01:11:19Z"
-    },
-    {
-      "id": "clu_1e2eb16fcd2a",
-      "title": "The \"Moon Trees\"",
-      "leadId": "sig_35b0450d88dd",
-      "memberIds": [
-        "sig_35b0450d88dd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T13:20:23Z",
-      "latestAt": "2026-11-01T13:20:23Z"
     },
     {
       "id": "clu_116678b96471",
@@ -4368,7 +4385,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-01T18:51:29Z",
       "latestAt": "2026-11-01T18:51:29Z"
     },
@@ -4439,23 +4456,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-11-03T17:46:58Z",
       "latestAt": "2026-11-03T17:46:58Z"
-    },
-    {
-      "id": "clu_2ea244b40f55",
-      "title": "Pi Is the Last Harness",
-      "leadId": "sig_d0d61c0d8c2d",
-      "memberIds": [
-        "sig_d0d61c0d8c2d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-01T14:27:29Z",
-      "latestAt": "2026-11-01T14:27:29Z"
     }
   ]
 }
