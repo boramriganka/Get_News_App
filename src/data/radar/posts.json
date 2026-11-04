@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-11-04T20:30:39.100Z",
+  "updatedAt": "2026-11-04T22:34:56.622Z",
   "items": [
+    {
+      "id": "post_a843082c8922",
+      "type": "signal",
+      "title": "Adversarial Speculative Reasoning Improves Long Horizon Agents",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Adversarial Speculative Reasoning Improves Long Horizon Agents",
+          "url": "https://arxiv.org/abs/2611.05345v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Adversarial Speculative Reasoning Improves Long Horizon Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Adversarial Speculative Reasoning Improves Long Horizon Agents",
+              "url": "https://arxiv.org/abs/2611.05345v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f5cda0540f82",
+      "createdAt": "2026-11-04T22:34:56.621Z",
+      "publishedAt": "2026-11-04T22:34:56.621Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_da75e694e6e5",
+      "type": "signal",
+      "title": "Weight-space programming for auditing clinical decision networks",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Weight-space programming for auditing clinical decision networks",
+          "url": "https://arxiv.org/abs/2611.05341v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Weight-space programming for auditing clinical decision networks”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Weight-space programming for auditing clinical decision networks",
+              "url": "https://arxiv.org/abs/2611.05341v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_644f350f5b36",
+      "createdAt": "2026-11-04T22:34:56.621Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"clinical\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_9712b8d8329a",
+      "type": "signal",
+      "title": "Reading Why: Born-Measured Attention with Exact Word Evidence on Light and Qubits",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Reading Why: Born-Measured Attention with Exact Word Evidence on Light and Qubits",
+          "url": "https://arxiv.org/abs/2611.05355v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Reading Why: Born-Measured Attention with Exact Word Evidence on Light and Qubits”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Reading Why: Born-Measured Attention with Exact Word Evidence on Light and Qubits",
+              "url": "https://arxiv.org/abs/2611.05355v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bdf0e68ffe46",
+      "createdAt": "2026-11-04T22:34:56.616Z",
+      "publishedAt": "2026-11-04T22:34:56.618Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8bbcfbbc81f3",
       "type": "briefing",
@@ -7242,189 +7409,6 @@
       "clusterId": "clu_da259b36f394",
       "createdAt": "2026-10-25T05:59:35.109Z",
       "publishedAt": "2026-10-25T05:59:35.110Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7fa518ae1e45",
-      "type": "signal",
-      "title": "France needs to read my paper",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "France needs to read my paper",
-          "url": "https://wilsoniumite.com/2026/10/23/france-needs-to-read-my-paper",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: France needs to read my paper",
-          "url": "https://news.ycombinator.com/item?id=50206586",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “France needs to read my paper”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "France needs to read my paper",
-              "url": "https://wilsoniumite.com/2026/10/23/france-needs-to-read-my-paper",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: France needs to read my paper",
-              "url": "https://news.ycombinator.com/item?id=50206586",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_677747af7cbe",
-      "createdAt": "2026-10-25T01:04:48.325Z",
-      "publishedAt": "2026-10-25T01:04:48.327Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_676a45cc4c4b",
-      "type": "signal",
-      "title": "Argus – a free, open-source agentic security operations platform – MIT",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Argus – a free, open-source agentic security operations platform – MIT",
-          "url": "https://thomasunise.com/argus",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Argus – a free, open-source agentic security operations platform – MIT",
-          "url": "https://news.ycombinator.com/item?id=50225748",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Argus – a free, open-source agentic security operations platform – MIT”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Argus – a free, open-source agentic security operations platform – MIT",
-              "url": "https://thomasunise.com/argus",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Argus – a free, open-source agentic security operations platform – MIT",
-              "url": "https://news.ycombinator.com/item?id=50225748",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_264cf55b2af6",
-      "createdAt": "2026-10-25T01:04:48.321Z",
-      "publishedAt": "2026-10-25T01:04:48.322Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2f0a774897a4",
-      "type": "signal",
-      "title": "Can we replace a $150k Looker with a bucket of HTML files?",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "Can we replace a $150k Looker with a bucket of HTML files?",
-          "url": "https://david.lequin.dev/blog/bi-software-is-dead",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Can we replace a $150k Looker with a bucket of HTML files?",
-          "url": "https://news.ycombinator.com/item?id=50212320",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Can we replace a $150k Looker with a bucket of HTML files?”. The radar grouped this as a single-source story from Hacker News on the Web platform beat. It is drawing attention on Hacker News (100 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check Baseline/interop status before shipping reliance on the new capability."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Can we replace a $150k Looker with a bucket of HTML files?",
-              "url": "https://david.lequin.dev/blog/bi-software-is-dead",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Can we replace a $150k Looker with a bucket of HTML files?",
-              "url": "https://news.ycombinator.com/item?id=50212320",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2e8ab584bf26",
-      "createdAt": "2026-10-24T23:06:57.494Z",
-      "publishedAt": "2026-10-24T23:06:57.494Z",
       "autoPublished": true
     }
   ]
