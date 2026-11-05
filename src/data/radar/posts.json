@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-11-05T20:36:56.779Z",
+  "updatedAt": "2026-11-05T20:47:40.419Z",
   "items": [
+    {
+      "id": "post_dcfedcfda354",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-05",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.3.4",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.4",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Vite v8.3.6",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.6",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Vue v3.5.45",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.5.45",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Vite plugin-legacy@8.2.4",
+          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.4",
+          "source": "Vite releases"
+        },
+        {
+          "title": "MCP Explained",
+          "url": "https://mcp-explained.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT-6 Astra covertly underperforms on safety research",
+          "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "typescript",
+        "browser",
+        "design-systems",
+        "vue",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 27 signals from 3 sources in the last 24 hours. The strongest activity sits on the Developer productivity, Design systems, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite create-vite@9.3.4 — 1 source, importance 0.95, on the Developer productivity, TypeScript beat.",
+            "Vite v8.3.6 — 1 source, importance 0.95, on the Developer productivity, Browser internals beat.",
+            "Vue v3.5.45 — 1 source, importance 0.79, on the Vue beat.",
+            "Vite plugin-legacy@8.2.4 — 1 source, importance 0.67, on the Developer productivity beat.",
+            "MCP Explained — 1 source, importance 0.62, on the AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.3.4",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.4",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Vite v8.3.6",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.6",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Vue v3.5.45",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.5.45",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Vite plugin-legacy@8.2.4",
+              "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.4",
+              "source": "Vite releases"
+            },
+            {
+              "title": "MCP Explained",
+              "url": "https://mcp-explained.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT-6 Astra covertly underperforms on safety research",
+              "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-05",
+      "createdAt": "2026-11-05T20:47:40.418Z",
+      "publishedAt": "2026-11-05T20:47:40.419Z",
+      "autoPublished": true
+    },
     {
       "id": "post_47aa720b3835",
       "type": "signal",
@@ -7190,122 +7307,6 @@
       "clusterId": "clu_245d9a269359",
       "createdAt": "2026-10-26T23:47:10.309Z",
       "publishedAt": "2026-10-26T23:47:10.310Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b2fd839961eb",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-10-26",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "PaperPilot – Zero-Cloud, Pure-Rust PDF Engine with WASM and MCP",
-          "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Removing Next.js Got My Blog to 100 on Every Lighthouse Category",
-          "url": "https://korindiehacker.bloffy.blog/en/removing-nextjs-got-my-blog-to-100-on-every-lighthouse-category",
-          "source": "Hacker News"
-        },
-        {
-          "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-          "url": "https://minimaxir.com/2026/10/cheap-llms",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Attention Is Not What You Need",
-          "url": "https://arxiv.org/abs/2512.19428",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Proc-CLI – An agent-friendly CLI tool for process and port management",
-          "url": "https://proc-cli.com/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Faster pnpm installs",
-          "url": "https://vercel.com/changelog/faster-pnpm-installs",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "browser",
-        "agents",
-        "react",
-        "performance",
-        "llm",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 31 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, Browser internals, React beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "PaperPilot – Zero-Cloud, Pure-Rust PDF Engine with WASM and MCP — 1 source, importance 0.82, on the Browser internals, AI agents beat.",
-            "Removing Next.js Got My Blog to 100 on Every Lighthouse Category — 1 source, importance 0.81, on the React, Frontend performance beat.",
-            "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why? — 1 source, importance 0.64, on the LLMs beat.",
-            "Attention Is Not What You Need — 1 source, importance 0.62, on the AI papers beat.",
-            "Show HN: Proc-CLI – An agent-friendly CLI tool for process and port management — 1 source, importance 0.56, on the AI agents beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "PaperPilot – Zero-Cloud, Pure-Rust PDF Engine with WASM and MCP",
-              "url": "https://github.com/KrushnaVardhanReddy/PaperPilot",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Removing Next.js Got My Blog to 100 on Every Lighthouse Category",
-              "url": "https://korindiehacker.bloffy.blog/en/removing-nextjs-got-my-blog-to-100-on-every-lighthouse-category",
-              "source": "Hacker News"
-            },
-            {
-              "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-              "url": "https://minimaxir.com/2026/10/cheap-llms",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Attention Is Not What You Need",
-              "url": "https://arxiv.org/abs/2512.19428",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Proc-CLI – An agent-friendly CLI tool for process and port management",
-              "url": "https://proc-cli.com/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Faster pnpm installs",
-              "url": "https://vercel.com/changelog/faster-pnpm-installs",
-              "source": "Vercel Blog"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Skim the linked notes against your component patterns and React version before adopting anything."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-10-26",
-      "createdAt": "2026-10-26T19:30:51.350Z",
-      "publishedAt": "2026-10-26T19:30:51.352Z",
       "autoPublished": true
     }
   ]
