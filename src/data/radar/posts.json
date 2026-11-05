@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-11-05T03:26:11.363Z",
+  "updatedAt": "2026-11-05T12:10:58.900Z",
   "items": [
+    {
+      "id": "post_a78e41cb0c45",
+      "type": "signal",
+      "title": "A Framework for Context Enrichment and Selective Robustness in LLM Social Agents",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "A Framework for Context Enrichment and Selective Robustness in LLM Social Agents",
+          "url": "https://arxiv.org/abs/2611.06914v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “A Framework for Context Enrichment and Selective Robustness in LLM Social Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "A Framework for Context Enrichment and Selective Robustness in LLM Social Agents",
+              "url": "https://arxiv.org/abs/2611.06914v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2ee183aa8e01",
+      "createdAt": "2026-11-05T12:10:58.900Z",
+      "publishedAt": "2026-11-05T12:10:58.900Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_10014d603b70",
+      "type": "signal",
+      "title": "Vite v8.3.6",
+      "dek": "Signal note · 1 source · importance 0.95 · generated draft",
+      "sources": [
+        {
+          "title": "Vite v8.3.6",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.6",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite v8.3.6”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals, Design systems beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Check the accessibility and theming implications before rolling into a shared component library."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.3.6",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.6",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f688cfd307ae",
+      "createdAt": "2026-11-05T12:10:58.899Z",
+      "publishedAt": "2026-11-05T12:10:58.900Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_f1f43e5024df",
+      "type": "signal",
+      "title": "Vite create-vite@9.3.4",
+      "dek": "Signal note · 1 source · importance 0.95 · generated draft",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.3.4",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.4",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite create-vite@9.3.4”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.3.4",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.3.4",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7451274d11d3",
+      "createdAt": "2026-11-05T12:10:58.894Z",
+      "publishedAt": "2026-11-05T12:10:58.896Z",
+      "autoPublished": true
+    },
     {
       "id": "post_07f743932f5c",
       "type": "signal",
@@ -7162,189 +7330,6 @@
       "clusterId": "clu_0d5b280aa8cb",
       "createdAt": "2026-10-26T12:49:07.088Z",
       "publishedAt": "2026-10-26T12:49:07.089Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d2b8d447c61e",
-      "type": "signal",
-      "title": "Attention Is Not What You Need",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Attention Is Not What You Need",
-          "url": "https://arxiv.org/abs/2512.19428",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Attention Is Not What You Need",
-          "url": "https://news.ycombinator.com/item?id=50237224",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Attention Is Not What You Need”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (10 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Attention Is Not What You Need",
-              "url": "https://arxiv.org/abs/2512.19428",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Attention Is Not What You Need",
-              "url": "https://news.ycombinator.com/item?id=50237224",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e68e26e9e7b0",
-      "createdAt": "2026-10-26T06:02:35.034Z",
-      "publishedAt": "2026-10-26T06:02:35.035Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7c13f1768670",
-      "type": "signal",
-      "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-          "url": "https://minimaxir.com/2026/10/cheap-llms",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-          "url": "https://news.ycombinator.com/item?id=50236102",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (45 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-              "url": "https://minimaxir.com/2026/10/cheap-llms",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: OpenAI and Anthropic cut their LLM prices by up to 80% within a few months. Why?",
-              "url": "https://news.ycombinator.com/item?id=50236102",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_479cfa038c2d",
-      "createdAt": "2026-10-26T00:11:19.802Z",
-      "publishedAt": "2026-10-26T00:11:19.802Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_efab635b796d",
-      "type": "signal",
-      "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-          "url": "https://lynchlab.net/llm-skin-cancer",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-          "url": "https://news.ycombinator.com/item?id=50233779",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (270 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-              "url": "https://lynchlab.net/llm-skin-cancer",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
-              "url": "https://news.ycombinator.com/item?id=50233779",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_35c92c7dd66b",
-      "createdAt": "2026-10-25T21:41:02.373Z",
-      "publishedAt": "2026-10-25T21:41:02.374Z",
       "autoPublished": true
     }
   ]
