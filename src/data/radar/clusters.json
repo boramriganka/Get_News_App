@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-05T07:01:57.778Z",
+  "updatedAt": "2026-11-05T15:36:56.580Z",
   "items": [
     {
       "id": "clu_7451274d11d3",
@@ -613,7 +613,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-03T04:31:43.000Z",
       "latestAt": "2026-11-03T04:31:43.000Z"
     },
@@ -693,7 +693,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T03:52:58.000Z",
       "latestAt": "2026-11-03T03:52:58.000Z"
     },
@@ -855,7 +855,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-02T18:56:43.000Z",
       "latestAt": "2026-11-02T18:56:43.000Z"
     },
@@ -916,7 +916,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-02T18:50:54.000Z",
       "latestAt": "2026-11-02T18:50:54.000Z"
     },
@@ -936,7 +936,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:41:02.000Z",
       "latestAt": "2026-11-02T18:41:02.000Z"
     },
@@ -976,7 +976,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:40:38.000Z",
       "latestAt": "2026-11-02T18:40:38.000Z"
     },
@@ -1016,7 +1016,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:32:43.000Z",
       "latestAt": "2026-11-02T18:32:43.000Z"
     },
@@ -1039,6 +1039,25 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-11-03T14:53:41Z",
       "latestAt": "2026-11-03T14:53:41Z"
+    },
+    {
+      "id": "clu_2d64d7bb11ab",
+      "title": "Vue v3.5.45",
+      "leadId": "sig_a22e0b157137",
+      "memberIds": [
+        "sig_a22e0b157137"
+      ],
+      "tags": [
+        "vue"
+      ],
+      "sources": [
+        "rel-vue"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-05T09:15:06.000Z",
+      "latestAt": "2026-11-05T09:15:06.000Z"
     },
     {
       "id": "clu_ad4090f517e2",
@@ -1075,28 +1094,9 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.82,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T20:09:00.000Z",
       "latestAt": "2026-11-02T20:09:00.000Z"
-    },
-    {
-      "id": "clu_7ee9beaa3003",
-      "title": "Vercel MCP now renders deployments as an interactive card",
-      "leadId": "sig_553410a0ec68",
-      "memberIds": [
-        "sig_553410a0ec68"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T17:05:00.000Z",
-      "latestAt": "2026-11-02T17:05:00.000Z"
     },
     {
       "id": "clu_6dd15503bfe3",
@@ -1911,7 +1911,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:52:26.000Z",
       "latestAt": "2026-11-02T18:52:26.000Z"
     },
@@ -2063,47 +2063,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:34:09.000Z",
       "latestAt": "2026-11-02T18:34:09.000Z"
-    },
-    {
-      "id": "clu_986baf53d40e",
-      "title": "Sonar-MoE: In-Backward Expert Updates for Memory-Efficient Mixture-of-Experts Training",
-      "leadId": "sig_930e7ad15f15",
-      "memberIds": [
-        "sig_930e7ad15f15"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T18:30:00.000Z",
-      "latestAt": "2026-11-02T18:30:00.000Z"
-    },
-    {
-      "id": "clu_abec540338f5",
-      "title": "NitiBench+: A Temporal Thai Legal Question Answering Benchmark Across 17 Domains",
-      "leadId": "sig_c19a020f9050",
-      "memberIds": [
-        "sig_c19a020f9050"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T18:28:39.000Z",
-      "latestAt": "2026-11-02T18:28:39.000Z"
     },
     {
       "id": "clu_3f10d9220d9f",
@@ -2123,6 +2085,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-05T05:42:26.000Z",
       "latestAt": "2026-11-05T05:42:26.000Z"
+    },
+    {
+      "id": "clu_4d1311611610",
+      "title": "Ask HN: What's your current AI agentic setup?",
+      "leadId": "sig_793baf0e5454",
+      "memberIds": [
+        "sig_793baf0e5454"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.66,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-04T14:37:22Z",
+      "latestAt": "2026-11-04T14:37:22Z"
     },
     {
       "id": "clu_7b7c270cd77f",
@@ -2176,7 +2157,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.64,
+      "importance": 0.65,
       "novelty": 0.91,
       "firstSeenAt": "2026-11-04T18:53:29Z",
       "latestAt": "2026-11-04T18:53:29Z"
@@ -2201,11 +2182,11 @@
       "latestAt": "2026-11-04T17:17:46Z"
     },
     {
-      "id": "clu_4d1311611610",
-      "title": "Ask HN: What's your current AI agentic setup?",
-      "leadId": "sig_793baf0e5454",
+      "id": "clu_7923174d4919",
+      "title": "MCP Explained",
+      "leadId": "sig_00fad6531e44",
       "memberIds": [
-        "sig_793baf0e5454"
+        "sig_00fad6531e44"
       ],
       "tags": [
         "agents"
@@ -2214,29 +2195,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.64,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-04T14:37:22Z",
-      "latestAt": "2026-11-04T14:37:22Z"
+      "importance": 0.62,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-05T14:08:35Z",
+      "latestAt": "2026-11-05T14:08:35Z"
     },
     {
-      "id": "clu_821a344cacbd",
-      "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-      "leadId": "sig_92e88048ec86",
+      "id": "clu_950c35ad7483",
+      "title": "GPT-6 Astra covertly underperforms on safety research",
+      "leadId": "sig_3c63b1bd263a",
       "memberIds": [
-        "sig_92e88048ec86"
+        "sig_3c63b1bd263a"
       ],
       "tags": [
-        "agents"
+        "llm"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.63,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-02T17:05:25Z",
-      "latestAt": "2026-11-02T17:05:25Z"
+      "importance": 0.62,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-05T07:44:30Z",
+      "latestAt": "2026-11-05T07:44:30Z"
     },
     {
       "id": "clu_a3b13c7f3262",
@@ -2253,7 +2234,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.81,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-04T17:31:53Z",
       "latestAt": "2026-11-04T17:31:53Z"
     },
@@ -2294,25 +2275,6 @@
       "novelty": 0.94,
       "firstSeenAt": "2026-11-03T21:39:05Z",
       "latestAt": "2026-11-03T21:39:05Z"
-    },
-    {
-      "id": "clu_90dd7dddf114",
-      "title": "Agentic backdoors via pretraining poisoning",
-      "leadId": "sig_c48ef4b6aa4d",
-      "memberIds": [
-        "sig_c48ef4b6aa4d"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T18:30:58Z",
-      "latestAt": "2026-11-02T18:30:58Z"
     },
     {
       "id": "clu_f54a44099235",
@@ -2366,7 +2328,7 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.52,
+      "importance": 0.55,
       "novelty": 1,
       "firstSeenAt": "2026-11-05T04:54:10Z",
       "latestAt": "2026-11-05T04:54:10Z"
@@ -2469,7 +2431,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T04:00:00.000Z",
       "latestAt": "2026-11-03T04:00:00.000Z"
     },
@@ -2503,7 +2465,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-03T00:00:00.000Z",
       "latestAt": "2026-11-03T00:00:00.000Z"
     },
@@ -2520,26 +2482,26 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T21:00:00.000Z",
       "latestAt": "2026-11-02T21:00:00.000Z"
     },
     {
-      "id": "clu_62283f0ef3e3",
-      "title": "Flags Explorer redesigned for easier override sharing",
-      "leadId": "sig_6fcdcf18234b",
+      "id": "clu_924a8e326391",
+      "title": "Sshole",
+      "leadId": "sig_6bf87826c575",
       "memberIds": [
-        "sig_6fcdcf18234b"
+        "sig_6bf87826c575"
       ],
       "tags": [],
       "sources": [
-        "vercel-blog"
+        "hn"
       ],
       "size": 1,
-      "importance": 0.43,
+      "importance": 0.36,
       "novelty": 1,
-      "firstSeenAt": "2026-11-02T16:58:00.000Z",
-      "latestAt": "2026-11-02T16:58:00.000Z"
+      "firstSeenAt": "2026-11-05T12:19:02Z",
+      "latestAt": "2026-11-05T12:19:02Z"
     },
     {
       "id": "clu_5d322de45f11",
@@ -2593,22 +2555,38 @@
       "latestAt": "2026-11-03T17:22:37Z"
     },
     {
-      "id": "clu_1b3708d92860",
-      "title": "Astra can read and write weights to improve Qwen",
-      "leadId": "sig_38c41eb0ed98",
+      "id": "clu_8d83c571d13c",
+      "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
+      "leadId": "sig_435a4449f912",
       "memberIds": [
-        "sig_38c41eb0ed98",
         "sig_435a4449f912"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
-      "size": 2,
+      "size": 1,
       "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T18:21:28Z",
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-03T12:21:17Z",
       "latestAt": "2026-11-03T12:21:17Z"
+    },
+    {
+      "id": "clu_5cd282e40471",
+      "title": "Kimi K3.1 Pro model weights are out",
+      "leadId": "sig_7838c87736f9",
+      "memberIds": [
+        "sig_7838c87736f9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-11-04T15:30:30Z",
+      "latestAt": "2026-11-04T15:30:30Z"
     },
     {
       "id": "clu_024a01ae787f",
@@ -2623,7 +2601,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.79,
+      "novelty": 0.81,
       "firstSeenAt": "2026-11-03T17:40:00Z",
       "latestAt": "2026-11-03T17:40:00Z"
     },
@@ -2662,21 +2640,55 @@
       "latestAt": "2026-11-02T18:39:38Z"
     },
     {
-      "id": "clu_8d8ed55abbba",
-      "title": "Show HN: Subvocal – Talk to your computer without making noise",
-      "leadId": "sig_a31b3b7224a8",
+      "id": "clu_a8bd99c3e928",
+      "title": "Introducing Images 2.6",
+      "leadId": "sig_0a437d67f2ef",
       "memberIds": [
-        "sig_a31b3b7224a8"
+        "sig_0a437d67f2ef"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-02T17:16:17Z",
-      "latestAt": "2026-11-02T17:16:17Z"
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-04T23:35:44Z",
+      "latestAt": "2026-11-04T23:35:44Z"
+    },
+    {
+      "id": "clu_c08035f176a5",
+      "title": "Local privilege escalation vulnerabilities in Linux",
+      "leadId": "sig_a4f4c423c542",
+      "memberIds": [
+        "sig_a4f4c423c542"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-04T23:33:14Z",
+      "latestAt": "2026-11-04T23:33:14Z"
+    },
+    {
+      "id": "clu_aa104f483c3f",
+      "title": "A New Go API for JSON",
+      "leadId": "sig_aed4d9c60c01",
+      "memberIds": [
+        "sig_aed4d9c60c01"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-04T17:52:11Z",
+      "latestAt": "2026-11-04T17:52:11Z"
     },
     {
       "id": "clu_2b96c78b60df",
@@ -2694,23 +2706,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-11-04T15:38:34Z",
       "latestAt": "2026-11-04T15:38:34Z"
-    },
-    {
-      "id": "clu_5cd282e40471",
-      "title": "Kimi K3.1 Pro model weights are out",
-      "leadId": "sig_7838c87736f9",
-      "memberIds": [
-        "sig_7838c87736f9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-11-04T15:30:30Z",
-      "latestAt": "2026-11-04T15:30:30Z"
     },
     {
       "id": "clu_d98a2c86fedb",
@@ -2844,7 +2839,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.87,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-03T01:18:09Z",
       "latestAt": "2026-11-03T01:18:09Z"
     },
@@ -2866,28 +2861,11 @@
       "latestAt": "2026-11-02T22:30:47Z"
     },
     {
-      "id": "clu_a8bd99c3e928",
-      "title": "Introducing Images 2.6",
-      "leadId": "sig_0a437d67f2ef",
+      "id": "clu_6fde80cdc9e0",
+      "title": "Starfall – Affordable, routine access to microgravity",
+      "leadId": "sig_f630e990dbf0",
       "memberIds": [
-        "sig_0a437d67f2ef"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T23:35:44Z",
-      "latestAt": "2026-11-04T23:35:44Z"
-    },
-    {
-      "id": "clu_c08035f176a5",
-      "title": "Local privilege escalation vulnerabilities in Linux",
-      "leadId": "sig_a4f4c423c542",
-      "memberIds": [
-        "sig_a4f4c423c542"
+        "sig_f630e990dbf0"
       ],
       "tags": [],
       "sources": [
@@ -2896,8 +2874,8 @@
       "size": 1,
       "importance": 0.33,
       "novelty": 0.92,
-      "firstSeenAt": "2026-11-04T23:33:14Z",
-      "latestAt": "2026-11-04T23:33:14Z"
+      "firstSeenAt": "2026-11-05T00:18:18Z",
+      "latestAt": "2026-11-05T00:18:18Z"
     },
     {
       "id": "clu_dce9c06ee09a",
@@ -2915,23 +2893,6 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-11-04T19:50:23Z",
       "latestAt": "2026-11-04T19:50:23Z"
-    },
-    {
-      "id": "clu_aa104f483c3f",
-      "title": "A New Go API for JSON",
-      "leadId": "sig_aed4d9c60c01",
-      "memberIds": [
-        "sig_aed4d9c60c01"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-04T17:52:11Z",
-      "latestAt": "2026-11-04T17:52:11Z"
     },
     {
       "id": "clu_101ff936930e",
@@ -3082,7 +3043,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.87,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-03T01:53:34Z",
       "latestAt": "2026-11-03T01:53:34Z"
     },
@@ -3121,45 +3082,11 @@
       "latestAt": "2026-11-02T23:47:56Z"
     },
     {
-      "id": "clu_ee226e111b51",
-      "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
-      "leadId": "sig_50f64d3e7875",
+      "id": "clu_f69cad251335",
+      "title": "Awesome repositories are no longer awesome",
+      "leadId": "sig_cc4720a64eb6",
       "memberIds": [
-        "sig_50f64d3e7875"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T17:47:40Z",
-      "latestAt": "2026-11-02T17:47:40Z"
-    },
-    {
-      "id": "clu_ab3ea0377c4f",
-      "title": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
-      "leadId": "sig_b997047b8551",
-      "memberIds": [
-        "sig_b997047b8551"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T16:40:29Z",
-      "latestAt": "2026-11-02T16:40:29Z"
-    },
-    {
-      "id": "clu_6fde80cdc9e0",
-      "title": "Starfall – Affordable, routine access to microgravity",
-      "leadId": "sig_f630e990dbf0",
-      "memberIds": [
-        "sig_f630e990dbf0"
+        "sig_cc4720a64eb6"
       ],
       "tags": [],
       "sources": [
@@ -3167,9 +3094,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-05T00:18:18Z",
-      "latestAt": "2026-11-05T00:18:18Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-05T11:16:51Z",
+      "latestAt": "2026-11-05T11:16:51Z"
     },
     {
       "id": "clu_c2a3df274a6b",
@@ -3354,16 +3281,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-02T18:54:44Z",
       "latestAt": "2026-11-02T18:54:44Z"
     },
     {
-      "id": "clu_8433ea067ec7",
-      "title": "Let Me Ch...",
-      "leadId": "sig_33b5d580d5e7",
+      "id": "clu_40b0ec238d3e",
+      "title": "Spreading Liquid with Three.js",
+      "leadId": "sig_aa996148ed61",
       "memberIds": [
-        "sig_33b5d580d5e7"
+        "sig_aa996148ed61"
       ],
       "tags": [],
       "sources": [
@@ -3372,25 +3299,59 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-11-02T17:33:20Z",
-      "latestAt": "2026-11-02T17:33:20Z"
+      "firstSeenAt": "2026-11-02T18:45:54Z",
+      "latestAt": "2026-11-02T18:45:54Z"
     },
     {
-      "id": "clu_b5064eb064e0",
-      "title": "Polyend releases the Tracker firmware source code",
-      "leadId": "sig_4b0af90dd566",
+      "id": "clu_d06bbae3318e",
+      "title": "OpenSSH 10.6p2 Critical workaround for alpine without PAM",
+      "leadId": "sig_b3a5f02cf741",
       "memberIds": [
-        "sig_4b0af90dd566"
+        "sig_b3a5f02cf741"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T17:20:13Z",
-      "latestAt": "2026-11-02T17:20:13Z"
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-05T11:40:30Z",
+      "latestAt": "2026-11-05T11:40:30Z"
+    },
+    {
+      "id": "clu_37e6c7d5851d",
+      "title": "Baidu released ERNIE 5.5 Flash Base",
+      "leadId": "sig_bc3eb0974c00",
+      "memberIds": [
+        "sig_bc3eb0974c00"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-05T09:29:12Z",
+      "latestAt": "2026-11-05T09:29:12Z"
+    },
+    {
+      "id": "clu_f22f42889483",
+      "title": "Being a kid making games in the early 2000s",
+      "leadId": "sig_14b8c9351c27",
+      "memberIds": [
+        "sig_14b8c9351c27"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-05T05:53:53Z",
+      "latestAt": "2026-11-05T05:53:53Z"
     },
     {
       "id": "clu_5f1478a65755",
@@ -3478,6 +3439,23 @@
       "latestAt": "2026-11-04T15:04:14Z"
     },
     {
+      "id": "clu_cb13a98f53cf",
+      "title": "So my ISP was hijacking my DNS",
+      "leadId": "sig_0885a77fff2e",
+      "memberIds": [
+        "sig_0885a77fff2e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-04T12:51:51Z",
+      "latestAt": "2026-11-04T12:51:51Z"
+    },
+    {
       "id": "clu_a14e7e394cd7",
       "title": "Giant Canyon on Mars Is Still Tectonically Active Today",
       "leadId": "sig_dd6ec5aeda80",
@@ -3541,7 +3519,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-03T07:36:47Z",
       "latestAt": "2026-11-03T07:36:47Z"
     },
@@ -3575,43 +3553,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-02T19:18:46Z",
       "latestAt": "2026-11-02T19:18:46Z"
     },
     {
-      "id": "clu_79248f5b8e93",
-      "title": "Sneaking into the auditorium for the Windows 2000 launch rehearsal",
-      "leadId": "sig_de608f46589b",
+      "id": "clu_181beee66ece",
+      "title": "Alpine Linux Security advisory: OpenSSH-server password authentication bypass",
+      "leadId": "sig_e3dbdc4dd3bd",
       "memberIds": [
-        "sig_de608f46589b"
+        "sig_e3dbdc4dd3bd"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-02T18:12:48Z",
-      "latestAt": "2026-11-02T18:12:48Z"
-    },
-    {
-      "id": "clu_ec0e1d9ec141",
-      "title": "My Favourite Laptop",
-      "leadId": "sig_221a259f7d7f",
-      "memberIds": [
-        "sig_221a259f7d7f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T16:59:57Z",
-      "latestAt": "2026-11-02T16:59:57Z"
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-05T14:44:20Z",
+      "latestAt": "2026-11-05T14:44:20Z"
     },
     {
       "id": "clu_81425ede8486",
@@ -3762,7 +3723,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T17:00:53Z",
       "latestAt": "2026-11-03T17:00:53Z"
     },
@@ -3799,6 +3760,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-03T15:17:07Z",
       "latestAt": "2026-11-03T15:17:07Z"
+    },
+    {
+      "id": "clu_cfa11a711af8",
+      "title": "TextEdit vs. Pages",
+      "leadId": "sig_800f570ca91d",
+      "memberIds": [
+        "sig_800f570ca91d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-03T15:00:09Z",
+      "latestAt": "2026-11-03T15:00:09Z"
     },
     {
       "id": "clu_466fc1ff5a8b",
@@ -3847,7 +3825,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T00:09:36Z",
       "latestAt": "2026-11-03T00:09:36Z"
     },
@@ -3869,38 +3847,72 @@
       "latestAt": "2026-11-02T21:42:25Z"
     },
     {
-      "id": "clu_210f58c1b2e6",
-      "title": "Skill to Create Product Videos",
-      "leadId": "sig_b2806e00753f",
+      "id": "clu_a889d4190749",
+      "title": "Image of Our Satellite-Choked Night Skies",
+      "leadId": "sig_95c06e8788f4",
       "memberIds": [
-        "sig_b2806e00753f"
+        "sig_95c06e8788f4"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T18:10:39Z",
-      "latestAt": "2026-11-02T18:10:39Z"
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-05T14:49:07Z",
+      "latestAt": "2026-11-05T14:49:07Z"
     },
     {
-      "id": "clu_eb8a96c35dbb",
-      "title": "Bitmovin (YC S15) Is Hiring Technical Graduates in Denver (Engineering/CS Focus)",
-      "leadId": "sig_b9a476682a23",
+      "id": "clu_72d16e6fb452",
+      "title": "I wish tech companies knew more about me",
+      "leadId": "sig_4a709fe9d521",
       "memberIds": [
-        "sig_b9a476682a23"
+        "sig_4a709fe9d521"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-05T13:40:52Z",
+      "latestAt": "2026-11-05T13:40:52Z"
+    },
+    {
+      "id": "clu_51ab924a9e9b",
+      "title": "Download your favourite YouTube videos",
+      "leadId": "sig_2e08059cfa90",
+      "memberIds": [
+        "sig_2e08059cfa90"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-05T13:00:11Z",
+      "latestAt": "2026-11-05T13:00:11Z"
+    },
+    {
+      "id": "clu_8ea8d401d5e1",
+      "title": "Obscure audio codec is a perfect fit for the N64",
+      "leadId": "sig_56e817ac2ab8",
+      "memberIds": [
+        "sig_56e817ac2ab8"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-11-02T17:00:41Z",
-      "latestAt": "2026-11-02T17:00:41Z"
+      "firstSeenAt": "2026-11-05T12:51:48Z",
+      "latestAt": "2026-11-05T12:51:48Z"
     },
     {
       "id": "clu_02748a29b536",
@@ -4017,7 +4029,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.85,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-03T15:41:52Z",
       "latestAt": "2026-11-03T15:41:52Z"
     },
@@ -4068,7 +4080,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.87,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-03T03:10:04Z",
       "latestAt": "2026-11-03T03:10:04Z"
     },
@@ -4102,26 +4114,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-02T19:36:37Z",
       "latestAt": "2026-11-02T19:36:37Z"
-    },
-    {
-      "id": "clu_40b0ec238d3e",
-      "title": "Spreading Liquid with Three.js",
-      "leadId": "sig_aa996148ed61",
-      "memberIds": [
-        "sig_aa996148ed61"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-02T18:45:54Z",
-      "latestAt": "2026-11-02T18:45:54Z"
     },
     {
       "id": "clu_5f5065db596f",
@@ -4139,6 +4134,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-02T18:42:04Z",
       "latestAt": "2026-11-02T18:42:04Z"
+    },
+    {
+      "id": "clu_5b8876464dad",
+      "title": "September in Servo: <progress>, rounded rectangles, and more",
+      "leadId": "sig_7737a93a3e2a",
+      "memberIds": [
+        "sig_7737a93a3e2a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-05T14:34:18Z",
+      "latestAt": "2026-11-05T14:34:18Z"
+    },
+    {
+      "id": "clu_4fc5c66e647d",
+      "title": "Vivaldi 8.3 for Desktop: make bad ads sad",
+      "leadId": "sig_30407ea4e6de",
+      "memberIds": [
+        "sig_30407ea4e6de"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-05T12:39:12Z",
+      "latestAt": "2026-11-05T12:39:12Z"
     },
     {
       "id": "clu_522fb41ba4e8",
@@ -4207,23 +4236,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-11-04T13:51:52Z",
       "latestAt": "2026-11-04T13:51:52Z"
-    },
-    {
-      "id": "clu_cb13a98f53cf",
-      "title": "So my ISP was hijacking my DNS",
-      "leadId": "sig_0885a77fff2e",
-      "memberIds": [
-        "sig_0885a77fff2e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-04T12:51:51Z",
-      "latestAt": "2026-11-04T12:51:51Z"
     },
     {
       "id": "clu_de50875a7bce",
@@ -4396,23 +4408,6 @@
       "latestAt": "2026-11-04T09:57:43Z"
     },
     {
-      "id": "clu_85a4b7221ce2",
-      "title": "Making Peace with the Projective Plane",
-      "leadId": "sig_980cbe08fd21",
-      "memberIds": [
-        "sig_980cbe08fd21"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-02T17:47:59Z",
-      "latestAt": "2026-11-02T17:47:59Z"
-    },
-    {
       "id": "clu_6a81af7e935b",
       "title": "Altera Announces Agilex 2X, a Complete FPGA and SoC Portfolio",
       "leadId": "sig_bce0e1e1b695",
@@ -4498,6 +4493,23 @@
       "latestAt": "2026-11-02T22:30:13Z"
     },
     {
+      "id": "clu_c6765574e76e",
+      "title": "From 25M instructions to one faulty skip: fault analysis of a secure boot",
+      "leadId": "sig_5fa3bb59007c",
+      "memberIds": [
+        "sig_5fa3bb59007c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-04T14:20:31Z",
+      "latestAt": "2026-11-04T14:20:31Z"
+    },
+    {
       "id": "clu_6ec1face2373",
       "title": "The Pnyx and the Agora (2016)",
       "leadId": "sig_3a737052cd8f",
@@ -4544,7 +4556,7 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-03T17:46:58Z",
       "latestAt": "2026-11-03T17:46:58Z"
     }
