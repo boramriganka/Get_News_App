@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-06T16:50:18.676Z",
+  "updatedAt": "2026-11-06T21:59:29.817Z",
   "items": [
     {
       "id": "clu_7451274d11d3",
@@ -120,7 +120,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-05T18:27:20.000Z",
       "latestAt": "2026-11-05T18:27:20.000Z"
     },
@@ -347,7 +347,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:15:08.000Z",
       "latestAt": "2026-11-04T18:15:08.000Z"
     },
@@ -430,7 +430,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:05:17.000Z",
       "latestAt": "2026-11-04T18:05:17.000Z"
     },
@@ -593,7 +593,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T18:45:23.000Z",
       "latestAt": "2026-11-03T18:45:23.000Z"
     },
@@ -635,7 +635,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 0.95,
       "firstSeenAt": "2026-11-03T18:25:14.000Z",
       "latestAt": "2026-11-03T18:25:14.000Z"
     },
@@ -681,67 +681,6 @@
       "latestAt": "2026-11-03T18:19:55.000Z"
     },
     {
-      "id": "clu_129bf7d011c7",
-      "title": "LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers",
-      "leadId": "sig_fd7b97dfc1ae",
-      "memberIds": [
-        "sig_fd7b97dfc1ae"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T18:16:29.000Z",
-      "latestAt": "2026-11-03T18:16:29.000Z"
-    },
-    {
-      "id": "clu_f7ec50ea48ea",
-      "title": "False Reassurance in LLM Severe-Weather Guidance: A Replayable Evaluation Against Real NWS Alerts",
-      "leadId": "sig_bd62bee96fac",
-      "memberIds": [
-        "sig_bd62bee96fac"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-11-03T18:04:53.000Z",
-      "latestAt": "2026-11-03T18:04:53.000Z"
-    },
-    {
-      "id": "clu_f2e91d2655d7",
-      "title": "Knowingly Wrong: Training LLMs Against Their Own Beliefs can Induce Misalignment",
-      "leadId": "sig_a7057892d3c8",
-      "memberIds": [
-        "sig_a7057892d3c8"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-11-03T18:02:21.000Z",
-      "latestAt": "2026-11-03T18:02:21.000Z"
-    },
-    {
       "id": "clu_1e89674a239b",
       "title": "Claude Code sends your email address to websites",
       "leadId": "sig_3b58ffb304e7",
@@ -777,7 +716,7 @@
       ],
       "size": 1,
       "importance": 0.79,
-      "novelty": 0.85,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-05T15:54:41Z",
       "latestAt": "2026-11-05T15:54:41Z"
     },
@@ -799,6 +738,26 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-05T09:15:06.000Z",
       "latestAt": "2026-11-05T09:15:06.000Z"
+    },
+    {
+      "id": "clu_125a7472fbbc",
+      "title": "SketchAgentBench – evaluate LLMs on 3D spatial reasoning",
+      "leadId": "sig_46db23cc1210",
+      "memberIds": [
+        "sig_46db23cc1210"
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.76,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-06T20:28:24Z",
+      "latestAt": "2026-11-06T20:28:24Z"
     },
     {
       "id": "clu_b1c7174d5381",
@@ -838,6 +797,25 @@
       "novelty": 0.77,
       "firstSeenAt": "2026-11-04T20:31:30Z",
       "latestAt": "2026-11-04T20:31:30Z"
+    },
+    {
+      "id": "clu_9098f27536bd",
+      "title": "Vercel Tracing is now generally available",
+      "leadId": "sig_05a03358226b",
+      "memberIds": [
+        "sig_05a03358226b"
+      ],
+      "tags": [
+        "react"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-06T17:00:00.000Z",
+      "latestAt": "2026-11-06T17:00:00.000Z"
     },
     {
       "id": "clu_e38c1ab31182",
@@ -989,7 +967,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T18:47:05.000Z",
       "latestAt": "2026-11-05T18:47:05.000Z"
     },
@@ -1046,7 +1024,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-05T18:30:54.000Z",
       "latestAt": "2026-11-05T18:30:54.000Z"
     },
@@ -1122,7 +1100,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T18:15:42.000Z",
       "latestAt": "2026-11-05T18:15:42.000Z"
     },
@@ -1293,7 +1271,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-04T18:41:40.000Z",
       "latestAt": "2026-11-04T18:41:40.000Z"
     },
@@ -1407,7 +1385,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T18:59:56.000Z",
       "latestAt": "2026-11-03T18:59:56.000Z"
     },
@@ -1564,101 +1542,6 @@
       "latestAt": "2026-11-03T18:28:04.000Z"
     },
     {
-      "id": "clu_5f5c41b0b941",
-      "title": "$Φ$asmaNet: A Staged Spectral Token-Refinement Architecture for Fast Gravitational-Wave Signal-to-Noise Ratio Prediction",
-      "leadId": "sig_cdfe17db6165",
-      "memberIds": [
-        "sig_cdfe17db6165"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T18:19:11.000Z",
-      "latestAt": "2026-11-03T18:19:11.000Z"
-    },
-    {
-      "id": "clu_55a0ec7159e2",
-      "title": "You don't need long context",
-      "leadId": "sig_54c4481d2144",
-      "memberIds": [
-        "sig_54c4481d2144"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T18:17:23.000Z",
-      "latestAt": "2026-11-03T18:17:23.000Z"
-    },
-    {
-      "id": "clu_6cf30bb60a64",
-      "title": "Universal Hardness From Masking Channels",
-      "leadId": "sig_a27bb87ddc33",
-      "memberIds": [
-        "sig_a27bb87ddc33"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T18:08:38.000Z",
-      "latestAt": "2026-11-03T18:08:38.000Z"
-    },
-    {
-      "id": "clu_971d681a1bf6",
-      "title": "GSBR: Geometric Support Behavior Regularization for Online RL",
-      "leadId": "sig_9e0cb5999104",
-      "memberIds": [
-        "sig_9e0cb5999104"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T18:08:32.000Z",
-      "latestAt": "2026-11-03T18:08:32.000Z"
-    },
-    {
-      "id": "clu_8f7e5f37ec71",
-      "title": "Personas Are Not People: Identity as State, Not Attribute",
-      "leadId": "sig_de7a6c9a4cb9",
-      "memberIds": [
-        "sig_de7a6c9a4cb9"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T18:07:27.000Z",
-      "latestAt": "2026-11-03T18:07:27.000Z"
-    },
-    {
       "id": "clu_3f10d9220d9f",
       "title": "Vite plugin-legacy@8.2.4",
       "leadId": "sig_5f1aeb9a7b1c",
@@ -1692,7 +1575,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-04T14:37:22Z",
       "latestAt": "2026-11-04T14:37:22Z"
     },
@@ -1882,9 +1765,28 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.87,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-03T21:20:03Z",
       "latestAt": "2026-11-03T21:20:03Z"
+    },
+    {
+      "id": "clu_8c5b4fa3b580",
+      "title": "Memorilla: Latent Semantic Memory for LLMs",
+      "leadId": "sig_e086e2a5c605",
+      "memberIds": [
+        "sig_e086e2a5c605"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-06T18:03:33Z",
+      "latestAt": "2026-11-06T18:03:33Z"
     },
     {
       "id": "clu_66eab8d83436",
@@ -1901,7 +1803,7 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T15:51:57Z",
       "latestAt": "2026-11-05T15:51:57Z"
     },
@@ -1939,7 +1841,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-06T09:13:30Z",
       "latestAt": "2026-11-06T09:13:30Z"
     },
@@ -1961,6 +1863,44 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-11-04T15:30:57Z",
       "latestAt": "2026-11-04T15:30:57Z"
+    },
+    {
+      "id": "clu_c9b3d9a65957",
+      "title": "Show HN: Agents infer Lego mechanisms from sources, then animate them",
+      "leadId": "sig_add023bd2085",
+      "memberIds": [
+        "sig_add023bd2085"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-06T19:41:20Z",
+      "latestAt": "2026-11-06T19:41:20Z"
+    },
+    {
+      "id": "clu_d9940595487d",
+      "title": "How octopuses squeeze through too small gaps",
+      "leadId": "sig_689a4efd55c5",
+      "memberIds": [
+        "sig_689a4efd55c5"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-06T13:57:20Z",
+      "latestAt": "2026-11-06T13:57:20Z"
     },
     {
       "id": "clu_e9038f291aa4",
@@ -2001,6 +1941,23 @@
       "latestAt": "2026-11-05T04:54:10Z"
     },
     {
+      "id": "clu_3bc3f7ed801d",
+      "title": "Vercel CLI can now set new projects to expire",
+      "leadId": "sig_fc7161ee6b40",
+      "memberIds": [
+        "sig_fc7161ee6b40"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-06T18:00:00.000Z",
+      "latestAt": "2026-11-06T18:00:00.000Z"
+    },
+    {
       "id": "clu_cd5f7ddd8354",
       "title": "Token Pass credit now applies automatically across AI Gateway",
       "leadId": "sig_1564a9d4f10d",
@@ -2013,9 +1970,26 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.85,
+      "novelty": 0.82,
       "firstSeenAt": "2026-11-06T03:00:00.000Z",
       "latestAt": "2026-11-06T03:00:00.000Z"
+    },
+    {
+      "id": "clu_e71beb74ac50",
+      "title": "Ampersand from Humans& now available on AI Gateway",
+      "leadId": "sig_c1198ca2bc5d",
+      "memberIds": [
+        "sig_c1198ca2bc5d"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-11-06T00:00:00.000Z",
+      "latestAt": "2026-11-06T00:00:00.000Z"
     },
     {
       "id": "clu_38abd39b0fa5",
@@ -2031,7 +2005,7 @@
       ],
       "size": 2,
       "importance": 0.43,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T20:00:00.000Z",
       "latestAt": "2026-11-05T17:00:00.000Z"
     },
@@ -2104,23 +2078,6 @@
       "latestAt": "2026-11-04T13:00:00.000Z"
     },
     {
-      "id": "clu_147a73d7d2e1",
-      "title": "Vercel CI no longer requires a linked Vercel project",
-      "leadId": "sig_52e9b971e813",
-      "memberIds": [
-        "sig_52e9b971e813"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T18:00:00.000Z",
-      "latestAt": "2026-11-03T18:00:00.000Z"
-    },
-    {
       "id": "clu_924a8e326391",
       "title": "Sshole",
       "leadId": "sig_6bf87826c575",
@@ -2172,21 +2129,21 @@
       "latestAt": "2026-11-04T11:52:17Z"
     },
     {
-      "id": "clu_c0be4ac4dcc8",
-      "title": "Postman silently auto-installs AI plugins and attempts to share all API data",
-      "leadId": "sig_da9a5824109f",
+      "id": "clu_44e5f3729d37",
+      "title": "Tesla to wind down Cybertruck production",
+      "leadId": "sig_119dda2f4fb7",
       "memberIds": [
-        "sig_da9a5824109f"
+        "sig_119dda2f4fb7"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
+      "importance": 0.35,
       "novelty": 1,
-      "firstSeenAt": "2026-11-03T17:22:37Z",
-      "latestAt": "2026-11-03T17:22:37Z"
+      "firstSeenAt": "2026-11-06T12:13:51Z",
+      "latestAt": "2026-11-06T12:13:51Z"
     },
     {
       "id": "clu_54ca030c25d7",
@@ -2252,7 +2209,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T20:03:34Z",
       "latestAt": "2026-11-05T20:03:34Z"
     },
@@ -2303,43 +2260,9 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.85,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-04T15:30:30Z",
       "latestAt": "2026-11-04T15:30:30Z"
-    },
-    {
-      "id": "clu_024a01ae787f",
-      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-      "leadId": "sig_9b0f1b3870f8",
-      "memberIds": [
-        "sig_9b0f1b3870f8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T17:40:00Z",
-      "latestAt": "2026-11-03T17:40:00Z"
-    },
-    {
-      "id": "clu_aec7c4fb01e3",
-      "title": "Stringman, an $800 open-source room scale gripper robot",
-      "leadId": "sig_95dce5da618a",
-      "memberIds": [
-        "sig_95dce5da618a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T16:47:29Z",
-      "latestAt": "2026-11-03T16:47:29Z"
     },
     {
       "id": "clu_c1f6bf95fad8",
@@ -2490,7 +2413,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T17:52:11Z",
       "latestAt": "2026-11-04T17:52:11Z"
     },
@@ -2592,26 +2515,26 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.9,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-03T21:40:53Z",
       "latestAt": "2026-11-03T21:40:53Z"
     },
     {
-      "id": "clu_e0da670681c3",
-      "title": "Kalshi and its co-founders face felony charges for violating Utah gambling laws",
-      "leadId": "sig_ac00eb49c451",
+      "id": "clu_e35520ee7490",
+      "title": "Deus Ex",
+      "leadId": "sig_fd661e28d5d6",
       "memberIds": [
-        "sig_ac00eb49c451"
+        "sig_fd661e28d5d6"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:29:15Z",
-      "latestAt": "2026-11-03T15:29:15Z"
+      "firstSeenAt": "2026-11-06T15:44:36Z",
+      "latestAt": "2026-11-06T15:44:36Z"
     },
     {
       "id": "clu_b1918fc5f393",
@@ -2646,6 +2569,23 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-11-06T04:17:49Z",
       "latestAt": "2026-11-06T04:17:49Z"
+    },
+    {
+      "id": "clu_ffd2c44f77c7",
+      "title": "US FAA says it will phase out floppy disks from air traffic control by 2028",
+      "leadId": "sig_82db5536ec36",
+      "memberIds": [
+        "sig_82db5536ec36"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-06T04:00:28Z",
+      "latestAt": "2026-11-06T04:00:28Z"
     },
     {
       "id": "clu_aeddb9e9cd0b",
@@ -2694,7 +2634,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-05T23:09:57Z",
       "latestAt": "2026-11-05T23:09:57Z"
     },
@@ -2745,7 +2685,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T00:18:18Z",
       "latestAt": "2026-11-05T00:18:18Z"
     },
@@ -2762,7 +2702,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-04T19:50:23Z",
       "latestAt": "2026-11-04T19:50:23Z"
     },
@@ -2886,21 +2826,55 @@
       "latestAt": "2026-11-03T21:26:44Z"
     },
     {
-      "id": "clu_80ce32f2f34b",
-      "title": "Schools that block Google’s A.I. will lose student access to its search engine",
-      "leadId": "sig_eadaa378c2b5",
+      "id": "clu_857dc6a83c40",
+      "title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
+      "leadId": "sig_ef2a83f7f3a4",
       "memberIds": [
-        "sig_eadaa378c2b5"
+        "sig_ef2a83f7f3a4"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:25:47Z",
-      "latestAt": "2026-11-03T15:25:47Z"
+      "importance": 0.32,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-06T19:48:51Z",
+      "latestAt": "2026-11-06T19:48:51Z"
+    },
+    {
+      "id": "clu_1dc7228776df",
+      "title": "Anthropic IPO buyers see valuation as low as $1.1T",
+      "leadId": "sig_28c2d038c17b",
+      "memberIds": [
+        "sig_28c2d038c17b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.77,
+      "firstSeenAt": "2026-11-06T16:54:36Z",
+      "latestAt": "2026-11-06T16:54:36Z"
+    },
+    {
+      "id": "clu_016a3332d285",
+      "title": "First steps in bare-metal programming using UEFI",
+      "leadId": "sig_20c1278149bb",
+      "memberIds": [
+        "sig_20c1278149bb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-06T16:50:29Z",
+      "latestAt": "2026-11-06T16:50:29Z"
     },
     {
       "id": "clu_5123e5ff88e9",
@@ -2915,7 +2889,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
+      "novelty": 0.83,
       "firstSeenAt": "2026-11-06T15:01:38Z",
       "latestAt": "2026-11-06T15:01:38Z"
     },
@@ -2932,7 +2906,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-06T07:55:48Z",
       "latestAt": "2026-11-06T07:55:48Z"
     },
@@ -3000,7 +2974,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T11:16:51Z",
       "latestAt": "2026-11-05T11:16:51Z"
     },
@@ -3034,7 +3008,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-04T19:55:14Z",
       "latestAt": "2026-11-04T19:55:14Z"
     },
@@ -3136,50 +3110,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T19:32:13Z",
       "latestAt": "2026-11-03T19:32:13Z"
     },
     {
-      "id": "clu_684f0aaefb78",
-      "title": "How I use AI (Oct 2026)",
-      "leadId": "sig_a959325bd7be",
+      "id": "clu_e6f9bac2de6f",
+      "title": "Firecracker VM Escape: PwnEscape Part 2",
+      "leadId": "sig_f441801c064c",
       "memberIds": [
-        "sig_a959325bd7be"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-03T18:11:11Z",
-      "latestAt": "2026-11-03T18:11:11Z"
-    },
-    {
-      "id": "clu_ff2ad8914407",
-      "title": "Gitbook Breached",
-      "leadId": "sig_ee9a96438970",
-      "memberIds": [
-        "sig_ee9a96438970"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T16:45:49Z",
-      "latestAt": "2026-11-03T16:45:49Z"
-    },
-    {
-      "id": "clu_e35520ee7490",
-      "title": "Deus Ex",
-      "leadId": "sig_fd661e28d5d6",
-      "memberIds": [
-        "sig_fd661e28d5d6"
+        "sig_f441801c064c"
       ],
       "tags": [],
       "sources": [
@@ -3187,9 +3127,43 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-06T15:44:36Z",
-      "latestAt": "2026-11-06T15:44:36Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-06T19:33:38Z",
+      "latestAt": "2026-11-06T19:33:38Z"
+    },
+    {
+      "id": "clu_a073cc42377e",
+      "title": "We know 15k websites are infected. how do we tell them?",
+      "leadId": "sig_cd8d75dc40e5",
+      "memberIds": [
+        "sig_cd8d75dc40e5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-06T18:13:35Z",
+      "latestAt": "2026-11-06T18:13:35Z"
+    },
+    {
+      "id": "clu_7c0cfa14c16f",
+      "title": "Rune: A native GPU-rendered Rust UI framework for macOS, Windows, Linux and web",
+      "leadId": "sig_8e64409f3617",
+      "memberIds": [
+        "sig_8e64409f3617"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-06T16:31:32Z",
+      "latestAt": "2026-11-06T16:31:32Z"
     },
     {
       "id": "clu_333f6a8b01f0",
@@ -3224,6 +3198,23 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-11-06T10:21:15Z",
       "latestAt": "2026-11-06T10:21:15Z"
+    },
+    {
+      "id": "clu_bbf3554fe9fb",
+      "title": "Chomsky and the Two Cultures of Statistical Learning (2011)",
+      "leadId": "sig_a2e585ed9b09",
+      "memberIds": [
+        "sig_a2e585ed9b09"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-06T08:18:36Z",
+      "latestAt": "2026-11-06T08:18:36Z"
     },
     {
       "id": "clu_ee25a67bd0b0",
@@ -3277,6 +3268,23 @@
       "latestAt": "2026-11-05T19:27:52Z"
     },
     {
+      "id": "clu_cfc226a7ad40",
+      "title": "Zero Hour: Telling time was a matter of survival and strategy during WWI (2014)",
+      "leadId": "sig_663a13ea9fb6",
+      "memberIds": [
+        "sig_663a13ea9fb6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-05T18:59:37Z",
+      "latestAt": "2026-11-05T18:59:37Z"
+    },
+    {
       "id": "clu_39eee8507f65",
       "title": "Show HN: Firenook – Firebase emulators in Rust: 40× faster writes, 10× less RAM",
       "leadId": "sig_75dd751197fd",
@@ -3289,7 +3297,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-05T13:07:29Z",
       "latestAt": "2026-11-05T13:07:29Z"
     },
@@ -3374,7 +3382,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.85,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-04T15:25:33Z",
       "latestAt": "2026-11-04T15:25:33Z"
     },
@@ -3408,7 +3416,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T12:51:51Z",
       "latestAt": "2026-11-04T12:51:51Z"
     },
@@ -3425,26 +3433,77 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T01:40:42Z",
       "latestAt": "2026-11-04T01:40:42Z"
     },
     {
-      "id": "clu_897632bdb236",
-      "title": "Study estimates 75% of NFL players who died over 15-year span had CTE",
-      "leadId": "sig_0b68429d4431",
+      "id": "clu_d85923548230",
+      "title": "AI is dramatically accelerating AI research",
+      "leadId": "sig_5072f0d6af00",
       "memberIds": [
-        "sig_0b68429d4431"
+        "sig_5072f0d6af00"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
+      "importance": 0.3,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-06T20:27:23Z",
+      "latestAt": "2026-11-06T20:27:23Z"
+    },
+    {
+      "id": "clu_52b8eb4210cf",
+      "title": "As the Japanese countryside empties out, wildlife is disappearing",
+      "leadId": "sig_261cec1211f3",
+      "memberIds": [
+        "sig_261cec1211f3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:38:04Z",
-      "latestAt": "2026-11-03T15:38:04Z"
+      "firstSeenAt": "2026-11-06T19:36:16Z",
+      "latestAt": "2026-11-06T19:36:16Z"
+    },
+    {
+      "id": "clu_087ceff35612",
+      "title": "Devvm.dev: One VM for every project",
+      "leadId": "sig_4714a96ad9d2",
+      "memberIds": [
+        "sig_4714a96ad9d2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-06T17:30:22Z",
+      "latestAt": "2026-11-06T17:30:22Z"
+    },
+    {
+      "id": "clu_e988568e74ef",
+      "title": "UpCodes (YC S17) is hiring SDR's to sell AI compliance software",
+      "leadId": "sig_6d4b91e6a38c",
+      "memberIds": [
+        "sig_6d4b91e6a38c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-11-06T17:03:33Z",
+      "latestAt": "2026-11-06T17:03:33Z"
     },
     {
       "id": "clu_f8ac3e07acb2",
@@ -3459,7 +3518,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 1,
+      "novelty": 0.57,
       "firstSeenAt": "2026-11-06T15:03:24Z",
       "latestAt": "2026-11-06T15:03:24Z"
     },
@@ -3479,6 +3538,23 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-11-06T14:58:33Z",
       "latestAt": "2026-11-06T14:58:33Z"
+    },
+    {
+      "id": "clu_e1069b8c288c",
+      "title": "Lippitt-Knoster in Practice (Field Notes for Managing Complex Projects)",
+      "leadId": "sig_1920b48c7653",
+      "memberIds": [
+        "sig_1920b48c7653"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-06T14:57:16Z",
+      "latestAt": "2026-11-06T14:57:16Z"
     },
     {
       "id": "clu_3d9b8094ef72",
@@ -3515,23 +3591,6 @@
       "latestAt": "2026-11-06T12:00:42Z"
     },
     {
-      "id": "clu_bbf3554fe9fb",
-      "title": "Chomsky and the Two Cultures of Statistical Learning (2011)",
-      "leadId": "sig_a2e585ed9b09",
-      "memberIds": [
-        "sig_a2e585ed9b09"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-11-06T08:18:36Z",
-      "latestAt": "2026-11-06T08:18:36Z"
-    },
-    {
       "id": "clu_c261265cfb08",
       "title": "I struggle to believe that AI R&D is ingenious",
       "leadId": "sig_3abd24bfc9c6",
@@ -3544,7 +3603,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.83,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-06T05:19:04Z",
       "latestAt": "2026-11-06T05:19:04Z"
     },
@@ -3561,7 +3620,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.82,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-05T17:01:23Z",
       "latestAt": "2026-11-05T17:01:23Z"
     },
@@ -3578,7 +3637,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T16:16:59Z",
       "latestAt": "2026-11-05T16:16:59Z"
     },
@@ -3697,7 +3756,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T21:16:48Z",
       "latestAt": "2026-11-03T21:16:48Z"
     },
@@ -3714,7 +3773,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T19:27:53Z",
       "latestAt": "2026-11-03T19:27:53Z"
     },
@@ -3736,72 +3795,72 @@
       "latestAt": "2026-11-03T19:25:18Z"
     },
     {
-      "id": "clu_f07332082581",
-      "title": "Ashby (YC W19) Is Hiring EMs",
-      "leadId": "sig_97f9a4e820b7",
+      "id": "clu_51cd10245d28",
+      "title": "The Valley Bubble Breaks",
+      "leadId": "sig_a545f7d27cd9",
       "memberIds": [
-        "sig_97f9a4e820b7"
+        "sig_a545f7d27cd9"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-11-03T17:00:53Z",
-      "latestAt": "2026-11-03T17:00:53Z"
+      "firstSeenAt": "2026-11-06T20:42:08Z",
+      "latestAt": "2026-11-06T20:42:08Z"
     },
     {
-      "id": "clu_7bc2d19978d5",
-      "title": "Bear turns 10, and it still feels like day one",
-      "leadId": "sig_1acfbb4e9547",
+      "id": "clu_e1fd62a9ac06",
+      "title": "Restaurant Delivery Payment-Skimming Campaign",
+      "leadId": "sig_7f1ae8a0ef66",
       "memberIds": [
-        "sig_1acfbb4e9547"
+        "sig_7f1ae8a0ef66"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:41:46Z",
-      "latestAt": "2026-11-03T15:41:46Z"
+      "firstSeenAt": "2026-11-06T19:19:27Z",
+      "latestAt": "2026-11-06T19:19:27Z"
     },
     {
-      "id": "clu_9d2990cd323c",
-      "title": "Tiny Basic for Arduino",
-      "leadId": "sig_60d509013177",
+      "id": "clu_c3f4460d8f7b",
+      "title": "Size-It-Up (Game)",
+      "leadId": "sig_e4ee069fc7bd",
       "memberIds": [
-        "sig_60d509013177"
+        "sig_e4ee069fc7bd"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:17:07Z",
-      "latestAt": "2026-11-03T15:17:07Z"
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-06T17:59:59Z",
+      "latestAt": "2026-11-06T17:59:59Z"
     },
     {
-      "id": "clu_cfa11a711af8",
-      "title": "TextEdit vs. Pages",
-      "leadId": "sig_800f570ca91d",
+      "id": "clu_8a2fb1dc0a41",
+      "title": "PyLings: Solve Exercises and Learn Python",
+      "leadId": "sig_a3bca2c05697",
       "memberIds": [
-        "sig_800f570ca91d"
+        "sig_a3bca2c05697"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
+      "importance": 0.29,
       "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:00:09Z",
-      "latestAt": "2026-11-03T15:00:09Z"
+      "firstSeenAt": "2026-11-06T16:59:40Z",
+      "latestAt": "2026-11-06T16:59:40Z"
     },
     {
       "id": "clu_9bf576471e8e",
@@ -3816,7 +3875,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-06T15:02:07Z",
       "latestAt": "2026-11-06T15:02:07Z"
     },
@@ -3836,23 +3895,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-06T00:54:15Z",
       "latestAt": "2026-11-06T00:54:15Z"
-    },
-    {
-      "id": "clu_cfc226a7ad40",
-      "title": "Zero Hour: Telling time was a matter of survival and strategy during WWI (2014)",
-      "leadId": "sig_663a13ea9fb6",
-      "memberIds": [
-        "sig_663a13ea9fb6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-05T18:59:37Z",
-      "latestAt": "2026-11-05T18:59:37Z"
     },
     {
       "id": "clu_a15b72f6677a",
@@ -3974,38 +4016,55 @@
       "latestAt": "2026-11-03T19:16:23Z"
     },
     {
-      "id": "clu_f4ec092f0fe4",
-      "title": "USDB: Scaling Storage for Next-Generation Recommender Systems at ByteDance",
-      "leadId": "sig_a0bc910aca12",
+      "id": "clu_9e5378ecdb7c",
+      "title": "My first and last telegram was from Rebecca West",
+      "leadId": "sig_42cba9fcec78",
       "memberIds": [
-        "sig_a0bc910aca12"
+        "sig_42cba9fcec78"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T16:40:02Z",
-      "latestAt": "2026-11-03T16:40:02Z"
+      "importance": 0.28,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-06T19:30:00Z",
+      "latestAt": "2026-11-06T19:30:00Z"
     },
     {
-      "id": "clu_348633bb1f37",
-      "title": "Show HN: HackerChurn – which SaaS tools HN wants to cancel",
-      "leadId": "sig_680c37f0e49d",
+      "id": "clu_03c763bc31c4",
+      "title": "Replit rebuilt its sandbox engine with microVMs",
+      "leadId": "sig_55ee84c6404a",
       "memberIds": [
-        "sig_680c37f0e49d"
+        "sig_55ee84c6404a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T15:41:52Z",
-      "latestAt": "2026-11-03T15:41:52Z"
+      "importance": 0.28,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-06T19:06:10Z",
+      "latestAt": "2026-11-06T19:06:10Z"
+    },
+    {
+      "id": "clu_113a6956dfad",
+      "title": "40C3 halfnarp – Submit talk preferences to aid scheduling",
+      "leadId": "sig_b05c7bffb56b",
+      "memberIds": [
+        "sig_b05c7bffb56b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-06T18:16:43Z",
+      "latestAt": "2026-11-06T18:16:43Z"
     },
     {
       "id": "clu_4fc5c66e647d",
@@ -4054,7 +4113,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T17:59:35Z",
       "latestAt": "2026-11-04T17:59:35Z"
     },
@@ -4088,7 +4147,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T13:51:52Z",
       "latestAt": "2026-11-04T13:51:52Z"
     },
@@ -4105,60 +4164,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T08:58:03Z",
       "latestAt": "2026-11-04T08:58:03Z"
-    },
-    {
-      "id": "clu_4a1d3b602dad",
-      "title": "Google researchers demand freedom to tell the world what they know about AI",
-      "leadId": "sig_f0345160fc73",
-      "memberIds": [
-        "sig_f0345160fc73"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-03T17:55:26Z",
-      "latestAt": "2026-11-03T17:55:26Z"
-    },
-    {
-      "id": "clu_826ea9309f63",
-      "title": "Handles are the better pointers (2018)",
-      "leadId": "sig_742cc8364fba",
-      "memberIds": [
-        "sig_742cc8364fba"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T14:54:30Z",
-      "latestAt": "2026-11-03T14:54:30Z"
-    },
-    {
-      "id": "clu_e1069b8c288c",
-      "title": "Lippitt-Knoster in Practice (Field Notes for Managing Complex Projects)",
-      "leadId": "sig_1920b48c7653",
-      "memberIds": [
-        "sig_1920b48c7653"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-06T14:57:16Z",
-      "latestAt": "2026-11-06T14:57:16Z"
     },
     {
       "id": "clu_819d7172b926",
@@ -4190,7 +4198,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.78,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-06T07:59:19Z",
       "latestAt": "2026-11-06T07:59:19Z"
     },
@@ -4207,7 +4215,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-06T07:52:53Z",
       "latestAt": "2026-11-06T07:52:53Z"
     },
@@ -4280,6 +4288,23 @@
       "latestAt": "2026-11-05T20:14:25Z"
     },
     {
+      "id": "clu_0f2173960198",
+      "title": "Show HN: Waymark – A workflow engine that compiles jobs instead of replaying",
+      "leadId": "sig_3ed9b5e21f3d",
+      "memberIds": [
+        "sig_3ed9b5e21f3d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.87,
+      "firstSeenAt": "2026-11-05T14:06:31Z",
+      "latestAt": "2026-11-05T14:06:31Z"
+    },
+    {
       "id": "clu_bd4dbe9d41e4",
       "title": "Successful People (2013)",
       "leadId": "sig_f9e8e29d2f54",
@@ -4292,7 +4317,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T23:01:19Z",
       "latestAt": "2026-11-04T23:01:19Z"
     },
@@ -4326,7 +4351,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-04T10:23:34Z",
       "latestAt": "2026-11-04T10:23:34Z"
     },
@@ -4448,40 +4473,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-03T20:49:11Z",
       "latestAt": "2026-11-03T20:49:11Z"
-    },
-    {
-      "id": "clu_3625894a84a0",
-      "title": "People Against Genocide Smash Military Satellites on Balfour Anniversary",
-      "leadId": "sig_c15bbb14a2af",
-      "memberIds": [
-        "sig_c15bbb14a2af"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-03T18:12:19Z",
-      "latestAt": "2026-11-03T18:12:19Z"
-    },
-    {
-      "id": "clu_82f164e13003",
-      "title": "How to write comparison content that doesn't age like milk",
-      "leadId": "sig_ffddb2b91538",
-      "memberIds": [
-        "sig_ffddb2b91538"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-03T17:46:58Z",
-      "latestAt": "2026-11-03T17:46:58Z"
     }
   ]
 }
