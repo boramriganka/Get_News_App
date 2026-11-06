@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-06T09:11:23.865Z",
+  "updatedAt": "2026-11-06T16:50:18.676Z",
   "items": [
     {
       "id": "clu_7451274d11d3",
@@ -635,7 +635,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-03T18:25:14.000Z",
       "latestAt": "2026-11-03T18:25:14.000Z"
     },
@@ -656,7 +656,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T18:24:20.000Z",
       "latestAt": "2026-11-03T18:24:20.000Z"
     },
@@ -676,7 +676,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T18:19:55.000Z",
       "latestAt": "2026-11-03T18:19:55.000Z"
     },
@@ -717,7 +717,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-11-03T18:04:53.000Z",
       "latestAt": "2026-11-03T18:04:53.000Z"
     },
@@ -737,50 +737,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-11-03T18:02:21.000Z",
       "latestAt": "2026-11-03T18:02:21.000Z"
-    },
-    {
-      "id": "clu_c8e1f36d8865",
-      "title": "FlowTranslator: Training-Free In-Image Machine Translation with Flow-Based Editing",
-      "leadId": "sig_fd5bfe86911c",
-      "memberIds": [
-        "sig_fd5bfe86911c"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T04:33:47.000Z",
-      "latestAt": "2026-11-03T04:33:47.000Z"
-    },
-    {
-      "id": "clu_9531c90e8506",
-      "title": "OSGR: Observation-Support Graph Reasoning for Earth Observation Question Answering",
-      "leadId": "sig_a8031992b456",
-      "memberIds": [
-        "sig_a8031992b456"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T04:31:43.000Z",
-      "latestAt": "2026-11-03T04:31:43.000Z"
     },
     {
       "id": "clu_1e89674a239b",
@@ -801,26 +760,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-11-05T22:17:15Z",
       "latestAt": "2026-11-05T22:17:15Z"
-    },
-    {
-      "id": "clu_110ad6194fc4",
-      "title": "OpenAI seems to be silently re-enabling model training on Codex chats",
-      "leadId": "sig_605a80a50559",
-      "memberIds": [
-        "sig_605a80a50559"
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.82,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T14:53:41Z",
-      "latestAt": "2026-11-03T14:53:41Z"
     },
     {
       "id": "clu_10b7bf9e7579",
@@ -905,19 +844,21 @@
       "title": "Gemini Omni 1.2 Flash now available on AI Gateway",
       "leadId": "sig_6fd883e8b0a2",
       "memberIds": [
-        "sig_6fd883e8b0a2"
+        "sig_6fd883e8b0a2",
+        "sig_d7e9e3e89ee7"
       ],
       "tags": [
         "llm"
       ],
       "sources": [
-        "vercel-blog"
+        "vercel-blog",
+        "hn"
       ],
-      "size": 1,
+      "size": 2,
       "importance": 0.74,
       "novelty": 0.83,
       "firstSeenAt": "2026-11-05T00:00:00.000Z",
-      "latestAt": "2026-11-05T00:00:00.000Z"
+      "latestAt": "2026-11-06T13:35:27Z"
     },
     {
       "id": "clu_c57ad033cea3",
@@ -1010,7 +951,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-05T18:54:40.000Z",
       "latestAt": "2026-11-05T18:54:40.000Z"
     },
@@ -1718,44 +1659,6 @@
       "latestAt": "2026-11-03T18:07:27.000Z"
     },
     {
-      "id": "clu_145be322b4fa",
-      "title": "Nearly Linear-Time Follow-the-Perturbed-Leader for Weakly Observable Graph Bandits",
-      "leadId": "sig_b94a9fa3df11",
-      "memberIds": [
-        "sig_b94a9fa3df11"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-03T04:38:17.000Z",
-      "latestAt": "2026-11-03T04:38:17.000Z"
-    },
-    {
-      "id": "clu_da4d087f487d",
-      "title": "SEAM: Situated Executable Associative Memory for a Co-located Community",
-      "leadId": "sig_bbf4f760d7ce",
-      "memberIds": [
-        "sig_bbf4f760d7ce"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T04:24:20.000Z",
-      "latestAt": "2026-11-03T04:24:20.000Z"
-    },
-    {
       "id": "clu_3f10d9220d9f",
       "title": "Vite plugin-legacy@8.2.4",
       "leadId": "sig_5f1aeb9a7b1c",
@@ -1827,7 +1730,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T08:46:29Z",
       "latestAt": "2026-11-04T08:46:29Z"
     },
@@ -2022,6 +1925,25 @@
       "latestAt": "2026-11-03T21:39:05Z"
     },
     {
+      "id": "clu_75108c766353",
+      "title": "AI for scientific discovery: How researchers use Claude",
+      "leadId": "sig_3b78672d47e1",
+      "memberIds": [
+        "sig_3b78672d47e1"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-06T09:13:30Z",
+      "latestAt": "2026-11-06T09:13:30Z"
+    },
+    {
       "id": "clu_f54a44099235",
       "title": "Letting users trust their own MCP clients, without opening a phishing hole",
       "leadId": "sig_cfea5628a667",
@@ -2039,6 +1961,25 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-11-04T15:30:57Z",
       "latestAt": "2026-11-04T15:30:57Z"
+    },
+    {
+      "id": "clu_e9038f291aa4",
+      "title": "Show HN: Agentic Identity Broker, OAuth Delegation for AI Agents",
+      "leadId": "sig_586df0c94182",
+      "memberIds": [
+        "sig_586df0c94182"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.56,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-11-06T15:07:47Z",
+      "latestAt": "2026-11-06T15:07:47Z"
     },
     {
       "id": "clu_4ffdc7d7cb35",
@@ -2146,6 +2087,23 @@
       "latestAt": "2026-11-04T13:00:00.000Z"
     },
     {
+      "id": "clu_a36b800ab5f2",
+      "title": "Vercel token scanning expands to more public sources",
+      "leadId": "sig_1645154fca11",
+      "memberIds": [
+        "sig_1645154fca11"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-11-04T13:00:00.000Z",
+      "latestAt": "2026-11-04T13:00:00.000Z"
+    },
+    {
       "id": "clu_147a73d7d2e1",
       "title": "Vercel CI no longer requires a linked Vercel project",
       "leadId": "sig_52e9b971e813",
@@ -2226,26 +2184,43 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T17:22:37Z",
       "latestAt": "2026-11-03T17:22:37Z"
     },
     {
-      "id": "clu_8d83c571d13c",
-      "title": "The 'Astra can read and write weights to improve Qwen' post is misleading",
-      "leadId": "sig_435a4449f912",
+      "id": "clu_54ca030c25d7",
+      "title": "Dutch 'idealist' bank ASN blocks non-Google Android, including GrapheneOS",
+      "leadId": "sig_25a6a123ca91",
       "memberIds": [
-        "sig_435a4449f912"
+        "sig_25a6a123ca91"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T12:21:17Z",
-      "latestAt": "2026-11-03T12:21:17Z"
+      "importance": 0.35,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-06T09:27:12Z",
+      "latestAt": "2026-11-06T09:27:12Z"
+    },
+    {
+      "id": "clu_9c70bb533eb7",
+      "title": "Blender's UI and Runtime: Much Faster Than GPUI",
+      "leadId": "sig_3a41e3472432",
+      "memberIds": [
+        "sig_3a41e3472432"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-06T07:40:35Z",
+      "latestAt": "2026-11-06T07:40:35Z"
     },
     {
       "id": "clu_7de6c1202580",
@@ -2345,7 +2320,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.81,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T17:40:00Z",
       "latestAt": "2026-11-03T17:40:00Z"
     },
@@ -2362,9 +2337,43 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T16:47:29Z",
       "latestAt": "2026-11-03T16:47:29Z"
+    },
+    {
+      "id": "clu_c1f6bf95fad8",
+      "title": "Britain to make salary disclosure in job ads mandatory",
+      "leadId": "sig_1fd1a3dfad13",
+      "memberIds": [
+        "sig_1fd1a3dfad13"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-06T07:22:04Z",
+      "latestAt": "2026-11-06T07:22:04Z"
+    },
+    {
+      "id": "clu_5606673ea6eb",
+      "title": "The Hackintosh Reborn",
+      "leadId": "sig_c0ab0888e5e7",
+      "memberIds": [
+        "sig_c0ab0888e5e7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-05T19:08:22Z",
+      "latestAt": "2026-11-05T19:08:22Z"
     },
     {
       "id": "clu_8f6c81c49b74",
@@ -2430,7 +2439,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T13:00:11Z",
       "latestAt": "2026-11-05T13:00:11Z"
     },
@@ -2605,21 +2614,72 @@
       "latestAt": "2026-11-03T15:29:15Z"
     },
     {
-      "id": "clu_e5aa46067551",
-      "title": "Could a modern chess engine on a Pentium have defeated Kasparov in 1996?",
-      "leadId": "sig_0b48a22c90c1",
+      "id": "clu_b1918fc5f393",
+      "title": "Kugelblitz – Mac-Native Google Earth Alternative",
+      "leadId": "sig_df89720934de",
       "memberIds": [
-        "sig_0b48a22c90c1"
+        "sig_df89720934de"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-06T07:47:38Z",
+      "latestAt": "2026-11-06T07:47:38Z"
+    },
+    {
+      "id": "clu_fabda219554a",
+      "title": "From Linux to Wikipedia: How Volunteers Build the Internet",
+      "leadId": "sig_24b0a9d1f60c",
+      "memberIds": [
+        "sig_24b0a9d1f60c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-06T04:17:49Z",
+      "latestAt": "2026-11-06T04:17:49Z"
+    },
+    {
+      "id": "clu_aeddb9e9cd0b",
+      "title": "Pwn.college",
+      "leadId": "sig_d2bb7ea65855",
+      "memberIds": [
+        "sig_d2bb7ea65855"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-11-03T07:56:21Z",
-      "latestAt": "2026-11-03T07:56:21Z"
+      "firstSeenAt": "2026-11-06T03:27:14Z",
+      "latestAt": "2026-11-06T03:27:14Z"
+    },
+    {
+      "id": "clu_f91ec452c956",
+      "title": "Inkling 2 Small",
+      "leadId": "sig_7486a9a8c5df",
+      "memberIds": [
+        "sig_7486a9a8c5df"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-06T00:00:24Z",
+      "latestAt": "2026-11-06T00:00:24Z"
     },
     {
       "id": "clu_71667b468d92",
@@ -2637,23 +2697,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-11-05T23:09:57Z",
       "latestAt": "2026-11-05T23:09:57Z"
-    },
-    {
-      "id": "clu_5606673ea6eb",
-      "title": "The Hackintosh Reborn",
-      "leadId": "sig_c0ab0888e5e7",
-      "memberIds": [
-        "sig_c0ab0888e5e7"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-05T19:08:22Z",
-      "latestAt": "2026-11-05T19:08:22Z"
     },
     {
       "id": "clu_5b8876464dad",
@@ -2753,7 +2796,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T15:21:21Z",
       "latestAt": "2026-11-04T15:21:21Z"
     },
@@ -2855,33 +2898,16 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-03T15:25:47Z",
       "latestAt": "2026-11-03T15:25:47Z"
     },
     {
-      "id": "clu_6a092362bf5e",
-      "title": "Mac at Any Scale",
-      "leadId": "sig_0093518f68d3",
+      "id": "clu_5123e5ff88e9",
+      "title": "RIP Cybertruck",
+      "leadId": "sig_bf12c6e05c44",
       "memberIds": [
-        "sig_0093518f68d3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T14:53:42Z",
-      "latestAt": "2026-11-03T14:53:42Z"
-    },
-    {
-      "id": "clu_aeddb9e9cd0b",
-      "title": "Pwn.college",
-      "leadId": "sig_d2bb7ea65855",
-      "memberIds": [
-        "sig_d2bb7ea65855"
+        "sig_bf12c6e05c44"
       ],
       "tags": [],
       "sources": [
@@ -2890,15 +2916,15 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-11-06T03:27:14Z",
-      "latestAt": "2026-11-06T03:27:14Z"
+      "firstSeenAt": "2026-11-06T15:01:38Z",
+      "latestAt": "2026-11-06T15:01:38Z"
     },
     {
-      "id": "clu_f91ec452c956",
-      "title": "Inkling 2 Small",
-      "leadId": "sig_7486a9a8c5df",
+      "id": "clu_8d2030ad4b6d",
+      "title": "Multiplayer tanks that demolish real buildings from OpenStreetMap",
+      "leadId": "sig_c5045ba62773",
       "memberIds": [
-        "sig_7486a9a8c5df"
+        "sig_c5045ba62773"
       ],
       "tags": [],
       "sources": [
@@ -2906,9 +2932,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-06T00:00:24Z",
-      "latestAt": "2026-11-06T00:00:24Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-06T07:55:48Z",
+      "latestAt": "2026-11-06T07:55:48Z"
     },
     {
       "id": "clu_bdf7d615509f",
@@ -3059,7 +3085,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-04T11:14:12Z",
       "latestAt": "2026-11-04T11:14:12Z"
     },
@@ -3149,28 +3175,11 @@
       "latestAt": "2026-11-03T16:45:49Z"
     },
     {
-      "id": "clu_7b59423f4042",
-      "title": "The Lisp curse, now coming to your ecosystem",
-      "leadId": "sig_658e0b2194a9",
+      "id": "clu_e35520ee7490",
+      "title": "Deus Ex",
+      "leadId": "sig_fd661e28d5d6",
       "memberIds": [
-        "sig_658e0b2194a9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T08:59:31Z",
-      "latestAt": "2026-11-03T08:59:31Z"
-    },
-    {
-      "id": "clu_c1f6bf95fad8",
-      "title": "Britain to make salary disclosure in job ads mandatory",
-      "leadId": "sig_1fd1a3dfad13",
-      "memberIds": [
-        "sig_1fd1a3dfad13"
+        "sig_fd661e28d5d6"
       ],
       "tags": [],
       "sources": [
@@ -3178,9 +3187,60 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-06T07:22:04Z",
-      "latestAt": "2026-11-06T07:22:04Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-11-06T15:44:36Z",
+      "latestAt": "2026-11-06T15:44:36Z"
+    },
+    {
+      "id": "clu_333f6a8b01f0",
+      "title": "We've built an open-source feature flag server for 11 years",
+      "leadId": "sig_4037c0f61ee9",
+      "memberIds": [
+        "sig_4037c0f61ee9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-06T11:40:06Z",
+      "latestAt": "2026-11-06T11:40:06Z"
+    },
+    {
+      "id": "clu_9f18725b9040",
+      "title": "Living beyond the limits of survival: wood ants trapped in a gigantic pitfall (2016)",
+      "leadId": "sig_feae6a47e061",
+      "memberIds": [
+        "sig_feae6a47e061"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-06T10:21:15Z",
+      "latestAt": "2026-11-06T10:21:15Z"
+    },
+    {
+      "id": "clu_ee25a67bd0b0",
+      "title": "Nvidia Kubernetes Engine (NVKE)",
+      "leadId": "sig_b95f6aa29001",
+      "memberIds": [
+        "sig_b95f6aa29001"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-06T03:16:26Z",
+      "latestAt": "2026-11-06T03:16:26Z"
     },
     {
       "id": "clu_d22ca6e8287e",
@@ -3387,45 +3447,11 @@
       "latestAt": "2026-11-03T15:38:04Z"
     },
     {
-      "id": "clu_3a5d5a4da4e1",
-      "title": "Charles Tandy, the mastermind behind Radio Shack",
-      "leadId": "sig_e5bb03b1f487",
+      "id": "clu_f8ac3e07acb2",
+      "title": "FAA Begins Retiring Decades Old Floppy Disks from Air Traffic Control",
+      "leadId": "sig_f5d40ebb64e0",
       "memberIds": [
-        "sig_e5bb03b1f487"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T12:42:30Z",
-      "latestAt": "2026-11-03T12:42:30Z"
-    },
-    {
-      "id": "clu_c3fc7ff4cca7",
-      "title": "uBlock Origin filter to block autoplay videos in TechCrunch",
-      "leadId": "sig_4c0db1cca201",
-      "memberIds": [
-        "sig_4c0db1cca201"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T07:36:47Z",
-      "latestAt": "2026-11-03T07:36:47Z"
-    },
-    {
-      "id": "clu_9c70bb533eb7",
-      "title": "Blender's UI and Runtime: Much Faster Than GPUI",
-      "leadId": "sig_3a41e3472432",
-      "memberIds": [
-        "sig_3a41e3472432"
+        "sig_f5d40ebb64e0"
       ],
       "tags": [],
       "sources": [
@@ -3433,9 +3459,77 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-06T07:40:35Z",
-      "latestAt": "2026-11-06T07:40:35Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-11-06T15:03:24Z",
+      "latestAt": "2026-11-06T15:03:24Z"
+    },
+    {
+      "id": "clu_5cb2c63232b3",
+      "title": "Ask HN: What in the world is taking Ubuntu so long?",
+      "leadId": "sig_91ed02937b38",
+      "memberIds": [
+        "sig_91ed02937b38"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-06T14:58:33Z",
+      "latestAt": "2026-11-06T14:58:33Z"
+    },
+    {
+      "id": "clu_3d9b8094ef72",
+      "title": "University libraries are being swarmed by AI bots, putting public access at risk",
+      "leadId": "sig_c63019ae7846",
+      "memberIds": [
+        "sig_c63019ae7846"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-06T14:13:09Z",
+      "latestAt": "2026-11-06T14:13:09Z"
+    },
+    {
+      "id": "clu_14f9de16627c",
+      "title": "Mbodi AI (YC P25) Is Hiring Research and Robotic Engineers",
+      "leadId": "sig_a820987200b3",
+      "memberIds": [
+        "sig_a820987200b3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-11-06T12:00:42Z",
+      "latestAt": "2026-11-06T12:00:42Z"
+    },
+    {
+      "id": "clu_bbf3554fe9fb",
+      "title": "Chomsky and the Two Cultures of Statistical Learning (2011)",
+      "leadId": "sig_a2e585ed9b09",
+      "memberIds": [
+        "sig_a2e585ed9b09"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-06T08:18:36Z",
+      "latestAt": "2026-11-06T08:18:36Z"
     },
     {
       "id": "clu_c261265cfb08",
@@ -3453,40 +3547,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-11-06T05:19:04Z",
       "latestAt": "2026-11-06T05:19:04Z"
-    },
-    {
-      "id": "clu_fabda219554a",
-      "title": "From Linux to Wikipedia: How Volunteers Build the Internet",
-      "leadId": "sig_24b0a9d1f60c",
-      "memberIds": [
-        "sig_24b0a9d1f60c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-11-06T04:17:49Z",
-      "latestAt": "2026-11-06T04:17:49Z"
-    },
-    {
-      "id": "clu_ee25a67bd0b0",
-      "title": "Nvidia Kubernetes Engine (NVKE)",
-      "leadId": "sig_b95f6aa29001",
-      "memberIds": [
-        "sig_b95f6aa29001"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-06T03:16:26Z",
-      "latestAt": "2026-11-06T03:16:26Z"
     },
     {
       "id": "clu_74c3a8f61ce9",
@@ -3569,7 +3629,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T15:21:21Z",
       "latestAt": "2026-11-04T15:21:21Z"
     },
@@ -3744,38 +3804,21 @@
       "latestAt": "2026-11-03T15:00:09Z"
     },
     {
-      "id": "clu_466fc1ff5a8b",
-      "title": "There is no posttraining data commons",
-      "leadId": "sig_9968f772fa14",
+      "id": "clu_9bf576471e8e",
+      "title": "Where Each U.S. State Gets Its Tax Revenue From",
+      "leadId": "sig_d0315f121c02",
       "memberIds": [
-        "sig_9968f772fa14"
+        "sig_d0315f121c02"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T14:45:47Z",
-      "latestAt": "2026-11-03T14:45:47Z"
-    },
-    {
-      "id": "clu_91386f5fea74",
-      "title": "Nvidia – open-source auto-ontology",
-      "leadId": "sig_8ac198972094",
-      "memberIds": [
-        "sig_8ac198972094"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T07:04:50Z",
-      "latestAt": "2026-11-03T07:04:50Z"
+      "importance": 0.29,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-06T15:02:07Z",
+      "latestAt": "2026-11-06T15:02:07Z"
     },
     {
       "id": "clu_7b5d8ef20701",
@@ -3790,9 +3833,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-06T00:54:15Z",
       "latestAt": "2026-11-06T00:54:15Z"
+    },
+    {
+      "id": "clu_cfc226a7ad40",
+      "title": "Zero Hour: Telling time was a matter of survival and strategy during WWI (2014)",
+      "leadId": "sig_663a13ea9fb6",
+      "memberIds": [
+        "sig_663a13ea9fb6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-05T18:59:37Z",
+      "latestAt": "2026-11-05T18:59:37Z"
     },
     {
       "id": "clu_a15b72f6677a",
@@ -3948,74 +4008,6 @@
       "latestAt": "2026-11-03T15:41:52Z"
     },
     {
-      "id": "clu_c68eed11d104",
-      "title": "Why Clip Art Was Everywhere Until It Wasn't [video]",
-      "leadId": "sig_0c745fa056d4",
-      "memberIds": [
-        "sig_0c745fa056d4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T12:40:06Z",
-      "latestAt": "2026-11-03T12:40:06Z"
-    },
-    {
-      "id": "clu_d4119bdf1418",
-      "title": "No Vehicles in the Park",
-      "leadId": "sig_f6c41d20c7e0",
-      "memberIds": [
-        "sig_f6c41d20c7e0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T09:21:14Z",
-      "latestAt": "2026-11-03T09:21:14Z"
-    },
-    {
-      "id": "clu_8d2030ad4b6d",
-      "title": "Multiplayer tanks that demolish real buildings from OpenStreetMap",
-      "leadId": "sig_c5045ba62773",
-      "memberIds": [
-        "sig_c5045ba62773"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-06T07:55:48Z",
-      "latestAt": "2026-11-06T07:55:48Z"
-    },
-    {
-      "id": "clu_b1918fc5f393",
-      "title": "Kugelblitz – Mac-Native Google Earth Alternative",
-      "leadId": "sig_df89720934de",
-      "memberIds": [
-        "sig_df89720934de"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-11-06T07:47:38Z",
-      "latestAt": "2026-11-06T07:47:38Z"
-    },
-    {
       "id": "clu_4fc5c66e647d",
       "title": "Vivaldi 8.3 for Desktop: make bad ads sad",
       "leadId": "sig_30407ea4e6de",
@@ -4152,38 +4144,38 @@
       "latestAt": "2026-11-03T14:54:30Z"
     },
     {
-      "id": "clu_590a673f6e89",
-      "title": "Practice speaking Japanese with real YouTube videos, graded line by line",
-      "leadId": "sig_d874c6737783",
+      "id": "clu_e1069b8c288c",
+      "title": "Lippitt-Knoster in Practice (Field Notes for Managing Complex Projects)",
+      "leadId": "sig_1920b48c7653",
       "memberIds": [
-        "sig_d874c6737783"
+        "sig_1920b48c7653"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-03T14:41:02Z",
-      "latestAt": "2026-11-03T14:41:02Z"
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-06T14:57:16Z",
+      "latestAt": "2026-11-06T14:57:16Z"
     },
     {
-      "id": "clu_907cd82658ee",
-      "title": "Revolut moves to self-hosted GLM",
-      "leadId": "sig_5dc6ba520824",
+      "id": "clu_819d7172b926",
+      "title": "MTG-I2 First Images",
+      "leadId": "sig_255a39d76632",
       "memberIds": [
-        "sig_5dc6ba520824"
+        "sig_255a39d76632"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T09:53:59Z",
-      "latestAt": "2026-11-03T09:53:59Z"
+      "importance": 0.27,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-06T14:35:29Z",
+      "latestAt": "2026-11-06T14:35:29Z"
     },
     {
       "id": "clu_3fb0c5745811",
@@ -4266,7 +4258,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-05T23:32:36Z",
       "latestAt": "2026-11-05T23:32:36Z"
     },
@@ -4405,23 +4397,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-11-04T11:02:23Z",
       "latestAt": "2026-11-04T11:02:23Z"
-    },
-    {
-      "id": "clu_1f1a02b593e9",
-      "title": "Future Maintenance of Mbed TLS",
-      "leadId": "sig_9364914f0b5b",
-      "memberIds": [
-        "sig_9364914f0b5b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-03T07:39:05Z",
-      "latestAt": "2026-11-03T07:39:05Z"
     },
     {
       "id": "clu_c6765574e76e",
