@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-11-07T16:20:29.563Z",
+  "updatedAt": "2026-11-07T18:14:51.462Z",
   "items": [
+    {
+      "id": "post_dda0f5d59579",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-07",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "SketchAgentBench – evaluate LLMs on 3D spatial reasoning",
+          "url": "https://sketchagent.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Chat SDK agents can now stream generative UI with json-render",
+          "url": "https://vercel.com/changelog/json-render-and-chat-sdk-agents",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "The Components of Agent Memory",
+          "url": "https://www.anthropic.com/research/components-of-agent-memory",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Agents infer Lego mechanisms from sources, then animate them",
+          "url": "https://github.com/anteloc/ldraw-mecha/tree/v0.5.0",
+          "source": "Hacker News"
+        },
+        {
+          "title": "AI Gateway adds DeepSeek Search and Fetch tools",
+          "url": "https://vercel.com/changelog/ai-gateway-adds-deepseek-search-and-fetch-tools",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Libghostty 1.0",
+          "url": "https://mitchellh.com/writing/libghostty-1-0",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "SketchAgentBench – evaluate LLMs on 3D spatial reasoning — 1 source, importance 0.76, on the LLMs, AI papers beat.",
+            "Chat SDK agents can now stream generative UI with json-render — 1 source, importance 0.74, on the AI agents beat.",
+            "The Components of Agent Memory — 1 source, importance 0.62, on the AI agents beat.",
+            "Show HN: Agents infer Lego mechanisms from sources, then animate them — 1 source, importance 0.58, on the AI agents beat.",
+            "AI Gateway adds DeepSeek Search and Fetch tools — 1 source, importance 0.43, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "SketchAgentBench – evaluate LLMs on 3D spatial reasoning",
+              "url": "https://sketchagent.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Chat SDK agents can now stream generative UI with json-render",
+              "url": "https://vercel.com/changelog/json-render-and-chat-sdk-agents",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "The Components of Agent Memory",
+              "url": "https://www.anthropic.com/research/components-of-agent-memory",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Agents infer Lego mechanisms from sources, then animate them",
+              "url": "https://github.com/anteloc/ldraw-mecha/tree/v0.5.0",
+              "source": "Hacker News"
+            },
+            {
+              "title": "AI Gateway adds DeepSeek Search and Fetch tools",
+              "url": "https://vercel.com/changelog/ai-gateway-adds-deepseek-search-and-fetch-tools",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Libghostty 1.0",
+              "url": "https://mitchellh.com/writing/libghostty-1-0",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-07",
+      "createdAt": "2026-11-07T18:14:51.460Z",
+      "publishedAt": "2026-11-07T18:14:51.462Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0980e81009cd",
       "type": "signal",
@@ -7286,63 +7399,6 @@
       "clusterId": "clu_71c1ce885f19",
       "createdAt": "2026-10-28T15:56:21.748Z",
       "publishedAt": "2026-10-28T15:56:21.749Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0073002cada3",
-      "type": "signal",
-      "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
-          "url": "https://arxiv.org/abs/2610.37647v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "MuonGS: Pretraining LLMs with Relaxed Weight-Norm Control",
-              "url": "https://arxiv.org/abs/2610.37647v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7effc62905b3",
-      "createdAt": "2026-10-28T15:56:21.744Z",
-      "publishedAt": "2026-10-28T15:56:21.745Z",
       "autoPublished": true
     }
   ]
