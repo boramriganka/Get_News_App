@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-11-08T18:27:59.953Z",
+  "updatedAt": "2026-11-08T19:32:46.546Z",
   "items": [
+    {
+      "id": "post_128b6b5516bc",
+      "type": "signal",
+      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+          "url": "https://github.com/synchopate/llama-modchip",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+          "url": "https://news.ycombinator.com/item?id=50411961",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (153 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+              "url": "https://github.com/synchopate/llama-modchip",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+              "url": "https://news.ycombinator.com/item?id=50411961",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d35eff547d12",
+      "createdAt": "2026-11-08T19:32:46.543Z",
+      "publishedAt": "2026-11-08T19:32:46.544Z",
+      "autoPublished": true
+    },
     {
       "id": "post_903915f29316",
       "type": "briefing",
@@ -7399,60 +7460,6 @@
       "clusterId": "clu_8df726d69df4",
       "createdAt": "2026-10-29T14:09:31.377Z",
       "publishedAt": "2026-10-29T14:09:31.378Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_efd118124cc3",
-      "type": "signal",
-      "title": "GAS-PFN: Graph-Aware Spatiotemporal Prior-Data Fitted Networks for Zero-Shot Traffic Forecasting",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "GAS-PFN: Graph-Aware Spatiotemporal Prior-Data Fitted Networks for Zero-Shot Traffic Forecasting",
-          "url": "https://arxiv.org/abs/2610.37598v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “GAS-PFN: Graph-Aware Spatiotemporal Prior-Data Fitted Networks for Zero-Shot Traffic Forecasting”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GAS-PFN: Graph-Aware Spatiotemporal Prior-Data Fitted Networks for Zero-Shot Traffic Forecasting",
-              "url": "https://arxiv.org/abs/2610.37598v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e0347ad424cd",
-      "createdAt": "2026-10-29T06:58:08.233Z",
-      "publishedAt": "2026-10-29T06:58:08.233Z",
       "autoPublished": true
     }
   ]
