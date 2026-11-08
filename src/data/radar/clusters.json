@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-08T16:19:15.760Z",
+  "updatedAt": "2026-11-08T20:39:09.309Z",
   "items": [
     {
       "id": "clu_7451274d11d3",
@@ -305,7 +305,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:29:31.000Z",
       "latestAt": "2026-11-04T18:29:31.000Z"
     },
@@ -326,175 +326,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:23:14.000Z",
       "latestAt": "2026-11-04T18:23:14.000Z"
-    },
-    {
-      "id": "clu_b0dd2e55f58f",
-      "title": "Balancing hierarchical representation and quantization: A performance trade-off in text embeddings",
-      "leadId": "sig_8e855e57858b",
-      "memberIds": [
-        "sig_8e855e57858b"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T18:15:08.000Z",
-      "latestAt": "2026-11-04T18:15:08.000Z"
-    },
-    {
-      "id": "clu_11c8f829fd8c",
-      "title": "CompressionBench: How can your coding agents compress LLMs?",
-      "leadId": "sig_252abaf75018",
-      "memberIds": [
-        "sig_252abaf75018"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-11-04T18:14:50.000Z",
-      "latestAt": "2026-11-04T18:14:50.000Z"
-    },
-    {
-      "id": "clu_3db778262902",
-      "title": "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis",
-      "leadId": "sig_a478a47f2d30",
-      "memberIds": [
-        "sig_a478a47f2d30"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T18:11:56.000Z",
-      "latestAt": "2026-11-04T18:11:56.000Z"
-    },
-    {
-      "id": "clu_c82c27ce825f",
-      "title": "Visual Token Routing: Learning to keep tokens that matter",
-      "leadId": "sig_b07d9cb86fb7",
-      "memberIds": [
-        "sig_b07d9cb86fb7"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-04T18:10:33.000Z",
-      "latestAt": "2026-11-04T18:10:33.000Z"
-    },
-    {
-      "id": "clu_8bf0d89ebafb",
-      "title": "Persona Perspectives: Adopting Viewpoints Reorganizes Representations in LLMs",
-      "leadId": "sig_c74db520d990",
-      "memberIds": [
-        "sig_c74db520d990"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T18:05:17.000Z",
-      "latestAt": "2026-11-04T18:05:17.000Z"
-    },
-    {
-      "id": "clu_7ff3c13c35ab",
-      "title": "ServerBench: How can your coding agents design specialized LLM serving systems?",
-      "leadId": "sig_7fa7ffe383f7",
-      "memberIds": [
-        "sig_7fa7ffe383f7"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-04T17:59:07.000Z",
-      "latestAt": "2026-11-04T17:59:07.000Z"
-    },
-    {
-      "id": "clu_234ea7d21321",
-      "title": "Before You Continue: Evaluating Time-Sensitive Safety Awareness in Conversational Assistants",
-      "leadId": "sig_98febc49a90a",
-      "memberIds": [
-        "sig_98febc49a90a"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-04T17:54:49.000Z",
-      "latestAt": "2026-11-04T17:54:49.000Z"
-    },
-    {
-      "id": "clu_d7800181b828",
-      "title": "Context--Answer Metamodels: Forecasting LLM Activations Before the First Answer Token",
-      "leadId": "sig_20d4fa453f3d",
-      "memberIds": [
-        "sig_20d4fa453f3d"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T17:53:52.000Z",
-      "latestAt": "2026-11-04T17:53:52.000Z"
     },
     {
       "id": "clu_1e89674a239b",
@@ -531,10 +365,30 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.84,
+      "importance": 0.85,
       "novelty": 0.87,
       "firstSeenAt": "2026-11-07T20:45:32Z",
       "latestAt": "2026-11-07T20:45:32Z"
+    },
+    {
+      "id": "clu_c0a6f5957438",
+      "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
+      "leadId": "sig_a78801b83036",
+      "memberIds": [
+        "sig_a78801b83036"
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.83,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-08T18:16:07Z",
+      "latestAt": "2026-11-08T18:16:07Z"
     },
     {
       "id": "clu_10b7bf9e7579",
@@ -649,7 +503,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.83,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-06T21:00:00.000Z",
       "latestAt": "2026-11-06T21:00:00.000Z"
     },
@@ -765,7 +619,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-05T18:55:31.000Z",
       "latestAt": "2026-11-05T18:55:31.000Z"
     },
@@ -898,7 +752,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T18:19:28.000Z",
       "latestAt": "2026-11-05T18:19:28.000Z"
     },
@@ -917,7 +771,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T18:19:19.000Z",
       "latestAt": "2026-11-05T18:19:19.000Z"
     },
@@ -1050,7 +904,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:57:17.000Z",
       "latestAt": "2026-11-04T18:57:17.000Z"
     },
@@ -1107,7 +961,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:49:13.000Z",
       "latestAt": "2026-11-04T18:49:13.000Z"
     },
@@ -1145,7 +999,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:35:35.000Z",
       "latestAt": "2026-11-04T18:35:35.000Z"
     },
@@ -1167,63 +1021,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-04T18:19:26.000Z",
       "latestAt": "2026-11-04T18:19:26.000Z"
-    },
-    {
-      "id": "clu_6cdd7cdb33a6",
-      "title": "Navigating Disagreement Among Criteria for Evaluating Explanation Faithfulness",
-      "leadId": "sig_27289a42e546",
-      "memberIds": [
-        "sig_27289a42e546"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-04T18:03:15.000Z",
-      "latestAt": "2026-11-04T18:03:15.000Z"
-    },
-    {
-      "id": "clu_fb8f132171b0",
-      "title": "Thermally Conditioned Time-Series Forecasting of Grain Growth in Polycrystalline Materials",
-      "leadId": "sig_3a1182cbf4ba",
-      "memberIds": [
-        "sig_3a1182cbf4ba"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-04T17:59:26.000Z",
-      "latestAt": "2026-11-04T17:59:26.000Z"
-    },
-    {
-      "id": "clu_c2797d1809bb",
-      "title": "Same Layout, Different Count: What Number Words Do Past Ten in Text-to-Image Models",
-      "leadId": "sig_570dc6051d48",
-      "memberIds": [
-        "sig_570dc6051d48"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T17:57:53.000Z",
-      "latestAt": "2026-11-04T17:57:53.000Z"
     },
     {
       "id": "clu_3f10d9220d9f",
@@ -1262,6 +1059,25 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-11-08T03:11:48Z",
       "latestAt": "2026-11-08T03:11:48Z"
+    },
+    {
+      "id": "clu_d35eff547d12",
+      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+      "leadId": "sig_5e9d3fd0e59c",
+      "memberIds": [
+        "sig_5e9d3fd0e59c"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.65,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-08T10:22:04Z",
+      "latestAt": "2026-11-08T10:22:04Z"
     },
     {
       "id": "clu_7923174d4919",
@@ -1316,28 +1132,28 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T18:53:29Z",
       "latestAt": "2026-11-04T18:53:29Z"
     },
     {
-      "id": "clu_d35eff547d12",
-      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
-      "leadId": "sig_5e9d3fd0e59c",
+      "id": "clu_6a734a7f7409",
+      "title": "Agent memory needs its OpenTelemetry moment",
+      "leadId": "sig_76aa428f83cc",
       "memberIds": [
-        "sig_5e9d3fd0e59c"
+        "sig_76aa428f83cc"
       ],
       "tags": [
-        "llm"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-11-08T10:22:04Z",
-      "latestAt": "2026-11-08T10:22:04Z"
+      "novelty": 0.67,
+      "firstSeenAt": "2026-11-08T08:40:23Z",
+      "latestAt": "2026-11-08T08:40:23Z"
     },
     {
       "id": "clu_945a7a6f9548",
@@ -1357,25 +1173,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-11-05T19:16:34Z",
       "latestAt": "2026-11-05T19:16:34Z"
-    },
-    {
-      "id": "clu_6a734a7f7409",
-      "title": "Agent memory needs its OpenTelemetry moment",
-      "leadId": "sig_76aa428f83cc",
-      "memberIds": [
-        "sig_76aa428f83cc"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-11-08T08:40:23Z",
-      "latestAt": "2026-11-08T08:40:23Z"
     },
     {
       "id": "clu_85b76a8fb49e",
@@ -1411,7 +1208,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-06T18:03:33Z",
       "latestAt": "2026-11-06T18:03:33Z"
     },
@@ -1511,6 +1308,25 @@
       "latestAt": "2026-11-06T13:57:20Z"
     },
     {
+      "id": "clu_edcdee0546f1",
+      "title": "I'm not a fan of Deno's security model (2024)",
+      "leadId": "sig_cac662825b6f",
+      "memberIds": [
+        "sig_cac662825b6f"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-08T14:42:38Z",
+      "latestAt": "2026-11-08T14:42:38Z"
+    },
+    {
       "id": "clu_c9b3d9a65957",
       "title": "Show HN: Agents infer Lego mechanisms from sources, then animate them",
       "leadId": "sig_add023bd2085",
@@ -1566,25 +1382,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-05T04:54:10Z",
       "latestAt": "2026-11-05T04:54:10Z"
-    },
-    {
-      "id": "clu_edcdee0546f1",
-      "title": "I'm not a fan of Deno's security model (2024)",
-      "leadId": "sig_cac662825b6f",
-      "memberIds": [
-        "sig_cac662825b6f"
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.54,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-08T14:42:38Z",
-      "latestAt": "2026-11-08T14:42:38Z"
     },
     {
       "id": "clu_cb858071a1f5",
@@ -2177,7 +1974,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T23:33:14Z",
       "latestAt": "2026-11-04T23:33:14Z"
     },
@@ -2197,6 +1994,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-08T11:23:28Z",
       "latestAt": "2026-11-08T11:23:28Z"
+    },
+    {
+      "id": "clu_a3791592008e",
+      "title": "Writing as a thinking tool",
+      "leadId": "sig_89f365ccf93a",
+      "memberIds": [
+        "sig_89f365ccf93a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-08T10:41:52Z",
+      "latestAt": "2026-11-08T10:41:52Z"
     },
     {
       "id": "clu_f2b1ee5e535d",
@@ -2522,6 +2336,23 @@
       "latestAt": "2026-11-04T19:50:23Z"
     },
     {
+      "id": "clu_6408b856e131",
+      "title": "Petered",
+      "leadId": "sig_7cbf7714d720",
+      "memberIds": [
+        "sig_7cbf7714d720"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-08T10:56:43Z",
+      "latestAt": "2026-11-08T10:56:43Z"
+    },
+    {
       "id": "clu_f9a58f9d302d",
       "title": "GitHub New pull request overview page in public preview",
       "leadId": "sig_3bcdfa6e04aa",
@@ -2828,11 +2659,11 @@
       "latestAt": "2026-11-04T18:22:40Z"
     },
     {
-      "id": "clu_6408b856e131",
-      "title": "Petered",
-      "leadId": "sig_7cbf7714d720",
+      "id": "clu_72d9b961759d",
+      "title": "JIT bitmap text rendering for microcontrollers",
+      "leadId": "sig_2803a1342d9d",
       "memberIds": [
-        "sig_7cbf7714d720"
+        "sig_2803a1342d9d"
       ],
       "tags": [],
       "sources": [
@@ -2841,8 +2672,8 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-11-08T10:56:43Z",
-      "latestAt": "2026-11-08T10:56:43Z"
+      "firstSeenAt": "2026-11-08T10:42:15Z",
+      "latestAt": "2026-11-08T10:42:15Z"
     },
     {
       "id": "clu_fa32c725e7ac",
@@ -2945,6 +2776,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-07T16:05:45Z",
       "latestAt": "2026-11-07T16:05:45Z"
+    },
+    {
+      "id": "clu_d0d4b8b20c16",
+      "title": "The Gordon Gekko Effect: The Role of Culture in the Financial Industry [pdf] (2016)",
+      "leadId": "sig_67538c1327ea",
+      "memberIds": [
+        "sig_67538c1327ea"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-07T14:18:45Z",
+      "latestAt": "2026-11-07T14:18:45Z"
     },
     {
       "id": "clu_e64128e92b3d",
@@ -3129,7 +2977,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T18:59:37Z",
       "latestAt": "2026-11-05T18:59:37Z"
     },
@@ -3202,6 +3050,91 @@
       "latestAt": "2026-11-04T18:40:54Z"
     },
     {
+      "id": "clu_f376b9926125",
+      "title": "Outlook.com Is Quietly Rejecting Email from Domains Without DMARC",
+      "leadId": "sig_ec6779b05ebb",
+      "memberIds": [
+        "sig_ec6779b05ebb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-08T19:20:32Z",
+      "latestAt": "2026-11-08T19:20:32Z"
+    },
+    {
+      "id": "clu_3342669416fc",
+      "title": "Silicon Valley Promises AI Will Cure Disease. Drugmaker CEOs Aren't Buying It",
+      "leadId": "sig_d8ba3532e1ff",
+      "memberIds": [
+        "sig_d8ba3532e1ff"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-08T18:43:07Z",
+      "latestAt": "2026-11-08T18:43:07Z"
+    },
+    {
+      "id": "clu_f9c7dd104b00",
+      "title": "Ads in Popular Apps Give Police a Powerful Tool to Spy on Users",
+      "leadId": "sig_2bc3b76597c6",
+      "memberIds": [
+        "sig_2bc3b76597c6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-08T17:32:55Z",
+      "latestAt": "2026-11-08T17:32:55Z"
+    },
+    {
+      "id": "clu_babc01119400",
+      "title": "RAM Altman: Linux Script Emails Sam Altman Daily How Much Unused RAM in Your PC",
+      "leadId": "sig_449595a5fc04",
+      "memberIds": [
+        "sig_449595a5fc04"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-08T17:20:29Z",
+      "latestAt": "2026-11-08T17:20:29Z"
+    },
+    {
+      "id": "clu_456b9e6d8eb9",
+      "title": "A Little Snitch for Windows",
+      "leadId": "sig_94ffbccc03ec",
+      "memberIds": [
+        "sig_94ffbccc03ec"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-08T17:16:07Z",
+      "latestAt": "2026-11-08T17:16:07Z"
+    },
+    {
       "id": "clu_bdb30c841d3f",
       "title": "OpenAI raises $11B at a $1.25T valuation",
       "leadId": "sig_1d660dc4ea7a",
@@ -3217,40 +3150,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-11-08T14:49:23Z",
       "latestAt": "2026-11-08T14:49:23Z"
-    },
-    {
-      "id": "clu_72d9b961759d",
-      "title": "JIT bitmap text rendering for microcontrollers",
-      "leadId": "sig_2803a1342d9d",
-      "memberIds": [
-        "sig_2803a1342d9d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-08T10:42:15Z",
-      "latestAt": "2026-11-08T10:42:15Z"
-    },
-    {
-      "id": "clu_a3791592008e",
-      "title": "Writing as a thinking tool",
-      "leadId": "sig_89f365ccf93a",
-      "memberIds": [
-        "sig_89f365ccf93a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T10:41:52Z",
-      "latestAt": "2026-11-08T10:41:52Z"
     },
     {
       "id": "clu_47d2f0ec9f2b",
@@ -3319,23 +3218,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-11-07T15:06:54Z",
       "latestAt": "2026-11-07T15:06:54Z"
-    },
-    {
-      "id": "clu_d0d4b8b20c16",
-      "title": "The Gordon Gekko Effect: The Role of Culture in the Financial Industry [pdf] (2016)",
-      "leadId": "sig_67538c1327ea",
-      "memberIds": [
-        "sig_67538c1327ea"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-07T14:18:45Z",
-      "latestAt": "2026-11-07T14:18:45Z"
     },
     {
       "id": "clu_6ddf4758ae5e",
@@ -3508,6 +3390,23 @@
       "latestAt": "2026-11-06T12:00:42Z"
     },
     {
+      "id": "clu_1dffe95aa78a",
+      "title": "The Reconstruction of Torn Documents",
+      "leadId": "sig_f1e5bd25cdc0",
+      "memberIds": [
+        "sig_f1e5bd25cdc0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-06T09:05:18Z",
+      "latestAt": "2026-11-06T09:05:18Z"
+    },
+    {
       "id": "clu_c261265cfb08",
       "title": "I struggle to believe that AI R&D is ingenious",
       "leadId": "sig_3abd24bfc9c6",
@@ -3571,7 +3470,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-05T15:25:22Z",
       "latestAt": "2026-11-05T15:25:22Z"
     },
@@ -3659,6 +3558,57 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-04T20:05:56Z",
       "latestAt": "2026-11-04T20:05:56Z"
+    },
+    {
+      "id": "clu_7f3d9cc33f62",
+      "title": "Dux: Free, open-source Wayland desktop shell with file manager and theming",
+      "leadId": "sig_ddea982e4231",
+      "memberIds": [
+        "sig_ddea982e4231"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-08T19:08:51Z",
+      "latestAt": "2026-11-08T19:08:51Z"
+    },
+    {
+      "id": "clu_393ed32de8bb",
+      "title": "A field guide to CAPTCHA types and how they break",
+      "leadId": "sig_11af8520fb86",
+      "memberIds": [
+        "sig_11af8520fb86"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-08T17:09:55Z",
+      "latestAt": "2026-11-08T17:09:55Z"
+    },
+    {
+      "id": "clu_18262436e10e",
+      "title": "How to prove equations using diagrams, part 1",
+      "leadId": "sig_bc719b468fcc",
+      "memberIds": [
+        "sig_bc719b468fcc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-08T12:51:38Z",
+      "latestAt": "2026-11-08T12:51:38Z"
     },
     {
       "id": "clu_7642bed2fb61",
@@ -3843,7 +3793,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-05T15:22:18Z",
       "latestAt": "2026-11-05T15:22:18Z"
     },
@@ -3877,7 +3827,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-05T14:49:07Z",
       "latestAt": "2026-11-05T14:49:07Z"
     },
@@ -3911,43 +3861,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-04T20:53:54Z",
       "latestAt": "2026-11-04T20:53:54Z"
     },
     {
-      "id": "clu_87e33f418eb7",
-      "title": "8088 Domination Post-Mortem",
-      "leadId": "sig_e4b67e887406",
+      "id": "clu_0a3875aa4ede",
+      "title": "How I Fight AI Brain Fry",
+      "leadId": "sig_45fb196cb1bb",
       "memberIds": [
-        "sig_e4b67e887406"
+        "sig_45fb196cb1bb"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T18:06:14Z",
-      "latestAt": "2026-11-04T18:06:14Z"
-    },
-    {
-      "id": "clu_0ea59759e17e",
-      "title": "BYD doubles its Brazil market share to 9.7% a year after opening its local plant",
-      "leadId": "sig_aa6b4d81a71e",
-      "memberIds": [
-        "sig_aa6b4d81a71e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T17:55:29Z",
-      "latestAt": "2026-11-04T17:55:29Z"
+      "importance": 0.28,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-08T19:37:42Z",
+      "latestAt": "2026-11-08T19:37:42Z"
     },
     {
       "id": "clu_a2fdce492514",
@@ -4086,21 +4019,38 @@
       "latestAt": "2026-11-04T20:57:10Z"
     },
     {
-      "id": "clu_6682deaf94c8",
-      "title": "This Month in Ladybird – October 2026",
-      "leadId": "sig_a377aac66fd2",
+      "id": "clu_e01e62641381",
+      "title": "Nvidia Board of Directors Is Investigating Jensen Huang",
+      "leadId": "sig_a24fdfddefa6",
       "memberIds": [
-        "sig_a377aac66fd2"
+        "sig_a24fdfddefa6"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-04T17:59:35Z",
-      "latestAt": "2026-11-04T17:59:35Z"
+      "importance": 0.27,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-08T20:26:43Z",
+      "latestAt": "2026-11-08T20:26:43Z"
+    },
+    {
+      "id": "clu_f317249dec2d",
+      "title": "Starship Flight 15 on 11/13 plans to catch both booster and ship",
+      "leadId": "sig_4e501f9826d0",
+      "memberIds": [
+        "sig_4e501f9826d0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-08T19:49:46Z",
+      "latestAt": "2026-11-08T19:49:46Z"
     },
     {
       "id": "clu_8fe32c81f558",
@@ -4166,7 +4116,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-06T21:13:18Z",
       "latestAt": "2026-11-06T21:13:18Z"
     },
@@ -4307,6 +4257,23 @@
       "latestAt": "2026-11-04T23:01:19Z"
     },
     {
+      "id": "clu_40d330d89fe5",
+      "title": "Playing Zork 1 on a CP/M emulator on Linux (2021)",
+      "leadId": "sig_d978327d0b95",
+      "memberIds": [
+        "sig_d978327d0b95"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-08T18:33:50Z",
+      "latestAt": "2026-11-08T18:33:50Z"
+    },
+    {
       "id": "clu_7e7640a902f5",
       "title": "Cancer at Sea",
       "leadId": "sig_231bb2d3702f",
@@ -4358,6 +4325,23 @@
       "latestAt": "2026-11-05T05:47:14Z"
     },
     {
+      "id": "clu_e46dacd95d18",
+      "title": "Edward Hopper's Iconic Painting, \"Nighthawks",
+      "leadId": "sig_3007de725b23",
+      "memberIds": [
+        "sig_3007de725b23"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-04T23:23:08Z",
+      "latestAt": "2026-11-04T23:23:08Z"
+    },
+    {
       "id": "clu_95a19ec88c4a",
       "title": "I Have Never Seen a Game Fail Because the Artists Were Too Slow",
       "leadId": "sig_eeacfec67daf",
@@ -4407,23 +4391,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-11-08T15:35:50Z",
       "latestAt": "2026-11-08T15:35:50Z"
-    },
-    {
-      "id": "clu_1dffe95aa78a",
-      "title": "The Reconstruction of Torn Documents",
-      "leadId": "sig_f1e5bd25cdc0",
-      "memberIds": [
-        "sig_f1e5bd25cdc0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-06T09:05:18Z",
-      "latestAt": "2026-11-06T09:05:18Z"
     },
     {
       "id": "clu_c1f103ac988c",
