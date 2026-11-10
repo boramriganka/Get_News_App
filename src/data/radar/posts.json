@@ -1,6 +1,191 @@
 {
-  "updatedAt": "2026-11-10T08:19:52.174Z",
+  "updatedAt": "2026-11-10T16:59:06.278Z",
   "items": [
+    {
+      "id": "post_815b58bf148c",
+      "type": "signal",
+      "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
+          "url": "https://arxiv.org/abs/2611.12872v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
+              "url": "https://arxiv.org/abs/2611.12872v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bc178d287271",
+      "createdAt": "2026-11-10T16:59:06.278Z",
+      "publishedAt": "2026-11-10T16:59:06.278Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d076fe74e8cf",
+      "type": "signal",
+      "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels",
+          "url": "https://arxiv.org/abs/2611.12878v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels",
+              "url": "https://arxiv.org/abs/2611.12878v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_979287a8ca0f",
+      "createdAt": "2026-11-10T16:59:06.277Z",
+      "publishedAt": "2026-11-10T16:59:06.277Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_63d343c1a73d",
+      "type": "signal",
+      "title": "Gemini 4 Carbon now available on AI Gateway",
+      "dek": "Signal note · 2 sources · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Gemini 4 Carbon now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Gemini 4 Carbon is now available",
+          "url": "https://news.ycombinator.com/item?id=50442303",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Gemini 4 Carbon now available on AI Gateway”. The radar grouped this as 2 related items across 2 sources on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Gemini 4 Carbon now available on AI Gateway",
+              "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Gemini 4 Carbon is now available",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Gemini 4 Carbon is now available",
+              "url": "https://news.ycombinator.com/item?id=50442303",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_11ae2c557dd7",
+      "createdAt": "2026-11-10T16:59:06.273Z",
+      "publishedAt": "2026-11-10T16:59:06.274Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0445f35e5ff2",
       "type": "signal",
@@ -7290,175 +7475,6 @@
       "clusterId": "clu_d94e30259848",
       "createdAt": "2026-10-30T07:00:56.065Z",
       "publishedAt": "2026-10-30T07:00:56.065Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a28d2acf1856",
-      "type": "signal",
-      "title": "world2vec: Mechanistic world models through latent dynamics learning",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "world2vec: Mechanistic world models through latent dynamics learning",
-          "url": "https://arxiv.org/abs/2610.40637v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “world2vec: Mechanistic world models through latent dynamics learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "world2vec: Mechanistic world models through latent dynamics learning",
-              "url": "https://arxiv.org/abs/2610.40637v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_63437c0677b8",
-      "createdAt": "2026-10-30T07:00:56.065Z",
-      "publishedAt": "2026-10-30T07:00:56.065Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fa3150c06f2f",
-      "type": "signal",
-      "title": "Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers",
-          "url": "https://arxiv.org/abs/2610.40647v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Read, Allocate, Route: Role-Coupled Tokenization for Pixel-Space Generative Transformers",
-              "url": "https://arxiv.org/abs/2610.40647v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4af02fda87d6",
-      "createdAt": "2026-10-30T07:00:56.061Z",
-      "publishedAt": "2026-10-30T07:00:56.061Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_09ca9e0c8516",
-      "type": "signal",
-      "title": "Vercel Plugin now available in OpenCode",
-      "dek": "Signal note · 2 sources · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel Plugin now available in OpenCode",
-          "url": "https://vercel.com/changelog/vercel-plugin-now-available-in-opencode",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Vercel Plugin is now available in Antigravity",
-          "url": "https://vercel.com/changelog/vercel-plugin-is-now-available-in-antigravity",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel Plugin now available in OpenCode”. The radar grouped this as 2 related items across 1 source on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel Plugin now available in OpenCode",
-              "url": "https://vercel.com/changelog/vercel-plugin-now-available-in-opencode",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Vercel Plugin is now available in Antigravity",
-              "url": "https://vercel.com/changelog/vercel-plugin-is-now-available-in-antigravity",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3ad8c733ae3f",
-      "createdAt": "2026-10-30T00:50:04.133Z",
-      "publishedAt": "2026-10-30T00:50:04.133Z",
       "autoPublished": true
     }
   ]
