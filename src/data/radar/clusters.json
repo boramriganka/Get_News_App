@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-11T17:16:36.706Z",
+  "updatedAt": "2026-11-11T23:31:22.801Z",
   "items": [
     {
       "id": "clu_880b1b0a3b87",
@@ -27,7 +27,8 @@
       "leadId": "sig_2506329ddb22",
       "memberIds": [
         "sig_2506329ddb22",
-        "sig_a525fa830b85"
+        "sig_a525fa830b85",
+        "sig_ce36778b2714"
       ],
       "tags": [
         "llm",
@@ -37,11 +38,11 @@
         "vercel-blog",
         "hn"
       ],
-      "size": 2,
+      "size": 3,
       "importance": 0.93,
       "novelty": 0.57,
       "firstSeenAt": "2026-11-10T00:00:00.000Z",
-      "latestAt": "2026-11-10T16:07:15Z"
+      "latestAt": "2026-11-11T00:00:00.000Z"
     },
     {
       "id": "clu_2cb7c7904d52",
@@ -221,7 +222,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-10T18:56:32.000Z",
       "latestAt": "2026-11-10T18:56:32.000Z"
     },
@@ -282,7 +283,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-10T18:50:06.000Z",
       "latestAt": "2026-11-10T18:50:06.000Z"
     },
@@ -484,7 +485,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T18:57:00.000Z",
       "latestAt": "2026-11-09T18:57:00.000Z"
     },
@@ -647,7 +648,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-09T18:07:42.000Z",
       "latestAt": "2026-11-09T18:07:42.000Z"
     },
@@ -707,7 +708,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T17:48:31.000Z",
       "latestAt": "2026-11-09T17:48:31.000Z"
     },
@@ -727,7 +728,7 @@
       ],
       "size": 1,
       "importance": 0.85,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-08T18:16:07Z",
       "latestAt": "2026-11-08T18:16:07Z"
     },
@@ -1000,7 +1001,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-10T18:11:40.000Z",
       "latestAt": "2026-11-10T18:11:40.000Z"
     },
@@ -1271,6 +1272,25 @@
       "latestAt": "2026-11-09T18:03:03.000Z"
     },
     {
+      "id": "clu_737e8a994860",
+      "title": "My AI agents found an unmapped Maya site",
+      "leadId": "sig_8d8bc38f54a7",
+      "memberIds": [
+        "sig_8d8bc38f54a7"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.67,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-11T12:05:22Z",
+      "latestAt": "2026-11-11T12:05:22Z"
+    },
+    {
       "id": "clu_fef05be11436",
       "title": "Claude Fable 5.2 and Mythos 5.2",
       "leadId": "sig_796a7f7ee338",
@@ -1328,23 +1348,23 @@
       "latestAt": "2026-11-09T11:00:57.000Z"
     },
     {
-      "id": "clu_b6b56809b5ed",
-      "title": "Goodbye Claude, Hello Pi",
-      "leadId": "sig_e66f4eeac8f3",
+      "id": "clu_161c3fde5ecd",
+      "title": "AWS emulator",
+      "leadId": "sig_70a69d3bb582",
       "memberIds": [
-        "sig_e66f4eeac8f3"
+        "sig_70a69d3bb582"
       ],
       "tags": [
-        "llm"
+        "agents"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.67,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T03:11:48Z",
-      "latestAt": "2026-11-08T03:11:48Z"
+      "importance": 0.66,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-11T18:21:38Z",
+      "latestAt": "2026-11-11T18:21:38Z"
     },
     {
       "id": "clu_1a4fe4b18abd",
@@ -1380,7 +1400,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-09T18:24:38Z",
       "latestAt": "2026-11-09T18:24:38Z"
     },
@@ -1423,11 +1443,30 @@
       "latestAt": "2026-11-09T20:04:55Z"
     },
     {
-      "id": "clu_d35eff547d12",
-      "title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
-      "leadId": "sig_5e9d3fd0e59c",
+      "id": "clu_d6662fd88a3a",
+      "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+      "leadId": "sig_645f1651bd53",
       "memberIds": [
-        "sig_5e9d3fd0e59c"
+        "sig_645f1651bd53"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-11T21:24:35Z",
+      "latestAt": "2026-11-11T21:24:35Z"
+    },
+    {
+      "id": "clu_26e3016ca113",
+      "title": "Gemini Decisions API",
+      "leadId": "sig_cce714811b51",
+      "memberIds": [
+        "sig_cce714811b51"
       ],
       "tags": [
         "llm"
@@ -1436,10 +1475,29 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.65,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T10:22:04Z",
-      "latestAt": "2026-11-08T10:22:04Z"
+      "importance": 0.64,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-11T18:32:42Z",
+      "latestAt": "2026-11-11T18:32:42Z"
+    },
+    {
+      "id": "clu_45d5fae3a723",
+      "title": "Atuin Threads: All your agent sessions on every machine",
+      "leadId": "sig_f3e91f75ed13",
+      "memberIds": [
+        "sig_f3e91f75ed13"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-11T14:10:46Z",
+      "latestAt": "2026-11-11T14:10:46Z"
     },
     {
       "id": "clu_5ea901c87898",
@@ -1513,47 +1571,47 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-09T08:17:49Z",
       "latestAt": "2026-11-09T08:17:49Z"
     },
     {
-      "id": "clu_6a734a7f7409",
-      "title": "Agent memory needs its OpenTelemetry moment",
-      "leadId": "sig_76aa428f83cc",
+      "id": "clu_f6f6c87e2ed6",
+      "title": "Show HN: I recreated Papers Please but you're deciding which YC startups to fund",
+      "leadId": "sig_57483bacacb0",
       "memberIds": [
-        "sig_76aa428f83cc"
+        "sig_57483bacacb0"
       ],
       "tags": [
-        "agents"
+        "ai-papers"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.63,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T08:40:23Z",
-      "latestAt": "2026-11-08T08:40:23Z"
+      "importance": 0.61,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-11-11T19:12:16Z",
+      "latestAt": "2026-11-11T19:12:16Z"
     },
     {
-      "id": "clu_45d5fae3a723",
-      "title": "Atuin Threads: All your agent sessions on every machine",
-      "leadId": "sig_f3e91f75ed13",
+      "id": "clu_8f12157df49e",
+      "title": "Faster Retrieval for Better, More Efficient RAG",
+      "leadId": "sig_7a69c1b89eda",
       "memberIds": [
-        "sig_f3e91f75ed13"
+        "sig_7a69c1b89eda"
       ],
       "tags": [
-        "agents"
+        "ai-papers"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.62,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-11T14:10:46Z",
-      "latestAt": "2026-11-11T14:10:46Z"
+      "importance": 0.61,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-11T16:57:45Z",
+      "latestAt": "2026-11-11T16:57:45Z"
     },
     {
       "id": "clu_a2385a4c67bf",
@@ -1613,6 +1671,44 @@
       "latestAt": "2026-11-10T17:44:44Z"
     },
     {
+      "id": "clu_b51ce6e85026",
+      "title": "Huawei releases MACaQ, its internal quantizer for local inference",
+      "leadId": "sig_418d10f93d4e",
+      "memberIds": [
+        "sig_418d10f93d4e"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-11T20:23:57Z",
+      "latestAt": "2026-11-11T20:23:57Z"
+    },
+    {
+      "id": "clu_b947418feb6e",
+      "title": "Launch HN: Pomerado (YC F26) – Turn any website into an MCP for agents",
+      "leadId": "sig_71cb7085c618",
+      "memberIds": [
+        "sig_71cb7085c618"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-11T17:11:56Z",
+      "latestAt": "2026-11-11T17:11:56Z"
+    },
+    {
       "id": "clu_e8a7ee7a1d57",
       "title": "An Open Field Guide to Inference Engineering",
       "leadId": "sig_a5749ddac123",
@@ -1632,23 +1728,23 @@
       "latestAt": "2026-11-10T17:55:07Z"
     },
     {
-      "id": "clu_edcdee0546f1",
-      "title": "I'm not a fan of Deno's security model (2024)",
-      "leadId": "sig_cac662825b6f",
+      "id": "clu_71b581ead086",
+      "title": "Tools for exploring the souls of large language models",
+      "leadId": "sig_903597bf673b",
       "memberIds": [
-        "sig_cac662825b6f"
+        "sig_903597bf673b"
       ],
       "tags": [
-        "javascript"
+        "llm"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-11-08T14:42:38Z",
-      "latestAt": "2026-11-08T14:42:38Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-11-11T20:45:50Z",
+      "latestAt": "2026-11-11T20:45:50Z"
     },
     {
       "id": "clu_e733d7b72586",
@@ -1880,6 +1976,23 @@
       "latestAt": "2026-11-10T15:25:20Z"
     },
     {
+      "id": "clu_5ea101ced10d",
+      "title": "Tim Peters has died",
+      "leadId": "sig_8363ca58553c",
+      "memberIds": [
+        "sig_8363ca58553c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-11T07:03:17Z",
+      "latestAt": "2026-11-11T07:03:17Z"
+    },
+    {
       "id": "clu_0f285920ac92",
       "title": "Toyota brand Scion is back and it's going to sell a kei truck in America",
       "leadId": "sig_12179ed519d5",
@@ -1994,7 +2107,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-09T07:04:25Z",
       "latestAt": "2026-11-09T07:04:25Z"
     },
@@ -2028,7 +2141,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-08T22:35:35Z",
       "latestAt": "2026-11-08T22:35:35Z"
     },
@@ -2066,6 +2179,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-08T19:20:32Z",
       "latestAt": "2026-11-08T19:20:32Z"
+    },
+    {
+      "id": "clu_6f8a899549f7",
+      "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
+      "leadId": "sig_12a9550d1f6a",
+      "memberIds": [
+        "sig_12a9550d1f6a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-11T16:38:44Z",
+      "latestAt": "2026-11-11T16:38:44Z"
     },
     {
       "id": "clu_d125dade0300",
@@ -2267,7 +2397,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-09T12:30:20Z",
       "latestAt": "2026-11-09T12:30:20Z"
     },
@@ -2306,21 +2436,21 @@
       "latestAt": "2026-11-08T20:26:43Z"
     },
     {
-      "id": "clu_a3791592008e",
-      "title": "Writing as a thinking tool",
-      "leadId": "sig_89f365ccf93a",
+      "id": "clu_e12d7628efe8",
+      "title": "Nvidia Is Preparing to Oust Nvidia CEO Jensen Huang",
+      "leadId": "sig_081caafcc522",
       "memberIds": [
-        "sig_89f365ccf93a"
+        "sig_081caafcc522"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T10:41:52Z",
-      "latestAt": "2026-11-08T10:41:52Z"
+      "importance": 0.33,
+      "novelty": 0.6,
+      "firstSeenAt": "2026-11-11T22:31:06Z",
+      "latestAt": "2026-11-11T22:31:06Z"
     },
     {
       "id": "clu_d8cdc3cf721a",
@@ -2338,6 +2468,57 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-11-11T13:56:05Z",
       "latestAt": "2026-11-11T13:56:05Z"
+    },
+    {
+      "id": "clu_4493faa31663",
+      "title": "Hyper-Realistic Sand with WebGL2",
+      "leadId": "sig_f74f75d6547a",
+      "memberIds": [
+        "sig_f74f75d6547a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-11T13:39:29Z",
+      "latestAt": "2026-11-11T13:39:29Z"
+    },
+    {
+      "id": "clu_efa1984aa25c",
+      "title": "Can a Linear Program Do Weight-Space Programming?",
+      "leadId": "sig_fc15b1445ad5",
+      "memberIds": [
+        "sig_fc15b1445ad5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-11T12:30:17Z",
+      "latestAt": "2026-11-11T12:30:17Z"
+    },
+    {
+      "id": "clu_463f08ff9a29",
+      "title": "Using voltage glitching to unleash the A100 in my mining card",
+      "leadId": "sig_e82f105c45bc",
+      "memberIds": [
+        "sig_e82f105c45bc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-11T10:48:40Z",
+      "latestAt": "2026-11-11T10:48:40Z"
     },
     {
       "id": "clu_e38c8df8d105",
@@ -2370,7 +2551,7 @@
       ],
       "size": 2,
       "importance": 0.33,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-10T12:20:07Z",
       "latestAt": "2026-11-10T16:01:27Z"
     },
@@ -2404,7 +2585,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-10T05:24:45Z",
       "latestAt": "2026-11-10T05:24:45Z"
     },
@@ -2574,7 +2755,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-08T19:37:42Z",
       "latestAt": "2026-11-08T19:37:42Z"
     },
@@ -2591,26 +2772,26 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-08T19:08:51Z",
       "latestAt": "2026-11-08T19:08:51Z"
     },
     {
-      "id": "clu_2bc88f2df370",
-      "title": "Person of Interest",
-      "leadId": "sig_a7064e2068c8",
+      "id": "clu_5e4254493e91",
+      "title": "Show HN: Yogurt – Free, private, open-source alternative to Granola",
+      "leadId": "sig_f6b29b4e2ab3",
       "memberIds": [
-        "sig_a7064e2068c8"
+        "sig_f6b29b4e2ab3"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T11:23:28Z",
-      "latestAt": "2026-11-08T11:23:28Z"
+      "importance": 0.32,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-11T15:33:06Z",
+      "latestAt": "2026-11-11T15:33:06Z"
     },
     {
       "id": "clu_d42f90935500",
@@ -2625,16 +2806,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 0.75,
       "firstSeenAt": "2026-11-11T14:02:11Z",
       "latestAt": "2026-11-11T14:02:11Z"
     },
     {
-      "id": "clu_efa1984aa25c",
-      "title": "Can a Linear Program Do Weight-Space Programming?",
-      "leadId": "sig_fc15b1445ad5",
+      "id": "clu_cbfa7ebf4c30",
+      "title": "We need more goat sacrifices",
+      "leadId": "sig_338093b71c15",
       "memberIds": [
-        "sig_fc15b1445ad5"
+        "sig_338093b71c15"
       ],
       "tags": [],
       "sources": [
@@ -2642,26 +2823,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-11T12:30:17Z",
-      "latestAt": "2026-11-11T12:30:17Z"
-    },
-    {
-      "id": "clu_463f08ff9a29",
-      "title": "Using voltage glitching to unleash the A100 in my mining card",
-      "leadId": "sig_e82f105c45bc",
-      "memberIds": [
-        "sig_e82f105c45bc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-11T10:48:40Z",
-      "latestAt": "2026-11-11T10:48:40Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-11-11T12:29:48Z",
+      "latestAt": "2026-11-11T12:29:48Z"
     },
     {
       "id": "clu_77506b9012b5",
@@ -2812,7 +2976,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T19:35:16Z",
       "latestAt": "2026-11-09T19:35:16Z"
     },
@@ -2846,7 +3010,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T07:20:37Z",
       "latestAt": "2026-11-09T07:20:37Z"
     },
@@ -2868,28 +3032,11 @@
       "latestAt": "2026-11-08T21:20:20Z"
     },
     {
-      "id": "clu_6408b856e131",
-      "title": "Petered",
-      "leadId": "sig_7cbf7714d720",
+      "id": "clu_594cf8a2fb60",
+      "title": "Emacs in the Age of Magic",
+      "leadId": "sig_d05830646ed0",
       "memberIds": [
-        "sig_7cbf7714d720"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T10:56:43Z",
-      "latestAt": "2026-11-08T10:56:43Z"
-    },
-    {
-      "id": "clu_4493faa31663",
-      "title": "Hyper-Realistic Sand with WebGL2",
-      "leadId": "sig_f74f75d6547a",
-      "memberIds": [
-        "sig_f74f75d6547a"
+        "sig_d05830646ed0"
       ],
       "tags": [],
       "sources": [
@@ -2898,15 +3045,15 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-11-11T13:39:29Z",
-      "latestAt": "2026-11-11T13:39:29Z"
+      "firstSeenAt": "2026-11-11T20:26:32Z",
+      "latestAt": "2026-11-11T20:26:32Z"
     },
     {
-      "id": "clu_cbfa7ebf4c30",
-      "title": "We need more goat sacrifices",
-      "leadId": "sig_338093b71c15",
+      "id": "clu_a4f6b17b326f",
+      "title": "The Apple Support Community will permanently close on November 20, 2026",
+      "leadId": "sig_c8d3022279ad",
       "memberIds": [
-        "sig_338093b71c15"
+        "sig_c8d3022279ad"
       ],
       "tags": [],
       "sources": [
@@ -2914,9 +3061,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-11T12:29:48Z",
-      "latestAt": "2026-11-11T12:29:48Z"
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-11T03:26:51Z",
+      "latestAt": "2026-11-11T03:26:51Z"
     },
     {
       "id": "clu_edfffae24e3f",
@@ -2965,7 +3112,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T07:40:52Z",
       "latestAt": "2026-11-10T07:40:52Z"
     },
@@ -3067,7 +3214,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T14:40:42Z",
       "latestAt": "2026-11-09T14:40:42Z"
     },
@@ -3138,40 +3285,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-08T17:16:07Z",
       "latestAt": "2026-11-08T17:16:07Z"
-    },
-    {
-      "id": "clu_e9acc31437ec",
-      "title": "NetBSD 11 desktop on a Raspberry Pi 4",
-      "leadId": "sig_a8eb506b1150",
-      "memberIds": [
-        "sig_a8eb506b1150"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-11-08T12:07:17Z",
-      "latestAt": "2026-11-08T12:07:17Z"
-    },
-    {
-      "id": "clu_72d9b961759d",
-      "title": "JIT bitmap text rendering for microcontrollers",
-      "leadId": "sig_2803a1342d9d",
-      "memberIds": [
-        "sig_2803a1342d9d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T10:42:15Z",
-      "latestAt": "2026-11-08T10:42:15Z"
     },
     {
       "id": "clu_ae32550f7a65",
@@ -3390,7 +3503,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-08T19:49:46Z",
       "latestAt": "2026-11-08T19:49:46Z"
     },
@@ -3441,7 +3554,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-08T17:32:55Z",
       "latestAt": "2026-11-08T17:32:55Z"
     },
@@ -3458,7 +3571,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-08T17:20:29Z",
       "latestAt": "2026-11-08T17:20:29Z"
     },
@@ -3480,96 +3593,11 @@
       "latestAt": "2026-11-08T15:31:52Z"
     },
     {
-      "id": "clu_bdb30c841d3f",
-      "title": "OpenAI raises $11B at a $1.25T valuation",
-      "leadId": "sig_1d660dc4ea7a",
+      "id": "clu_203a58932dbf",
+      "title": "93% of Paint Splatters Are Valid Perl Programs (2019)",
+      "leadId": "sig_fcc732cc4f5a",
       "memberIds": [
-        "sig_1d660dc4ea7a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T14:49:23Z",
-      "latestAt": "2026-11-08T14:49:23Z"
-    },
-    {
-      "id": "clu_18262436e10e",
-      "title": "How to prove equations using diagrams, part 1",
-      "leadId": "sig_bc719b468fcc",
-      "memberIds": [
-        "sig_bc719b468fcc"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T12:51:38Z",
-      "latestAt": "2026-11-08T12:51:38Z"
-    },
-    {
-      "id": "clu_60c6a90b464d",
-      "title": "Simon Winchester, Author of 'The Professor and the Madman,' Has Died",
-      "leadId": "sig_adc87aad5325",
-      "memberIds": [
-        "sig_adc87aad5325"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T04:07:21Z",
-      "latestAt": "2026-11-08T04:07:21Z"
-    },
-    {
-      "id": "clu_47d2f0ec9f2b",
-      "title": "ZapFast: A fast, native WhatsApp client in Rust and egui",
-      "leadId": "sig_4fe6bf290bd6",
-      "memberIds": [
-        "sig_4fe6bf290bd6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T02:02:27Z",
-      "latestAt": "2026-11-08T02:02:27Z"
-    },
-    {
-      "id": "clu_7aa4bfea2f34",
-      "title": "Commodore PET – The Worlds First Personal Computer",
-      "leadId": "sig_5148e2663910",
-      "memberIds": [
-        "sig_5148e2663910"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-07T23:15:34Z",
-      "latestAt": "2026-11-07T23:15:34Z"
-    },
-    {
-      "id": "clu_6f8a899549f7",
-      "title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
-      "leadId": "sig_12a9550d1f6a",
-      "memberIds": [
-        "sig_12a9550d1f6a"
+        "sig_fcc732cc4f5a"
       ],
       "tags": [],
       "sources": [
@@ -3578,8 +3606,59 @@
       "size": 1,
       "importance": 0.29,
       "novelty": 0.94,
-      "firstSeenAt": "2026-11-11T16:38:44Z",
-      "latestAt": "2026-11-11T16:38:44Z"
+      "firstSeenAt": "2026-11-11T22:34:23Z",
+      "latestAt": "2026-11-11T22:34:23Z"
+    },
+    {
+      "id": "clu_340ceb91a241",
+      "title": "Lock Your GitHub Actions",
+      "leadId": "sig_2f1463e50ee9",
+      "memberIds": [
+        "sig_2f1463e50ee9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-11T22:16:41Z",
+      "latestAt": "2026-11-11T22:16:41Z"
+    },
+    {
+      "id": "clu_f2b3ef4e45cb",
+      "title": "IBM Quantum Nighthawk Demonstrates New Levels of Speed and Quality",
+      "leadId": "sig_2b4b8e267f97",
+      "memberIds": [
+        "sig_2b4b8e267f97"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-11T19:47:59Z",
+      "latestAt": "2026-11-11T19:47:59Z"
+    },
+    {
+      "id": "clu_fc03cea1d321",
+      "title": "The Utah Teapot",
+      "leadId": "sig_48a7134cb4c1",
+      "memberIds": [
+        "sig_48a7134cb4c1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-11T19:45:10Z",
+      "latestAt": "2026-11-11T19:45:10Z"
     },
     {
       "id": "clu_9efa46e01611",
@@ -3597,6 +3676,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-11-11T16:33:28Z",
       "latestAt": "2026-11-11T16:33:28Z"
+    },
+    {
+      "id": "clu_0e35e9f3c5e8",
+      "title": "The hardest notes to find on the guitar fretboard",
+      "leadId": "sig_3b3664f7464b",
+      "memberIds": [
+        "sig_3b3664f7464b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-11T16:05:18Z",
+      "latestAt": "2026-11-11T16:05:18Z"
     },
     {
       "id": "clu_ef60c265fd8e",
@@ -3803,89 +3899,21 @@
       "latestAt": "2026-11-08T16:30:04Z"
     },
     {
-      "id": "clu_b3a043df9dc2",
-      "title": "Never Gonna Print You Up",
-      "leadId": "sig_84e6c89a097c",
+      "id": "clu_98f612629513",
+      "title": "Nvidia prepares to fire CEO Jensen Huang, WSJ reports",
+      "leadId": "sig_f82475629f27",
       "memberIds": [
-        "sig_84e6c89a097c"
+        "sig_f82475629f27"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T07:15:32Z",
-      "latestAt": "2026-11-08T07:15:32Z"
-    },
-    {
-      "id": "clu_98ee2f1cee88",
-      "title": "Pinot Noir: inside the criminal gangs making fake wine",
-      "leadId": "sig_e1ad42c769d8",
-      "memberIds": [
-        "sig_e1ad42c769d8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T05:13:25Z",
-      "latestAt": "2026-11-08T05:13:25Z"
-    },
-    {
-      "id": "clu_7642bed2fb61",
-      "title": "Kirlian Photography: Building Your Own Equipment",
-      "leadId": "sig_2b15b1cc1697",
-      "memberIds": [
-        "sig_2b15b1cc1697"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T04:14:12Z",
-      "latestAt": "2026-11-08T04:14:12Z"
-    },
-    {
-      "id": "clu_3a19346ea64d",
-      "title": "ISponsorBlockTV: SponsorBlock client for all YouTube TV clients",
-      "leadId": "sig_3ad26f087bab",
-      "memberIds": [
-        "sig_3ad26f087bab"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-08T03:47:19Z",
-      "latestAt": "2026-11-08T03:47:19Z"
-    },
-    {
-      "id": "clu_54afefa2d833",
-      "title": "Consumer brain wave headsets threaten privacy",
-      "leadId": "sig_16d4d6a81a5c",
-      "memberIds": [
-        "sig_16d4d6a81a5c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T02:02:38Z",
-      "latestAt": "2026-11-08T02:02:38Z"
+      "importance": 0.28,
+      "novelty": 0.6,
+      "firstSeenAt": "2026-11-11T22:36:35Z",
+      "latestAt": "2026-11-11T22:36:35Z"
     },
     {
       "id": "clu_301d13862c06",
@@ -3937,6 +3965,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-10T14:41:36Z",
       "latestAt": "2026-11-10T14:41:36Z"
+    },
+    {
+      "id": "clu_d2b167ca6ac6",
+      "title": "Flying on Green: Why Farmers Are Turning to Drones for Cover Crop Seeding",
+      "leadId": "sig_ef7421449f96",
+      "memberIds": [
+        "sig_ef7421449f96"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-09T22:15:13Z",
+      "latestAt": "2026-11-09T22:15:13Z"
     },
     {
       "id": "clu_a11d1d5e30a6",
@@ -4024,23 +4069,6 @@
       "latestAt": "2026-11-08T16:07:42Z"
     },
     {
-      "id": "clu_b286a2769bb2",
-      "title": "Deuterium's Impact on OLED Displays (2024)",
-      "leadId": "sig_4082c21556aa",
-      "memberIds": [
-        "sig_4082c21556aa"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T08:52:33Z",
-      "latestAt": "2026-11-08T08:52:33Z"
-    },
-    {
       "id": "clu_f83d6be4abe8",
       "title": "The DRAM interface and the PHY (why a DDR3+ interface must be tuned at boot)",
       "leadId": "sig_671cfe359b07",
@@ -4109,6 +4137,23 @@
       "latestAt": "2026-11-09T03:15:17Z"
     },
     {
+      "id": "clu_22eecbeabe47",
+      "title": "Optimizing Reference Deletions in Git",
+      "leadId": "sig_58b76f3253fe",
+      "memberIds": [
+        "sig_58b76f3253fe"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-08T19:37:42Z",
+      "latestAt": "2026-11-08T19:37:42Z"
+    },
+    {
       "id": "clu_8fe32c81f558",
       "title": "Apple CEO Presses Software Chief to Pursue More Ambitious AI Strategy",
       "leadId": "sig_34520e7f743e",
@@ -4124,40 +4169,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-08T15:19:51Z",
       "latestAt": "2026-11-08T15:19:51Z"
-    },
-    {
-      "id": "clu_e093a5a22ebc",
-      "title": "Drones built to look like birds evaded detection at Air Force tech exercise",
-      "leadId": "sig_e8f4b82a2a80",
-      "memberIds": [
-        "sig_e8f4b82a2a80"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T15:00:42Z",
-      "latestAt": "2026-11-08T15:00:42Z"
-    },
-    {
-      "id": "clu_0e35e9f3c5e8",
-      "title": "The hardest notes to find on the guitar fretboard",
-      "leadId": "sig_3b3664f7464b",
-      "memberIds": [
-        "sig_3b3664f7464b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-11T16:05:18Z",
-      "latestAt": "2026-11-11T16:05:18Z"
     },
     {
       "id": "clu_89345189e2cc",
@@ -4189,7 +4200,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.92,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-10T19:42:44Z",
       "latestAt": "2026-11-10T19:42:44Z"
     },
@@ -4262,40 +4273,6 @@
       "latestAt": "2026-11-09T15:18:19Z"
     },
     {
-      "id": "clu_4874f8f81000",
-      "title": "PHP2Shell Deep Dive",
-      "leadId": "sig_03f46616f0e0",
-      "memberIds": [
-        "sig_03f46616f0e0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T11:25:24Z",
-      "latestAt": "2026-11-08T11:25:24Z"
-    },
-    {
-      "id": "clu_4f9ad1d2e7f6",
-      "title": "A renowned scientist, a deadly snakebite, and a diary that documented it all",
-      "leadId": "sig_6f2637dd4fb5",
-      "memberIds": [
-        "sig_6f2637dd4fb5"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-08T00:38:37Z",
-      "latestAt": "2026-11-08T00:38:37Z"
-    },
-    {
       "id": "clu_ad9205279943",
       "title": "Tech Allies Rally Behind Jensen Huang, Calling Him Vital in A.I. Race",
       "leadId": "sig_0d614d490a8c",
@@ -4325,7 +4302,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-11T16:35:38Z",
       "latestAt": "2026-11-11T16:35:38Z"
     },
@@ -4347,6 +4324,23 @@
       "latestAt": "2026-11-11T00:15:33Z"
     },
     {
+      "id": "clu_ab52d3bcffde",
+      "title": "A Brief History of Sierra Online (2017)",
+      "leadId": "sig_01d749074b3e",
+      "memberIds": [
+        "sig_01d749074b3e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-10T02:12:48Z",
+      "latestAt": "2026-11-10T02:12:48Z"
+    },
+    {
       "id": "clu_95a19ec88c4a",
       "title": "I Have Never Seen a Game Fail Because the Artists Were Too Slow",
       "leadId": "sig_eeacfec67daf",
@@ -4359,7 +4353,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-08T15:44:17Z",
       "latestAt": "2026-11-08T15:44:17Z"
     },
