@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-11-10T22:18:28.544Z",
+  "updatedAt": "2026-11-11T02:43:43.480Z",
   "items": [
+    {
+      "id": "post_a6270e5e606f",
+      "type": "signal",
+      "title": "Inversion-Free High-Dimensional Counterfactual Inference",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Inversion-Free High-Dimensional Counterfactual Inference",
+          "url": "https://arxiv.org/abs/2611.12815v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Inversion-Free High-Dimensional Counterfactual Inference”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Inversion-Free High-Dimensional Counterfactual Inference",
+              "url": "https://arxiv.org/abs/2611.12815v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3c30ec68cc7a",
+      "createdAt": "2026-11-11T02:43:43.480Z",
+      "publishedAt": "2026-11-11T02:43:43.480Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d012b24259e9",
+      "type": "signal",
+      "title": "What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts",
+          "url": "https://arxiv.org/abs/2611.12832v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "What the Loss Curve Misses: FP4 Pretraining Slows the Acquisition of Rare Facts",
+              "url": "https://arxiv.org/abs/2611.12832v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_61fe377f2ff0",
+      "createdAt": "2026-11-11T02:43:43.479Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"acquisition\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_d028e5620029",
+      "type": "signal",
+      "title": "Mitigating Agentic Deception via Evaluation-Side Partially Observable Games",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Mitigating Agentic Deception via Evaluation-Side Partially Observable Games",
+          "url": "https://arxiv.org/abs/2611.12835v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Mitigating Agentic Deception via Evaluation-Side Partially Observable Games”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mitigating Agentic Deception via Evaluation-Side Partially Observable Games",
+              "url": "https://arxiv.org/abs/2611.12835v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_babae59dd536",
+      "createdAt": "2026-11-11T02:43:43.476Z",
+      "publishedAt": "2026-11-11T02:43:43.477Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e66ee4c63b89",
       "type": "signal",
@@ -7305,231 +7472,6 @@
       "clusterId": "clu_28495f60fea2",
       "createdAt": "2026-10-30T19:14:32.059Z",
       "publishedAt": "2026-10-30T19:14:32.059Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6b4303a57f40",
-      "type": "signal",
-      "title": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
-          "url": "https://arxiv.org/abs/2610.40589v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Collaborative AI agents for autonomous experimental research with solid-state quantum spins”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
-              "url": "https://arxiv.org/abs/2610.40589v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1e4d64bc7b16",
-      "createdAt": "2026-10-30T19:14:32.059Z",
-      "publishedAt": "2026-10-30T19:14:32.059Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_55992018fe77",
-      "type": "signal",
-      "title": "Ling 3.1 Flash 1019 now available on AI Gateway for free",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Ling 3.1 Flash 1019 now available on AI Gateway for free",
-          "url": "https://vercel.com/changelog/ling-3-1-flash-1019-now-available-on-ai-gateway-for-free",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Ling 3.1 Flash 1019 now available on AI Gateway for free”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Ling 3.1 Flash 1019 now available on AI Gateway for free",
-              "url": "https://vercel.com/changelog/ling-3-1-flash-1019-now-available-on-ai-gateway-for-free",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f734df4c5c8f",
-      "createdAt": "2026-10-30T19:14:32.053Z",
-      "publishedAt": "2026-10-30T19:14:32.055Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2a0b4605b07b",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-10-30",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Backdoors in official Claude Code extensions",
-          "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Vue v3.6.0-rc.14",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.14",
-          "source": "Vue releases"
-        },
-        {
-          "title": "We ran AI agent swarms in Minecraft and Mindustry",
-          "url": "https://labs.ycombinator.com/projects/games/index.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: I Turned DOOM into a Transformer",
-          "url": "https://github.com/mottopanikeiku/doomformer",
-          "source": "Hacker News"
-        },
-        {
-          "title": "IgE disruptor for food allergy with Claude-enabled antibody design [pdf]",
-          "url": "https://divergencelabs.com/publications/ige-preprint.pdf",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Lasm – Write formally verified webapps in Lean for Node/serverless/edge",
-          "url": "https://github.com/Millillion/lasm",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "vue",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 31 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, Vue beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Backdoors in official Claude Code extensions — 1 source, importance 0.84, on the AI coding tools, LLMs beat.",
-            "Vue v3.6.0-rc.14 — 1 source, importance 0.79, on the Vue beat.",
-            "We ran AI agent swarms in Minecraft and Mindustry — 1 source, importance 0.65, on the AI agents beat.",
-            "Show HN: I Turned DOOM into a Transformer — 1 source, importance 0.62, on the LLMs beat.",
-            "IgE disruptor for food allergy with Claude-enabled antibody design [pdf] — 1 source, importance 0.6, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Backdoors in official Claude Code extensions",
-              "url": "https://cyberplace.social/@GossiTheDog/117528831681803563",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Vue v3.6.0-rc.14",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.14",
-              "source": "Vue releases"
-            },
-            {
-              "title": "We ran AI agent swarms in Minecraft and Mindustry",
-              "url": "https://labs.ycombinator.com/projects/games/index.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: I Turned DOOM into a Transformer",
-              "url": "https://github.com/mottopanikeiku/doomformer",
-              "source": "Hacker News"
-            },
-            {
-              "title": "IgE disruptor for food allergy with Claude-enabled antibody design [pdf]",
-              "url": "https://divergencelabs.com/publications/ige-preprint.pdf",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Lasm – Write formally verified webapps in Lean for Node/serverless/edge",
-              "url": "https://github.com/Millillion/lasm",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-10-30",
-      "createdAt": "2026-10-30T18:48:06.103Z",
-      "publishedAt": "2026-10-30T18:48:06.105Z",
       "autoPublished": true
     }
   ]
