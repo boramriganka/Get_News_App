@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-11-12T18:11:09.180Z",
+  "updatedAt": "2026-11-12T21:02:51.858Z",
   "items": [
+    {
+      "id": "post_66648f4a63ab",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-12",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Gemini 4 Carbon now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Vue v3.6.0-rc.15",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.15",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Node.js 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "WTF are evals? How to test agents and the software they use",
+          "url": "https://vercel.com/blog/wtf-are-evals",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Gemini 4 Hydrogen",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "vue",
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 44 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, JavaScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Gemini 4 Carbon now available on AI Gateway — 4 sources, importance 0.93, on the LLMs, AI agents beat.",
+            "Vue v3.6.0-rc.15 — 1 source, importance 0.79, on the Vue beat.",
+            "Node.js 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95 — 1 source, importance 0.76, on the JavaScript beat.",
+            "WTF are evals? How to test agents and the software they use — 1 source, importance 0.74, on the AI agents beat.",
+            "United Airlines bans AI agents from booking flights on behalf of travelers — 1 source, importance 0.66, on the AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Gemini 4 Carbon now available on AI Gateway",
+              "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Vue v3.6.0-rc.15",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.15",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Node.js 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "WTF are evals? How to test agents and the software they use",
+              "url": "https://vercel.com/blog/wtf-are-evals",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+              "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Gemini 4 Hydrogen",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-12",
+      "createdAt": "2026-11-12T21:02:51.857Z",
+      "publishedAt": "2026-11-12T21:02:51.858Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4142d0463c76",
       "type": "signal",
@@ -7351,67 +7465,6 @@
       "clusterId": "clu_3456f8610969",
       "createdAt": "2026-10-31T21:26:02.736Z",
       "publishedAt": "2026-10-31T21:26:02.736Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_93e36c2359e5",
-      "type": "signal",
-      "title": "Malware uses LLMs to rank victims by how much they're worth",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "Malware uses LLMs to rank victims by how much they're worth",
-          "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Malware uses LLMs to rank victims by how much they're worth",
-          "url": "https://news.ycombinator.com/item?id=50316531",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Malware uses LLMs to rank victims by how much they're worth”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (190 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Malware uses LLMs to rank victims by how much they're worth",
-              "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Malware uses LLMs to rank victims by how much they're worth",
-              "url": "https://news.ycombinator.com/item?id=50316531",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9503f458d432",
-      "createdAt": "2026-10-31T21:26:02.735Z",
-      "publishedAt": "2026-10-31T21:26:02.735Z",
       "autoPublished": true
     }
   ]
