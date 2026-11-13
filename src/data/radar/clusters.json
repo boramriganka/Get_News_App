@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-13T09:22:25.550Z",
+  "updatedAt": "2026-11-13T17:22:33.690Z",
   "items": [
     {
       "id": "clu_11ae2c557dd7",
@@ -102,7 +102,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-12T18:59:37.000Z",
       "latestAt": "2026-11-12T18:59:37.000Z"
     },
@@ -490,7 +490,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T18:49:47.000Z",
       "latestAt": "2026-11-10T18:49:47.000Z"
     },
@@ -635,106 +635,24 @@
       "latestAt": "2026-11-10T18:27:26.000Z"
     },
     {
-      "id": "clu_979287a8ca0f",
-      "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels",
-      "leadId": "sig_7f4130c0490d",
+      "id": "clu_4e7c5eb20f31",
+      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+      "leadId": "sig_44da454e7900",
       "memberIds": [
-        "sig_7f4130c0490d"
+        "sig_44da454e7900"
       ],
       "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-09T18:58:41.000Z",
-      "latestAt": "2026-11-09T18:58:41.000Z"
-    },
-    {
-      "id": "clu_bc178d287271",
-      "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
-      "leadId": "sig_5ae61e6e1926",
-      "memberIds": [
-        "sig_5ae61e6e1926"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:57:00.000Z",
-      "latestAt": "2026-11-09T18:57:00.000Z"
-    },
-    {
-      "id": "clu_18d7caa669e4",
-      "title": "Shortcuts and Boundaries: Verifiable RL Misalignment and Contextual Safety Learning",
-      "leadId": "sig_4ad107ded120",
-      "memberIds": [
-        "sig_4ad107ded120"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:52:20.000Z",
-      "latestAt": "2026-11-09T18:52:20.000Z"
-    },
-    {
-      "id": "clu_c9135711b105",
-      "title": "Is Persona Generalization Predictable?",
-      "leadId": "sig_1cc5338f4c90",
-      "memberIds": [
-        "sig_1cc5338f4c90"
-      ],
-      "tags": [
-        "ai-papers",
+        "ai-coding",
         "llm"
       ],
       "sources": [
-        "arxiv-ai"
+        "hn"
       ],
       "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:51:03.000Z",
-      "latestAt": "2026-11-09T18:51:03.000Z"
-    },
-    {
-      "id": "clu_9ab6dfe6a40c",
-      "title": "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems",
-      "leadId": "sig_a132dbbae2f3",
-      "memberIds": [
-        "sig_a132dbbae2f3"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:45:28.000Z",
-      "latestAt": "2026-11-09T18:45:28.000Z"
+      "importance": 0.84,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-13T10:18:13Z",
+      "latestAt": "2026-11-13T10:18:13Z"
     },
     {
       "id": "clu_398b27f6b6d6",
@@ -754,7 +672,7 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-10T18:01:15Z",
       "latestAt": "2026-11-10T18:01:15Z"
     },
@@ -855,6 +773,25 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-11-12T05:00:00.000Z",
       "latestAt": "2026-11-12T05:00:00.000Z"
+    },
+    {
+      "id": "clu_d061cd55a4be",
+      "title": "Workflow SDK 5: built for production",
+      "leadId": "sig_2bfaf4838ec5",
+      "memberIds": [
+        "sig_2bfaf4838ec5"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.71,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-12T13:00:00.000Z",
+      "latestAt": "2026-11-12T13:00:00.000Z"
     },
     {
       "id": "clu_7824aba70ba6",
@@ -1213,7 +1150,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T18:29:37.000Z",
       "latestAt": "2026-11-10T18:29:37.000Z"
     },
@@ -1275,101 +1212,6 @@
       "latestAt": "2026-11-10T18:03:17.000Z"
     },
     {
-      "id": "clu_2a607dd60127",
-      "title": "Guiding Data Allocation for Robust Subpopulation Generalization",
-      "leadId": "sig_7c54f445250d",
-      "memberIds": [
-        "sig_7c54f445250d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-11-09T18:59:40.000Z",
-      "latestAt": "2026-11-09T18:59:40.000Z"
-    },
-    {
-      "id": "clu_8d4c8f558857",
-      "title": "Kolmogorov-Chapman Maps: Trajectory-Free Learning for Simulating Molecular Dynamics",
-      "leadId": "sig_300fe897ea0d",
-      "memberIds": [
-        "sig_300fe897ea0d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-09T18:59:13.000Z",
-      "latestAt": "2026-11-09T18:59:13.000Z"
-    },
-    {
-      "id": "clu_50c69ed81e12",
-      "title": "Vendi Anomaly Scores for Efficient and Accurate Anomaly Detection",
-      "leadId": "sig_854ff19af286",
-      "memberIds": [
-        "sig_854ff19af286"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:56:15.000Z",
-      "latestAt": "2026-11-09T18:56:15.000Z"
-    },
-    {
-      "id": "clu_c1d05c9719bb",
-      "title": "Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis",
-      "leadId": "sig_49a7359d7009",
-      "memberIds": [
-        "sig_49a7359d7009"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:53:57.000Z",
-      "latestAt": "2026-11-09T18:53:57.000Z"
-    },
-    {
-      "id": "clu_37a6ed6ac097",
-      "title": "What kills $v$-prediction? A Patch-wise PCA Perspective on Pixel-Space Flow Matching",
-      "leadId": "sig_a2d5f8ba3811",
-      "memberIds": [
-        "sig_a2d5f8ba3811"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:44:37.000Z",
-      "latestAt": "2026-11-09T18:44:37.000Z"
-    },
-    {
       "id": "clu_161c3fde5ecd",
       "title": "AWS emulator",
       "leadId": "sig_70a69d3bb582",
@@ -1408,25 +1250,6 @@
       "latestAt": "2026-11-11T12:05:22Z"
     },
     {
-      "id": "clu_fef05be11436",
-      "title": "Claude Fable 5.2 and Mythos 5.2",
-      "leadId": "sig_796a7f7ee338",
-      "memberIds": [
-        "sig_796a7f7ee338"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.67,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:56:29Z",
-      "latestAt": "2026-11-09T18:56:29Z"
-    },
-    {
       "id": "clu_1e812b49bb7d",
       "title": "Gemini 4 Hydrogen",
       "leadId": "sig_8fdb0296ea11",
@@ -1445,6 +1268,25 @@
       "novelty": 0.6,
       "firstSeenAt": "2026-11-12T18:01:48Z",
       "latestAt": "2026-11-12T18:52:01Z"
+    },
+    {
+      "id": "clu_d139040bf251",
+      "title": "I'm making LLMs work on small and old devices",
+      "leadId": "sig_0667a519c650",
+      "memberIds": [
+        "sig_0667a519c650"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.66,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-12T15:23:10Z",
+      "latestAt": "2026-11-12T15:23:10Z"
     },
     {
       "id": "clu_d6662fd88a3a",
@@ -1504,25 +1346,6 @@
       "latestAt": "2026-11-11T12:05:22Z"
     },
     {
-      "id": "clu_d139040bf251",
-      "title": "I'm making LLMs work on small and old devices",
-      "leadId": "sig_0667a519c650",
-      "memberIds": [
-        "sig_0667a519c650"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.65,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-11-12T15:23:10Z",
-      "latestAt": "2026-11-12T15:23:10Z"
-    },
-    {
       "id": "clu_e6aa8cd7651f",
       "title": "Claude Fable 5.2 Scores 65 on Artificial Analysis, Highest So Far",
       "leadId": "sig_255b56db4a4a",
@@ -1537,9 +1360,28 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.7,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T20:04:55Z",
       "latestAt": "2026-11-09T20:04:55Z"
+    },
+    {
+      "id": "clu_4fa903b406c2",
+      "title": "Brave Search API now accepts agentic payments via the x402 protocol",
+      "leadId": "sig_b3c84623c44d",
+      "memberIds": [
+        "sig_b3c84623c44d"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-13T03:08:08Z",
+      "latestAt": "2026-11-13T03:08:08Z"
     },
     {
       "id": "clu_45d5fae3a723",
@@ -1613,28 +1455,9 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-11T04:56:47Z",
       "latestAt": "2026-11-11T04:56:47Z"
-    },
-    {
-      "id": "clu_4fa903b406c2",
-      "title": "Brave Search API now accepts agentic payments via the x402 protocol",
-      "leadId": "sig_b3c84623c44d",
-      "memberIds": [
-        "sig_b3c84623c44d"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.62,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-13T03:08:08Z",
-      "latestAt": "2026-11-13T03:08:08Z"
     },
     {
       "id": "clu_153c0540582c",
@@ -1765,7 +1588,7 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.83,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-10T17:44:44Z",
       "latestAt": "2026-11-10T17:44:44Z"
     },
@@ -1916,6 +1739,23 @@
       "latestAt": "2026-11-09T21:00:00.000Z"
     },
     {
+      "id": "clu_fbeb0b332d45",
+      "title": "Rust 1.100",
+      "leadId": "sig_b8c82d5c01fe",
+      "memberIds": [
+        "sig_b8c82d5c01fe"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-12T18:39:05Z",
+      "latestAt": "2026-11-12T18:39:05Z"
+    },
+    {
       "id": "clu_c0bb9f61da17",
       "title": "Service degradation on Microsoft 365",
       "leadId": "sig_1704b1c03cb5",
@@ -2052,23 +1892,6 @@
       "latestAt": "2026-11-13T02:16:24Z"
     },
     {
-      "id": "clu_fbeb0b332d45",
-      "title": "Rust 1.100",
-      "leadId": "sig_b8c82d5c01fe",
-      "memberIds": [
-        "sig_b8c82d5c01fe"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-12T18:39:05Z",
-      "latestAt": "2026-11-12T18:39:05Z"
-    },
-    {
       "id": "clu_9962181f2c3e",
       "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
       "leadId": "sig_c52958cc869a",
@@ -2132,7 +1955,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-10T12:11:12Z",
       "latestAt": "2026-11-10T12:11:12Z"
     },
@@ -2188,21 +2011,89 @@
       "latestAt": "2026-11-10T06:01:08Z"
     },
     {
-      "id": "clu_014998a21586",
-      "title": "USPS now offers official ZIP Code boundary polygons",
-      "leadId": "sig_1130d877dd4c",
+      "id": "clu_42f68e4225d5",
+      "title": "Doomsday: Friday, 13 November, A.D. 2026 (1960)",
+      "leadId": "sig_fb5f7b47b18d",
       "memberIds": [
-        "sig_1130d877dd4c"
+        "sig_fb5f7b47b18d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
+      "importance": 0.34,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-11-13T12:10:24Z",
+      "latestAt": "2026-11-13T12:10:24Z"
+    },
+    {
+      "id": "clu_1b5219409414",
+      "title": "IceWM",
+      "leadId": "sig_726f9b131488",
+      "memberIds": [
+        "sig_726f9b131488"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
       "novelty": 1,
-      "firstSeenAt": "2026-11-09T19:58:59Z",
-      "latestAt": "2026-11-09T19:58:59Z"
+      "firstSeenAt": "2026-11-13T04:54:53Z",
+      "latestAt": "2026-11-13T04:54:53Z"
+    },
+    {
+      "id": "clu_0d8882e31c29",
+      "title": "Reverse engineering my Coway air purifier to ditch the cloud",
+      "leadId": "sig_14a056be9cf5",
+      "memberIds": [
+        "sig_14a056be9cf5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-12T22:03:09Z",
+      "latestAt": "2026-11-12T22:03:09Z"
+    },
+    {
+      "id": "clu_9f3aeabf4d46",
+      "title": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
+      "leadId": "sig_2705c7ac411b",
+      "memberIds": [
+        "sig_2705c7ac411b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.77,
+      "firstSeenAt": "2026-11-12T19:51:33Z",
+      "latestAt": "2026-11-12T19:51:33Z"
+    },
+    {
+      "id": "clu_a3e9d5f53c6b",
+      "title": "Dwarf planet candidate appears which takes roughly 280 years to orbit our sun",
+      "leadId": "sig_8025fa7431e4",
+      "memberIds": [
+        "sig_8025fa7431e4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-12T19:05:33Z",
+      "latestAt": "2026-11-12T19:05:33Z"
     },
     {
       "id": "clu_ac3d87f195be",
@@ -2404,26 +2295,9 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.78,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-09T23:08:13Z",
       "latestAt": "2026-11-09T23:08:13Z"
-    },
-    {
-      "id": "clu_8b7052efcf42",
-      "title": "E-means: Outperforming k-means in one-tenth the epochs",
-      "leadId": "sig_8cf24e3bb1c9",
-      "memberIds": [
-        "sig_8cf24e3bb1c9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:45:43Z",
-      "latestAt": "2026-11-09T18:45:43Z"
     },
     {
       "id": "clu_e0b475f6075b",
@@ -2477,40 +2351,6 @@
       "latestAt": "2026-11-12T21:13:26Z"
     },
     {
-      "id": "clu_9f3aeabf4d46",
-      "title": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
-      "leadId": "sig_2705c7ac411b",
-      "memberIds": [
-        "sig_2705c7ac411b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.77,
-      "firstSeenAt": "2026-11-12T19:51:33Z",
-      "latestAt": "2026-11-12T19:51:33Z"
-    },
-    {
-      "id": "clu_a3e9d5f53c6b",
-      "title": "Dwarf planet candidate appears which takes roughly 280 years to orbit our sun",
-      "leadId": "sig_8025fa7431e4",
-      "memberIds": [
-        "sig_8025fa7431e4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-12T19:05:33Z",
-      "latestAt": "2026-11-12T19:05:33Z"
-    },
-    {
       "id": "clu_d9be13a47033",
       "title": "Outlook is down, and so is Microsoft's status page",
       "leadId": "sig_0e48da9eb1b1",
@@ -2557,7 +2397,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-12T14:18:49Z",
       "latestAt": "2026-11-12T14:18:49Z"
     },
@@ -2835,6 +2675,57 @@
       "latestAt": "2026-11-09T21:56:57Z"
     },
     {
+      "id": "clu_611636196d7c",
+      "title": "U.S. October PPI Rises 6.5% YoY, Highest in Nearly Four Years",
+      "leadId": "sig_172d03253a6b",
+      "memberIds": [
+        "sig_172d03253a6b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-13T14:53:32Z",
+      "latestAt": "2026-11-13T14:53:32Z"
+    },
+    {
+      "id": "clu_ba2423a3ce44",
+      "title": "Why Zig over C for Systems Programming",
+      "leadId": "sig_937dcabc0262",
+      "memberIds": [
+        "sig_937dcabc0262"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-13T14:01:13Z",
+      "latestAt": "2026-11-13T14:01:13Z"
+    },
+    {
+      "id": "clu_6caa92a14b08",
+      "title": "AI Is Destroying the Trust Between Writers and Readers",
+      "leadId": "sig_7ac7b8ca9e1e",
+      "memberIds": [
+        "sig_7ac7b8ca9e1e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-13T11:13:46Z",
+      "latestAt": "2026-11-13T11:13:46Z"
+    },
+    {
       "id": "clu_5ba6c022c46e",
       "title": "Microsoft Outlook/365 still down after 12 hours",
       "leadId": "sig_a30e0ab02542",
@@ -2852,11 +2743,11 @@
       "latestAt": "2026-11-13T05:08:23Z"
     },
     {
-      "id": "clu_1b5219409414",
-      "title": "IceWM",
-      "leadId": "sig_726f9b131488",
+      "id": "clu_26bd63efb849",
+      "title": "Switcher (2004)",
+      "leadId": "sig_9b71624b2216",
       "memberIds": [
-        "sig_726f9b131488"
+        "sig_9b71624b2216"
       ],
       "tags": [],
       "sources": [
@@ -2865,8 +2756,8 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-11-13T04:54:53Z",
-      "latestAt": "2026-11-13T04:54:53Z"
+      "firstSeenAt": "2026-11-13T03:14:59Z",
+      "latestAt": "2026-11-13T03:14:59Z"
     },
     {
       "id": "clu_ea9f3e461a0b",
@@ -3017,7 +2908,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-10T15:12:16Z",
       "latestAt": "2026-11-10T15:12:16Z"
     },
@@ -3051,7 +2942,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T11:51:19Z",
       "latestAt": "2026-11-10T11:51:19Z"
     },
@@ -3124,28 +3015,11 @@
       "latestAt": "2026-11-10T00:07:17Z"
     },
     {
-      "id": "clu_be18b0dbe676",
-      "title": "CUI – Native UI components for C",
-      "leadId": "sig_fc11e7ab6893",
+      "id": "clu_7c5e4263a390",
+      "title": "Brazil's Caixa insurer breach exposes names and tax IDs of all 7.6M customers",
+      "leadId": "sig_66162cadea69",
       "memberIds": [
-        "sig_fc11e7ab6893"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T19:35:16Z",
-      "latestAt": "2026-11-09T19:35:16Z"
-    },
-    {
-      "id": "clu_26bd63efb849",
-      "title": "Switcher (2004)",
-      "leadId": "sig_9b71624b2216",
-      "memberIds": [
-        "sig_9b71624b2216"
+        "sig_66162cadea69"
       ],
       "tags": [],
       "sources": [
@@ -3153,9 +3027,60 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-13T03:14:59Z",
-      "latestAt": "2026-11-13T03:14:59Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-13T15:52:04Z",
+      "latestAt": "2026-11-13T15:52:04Z"
+    },
+    {
+      "id": "clu_02a56ef4580e",
+      "title": "Jonathan Blow – If AI Solved Coding, Why Is My Software Still the Same? [video]",
+      "leadId": "sig_4f5b4ce8cb48",
+      "memberIds": [
+        "sig_4f5b4ce8cb48"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.87,
+      "firstSeenAt": "2026-11-13T15:08:44Z",
+      "latestAt": "2026-11-13T15:08:44Z"
+    },
+    {
+      "id": "clu_b4a2969d1488",
+      "title": "The 42-Year Journey to Bring 'Neuromancer' to the Screen",
+      "leadId": "sig_9f23e5cd6b24",
+      "memberIds": [
+        "sig_9f23e5cd6b24"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-13T14:28:32Z",
+      "latestAt": "2026-11-13T14:28:32Z"
+    },
+    {
+      "id": "clu_5caf55fb5f97",
+      "title": "The Dawn of the Data Intelligence Engineer",
+      "leadId": "sig_7fba2581dcdf",
+      "memberIds": [
+        "sig_7fba2581dcdf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-13T09:08:18Z",
+      "latestAt": "2026-11-13T09:08:18Z"
     },
     {
       "id": "clu_e2e5a71424b3",
@@ -3340,7 +3265,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T22:59:13Z",
       "latestAt": "2026-11-09T22:59:13Z"
     },
@@ -3357,26 +3282,77 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-09T22:19:12Z",
       "latestAt": "2026-11-09T22:19:12Z"
     },
     {
-      "id": "clu_0dffefbb70b5",
-      "title": "Show HN: MeowDisplay Is iPhone Mirroring, but in Reverse",
-      "leadId": "sig_f0a7364ef803",
+      "id": "clu_9afa2014101b",
+      "title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
+      "leadId": "sig_5f1afeeb96c0",
       "memberIds": [
-        "sig_f0a7364ef803"
+        "sig_5f1afeeb96c0"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T18:39:22Z",
-      "latestAt": "2026-11-09T18:39:22Z"
+      "importance": 0.3,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-13T15:29:10Z",
+      "latestAt": "2026-11-13T15:29:10Z"
+    },
+    {
+      "id": "clu_7c35613be407",
+      "title": "EU Digital Identity Wallet rollout: every EU state on one board",
+      "leadId": "sig_69fe561982a0",
+      "memberIds": [
+        "sig_69fe561982a0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-13T14:58:07Z",
+      "latestAt": "2026-11-13T14:58:07Z"
+    },
+    {
+      "id": "clu_298fae668ca0",
+      "title": "A technical vision for the Haskell ecosystem",
+      "leadId": "sig_86b7f002df78",
+      "memberIds": [
+        "sig_86b7f002df78"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-13T14:43:12Z",
+      "latestAt": "2026-11-13T14:43:12Z"
+    },
+    {
+      "id": "clu_b9cc7966d914",
+      "title": "US test reactor cleared for operations",
+      "leadId": "sig_36cc0efaacaa",
+      "memberIds": [
+        "sig_36cc0efaacaa"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-13T13:54:49Z",
+      "latestAt": "2026-11-13T13:54:49Z"
     },
     {
       "id": "clu_0b4196cf65bd",
@@ -3651,38 +3627,21 @@
       "latestAt": "2026-11-09T22:15:13Z"
     },
     {
-      "id": "clu_49f413167466",
-      "title": "Parking-app convenience fees in 312 U.S. cities (median $0.35 per session)",
-      "leadId": "sig_dc00d8f8c3be",
+      "id": "clu_2c60dc06341e",
+      "title": "Lonewolf 0.3 – A standalone XMPP server written in Rust",
+      "leadId": "sig_4f31dbe9014d",
       "memberIds": [
-        "sig_dc00d8f8c3be"
+        "sig_4f31dbe9014d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-09T19:55:53Z",
-      "latestAt": "2026-11-09T19:55:53Z"
-    },
-    {
-      "id": "clu_571477a5a306",
-      "title": "Show HN: Someone Was Here – Find out who used your Mac while you were away",
-      "leadId": "sig_3b1b16241187",
-      "memberIds": [
-        "sig_3b1b16241187"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-11-09T18:50:56Z",
-      "latestAt": "2026-11-09T18:50:56Z"
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-13T14:28:40Z",
+      "latestAt": "2026-11-13T14:28:40Z"
     },
     {
       "id": "clu_6ab0ee4c1b29",
@@ -3782,7 +3741,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.78,
+      "novelty": 0.82,
       "firstSeenAt": "2026-11-11T13:34:24Z",
       "latestAt": "2026-11-11T13:34:24Z"
     },
@@ -3833,7 +3792,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.83,
+      "novelty": 0.87,
       "firstSeenAt": "2026-11-10T15:01:19Z",
       "latestAt": "2026-11-10T15:01:19Z"
     },
@@ -3923,21 +3882,21 @@
       "latestAt": "2026-11-09T20:54:02Z"
     },
     {
-      "id": "clu_8720eb0fa75d",
-      "title": "Here comes the sun[light]:An ambient Daylight Clock with time and space controls",
-      "leadId": "sig_77e3680794b4",
+      "id": "clu_ce3f3d9da55e",
+      "title": "Palmfrets, Minnesota guitarist's invention, strikes a new chord",
+      "leadId": "sig_bb8608a04f3d",
       "memberIds": [
-        "sig_77e3680794b4"
+        "sig_bb8608a04f3d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-11-09T20:00:32Z",
-      "latestAt": "2026-11-09T20:00:32Z"
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-13T15:08:07Z",
+      "latestAt": "2026-11-13T15:08:07Z"
     },
     {
       "id": "clu_002eb0ec9eba",
@@ -4071,7 +4030,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T12:20:06Z",
       "latestAt": "2026-11-10T12:20:06Z"
     },
@@ -4159,6 +4118,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-09T21:40:51Z",
       "latestAt": "2026-11-09T21:40:51Z"
+    },
+    {
+      "id": "clu_af5bd129f66b",
+      "title": "North Korean hackers used fake video calls in $400M crypto hack, says FBI",
+      "leadId": "sig_37135c06c5d3",
+      "memberIds": [
+        "sig_37135c06c5d3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-13T16:50:22Z",
+      "latestAt": "2026-11-13T16:50:22Z"
     },
     {
       "id": "clu_55ea152be0a9",
@@ -4280,6 +4256,23 @@
       "latestAt": "2026-11-10T00:11:09Z"
     },
     {
+      "id": "clu_63cf2ad4219a",
+      "title": "Arm boss Rene Haas approached in Nvidia CEO search",
+      "leadId": "sig_bbccf64c970d",
+      "memberIds": [
+        "sig_bbccf64c970d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-13T17:10:33Z",
+      "latestAt": "2026-11-13T17:10:33Z"
+    },
+    {
       "id": "clu_e0d57c733f30",
       "title": "Researchers discover rare star system that emits radio signals every 8 minutes",
       "leadId": "sig_da3dc6dab960",
@@ -4346,23 +4339,6 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-11-11T00:15:33Z",
       "latestAt": "2026-11-11T00:15:33Z"
-    },
-    {
-      "id": "clu_5caf55fb5f97",
-      "title": "The Dawn of the Data Intelligence Engineer",
-      "leadId": "sig_7fba2581dcdf",
-      "memberIds": [
-        "sig_7fba2581dcdf"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-11-13T09:08:18Z",
-      "latestAt": "2026-11-13T09:08:18Z"
     },
     {
       "id": "clu_22f115739ab7",
