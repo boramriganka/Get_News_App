@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-11-13T00:10:59.947Z",
+  "updatedAt": "2026-11-13T07:49:49.739Z",
   "items": [
+    {
+      "id": "post_26101226ca95",
+      "type": "signal",
+      "title": "WTF are evals? How to test agents and the software they use",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "WTF are evals? How to test agents and the software they use",
+          "url": "https://vercel.com/blog/wtf-are-evals",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “WTF are evals? How to test agents and the software they use”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "WTF are evals? How to test agents and the software they use",
+              "url": "https://vercel.com/blog/wtf-are-evals",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_76d58fadce91",
+      "createdAt": "2026-11-13T07:49:49.738Z",
+      "publishedAt": "2026-11-13T07:49:49.738Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_564f42f2e55e",
+      "type": "signal",
+      "title": "AWS emulator",
+      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
+      "sources": [
+        {
+          "title": "AWS emulator",
+          "url": "https://github.com/aws/aws-emulator",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: AWS emulator",
+          "url": "https://news.ycombinator.com/item?id=50456631",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “AWS emulator”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (882 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AWS emulator",
+              "url": "https://github.com/aws/aws-emulator",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: AWS emulator",
+              "url": "https://news.ycombinator.com/item?id=50456631",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_161c3fde5ecd",
+      "createdAt": "2026-11-13T07:49:49.738Z",
+      "publishedAt": "2026-11-13T07:49:49.739Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1b9013a7cd4f",
+      "type": "signal",
+      "title": "Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
+      "dek": "Signal note · 3 sources · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v22.23.5",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Node.js 2026-11-11, Version 24.22.3 'Krypton' (LTS), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v24.22.3",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Node.js 2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v26.13.1",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95”. The radar grouped this as 3 related items across 1 source on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v22.23.5",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Node.js 2026-11-11, Version 24.22.3 'Krypton' (LTS), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v24.22.3",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Node.js 2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v26.13.1",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_862312ba45b4",
+      "createdAt": "2026-11-13T07:49:49.733Z",
+      "publishedAt": "2026-11-13T07:49:49.734Z",
+      "autoPublished": true
+    },
     {
       "id": "post_695fe94e9daf",
       "type": "signal",
@@ -7245,209 +7428,6 @@
       "clusterId": "clu_a45e709f93a1",
       "createdAt": "2026-11-01T07:25:47.563Z",
       "publishedAt": "2026-11-01T07:25:47.563Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_83e2f4706c0f",
-      "type": "signal",
-      "title": "Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)",
-          "url": "https://epoyraz.github.io/nes-contra-us",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)",
-          "url": "https://news.ycombinator.com/item?id=50319169",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (47 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)",
-              "url": "https://epoyraz.github.io/nes-contra-us",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: NES Contra (1987) port (ASM –> C and then C –> WebAssembly)",
-              "url": "https://news.ycombinator.com/item?id=50319169",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_49158a9cb01e",
-      "createdAt": "2026-11-01T07:25:47.563Z",
-      "publishedAt": "2026-11-01T07:25:47.563Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a5e33441b0a1",
-      "type": "signal",
-      "title": "Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL",
-      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL",
-          "url": "https://github.com/xqlsystems/xarray-sql/blob/6debe2495dcb4e8fac20ab97df5b89baae2a31a6/benchmarks/ml/01_attention.py",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL",
-          "url": "https://news.ycombinator.com/item?id=50309479",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (20 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL",
-              "url": "https://github.com/xqlsystems/xarray-sql/blob/6debe2495dcb4e8fac20ab97df5b89baae2a31a6/benchmarks/ml/01_attention.py",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Automatic deduction of FlashAttention kernel from ~25 lines of SQL",
-              "url": "https://news.ycombinator.com/item?id=50309479",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f8033a6cf09f",
-      "createdAt": "2026-11-01T07:25:47.559Z",
-      "publishedAt": "2026-11-01T07:25:47.560Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8477e92144f2",
-      "type": "signal",
-      "title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
-      "dek": "Signal note · 2 sources · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
-          "url": "https://sketch.wakeshift.ai/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Sketch Stadium – watch your agent play Pictionary",
-          "url": "https://news.ycombinator.com/item?id=50305218",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
-          "url": "https://sketch.wakeshift.ai/games/q5ucru",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Sketch Stadium – watch your agent play Pictionary",
-          "url": "https://news.ycombinator.com/item?id=50305218",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Sketch Stadium – watch your agent play Pictionary”. The radar grouped this as 2 related items across 1 source on the AI agents beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
-              "url": "https://sketch.wakeshift.ai/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Sketch Stadium – watch your agent play Pictionary",
-              "url": "https://news.ycombinator.com/item?id=50305218",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
-              "url": "https://sketch.wakeshift.ai/games/q5ucru",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Sketch Stadium – watch your agent play Pictionary",
-              "url": "https://news.ycombinator.com/item?id=50305218",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_832ecbdceec0",
-      "createdAt": "2026-11-01T01:01:23.169Z",
-      "publishedAt": "2026-11-01T01:01:23.169Z",
       "autoPublished": true
     }
   ]
