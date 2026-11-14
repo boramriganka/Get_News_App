@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-13T22:52:24.389Z",
+  "updatedAt": "2026-11-14T02:59:48.543Z",
   "items": [
     {
       "id": "clu_6db98f56b679",
@@ -38,7 +38,7 @@
       ],
       "size": 2,
       "importance": 0.93,
-      "novelty": 0.67,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-11T00:00:00.000Z",
       "latestAt": "2026-11-12T00:00:00.000Z"
     },
@@ -647,7 +647,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T18:27:26.000Z",
       "latestAt": "2026-11-10T18:27:26.000Z"
     },
@@ -667,7 +667,7 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-13T10:18:13Z",
       "latestAt": "2026-11-13T10:18:13Z"
     },
@@ -689,9 +689,29 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T18:01:15Z",
       "latestAt": "2026-11-10T18:01:15Z"
+    },
+    {
+      "id": "clu_d93bcdbfaaa6",
+      "title": "Anthropic Upgrades Claude Code Projects to Run Parallel AI Workers Hands-Free",
+      "leadId": "sig_da51afadad30",
+      "memberIds": [
+        "sig_da51afadad30"
+      ],
+      "tags": [
+        "ai-coding",
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.79,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-14T00:28:11Z",
+      "latestAt": "2026-11-14T00:28:11Z"
     },
     {
       "id": "clu_948fa1a32641",
@@ -1339,7 +1359,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.82,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-12T15:23:10Z",
       "latestAt": "2026-11-12T15:23:10Z"
     },
@@ -1377,7 +1397,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.8,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-11T18:32:42Z",
       "latestAt": "2026-11-11T18:32:42Z"
     },
@@ -1491,7 +1511,7 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-11T04:56:47Z",
       "latestAt": "2026-11-11T04:56:47Z"
     },
@@ -1648,25 +1668,6 @@
       "latestAt": "2026-11-10T17:44:44Z"
     },
     {
-      "id": "clu_f65a6c3b3000",
-      "title": "Gemini 4 Carbon is now available",
-      "leadId": "sig_a525fa830b85",
-      "memberIds": [
-        "sig_a525fa830b85"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.61,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T16:07:15Z",
-      "latestAt": "2026-11-10T16:07:15Z"
-    },
-    {
       "id": "clu_e8a7ee7a1d57",
       "title": "An Open Field Guide to Inference Engineering",
       "leadId": "sig_a5749ddac123",
@@ -1684,6 +1685,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-10T17:55:07Z",
       "latestAt": "2026-11-10T17:55:07Z"
+    },
+    {
+      "id": "clu_72f7805a74fa",
+      "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+      "leadId": "sig_10c60fc60c0f",
+      "memberIds": [
+        "sig_10c60fc60c0f"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.59,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-14T00:06:04Z",
+      "latestAt": "2026-11-14T00:06:04Z"
     },
     {
       "id": "clu_71b581ead086",
@@ -1757,7 +1777,7 @@
       ],
       "size": 1,
       "importance": 0.57,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-11T14:21:27Z",
       "latestAt": "2026-11-11T14:21:27Z"
     },
@@ -1887,17 +1907,19 @@
       "title": "FAA Issues National Ground Stop",
       "leadId": "sig_6c01cbd04af3",
       "memberIds": [
-        "sig_6c01cbd04af3"
+        "sig_6c01cbd04af3",
+        "sig_9c247e087592",
+        "sig_e8ba5d12be22"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
-      "size": 1,
+      "size": 3,
       "importance": 0.36,
       "novelty": 0.91,
       "firstSeenAt": "2026-11-13T21:05:53Z",
-      "latestAt": "2026-11-13T21:05:53Z"
+      "latestAt": "2026-11-14T01:30:01Z"
     },
     {
       "id": "clu_fbeb0b332d45",
@@ -2019,23 +2041,6 @@
       "latestAt": "2026-11-10T16:37:44Z"
     },
     {
-      "id": "clu_f3abeffb1c40",
-      "title": "Smart home devices should work without the internet",
-      "leadId": "sig_f8fef665ff3e",
-      "memberIds": [
-        "sig_f8fef665ff3e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.36,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-10T15:25:20Z",
-      "latestAt": "2026-11-10T15:25:20Z"
-    },
-    {
       "id": "clu_687a6302633f",
       "title": "Nvidia employees petition to bring back Jensen Huang",
       "leadId": "sig_0a32920355dc",
@@ -2121,21 +2126,21 @@
       "latestAt": "2026-11-10T19:50:46Z"
     },
     {
-      "id": "clu_801717e0c0ff",
-      "title": "AlphaProof Code",
-      "leadId": "sig_f8c1a7370c13",
+      "id": "clu_e8c6a073843a",
+      "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
+      "leadId": "sig_e940fd987572",
       "memberIds": [
-        "sig_f8c1a7370c13"
+        "sig_e940fd987572"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T12:11:12Z",
-      "latestAt": "2026-11-10T12:11:12Z"
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-13T17:30:10Z",
+      "latestAt": "2026-11-13T17:30:10Z"
     },
     {
       "id": "clu_42f68e4225d5",
@@ -2303,7 +2308,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-10T21:25:03Z",
       "latestAt": "2026-11-10T21:25:03Z"
     },
@@ -2354,7 +2359,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-10T18:02:02Z",
       "latestAt": "2026-11-10T18:02:02Z"
     },
@@ -2393,6 +2398,23 @@
       "latestAt": "2026-11-10T16:15:43Z"
     },
     {
+      "id": "clu_6662000fce89",
+      "title": "Live airband on all frequencies from KORS. Victoria, CA also ground stopped",
+      "leadId": "sig_117b7aeaaeee",
+      "memberIds": [
+        "sig_117b7aeaaeee"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.77,
+      "firstSeenAt": "2026-11-13T22:04:24Z",
+      "latestAt": "2026-11-13T22:04:24Z"
+    },
+    {
       "id": "clu_41a8819f5df3",
       "title": "$11.4M in Nvidia hardware vanishes during shipment from CA to TX",
       "leadId": "sig_406adb72e894",
@@ -2427,11 +2449,11 @@
       "latestAt": "2026-11-13T18:18:37Z"
     },
     {
-      "id": "clu_e8c6a073843a",
-      "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
-      "leadId": "sig_e940fd987572",
+      "id": "clu_1d215b07c575",
+      "title": "After 600 experiments, here's what I discovered about JEPA world models",
+      "leadId": "sig_ea0776201252",
       "memberIds": [
-        "sig_e940fd987572"
+        "sig_ea0776201252"
       ],
       "tags": [],
       "sources": [
@@ -2439,9 +2461,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-13T17:30:10Z",
-      "latestAt": "2026-11-13T17:30:10Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-13T17:55:28Z",
+      "latestAt": "2026-11-13T17:55:28Z"
     },
     {
       "id": "clu_e0b475f6075b",
@@ -2716,39 +2738,38 @@
       "latestAt": "2026-11-10T17:02:32Z"
     },
     {
-      "id": "clu_ab5196622eb7",
-      "title": "What's new in the .NET 11 runtime",
-      "leadId": "sig_52fb6312db3a",
+      "id": "clu_465048956cd1",
+      "title": "Ukraine knocks out 36% of Russia's oil refining capacity in under two weeks",
+      "leadId": "sig_3438ef0fe135",
       "memberIds": [
-        "sig_52fb6312db3a",
-        "sig_8eacae9504da"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T12:20:07Z",
-      "latestAt": "2026-11-10T16:01:27Z"
-    },
-    {
-      "id": "clu_ecdb74e10cbd",
-      "title": "Ableton Live 13",
-      "leadId": "sig_188db393b236",
-      "memberIds": [
-        "sig_188db393b236"
+        "sig_3438ef0fe135"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T12:58:04Z",
-      "latestAt": "2026-11-10T12:58:04Z"
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-14T01:10:22Z",
+      "latestAt": "2026-11-14T01:10:22Z"
+    },
+    {
+      "id": "clu_6cd9e8f03692",
+      "title": "All US airports are currently ground stopped",
+      "leadId": "sig_a99b67c91f9f",
+      "memberIds": [
+        "sig_a99b67c91f9f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-13T21:06:52Z",
+      "latestAt": "2026-11-13T21:06:52Z"
     },
     {
       "id": "clu_5584d0611b73",
@@ -2785,6 +2806,23 @@
       "latestAt": "2026-11-13T19:51:56Z"
     },
     {
+      "id": "clu_ea75c7b18173",
+      "title": "Found: A protein that drives ageing without unleashing inflammation",
+      "leadId": "sig_b99b3bf0ad66",
+      "memberIds": [
+        "sig_b99b3bf0ad66"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-13T19:25:21Z",
+      "latestAt": "2026-11-13T19:25:21Z"
+    },
+    {
       "id": "clu_f3bf55ff64c4",
       "title": "FM-1 Workbench",
       "leadId": "sig_9ce677af6082",
@@ -2802,11 +2840,11 @@
       "latestAt": "2026-11-13T19:14:02Z"
     },
     {
-      "id": "clu_1d215b07c575",
-      "title": "After 600 experiments, here's what I discovered about JEPA world models",
-      "leadId": "sig_ea0776201252",
+      "id": "clu_5952114dc63e",
+      "title": "Models can now transmit viruses in weight-space",
+      "leadId": "sig_853e3d7c5453",
       "memberIds": [
-        "sig_ea0776201252"
+        "sig_853e3d7c5453"
       ],
       "tags": [],
       "sources": [
@@ -2814,9 +2852,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-13T17:55:28Z",
-      "latestAt": "2026-11-13T17:55:28Z"
+      "novelty": 0.78,
+      "firstSeenAt": "2026-11-13T18:33:35Z",
+      "latestAt": "2026-11-13T18:33:35Z"
+    },
+    {
+      "id": "clu_725453b8551e",
+      "title": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
+      "leadId": "sig_3d3e0a33fa9e",
+      "memberIds": [
+        "sig_3d3e0a33fa9e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-13T17:58:37Z",
+      "latestAt": "2026-11-13T17:58:37Z"
     },
     {
       "id": "clu_17c084b13795",
@@ -2836,6 +2891,23 @@
       "latestAt": "2026-11-13T17:55:23Z"
     },
     {
+      "id": "clu_ce3f3d9da55e",
+      "title": "Palmfrets, Minnesota guitarist's invention, strikes a new chord",
+      "leadId": "sig_bb8608a04f3d",
+      "memberIds": [
+        "sig_bb8608a04f3d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-13T15:08:07Z",
+      "latestAt": "2026-11-13T15:08:07Z"
+    },
+    {
       "id": "clu_611636196d7c",
       "title": "U.S. October PPI Rises 6.5% YoY, Highest in Nearly Four Years",
       "leadId": "sig_172d03253a6b",
@@ -2848,7 +2920,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-13T14:53:32Z",
       "latestAt": "2026-11-13T14:53:32Z"
     },
@@ -2950,7 +3022,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-12T18:22:22Z",
       "latestAt": "2026-11-12T18:22:22Z"
     },
@@ -3074,38 +3146,38 @@
       "latestAt": "2026-11-11T01:56:31Z"
     },
     {
-      "id": "clu_c80f9d83e16e",
-      "title": "Show HN: Valencia, Spain in Sim City/Isometric View",
-      "leadId": "sig_37bd14125c98",
+      "id": "clu_18a9a110769d",
+      "title": "Amtrak booking system experiencing major issues amid nationwide FAA ground stop",
+      "leadId": "sig_18713f91f295",
       "memberIds": [
-        "sig_37bd14125c98"
+        "sig_18713f91f295"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-11-10T15:12:16Z",
-      "latestAt": "2026-11-10T15:12:16Z"
+      "importance": 0.31,
+      "novelty": 0.64,
+      "firstSeenAt": "2026-11-14T00:52:29Z",
+      "latestAt": "2026-11-14T00:52:29Z"
     },
     {
-      "id": "clu_b941dbb9fd0f",
-      "title": "The Hardest Tarball?",
-      "leadId": "sig_727311c8497c",
+      "id": "clu_b15fe3658e27",
+      "title": "Terminal borders that don't cost a cell",
+      "leadId": "sig_7df059f63f11",
       "memberIds": [
-        "sig_727311c8497c"
+        "sig_7df059f63f11"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T15:00:39Z",
-      "latestAt": "2026-11-10T15:00:39Z"
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-13T23:06:40Z",
+      "latestAt": "2026-11-13T23:06:40Z"
     },
     {
       "id": "clu_e6db82eb6429",
@@ -3125,11 +3197,11 @@
       "latestAt": "2026-11-13T21:08:49Z"
     },
     {
-      "id": "clu_6cd9e8f03692",
-      "title": "All US airports are currently ground stopped",
-      "leadId": "sig_a99b67c91f9f",
+      "id": "clu_6d9e820321d9",
+      "title": "Perplexity Decider v1.3: Training, eval, and use cases",
+      "leadId": "sig_18188c8ad3a8",
       "memberIds": [
-        "sig_a99b67c91f9f"
+        "sig_18188c8ad3a8"
       ],
       "tags": [],
       "sources": [
@@ -3137,26 +3209,9 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-13T21:06:52Z",
-      "latestAt": "2026-11-13T21:06:52Z"
-    },
-    {
-      "id": "clu_5952114dc63e",
-      "title": "Models can now transmit viruses in weight-space",
-      "leadId": "sig_853e3d7c5453",
-      "memberIds": [
-        "sig_853e3d7c5453"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-11-13T18:33:35Z",
-      "latestAt": "2026-11-13T18:33:35Z"
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-13T19:24:47Z",
+      "latestAt": "2026-11-13T19:24:47Z"
     },
     {
       "id": "clu_275a86ed4a52",
@@ -3174,23 +3229,6 @@
       "novelty": 0.78,
       "firstSeenAt": "2026-11-13T18:29:16Z",
       "latestAt": "2026-11-13T18:29:16Z"
-    },
-    {
-      "id": "clu_725453b8551e",
-      "title": "Show HN: Isometric SF – A pixel-art map of the SF Bay Area",
-      "leadId": "sig_3d3e0a33fa9e",
-      "memberIds": [
-        "sig_3d3e0a33fa9e"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.77,
-      "firstSeenAt": "2026-11-13T17:58:37Z",
-      "latestAt": "2026-11-13T17:58:37Z"
     },
     {
       "id": "clu_23db92842e2f",
@@ -3242,23 +3280,6 @@
       "novelty": 0.87,
       "firstSeenAt": "2026-11-13T15:08:44Z",
       "latestAt": "2026-11-13T15:08:44Z"
-    },
-    {
-      "id": "clu_ce3f3d9da55e",
-      "title": "Palmfrets, Minnesota guitarist's invention, strikes a new chord",
-      "leadId": "sig_bb8608a04f3d",
-      "memberIds": [
-        "sig_bb8608a04f3d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-13T15:08:07Z",
-      "latestAt": "2026-11-13T15:08:07Z"
     },
     {
       "id": "clu_2c60dc06341e",
@@ -3426,7 +3447,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 0.95,
       "firstSeenAt": "2026-11-11T02:57:08Z",
       "latestAt": "2026-11-11T02:57:08Z"
     },
@@ -3448,11 +3469,11 @@
       "latestAt": "2026-11-10T22:14:03Z"
     },
     {
-      "id": "clu_ea75c7b18173",
-      "title": "Found: A protein that drives ageing without unleashing inflammation",
-      "leadId": "sig_b99b3bf0ad66",
+      "id": "clu_beeb544263f7",
+      "title": "What Happened to 3Com?",
+      "leadId": "sig_0e959caf89bd",
       "memberIds": [
-        "sig_b99b3bf0ad66"
+        "sig_0e959caf89bd"
       ],
       "tags": [],
       "sources": [
@@ -3460,16 +3481,16 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-13T19:25:21Z",
-      "latestAt": "2026-11-13T19:25:21Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-11-13T23:48:59Z",
+      "latestAt": "2026-11-13T23:48:59Z"
     },
     {
-      "id": "clu_6d9e820321d9",
-      "title": "Perplexity Decider v1.3: Training, eval, and use cases",
-      "leadId": "sig_18188c8ad3a8",
+      "id": "clu_9e51169de531",
+      "title": "Live-migration support in FreeBSD and bhyve coming",
+      "leadId": "sig_aedbce8daeec",
       "memberIds": [
-        "sig_18188c8ad3a8"
+        "sig_aedbce8daeec"
       ],
       "tags": [],
       "sources": [
@@ -3477,9 +3498,9 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-13T19:24:47Z",
-      "latestAt": "2026-11-13T19:24:47Z"
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-13T19:58:42Z",
+      "latestAt": "2026-11-13T19:58:42Z"
     },
     {
       "id": "clu_c8d7ec714399",
@@ -3528,7 +3549,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-13T14:58:07Z",
       "latestAt": "2026-11-13T14:58:07Z"
     },
@@ -3715,7 +3736,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-11-11T16:05:18Z",
       "latestAt": "2026-11-11T16:05:18Z"
     },
@@ -3805,11 +3826,11 @@
       "latestAt": "2026-11-10T19:03:54Z"
     },
     {
-      "id": "clu_6662000fce89",
-      "title": "Live airband on all frequencies from KORS. Victoria, CA also ground stopped",
-      "leadId": "sig_117b7aeaaeee",
+      "id": "clu_9c131a0c38d9",
+      "title": "Show HN: Live map of U.S. flights during tonight's FAA nationwide ground stop",
+      "leadId": "sig_7ab113adec14",
       "memberIds": [
-        "sig_117b7aeaaeee"
+        "sig_7ab113adec14"
       ],
       "tags": [],
       "sources": [
@@ -3817,16 +3838,16 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.77,
-      "firstSeenAt": "2026-11-13T22:04:24Z",
-      "latestAt": "2026-11-13T22:04:24Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-11-13T23:17:39Z",
+      "latestAt": "2026-11-13T23:17:39Z"
     },
     {
-      "id": "clu_9e51169de531",
-      "title": "Live-migration support in FreeBSD and bhyve coming",
-      "leadId": "sig_aedbce8daeec",
+      "id": "clu_9b6101a6676a",
+      "title": "How Not to Build a Music Player",
+      "leadId": "sig_7b5cb229ebdd",
       "memberIds": [
-        "sig_aedbce8daeec"
+        "sig_7b5cb229ebdd"
       ],
       "tags": [],
       "sources": [
@@ -3834,9 +3855,9 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-13T19:58:42Z",
-      "latestAt": "2026-11-13T19:58:42Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-13T23:04:30Z",
+      "latestAt": "2026-11-13T23:04:30Z"
     },
     {
       "id": "clu_6ab0ee4c1b29",
@@ -3902,7 +3923,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.91,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-11T19:47:59Z",
       "latestAt": "2026-11-11T19:47:59Z"
     },
@@ -3936,7 +3957,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.82,
+      "novelty": 0.85,
       "firstSeenAt": "2026-11-11T13:34:24Z",
       "latestAt": "2026-11-11T13:34:24Z"
     },
@@ -3975,38 +3996,21 @@
       "latestAt": "2026-11-11T02:23:25Z"
     },
     {
-      "id": "clu_1dfa52d16dd8",
-      "title": "Show HN: Aircad – Professional drafting and 3D modeling in the browser",
-      "leadId": "sig_a8cc20c7d5a4",
+      "id": "clu_f91dd5251a01",
+      "title": "Lying to Zed to get its remote server running on FreeBSD",
+      "leadId": "sig_9b69385642c8",
       "memberIds": [
-        "sig_a8cc20c7d5a4"
+        "sig_9b69385642c8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T15:01:19Z",
-      "latestAt": "2026-11-10T15:01:19Z"
-    },
-    {
-      "id": "clu_f04858da1f74",
-      "title": "Let over Lambda–50 Years of Lisp (2008)",
-      "leadId": "sig_252a67cf93cb",
-      "memberIds": [
-        "sig_252a67cf93cb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T12:35:27Z",
-      "latestAt": "2026-11-10T12:35:27Z"
+      "importance": 0.28,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-13T22:54:47Z",
+      "latestAt": "2026-11-13T22:54:47Z"
     },
     {
       "id": "clu_68d9424af082",
@@ -4106,60 +4110,43 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.8,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-11T13:19:45Z",
       "latestAt": "2026-11-11T13:19:45Z"
     },
     {
-      "id": "clu_729445ebf2b2",
-      "title": "Palantir hires a former Democratic senator as it faces scrutiny in new Congress",
-      "leadId": "sig_a181ee0d6a1a",
+      "id": "clu_b5037e947a16",
+      "title": "Nvidia director sold nearly $1B in stock weeks before the Jensen Huang scandal",
+      "leadId": "sig_7039aca8dbba",
       "memberIds": [
-        "sig_a181ee0d6a1a"
+        "sig_7039aca8dbba"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-10T15:59:34Z",
-      "latestAt": "2026-11-10T15:59:34Z"
+      "importance": 0.27,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-11-14T02:21:36Z",
+      "latestAt": "2026-11-14T02:21:36Z"
     },
     {
-      "id": "clu_2f806bee0196",
-      "title": "The Death Knell of Digital Search",
-      "leadId": "sig_27dbee0fa449",
+      "id": "clu_eb04d5d15c24",
+      "title": "Elephants Found to Be Increasingly Isolated Leading to Fractured Social Networks",
+      "leadId": "sig_f98d19f282ec",
       "memberIds": [
-        "sig_27dbee0fa449"
+        "sig_f98d19f282ec"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T14:41:36Z",
-      "latestAt": "2026-11-10T14:41:36Z"
-    },
-    {
-      "id": "clu_03aae782f4e6",
-      "title": "Safety in Algae Home Experiments",
-      "leadId": "sig_4becb884ee78",
-      "memberIds": [
-        "sig_4becb884ee78"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-10T12:20:06Z",
-      "latestAt": "2026-11-10T12:20:06Z"
+      "importance": 0.27,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-14T02:02:42Z",
+      "latestAt": "2026-11-14T02:02:42Z"
     },
     {
       "id": "clu_1124db3ed468",
@@ -4276,7 +4263,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.8,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-12T10:37:47Z",
       "latestAt": "2026-11-12T10:37:47Z"
     },
