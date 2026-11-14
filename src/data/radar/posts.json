@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-11-13T22:31:05.249Z",
+  "updatedAt": "2026-11-14T03:05:20.588Z",
   "items": [
+    {
+      "id": "post_0671720a6fcc",
+      "type": "signal",
+      "title": "Goal Encoding in LLMs",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Goal Encoding in LLMs",
+          "url": "https://arxiv.org/abs/2611.17297v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Goal Encoding in LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Goal Encoding in LLMs",
+              "url": "https://arxiv.org/abs/2611.17297v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_37b6bd969096",
+      "createdAt": "2026-11-14T03:05:20.587Z",
+      "publishedAt": "2026-11-14T03:05:20.587Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_dd4661ae1f32",
+      "type": "signal",
+      "title": "Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon",
+          "url": "https://arxiv.org/abs/2611.17294v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon",
+              "url": "https://arxiv.org/abs/2611.17294v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d3f63f96db31",
+      "createdAt": "2026-11-14T03:05:20.587Z",
+      "publishedAt": "2026-11-14T03:05:20.588Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_cb6d635392c1",
+      "type": "signal",
+      "title": "Kimi K3.1 Pro is now available in Token Pass",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Kimi K3.1 Pro is now available in Token Pass",
+          "url": "https://vercel.com/changelog/kimi-k3-1-pro-is-now-available-in-token-pass",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Kimi K3.1 Pro is now available in Token Pass”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Kimi K3.1 Pro is now available in Token Pass",
+              "url": "https://vercel.com/changelog/kimi-k3-1-pro-is-now-available-in-token-pass",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6db98f56b679",
+      "createdAt": "2026-11-14T03:05:20.584Z",
+      "publishedAt": "2026-11-14T03:05:20.585Z",
+      "autoPublished": true
+    },
     {
       "id": "post_bd8d76104a39",
       "type": "signal",
@@ -7166,231 +7332,6 @@
       "clusterId": "clu_5351988021f7",
       "createdAt": "2026-11-02T23:26:15.102Z",
       "publishedAt": "2026-11-02T23:26:15.102Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_174a15dc0f9b",
-      "type": "signal",
-      "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
-      "sources": [
-        {
-          "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-          "url": "https://momentic.ai/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-          "url": "https://news.ycombinator.com/item?id=50339913",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (83 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-              "url": "https://momentic.ai/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-              "url": "https://news.ycombinator.com/item?id=50339913",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_821a344cacbd",
-      "createdAt": "2026-11-02T23:26:15.102Z",
-      "publishedAt": "2026-11-02T23:26:15.102Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b9e955ae50e8",
-      "type": "signal",
-      "title": "Vercel MCP now renders deployments as an interactive card",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel MCP now renders deployments as an interactive card",
-          "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel MCP now renders deployments as an interactive card”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel MCP now renders deployments as an interactive card",
-              "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7ee9beaa3003",
-      "createdAt": "2026-11-02T23:26:15.098Z",
-      "publishedAt": "2026-11-02T23:26:15.099Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_eb7174841dbc",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-02",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vercel MCP now renders deployments as an interactive card",
-          "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Blocking malicious npm packages before and during installation",
-          "url": "https://vercel.com/changelog/blocking-malicious-npm-packages-before-and-during-installation",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-          "url": "https://momentic.ai/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Agentic backdoors via pretraining poisoning",
-          "url": "https://arxiv.org/abs/2610.37741",
-          "source": "Hacker News"
-        },
-        {
-          "title": "LongCat-2.5: Native Multimodality for Agentic Tasks",
-          "url": "https://longcat.ai/blog/longcat-2.5",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: I've updated my Linux System Call website and API",
-          "url": "https://syscall.sh/",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "javascript",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 43 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, Design systems, JavaScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vercel MCP now renders deployments as an interactive card — 1 source, importance 0.74, on the AI agents beat.",
-            "Blocking malicious npm packages before and during installation — 1 source, importance 0.71, on the JavaScript beat.",
-            "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app — 1 source, importance 0.62, on the AI agents beat.",
-            "Agentic backdoors via pretraining poisoning — 1 source, importance 0.61, on the AI agents beat.",
-            "LongCat-2.5: Native Multimodality for Agentic Tasks — 1 source, importance 0.61, on the AI agents beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel MCP now renders deployments as an interactive card",
-              "url": "https://vercel.com/changelog/monitor-vercel-deployments-in-chatgpt",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Blocking malicious npm packages before and during installation",
-              "url": "https://vercel.com/changelog/blocking-malicious-npm-packages-before-and-during-installation",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
-              "url": "https://momentic.ai/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Agentic backdoors via pretraining poisoning",
-              "url": "https://arxiv.org/abs/2610.37741",
-              "source": "Hacker News"
-            },
-            {
-              "title": "LongCat-2.5: Native Multimodality for Agentic Tasks",
-              "url": "https://longcat.ai/blog/longcat-2.5",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: I've updated my Linux System Call website and API",
-              "url": "https://syscall.sh/",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
-            "Check the accessibility and theming implications before rolling into a shared component library."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-02",
-      "createdAt": "2026-11-02T22:26:51.944Z",
-      "publishedAt": "2026-11-02T22:26:51.945Z",
       "autoPublished": true
     }
   ]
