@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-11-14T21:23:05.526Z",
+  "updatedAt": "2026-11-15T01:47:46.582Z",
   "items": [
+    {
+      "id": "post_fed3202c4e56",
+      "type": "signal",
+      "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+          "url": "https://unsloth.ai/docs/models/qwen3.8",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+          "url": "https://news.ycombinator.com/item?id=50491980",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (214 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+              "url": "https://unsloth.ai/docs/models/qwen3.8",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+              "url": "https://news.ycombinator.com/item?id=50491980",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_72f7805a74fa",
+      "createdAt": "2026-11-15T01:47:46.582Z",
+      "publishedAt": "2026-11-15T01:47:46.582Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e84f02245c32",
+      "type": "signal",
+      "title": "Brave Search API now accepts agentic payments via the x402 protocol",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Brave Search API now accepts agentic payments via the x402 protocol",
+          "url": "https://brave.com/blog/search-api-agentic-payments",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Brave Search API now accepts agentic payments via the x402 protocol",
+          "url": "https://news.ycombinator.com/item?id=50477649",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Brave Search API now accepts agentic payments via the x402 protocol”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (218 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Brave Search API now accepts agentic payments via the x402 protocol",
+              "url": "https://brave.com/blog/search-api-agentic-payments",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Brave Search API now accepts agentic payments via the x402 protocol",
+              "url": "https://news.ycombinator.com/item?id=50477649",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4fa903b406c2",
+      "createdAt": "2026-11-15T01:47:46.582Z",
+      "publishedAt": "2026-11-15T01:47:46.582Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_51788275f01a",
+      "type": "signal",
+      "title": "Daemons can now send traces to Vercel Tracing",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Daemons can now send traces to Vercel Tracing",
+          "url": "https://vercel.com/changelog/vercel-daemons-can-now-send-traces-to-vercel-tracing",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Daemons can now send traces to Vercel Tracing”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Daemons can now send traces to Vercel Tracing",
+              "url": "https://vercel.com/changelog/vercel-daemons-can-now-send-traces-to-vercel-tracing",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0f534c434ee5",
+      "createdAt": "2026-11-15T01:47:46.577Z",
+      "publishedAt": "2026-11-15T01:47:46.578Z",
+      "autoPublished": true
+    },
     {
       "id": "post_c6ef30d105a2",
       "type": "signal",
@@ -7186,168 +7359,6 @@
       "clusterId": "clu_1912c371742d",
       "createdAt": "2026-11-04T01:15:44.988Z",
       "publishedAt": "2026-11-04T01:15:44.988Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_92abbd04e47c",
-      "type": "signal",
-      "title": "Four Bridges: Measuring Deception Propensity in a Multi-Agent Game",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Four Bridges: Measuring Deception Propensity in a Multi-Agent Game",
-          "url": "https://arxiv.org/abs/2611.03600v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Four Bridges: Measuring Deception Propensity in a Multi-Agent Game”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Four Bridges: Measuring Deception Propensity in a Multi-Agent Game",
-              "url": "https://arxiv.org/abs/2611.03600v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fc500244883a",
-      "createdAt": "2026-11-04T01:15:44.987Z",
-      "publishedAt": "2026-11-04T01:15:44.988Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_277446990f16",
-      "type": "signal",
-      "title": "DiabAgent: Toward Agentic Physiological Control",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "DiabAgent: Toward Agentic Physiological Control",
-          "url": "https://arxiv.org/abs/2611.03601v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “DiabAgent: Toward Agentic Physiological Control”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DiabAgent: Toward Agentic Physiological Control",
-              "url": "https://arxiv.org/abs/2611.03601v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bacb6616f4f5",
-      "createdAt": "2026-11-04T01:15:44.981Z",
-      "publishedAt": "2026-11-04T01:15:44.982Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f43bcbc7bb5a",
-      "type": "signal",
-      "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
-          "url": "https://arxiv.org/abs/2611.03617v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Tracing the Scientific Discovery Capacity of LLMs to Their Training Data”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
-              "url": "https://arxiv.org/abs/2611.03617v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3b6d27d9dc0b",
-      "createdAt": "2026-11-03T20:55:33.904Z",
-      "publishedAt": "2026-11-03T20:55:33.904Z",
       "autoPublished": true
     }
   ]
