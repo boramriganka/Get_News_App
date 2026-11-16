@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-11-16T20:19:44.407Z",
+  "updatedAt": "2026-11-16T22:59:55.404Z",
   "items": [
+    {
+      "id": "post_f897fbad3347",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-16",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.4.0-beta.1",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Hy4 Flash now available on AI Gateway for 50% off",
+          "url": "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "How to make almost anything",
+          "url": "https://pub.cba.mit.edu/863.26/site",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Qwen4-Max",
+          "url": "https://qwen.ai/blog?id=qwen4-max",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Universal XSS in uBlock Origin from website-driven element picker",
+          "url": "https://iter.ca/post/ubo-uxss",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Many of Amazon’s Black Friday and Cyber Monday “Deals” Offered No Savings",
+          "url": "http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 23 signals from 3 sources in the last 24 hours. The strongest activity sits on the Developer productivity, Browser internals, Design systems beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.4.0-beta.1 — 1 source, importance 0.95, on the Developer productivity, Browser internals beat.",
+            "Hy4 Flash now available on AI Gateway for 50% off — 1 source, importance 0.43, on the engineering beat.",
+            "How to make almost anything — 1 source, importance 0.35, on the engineering beat.",
+            "Qwen4-Max — 1 source, importance 0.35, on the engineering beat.",
+            "Universal XSS in uBlock Origin from website-driven element picker — 1 source, importance 0.35, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.4.0-beta.1",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Hy4 Flash now available on AI Gateway for 50% off",
+              "url": "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "How to make almost anything",
+              "url": "https://pub.cba.mit.edu/863.26/site",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Qwen4-Max",
+              "url": "https://qwen.ai/blog?id=qwen4-max",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Universal XSS in uBlock Origin from website-driven element picker",
+              "url": "https://iter.ca/post/ubo-uxss",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Many of Amazon’s Black Friday and Cyber Monday “Deals” Offered No Savings",
+              "url": "http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Check the accessibility and theming implications before rolling into a shared component library."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-16",
+      "createdAt": "2026-11-16T22:59:55.402Z",
+      "publishedAt": "2026-11-16T22:59:55.404Z",
+      "autoPublished": true
+    },
     {
       "id": "post_19a26af17d02",
       "type": "signal",
@@ -7352,62 +7465,6 @@
       "createdAt": "2026-11-04T22:34:56.621Z",
       "publishedAt": "2026-11-04T22:34:56.621Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_da75e694e6e5",
-      "type": "signal",
-      "title": "Weight-space programming for auditing clinical decision networks",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Weight-space programming for auditing clinical decision networks",
-          "url": "https://arxiv.org/abs/2611.05341v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Weight-space programming for auditing clinical decision networks”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Weight-space programming for auditing clinical decision networks",
-              "url": "https://arxiv.org/abs/2611.05341v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_644f350f5b36",
-      "createdAt": "2026-11-04T22:34:56.621Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"clinical\" — claims like this need human verification"
-      ]
     }
   ]
 }
