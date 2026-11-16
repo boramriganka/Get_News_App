@@ -1,6 +1,63 @@
 {
-  "updatedAt": "2026-11-15T19:26:38.584Z",
+  "updatedAt": "2026-11-16T09:29:57.423Z",
   "items": [
+    {
+      "id": "post_8782bc51e0ab",
+      "type": "signal",
+      "title": "Qwen4-Max now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Qwen4-Max now available on AI Gateway",
+          "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Qwen4-Max now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Qwen4-Max now available on AI Gateway",
+              "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7302b81d2b1c",
+      "createdAt": "2026-11-16T09:29:57.421Z",
+      "publishedAt": "2026-11-16T09:29:57.421Z",
+      "autoPublished": true
+    },
     {
       "id": "post_440796b445f8",
       "type": "briefing",
@@ -7347,119 +7404,6 @@
       "clusterId": "clu_bdf0e68ffe46",
       "createdAt": "2026-11-04T22:34:56.616Z",
       "publishedAt": "2026-11-04T22:34:56.618Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8bbcfbbc81f3",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-04",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)",
-          "url": "https://news.ycombinator.com/item?id=50363461",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
-          "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Progress on provable inference for large language models",
-          "url": "https://www.anthropic.com/research/provable-inference",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
-          "url": "https://uncracked.city/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Safari introduces Adaptive Dark Mode in 27.3",
-          "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Letting users trust their own MCP clients, without opening a phishing hole",
-          "url": "https://streamvessel.com/blog/mcp-trusted-redirect-uris",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "browser",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 43 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts) — 1 source, importance 0.66, on the LLMs beat.",
-            "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux — 1 source, importance 0.66, on the LLMs beat.",
-            "Progress on provable inference for large language models — 1 source, importance 0.62, on the LLMs beat.",
-            "Show HN: Uncracked City, detective game where you question LLM suspects that lie — 1 source, importance 0.62, on the LLMs beat.",
-            "Safari introduces Adaptive Dark Mode in 27.3 — 1 source, importance 0.61, on the Browser internals beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Tell HN: Gemini trains on chat history, even for subscribers (personal accounts)",
-              "url": "https://news.ycombinator.com/item?id=50363461",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
-              "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Progress on provable inference for large language models",
-              "url": "https://www.anthropic.com/research/provable-inference",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
-              "url": "https://uncracked.city/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Safari introduces Adaptive Dark Mode in 27.3",
-              "url": "https://webkit.org/blog/18541/introducing-adaptive-dark-mode",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Letting users trust their own MCP clients, without opening a phishing hole",
-              "url": "https://streamvessel.com/blog/mcp-trusted-redirect-uris",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-04",
-      "createdAt": "2026-11-04T20:30:39.099Z",
-      "publishedAt": "2026-11-04T20:30:39.100Z",
       "autoPublished": true
     }
   ]
