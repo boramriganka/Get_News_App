@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16T17:11:20.677Z",
+  "updatedAt": "2026-11-17T00:52:20.655Z",
   "items": [
     {
       "id": "clu_0b3ea119bd10",
@@ -161,7 +161,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T18:43:24.000Z",
       "latestAt": "2026-11-13T18:43:24.000Z"
     },
@@ -202,7 +202,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.95,
+      "novelty": 0.96,
       "firstSeenAt": "2026-11-13T18:30:58.000Z",
       "latestAt": "2026-11-13T18:30:58.000Z"
     },
@@ -283,7 +283,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.82,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-13T18:05:33.000Z",
       "latestAt": "2026-11-13T18:05:33.000Z"
     },
@@ -303,7 +303,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-13T18:05:23.000Z",
       "latestAt": "2026-11-13T18:05:23.000Z"
     },
@@ -323,293 +323,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-11-13T17:59:40.000Z",
       "latestAt": "2026-11-13T17:59:40.000Z"
-    },
-    {
-      "id": "clu_94a63465371b",
-      "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research",
-      "leadId": "sig_53a9ebad52eb",
-      "memberIds": [
-        "sig_53a9ebad52eb"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-12T18:59:52.000Z",
-      "latestAt": "2026-11-12T18:59:52.000Z"
-    },
-    {
-      "id": "clu_3a8a4895ca84",
-      "title": "Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation",
-      "leadId": "sig_e5dc97b072d7",
-      "memberIds": [
-        "sig_e5dc97b072d7"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:59:37.000Z",
-      "latestAt": "2026-11-12T18:59:37.000Z"
-    },
-    {
-      "id": "clu_3333adf13204",
-      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-      "leadId": "sig_5551097f06d8",
-      "memberIds": [
-        "sig_5551097f06d8"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-12T18:59:06.000Z",
-      "latestAt": "2026-11-12T18:59:06.000Z"
-    },
-    {
-      "id": "clu_acdd86338f99",
-      "title": "CoReMem: Cost-Internalizing Memory for Successive Coding Tasks with Prospective Valuation",
-      "leadId": "sig_0ca25edadd1d",
-      "memberIds": [
-        "sig_0ca25edadd1d"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-12T18:58:22.000Z",
-      "latestAt": "2026-11-12T18:58:22.000Z"
-    },
-    {
-      "id": "clu_3d56231383ec",
-      "title": "FLEX-LBP: Learning Local Binary Patterns with Exact Binary Inference for Texture Classification",
-      "leadId": "sig_8b93cc6cd937",
-      "memberIds": [
-        "sig_8b93cc6cd937"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:55:56.000Z",
-      "latestAt": "2026-11-12T18:55:56.000Z"
-    },
-    {
-      "id": "clu_37b6bd969096",
-      "title": "Goal Encoding in LLMs",
-      "leadId": "sig_3c869f7e786d",
-      "memberIds": [
-        "sig_3c869f7e786d"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:55:06.000Z",
-      "latestAt": "2026-11-12T18:55:06.000Z"
-    },
-    {
-      "id": "clu_d3f63f96db31",
-      "title": "Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon",
-      "leadId": "sig_fa4fc5149cb3",
-      "memberIds": [
-        "sig_fa4fc5149cb3"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-12T18:54:42.000Z",
-      "latestAt": "2026-11-12T18:54:42.000Z"
-    },
-    {
-      "id": "clu_91f2188f6f3c",
-      "title": "Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes in LLM Outputs",
-      "leadId": "sig_eb6c6ac62da4",
-      "memberIds": [
-        "sig_eb6c6ac62da4"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-12T18:51:05.000Z",
-      "latestAt": "2026-11-12T18:51:05.000Z"
-    },
-    {
-      "id": "clu_6958cf6fa027",
-      "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds",
-      "leadId": "sig_4f659257ca03",
-      "memberIds": [
-        "sig_4f659257ca03"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:45:58.000Z",
-      "latestAt": "2026-11-12T18:45:58.000Z"
-    },
-    {
-      "id": "clu_39e8caa719f9",
-      "title": "Programming Quantum Circuit Parameters with Large Language Models",
-      "leadId": "sig_aea9277550c4",
-      "memberIds": [
-        "sig_aea9277550c4"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-12T18:34:23.000Z",
-      "latestAt": "2026-11-12T18:34:23.000Z"
-    },
-    {
-      "id": "clu_f3fe254cbdf5",
-      "title": "Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery",
-      "leadId": "sig_c31b76720535",
-      "memberIds": [
-        "sig_c31b76720535"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-12T18:28:08.000Z",
-      "latestAt": "2026-11-12T18:28:08.000Z"
-    },
-    {
-      "id": "clu_5b13e31cf590",
-      "title": "When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems",
-      "leadId": "sig_40727faf3cf5",
-      "memberIds": [
-        "sig_40727faf3cf5"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:26:51.000Z",
-      "latestAt": "2026-11-12T18:26:51.000Z"
-    },
-    {
-      "id": "clu_d3ca32c1047c",
-      "title": "Al-Ghasali: A Computational Framework for Simulating Islamic Jurisprudential Rulings via Finite State Automata and Large Language Models",
-      "leadId": "sig_3b0f28bc12a6",
-      "memberIds": [
-        "sig_3b0f28bc12a6"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-12T18:23:56.000Z",
-      "latestAt": "2026-11-12T18:23:56.000Z"
-    },
-    {
-      "id": "clu_2e15ecc8543b",
-      "title": "Two mathematical models of knowledge distillation",
-      "leadId": "sig_cb92888c46cf",
-      "memberIds": [
-        "sig_cb92888c46cf"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:21:37.000Z",
-      "latestAt": "2026-11-12T18:21:37.000Z"
     },
     {
       "id": "clu_4e7c5eb20f31",
@@ -627,9 +343,29 @@
       ],
       "size": 1,
       "importance": 0.84,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T10:18:13Z",
       "latestAt": "2026-11-13T10:18:13Z"
+    },
+    {
+      "id": "clu_207503bd19f5",
+      "title": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
+      "leadId": "sig_81bd7f76e2a9",
+      "memberIds": [
+        "sig_81bd7f76e2a9"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.82,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-16T22:58:20Z",
+      "latestAt": "2026-11-16T22:58:20Z"
     },
     {
       "id": "clu_7ecfac2cbd4c",
@@ -647,7 +383,7 @@
       ],
       "size": 1,
       "importance": 0.82,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-15T12:14:06Z",
       "latestAt": "2026-11-15T12:14:06Z"
     },
@@ -690,6 +426,63 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-11-14T06:56:42Z",
       "latestAt": "2026-11-14T06:56:42Z"
+    },
+    {
+      "id": "clu_4bde847ea336",
+      "title": "Node.js 2026-11-16 Node.js v27.0.0-alpha.0.1.1 (Alpha) Release",
+      "leadId": "sig_eb8d914db96e",
+      "memberIds": [
+        "sig_eb8d914db96e"
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "sources": [
+        "rel-node"
+      ],
+      "size": 1,
+      "importance": 0.76,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-16T23:31:33.000Z",
+      "latestAt": "2026-11-16T23:31:33.000Z"
+    },
+    {
+      "id": "clu_03bd3581d6c5",
+      "title": "AI Gateway now supports Private Inference",
+      "leadId": "sig_358edf61716f",
+      "memberIds": [
+        "sig_358edf61716f"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-11-16T07:47:00.000Z",
+      "latestAt": "2026-11-16T07:47:00.000Z"
+    },
+    {
+      "id": "clu_09e6a16079ea",
+      "title": "Agents are users, so your software needs evals",
+      "leadId": "sig_65e8ce365625",
+      "memberIds": [
+        "sig_65e8ce365625"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-16T05:00:00.000Z",
+      "latestAt": "2026-11-16T05:00:00.000Z"
     },
     {
       "id": "clu_0f534c434ee5",
@@ -877,7 +670,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T18:24:04.000Z",
       "latestAt": "2026-11-13T18:24:04.000Z"
     },
@@ -934,237 +727,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-13T17:49:57.000Z",
       "latestAt": "2026-11-13T17:49:57.000Z"
-    },
-    {
-      "id": "clu_7824aba70ba6",
-      "title": "Unbundling Multimodal Vision Encoding",
-      "leadId": "sig_4f73e28532cc",
-      "memberIds": [
-        "sig_4f73e28532cc"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-12T18:59:54.000Z",
-      "latestAt": "2026-11-12T18:59:54.000Z"
-    },
-    {
-      "id": "clu_f3856e09fe50",
-      "title": "Learning When Diffusion Language Models Should Regenerate",
-      "leadId": "sig_03e1ce70f112",
-      "memberIds": [
-        "sig_03e1ce70f112"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.78,
-      "firstSeenAt": "2026-11-12T18:58:50.000Z",
-      "latestAt": "2026-11-12T18:58:50.000Z"
-    },
-    {
-      "id": "clu_853287a6b90e",
-      "title": "Linking Rapid Learning to Compositional Structure in Neural Networks: Evidence from Additive Analogies in Meta-Learned Parameter Spaces",
-      "leadId": "sig_1e67e9bdd27c",
-      "memberIds": [
-        "sig_1e67e9bdd27c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-11-12T18:57:49.000Z",
-      "latestAt": "2026-11-12T18:57:49.000Z"
-    },
-    {
-      "id": "clu_d285f9fd7564",
-      "title": "Sketching Language Models for Context Attribution",
-      "leadId": "sig_2db4f217aa28",
-      "memberIds": [
-        "sig_2db4f217aa28"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-11-12T18:57:48.000Z",
-      "latestAt": "2026-11-12T18:57:48.000Z"
-    },
-    {
-      "id": "clu_1e0fc72946c1",
-      "title": "Classical Energies Learn to Reason 1,000x Faster than Looped Models",
-      "leadId": "sig_1a051245aa5e",
-      "memberIds": [
-        "sig_1a051245aa5e"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-12T18:56:56.000Z",
-      "latestAt": "2026-11-12T18:56:56.000Z"
-    },
-    {
-      "id": "clu_57668f0277b7",
-      "title": "Quantifying structural stability of transparent models for general insurance pricing",
-      "leadId": "sig_3b9ad924f3c2",
-      "memberIds": [
-        "sig_3b9ad924f3c2"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-12T18:56:54.000Z",
-      "latestAt": "2026-11-12T18:56:54.000Z"
-    },
-    {
-      "id": "clu_b11952e29678",
-      "title": "Towards a Theory of Learnability via Debate",
-      "leadId": "sig_cca605336e67",
-      "memberIds": [
-        "sig_cca605336e67"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-12T18:55:58.000Z",
-      "latestAt": "2026-11-12T18:55:58.000Z"
-    },
-    {
-      "id": "clu_086bf80b6620",
-      "title": "Consistent Video-to-Video Translation via Explicit Correspondences",
-      "leadId": "sig_2867ce4c38e6",
-      "memberIds": [
-        "sig_2867ce4c38e6"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-11-12T18:55:09.000Z",
-      "latestAt": "2026-11-12T18:55:09.000Z"
-    },
-    {
-      "id": "clu_c1532e26a26f",
-      "title": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
-      "leadId": "sig_c90b67eab9ae",
-      "memberIds": [
-        "sig_c90b67eab9ae"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:52:33.000Z",
-      "latestAt": "2026-11-12T18:52:33.000Z"
-    },
-    {
-      "id": "clu_2aa61ae2f412",
-      "title": "Linear Regression with Self-Selection Bias in Polynomial Time",
-      "leadId": "sig_9b544368c2c5",
-      "memberIds": [
-        "sig_9b544368c2c5"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:21:11.000Z",
-      "latestAt": "2026-11-12T18:21:11.000Z"
-    },
-    {
-      "id": "clu_e022aea9901a",
-      "title": "Sheaf-Inspired Structured Scoring Extensions of LightGCN for Collaborative Filtering",
-      "leadId": "sig_aee2db4029bd",
-      "memberIds": [
-        "sig_aee2db4029bd"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:20:22.000Z",
-      "latestAt": "2026-11-12T18:20:22.000Z"
-    },
-    {
-      "id": "clu_bc770a357d65",
-      "title": "Gemini 4 Hydrogen and Orchestrator",
-      "leadId": "sig_d40fca9fd5e1",
-      "memberIds": [
-        "sig_d40fca9fd5e1"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.66,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:52:01Z",
-      "latestAt": "2026-11-12T18:52:01Z"
     },
     {
       "id": "clu_72f7805a74fa",
@@ -1200,7 +765,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-13T03:08:08Z",
       "latestAt": "2026-11-13T03:08:08Z"
     },
@@ -1331,9 +896,43 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.63,
+      "novelty": 0.56,
       "firstSeenAt": "2026-11-16T17:00:00.000Z",
       "latestAt": "2026-11-16T17:00:00.000Z"
+    },
+    {
+      "id": "clu_10d4da6b5ad0",
+      "title": "Seedance 2.5 Flash now available on AI Gateway",
+      "leadId": "sig_e39bacbbf240",
+      "memberIds": [
+        "sig_e39bacbbf240"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.57,
+      "firstSeenAt": "2026-11-16T00:00:00.000Z",
+      "latestAt": "2026-11-16T00:00:00.000Z"
+    },
+    {
+      "id": "clu_8e7bcc3faf05",
+      "title": "Set budgets for projects and products in Spend Management",
+      "leadId": "sig_77ff0df5fde8",
+      "memberIds": [
+        "sig_77ff0df5fde8"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-16T00:00:00.000Z",
+      "latestAt": "2026-11-16T00:00:00.000Z"
     },
     {
       "id": "clu_95c01eca81d1",
@@ -1382,7 +981,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T00:00:00.000Z",
       "latestAt": "2026-11-13T00:00:00.000Z"
     },
@@ -1419,6 +1018,23 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-11-13T00:00:00.000Z",
       "latestAt": "2026-11-13T00:00:00.000Z"
+    },
+    {
+      "id": "clu_616c844b0f29",
+      "title": "Many of Amazon’s Black Friday and Cyber Monday “Deals” Offered No Savings",
+      "leadId": "sig_b3d1130490a9",
+      "memberIds": [
+        "sig_b3d1130490a9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-16T13:39:07Z",
+      "latestAt": "2026-11-16T13:39:07Z"
     },
     {
       "id": "clu_bf2e553adb21",
@@ -1508,38 +1124,38 @@
       "latestAt": "2026-11-14T01:30:01Z"
     },
     {
-      "id": "clu_fbeb0b332d45",
-      "title": "Rust 1.100",
-      "leadId": "sig_b8c82d5c01fe",
+      "id": "clu_bffa58a8d33b",
+      "title": "Carnegie Mellon is putting computer science courses on YouTube for free",
+      "leadId": "sig_12f565e5c9f8",
       "memberIds": [
-        "sig_b8c82d5c01fe"
+        "sig_12f565e5c9f8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:39:05Z",
-      "latestAt": "2026-11-12T18:39:05Z"
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-16T20:43:36Z",
+      "latestAt": "2026-11-16T20:43:36Z"
     },
     {
-      "id": "clu_c0bb9f61da17",
-      "title": "Service degradation on Microsoft 365",
-      "leadId": "sig_1704b1c03cb5",
+      "id": "clu_fb9b5cec05d5",
+      "title": "Technical issue at JPMorgan Chase triggers online banking delays for US banks",
+      "leadId": "sig_13f7e0f611d7",
       "memberIds": [
-        "sig_1704b1c03cb5"
+        "sig_13f7e0f611d7"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:20:48Z",
-      "latestAt": "2026-11-12T18:20:48Z"
+      "importance": 0.35,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-16T18:31:30Z",
+      "latestAt": "2026-11-16T18:31:30Z"
     },
     {
       "id": "clu_831c0226fca5",
@@ -1644,23 +1260,6 @@
       "latestAt": "2026-11-12T22:03:09Z"
     },
     {
-      "id": "clu_616c844b0f29",
-      "title": "Many of Amazon’s Black Friday and Cyber Monday “Deals” Offered No Savings",
-      "leadId": "sig_b3d1130490a9",
-      "memberIds": [
-        "sig_b3d1130490a9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-16T13:39:07Z",
-      "latestAt": "2026-11-16T13:39:07Z"
-    },
-    {
       "id": "clu_bdc4382d13ea",
       "title": "What's Next for Nvidia?",
       "leadId": "sig_70fcd4b516bd",
@@ -1690,7 +1289,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-15T22:11:43Z",
       "latestAt": "2026-11-15T22:11:43Z"
     },
@@ -2001,21 +1600,72 @@
       "latestAt": "2026-11-12T19:51:33Z"
     },
     {
-      "id": "clu_a3e9d5f53c6b",
-      "title": "Dwarf planet candidate appears which takes roughly 280 years to orbit our sun",
-      "leadId": "sig_8025fa7431e4",
+      "id": "clu_46a883afe76e",
+      "title": "BugMeNot has closed",
+      "leadId": "sig_ae2c27b931ec",
       "memberIds": [
-        "sig_8025fa7431e4"
+        "sig_ae2c27b931ec"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-16T21:32:17Z",
+      "latestAt": "2026-11-16T21:32:17Z"
+    },
+    {
+      "id": "clu_37df55170b3e",
+      "title": "Grazing sheep in fields with solar arrays",
+      "leadId": "sig_fd2df089a059",
+      "memberIds": [
+        "sig_fd2df089a059"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-11-12T19:05:33Z",
-      "latestAt": "2026-11-12T19:05:33Z"
+      "firstSeenAt": "2026-11-16T17:27:46Z",
+      "latestAt": "2026-11-16T17:27:46Z"
+    },
+    {
+      "id": "clu_e7178f410aa8",
+      "title": "Jiff 1.0: A datetime library for Rust",
+      "leadId": "sig_36cf899b1962",
+      "memberIds": [
+        "sig_36cf899b1962"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-11-16T16:53:39Z",
+      "latestAt": "2026-11-16T16:53:39Z"
+    },
+    {
+      "id": "clu_9eaa7e50f8b2",
+      "title": "Frame – 31.5\" color ePaper display",
+      "leadId": "sig_048976bfa01b",
+      "memberIds": [
+        "sig_048976bfa01b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-16T16:23:22Z",
+      "latestAt": "2026-11-16T16:23:22Z"
     },
     {
       "id": "clu_9dd7730c10d2",
@@ -2033,6 +1683,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-16T13:51:38Z",
       "latestAt": "2026-11-16T13:51:38Z"
+    },
+    {
+      "id": "clu_4a8deb8a0806",
+      "title": "Microsoft blames monster email outage on software defect introduced in July fix",
+      "leadId": "sig_f89cd0c3d555",
+      "memberIds": [
+        "sig_f89cd0c3d555"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-16T13:18:22Z",
+      "latestAt": "2026-11-16T13:18:22Z"
     },
     {
       "id": "clu_eaca728dd239",
@@ -2319,7 +1986,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T18:18:37Z",
       "latestAt": "2026-11-13T18:18:37Z"
     },
@@ -2370,7 +2037,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T14:43:12Z",
       "latestAt": "2026-11-13T14:43:12Z"
     },
@@ -2404,26 +2071,43 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-12T21:13:26Z",
       "latestAt": "2026-11-12T21:13:26Z"
     },
     {
-      "id": "clu_d9be13a47033",
-      "title": "Outlook is down, and so is Microsoft's status page",
-      "leadId": "sig_0e48da9eb1b1",
+      "id": "clu_37524b64af7c",
+      "title": "United Airlines experiencing a widespread system outage, airline says",
+      "leadId": "sig_f9355d356a77",
       "memberIds": [
-        "sig_0e48da9eb1b1"
+        "sig_f9355d356a77"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:20:48Z",
-      "latestAt": "2026-11-12T18:20:48Z"
+      "importance": 0.32,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-16T22:14:38Z",
+      "latestAt": "2026-11-16T22:14:38Z"
+    },
+    {
+      "id": "clu_6e985b8ea550",
+      "title": "Rust changed me as a developer",
+      "leadId": "sig_f5637e2b08eb",
+      "memberIds": [
+        "sig_f5637e2b08eb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-16T20:16:50Z",
+      "latestAt": "2026-11-16T20:16:50Z"
     },
     {
       "id": "clu_aa2c632aaa9f",
@@ -2591,7 +2275,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-14T01:10:22Z",
       "latestAt": "2026-11-14T01:10:22Z"
     },
@@ -2761,7 +2445,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.87,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-13T17:55:23Z",
       "latestAt": "2026-11-13T17:55:23Z"
     },
@@ -2812,7 +2496,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T14:53:32Z",
       "latestAt": "2026-11-13T14:53:32Z"
     },
@@ -2829,7 +2513,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-13T14:28:40Z",
       "latestAt": "2026-11-13T14:28:40Z"
     },
@@ -2846,7 +2530,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T14:01:13Z",
       "latestAt": "2026-11-13T14:01:13Z"
     },
@@ -2880,7 +2564,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.7,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T05:08:23Z",
       "latestAt": "2026-11-13T05:08:23Z"
     },
@@ -2902,21 +2586,123 @@
       "latestAt": "2026-11-13T03:14:59Z"
     },
     {
-      "id": "clu_ea9f3e461a0b",
-      "title": "22-Year-Old PostgreSQL Bug Turned into Remote Code Execution",
-      "leadId": "sig_5b3e85fd4334",
+      "id": "clu_56209c7c0b8b",
+      "title": "OpenCode Browse",
+      "leadId": "sig_204a30011332",
       "memberIds": [
-        "sig_5b3e85fd4334"
+        "sig_204a30011332"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:22:22Z",
-      "latestAt": "2026-11-12T18:22:22Z"
+      "firstSeenAt": "2026-11-16T21:20:37Z",
+      "latestAt": "2026-11-16T21:20:37Z"
+    },
+    {
+      "id": "clu_3a425885796b",
+      "title": "My Quest to push native Three.js quality match AAA Game Engines",
+      "leadId": "sig_fc35e8978fc6",
+      "memberIds": [
+        "sig_fc35e8978fc6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-16T21:07:43Z",
+      "latestAt": "2026-11-16T21:07:43Z"
+    },
+    {
+      "id": "clu_b62fbf3d93fd",
+      "title": "Chemistry is Actually Geometry",
+      "leadId": "sig_962d5b55a0b6",
+      "memberIds": [
+        "sig_962d5b55a0b6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-16T20:22:18Z",
+      "latestAt": "2026-11-16T20:22:18Z"
+    },
+    {
+      "id": "clu_d453700ea20a",
+      "title": "Strengthening the fight against online child sexual abuse",
+      "leadId": "sig_b1c71d07875a",
+      "memberIds": [
+        "sig_b1c71d07875a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-16T18:12:48Z",
+      "latestAt": "2026-11-16T18:12:48Z"
+    },
+    {
+      "id": "clu_c77018de2872",
+      "title": "Michael Mann's 'Heat' Copyright Fight Turns on a Deal with Himself",
+      "leadId": "sig_74cc72d78a58",
+      "memberIds": [
+        "sig_74cc72d78a58"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-16T17:52:23Z",
+      "latestAt": "2026-11-16T17:52:23Z"
+    },
+    {
+      "id": "clu_5e5a1b8b58e5",
+      "title": "Aristotle Expands into Rust",
+      "leadId": "sig_8e267f6ad75d",
+      "memberIds": [
+        "sig_8e267f6ad75d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-16T17:34:41Z",
+      "latestAt": "2026-11-16T17:34:41Z"
+    },
+    {
+      "id": "clu_2eff7aa6fa17",
+      "title": "Jolt – Clojure that speaks C",
+      "leadId": "sig_b16f98105c1b",
+      "memberIds": [
+        "sig_b16f98105c1b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-16T16:23:01Z",
+      "latestAt": "2026-11-16T16:23:01Z"
     },
     {
       "id": "clu_0f821273865c",
@@ -2934,6 +2720,23 @@
       "novelty": 0.67,
       "firstSeenAt": "2026-11-16T15:24:09Z",
       "latestAt": "2026-11-16T15:24:09Z"
+    },
+    {
+      "id": "clu_cfe5479ed240",
+      "title": "Squircles",
+      "leadId": "sig_8148552b8a3c",
+      "memberIds": [
+        "sig_8148552b8a3c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-16T07:55:10Z",
+      "latestAt": "2026-11-16T07:55:10Z"
     },
     {
       "id": "clu_7f895e2d8f66",
@@ -3101,7 +2904,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-14T14:09:25Z",
       "latestAt": "2026-11-14T14:09:25Z"
     },
@@ -3322,7 +3125,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T10:26:01Z",
       "latestAt": "2026-11-13T10:26:01Z"
     },
@@ -3339,7 +3142,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-13T09:08:18Z",
       "latestAt": "2026-11-13T09:08:18Z"
     },
@@ -3356,7 +3159,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T05:22:08Z",
       "latestAt": "2026-11-13T05:22:08Z"
     },
@@ -3390,26 +3193,77 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-11-12T21:09:49Z",
       "latestAt": "2026-11-12T21:09:49Z"
     },
     {
-      "id": "clu_b861161ef969",
-      "title": "'Grey Rocking': The Life-Improving Power of Being Really, Really Boring (2021)",
-      "leadId": "sig_b05e8aa5bf3e",
+      "id": "clu_e636965ecd61",
+      "title": "How to Break into Security, Ptacek Edition (2012)",
+      "leadId": "sig_2bd0547d1d40",
       "memberIds": [
-        "sig_b05e8aa5bf3e"
+        "sig_2bd0547d1d40"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
+      "importance": 0.3,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-16T22:19:23Z",
+      "latestAt": "2026-11-16T22:19:23Z"
+    },
+    {
+      "id": "clu_db67708fbafe",
+      "title": "Spamhaus new email sender requirements in November",
+      "leadId": "sig_1503efd986b5",
+      "memberIds": [
+        "sig_1503efd986b5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-16T21:47:19Z",
+      "latestAt": "2026-11-16T21:47:19Z"
+    },
+    {
+      "id": "clu_9eaf04ec4f12",
+      "title": "World's Largest Brands Infected With Malware Via Optimizely",
+      "leadId": "sig_5c4fbe651718",
+      "memberIds": [
+        "sig_5c4fbe651718"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-16T21:08:38Z",
+      "latestAt": "2026-11-16T21:08:38Z"
+    },
+    {
+      "id": "clu_03d6354ee9dc",
+      "title": "How to Intercept HTTP/3 Traffic: QUIC and Qpack",
+      "leadId": "sig_c42f288828a2",
+      "memberIds": [
+        "sig_c42f288828a2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-11-12T18:28:06Z",
-      "latestAt": "2026-11-12T18:28:06Z"
+      "firstSeenAt": "2026-11-16T19:29:17Z",
+      "latestAt": "2026-11-16T19:29:17Z"
     },
     {
       "id": "clu_4c8a05943f30",
@@ -3611,7 +3465,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T14:58:07Z",
       "latestAt": "2026-11-13T14:58:07Z"
     },
@@ -3645,7 +3499,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T14:25:46Z",
       "latestAt": "2026-11-13T14:25:46Z"
     },
@@ -3679,7 +3533,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-13T11:55:19Z",
       "latestAt": "2026-11-13T11:55:19Z"
     },
@@ -3696,7 +3550,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.83,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-13T06:18:23Z",
       "latestAt": "2026-11-13T06:18:23Z"
     },
@@ -3803,6 +3657,23 @@
       "latestAt": "2026-11-14T16:01:04Z"
     },
     {
+      "id": "clu_aa4bd0c5fa94",
+      "title": "Formal Verification Is Not Verifiable",
+      "leadId": "sig_eff5405fc1dc",
+      "memberIds": [
+        "sig_eff5405fc1dc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-14T15:07:48Z",
+      "latestAt": "2026-11-14T15:07:48Z"
+    },
+    {
       "id": "clu_bb9e15447134",
       "title": "Exact Gradients Through a BRep Kernel",
       "leadId": "sig_4f8f3317bf7e",
@@ -3815,7 +3686,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T18:24:54Z",
       "latestAt": "2026-11-13T18:24:54Z"
     },
@@ -3849,7 +3720,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-12T23:11:25Z",
       "latestAt": "2026-11-12T23:11:25Z"
     },
@@ -3866,7 +3737,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-12T19:53:54Z",
       "latestAt": "2026-11-12T19:53:54Z"
     },
@@ -3886,6 +3757,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-12T19:06:23Z",
       "latestAt": "2026-11-12T19:06:23Z"
+    },
+    {
+      "id": "clu_0190701763ed",
+      "title": "Show HN: Sutra-OS – A self-hosted ontology platform",
+      "leadId": "sig_ee6fcd653a99",
+      "memberIds": [
+        "sig_ee6fcd653a99"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-16T23:25:41Z",
+      "latestAt": "2026-11-16T23:25:41Z"
+    },
+    {
+      "id": "clu_04da6d5a56e6",
+      "title": "Launch HN: Axonnic (YC F26) – Sleeves that track fingers and estimate force",
+      "leadId": "sig_3ad115755ec3",
+      "memberIds": [
+        "sig_3ad115755ec3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-11-16T20:29:48Z",
+      "latestAt": "2026-11-16T20:29:48Z"
     },
     {
       "id": "clu_35d9c0a3613a",
@@ -4036,9 +3941,26 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-13T17:13:01Z",
       "latestAt": "2026-11-13T17:13:01Z"
+    },
+    {
+      "id": "clu_ff5d4a705e89",
+      "title": "The origins of the placenta",
+      "leadId": "sig_25aa10254024",
+      "memberIds": [
+        "sig_25aa10254024"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-13T15:53:09Z",
+      "latestAt": "2026-11-13T15:53:09Z"
     },
     {
       "id": "clu_2c0b4947266f",
@@ -4070,7 +3992,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.86,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-13T10:04:37Z",
       "latestAt": "2026-11-13T10:04:37Z"
     },
@@ -4141,6 +4063,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-12T21:30:57Z",
       "latestAt": "2026-11-12T21:30:57Z"
+    },
+    {
+      "id": "clu_6c7c586897e8",
+      "title": "Do Repeat Yourself",
+      "leadId": "sig_20bfd03621f2",
+      "memberIds": [
+        "sig_20bfd03621f2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-16T12:06:46Z",
+      "latestAt": "2026-11-16T12:06:46Z"
     },
     {
       "id": "clu_b8d248f42dbc",
