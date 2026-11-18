@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-11-18T04:11:13.555Z",
+  "updatedAt": "2026-11-18T13:50:28.644Z",
   "items": [
+    {
+      "id": "post_1582534d7af0",
+      "type": "signal",
+      "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
+          "url": "https://arxiv.org/abs/2611.23219v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Do LLM Agents Still Need to Be Told How to Self-Improve?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
+              "url": "https://arxiv.org/abs/2611.23219v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_35fbe0ee81df",
+      "createdAt": "2026-11-18T13:50:28.644Z",
+      "publishedAt": "2026-11-18T13:50:28.644Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_c18dd62be1be",
+      "type": "signal",
+      "title": "Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models",
+          "url": "https://arxiv.org/abs/2611.23228v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "design-systems",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Design systems, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Check the accessibility and theming implications before rolling into a shared component library.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models",
+              "url": "https://arxiv.org/abs/2611.23228v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4e2815c451fa",
+      "createdAt": "2026-11-18T13:50:28.643Z",
+      "publishedAt": "2026-11-18T13:50:28.643Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_7aaf0781ba01",
+      "type": "signal",
+      "title": "Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching",
+          "url": "https://arxiv.org/abs/2611.23229v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ambient LLMs: Data-Efficient Supervised Fine-tuning via Temperature Matching",
+              "url": "https://arxiv.org/abs/2611.23229v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d7702fcc2f98",
+      "createdAt": "2026-11-18T13:50:28.641Z",
+      "publishedAt": "2026-11-18T13:50:28.641Z",
+      "autoPublished": true
+    },
     {
       "id": "post_11c13c3d0a13",
       "type": "signal",
@@ -7282,176 +7451,6 @@
       "clusterId": "clu_37031f87ebd7",
       "createdAt": "2026-11-06T09:16:48.272Z",
       "publishedAt": "2026-11-06T09:16:48.272Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1a8ebff610aa",
-      "type": "signal",
-      "title": "MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue",
-          "url": "https://arxiv.org/abs/2611.08433v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue",
-              "url": "https://arxiv.org/abs/2611.08433v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_634557fe498c",
-      "createdAt": "2026-11-06T09:16:48.272Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"medical\" — claims like this need human verification"
-      ]
-    },
-    {
-      "id": "post_1e081512241d",
-      "type": "signal",
-      "title": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
-          "url": "https://arxiv.org/abs/2611.08483v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
-              "url": "https://arxiv.org/abs/2611.08483v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_cec9e99c14ef",
-      "createdAt": "2026-11-06T09:16:48.269Z",
-      "publishedAt": "2026-11-06T09:16:48.270Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ef2880a22e8d",
-      "type": "signal",
-      "title": "On Turn-Level Best-of-N Sampling for Scaling LLM Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "On Turn-Level Best-of-N Sampling for Scaling LLM Agents",
-          "url": "https://arxiv.org/abs/2611.06868v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “On Turn-Level Best-of-N Sampling for Scaling LLM Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "On Turn-Level Best-of-N Sampling for Scaling LLM Agents",
-              "url": "https://arxiv.org/abs/2611.06868v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_08d0afbdcf48",
-      "createdAt": "2026-11-06T01:29:20.468Z",
-      "publishedAt": "2026-11-06T01:29:20.468Z",
       "autoPublished": true
     }
   ]
