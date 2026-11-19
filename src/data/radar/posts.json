@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-11-19T21:24:40.469Z",
+  "updatedAt": "2026-11-19T21:44:59.287Z",
   "items": [
+    {
+      "id": "post_de400da1f29d",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-19",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "LLM assisted reverse engineering",
+          "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
+          "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction",
+          "url": "https://arxiv.org/abs/2607.29378",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Distributed, high-performance blob storage on SQLite",
+          "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage",
+          "source": "Hacker News"
+        },
+        {
+          "title": "We need smart people who give a shit",
+          "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit",
+          "source": "Hacker News"
+        },
+        {
+          "title": "How the European Commission rolled out Matrix to more than 40k staff",
+          "url": "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 24 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, Frontend performance beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "LLM assisted reverse engineering — 1 source, importance 0.64, on the LLMs beat.",
+            "Gemini 4 Neon looks like an Opus 5.5 competitor — 1 source, importance 0.63, on the LLMs beat.",
+            "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction — 1 source, importance 0.59, on the LLMs beat.",
+            "Distributed, high-performance blob storage on SQLite — 1 source, importance 0.58, on the Frontend performance beat.",
+            "We need smart people who give a shit — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LLM assisted reverse engineering",
+              "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
+              "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction",
+              "url": "https://arxiv.org/abs/2607.29378",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Distributed, high-performance blob storage on SQLite",
+              "url": "https://zerodha.tech/blog/high-performance-distributed-blob-storage",
+              "source": "Hacker News"
+            },
+            {
+              "title": "We need smart people who give a shit",
+              "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit",
+              "source": "Hacker News"
+            },
+            {
+              "title": "How the European Commission rolled out Matrix to more than 40k staff",
+              "url": "https://element.io/blog/how-the-european-commission-rolled-out-matrix-to-more-than-40-000-staff",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-19",
+      "createdAt": "2026-11-19T21:44:59.286Z",
+      "publishedAt": "2026-11-19T21:44:59.287Z",
+      "autoPublished": true
+    },
     {
       "id": "post_c7d86250230f",
       "type": "signal",
@@ -7376,57 +7487,6 @@
       "clusterId": "clu_e38c1ab31182",
       "createdAt": "2026-11-07T16:20:29.558Z",
       "publishedAt": "2026-11-07T16:20:29.559Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_2fa664f3bb6b",
-      "type": "signal",
-      "title": "Vercel Tracing is now generally available",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel Tracing is now generally available",
-          "url": "https://vercel.com/changelog/vercel-tracing-is-now-generally-available",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "react"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel Tracing is now generally available”. The radar grouped this as a single-source story from Vercel Blog on the React beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Touches the React rendering pipeline, so assumptions baked into existing component patterns may shift."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Skim the linked notes against your component patterns and React version before adopting anything."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel Tracing is now generally available",
-              "url": "https://vercel.com/changelog/vercel-tracing-is-now-generally-available",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9098f27536bd",
-      "createdAt": "2026-11-07T09:56:21.488Z",
-      "publishedAt": "2026-11-07T09:56:21.488Z",
       "autoPublished": true
     }
   ]
