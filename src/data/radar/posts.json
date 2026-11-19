@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-11-19T12:52:33.709Z",
+  "updatedAt": "2026-11-19T21:24:40.469Z",
   "items": [
+    {
+      "id": "post_c7d86250230f",
+      "type": "signal",
+      "title": "Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting Capacity",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting Capacity",
+          "url": "https://arxiv.org/abs/2611.24891v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting Capacity”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting Capacity",
+              "url": "https://arxiv.org/abs/2611.24891v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_09714b6a3a22",
+      "createdAt": "2026-11-19T21:24:40.468Z",
+      "publishedAt": "2026-11-19T21:24:40.468Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a0a8738c499e",
+      "type": "signal",
+      "title": "Who are you? The Personal Imitation Game",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Who are you? The Personal Imitation Game",
+          "url": "https://arxiv.org/abs/2611.24888v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Who are you? The Personal Imitation Game”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Who are you? The Personal Imitation Game",
+              "url": "https://arxiv.org/abs/2611.24888v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_196587f34466",
+      "createdAt": "2026-11-19T21:24:40.468Z",
+      "publishedAt": "2026-11-19T21:24:40.469Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_b90b77af1854",
+      "type": "signal",
+      "title": "Single-second static deployments now support more assets",
+      "dek": "Signal note · 1 source · importance 0.91 · generated draft",
+      "sources": [
+        {
+          "title": "Single-second static deployments now support more assets",
+          "url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "design-systems",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Single-second static deployments now support more assets”. The radar grouped this as a single-source story from Vercel Blog on the Design systems, Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components.",
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check the accessibility and theming implications before rolling into a shared component library.",
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Single-second static deployments now support more assets",
+              "url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7947c6853433",
+      "createdAt": "2026-11-19T21:24:40.463Z",
+      "publishedAt": "2026-11-19T21:24:40.465Z",
+      "autoPublished": true
+    },
     {
       "id": "post_d55be6ac7833",
       "type": "signal",
@@ -7265,159 +7427,6 @@
       "clusterId": "clu_9098f27536bd",
       "createdAt": "2026-11-07T09:56:21.488Z",
       "publishedAt": "2026-11-07T09:56:21.488Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6ff4fe30e90d",
-      "type": "signal",
-      "title": "Chat SDK agents can now stream generative UI with json-render",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Chat SDK agents can now stream generative UI with json-render",
-          "url": "https://vercel.com/changelog/json-render-and-chat-sdk-agents",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Chat SDK agents can now stream generative UI with json-render”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Chat SDK agents can now stream generative UI with json-render",
-              "url": "https://vercel.com/changelog/json-render-and-chat-sdk-agents",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6d692634231e",
-      "createdAt": "2026-11-07T09:56:21.487Z",
-      "publishedAt": "2026-11-07T09:56:21.488Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_84a8f1cf1056",
-      "type": "signal",
-      "title": "TypeScript vscode-typescript/v1.0.2",
-      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "TypeScript vscode-typescript/v1.0.2",
-          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.2",
-          "source": "TypeScript releases"
-        }
-      ],
-      "tags": [
-        "typescript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "TypeScript releases published “TypeScript vscode-typescript/v1.0.2”. The radar grouped this as a single-source story from TypeScript releases on the TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TypeScript vscode-typescript/v1.0.2",
-              "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.0.2",
-              "source": "TypeScript releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b1c7174d5381",
-      "createdAt": "2026-11-07T09:56:21.484Z",
-      "publishedAt": "2026-11-07T09:56:21.484Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c5915bbad288",
-      "type": "signal",
-      "title": "Vue v3.5.45",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Vue v3.5.45",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.5.45",
-          "source": "Vue releases"
-        }
-      ],
-      "tags": [
-        "vue"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vue releases published “Vue v3.5.45”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.5.45",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.5.45",
-              "source": "Vue releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2d64d7bb11ab",
-      "createdAt": "2026-11-07T02:43:02.243Z",
-      "publishedAt": "2026-11-07T02:43:02.243Z",
       "autoPublished": true
     }
   ]
