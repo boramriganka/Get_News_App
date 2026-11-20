@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-11-20T12:10:21.028Z",
+  "updatedAt": "2026-11-20T20:32:14.963Z",
   "items": [
     {
-      "id": "clu_c1f30a064ef2",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "leadId": "sig_964aca3f2d3b",
+      "id": "clu_329196fc0435",
+      "title": "Agents can now find Vercel CLI commands by describing the task",
+      "leadId": "sig_ff5bf0023942",
       "memberIds": [
-        "sig_964aca3f2d3b"
+        "sig_ff5bf0023942"
       ],
       "tags": [
-        "dev-productivity",
+        "ai-coding",
         "agents"
       ],
       "sources": [
-        "github-eng"
+        "vercel-blog"
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:20:40.000Z",
-      "latestAt": "2026-11-17T18:20:40.000Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-19T05:00:00.000Z",
+      "latestAt": "2026-11-19T05:00:00.000Z"
     },
     {
       "id": "clu_7947c6853433",
@@ -138,7 +138,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-19T18:57:25.000Z",
       "latestAt": "2026-11-19T18:57:25.000Z"
     },
@@ -159,7 +159,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-19T18:54:19.000Z",
       "latestAt": "2026-11-19T18:54:19.000Z"
     },
@@ -179,7 +179,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-19T18:45:54.000Z",
       "latestAt": "2026-11-19T18:45:54.000Z"
     },
@@ -241,7 +241,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-19T18:16:40.000Z",
       "latestAt": "2026-11-19T18:16:40.000Z"
     },
@@ -324,7 +324,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-19T12:29:35.000Z",
       "latestAt": "2026-11-19T12:29:35.000Z"
     },
@@ -364,7 +364,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-19T12:21:21.000Z",
       "latestAt": "2026-11-19T12:21:21.000Z"
     },
@@ -404,7 +404,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-19T12:09:19.000Z",
       "latestAt": "2026-11-19T12:09:19.000Z"
     },
@@ -424,7 +424,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 1,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-19T12:03:04.000Z",
       "latestAt": "2026-11-19T12:03:04.000Z"
     },
@@ -524,7 +524,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-18T18:34:23.000Z",
       "latestAt": "2026-11-18T18:34:23.000Z"
     },
@@ -664,7 +664,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-18T18:20:12.000Z",
       "latestAt": "2026-11-18T18:20:12.000Z"
     },
@@ -684,7 +684,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-18T18:09:16.000Z",
       "latestAt": "2026-11-18T18:09:16.000Z"
     },
@@ -764,7 +764,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-17T18:59:37.000Z",
       "latestAt": "2026-11-17T18:59:37.000Z"
     },
@@ -786,215 +786,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.85,
+      "novelty": 1,
       "firstSeenAt": "2026-11-17T18:59:27.000Z",
       "latestAt": "2026-11-17T18:59:27.000Z"
-    },
-    {
-      "id": "clu_35fbe0ee81df",
-      "title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
-      "leadId": "sig_db243fa7574d",
-      "memberIds": [
-        "sig_db243fa7574d"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-11-17T18:57:10.000Z",
-      "latestAt": "2026-11-17T18:57:10.000Z"
-    },
-    {
-      "id": "clu_9ce1284148b1",
-      "title": "What Does a Bias Head Measure? Non-Identifiability in Head-Level Bias Attribution",
-      "leadId": "sig_0ae11d5136bb",
-      "memberIds": [
-        "sig_0ae11d5136bb"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-17T18:57:08.000Z",
-      "latestAt": "2026-11-17T18:57:08.000Z"
-    },
-    {
-      "id": "clu_6d3807624751",
-      "title": "Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU",
-      "leadId": "sig_8c545ad4c4cd",
-      "memberIds": [
-        "sig_8c545ad4c4cd"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-17T18:47:37.000Z",
-      "latestAt": "2026-11-17T18:47:37.000Z"
-    },
-    {
-      "id": "clu_9182746420e3",
-      "title": "Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents",
-      "leadId": "sig_d432b7c8ae9b",
-      "memberIds": [
-        "sig_d432b7c8ae9b"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-11-17T18:44:25.000Z",
-      "latestAt": "2026-11-17T18:44:25.000Z"
-    },
-    {
-      "id": "clu_33472118db9b",
-      "title": "WoRD: Diffusion-Based Posterior Inference for Online Goal Recognition",
-      "leadId": "sig_9341e04f1ac7",
-      "memberIds": [
-        "sig_9341e04f1ac7"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-17T18:35:53.000Z",
-      "latestAt": "2026-11-17T18:35:53.000Z"
-    },
-    {
-      "id": "clu_54197ea33b4f",
-      "title": "Polarity Composition Hypothesis: Causal Evidence from Negation in NLI",
-      "leadId": "sig_48efd5e916d3",
-      "memberIds": [
-        "sig_48efd5e916d3"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:30:35.000Z",
-      "latestAt": "2026-11-17T18:30:35.000Z"
-    },
-    {
-      "id": "clu_f9d6333c98ed",
-      "title": "Inference after coding agents",
-      "leadId": "sig_30f32ebd8576",
-      "memberIds": [
-        "sig_30f32ebd8576"
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:22:01.000Z",
-      "latestAt": "2026-11-17T18:22:01.000Z"
-    },
-    {
-      "id": "clu_820b9c30070c",
-      "title": "MoE--LoRA Methods for Multilingual Adaptation: A Systematic Empirical Study",
-      "leadId": "sig_58e18669a84b",
-      "memberIds": [
-        "sig_58e18669a84b"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:11:42.000Z",
-      "latestAt": "2026-11-17T18:11:42.000Z"
-    },
-    {
-      "id": "clu_ceb91c9f37ce",
-      "title": "TextSphere: Efficient Text-to-Image Generation via Shared Hyperspherical Alignment and Uniformity",
-      "leadId": "sig_71f35ab0f06e",
-      "memberIds": [
-        "sig_71f35ab0f06e"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:08:53.000Z",
-      "latestAt": "2026-11-17T18:08:53.000Z"
-    },
-    {
-      "id": "clu_678f6ea27929",
-      "title": "Learning Stratified Policies for Inference-Time Objectives",
-      "leadId": "sig_cff6993348f5",
-      "memberIds": [
-        "sig_cff6993348f5"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:06:12.000Z",
-      "latestAt": "2026-11-17T18:06:12.000Z"
     },
     {
       "id": "clu_7e38ea5e5380",
@@ -1012,7 +806,7 @@
       ],
       "size": 1,
       "importance": 0.82,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-11-17T21:16:12Z",
       "latestAt": "2026-11-17T21:16:12Z"
     },
@@ -1093,6 +887,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-20T08:18:41.000Z",
       "latestAt": "2026-11-20T08:18:41.000Z"
+    },
+    {
+      "id": "clu_934d48b195b9",
+      "title": "Vercel completes ISO/IEC 42001:2023 certification",
+      "leadId": "sig_36ed53299827",
+      "memberIds": [
+        "sig_36ed53299827"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-20T05:00:00.000Z",
+      "latestAt": "2026-11-20T05:00:00.000Z"
     },
     {
       "id": "clu_4cb5afc813b0",
@@ -1358,7 +1171,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-19T18:33:42.000Z",
       "latestAt": "2026-11-19T18:33:42.000Z"
     },
@@ -1586,7 +1399,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.87,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-19T12:33:35.000Z",
       "latestAt": "2026-11-19T12:33:35.000Z"
     },
@@ -1624,7 +1437,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-19T12:21:07.000Z",
       "latestAt": "2026-11-19T12:21:07.000Z"
     },
@@ -1814,7 +1627,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-18T18:27:52.000Z",
       "latestAt": "2026-11-18T18:27:52.000Z"
     },
@@ -1833,7 +1646,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-18T18:23:20.000Z",
       "latestAt": "2026-11-18T18:23:20.000Z"
     },
@@ -1852,7 +1665,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-18T18:20:39.000Z",
       "latestAt": "2026-11-18T18:20:39.000Z"
     },
@@ -1909,7 +1722,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-11-18T18:06:20.000Z",
       "latestAt": "2026-11-18T18:06:20.000Z"
     },
@@ -1928,7 +1741,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-18T18:03:25.000Z",
       "latestAt": "2026-11-18T18:03:25.000Z"
     },
@@ -1950,215 +1763,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-17T18:58:40.000Z",
       "latestAt": "2026-11-17T18:58:40.000Z"
-    },
-    {
-      "id": "clu_12a55d14aa21",
-      "title": "An inexact stochastic variance-reduced gradient method for constrained convex finite-sum optimization",
-      "leadId": "sig_f539ae210301",
-      "memberIds": [
-        "sig_f539ae210301"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:57:16.000Z",
-      "latestAt": "2026-11-17T18:57:16.000Z"
-    },
-    {
-      "id": "clu_9b9e5b851c58",
-      "title": "Higher-Scoring Coding Models Did Not Get More Work Done",
-      "leadId": "sig_7e3d6248c012",
-      "memberIds": [
-        "sig_7e3d6248c012"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-17T18:56:42.000Z",
-      "latestAt": "2026-11-17T18:56:42.000Z"
-    },
-    {
-      "id": "clu_7a6a9644b393",
-      "title": "Multimodal Masked Diffusion Autoencoder for Modeling Impaired Driving",
-      "leadId": "sig_4583d7c7c1c1",
-      "memberIds": [
-        "sig_4583d7c7c1c1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:50:22.000Z",
-      "latestAt": "2026-11-17T18:50:22.000Z"
-    },
-    {
-      "id": "clu_fb15c988e7c8",
-      "title": "Distortion-Free Semantic Watermarks for Black-Box Generative Models",
-      "leadId": "sig_e6c821307e73",
-      "memberIds": [
-        "sig_e6c821307e73"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-17T18:49:17.000Z",
-      "latestAt": "2026-11-17T18:49:17.000Z"
-    },
-    {
-      "id": "clu_48cf2f8c1d3b",
-      "title": "Reading Scene States: Uncovering Safety Failures in Vision-Language Models",
-      "leadId": "sig_9f27b5c2a467",
-      "memberIds": [
-        "sig_9f27b5c2a467"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-11-17T18:48:02.000Z",
-      "latestAt": "2026-11-17T18:48:02.000Z"
-    },
-    {
-      "id": "clu_8a31e3ab9876",
-      "title": "Learned versus Kinematic Trajectory Prediction under Reduced Observation Frequency",
-      "leadId": "sig_25e33490525d",
-      "memberIds": [
-        "sig_25e33490525d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:38:28.000Z",
-      "latestAt": "2026-11-17T18:38:28.000Z"
-    },
-    {
-      "id": "clu_b67717d09303",
-      "title": "Structure--Residual Inductive Biases for Language Model Pretraining",
-      "leadId": "sig_83c1b95377e4",
-      "memberIds": [
-        "sig_83c1b95377e4"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-17T18:38:27.000Z",
-      "latestAt": "2026-11-17T18:38:27.000Z"
-    },
-    {
-      "id": "clu_405b3fc7427c",
-      "title": "Retrieval-Augmented Correction for Generalist Medical Image Segmentation",
-      "leadId": "sig_5fe14f92ef30",
-      "memberIds": [
-        "sig_5fe14f92ef30"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:33:42.000Z",
-      "latestAt": "2026-11-17T18:33:42.000Z"
-    },
-    {
-      "id": "clu_dfb04e07cdfc",
-      "title": "Say Less, Hallucinate Less? Diagnosing and Restoring Object Coverage in Preference-Optimized Vision-Language Models",
-      "leadId": "sig_badc8e61353d",
-      "memberIds": [
-        "sig_badc8e61353d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:24:58.000Z",
-      "latestAt": "2026-11-17T18:24:58.000Z"
-    },
-    {
-      "id": "clu_9797d6aa9e25",
-      "title": "Déjà View: A Shared Working-Memory Model for Visual Tasks",
-      "leadId": "sig_7a81a295566d",
-      "memberIds": [
-        "sig_7a81a295566d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-17T18:23:14.000Z",
-      "latestAt": "2026-11-17T18:23:14.000Z"
-    },
-    {
-      "id": "clu_6128aea385d5",
-      "title": "Attribution Through the Decoder: Prediction-Space Explanations for Structured Outputs",
-      "leadId": "sig_d377607c6bbd",
-      "memberIds": [
-        "sig_d377607c6bbd"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:13:50.000Z",
-      "latestAt": "2026-11-17T18:13:50.000Z"
     },
     {
       "id": "clu_78bc79f3ccb4",
@@ -2289,7 +1893,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.83,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-18T22:29:13Z",
       "latestAt": "2026-11-18T22:29:13Z"
     },
@@ -2346,16 +1950,16 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.83,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-18T00:56:23Z",
       "latestAt": "2026-11-18T00:56:23Z"
     },
     {
-      "id": "clu_075674c9537c",
-      "title": "Not Everything Needs an LLM",
-      "leadId": "sig_b8930a9a56df",
+      "id": "clu_b6ccccc4a054",
+      "title": "Vibecoding an inference chip",
+      "leadId": "sig_3e30621eb1a8",
       "memberIds": [
-        "sig_b8930a9a56df"
+        "sig_3e30621eb1a8"
       ],
       "tags": [
         "llm"
@@ -2364,10 +1968,10 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.62,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:16:18Z",
-      "latestAt": "2026-11-17T18:16:18Z"
+      "importance": 0.61,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-20T18:15:16Z",
+      "latestAt": "2026-11-20T18:15:16Z"
     },
     {
       "id": "clu_c7ff2ed931e6",
@@ -2427,6 +2031,25 @@
       "latestAt": "2026-11-17T19:01:43Z"
     },
     {
+      "id": "clu_c954f420a154",
+      "title": "Why there are still no non-WebKit browsers on iOS",
+      "leadId": "sig_f4c47e25e952",
+      "memberIds": [
+        "sig_f4c47e25e952"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.6,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-20T15:03:31Z",
+      "latestAt": "2026-11-20T15:03:31Z"
+    },
+    {
       "id": "clu_8ca9f47d0de3",
       "title": "Claude was trained on protein sequences at scale",
       "leadId": "sig_361deb2e935c",
@@ -2479,7 +2102,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-19T01:27:02Z",
       "latestAt": "2026-11-19T01:27:02Z"
     },
@@ -2522,6 +2145,42 @@
       "latestAt": "2026-11-18T20:04:31Z"
     },
     {
+      "id": "clu_c86f4f37b51f",
+      "title": "Winedroid – run Android apps without Android (WASM demo)",
+      "leadId": "sig_2ad14a149dae",
+      "memberIds": [
+        "sig_2ad14a149dae"
+      ],
+      "tags": [
+        "browser"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.55,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-20T19:30:16Z",
+      "latestAt": "2026-11-20T19:30:16Z"
+    },
+    {
+      "id": "clu_b2669684e751",
+      "title": "Vercel Functions now support request bodies up to 20MiB",
+      "leadId": "sig_c101e9e83286",
+      "memberIds": [
+        "sig_c101e9e83286"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-20T13:00:00.000Z",
+      "latestAt": "2026-11-20T13:00:00.000Z"
+    },
+    {
       "id": "clu_e4a057b0a00e",
       "title": "Vercel Billing CLI is now available",
       "leadId": "sig_2510f3b7e9af",
@@ -2537,6 +2196,23 @@
       "novelty": 0.6,
       "firstSeenAt": "2026-11-19T05:00:00.000Z",
       "latestAt": "2026-11-19T05:00:00.000Z"
+    },
+    {
+      "id": "clu_6d3952cc8fb5",
+      "title": "Priority Projects now in public beta",
+      "leadId": "sig_7a31f10889ec",
+      "memberIds": [
+        "sig_7a31f10889ec"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-19T01:10:00.000Z",
+      "latestAt": "2026-11-19T01:10:00.000Z"
     },
     {
       "id": "clu_48357259a549",
@@ -2571,6 +2247,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-17T20:00:00.000Z",
       "latestAt": "2026-11-17T20:00:00.000Z"
+    },
+    {
+      "id": "clu_7ad692f36895",
+      "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+      "leadId": "sig_bbe099f2944c",
+      "memberIds": [
+        "sig_bbe099f2944c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-20T14:16:21Z",
+      "latestAt": "2026-11-20T14:16:21Z"
     },
     {
       "id": "clu_34e3a0e812f9",
@@ -2639,6 +2332,74 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-17T21:11:28Z",
       "latestAt": "2026-11-17T21:11:28Z"
+    },
+    {
+      "id": "clu_50aa212fff2c",
+      "title": "Hurried Announcement: Alessandro Masullo GRH",
+      "leadId": "sig_04e4de985797",
+      "memberIds": [
+        "sig_04e4de985797"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-20T18:33:14Z",
+      "latestAt": "2026-11-20T18:33:14Z"
+    },
+    {
+      "id": "clu_c14658cac805",
+      "title": "I'll never buy Framework hardware again",
+      "leadId": "sig_89b47ada3cb2",
+      "memberIds": [
+        "sig_89b47ada3cb2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-20T16:06:30Z",
+      "latestAt": "2026-11-20T16:06:30Z"
+    },
+    {
+      "id": "clu_748cef8bfd0f",
+      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
+      "leadId": "sig_000028228240",
+      "memberIds": [
+        "sig_000028228240"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-20T10:01:41Z",
+      "latestAt": "2026-11-20T10:01:41Z"
+    },
+    {
+      "id": "clu_0eb1b6eb6178",
+      "title": "If you can't explain something in simple terms, you don't understand it (2017)",
+      "leadId": "sig_601ef0d322ce",
+      "memberIds": [
+        "sig_601ef0d322ce"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-20T09:43:19Z",
+      "latestAt": "2026-11-20T09:43:19Z"
     },
     {
       "id": "clu_9d882b5defa0",
@@ -2724,6 +2485,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-17T22:13:34Z",
       "latestAt": "2026-11-17T22:13:34Z"
+    },
+    {
+      "id": "clu_f36677794bad",
+      "title": "Signal Is Serious About Protecting Your Privacy",
+      "leadId": "sig_c4ca83ba5741",
+      "memberIds": [
+        "sig_c4ca83ba5741"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-20T09:42:16Z",
+      "latestAt": "2026-11-20T09:42:16Z"
+    },
+    {
+      "id": "clu_6d3a057624e2",
+      "title": "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
+      "leadId": "sig_df98bcb7b8aa",
+      "memberIds": [
+        "sig_df98bcb7b8aa"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-20T02:01:09Z",
+      "latestAt": "2026-11-20T02:01:09Z"
     },
     {
       "id": "clu_70a7085113a1",
@@ -2896,38 +2691,38 @@
       "latestAt": "2026-11-17T19:25:27Z"
     },
     {
-      "id": "clu_d4144b03ec13",
-      "title": "Phrack 73 Released",
-      "leadId": "sig_0818b59eab9a",
+      "id": "clu_a9751ff0f51a",
+      "title": "Language Models Can Rewrite Their Own Weights",
+      "leadId": "sig_9fe3e937f57a",
       "memberIds": [
-        "sig_0818b59eab9a"
+        "sig_9fe3e937f57a"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:31:25Z",
-      "latestAt": "2026-11-17T18:31:25Z"
+      "importance": 0.33,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-11-20T16:29:06Z",
+      "latestAt": "2026-11-20T16:29:06Z"
     },
     {
-      "id": "clu_199d5e3231f6",
-      "title": "MAI Code 2 and Code 2 Flash",
-      "leadId": "sig_23791fed6fa0",
+      "id": "clu_b874844caf7c",
+      "title": "If you stop writing code, you also get worse at reviewing it",
+      "leadId": "sig_0fd72439d561",
       "memberIds": [
-        "sig_23791fed6fa0"
+        "sig_0fd72439d561"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:25:13Z",
-      "latestAt": "2026-11-17T18:25:13Z"
+      "importance": 0.33,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-11-20T12:41:38Z",
+      "latestAt": "2026-11-20T12:41:38Z"
     },
     {
       "id": "clu_08cc2b25ff6d",
@@ -2962,23 +2757,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-11-20T03:45:45Z",
       "latestAt": "2026-11-20T03:45:45Z"
-    },
-    {
-      "id": "clu_6d3a057624e2",
-      "title": "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
-      "leadId": "sig_df98bcb7b8aa",
-      "memberIds": [
-        "sig_df98bcb7b8aa"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-20T02:01:09Z",
-      "latestAt": "2026-11-20T02:01:09Z"
     },
     {
       "id": "clu_7ad150602fe5",
@@ -3027,7 +2805,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-19T14:47:18Z",
       "latestAt": "2026-11-19T14:47:18Z"
     },
@@ -3078,7 +2856,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-19T08:56:47Z",
       "latestAt": "2026-11-19T08:56:47Z"
     },
@@ -3236,28 +3014,11 @@
       "latestAt": "2026-11-17T19:35:12Z"
     },
     {
-      "id": "clu_dbaa2b443795",
-      "title": "Solid 2.0",
-      "leadId": "sig_701f6c3f030a",
+      "id": "clu_d7e2163d5dee",
+      "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
+      "leadId": "sig_dc0a65e6fd6d",
       "memberIds": [
-        "sig_701f6c3f030a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-17T18:56:17Z",
-      "latestAt": "2026-11-17T18:56:17Z"
-    },
-    {
-      "id": "clu_748cef8bfd0f",
-      "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-      "leadId": "sig_000028228240",
-      "memberIds": [
-        "sig_000028228240"
+        "sig_dc0a65e6fd6d"
       ],
       "tags": [],
       "sources": [
@@ -3265,9 +3026,77 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-20T10:01:41Z",
-      "latestAt": "2026-11-20T10:01:41Z"
+      "novelty": 0.75,
+      "firstSeenAt": "2026-11-20T17:21:36Z",
+      "latestAt": "2026-11-20T17:21:36Z"
+    },
+    {
+      "id": "clu_35c9def1de3a",
+      "title": "Google Workers Tell Their Employer Not to Punish Schools That Don't Want AI",
+      "leadId": "sig_65edf14fd72a",
+      "memberIds": [
+        "sig_65edf14fd72a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-20T16:59:27Z",
+      "latestAt": "2026-11-20T16:59:27Z"
+    },
+    {
+      "id": "clu_d9e012d6c6e9",
+      "title": "Finite-time blow-up for the Navier–Stokes equations",
+      "leadId": "sig_4c04906c1251",
+      "memberIds": [
+        "sig_4c04906c1251"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-20T15:34:31Z",
+      "latestAt": "2026-11-20T15:34:31Z"
+    },
+    {
+      "id": "clu_e1effd8ea05c",
+      "title": "The Making of Oxygene",
+      "leadId": "sig_82d4562a8102",
+      "memberIds": [
+        "sig_82d4562a8102"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-11-20T10:41:10Z",
+      "latestAt": "2026-11-20T10:41:10Z"
+    },
+    {
+      "id": "clu_82df30dfe253",
+      "title": "What people are building, discovered through new domains",
+      "leadId": "sig_dbff0d10d054",
+      "memberIds": [
+        "sig_dbff0d10d054"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-20T09:54:33Z",
+      "latestAt": "2026-11-20T09:54:33Z"
     },
     {
       "id": "clu_299760f86b3b",
@@ -3559,6 +3388,23 @@
       "latestAt": "2026-11-17T20:01:35Z"
     },
     {
+      "id": "clu_08aa2b77c3f6",
+      "title": "We promoted developers into architects without informing them",
+      "leadId": "sig_e1a223b73868",
+      "memberIds": [
+        "sig_e1a223b73868"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-20T18:17:51Z",
+      "latestAt": "2026-11-20T18:17:51Z"
+    },
+    {
       "id": "clu_311dff7eb02a",
       "title": "What Comes After AGI?",
       "leadId": "sig_93201ff2693e",
@@ -3571,7 +3417,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-11-20T02:44:13Z",
       "latestAt": "2026-11-20T02:44:13Z"
     },
@@ -3659,6 +3505,40 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-11-19T16:34:04Z",
       "latestAt": "2026-11-19T16:34:04Z"
+    },
+    {
+      "id": "clu_4c598292fa15",
+      "title": "Show HN: Fast deterministic natural language search for OpenStreetMap data",
+      "leadId": "sig_5316221275a0",
+      "memberIds": [
+        "sig_5316221275a0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-11-19T15:16:02Z",
+      "latestAt": "2026-11-19T15:16:02Z"
+    },
+    {
+      "id": "clu_8f9092855d8e",
+      "title": "Floppy3.5: A portable 3.5-inch floppy WiFi NAS",
+      "leadId": "sig_65240b2b3970",
+      "memberIds": [
+        "sig_65240b2b3970"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-19T14:29:49Z",
+      "latestAt": "2026-11-19T14:29:49Z"
     },
     {
       "id": "clu_9407a1551390",
@@ -3775,9 +3655,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-11-17T21:06:08Z",
       "latestAt": "2026-11-17T21:06:08Z"
+    },
+    {
+      "id": "clu_1e743f402fe7",
+      "title": "I'm Peter Roberts, immigration attorney who does work for YC and startups. AMA",
+      "leadId": "sig_97ba4ccf6d68",
+      "memberIds": [
+        "sig_97ba4ccf6d68"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-20T16:45:25Z",
+      "latestAt": "2026-11-20T16:45:25Z"
     },
     {
       "id": "clu_f0beebbc4fd6",
@@ -3795,23 +3692,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-11-20T09:52:20Z",
       "latestAt": "2026-11-20T09:52:20Z"
-    },
-    {
-      "id": "clu_0eb1b6eb6178",
-      "title": "If you can't explain something in simple terms, you don't understand it (2017)",
-      "leadId": "sig_601ef0d322ce",
-      "memberIds": [
-        "sig_601ef0d322ce"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-11-20T09:43:19Z",
-      "latestAt": "2026-11-20T09:43:19Z"
     },
     {
       "id": "clu_d58e9f5589e0",
@@ -3962,7 +3842,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-18T12:00:16Z",
       "latestAt": "2026-11-18T12:00:16Z"
     },
@@ -3999,6 +3879,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-17T19:46:57Z",
       "latestAt": "2026-11-17T19:46:57Z"
+    },
+    {
+      "id": "clu_3cd6e413f4ea",
+      "title": "Inkling 2 Mini",
+      "leadId": "sig_a0ebc9ee452b",
+      "memberIds": [
+        "sig_a0ebc9ee452b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-20T20:12:19Z",
+      "latestAt": "2026-11-20T20:12:19Z"
+    },
+    {
+      "id": "clu_f2f3aa54fd84",
+      "title": "Running two PSP emulators on one Switch 2 and sharing one via GameShare",
+      "leadId": "sig_3c1f8452c0b4",
+      "memberIds": [
+        "sig_3c1f8452c0b4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-20T17:14:03Z",
+      "latestAt": "2026-11-20T17:14:03Z"
     },
     {
       "id": "clu_081085ec96b9",
@@ -4086,11 +4000,11 @@
       "latestAt": "2026-11-17T20:12:34Z"
     },
     {
-      "id": "clu_e1effd8ea05c",
-      "title": "The Making of Oxygene",
-      "leadId": "sig_82d4562a8102",
+      "id": "clu_26b28199941d",
+      "title": "PostgreSQL 19: A hands-on tour with runnable browser examples",
+      "leadId": "sig_3cc68ecd0e5c",
       "memberIds": [
-        "sig_82d4562a8102"
+        "sig_3cc68ecd0e5c"
       ],
       "tags": [],
       "sources": [
@@ -4098,9 +4012,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-11-20T10:41:10Z",
-      "latestAt": "2026-11-20T10:41:10Z"
+      "novelty": 0.71,
+      "firstSeenAt": "2026-11-20T17:08:56Z",
+      "latestAt": "2026-11-20T17:08:56Z"
     },
     {
       "id": "clu_69b1f7e1c299",
@@ -4166,7 +4080,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.89,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-18T17:05:13Z",
       "latestAt": "2026-11-18T17:05:13Z"
     },
@@ -4234,7 +4148,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-18T04:10:50Z",
       "latestAt": "2026-11-18T04:10:50Z"
     },
@@ -4251,7 +4165,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-18T03:40:01Z",
       "latestAt": "2026-11-18T03:40:01Z"
     },
@@ -4353,26 +4267,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.89,
+      "novelty": 0.9,
       "firstSeenAt": "2026-11-17T22:17:18Z",
       "latestAt": "2026-11-17T22:17:18Z"
-    },
-    {
-      "id": "clu_82df30dfe253",
-      "title": "What people are building, discovered through new domains",
-      "leadId": "sig_dbff0d10d054",
-      "memberIds": [
-        "sig_dbff0d10d054"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-11-20T09:54:33Z",
-      "latestAt": "2026-11-20T09:54:33Z"
     },
     {
       "id": "clu_6c457d970a75",
@@ -4404,7 +4301,7 @@
       ],
       "size": 1,
       "importance": 0.26,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-18T22:26:48Z",
       "latestAt": "2026-11-18T22:26:48Z"
     },
@@ -4441,6 +4338,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-18T16:22:23Z",
       "latestAt": "2026-11-18T16:22:23Z"
+    },
+    {
+      "id": "clu_b550eb5a40c4",
+      "title": "LZ-RDO lands in ARM's astc-encoder",
+      "leadId": "sig_b2f6b17a7f8a",
+      "memberIds": [
+        "sig_b2f6b17a7f8a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-18T14:23:24Z",
+      "latestAt": "2026-11-18T14:23:24Z"
+    },
+    {
+      "id": "clu_3412c34db8b4",
+      "title": "Teskooano: A 3D N-body simulator in the browser",
+      "leadId": "sig_d598ba2a0ab7",
+      "memberIds": [
+        "sig_d598ba2a0ab7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-18T12:02:59Z",
+      "latestAt": "2026-11-18T12:02:59Z"
     },
     {
       "id": "clu_9add8c49998e",
@@ -4492,6 +4423,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-18T02:13:35Z",
       "latestAt": "2026-11-18T02:13:35Z"
+    },
+    {
+      "id": "clu_6c8826fba714",
+      "title": "Nvidia accounting under SEC investigation, sources say",
+      "leadId": "sig_c69438672bb7",
+      "memberIds": [
+        "sig_c69438672bb7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.25,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-20T20:22:41Z",
+      "latestAt": "2026-11-20T20:22:41Z"
     },
     {
       "id": "clu_3e58894aa56a",
