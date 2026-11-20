@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-11-20T20:00:50.330Z",
+  "updatedAt": "2026-11-20T21:29:21.908Z",
   "items": [
+    {
+      "id": "post_0ad5a2bb7b17",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-20",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.16",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.16",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Vue v3.5.46",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Vercel completes ISO/IEC 42001:2023 certification",
+          "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
+          "url": "https://git-aarvin.github.io/mei",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Vibecoding an inference chip",
+          "url": "https://ankitg.me/blog/vibecoding-inference-chip",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Why there are still no non-WebKit browsers on iOS",
+          "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "vue",
+        "agents",
+        "llm",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 42 signals from 3 sources in the last 24 hours. The strongest activity sits on the Browser internals, LLMs, Vue beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vue v3.6.0-rc.16 — 1 source, importance 0.79, on the Vue beat.",
+            "Vue v3.5.46 — 1 source, importance 0.79, on the Vue beat.",
+            "Vercel completes ISO/IEC 42001:2023 certification — 1 source, importance 0.74, on the AI agents beat.",
+            "Gemini 4 Neon is the new #1 on the Models Engineering Index — 1 source, importance 0.64, on the LLMs beat.",
+            "Vibecoding an inference chip — 1 source, importance 0.61, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.16",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.16",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Vue v3.5.46",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Vercel completes ISO/IEC 42001:2023 certification",
+              "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
+              "url": "https://git-aarvin.github.io/mei",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Vibecoding an inference chip",
+              "url": "https://ankitg.me/blog/vibecoding-inference-chip",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Why there are still no non-WebKit browsers on iOS",
+              "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-20",
+      "createdAt": "2026-11-20T21:29:21.907Z",
+      "publishedAt": "2026-11-20T21:29:21.908Z",
+      "autoPublished": true
+    },
     {
       "id": "post_b2cc2ee0c96b",
       "type": "signal",
@@ -7326,67 +7440,6 @@
       "clusterId": "clu_c9b3d9a65957",
       "createdAt": "2026-11-08T07:12:30.079Z",
       "publishedAt": "2026-11-08T07:12:30.080Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9b7681c50704",
-      "type": "signal",
-      "title": "How octopuses squeeze through too small gaps",
-      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
-      "sources": [
-        {
-          "title": "How octopuses squeeze through too small gaps",
-          "url": "https://journals.biologists.com/jeb/article/229/21/jeb253615/373332/How-octopuses-squeeze-through-too-small-gaps",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: How octopuses squeeze through too small gaps",
-          "url": "https://news.ycombinator.com/item?id=50392348",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “How octopuses squeeze through too small gaps”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (49 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How octopuses squeeze through too small gaps",
-              "url": "https://journals.biologists.com/jeb/article/229/21/jeb253615/373332/How-octopuses-squeeze-through-too-small-gaps",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: How octopuses squeeze through too small gaps",
-              "url": "https://news.ycombinator.com/item?id=50392348",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d9940595487d",
-      "createdAt": "2026-11-08T00:27:49.818Z",
-      "publishedAt": "2026-11-08T00:27:49.818Z",
       "autoPublished": true
     }
   ]
