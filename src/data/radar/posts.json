@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-11-21T09:38:38.802Z",
+  "updatedAt": "2026-11-21T17:23:06.453Z",
   "items": [
+    {
+      "id": "post_ac165251f33e",
+      "type": "signal",
+      "title": "LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits",
+          "url": "https://arxiv.org/abs/2611.26538v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LLM GerryMandering: Separating Interactions from Additive Effects in LLM Audits",
+              "url": "https://arxiv.org/abs/2611.26538v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7e4f4f52e291",
+      "createdAt": "2026-11-21T17:23:06.452Z",
+      "publishedAt": "2026-11-21T17:23:06.452Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_aa64e7a3a0b8",
+      "type": "signal",
+      "title": "Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models",
+          "url": "https://arxiv.org/abs/2611.26531v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents, Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models",
+              "url": "https://arxiv.org/abs/2611.26531v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_c11a19058cf9",
+      "createdAt": "2026-11-21T17:23:06.452Z",
+      "publishedAt": "2026-11-21T17:23:06.453Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6f274b41636f",
+      "type": "signal",
+      "title": "The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models",
+          "url": "https://arxiv.org/abs/2611.26545v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models",
+              "url": "https://arxiv.org/abs/2611.26545v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a1d71046d2dc",
+      "createdAt": "2026-11-21T17:23:06.447Z",
+      "publishedAt": "2026-11-21T17:23:06.448Z",
+      "autoPublished": true
+    },
     {
       "id": "post_451a3327ac1b",
       "type": "signal",
@@ -7118,245 +7283,6 @@
       "clusterId": "clu_2cb7c7904d52",
       "createdAt": "2026-11-10T00:12:11.508Z",
       "publishedAt": "2026-11-10T00:12:11.508Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4072739e2d15",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-09",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vite v8.3.7",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.7",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Vite v8.1.7",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.1.7",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Vite v8.2.6",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.6",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Vite v8.2.5",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.2.5",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Show HN: Flide: Make Jev-like decision models up to 9.5x faster",
-          "url": "https://github.com/OmniJev/Flide",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Vite v6.4.6",
-          "url": "https://github.com/vitejs/vite/releases/tag/v6.4.6",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "performance",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 30 signals from 2 sources in the last 24 hours. The strongest activity sits on the Developer productivity, Browser internals, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vite v8.3.7 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "Vite v8.1.7 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "Vite v8.2.6 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "Vite v8.2.5 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "Show HN: Flide: Make Jev-like decision models up to 9.5x faster — 1 source, importance 0.81, on the Frontend performance, LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.3.7",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.7",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Vite v8.1.7",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.1.7",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Vite v8.2.6",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.6",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Vite v8.2.5",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.2.5",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Show HN: Flide: Make Jev-like decision models up to 9.5x faster",
-              "url": "https://github.com/OmniJev/Flide",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Vite v6.4.6",
-              "url": "https://github.com/vitejs/vite/releases/tag/v6.4.6",
-              "source": "Vite releases"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-09",
-      "createdAt": "2026-11-09T23:07:21.105Z",
-      "publishedAt": "2026-11-09T23:07:21.106Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ad95bd47e0ed",
-      "type": "signal",
-      "title": "I'm not a fan of Deno's security model (2024)",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "I'm not a fan of Deno's security model (2024)",
-          "url": "https://goldstein.lol/posts/deno-security",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: I'm not a fan of Deno's security model (2024)",
-          "url": "https://news.ycombinator.com/item?id=50413769",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “I'm not a fan of Deno's security model (2024)”. The radar grouped this as a single-source story from Hacker News on the JavaScript beat. It is drawing attention on Hacker News (58 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "I'm not a fan of Deno's security model (2024)",
-              "url": "https://goldstein.lol/posts/deno-security",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: I'm not a fan of Deno's security model (2024)",
-              "url": "https://news.ycombinator.com/item?id=50413769",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_edcdee0546f1",
-      "createdAt": "2026-11-08T23:39:01.390Z",
-      "publishedAt": "2026-11-08T23:39:01.390Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1492400da2fc",
-      "type": "signal",
-      "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
-      "sources": [
-        {
-          "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-          "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-          "url": "https://news.ycombinator.com/item?id=50415628",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (297 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-              "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Goldman Sachs Is Pulling Claude Code from Its Bankers and Traders",
-              "url": "https://news.ycombinator.com/item?id=50415628",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c0a6f5957438",
-      "createdAt": "2026-11-08T23:39:01.386Z",
-      "publishedAt": "2026-11-08T23:39:01.387Z",
       "autoPublished": true
     }
   ]
