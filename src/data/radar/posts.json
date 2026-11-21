@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-11-21T17:23:06.453Z",
+  "updatedAt": "2026-11-21T20:12:44.907Z",
   "items": [
+    {
+      "id": "post_09c99aae5c2d",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-21",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "ClawDOS – An AI coding agent for DOS",
+          "url": "http://ricapar.net/ClawDOS",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: OpenComputer – an open source alternative to Devin",
+          "url": "https://github.com/diggerhq/opencomputer",
+          "source": "Hacker News"
+        },
+        {
+          "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
+          "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+          "url": "https://news.ycombinator.com/item?id=50583761",
+          "source": "Hacker News"
+        },
+        {
+          "title": "NINLIVE: The Nine Inch Nails live archive",
+          "url": "https://ninlive.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 23 signals from 1 source in the last 24 hours. The strongest activity sits on the AI coding tools, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "ClawDOS – An AI coding agent for DOS — 1 source, importance 0.82, on the AI coding tools, AI agents beat.",
+            "Show HN: OpenComputer – an open source alternative to Devin — 1 source, importance 0.8, on the AI coding tools, AI agents beat.",
+            "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs — 1 source, importance 0.58, on the LLMs beat.",
+            "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do? — 1 source, importance 0.34, on the engineering beat.",
+            "NINLIVE: The Nine Inch Nails live archive — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ClawDOS – An AI coding agent for DOS",
+              "url": "http://ricapar.net/ClawDOS",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: OpenComputer – an open source alternative to Devin",
+              "url": "https://github.com/diggerhq/opencomputer",
+              "source": "Hacker News"
+            },
+            {
+              "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
+              "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+              "url": "https://news.ycombinator.com/item?id=50583761",
+              "source": "Hacker News"
+            },
+            {
+              "title": "NINLIVE: The Nine Inch Nails live archive",
+              "url": "https://ninlive.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
+              "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-21",
+      "createdAt": "2026-11-21T20:12:44.905Z",
+      "publishedAt": "2026-11-21T20:12:44.907Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ac165251f33e",
       "type": "signal",
@@ -7229,60 +7342,6 @@
       "clusterId": "clu_69d148193b2f",
       "createdAt": "2026-11-10T00:12:11.511Z",
       "publishedAt": "2026-11-10T00:12:11.511Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0ac36e5cb9ac",
-      "type": "signal",
-      "title": "Vite v8.3.7",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.3.7",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.3.7",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.3.7”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.3.7",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.3.7",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2cb7c7904d52",
-      "createdAt": "2026-11-10T00:12:11.508Z",
-      "publishedAt": "2026-11-10T00:12:11.508Z",
       "autoPublished": true
     }
   ]
