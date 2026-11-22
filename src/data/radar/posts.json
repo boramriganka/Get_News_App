@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-11-22T03:01:31.843Z",
+  "updatedAt": "2026-11-22T11:07:35.337Z",
   "items": [
+    {
+      "id": "post_c6dd7e19efa7",
+      "type": "signal",
+      "title": "Pandex – Official European Law for AI Agents, over MCP",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Pandex – Official European Law for AI Agents, over MCP",
+          "url": "https://www.pandex.io/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Pandex – Official European Law for AI Agents, over MCP",
+          "url": "https://news.ycombinator.com/item?id=50593481",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Pandex – Official European Law for AI Agents, over MCP”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (94 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Pandex – Official European Law for AI Agents, over MCP",
+              "url": "https://www.pandex.io/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Pandex – Official European Law for AI Agents, over MCP",
+              "url": "https://news.ycombinator.com/item?id=50593481",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cccd7f68febd",
+      "createdAt": "2026-11-22T11:07:35.337Z",
+      "publishedAt": "2026-11-22T11:07:35.337Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_812abed22fef",
+      "type": "signal",
+      "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
+          "url": "https://tasklet.ai/careers",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
+          "url": "https://news.ycombinator.com/item?id=50593679",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
+              "url": "https://tasklet.ai/careers",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
+              "url": "https://news.ycombinator.com/item?id=50593679",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8508066e13f6",
+      "createdAt": "2026-11-22T11:07:35.337Z",
+      "publishedAt": "2026-11-22T11:07:35.337Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9304b9fd1a19",
+      "type": "signal",
+      "title": "Data Processing Incidents on Inference Providers",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Data Processing Incidents on Inference Providers",
+          "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Data Processing Incidents on Inference Providers",
+          "url": "https://news.ycombinator.com/item?id=50595554",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Data Processing Incidents on Inference Providers”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (147 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Data Processing Incidents on Inference Providers",
+              "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Data Processing Incidents on Inference Providers",
+              "url": "https://news.ycombinator.com/item?id=50595554",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1a702a31a019",
+      "createdAt": "2026-11-22T11:07:35.334Z",
+      "publishedAt": "2026-11-22T11:07:35.335Z",
+      "autoPublished": true
+    },
     {
       "id": "post_103fd3da0b1b",
       "type": "signal",
@@ -7118,228 +7301,6 @@
       "clusterId": "clu_18d7caa669e4",
       "createdAt": "2026-11-10T22:18:28.541Z",
       "publishedAt": "2026-11-10T22:18:28.541Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8969657d1af8",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-10",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Gemini 4 Carbon now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Speed Insights and Web Analytics now support custom environments",
-          "url": "https://vercel.com/changelog/speed-insights-and-web-analytics-now-support-custom-environments",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Vercel Sandbox snapshot creation is now up to 10x faster",
-          "url": "https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-          "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider",
-          "source": "Hacker News"
-        },
-        {
-          "title": "AlphaProof Code",
-          "url": "https://deepmind.google/blog/introducing-alphaproof-code",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Fable 5.2 one-shotted my nephew's dream game",
-          "url": "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 30 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Gemini 4 Carbon now available on AI Gateway — 2 sources, importance 0.93, on the LLMs, AI agents beat.",
-            "Speed Insights and Web Analytics now support custom environments — 1 source, importance 0.43, on the engineering beat.",
-            "Vercel Sandbox snapshot creation is now up to 10x faster — 1 source, importance 0.43, on the engineering beat.",
-            "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider — 1 source, importance 0.35, on the engineering beat.",
-            "AlphaProof Code — 1 source, importance 0.34, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Gemini 4 Carbon now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Speed Insights and Web Analytics now support custom environments",
-              "url": "https://vercel.com/changelog/speed-insights-and-web-analytics-now-support-custom-environments",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Vercel Sandbox snapshot creation is now up to 10x faster",
-              "url": "https://vercel.com/changelog/vercel-sandbox-snapshot-creation-is-now-up-to-10x-faster",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
-              "url": "https://strandsagents.com/blog/amazon-saves-millions-replacing-sonnet-with-strands-decider",
-              "source": "Hacker News"
-            },
-            {
-              "title": "AlphaProof Code",
-              "url": "https://deepmind.google/blog/introducing-alphaproof-code",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Fable 5.2 one-shotted my nephew's dream game",
-              "url": "https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-10",
-      "createdAt": "2026-11-10T20:34:19.095Z",
-      "publishedAt": "2026-11-10T20:34:19.097Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_815b58bf148c",
-      "type": "signal",
-      "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
-          "url": "https://arxiv.org/abs/2611.12872v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
-              "url": "https://arxiv.org/abs/2611.12872v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_bc178d287271",
-      "createdAt": "2026-11-10T16:59:06.278Z",
-      "publishedAt": "2026-11-10T16:59:06.278Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d076fe74e8cf",
-      "type": "signal",
-      "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels",
-          "url": "https://arxiv.org/abs/2611.12878v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Adaptive Quantization Preserves Fast Rates for TD Learning over Rate-Limited Channels",
-              "url": "https://arxiv.org/abs/2611.12878v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_979287a8ca0f",
-      "createdAt": "2026-11-10T16:59:06.277Z",
-      "publishedAt": "2026-11-10T16:59:06.277Z",
       "autoPublished": true
     }
   ]
