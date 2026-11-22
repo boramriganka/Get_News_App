@@ -1,6 +1,169 @@
 {
-  "updatedAt": "2026-11-21T23:05:23.525Z",
+  "updatedAt": "2026-11-22T03:01:31.843Z",
   "items": [
+    {
+      "id": "post_103fd3da0b1b",
+      "type": "signal",
+      "title": "Vercel completes ISO/IEC 42001:2023 certification",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Vercel completes ISO/IEC 42001:2023 certification",
+          "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Vercel completes ISO/IEC 42001:2023 certification”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vercel completes ISO/IEC 42001:2023 certification",
+              "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_934d48b195b9",
+      "createdAt": "2026-11-22T03:01:31.843Z",
+      "publishedAt": "2026-11-22T03:01:31.843Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6bd60937a97b",
+      "type": "signal",
+      "title": "Vibecoding an inference chip",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "Vibecoding an inference chip",
+          "url": "https://ankitg.me/blog/vibecoding-inference-chip",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Vibecoding an inference chip",
+          "url": "https://news.ycombinator.com/item?id=50579297",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Vibecoding an inference chip”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (144 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vibecoding an inference chip",
+              "url": "https://ankitg.me/blog/vibecoding-inference-chip",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Vibecoding an inference chip",
+              "url": "https://news.ycombinator.com/item?id=50579297",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b6ccccc4a054",
+      "createdAt": "2026-11-22T03:01:31.843Z",
+      "publishedAt": "2026-11-22T03:01:31.843Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9dfeee1812e0",
+      "type": "signal",
+      "title": "Vue v3.5.46",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Vue v3.5.46",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
+          "source": "Vue releases"
+        }
+      ],
+      "tags": [
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vue releases published “Vue v3.5.46”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.5.46",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
+              "source": "Vue releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8072fe6f29a4",
+      "createdAt": "2026-11-22T03:01:31.838Z",
+      "publishedAt": "2026-11-22T03:01:31.839Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ab0845eb1897",
       "type": "signal",
@@ -7177,188 +7340,6 @@
       "clusterId": "clu_979287a8ca0f",
       "createdAt": "2026-11-10T16:59:06.277Z",
       "publishedAt": "2026-11-10T16:59:06.277Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_63d343c1a73d",
-      "type": "signal",
-      "title": "Gemini 4 Carbon now available on AI Gateway",
-      "dek": "Signal note · 2 sources · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Gemini 4 Carbon now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Gemini 4 Carbon is now available",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Gemini 4 Carbon is now available",
-          "url": "https://news.ycombinator.com/item?id=50442303",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Gemini 4 Carbon now available on AI Gateway”. The radar grouped this as 2 related items across 2 sources on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Gemini 4 Carbon now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Gemini 4 Carbon is now available",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Gemini 4 Carbon is now available",
-              "url": "https://news.ycombinator.com/item?id=50442303",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_11ae2c557dd7",
-      "createdAt": "2026-11-10T16:59:06.273Z",
-      "publishedAt": "2026-11-10T16:59:06.274Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0445f35e5ff2",
-      "type": "signal",
-      "title": "Muse Ember now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Muse Ember now available on AI Gateway",
-          "url": "https://vercel.com/changelog/muse-ember-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Muse Ember now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Muse Ember now available on AI Gateway",
-              "url": "https://vercel.com/changelog/muse-ember-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ceb147ea0fdb",
-      "createdAt": "2026-11-10T08:19:52.174Z",
-      "publishedAt": "2026-11-10T08:19:52.174Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_603335ceb32f",
-      "type": "signal",
-      "title": "Claude Fable 5.2 now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Claude Fable 5.2 now available on AI Gateway",
-          "url": "https://vercel.com/changelog/claude-fable-5-2-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Claude Fable 5.2 now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude Fable 5.2 now available on AI Gateway",
-              "url": "https://vercel.com/changelog/claude-fable-5-2-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b6b41867f30d",
-      "createdAt": "2026-11-10T08:19:52.173Z",
-      "publishedAt": "2026-11-10T08:19:52.173Z",
       "autoPublished": true
     }
   ]
