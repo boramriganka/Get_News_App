@@ -1,6 +1,185 @@
 {
-  "updatedAt": "2026-11-24T01:09:38.599Z",
+  "updatedAt": "2026-11-24T05:56:10.060Z",
   "items": [
+    {
+      "id": "post_978b7af0e9cf",
+      "type": "signal",
+      "title": "VP ≠ VNP over Every Field",
+      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
+      "sources": [
+        {
+          "title": "VP ≠ VNP over Every Field",
+          "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: VP ≠ VNP over Every Field",
+          "url": "https://news.ycombinator.com/item?id=50620102",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “VP ≠ VNP over Every Field”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (233 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "VP ≠ VNP over Every Field",
+              "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: VP ≠ VNP over Every Field",
+              "url": "https://news.ycombinator.com/item?id=50620102",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_86c404da9b29",
+      "createdAt": "2026-11-24T05:56:10.060Z",
+      "publishedAt": "2026-11-24T05:56:10.060Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_7f7a1719386d",
+      "type": "signal",
+      "title": "Vercel Drives adds CLI commands and standalone SDKs",
+      "dek": "Signal note · 1 source · importance 0.71 · generated draft",
+      "sources": [
+        {
+          "title": "Vercel Drives adds CLI commands and standalone SDKs",
+          "url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Vercel Drives adds CLI commands and standalone SDKs”. The radar grouped this as a single-source story from Vercel Blog on the TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vercel Drives adds CLI commands and standalone SDKs",
+              "url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_22bb8eb0c8df",
+      "createdAt": "2026-11-24T05:56:10.059Z",
+      "publishedAt": "2026-11-24T05:56:10.059Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_464a928601ff",
+      "type": "signal",
+      "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+      "dek": "Signal note · 1 source · importance 0.81 · generated draft",
+      "sources": [
+        {
+          "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+          "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+          "url": "https://news.ycombinator.com/item?id=50611402",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “NariQ: BF16-level Qwen3.8-27B in a 10 GB file”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents, AI papers beat. It is drawing attention on Hacker News (124 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+              "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+              "url": "https://news.ycombinator.com/item?id=50611402",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3bf60e1ccbd4",
+      "createdAt": "2026-11-24T05:56:10.053Z",
+      "publishedAt": "2026-11-24T05:56:10.056Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a02bb4a2b47e",
       "type": "briefing",
@@ -7273,173 +7452,6 @@
       "createdAt": "2026-11-12T01:28:27.344Z",
       "publishedAt": "2026-11-12T01:28:27.344Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_03c3c522ce76",
-      "type": "signal",
-      "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents",
-          "url": "https://arxiv.org/abs/2611.14493v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents",
-              "url": "https://arxiv.org/abs/2611.14493v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6741e2b492eb",
-      "createdAt": "2026-11-12T01:28:27.340Z",
-      "publishedAt": "2026-11-12T01:28:27.341Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3aad0572bf15",
-      "type": "signal",
-      "title": "When Does the Real Wiring Win? Testing connectome structure-function claims against unmeasured physiology",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When Does the Real Wiring Win? Testing connectome structure-function claims against unmeasured physiology",
-          "url": "https://arxiv.org/abs/2611.14508v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When Does the Real Wiring Win? Testing connectome structure-function claims against unmeasured physiology”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When Does the Real Wiring Win? Testing connectome structure-function claims against unmeasured physiology",
-              "url": "https://arxiv.org/abs/2611.14508v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a1ba1ea1e99b",
-      "createdAt": "2026-11-11T18:37:20.699Z",
-      "publishedAt": "2026-11-11T18:37:20.699Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_773c60aeb07d",
-      "type": "signal",
-      "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
-          "url": "https://arxiv.org/abs/2611.14505v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Continual-ARC: Measuring Skill Acquisition over a Working Lifetime”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
-              "url": "https://arxiv.org/abs/2611.14505v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_adb22527565f",
-      "createdAt": "2026-11-11T18:37:20.699Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"acquisition\" — claims like this need human verification"
-      ]
     }
   ]
 }
