@@ -1,6 +1,115 @@
 {
-  "updatedAt": "2026-11-23T21:14:12.778Z",
+  "updatedAt": "2026-11-24T01:09:38.599Z",
   "items": [
+    {
+      "id": "post_a02bb4a2b47e",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-24",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "AI Gateway now runs canary ZDR audits",
+          "url": "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Introducing Audited ZDR on AI Gateway",
+          "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+          "url": "https://z.ai/blog/glm-5.4",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Catch missing feature flags before they reach production",
+          "url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+          "url": "https://spelunkr.tv/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 18 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs beat. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI Gateway now runs canary ZDR audits — 1 source, importance 0.74, on the LLMs beat.",
+            "Introducing Audited ZDR on AI Gateway — 1 source, importance 0.74, on the LLMs beat.",
+            "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer — 1 source, importance 0.65, on the LLMs beat.",
+            "Catch missing feature flags before they reach production — 1 source, importance 0.43, on the engineering beat.",
+            "Lean Verification of the Riemann Hypothesis - Joint statement by... — 3 sources, importance 0.36, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI Gateway now runs canary ZDR audits",
+              "url": "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Introducing Audited ZDR on AI Gateway",
+              "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+              "url": "https://z.ai/blog/glm-5.4",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Catch missing feature flags before they reach production",
+              "url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
+              "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+              "url": "https://spelunkr.tv/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-24",
+      "createdAt": "2026-11-24T01:09:38.597Z",
+      "publishedAt": "2026-11-24T01:09:38.599Z",
+      "autoPublished": true
+    },
     {
       "id": "post_c51c9666f885",
       "type": "signal",
@@ -7331,60 +7440,6 @@
       "reviewReasons": [
         "mentions \"acquisition\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_a4715bf00494",
-      "type": "signal",
-      "title": "Pyrite: Building and Benchmarking Protein-Ligand Pose Ranking Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Pyrite: Building and Benchmarking Protein-Ligand Pose Ranking Agents",
-          "url": "https://arxiv.org/abs/2611.14511v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Pyrite: Building and Benchmarking Protein-Ligand Pose Ranking Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Pyrite: Building and Benchmarking Protein-Ligand Pose Ranking Agents",
-              "url": "https://arxiv.org/abs/2611.14511v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b720f6ffa920",
-      "createdAt": "2026-11-11T18:37:20.695Z",
-      "publishedAt": "2026-11-11T18:37:20.696Z",
-      "autoPublished": true
     }
   ]
 }
