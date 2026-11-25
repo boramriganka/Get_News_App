@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-11-24T17:31:29.381Z",
+  "updatedAt": "2026-11-25T02:18:31.331Z",
   "items": [
+    {
+      "id": "post_1fe90c7d77bc",
+      "type": "signal",
+      "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
+          "url": "https://arxiv.org/abs/2611.31185v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting",
+              "url": "https://arxiv.org/abs/2611.31185v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_978d789e8b8d",
+      "createdAt": "2026-11-25T02:18:31.331Z",
+      "publishedAt": "2026-11-25T02:18:31.331Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_eebb2c269b58",
+      "type": "signal",
+      "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+          "url": "https://arxiv.org/abs/2611.31198v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+              "url": "https://arxiv.org/abs/2611.31198v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2d25a914f364",
+      "createdAt": "2026-11-25T02:18:31.330Z",
+      "publishedAt": "2026-11-25T02:18:31.331Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6bdc6095f2cc",
+      "type": "signal",
+      "title": "Inkling 2 Mini now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Inkling 2 Mini now available on AI Gateway",
+          "url": "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Inkling 2 Mini now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Inkling 2 Mini now available on AI Gateway",
+              "url": "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1dbe763c871e",
+      "createdAt": "2026-11-25T02:18:31.327Z",
+      "publishedAt": "2026-11-25T02:18:31.328Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e734291c83ce",
       "type": "signal",
@@ -7286,168 +7451,6 @@
       "clusterId": "clu_5bb9785f3124",
       "createdAt": "2026-11-12T18:11:09.179Z",
       "publishedAt": "2026-11-12T18:11:09.180Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_41ccf11b4524",
-      "type": "signal",
-      "title": "Bayesian inverse problems and epidemic-threshold uncertainty for a heterogeneous SIS reaction-diffusion model",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Bayesian inverse problems and epidemic-threshold uncertainty for a heterogeneous SIS reaction-diffusion model",
-          "url": "https://arxiv.org/abs/2611.14468v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Bayesian inverse problems and epidemic-threshold uncertainty for a heterogeneous SIS reaction-diffusion model”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Bayesian inverse problems and epidemic-threshold uncertainty for a heterogeneous SIS reaction-diffusion model",
-              "url": "https://arxiv.org/abs/2611.14468v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d311d237167e",
-      "createdAt": "2026-11-12T18:11:09.174Z",
-      "publishedAt": "2026-11-12T18:11:09.175Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c8bcd6d21043",
-      "type": "signal",
-      "title": "FERN: Cross-Benchmark Table Retrieval for Text-to-SQL with Frozen Retrievers and Learned Ranking",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "FERN: Cross-Benchmark Table Retrieval for Text-to-SQL with Frozen Retrievers and Learned Ranking",
-          "url": "https://arxiv.org/abs/2611.14477v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “FERN: Cross-Benchmark Table Retrieval for Text-to-SQL with Frozen Retrievers and Learned Ranking”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "FERN: Cross-Benchmark Table Retrieval for Text-to-SQL with Frozen Retrievers and Learned Ranking",
-              "url": "https://arxiv.org/abs/2611.14477v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f68e2207f571",
-      "createdAt": "2026-11-12T09:42:45.475Z",
-      "publishedAt": "2026-11-12T09:42:45.475Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_15c19ef4cfd1",
-      "type": "signal",
-      "title": "C$^2$-Routing: Complementary Cropping and Compression for Efficient Vision-Language Inference",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "C$^2$-Routing: Complementary Cropping and Compression for Efficient Vision-Language Inference",
-          "url": "https://arxiv.org/abs/2611.14469v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “C$^2$-Routing: Complementary Cropping and Compression for Efficient Vision-Language Inference”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "C$^2$-Routing: Complementary Cropping and Compression for Efficient Vision-Language Inference",
-              "url": "https://arxiv.org/abs/2611.14469v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_61fe578707f2",
-      "createdAt": "2026-11-12T09:42:45.475Z",
-      "publishedAt": "2026-11-12T09:42:45.476Z",
       "autoPublished": true
     }
   ]
