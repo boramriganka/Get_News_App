@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-11-25T22:26:13.133Z",
+  "updatedAt": "2026-11-25T22:41:44.086Z",
   "items": [
+    {
+      "id": "post_bf66159451fc",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-25",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.4.0-beta.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+          "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+          "source": "Hacker News"
+        },
+        {
+          "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+          "url": "https://greydanus.github.io/2026/11/12/pengpt",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Google Releases Cogentic Papers on Integer Factorization, Discrete Logs and More",
+          "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Top open problems in mathematics ranked by LLM-assessed importance",
+          "url": "https://www.proofatlas.ai/open-problems",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
+          "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "design-systems",
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 29 signals from 3 sources in the last 24 hours. The strongest activity sits on the LLMs, Browser internals, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.4.0-beta.2 — 1 source, importance 0.95, on the Developer productivity, Browser internals beat.",
+            "Models Can Communicate via Inference Servers Despite Being Sandboxed — 1 source, importance 0.65, on the LLMs beat.",
+            "PenGPT: A Generative Transformer for Handwriting and Sketches — 1 source, importance 0.65, on the LLMs beat.",
+            "Google Releases Cogentic Papers on Integer Factorization, Discrete Logs and More — 1 source, importance 0.62, on the AI papers beat.",
+            "Top open problems in mathematics ranked by LLM-assessed importance — 1 source, importance 0.62, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.4.0-beta.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.2",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+              "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+              "source": "Hacker News"
+            },
+            {
+              "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+              "url": "https://greydanus.github.io/2026/11/12/pengpt",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Google Releases Cogentic Papers on Integer Factorization, Discrete Logs and More",
+              "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Top open problems in mathematics ranked by LLM-assessed importance",
+              "url": "https://www.proofatlas.ai/open-problems",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
+              "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Check the accessibility and theming implications before rolling into a shared component library."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-25",
+      "createdAt": "2026-11-25T22:41:44.085Z",
+      "publishedAt": "2026-11-25T22:41:44.086Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5d191f89a6f3",
       "type": "signal",
@@ -7327,77 +7442,6 @@
       "clusterId": "clu_161c3fde5ecd",
       "createdAt": "2026-11-13T07:49:49.738Z",
       "publishedAt": "2026-11-13T07:49:49.739Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1b9013a7cd4f",
-      "type": "signal",
-      "title": "Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
-      "dek": "Signal note · 3 sources · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
-          "url": "https://github.com/nodejs/node/releases/tag/v22.23.5",
-          "source": "Node.js releases"
-        },
-        {
-          "title": "Node.js 2026-11-11, Version 24.22.3 'Krypton' (LTS), @aduh95",
-          "url": "https://github.com/nodejs/node/releases/tag/v24.22.3",
-          "source": "Node.js releases"
-        },
-        {
-          "title": "Node.js 2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95",
-          "url": "https://github.com/nodejs/node/releases/tag/v26.13.1",
-          "source": "Node.js releases"
-        }
-      ],
-      "tags": [
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Node.js releases published “Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95”. The radar grouped this as 3 related items across 1 source on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Node.js 2026-11-11, Version 22.23.5 'Jod' (LTS), @aduh95",
-              "url": "https://github.com/nodejs/node/releases/tag/v22.23.5",
-              "source": "Node.js releases"
-            },
-            {
-              "title": "Node.js 2026-11-11, Version 24.22.3 'Krypton' (LTS), @aduh95",
-              "url": "https://github.com/nodejs/node/releases/tag/v24.22.3",
-              "source": "Node.js releases"
-            },
-            {
-              "title": "Node.js 2026-11-11, Version 26.13.1 'Lithium' (LTS), @aduh95",
-              "url": "https://github.com/nodejs/node/releases/tag/v26.13.1",
-              "source": "Node.js releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_862312ba45b4",
-      "createdAt": "2026-11-13T07:49:49.733Z",
-      "publishedAt": "2026-11-13T07:49:49.734Z",
       "autoPublished": true
     }
   ]
