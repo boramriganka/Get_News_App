@@ -1,6 +1,173 @@
 {
-  "updatedAt": "2026-11-25T02:18:31.331Z",
+  "updatedAt": "2026-11-25T12:39:55.182Z",
   "items": [
+    {
+      "id": "post_622334d64343",
+      "type": "signal",
+      "title": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving",
+          "url": "https://arxiv.org/abs/2611.32954v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving",
+              "url": "https://arxiv.org/abs/2611.32954v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d6a9e4bc18f3",
+      "createdAt": "2026-11-25T12:39:55.182Z",
+      "publishedAt": "2026-11-25T12:39:55.182Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_379df9e08e6f",
+      "type": "signal",
+      "title": "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
+          "url": "https://arxiv.org/abs/2611.32957v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
+              "url": "https://arxiv.org/abs/2611.32957v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f2d400fdf3ea",
+      "createdAt": "2026-11-25T12:39:55.181Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"scam\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_d01bac56ee87",
+      "type": "signal",
+      "title": "Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents",
+          "url": "https://arxiv.org/abs/2611.32958v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents",
+              "url": "https://arxiv.org/abs/2611.32958v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2e7d45d43399",
+      "createdAt": "2026-11-25T12:39:55.178Z",
+      "publishedAt": "2026-11-25T12:39:55.179Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1fe90c7d77bc",
       "type": "signal",
@@ -7229,228 +7396,6 @@
       "clusterId": "clu_948fa1a32641",
       "createdAt": "2026-11-13T00:10:59.944Z",
       "publishedAt": "2026-11-13T00:10:59.945Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_66648f4a63ab",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-12",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Gemini 4 Carbon now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Vue v3.6.0-rc.15",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.15",
-          "source": "Vue releases"
-        },
-        {
-          "title": "Node.js 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95",
-          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0",
-          "source": "Node.js releases"
-        },
-        {
-          "title": "WTF are evals? How to test agents and the software they use",
-          "url": "https://vercel.com/blog/wtf-are-evals",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-          "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Gemini 4 Hydrogen",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "vue",
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 44 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, JavaScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Gemini 4 Carbon now available on AI Gateway — 4 sources, importance 0.93, on the LLMs, AI agents beat.",
-            "Vue v3.6.0-rc.15 — 1 source, importance 0.79, on the Vue beat.",
-            "Node.js 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95 — 1 source, importance 0.76, on the JavaScript beat.",
-            "WTF are evals? How to test agents and the software they use — 1 source, importance 0.74, on the AI agents beat.",
-            "United Airlines bans AI agents from booking flights on behalf of travelers — 1 source, importance 0.66, on the AI agents beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Gemini 4 Carbon now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gemini-4-carbon-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Vue v3.6.0-rc.15",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.15",
-              "source": "Vue releases"
-            },
-            {
-              "title": "Node.js 2026-11-12, Version 27.0.0-alpha.0.1.0 (Alpha), @aduh95",
-              "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.1.0",
-              "source": "Node.js releases"
-            },
-            {
-              "title": "WTF are evals? How to test agents and the software they use",
-              "url": "https://vercel.com/blog/wtf-are-evals",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
-              "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Gemini 4 Hydrogen",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-12",
-      "createdAt": "2026-11-12T21:02:51.857Z",
-      "publishedAt": "2026-11-12T21:02:51.858Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4142d0463c76",
-      "type": "signal",
-      "title": "A Theory of Cross-Validation Variance",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "A Theory of Cross-Validation Variance",
-          "url": "https://arxiv.org/abs/2611.14463v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A Theory of Cross-Validation Variance”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A Theory of Cross-Validation Variance",
-              "url": "https://arxiv.org/abs/2611.14463v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4617c71acec3",
-      "createdAt": "2026-11-12T18:11:09.179Z",
-      "publishedAt": "2026-11-12T18:11:09.179Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f8e75a0fbb49",
-      "type": "signal",
-      "title": "When does text encoding matter for language modeling?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When does text encoding matter for language modeling?",
-          "url": "https://arxiv.org/abs/2611.14459v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When does text encoding matter for language modeling?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When does text encoding matter for language modeling?",
-              "url": "https://arxiv.org/abs/2611.14459v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5bb9785f3124",
-      "createdAt": "2026-11-12T18:11:09.179Z",
-      "publishedAt": "2026-11-12T18:11:09.180Z",
       "autoPublished": true
     }
   ]
