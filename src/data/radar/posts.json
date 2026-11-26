@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-11-25T22:41:44.086Z",
+  "updatedAt": "2026-11-26T04:56:45.463Z",
   "items": [
+    {
+      "id": "post_96cee64b8e8a",
+      "type": "signal",
+      "title": "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
+          "url": "https://arxiv.org/abs/2611.33111v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions",
+              "url": "https://arxiv.org/abs/2611.33111v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_03fd1c10d3e5",
+      "createdAt": "2026-11-26T04:56:45.463Z",
+      "publishedAt": "2026-11-26T04:56:45.463Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3780dd87ea09",
+      "type": "signal",
+      "title": "MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing",
+          "url": "https://arxiv.org/abs/2611.33119v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing",
+              "url": "https://arxiv.org/abs/2611.33119v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_94bfc0ecc7bd",
+      "createdAt": "2026-11-26T04:56:45.462Z",
+      "publishedAt": "2026-11-26T04:56:45.463Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6ca31330b983",
+      "type": "signal",
+      "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
+          "url": "https://arxiv.org/abs/2611.33133v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "A Bias in Disguise: Tiny Gradient Edits Stop a Small Language Model's Thinking Loops and Complement a Frontier Model's Weight Edit",
+              "url": "https://arxiv.org/abs/2611.33133v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_588269105e2f",
+      "createdAt": "2026-11-26T04:56:45.458Z",
+      "publishedAt": "2026-11-26T04:56:45.460Z",
+      "autoPublished": true
+    },
     {
       "id": "post_bf66159451fc",
       "type": "briefing",
@@ -7273,175 +7439,6 @@
       "clusterId": "clu_94a63465371b",
       "createdAt": "2026-11-13T16:10:40.499Z",
       "publishedAt": "2026-11-13T16:10:40.500Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a8d16a43f6f0",
-      "type": "signal",
-      "title": "Inkling 2 Small now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Inkling 2 Small now available on AI Gateway",
-          "url": "https://vercel.com/changelog/inkling-2-small-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Inkling 2 Small now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Inkling 2 Small now available on AI Gateway",
-              "url": "https://vercel.com/changelog/inkling-2-small-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_35803bc13da4",
-      "createdAt": "2026-11-13T16:10:40.496Z",
-      "publishedAt": "2026-11-13T16:10:40.498Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_26101226ca95",
-      "type": "signal",
-      "title": "WTF are evals? How to test agents and the software they use",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "WTF are evals? How to test agents and the software they use",
-          "url": "https://vercel.com/blog/wtf-are-evals",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “WTF are evals? How to test agents and the software they use”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "WTF are evals? How to test agents and the software they use",
-              "url": "https://vercel.com/blog/wtf-are-evals",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_76d58fadce91",
-      "createdAt": "2026-11-13T07:49:49.738Z",
-      "publishedAt": "2026-11-13T07:49:49.738Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_564f42f2e55e",
-      "type": "signal",
-      "title": "AWS emulator",
-      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
-      "sources": [
-        {
-          "title": "AWS emulator",
-          "url": "https://github.com/aws/aws-emulator",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: AWS emulator",
-          "url": "https://news.ycombinator.com/item?id=50456631",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “AWS emulator”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (882 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AWS emulator",
-              "url": "https://github.com/aws/aws-emulator",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: AWS emulator",
-              "url": "https://news.ycombinator.com/item?id=50456631",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_161c3fde5ecd",
-      "createdAt": "2026-11-13T07:49:49.738Z",
-      "publishedAt": "2026-11-13T07:49:49.739Z",
       "autoPublished": true
     }
   ]
