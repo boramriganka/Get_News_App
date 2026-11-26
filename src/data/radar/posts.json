@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-11-26T15:00:59.080Z",
+  "updatedAt": "2026-11-26T22:32:31.944Z",
   "items": [
+    {
+      "id": "post_370f454a4aaf",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-26",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.4.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Vite create-vite@9.4.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
+          "source": "Vite releases"
+        },
+        {
+          "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+          "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+          "source": "Hacker News"
+        },
+        {
+          "title": "An algebraic quantization of gravity from the null cone",
+          "url": "https://arxiv.org/abs/2611.34924",
+          "source": "Hacker News"
+        },
+        {
+          "title": "AMD Specific Patches for Llama.cpp",
+          "url": "https://devnull.land/amd-specific-llama-cpp",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "javascript",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 27 signals from 3 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.4.0 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95 — 1 source, importance 0.76, on the JavaScript beat.",
+            "Vite create-vite@9.4.0 — 1 source, importance 0.67, on the Developer productivity beat.",
+            "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster — 1 source, importance 0.64, on the LLMs beat.",
+            "An algebraic quantization of gravity from the null cone — 1 source, importance 0.63, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.4.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Vite create-vite@9.4.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
+              "source": "Vite releases"
+            },
+            {
+              "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+              "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+              "source": "Hacker News"
+            },
+            {
+              "title": "An algebraic quantization of gravity from the null cone",
+              "url": "https://arxiv.org/abs/2611.34924",
+              "source": "Hacker News"
+            },
+            {
+              "title": "AMD Specific Patches for Llama.cpp",
+              "url": "https://devnull.land/amd-specific-llama-cpp",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-26",
+      "createdAt": "2026-11-26T22:32:31.943Z",
+      "publishedAt": "2026-11-26T22:32:31.944Z",
+      "autoPublished": true
+    },
     {
       "id": "post_80b4e9c48fcd",
       "type": "signal",
@@ -7328,60 +7442,6 @@
       "clusterId": "clu_3d56231383ec",
       "createdAt": "2026-11-13T22:31:05.248Z",
       "publishedAt": "2026-11-13T22:31:05.248Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6490c6d3fd54",
-      "type": "signal",
-      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-          "url": "https://arxiv.org/abs/2611.17323v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “AgentSSL: Can MLE Agents Leverage Unlabeled Data?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-              "url": "https://arxiv.org/abs/2611.17323v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_3333adf13204",
-      "createdAt": "2026-11-13T22:31:05.244Z",
-      "publishedAt": "2026-11-13T22:31:05.244Z",
       "autoPublished": true
     }
   ]
