@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-11-27T08:11:50.551Z",
+  "updatedAt": "2026-11-27T18:51:53.948Z",
   "items": [
+    {
+      "id": "post_9d15ce7ec8d1",
+      "type": "signal",
+      "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
+      "dek": "Signal note · 1 source · importance 0.78 · generated draft",
+      "sources": [
+        {
+          "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
+          "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: AI agents now control part of DeepMind's compute for Gemini experiments",
+          "url": "https://news.ycombinator.com/item?id=50661218",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “AI agents now control part of DeepMind's compute for Gemini experiments”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (25 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
+              "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: AI agents now control part of DeepMind's compute for Gemini experiments",
+              "url": "https://news.ycombinator.com/item?id=50661218",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2335625495c6",
+      "createdAt": "2026-11-27T18:51:53.947Z",
+      "publishedAt": "2026-11-27T18:51:53.947Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_935a2adad202",
+      "type": "signal",
+      "title": "Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95”. The radar grouped this as a single-source story from Node.js releases on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_359f230279c9",
+      "createdAt": "2026-11-27T18:51:53.947Z",
+      "publishedAt": "2026-11-27T18:51:53.948Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3b09087dba1e",
+      "type": "signal",
+      "title": "Vue v3.6.0-rc.17",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.17",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
+          "source": "Vue releases"
+        }
+      ],
+      "tags": [
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vue releases published “Vue v3.6.0-rc.17”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.17",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
+              "source": "Vue releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4fa8561be5f8",
+      "createdAt": "2026-11-27T18:51:53.943Z",
+      "publishedAt": "2026-11-27T18:51:53.944Z",
+      "autoPublished": true
+    },
     {
       "id": "post_ca6e5fcc7d38",
       "type": "signal",
@@ -7273,171 +7439,6 @@
       "clusterId": "clu_d3ca32c1047c",
       "createdAt": "2026-11-14T16:59:19.326Z",
       "publishedAt": "2026-11-14T16:59:19.326Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4d3547eb0f6d",
-      "type": "signal",
-      "title": "Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery",
-          "url": "https://arxiv.org/abs/2611.17241v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery",
-              "url": "https://arxiv.org/abs/2611.17241v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f3fe254cbdf5",
-      "createdAt": "2026-11-14T16:59:19.320Z",
-      "publishedAt": "2026-11-14T16:59:19.321Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6a2627911630",
-      "type": "signal",
-      "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds",
-          "url": "https://arxiv.org/abs/2611.17267v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds",
-              "url": "https://arxiv.org/abs/2611.17267v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6958cf6fa027",
-      "createdAt": "2026-11-14T10:12:08.337Z",
-      "publishedAt": "2026-11-14T10:12:08.337Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_522e1d598025",
-      "type": "signal",
-      "title": "Programming Quantum Circuit Parameters with Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Programming Quantum Circuit Parameters with Large Language Models",
-          "url": "https://arxiv.org/abs/2611.17246v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Programming Quantum Circuit Parameters with Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Programming Quantum Circuit Parameters with Large Language Models",
-              "url": "https://arxiv.org/abs/2611.17246v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_39e8caa719f9",
-      "createdAt": "2026-11-14T10:12:08.337Z",
-      "publishedAt": "2026-11-14T10:12:08.337Z",
       "autoPublished": true
     }
   ]
