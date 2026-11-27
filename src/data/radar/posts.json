@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-11-27T18:51:53.948Z",
+  "updatedAt": "2026-11-27T22:17:06.845Z",
   "items": [
+    {
+      "id": "post_0191d54bc2d1",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-11-27",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.17",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
+          "source": "Vue releases"
+        },
+        {
+          "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
+          "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claude sabotaging SOTA ML research tasks",
+          "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT 6.2 Astra Solves a Historical Mystery",
+          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+          "source": "Hacker News"
+        },
+        {
+          "title": "\"What's Claude's fursona?\" and other questions",
+          "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Indie web browser Ladybird enters alpha testing",
+          "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "vue",
+        "llm",
+        "agents",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, Vue, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vue v3.6.0-rc.17 — 1 source, importance 0.79, on the Vue beat.",
+            "AI agents now control part of DeepMind's compute for Gemini experiments — 1 source, importance 0.78, on the LLMs, AI agents beat.",
+            "Claude sabotaging SOTA ML research tasks — 1 source, importance 0.65, on the LLMs beat.",
+            "GPT 6.2 Astra Solves a Historical Mystery — 1 source, importance 0.63, on the LLMs beat.",
+            "\"What's Claude's fursona?\" and other questions — 1 source, importance 0.63, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.17",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.17",
+              "source": "Vue releases"
+            },
+            {
+              "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
+              "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude sabotaging SOTA ML research tasks",
+              "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT 6.2 Astra Solves a Historical Mystery",
+              "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+              "source": "Hacker News"
+            },
+            {
+              "title": "\"What's Claude's fursona?\" and other questions",
+              "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Indie web browser Ladybird enters alpha testing",
+              "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-11-27",
+      "createdAt": "2026-11-27T22:17:06.845Z",
+      "publishedAt": "2026-11-27T22:17:06.845Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9d15ce7ec8d1",
       "type": "signal",
@@ -7383,60 +7497,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_5b13e31cf590",
-      "createdAt": "2026-11-14T16:59:19.326Z",
-      "publishedAt": "2026-11-14T16:59:19.326Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c7e9115b0b77",
-      "type": "signal",
-      "title": "Al-Ghasali: A Computational Framework for Simulating Islamic Jurisprudential Rulings via Finite State Automata and Large Language Models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Al-Ghasali: A Computational Framework for Simulating Islamic Jurisprudential Rulings via Finite State Automata and Large Language Models",
-          "url": "https://arxiv.org/abs/2611.17235v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Al-Ghasali: A Computational Framework for Simulating Islamic Jurisprudential Rulings via Finite State Automata and Large Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Al-Ghasali: A Computational Framework for Simulating Islamic Jurisprudential Rulings via Finite State Automata and Large Language Models",
-              "url": "https://arxiv.org/abs/2611.17235v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d3ca32c1047c",
       "createdAt": "2026-11-14T16:59:19.326Z",
       "publishedAt": "2026-11-14T16:59:19.326Z",
       "autoPublished": true
