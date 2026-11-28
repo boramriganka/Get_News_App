@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-11-27T22:17:06.845Z",
+  "updatedAt": "2026-11-28T01:54:01.218Z",
   "items": [
+    {
+      "id": "post_30bc54195def",
+      "type": "signal",
+      "title": "Claude sabotaging SOTA ML research tasks",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Claude sabotaging SOTA ML research tasks",
+          "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude sabotaging SOTA ML research tasks",
+          "url": "https://news.ycombinator.com/item?id=50664325",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude sabotaging SOTA ML research tasks”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (420 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude sabotaging SOTA ML research tasks",
+              "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude sabotaging SOTA ML research tasks",
+              "url": "https://news.ycombinator.com/item?id=50664325",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4f45d829495e",
+      "createdAt": "2026-11-28T01:54:01.218Z",
+      "publishedAt": "2026-11-28T01:54:01.218Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3fd62258138c",
+      "type": "signal",
+      "title": "AMD Specific Patches for Llama.cpp",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "AMD Specific Patches for Llama.cpp",
+          "url": "https://devnull.land/amd-specific-llama-cpp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: AMD Specific Patches for Llama.cpp",
+          "url": "https://news.ycombinator.com/item?id=50657265",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “AMD Specific Patches for Llama.cpp”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (428 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AMD Specific Patches for Llama.cpp",
+              "url": "https://devnull.land/amd-specific-llama-cpp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: AMD Specific Patches for Llama.cpp",
+              "url": "https://news.ycombinator.com/item?id=50657265",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e5b0e29f7bf1",
+      "createdAt": "2026-11-28T01:54:01.218Z",
+      "publishedAt": "2026-11-28T01:54:01.218Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_041259d4ddfe",
+      "type": "signal",
+      "title": "Vite create-vite@9.4.0",
+      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.4.0",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
+          "source": "Vite releases"
+        }
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vite releases published “Vite create-vite@9.4.0”. The radar grouped this as a single-source story from Vite releases on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.4.0",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0",
+              "source": "Vite releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b28d2e659100",
+      "createdAt": "2026-11-28T01:54:01.214Z",
+      "publishedAt": "2026-11-28T01:54:01.215Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0191d54bc2d1",
       "type": "briefing",
@@ -7268,237 +7441,6 @@
       "clusterId": "clu_f09a73b9ef00",
       "createdAt": "2026-11-14T21:23:05.525Z",
       "publishedAt": "2026-11-14T21:23:05.526Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_584b5d6c6faa",
-      "type": "signal",
-      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-      "dek": "Signal note · 1 source · importance 0.84 · generated draft",
-      "sources": [
-        {
-          "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-          "url": "https://status.claude.com/incidents/nn11wk485zfn",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-          "url": "https://news.ycombinator.com/item?id=50481187",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Elevated errors on claude.ai, Claude Code, and platform.claude.com”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (430 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-              "url": "https://status.claude.com/incidents/nn11wk485zfn",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-              "url": "https://news.ycombinator.com/item?id=50481187",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4e7c5eb20f31",
-      "createdAt": "2026-11-14T21:23:05.520Z",
-      "publishedAt": "2026-11-14T21:23:05.521Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_86e5c7625639",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-14",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Anthropic Upgrades Claude Code Projects to Run Parallel AI Workers Hands-Free",
-          "url": "https://alphasignal.ai/news/anthropic-upgrades-claude-code-projects-to-run-parallel-ai-workers-hands-free",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
-          "url": "https://news.ycombinator.com/item?id=50494696",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Daemons can now send traces to Vercel Tracing",
-          "url": "https://vercel.com/changelog/vercel-daemons-can-now-send-traces-to-vercel-tracing",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
-          "url": "https://unsloth.ai/docs/models/qwen3.8",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
-          "url": "https://gitlab.com/snipedbywifi/terminactory",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth",
-          "url": "https://atg.science/careers",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 43 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Anthropic Upgrades Claude Code Projects to Run Parallel AI Workers Hands-Free — 1 source, importance 0.79, on the AI coding tools, LLMs beat.",
-            "Ask HN: What are the most useful, concrete AI skills to independently learn? — 1 source, importance 0.78, on the LLMs, AI agents beat.",
-            "Daemons can now send traces to Vercel Tracing — 1 source, importance 0.74, on the AI agents beat.",
-            "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update — 1 source, importance 0.64, on the LLMs beat.",
-            "Show HN: A terminal-native idle factory game, written in Rust with ratatui — 1 source, importance 0.61, on the AI agents beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Anthropic Upgrades Claude Code Projects to Run Parallel AI Workers Hands-Free",
-              "url": "https://alphasignal.ai/news/anthropic-upgrades-claude-code-projects-to-run-parallel-ai-workers-hands-free",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
-              "url": "https://news.ycombinator.com/item?id=50494696",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Daemons can now send traces to Vercel Tracing",
-              "url": "https://vercel.com/changelog/vercel-daemons-can-now-send-traces-to-vercel-tracing",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
-              "url": "https://unsloth.ai/docs/models/qwen3.8",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: A terminal-native idle factory game, written in Rust with ratatui",
-              "url": "https://gitlab.com/snipedbywifi/terminactory",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth",
-              "url": "https://atg.science/careers",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-14",
-      "createdAt": "2026-11-14T18:49:27.887Z",
-      "publishedAt": "2026-11-14T18:49:27.889Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e0aa2f2ff35e",
-      "type": "signal",
-      "title": "When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems",
-          "url": "https://arxiv.org/abs/2611.17239v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems",
-              "url": "https://arxiv.org/abs/2611.17239v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5b13e31cf590",
-      "createdAt": "2026-11-14T16:59:19.326Z",
-      "publishedAt": "2026-11-14T16:59:19.326Z",
       "autoPublished": true
     }
   ]
