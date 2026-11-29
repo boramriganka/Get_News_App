@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-11-29T08:39:14.997Z",
+  "updatedAt": "2026-11-29T17:42:20.636Z",
   "items": [
+    {
+      "id": "post_23044fb0b5da",
+      "type": "signal",
+      "title": "Google account banned due to Gemini usage",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Google account banned due to Gemini usage",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Google account banned due to Gemini usage",
+          "url": "https://news.ycombinator.com/item?id=50687973",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Google account banned due to Gemini usage”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (371 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Google account banned due to Gemini usage",
+              "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Google account banned due to Gemini usage",
+              "url": "https://news.ycombinator.com/item?id=50687973",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e990b0b6bd07",
+      "createdAt": "2026-11-29T17:42:20.636Z",
+      "publishedAt": "2026-11-29T17:42:20.636Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4708a3884c60",
+      "type": "signal",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://news.ycombinator.com/item?id=50686688",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (399 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+              "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+              "url": "https://news.ycombinator.com/item?id=50686688",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ee55de1cd093",
+      "createdAt": "2026-11-29T17:42:20.636Z",
+      "publishedAt": "2026-11-29T17:42:20.636Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ad0aa6ff67a6",
+      "type": "signal",
+      "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+          "url": "https://www.clawdtime.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+          "url": "https://news.ycombinator.com/item?id=50670940",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (8 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+              "url": "https://www.clawdtime.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+              "url": "https://news.ycombinator.com/item?id=50670940",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2d9e56df27a4",
+      "createdAt": "2026-11-29T17:42:20.630Z",
+      "publishedAt": "2026-11-29T17:42:20.631Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e8d2804555ad",
       "type": "signal",
@@ -7239,233 +7425,6 @@
       "clusterId": "clu_207503bd19f5",
       "createdAt": "2026-11-17T03:43:23.492Z",
       "publishedAt": "2026-11-17T03:43:23.493Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f897fbad3347",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-16",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vite v8.4.0-beta.1",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Hy4 Flash now available on AI Gateway for 50% off",
-          "url": "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "How to make almost anything",
-          "url": "https://pub.cba.mit.edu/863.26/site",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Qwen4-Max",
-          "url": "https://qwen.ai/blog?id=qwen4-max",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Universal XSS in uBlock Origin from website-driven element picker",
-          "url": "https://iter.ca/post/ubo-uxss",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Many of Amazon’s Black Friday and Cyber Monday “Deals” Offered No Savings",
-          "url": "http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 23 signals from 3 sources in the last 24 hours. The strongest activity sits on the Developer productivity, Browser internals, Design systems beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vite v8.4.0-beta.1 — 1 source, importance 0.95, on the Developer productivity, Browser internals beat.",
-            "Hy4 Flash now available on AI Gateway for 50% off — 1 source, importance 0.43, on the engineering beat.",
-            "How to make almost anything — 1 source, importance 0.35, on the engineering beat.",
-            "Qwen4-Max — 1 source, importance 0.35, on the engineering beat.",
-            "Universal XSS in uBlock Origin from website-driven element picker — 1 source, importance 0.35, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.4.0-beta.1",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Hy4 Flash now available on AI Gateway for 50% off",
-              "url": "https://vercel.com/changelog/hy4-flash-now-available-on-ai-gateway-for-50-off",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "How to make almost anything",
-              "url": "https://pub.cba.mit.edu/863.26/site",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Qwen4-Max",
-              "url": "https://qwen.ai/blog?id=qwen4-max",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Universal XSS in uBlock Origin from website-driven element picker",
-              "url": "https://iter.ca/post/ubo-uxss",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Many of Amazon’s Black Friday and Cyber Monday “Deals” Offered No Savings",
-              "url": "http://groundworkcollaborative.org/news/amazons-decoy-deals-groundwork-investigation-reveals-nearly-1-in-3-black-friday-and-cyber-monday-deals-advertised-by-amazon-offered-no-savings-to-shoppers-nearly-1-in-10-w",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Check the accessibility and theming implications before rolling into a shared component library."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-16",
-      "createdAt": "2026-11-16T22:59:55.402Z",
-      "publishedAt": "2026-11-16T22:59:55.404Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_19a26af17d02",
-      "type": "signal",
-      "title": "Vite v8.4.0-beta.1",
-      "dek": "Signal note · 1 source · importance 0.95 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.4.0-beta.1",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.4.0-beta.1”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals, Design systems beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
-            "Design-system and CSS shifts compound across every surface that consumes the tokens or components."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Check the accessibility and theming implications before rolling into a shared component library."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.4.0-beta.1",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0-beta.1",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_0b3ea119bd10",
-      "createdAt": "2026-11-16T20:19:44.404Z",
-      "publishedAt": "2026-11-16T20:19:44.404Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8782bc51e0ab",
-      "type": "signal",
-      "title": "Qwen4-Max now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Qwen4-Max now available on AI Gateway",
-          "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Qwen4-Max now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Qwen4-Max now available on AI Gateway",
-              "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7302b81d2b1c",
-      "createdAt": "2026-11-16T09:29:57.421Z",
-      "publishedAt": "2026-11-16T09:29:57.421Z",
       "autoPublished": true
     }
   ]
