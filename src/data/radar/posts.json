@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-11-29T00:29:23.124Z",
+  "updatedAt": "2026-11-29T08:39:14.997Z",
   "items": [
+    {
+      "id": "post_e8d2804555ad",
+      "type": "signal",
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Civet: TypeScript superset that favors more types and less typing",
+          "url": "https://github.com/DanielXMoore/Civet",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Civet: TypeScript superset that favors more types and less typing",
+          "url": "https://news.ycombinator.com/item?id=50672992",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "typescript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Civet: TypeScript superset that favors more types and less typing”. The radar grouped this as a single-source story from Hacker News on the TypeScript beat. It is drawing attention on Hacker News (50 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Civet: TypeScript superset that favors more types and less typing",
+              "url": "https://github.com/DanielXMoore/Civet",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Civet: TypeScript superset that favors more types and less typing",
+              "url": "https://news.ycombinator.com/item?id=50672992",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0ccade4a4d25",
+      "createdAt": "2026-11-29T08:39:14.997Z",
+      "publishedAt": "2026-11-29T08:39:14.997Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_382a9506bc5d",
+      "type": "signal",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Attention Kmart shoppers – music played over the store PA",
+          "url": "https://www.attentionshoppers.net/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Attention Kmart shoppers – music played over the store PA",
+          "url": "https://news.ycombinator.com/item?id=50684400",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Attention Kmart shoppers – music played over the store PA”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (229 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Attention Kmart shoppers – music played over the store PA",
+              "url": "https://www.attentionshoppers.net/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Attention Kmart shoppers – music played over the store PA",
+              "url": "https://news.ycombinator.com/item?id=50684400",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_93ccbbe23341",
+      "createdAt": "2026-11-29T08:39:14.993Z",
+      "publishedAt": "2026-11-29T08:39:14.994Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3ffb21296da0",
       "type": "signal",
@@ -7344,180 +7466,6 @@
       "clusterId": "clu_7302b81d2b1c",
       "createdAt": "2026-11-16T09:29:57.421Z",
       "publishedAt": "2026-11-16T09:29:57.421Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_440796b445f8",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-15",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Understanding Positional Embeddings in Modern LLMs",
-          "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP",
-          "url": "https://github.com/Tthanh2k6/turbo-browser-mcp",
-          "source": "Hacker News"
-        },
-        {
-          "title": "SpaceX catches the Starship to end Flight 15",
-          "url": "https://www.spacex.com/launches/starship-flight-15",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Court denies motion to dismiss DRAM price fixing case",
-          "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-          "source": "Hacker News"
-        },
-        {
-          "title": "How did Woz write the Apple 1 BASIC before building the computer?",
-          "url": "https://retrocomputing.stackexchange.com/questions/17957",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-          "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 21 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI papers, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Understanding Positional Embeddings in Modern LLMs — 1 source, importance 0.8, on the LLMs, AI papers beat.",
-            "Show HN: Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP — 1 source, importance 0.59, on the AI agents beat.",
-            "SpaceX catches the Starship to end Flight 15 — 1 source, importance 0.36, on the engineering beat.",
-            "Court denies motion to dismiss DRAM price fixing case — 1 source, importance 0.34, on the engineering beat.",
-            "How did Woz write the Apple 1 BASIC before building the computer? — 1 source, importance 0.33, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Understanding Positional Embeddings in Modern LLMs",
-              "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP",
-              "url": "https://github.com/Tthanh2k6/turbo-browser-mcp",
-              "source": "Hacker News"
-            },
-            {
-              "title": "SpaceX catches the Starship to end Flight 15",
-              "url": "https://www.spacex.com/launches/starship-flight-15",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Court denies motion to dismiss DRAM price fixing case",
-              "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
-              "source": "Hacker News"
-            },
-            {
-              "title": "How did Woz write the Apple 1 BASIC before building the computer?",
-              "url": "https://retrocomputing.stackexchange.com/questions/17957",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-              "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-15",
-      "createdAt": "2026-11-15T19:26:38.583Z",
-      "publishedAt": "2026-11-15T19:26:38.584Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7accf82026d8",
-      "type": "signal",
-      "title": "Claude Meetings",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Claude Meetings",
-          "url": "https://claude.com/resources/articles/claude-meetings",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Claude Meetings",
-          "url": "https://news.ycombinator.com/item?id=50491097",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Claude Meetings”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Claude Meetings",
-              "url": "https://claude.com/resources/articles/claude-meetings",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Claude Meetings",
-              "url": "https://news.ycombinator.com/item?id=50491097",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_93a982158d1b",
-      "createdAt": "2026-11-15T16:59:28.061Z",
-      "publishedAt": "2026-11-15T16:59:28.061Z",
       "autoPublished": true
     }
   ]
