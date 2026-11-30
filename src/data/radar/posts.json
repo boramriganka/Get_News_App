@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-11-30T00:00:01.931Z",
+  "updatedAt": "2026-11-30T07:59:08.398Z",
   "items": [
+    {
+      "id": "post_345bce141eb6",
+      "type": "signal",
+      "title": "Claude and I found a dwarf planet candidate",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Claude and I found a dwarf planet candidate",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude and I found a dwarf planet candidate",
+          "url": "https://news.ycombinator.com/item?id=50693649",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude and I found a dwarf planet candidate”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (216 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude and I found a dwarf planet candidate",
+              "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude and I found a dwarf planet candidate",
+              "url": "https://news.ycombinator.com/item?id=50693649",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_882425940274",
+      "createdAt": "2026-11-30T07:59:08.395Z",
+      "publishedAt": "2026-11-30T07:59:08.395Z",
+      "autoPublished": true
+    },
     {
       "id": "post_5c6c61469d44",
       "type": "signal",
@@ -7447,60 +7508,6 @@
       "clusterId": "clu_1406e4055575",
       "createdAt": "2026-11-17T13:09:56.698Z",
       "publishedAt": "2026-11-17T13:09:56.698Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b0c996e9ab33",
-      "type": "signal",
-      "title": "CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism Layouts",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism Layouts",
-          "url": "https://arxiv.org/abs/2611.21584v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism Layouts”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism Layouts",
-              "url": "https://arxiv.org/abs/2611.21584v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ab22541f0520",
-      "createdAt": "2026-11-17T13:09:56.698Z",
-      "publishedAt": "2026-11-17T13:09:56.699Z",
       "autoPublished": true
     }
   ]
