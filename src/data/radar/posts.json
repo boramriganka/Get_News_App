@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-11-30T07:59:08.398Z",
+  "updatedAt": "2026-11-30T21:16:09.264Z",
   "items": [
+    {
+      "id": "post_da62ef816de9",
+      "type": "signal",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "url": "https://weights-as-code.pages.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "url": "https://news.ycombinator.com/item?id=50699217",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (233 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+              "url": "https://weights-as-code.pages.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+              "url": "https://news.ycombinator.com/item?id=50699217",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_dcaecf73934e",
+      "createdAt": "2026-11-30T21:16:09.264Z",
+      "publishedAt": "2026-11-30T21:16:09.264Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_a46151238fa4",
+      "type": "signal",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "dek": "Signal note · 1 source · importance 0.66 · generated draft",
+      "sources": [
+        {
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://news.ycombinator.com/item?id=50698797",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “People report Claude sabotages any ML-related projects/tasks”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (563 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "People report Claude sabotages any ML-related projects/tasks",
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: People report Claude sabotages any ML-related projects/tasks",
+              "url": "https://news.ycombinator.com/item?id=50698797",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_21d9ff4c8574",
+      "createdAt": "2026-11-30T21:16:09.263Z",
+      "publishedAt": "2026-11-30T21:16:09.263Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3ecf14baa055",
+      "type": "signal",
+      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+      "dek": "Signal note · 1 source · importance 0.77 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://symphony.stavros.io/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://news.ycombinator.com/item?id=50699367",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: Symphony – sandboxed coding agents you manage like tickets”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (18 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+              "url": "https://symphony.stavros.io/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: Symphony – sandboxed coding agents you manage like tickets",
+              "url": "https://news.ycombinator.com/item?id=50699367",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_51f165d771da",
+      "createdAt": "2026-11-30T21:16:09.260Z",
+      "publishedAt": "2026-11-30T21:16:09.261Z",
+      "autoPublished": true
+    },
     {
       "id": "post_345bce141eb6",
       "type": "signal",
@@ -7280,234 +7466,6 @@
       "clusterId": "clu_b7a27b7c162e",
       "createdAt": "2026-11-17T22:12:37.277Z",
       "publishedAt": "2026-11-17T22:12:37.278Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c85ed3ec712b",
-      "type": "signal",
-      "title": "Building the Agent Host Protocol for sessions that continue across devices",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Building the Agent Host Protocol for sessions that continue across devices",
-          "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-          "source": "GitHub Engineering"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "GitHub Engineering published “Building the Agent Host Protocol for sessions that continue across devices”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Building the Agent Host Protocol for sessions that continue across devices",
-              "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-              "source": "GitHub Engineering"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c1f30a064ef2",
-      "createdAt": "2026-11-17T22:12:37.271Z",
-      "publishedAt": "2026-11-17T22:12:37.272Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5a154530a096",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-17",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Building the Agent Host Protocol for sessions that continue across devices",
-          "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-          "source": "GitHub Engineering"
-        },
-        {
-          "title": "Qwen4-Max now available on AI Gateway",
-          "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
-          "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry",
-          "source": "Hacker News"
-        },
-        {
-          "title": "How the Claude Code team thinks about verification",
-          "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off",
-          "url": "https://alloyhtml.com/example.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Running coding agents without handing them my credentials",
-          "url": "https://blog.antonio.cx/running-agents-with-lend",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "agents",
-        "llm",
-        "ai-papers",
-        "ai-coding",
-        "javascript",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 32 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs, JavaScript beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Building the Agent Host Protocol for sessions that continue across devices — 1 source, importance 0.93, on the Developer productivity, AI agents beat.",
-            "Qwen4-Max now available on AI Gateway — 3 sources, importance 0.93, on the LLMs, AI agents beat.",
-            "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use — 1 source, importance 0.85, on the AI coding tools, AI agents beat.",
-            "How the Claude Code team thinks about verification — 1 source, importance 0.82, on the AI coding tools, LLMs beat.",
-            "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off — 1 source, importance 0.81, on the JavaScript, Design systems beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Building the Agent Host Protocol for sessions that continue across devices",
-              "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-              "source": "GitHub Engineering"
-            },
-            {
-              "title": "Qwen4-Max now available on AI Gateway",
-              "url": "https://vercel.com/changelog/qwen4-max-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
-              "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry",
-              "source": "Hacker News"
-            },
-            {
-              "title": "How the Claude Code team thinks about verification",
-              "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Show HN: Alloy CSS, dialogs, menus and tabs that work with JavaScript off",
-              "url": "https://alloyhtml.com/example.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Running coding agents without handing them my credentials",
-              "url": "https://blog.antonio.cx/running-agents-with-lend",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-17",
-      "createdAt": "2026-11-17T21:52:44.355Z",
-      "publishedAt": "2026-11-17T21:52:44.357Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_26a09af99930",
-      "type": "signal",
-      "title": "Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent",
-          "url": "https://arxiv.org/abs/2611.21598v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent",
-              "url": "https://arxiv.org/abs/2611.21598v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1406e4055575",
-      "createdAt": "2026-11-17T13:09:56.698Z",
-      "publishedAt": "2026-11-17T13:09:56.698Z",
       "autoPublished": true
     }
   ]
