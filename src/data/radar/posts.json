@@ -1,6 +1,170 @@
 {
-  "updatedAt": "2026-12-01T04:08:54.171Z",
+  "updatedAt": "2026-12-01T10:44:38.933Z",
   "items": [
+    {
+      "id": "post_656e7879c221",
+      "type": "signal",
+      "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+          "url": "https://arxiv.org/abs/2611.41071v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+              "url": "https://arxiv.org/abs/2611.41071v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_68e65b3ec2d2",
+      "createdAt": "2026-12-01T10:44:38.933Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"election\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_1b06ebb41a7a",
+      "type": "signal",
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+          "url": "https://arxiv.org/abs/2611.41084v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+              "url": "https://arxiv.org/abs/2611.41084v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_fa26473092af",
+      "createdAt": "2026-12-01T10:44:38.932Z",
+      "publishedAt": "2026-12-01T10:44:38.933Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d22903a88698",
+      "type": "signal",
+      "title": "Step 5 now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Step 5 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Step 5 now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Step 5 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e9964e5f9007",
+      "createdAt": "2026-12-01T10:44:38.929Z",
+      "publishedAt": "2026-12-01T10:44:38.929Z",
+      "autoPublished": true
+    },
     {
       "id": "post_6433c34ace20",
       "type": "briefing",
@@ -7360,168 +7524,6 @@
       "clusterId": "clu_1fe9e07252df",
       "createdAt": "2026-11-18T04:11:13.554Z",
       "publishedAt": "2026-11-18T04:11:13.554Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cc38be2d399a",
-      "type": "signal",
-      "title": "Severe but Harmless: Stress-Testing Shift Severity for Frozen Time-Series Forecasters",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Severe but Harmless: Stress-Testing Shift Severity for Frozen Time-Series Forecasters",
-          "url": "https://arxiv.org/abs/2611.21562v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Severe but Harmless: Stress-Testing Shift Severity for Frozen Time-Series Forecasters”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Severe but Harmless: Stress-Testing Shift Severity for Frozen Time-Series Forecasters",
-              "url": "https://arxiv.org/abs/2611.21562v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1a4068214e5c",
-      "createdAt": "2026-11-18T04:11:13.554Z",
-      "publishedAt": "2026-11-18T04:11:13.555Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4ad713e57e18",
-      "type": "signal",
-      "title": "DynSurvX: Time-Resolved Explanations for Dynamic Survival Predictions",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "DynSurvX: Time-Resolved Explanations for Dynamic Survival Predictions",
-          "url": "https://arxiv.org/abs/2611.21571v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “DynSurvX: Time-Resolved Explanations for Dynamic Survival Predictions”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "DynSurvX: Time-Resolved Explanations for Dynamic Survival Predictions",
-              "url": "https://arxiv.org/abs/2611.21571v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e4d9d2e294f5",
-      "createdAt": "2026-11-18T04:11:13.550Z",
-      "publishedAt": "2026-11-18T04:11:13.551Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_749a7aef9424",
-      "type": "signal",
-      "title": "ScenarioForge: Resource-Grounded Generation and Execution Validation of Cyber Exercises",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "ScenarioForge: Resource-Grounded Generation and Execution Validation of Cyber Exercises",
-          "url": "https://arxiv.org/abs/2611.21579v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ScenarioForge: Resource-Grounded Generation and Execution Validation of Cyber Exercises”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ScenarioForge: Resource-Grounded Generation and Execution Validation of Cyber Exercises",
-              "url": "https://arxiv.org/abs/2611.21579v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f5a940992186",
-      "createdAt": "2026-11-17T22:12:37.277Z",
-      "publishedAt": "2026-11-17T22:12:37.277Z",
       "autoPublished": true
     }
   ]
