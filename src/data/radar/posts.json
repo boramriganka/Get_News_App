@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-11-30T21:16:09.264Z",
+  "updatedAt": "2026-12-01T04:08:54.171Z",
   "items": [
+    {
+      "id": "post_6433c34ace20",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-01",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+          "url": "https://symphony.stavros.io/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+          "source": "Hacker News"
+        },
+        {
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+          "url": "https://weights-as-code.pages.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+          "url": "https://news.ycombinator.com/item?id=50697631",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Roc version 0.1.0, eight years in the making",
+          "url": "https://rtfeldman.com/roc-0.1.0",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 14 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: Symphony – sandboxed coding agents you manage like tickets — 1 source, importance 0.77, on the AI coding tools, AI agents beat.",
+            "People report Claude sabotages any ML-related projects/tasks — 1 source, importance 0.66, on the LLMs beat.",
+            "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes) — 1 source, importance 0.64, on the LLMs beat.",
+            "Ask HN: Apple suspended my dev account 69 days ago and no human will respond — 1 source, importance 0.35, on the engineering beat.",
+            "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs — 1 source, importance 0.33, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+              "url": "https://symphony.stavros.io/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "People report Claude sabotages any ML-related projects/tasks",
+              "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
+              "source": "Hacker News"
+            },
+            {
+              "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+              "url": "https://weights-as-code.pages.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+              "url": "https://news.ycombinator.com/item?id=50697631",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+              "url": "https://github.com/QuixiAI/nvdriver",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Roc version 0.1.0, eight years in the making",
+              "url": "https://rtfeldman.com/roc-0.1.0",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-01",
+      "createdAt": "2026-12-01T04:08:54.171Z",
+      "publishedAt": "2026-12-01T04:08:54.171Z",
+      "autoPublished": true
+    },
     {
       "id": "post_da62ef816de9",
       "type": "signal",
@@ -7409,63 +7522,6 @@
       "clusterId": "clu_f5a940992186",
       "createdAt": "2026-11-17T22:12:37.277Z",
       "publishedAt": "2026-11-17T22:12:37.277Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fdc2544450dc",
-      "type": "signal",
-      "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
-          "url": "https://arxiv.org/abs/2611.21577v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
-              "url": "https://arxiv.org/abs/2611.21577v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b7a27b7c162e",
-      "createdAt": "2026-11-17T22:12:37.277Z",
-      "publishedAt": "2026-11-17T22:12:37.278Z",
       "autoPublished": true
     }
   ]
