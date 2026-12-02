@@ -1,25 +1,69 @@
 {
-  "updatedAt": "2026-12-01T06:38:01.124Z",
+  "updatedAt": "2026-12-02T03:37:23.048Z",
   "items": [
+    {
+      "id": "clu_31a75de8994b",
+      "title": "Vite v8.4.1",
+      "leadId": "sig_c2e62d2b3615",
+      "memberIds": [
+        "sig_c2e62d2b3615"
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "design-systems"
+      ],
+      "sources": [
+        "rel-vite"
+      ],
+      "size": 1,
+      "importance": 0.95,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-02T03:21:59.000Z",
+      "latestAt": "2026-12-02T03:21:59.000Z"
+    },
     {
       "id": "clu_e9964e5f9007",
       "title": "Step 5 now available on AI Gateway",
       "leadId": "sig_fdab0ec34597",
       "memberIds": [
-        "sig_fdab0ec34597"
+        "sig_fdab0ec34597",
+        "sig_55efa4c98098"
       ],
       "tags": [
         "agents",
-        "dev-productivity"
+        "dev-productivity",
+        "ai-papers"
       ],
       "sources": [
         "vercel-blog"
       ],
+      "size": 2,
+      "importance": 0.93,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-11-30T00:00:00.000Z",
+      "latestAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "clu_1f1db0259347",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "leadId": "sig_a404d4615ff2",
+      "memberIds": [
+        "sig_a404d4615ff2"
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "github-eng"
+      ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-11-30T00:00:00.000Z",
-      "latestAt": "2026-11-30T00:00:00.000Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-11-30T17:30:00.000Z",
+      "latestAt": "2026-11-30T17:30:00.000Z"
     },
     {
       "id": "clu_fa26473092af",
@@ -278,7 +322,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-11-27T18:57:10.000Z",
       "latestAt": "2026-11-27T18:57:10.000Z"
     },
@@ -378,7 +422,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-27T18:12:13.000Z",
       "latestAt": "2026-11-27T18:12:13.000Z"
     },
@@ -398,7 +442,7 @@
       ],
       "size": 1,
       "importance": 0.86,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-28T10:37:40Z",
       "latestAt": "2026-11-28T10:37:40Z"
     },
@@ -421,45 +465,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-11-27T21:07:34Z",
       "latestAt": "2026-11-27T21:07:34Z"
-    },
-    {
-      "id": "clu_4fa8561be5f8",
-      "title": "Vue v3.6.0-rc.17",
-      "leadId": "sig_30feff466465",
-      "memberIds": [
-        "sig_30feff466465"
-      ],
-      "tags": [
-        "vue"
-      ],
-      "sources": [
-        "rel-vue"
-      ],
-      "size": 1,
-      "importance": 0.79,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T09:08:43.000Z",
-      "latestAt": "2026-11-27T09:08:43.000Z"
-    },
-    {
-      "id": "clu_2335625495c6",
-      "title": "AI agents now control part of DeepMind's compute for Gemini experiments",
-      "leadId": "sig_6bac70b0e180",
-      "memberIds": [
-        "sig_6bac70b0e180"
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.78,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-27T00:03:18Z",
-      "latestAt": "2026-11-27T00:03:18Z"
     },
     {
       "id": "clu_51f165d771da",
@@ -518,7 +523,7 @@
       ],
       "size": 1,
       "importance": 0.76,
-      "novelty": 0.86,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-28T08:37:09Z",
       "latestAt": "2026-11-28T08:37:09Z"
     },
@@ -538,9 +543,28 @@
       ],
       "size": 1,
       "importance": 0.76,
-      "novelty": 0.85,
+      "novelty": 0.88,
       "firstSeenAt": "2026-11-27T19:52:07Z",
       "latestAt": "2026-11-27T19:52:07Z"
+    },
+    {
+      "id": "clu_7ceb1735b02f",
+      "title": "Vercel Egress Firewall is available in private beta",
+      "leadId": "sig_8f97d386bde1",
+      "memberIds": [
+        "sig_8f97d386bde1"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-12-01T00:00:00.000Z",
+      "latestAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "id": "clu_213096c894f3",
@@ -671,7 +695,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.86,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-30T12:25:04.000Z",
       "latestAt": "2026-11-30T12:25:04.000Z"
     },
@@ -804,7 +828,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-30T12:02:33.000Z",
       "latestAt": "2026-11-30T12:02:33.000Z"
     },
@@ -1203,7 +1227,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-27T18:11:25.000Z",
       "latestAt": "2026-11-27T18:11:25.000Z"
     },
@@ -1222,7 +1246,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.83,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-30T12:09:28Z",
       "latestAt": "2026-11-30T12:09:28Z"
     },
@@ -1241,7 +1265,7 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-11-29T23:39:37Z",
       "latestAt": "2026-11-29T23:39:37Z"
     },
@@ -1265,11 +1289,11 @@
       "latestAt": "2026-11-29T10:46:31Z"
     },
     {
-      "id": "clu_b8e79c7b6927",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "leadId": "sig_01cdd83d3c55",
+      "id": "clu_15561a3f647f",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "leadId": "sig_a20805e4e2a8",
       "memberIds": [
-        "sig_01cdd83d3c55"
+        "sig_a20805e4e2a8"
       ],
       "tags": [
         "llm"
@@ -1278,10 +1302,10 @@
         "hn"
       ],
       "size": 1,
-      "importance": 0.66,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T15:03:17Z",
-      "latestAt": "2026-11-27T15:03:17Z"
+      "importance": 0.65,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-01T16:27:59Z",
+      "latestAt": "2026-12-01T16:27:59Z"
     },
     {
       "id": "clu_e990b0b6bd07",
@@ -1301,25 +1325,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-11-29T14:01:07Z",
       "latestAt": "2026-11-29T14:01:07Z"
-    },
-    {
-      "id": "clu_4f45d829495e",
-      "title": "Claude sabotaging SOTA ML research tasks",
-      "leadId": "sig_138e1e18872d",
-      "memberIds": [
-        "sig_138e1e18872d"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.65,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-11-27T08:28:08Z",
-      "latestAt": "2026-11-27T08:28:08Z"
     },
     {
       "id": "clu_4f99ee0c2a00",
@@ -1360,6 +1365,25 @@
       "latestAt": "2026-11-30T16:45:17Z"
     },
     {
+      "id": "clu_08161ee48ae9",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "leadId": "sig_ed87db155de0",
+      "memberIds": [
+        "sig_ed87db155de0"
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "sources": [
+        "github-eng"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-11-30T16:00:00.000Z",
+      "latestAt": "2026-11-30T16:00:00.000Z"
+    },
+    {
       "id": "clu_dcaecf73934e",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
       "leadId": "sig_aaf7a170ff7e",
@@ -1374,7 +1398,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.92,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-30T13:00:19Z",
       "latestAt": "2026-11-30T13:00:19Z"
     },
@@ -1455,25 +1479,6 @@
       "latestAt": "2026-11-30T22:27:19Z"
     },
     {
-      "id": "clu_8b662766bcb7",
-      "title": "\"What's Claude's fursona?\" and other questions",
-      "leadId": "sig_0256b11e8366",
-      "memberIds": [
-        "sig_0256b11e8366"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.63,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T04:56:18Z",
-      "latestAt": "2026-11-27T04:56:18Z"
-    },
-    {
       "id": "clu_0085aad07dc7",
       "title": "Writing a paper is no longer a signal",
       "leadId": "sig_de02bad551da",
@@ -1526,7 +1531,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-11-27T20:23:14Z",
       "latestAt": "2026-11-27T20:23:14Z"
     },
@@ -1607,23 +1612,72 @@
       "latestAt": "2026-11-28T00:12:12Z"
     },
     {
-      "id": "clu_d737db0bbb73",
-      "title": "Indie web browser Ladybird enters alpha testing",
-      "leadId": "sig_a88188741705",
+      "id": "clu_b09a6047cfb7",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "leadId": "sig_9facc2ff019b",
       "memberIds": [
-        "sig_a88188741705"
+        "sig_9facc2ff019b"
       ],
-      "tags": [
-        "dev-productivity"
-      ],
+      "tags": [],
       "sources": [
-        "hn"
+        "vercel-blog"
       ],
       "size": 1,
-      "importance": 0.49,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T07:58:37Z",
-      "latestAt": "2026-11-27T07:58:37Z"
+      "importance": 0.43,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-01T20:13:00.000Z",
+      "latestAt": "2026-12-01T20:13:00.000Z"
+    },
+    {
+      "id": "clu_881bca24f1fe",
+      "title": "Streamlined domain setup and overview page",
+      "leadId": "sig_ad221e650359",
+      "memberIds": [
+        "sig_ad221e650359"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-01T19:24:00.000Z",
+      "latestAt": "2026-12-01T19:24:00.000Z"
+    },
+    {
+      "id": "clu_07cba2c48d6b",
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "leadId": "sig_3c42095205e3",
+      "memberIds": [
+        "sig_3c42095205e3"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-12-01T08:00:00.000Z",
+      "latestAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "clu_d0a0fdb870ac",
+      "title": "Security Review now supports Deep Scans",
+      "leadId": "sig_04fec24ea577",
+      "memberIds": [
+        "sig_04fec24ea577"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-01T00:00:00.000Z",
+      "latestAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "id": "clu_470c3222a589",
@@ -1675,6 +1729,40 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-30T00:00:00.000Z",
       "latestAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "clu_81f69e32a215",
+      "title": "Warren Buffett has died",
+      "leadId": "sig_4d2abafa8912",
+      "memberIds": [
+        "sig_4d2abafa8912"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-12-01T23:04:12Z",
+      "latestAt": "2026-12-01T23:04:12Z"
+    },
+    {
+      "id": "clu_376345bca878",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "leadId": "sig_982c31265ae3",
+      "memberIds": [
+        "sig_982c31265ae3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-01T17:52:30Z",
+      "latestAt": "2026-12-01T17:52:30Z"
     },
     {
       "id": "clu_48df6368186d",
@@ -1762,21 +1850,38 @@
       "latestAt": "2026-11-28T11:42:26Z"
     },
     {
-      "id": "clu_0ebf293dd089",
-      "title": "AI made self-hosting fun again",
-      "leadId": "sig_19dd4641586d",
+      "id": "clu_e4e7c6f5d9ba",
+      "title": "Michael Caine has died",
+      "leadId": "sig_60ac92a8e329",
       "memberIds": [
-        "sig_19dd4641586d"
+        "sig_60ac92a8e329"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
+      "importance": 0.35,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-01T17:09:12Z",
+      "latestAt": "2026-12-01T17:09:12Z"
+    },
+    {
+      "id": "clu_8eb8dcbbb053",
+      "title": "Cryptopocalypse",
+      "leadId": "sig_e7c9060d79bd",
+      "memberIds": [
+        "sig_e7c9060d79bd"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
       "novelty": 1,
-      "firstSeenAt": "2026-11-26T21:47:45Z",
-      "latestAt": "2026-11-26T21:47:45Z"
+      "firstSeenAt": "2026-12-01T15:37:49Z",
+      "latestAt": "2026-12-01T15:37:49Z"
     },
     {
       "id": "clu_2a4499da0588",
@@ -1859,7 +1964,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.77,
+      "novelty": 0.83,
       "firstSeenAt": "2026-11-28T20:19:37Z",
       "latestAt": "2026-11-28T20:19:37Z"
     },
@@ -1876,7 +1981,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-28T20:07:37Z",
       "latestAt": "2026-11-28T20:07:37Z"
     },
@@ -1916,55 +2021,55 @@
       "latestAt": "2026-11-27T19:31:01Z"
     },
     {
-      "id": "clu_b01c3fc437aa",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "leadId": "sig_9b67ad13d338",
+      "id": "clu_489f870e9867",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "leadId": "sig_224096a5afab",
       "memberIds": [
-        "sig_9b67ad13d338"
+        "sig_224096a5afab"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T15:40:31Z",
-      "latestAt": "2026-11-27T15:40:31Z"
-    },
-    {
-      "id": "clu_98d8ed51465d",
-      "title": "The group chat where your AI talks behind your back",
-      "leadId": "sig_48b0d8d3f8ca",
-      "memberIds": [
-        "sig_48b0d8d3f8ca"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
+      "importance": 0.34,
       "novelty": 0.9,
-      "firstSeenAt": "2026-11-27T06:44:34Z",
-      "latestAt": "2026-11-27T06:44:34Z"
+      "firstSeenAt": "2026-12-01T16:55:20Z",
+      "latestAt": "2026-12-01T16:55:20Z"
     },
     {
-      "id": "clu_7292f497f02c",
-      "title": "Hard Drive pricing has gotten bad",
-      "leadId": "sig_f809947e587d",
+      "id": "clu_9d763bd07089",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "leadId": "sig_0b64819e470f",
       "memberIds": [
-        "sig_f809947e587d"
+        "sig_0b64819e470f"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
+      "importance": 0.34,
       "novelty": 1,
-      "firstSeenAt": "2026-11-27T01:13:49Z",
-      "latestAt": "2026-11-27T01:13:49Z"
+      "firstSeenAt": "2026-12-01T14:13:59Z",
+      "latestAt": "2026-12-01T14:13:59Z"
+    },
+    {
+      "id": "clu_efcd3f65262e",
+      "title": "Goals don't work. Rely on your values",
+      "leadId": "sig_7a1218d41d2d",
+      "memberIds": [
+        "sig_7a1218d41d2d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-01T11:00:09Z",
+      "latestAt": "2026-12-01T11:00:09Z"
     },
     {
       "id": "clu_df33e49a4577",
@@ -1996,7 +2101,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.8,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-30T19:48:01Z",
       "latestAt": "2026-11-30T19:48:01Z"
     },
@@ -2030,7 +2135,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-30T13:35:52Z",
       "latestAt": "2026-11-30T13:35:52Z"
     },
@@ -2050,6 +2155,23 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-11-30T13:15:32Z",
       "latestAt": "2026-11-30T13:15:32Z"
+    },
+    {
+      "id": "clu_ae1ffea81285",
+      "title": "Advent of Code 2026",
+      "leadId": "sig_8a34a31e54d2",
+      "memberIds": [
+        "sig_8a34a31e54d2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-11-30T11:52:50Z",
+      "latestAt": "2026-11-30T11:52:50Z"
     },
     {
       "id": "clu_11bdb3dc2500",
@@ -2171,55 +2293,72 @@
       "latestAt": "2026-11-27T19:42:25Z"
     },
     {
-      "id": "clu_7cf049766ffa",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "leadId": "sig_7f71381ca1e4",
+      "id": "clu_8f2659fe471a",
+      "title": "GTA 6 and the weaponization of copyright",
+      "leadId": "sig_519b2c390258",
       "memberIds": [
-        "sig_7f71381ca1e4"
+        "sig_519b2c390258"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-11-27T15:01:50Z",
-      "latestAt": "2026-11-27T15:01:50Z"
+      "importance": 0.33,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-12-01T21:01:18Z",
+      "latestAt": "2026-12-01T21:01:18Z"
     },
     {
-      "id": "clu_9a94f3167c11",
-      "title": "The Math Behind Counter-Strike Surfing",
-      "leadId": "sig_a00e3ae89c2f",
+      "id": "clu_6ab75d8b99c6",
+      "title": "ATProto's private data protocol is now in beta",
+      "leadId": "sig_f0d8b04b84c8",
       "memberIds": [
-        "sig_a00e3ae89c2f"
+        "sig_f0d8b04b84c8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-11-27T10:47:20Z",
-      "latestAt": "2026-11-27T10:47:20Z"
+      "importance": 0.33,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-12-01T19:07:37Z",
+      "latestAt": "2026-12-01T19:07:37Z"
     },
     {
-      "id": "clu_5a4a6fc53f34",
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "leadId": "sig_1f02c916626f",
+      "id": "clu_fdb1cf054f16",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "leadId": "sig_0a209611f4bf",
       "memberIds": [
-        "sig_1f02c916626f"
+        "sig_0a209611f4bf"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-26T21:08:05Z",
-      "latestAt": "2026-11-26T21:08:05Z"
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-01T17:06:27Z",
+      "latestAt": "2026-12-01T17:06:27Z"
+    },
+    {
+      "id": "clu_5fffd3133d56",
+      "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "leadId": "sig_af9f005af5b1",
+      "memberIds": [
+        "sig_af9f005af5b1"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-01T02:45:29Z",
+      "latestAt": "2026-12-01T02:45:29Z"
     },
     {
       "id": "clu_21380a37deec",
@@ -2285,7 +2424,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-30T12:15:41Z",
       "latestAt": "2026-11-30T12:15:41Z"
     },
@@ -2353,7 +2492,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-29T17:12:02Z",
       "latestAt": "2026-11-29T17:12:02Z"
     },
@@ -2409,24 +2548,6 @@
       "latestAt": "2026-11-29T12:51:39Z"
     },
     {
-      "id": "clu_205f2a9e4bc0",
-      "title": "The need for a formally verifiable mainstream programming language",
-      "leadId": "sig_46cd86bf0efb",
-      "memberIds": [
-        "sig_46cd86bf0efb",
-        "sig_32ee1e947af2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 2,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T05:22:06Z",
-      "latestAt": "2026-11-29T11:37:24Z"
-    },
-    {
       "id": "clu_0d34b0312f0f",
       "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
       "leadId": "sig_21aab46584fa",
@@ -2439,7 +2560,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-29T06:58:25Z",
       "latestAt": "2026-11-29T06:58:25Z"
     },
@@ -2512,72 +2633,21 @@
       "latestAt": "2026-11-28T09:54:19Z"
     },
     {
-      "id": "clu_8e9edceda2d6",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "leadId": "sig_e3fd524c3c50",
+      "id": "clu_2042a6608453",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "leadId": "sig_39ebd9d48aa4",
       "memberIds": [
-        "sig_e3fd524c3c50"
+        "sig_39ebd9d48aa4"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T18:02:45Z",
-      "latestAt": "2026-11-27T18:02:45Z"
-    },
-    {
-      "id": "clu_3e2cd07d5ebb",
-      "title": "False computer-checked proofs",
-      "leadId": "sig_e20b8c05499c",
-      "memberIds": [
-        "sig_e20b8c05499c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T15:26:09Z",
-      "latestAt": "2026-11-27T15:26:09Z"
-    },
-    {
-      "id": "clu_be28486638e1",
-      "title": "US Air Force's cloud computing platform hacked",
-      "leadId": "sig_3b8b3d993078",
-      "memberIds": [
-        "sig_3b8b3d993078"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T12:54:11Z",
-      "latestAt": "2026-11-27T12:54:11Z"
-    },
-    {
-      "id": "clu_e7889c9526ee",
-      "title": "Citroën Hydraulic System",
-      "leadId": "sig_1a83b02fbbf3",
-      "memberIds": [
-        "sig_1a83b02fbbf3"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T03:10:19Z",
-      "latestAt": "2026-11-27T03:10:19Z"
+      "importance": 0.32,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-01T20:39:45Z",
+      "latestAt": "2026-12-01T20:39:45Z"
     },
     {
       "id": "clu_776032253c90",
@@ -2592,7 +2662,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 0.86,
       "firstSeenAt": "2026-12-01T00:01:11Z",
       "latestAt": "2026-12-01T00:01:11Z"
     },
@@ -2665,6 +2735,23 @@
       "latestAt": "2026-11-30T14:53:22Z"
     },
     {
+      "id": "clu_611200c934bd",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "leadId": "sig_67339228621b",
+      "memberIds": [
+        "sig_67339228621b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-11-30T04:25:25Z",
+      "latestAt": "2026-11-30T04:25:25Z"
+    },
+    {
       "id": "clu_7f8f82104613",
       "title": "Cyanobacterium can adapt to simulated Martian conditions",
       "leadId": "sig_356352b03ff2",
@@ -2733,6 +2820,23 @@
       "latestAt": "2026-11-29T17:48:42Z"
     },
     {
+      "id": "clu_854d3759d7ab",
+      "title": "TCP/IP over the air with LinHT",
+      "leadId": "sig_ddc01dc18fa3",
+      "memberIds": [
+        "sig_ddc01dc18fa3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-11-29T12:59:16Z",
+      "latestAt": "2026-11-29T12:59:16Z"
+    },
+    {
       "id": "clu_7a2feb9190b3",
       "title": "Get a Cable Modem Go to Jail (1999)",
       "leadId": "sig_5beaf7e2b3dd",
@@ -2745,7 +2849,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-11-29T08:37:49Z",
       "latestAt": "2026-11-29T08:37:49Z"
     },
@@ -2813,7 +2917,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-28T14:49:00Z",
       "latestAt": "2026-11-28T14:49:00Z"
     },
@@ -2830,7 +2934,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.83,
+      "novelty": 0.87,
       "firstSeenAt": "2026-11-28T12:50:15Z",
       "latestAt": "2026-11-28T12:50:15Z"
     },
@@ -2847,7 +2951,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-11-28T09:42:09Z",
       "latestAt": "2026-11-28T09:42:09Z"
     },
@@ -2864,7 +2968,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-27T23:00:30Z",
       "latestAt": "2026-11-27T23:00:30Z"
     },
@@ -2886,123 +2990,89 @@
       "latestAt": "2026-11-27T21:48:14Z"
     },
     {
-      "id": "clu_2c5cbb1ce5d3",
-      "title": "Show HN: DragDropMath – Learn math by feel",
-      "leadId": "sig_783463322e3c",
+      "id": "clu_c929b95d6a5a",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "leadId": "sig_5275c82aad4f",
       "memberIds": [
-        "sig_783463322e3c"
+        "sig_5275c82aad4f"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-11-27T17:56:28Z",
-      "latestAt": "2026-11-27T17:56:28Z"
-    },
-    {
-      "id": "clu_dd6281e51d1e",
-      "title": "I'm Scared of AI",
-      "leadId": "sig_f21d90605390",
-      "memberIds": [
-        "sig_f21d90605390"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-11-27T17:45:31Z",
-      "latestAt": "2026-11-27T17:45:31Z"
-    },
-    {
-      "id": "clu_260565de0d2b",
-      "title": "Rayshader 1.0: Exit the Matrix",
-      "leadId": "sig_b5a47895ab2c",
-      "memberIds": [
-        "sig_b5a47895ab2c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-11-27T14:30:20Z",
-      "latestAt": "2026-11-27T14:30:20Z"
+      "firstSeenAt": "2026-12-01T21:20:01Z",
+      "latestAt": "2026-12-01T21:20:01Z"
     },
     {
-      "id": "clu_5a15eccbf686",
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "leadId": "sig_2651a28b4853",
+      "id": "clu_25593b6a4915",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "leadId": "sig_f7f00c33e2c2",
       "memberIds": [
-        "sig_2651a28b4853"
+        "sig_f7f00c33e2c2"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T13:30:20Z",
-      "latestAt": "2026-11-27T13:30:20Z"
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-01T21:14:21Z",
+      "latestAt": "2026-12-01T21:14:21Z"
     },
     {
-      "id": "clu_8dad645e2969",
-      "title": "New York and California age gating rules go into effect in the new year",
-      "leadId": "sig_4be11a296242",
+      "id": "clu_2e202e0696f8",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "leadId": "sig_f3ac3528008b",
       "memberIds": [
-        "sig_4be11a296242"
+        "sig_f3ac3528008b"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-27T12:43:40Z",
-      "latestAt": "2026-11-27T12:43:40Z"
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-01T20:30:45Z",
+      "latestAt": "2026-12-01T20:30:45Z"
     },
     {
-      "id": "clu_62efecfdaa99",
-      "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-      "leadId": "sig_31b137af76ab",
+      "id": "clu_0074db171675",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "leadId": "sig_69c2dc53d684",
       "memberIds": [
-        "sig_31b137af76ab"
+        "sig_69c2dc53d684"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T12:08:51Z",
-      "latestAt": "2026-11-27T12:08:51Z"
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-01T18:05:55Z",
+      "latestAt": "2026-12-01T18:05:55Z"
     },
     {
-      "id": "clu_a3ee1573a7da",
-      "title": "Kimi for Science: More scientific ideas, made possible",
-      "leadId": "sig_d6b51fef844a",
+      "id": "clu_27cc584cf0e6",
+      "title": "Baggins End",
+      "leadId": "sig_7b9978ee9158",
       "memberIds": [
-        "sig_d6b51fef844a"
+        "sig_7b9978ee9158"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-11-27T12:03:11Z",
-      "latestAt": "2026-11-27T12:03:11Z"
+      "importance": 0.31,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-12-01T11:48:09Z",
+      "latestAt": "2026-12-01T11:48:09Z"
     },
     {
       "id": "clu_c1b47d82a645",
@@ -3141,6 +3211,23 @@
       "latestAt": "2026-11-29T20:16:21Z"
     },
     {
+      "id": "clu_50d40fb7a5b3",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "leadId": "sig_32ee1e947af2",
+      "memberIds": [
+        "sig_32ee1e947af2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-11-29T11:37:24Z",
+      "latestAt": "2026-11-29T11:37:24Z"
+    },
+    {
       "id": "clu_bebb870948b3",
       "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
       "leadId": "sig_90cf12ea0c37",
@@ -3170,7 +3257,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.82,
+      "novelty": 0.83,
       "firstSeenAt": "2026-11-28T21:17:51Z",
       "latestAt": "2026-11-28T21:17:51Z"
     },
@@ -3238,77 +3325,43 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-27T20:29:30Z",
       "latestAt": "2026-11-27T20:29:30Z"
     },
     {
-      "id": "clu_e2fab919d94f",
-      "title": "Mental Health Resources and Political Engagement",
-      "leadId": "sig_81f3c8d97885",
+      "id": "clu_b7bfbd067091",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "leadId": "sig_695d81b8a072",
       "memberIds": [
-        "sig_81f3c8d97885"
+        "sig_695d81b8a072"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T13:01:02Z",
-      "latestAt": "2026-11-27T13:01:02Z"
+      "importance": 0.3,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-02T00:52:21Z",
+      "latestAt": "2026-12-02T00:52:21Z"
     },
     {
-      "id": "clu_f4ba5159185b",
-      "title": "Marmot, an Alternative Go Compiler",
-      "leadId": "sig_84e1559a9232",
+      "id": "clu_dead6fe39e10",
+      "title": "Unnatural Maths",
+      "leadId": "sig_066c724515c8",
       "memberIds": [
-        "sig_84e1559a9232"
+        "sig_066c724515c8"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
+      "importance": 0.3,
       "novelty": 1,
-      "firstSeenAt": "2026-11-27T12:18:04Z",
-      "latestAt": "2026-11-27T12:18:04Z"
-    },
-    {
-      "id": "clu_43a118dd2bd5",
-      "title": "Buy Nothing Day – Friday November 27th 2026",
-      "leadId": "sig_432d25ec95ea",
-      "memberIds": [
-        "sig_432d25ec95ea"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T05:52:42Z",
-      "latestAt": "2026-11-27T05:52:42Z"
-    },
-    {
-      "id": "clu_d2b1c76abdb1",
-      "title": "Novita, StreamLake, etc. are ByteDance Ark wrappers",
-      "leadId": "sig_bebcb9773ecb",
-      "memberIds": [
-        "sig_bebcb9773ecb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-26T21:59:19Z",
-      "latestAt": "2026-11-26T21:59:19Z"
+      "firstSeenAt": "2026-12-01T21:00:51Z",
+      "latestAt": "2026-12-01T21:00:51Z"
     },
     {
       "id": "clu_507d7ee97a4d",
@@ -3357,9 +3410,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-11-30T01:08:47Z",
       "latestAt": "2026-11-30T01:08:47Z"
+    },
+    {
+      "id": "clu_bb6596a8ccd8",
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "leadId": "sig_6fd52a9dab86",
+      "memberIds": [
+        "sig_6fd52a9dab86"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-11-30T00:21:05Z",
+      "latestAt": "2026-11-30T00:21:05Z"
     },
     {
       "id": "clu_99797fd699a3",
@@ -3459,7 +3529,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.85,
+      "novelty": 0.86,
       "firstSeenAt": "2026-11-28T22:39:20Z",
       "latestAt": "2026-11-28T22:39:20Z"
     },
@@ -3527,7 +3597,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.82,
+      "novelty": 0.85,
       "firstSeenAt": "2026-11-28T16:00:01Z",
       "latestAt": "2026-11-28T16:00:01Z"
     },
@@ -3578,7 +3648,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-11-27T22:06:44Z",
       "latestAt": "2026-11-27T22:06:44Z"
     },
@@ -3617,23 +3687,6 @@
       "latestAt": "2026-11-27T18:50:26Z"
     },
     {
-      "id": "clu_1ce094b14987",
-      "title": "Making a 3D fantasy map like a 16th-Century atlas",
-      "leadId": "sig_76dc290f5612",
-      "memberIds": [
-        "sig_76dc290f5612"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T14:02:52Z",
-      "latestAt": "2026-11-27T14:02:52Z"
-    },
-    {
       "id": "clu_9ccfd23cef1e",
       "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
       "leadId": "sig_b757fa173122",
@@ -3666,6 +3719,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-11-29T23:42:42Z",
       "latestAt": "2026-11-29T23:42:42Z"
+    },
+    {
+      "id": "clu_8d40d0a79014",
+      "title": "Show HN: Gully Cricket",
+      "leadId": "sig_bdfcc00aebc2",
+      "memberIds": [
+        "sig_bdfcc00aebc2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-11-29T22:49:09Z",
+      "latestAt": "2026-11-29T22:49:09Z"
     },
     {
       "id": "clu_e4cd7342bfcf",
@@ -3748,7 +3818,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-11-28T13:17:39Z",
       "latestAt": "2026-11-28T13:17:39Z"
     },
@@ -3765,7 +3835,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-11-28T02:02:38Z",
       "latestAt": "2026-11-28T02:02:38Z"
     },
@@ -3782,7 +3852,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-28T01:32:56Z",
       "latestAt": "2026-11-28T01:32:56Z"
     },
@@ -3850,60 +3920,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.86,
+      "novelty": 0.95,
       "firstSeenAt": "2026-11-27T18:59:55Z",
       "latestAt": "2026-11-27T18:59:55Z"
     },
     {
-      "id": "clu_fc60d0d740e5",
-      "title": "Show HN: I restored Palm's last device, and brought its OS to other platforms",
-      "leadId": "sig_31f87b3e4ae1",
+      "id": "clu_0cf6ec54ade4",
+      "title": "Finding your ISP router's credentials",
+      "leadId": "sig_07594dcff7ad",
       "memberIds": [
-        "sig_31f87b3e4ae1"
+        "sig_07594dcff7ad"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.29,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-11-27T14:37:02Z",
-      "latestAt": "2026-11-27T14:37:02Z"
-    },
-    {
-      "id": "clu_69d645f7e9e9",
-      "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
-      "leadId": "sig_e3d9fa231b55",
-      "memberIds": [
-        "sig_e3d9fa231b55"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-11-27T08:11:46Z",
-      "latestAt": "2026-11-27T08:11:46Z"
-    },
-    {
-      "id": "clu_0f25fc35f6cd",
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "leadId": "sig_13eaa4829805",
-      "memberIds": [
-        "sig_13eaa4829805"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-26T21:08:12Z",
-      "latestAt": "2026-11-26T21:08:12Z"
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-02T00:08:29Z",
+      "latestAt": "2026-12-02T00:08:29Z"
     },
     {
       "id": "clu_74f3db737861",
@@ -3952,7 +3988,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-11-30T08:11:00Z",
       "latestAt": "2026-11-30T08:11:00Z"
     },
@@ -4071,7 +4107,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.86,
+      "novelty": 0.87,
       "firstSeenAt": "2026-11-28T21:47:13Z",
       "latestAt": "2026-11-28T21:47:13Z"
     },
@@ -4122,7 +4158,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-28T16:20:35Z",
       "latestAt": "2026-11-28T16:20:35Z"
     },
@@ -4144,55 +4180,38 @@
       "latestAt": "2026-11-27T18:36:01Z"
     },
     {
-      "id": "clu_876b52451bb0",
-      "title": "How to Brew Solar Powered Coffee",
-      "leadId": "sig_85f24221fc11",
+      "id": "clu_81b3b0cfb8d3",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "leadId": "sig_6ae4f7bec358",
       "memberIds": [
-        "sig_85f24221fc11"
+        "sig_6ae4f7bec358"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T17:07:31Z",
-      "latestAt": "2026-11-27T17:07:31Z"
+      "importance": 0.27,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-02T02:30:49Z",
+      "latestAt": "2026-12-02T02:30:49Z"
     },
     {
-      "id": "clu_58cdd909b477",
-      "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
-      "leadId": "sig_1f3ac26f1dcd",
+      "id": "clu_990406728d21",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "leadId": "sig_71c7aad5f1d4",
       "memberIds": [
-        "sig_1f3ac26f1dcd"
+        "sig_71c7aad5f1d4"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T14:10:37Z",
-      "latestAt": "2026-11-27T14:10:37Z"
-    },
-    {
-      "id": "clu_5f9acba20b65",
-      "title": "The Cutthroat Business of Shipwrecks",
-      "leadId": "sig_77d0146587a8",
-      "memberIds": [
-        "sig_77d0146587a8"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T01:21:49Z",
-      "latestAt": "2026-11-27T01:21:49Z"
+      "importance": 0.27,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-02T01:56:11Z",
+      "latestAt": "2026-12-02T01:56:11Z"
     },
     {
       "id": "clu_29f5455b524b",
@@ -4263,6 +4282,23 @@
       "latestAt": "2026-11-28T06:14:21Z"
     },
     {
+      "id": "clu_65b53c9201e5",
+      "title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "leadId": "sig_8bfd4c51027f",
+      "memberIds": [
+        "sig_8bfd4c51027f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.73,
+      "firstSeenAt": "2026-11-29T17:34:59Z",
+      "latestAt": "2026-11-29T17:34:59Z"
+    },
+    {
       "id": "clu_9fc250fa53f2",
       "title": "1984 Hosting services are currently being brought back online",
       "leadId": "sig_d90d40d5d001",
@@ -4297,23 +4333,6 @@
       "latestAt": "2026-11-28T00:25:06Z"
     },
     {
-      "id": "clu_87dbf4dff3c3",
-      "title": "'Cyber incident' forces UK Gov to take some services offline",
-      "leadId": "sig_1090b8de62a9",
-      "memberIds": [
-        "sig_1090b8de62a9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T09:44:37Z",
-      "latestAt": "2026-11-27T09:44:37Z"
-    },
-    {
       "id": "clu_2f6ca878564d",
       "title": "Fractal Cluster",
       "leadId": "sig_4d0750c573ea",
@@ -4343,7 +4362,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-11-27T18:28:29Z",
       "latestAt": "2026-11-27T18:28:29Z"
     },
@@ -4377,26 +4396,9 @@
       ],
       "size": 1,
       "importance": 0.24,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-11-29T16:37:15Z",
       "latestAt": "2026-11-29T16:37:15Z"
-    },
-    {
-      "id": "clu_3c541ea4fda4",
-      "title": "Menutr: My favorite network condition diagnostic tool, now in your menu bar",
-      "leadId": "sig_f285eedb77ee",
-      "memberIds": [
-        "sig_f285eedb77ee"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.24,
-      "novelty": 1,
-      "firstSeenAt": "2026-11-27T14:28:44Z",
-      "latestAt": "2026-11-27T14:28:44Z"
     }
   ]
 }
