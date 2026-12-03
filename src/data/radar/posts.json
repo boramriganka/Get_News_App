@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-03T11:22:28.429Z",
+  "updatedAt": "2026-12-03T16:01:33.286Z",
   "items": [
+    {
+      "id": "post_765328e49d0f",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-03",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vercel MCP can now run AI Gateway models",
+          "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "How do you build securely when AI is writing more of the code?",
+          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Truss: A programming language optimized for agent-written software",
+          "url": "https://github.com/finiteloop/truss",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+          "source": "Hacker News"
+        },
+        {
+          "title": "NPM crossed 1T monthly downloads in September",
+          "url": "https://jonchurch.com/npm-global-trend",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "dev-productivity",
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 20 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, JavaScript, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vercel MCP can now run AI Gateway models — 1 source, importance 0.74, on the AI agents beat.",
+            "How do you build securely when AI is writing more of the code? — 1 source, importance 0.64, on the Developer productivity beat.",
+            "Truss: A programming language optimized for agent-written software — 1 source, importance 0.62, on the AI agents beat.",
+            "Finding faster quantum algorithms with agents and formal verification — 1 source, importance 0.62, on the AI agents beat.",
+            "NPM crossed 1T monthly downloads in September — 1 source, importance 0.58, on the JavaScript beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vercel MCP can now run AI Gateway models",
+              "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "How do you build securely when AI is writing more of the code?",
+              "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Truss: A programming language optimized for agent-written software",
+              "url": "https://github.com/finiteloop/truss",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Finding faster quantum algorithms with agents and formal verification",
+              "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+              "source": "Hacker News"
+            },
+            {
+              "title": "NPM crossed 1T monthly downloads in September",
+              "url": "https://jonchurch.com/npm-global-trend",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+              "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-03",
+      "createdAt": "2026-12-03T16:01:33.285Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"How do you build securely when AI is writing more of the code?\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_6c600689cddf",
       "type": "signal",
@@ -7468,60 +7583,6 @@
       "clusterId": "clu_33472118db9b",
       "createdAt": "2026-11-19T03:15:04.932Z",
       "publishedAt": "2026-11-19T03:15:04.934Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_46cabf416684",
-      "type": "signal",
-      "title": "Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU",
-          "url": "https://arxiv.org/abs/2611.23205v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU",
-              "url": "https://arxiv.org/abs/2611.23205v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6d3807624751",
-      "createdAt": "2026-11-18T21:50:38.958Z",
-      "publishedAt": "2026-11-18T21:50:38.958Z",
       "autoPublished": true
     }
   ]
