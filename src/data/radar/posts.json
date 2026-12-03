@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-12-02T11:57:34.646Z",
+  "updatedAt": "2026-12-03T11:22:28.429Z",
   "items": [
+    {
+      "id": "post_6c600689cddf",
+      "type": "signal",
+      "title": "SubQ Savant 1.4 now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "SubQ Savant 1.4 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “SubQ Savant 1.4 now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "SubQ Savant 1.4 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e6fe667060ba",
+      "createdAt": "2026-12-03T11:22:28.429Z",
+      "publishedAt": "2026-12-03T11:22:28.429Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_acac81b8dcb4",
+      "type": "signal",
+      "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+          "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Vercel MCP now supports Claude Enterprise-managed Auth”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vercel MCP now supports Claude Enterprise-managed Auth",
+              "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_864323ea15eb",
+      "createdAt": "2026-12-03T11:22:28.429Z",
+      "publishedAt": "2026-12-03T11:22:28.429Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_edee6c21b786",
+      "type": "signal",
+      "title": "Flint v1.1 now available on AI Gateway for free",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Flint v1.1 now available on AI Gateway for free",
+          "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Flint v1.1 now available on AI Gateway for free”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Flint v1.1 now available on AI Gateway for free",
+              "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_092691722140",
+      "createdAt": "2026-12-03T11:22:28.426Z",
+      "publishedAt": "2026-12-03T11:22:28.427Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2bf3bf3cab0f",
       "type": "briefing",
@@ -7360,229 +7522,6 @@
       "clusterId": "clu_6d3807624751",
       "createdAt": "2026-11-18T21:50:38.958Z",
       "publishedAt": "2026-11-18T21:50:38.958Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a91bfe61c7a2",
-      "type": "signal",
-      "title": "Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents",
-          "url": "https://arxiv.org/abs/2611.23202v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents",
-              "url": "https://arxiv.org/abs/2611.23202v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9182746420e3",
-      "createdAt": "2026-11-18T21:50:38.958Z",
-      "publishedAt": "2026-11-18T21:50:38.959Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e3bed69db4bb",
-      "type": "signal",
-      "title": "What Does a Bias Head Measure? Non-Identifiability in Head-Level Bias Attribution",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "What Does a Bias Head Measure? Non-Identifiability in Head-Level Bias Attribution",
-          "url": "https://arxiv.org/abs/2611.23218v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “What Does a Bias Head Measure? Non-Identifiability in Head-Level Bias Attribution”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "What Does a Bias Head Measure? Non-Identifiability in Head-Level Bias Attribution",
-              "url": "https://arxiv.org/abs/2611.23218v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9ce1284148b1",
-      "createdAt": "2026-11-18T21:50:38.953Z",
-      "publishedAt": "2026-11-18T21:50:38.954Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b98a5974d3d9",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-18",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "GoGoGrandparent (YC S16) Is a Front End JavaScript / TypeScript Engineer",
-          "url": "https://www.ycombinator.com/companies/gogograndparent/jobs/05woouL-front-end-javascript-typescript-engineer",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Latent Lattice Language Models",
-          "url": "https://arxiv.org/abs/2611.21608v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Energy-Based Reasoners: 385x more efficient inference",
-          "url": "https://energy-based-reasoners.github.io/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Why is Gemini 4 Carbon taking so long?",
-          "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Cerebras Disaggregated Inference",
-          "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
-          "source": "Hacker News"
-        },
-        {
-          "title": "AI Agents Ask Better Questions Than KPMG Accountants in Landmark Audit Trial",
-          "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "javascript",
-        "typescript",
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 39 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Frontend performance beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "GoGoGrandparent (YC S16) Is a Front End JavaScript / TypeScript Engineer — 1 source, importance 0.8, on the JavaScript, TypeScript beat.",
-            "Latent Lattice Language Models — 2 sources, importance 0.7, on the AI papers beat.",
-            "Energy-Based Reasoners: 385x more efficient inference — 1 source, importance 0.64, on the LLMs beat.",
-            "Why is Gemini 4 Carbon taking so long? — 1 source, importance 0.64, on the LLMs beat.",
-            "Cerebras Disaggregated Inference — 1 source, importance 0.62, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "GoGoGrandparent (YC S16) Is a Front End JavaScript / TypeScript Engineer",
-              "url": "https://www.ycombinator.com/companies/gogograndparent/jobs/05woouL-front-end-javascript-typescript-engineer",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Latent Lattice Language Models",
-              "url": "https://arxiv.org/abs/2611.21608v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Energy-Based Reasoners: 385x more efficient inference",
-              "url": "https://energy-based-reasoners.github.io/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Why is Gemini 4 Carbon taking so long?",
-              "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Cerebras Disaggregated Inference",
-              "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
-              "source": "Hacker News"
-            },
-            {
-              "title": "AI Agents Ask Better Questions Than KPMG Accountants in Landmark Audit Trial",
-              "url": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-18",
-      "createdAt": "2026-11-18T21:32:53.892Z",
-      "publishedAt": "2026-11-18T21:32:53.893Z",
       "autoPublished": true
     }
   ]
