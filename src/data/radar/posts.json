@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-04T16:54:03.605Z",
+  "updatedAt": "2026-12-04T21:35:55.172Z",
   "items": [
+    {
+      "id": "post_49cb9ed638bb",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-04",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "I quit big tech to build with AI",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Vue v3.6.0-rc.18",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Personal Finance in Claude",
+          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+          "source": "Hacker News"
+        },
+        {
+          "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+          "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents",
+        "vue",
+        "browser",
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 23 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, Vue, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "I quit big tech to build with AI — 1 source, importance 0.85, on the AI coding tools, LLMs beat.",
+            "Vue v3.6.0-rc.18 — 1 source, importance 0.79, on the Vue beat.",
+            "Personal Finance in Claude — 1 source, importance 0.62, on the LLMs beat.",
+            "Keeping HTTPS Connections Safe in Chrome — 1 source, importance 0.6, on the Browser internals beat.",
+            "macOS 27.3: New \"Accessibility\" Permission Warning — 1 source, importance 0.55, on the Design systems beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "I quit big tech to build with AI",
+              "url": "https://drawsolve.com/blog/building-with-ai",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Vue v3.6.0-rc.18",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Personal Finance in Claude",
+              "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Keeping HTTPS Connections Safe in Chrome",
+              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+              "source": "Hacker News"
+            },
+            {
+              "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+              "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Qwen4-35B-A3B",
+              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-04",
+      "createdAt": "2026-12-04T21:35:55.171Z",
+      "publishedAt": "2026-12-04T21:35:55.172Z",
+      "autoPublished": true
+    },
     {
       "id": "post_bcb17b3c776e",
       "type": "signal",
@@ -7570,60 +7686,6 @@
       "clusterId": "clu_196587f34466",
       "createdAt": "2026-11-19T21:24:40.468Z",
       "publishedAt": "2026-11-19T21:24:40.469Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b90b77af1854",
-      "type": "signal",
-      "title": "Single-second static deployments now support more assets",
-      "dek": "Signal note · 1 source · importance 0.91 · generated draft",
-      "sources": [
-        {
-          "title": "Single-second static deployments now support more assets",
-          "url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "design-systems",
-        "web-platform"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Single-second static deployments now support more assets”. The radar grouped this as a single-source story from Vercel Blog on the Design systems, Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Design-system and CSS shifts compound across every surface that consumes the tokens or components.",
-            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Check the accessibility and theming implications before rolling into a shared component library.",
-            "Check Baseline/interop status before shipping reliance on the new capability."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Single-second static deployments now support more assets",
-              "url": "https://vercel.com/changelog/single-second-static-deployments-now-support-more-assets",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7947c6853433",
-      "createdAt": "2026-11-19T21:24:40.463Z",
-      "publishedAt": "2026-11-19T21:24:40.465Z",
       "autoPublished": true
     }
   ]
