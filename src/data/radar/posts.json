@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-05T17:05:05.851Z",
+  "updatedAt": "2026-12-05T21:27:18.722Z",
   "items": [
+    {
+      "id": "post_89e2be7adb0e",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-05",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Attention Costs $100k",
+          "url": "https://tornikeo.com/your-attention-costs-100k",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "url": "https://github.com/openai/mcpfs",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 36 signals from 1 source in the last 24 hours. The strongest activity sits on the AI papers, AI agents, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Mistral Vibe: The coding agent for chonky codebases — 1 source, importance 0.83, on the AI coding tools, LLMs beat.",
+            "Attention Costs $100k — 1 source, importance 0.66, on the AI papers beat.",
+            "OpenAI mcpfs: MCP Filesystem Tools — 1 source, importance 0.62, on the AI agents beat.",
+            "Make Me a Million-Bench: a benchmark where AIs build companies in the real world — 1 source, importance 0.62, on the AI papers beat.",
+            "OpenAI's matrix multiplication paper solved a harder problem in computer science — 1 source, importance 0.62, on the AI papers beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mistral Vibe: The coding agent for chonky codebases",
+              "url": "https://mistral.ai/products/vibe",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Attention Costs $100k",
+              "url": "https://tornikeo.com/your-attention-costs-100k",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI mcpfs: MCP Filesystem Tools",
+              "url": "https://github.com/openai/mcpfs",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+              "url": "https://andonlabs.com/evals/mmm-bench",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+              "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+              "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-05",
+      "createdAt": "2026-12-05T21:27:18.721Z",
+      "publishedAt": "2026-12-05T21:27:18.722Z",
+      "autoPublished": true
+    },
     {
       "id": "post_0fd84240c79d",
       "type": "signal",
@@ -7567,60 +7681,6 @@
       "clusterId": "clu_3cefb049a832",
       "createdAt": "2026-11-20T20:00:50.330Z",
       "publishedAt": "2026-11-20T20:00:50.330Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_23a44fe7f7b9",
-      "type": "signal",
-      "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
-          "url": "https://arxiv.org/abs/2611.26627v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “RL Post-Training in Diffusion Transformers Is Activation Steering”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
-              "url": "https://arxiv.org/abs/2611.26627v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b94a7489af1a",
-      "createdAt": "2026-11-20T20:00:50.327Z",
-      "publishedAt": "2026-11-20T20:00:50.327Z",
       "autoPublished": true
     }
   ]
