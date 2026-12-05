@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2026-12-04T23:50:05.728Z",
+  "updatedAt": "2026-12-05T07:30:14.027Z",
   "items": [
+    {
+      "id": "post_78f04835e134",
+      "type": "signal",
+      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+          "url": "https://arxiv.org/abs/2612.06259v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Language to Co-Design (L2D): Towards Self Evolving Robots”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+              "url": "https://arxiv.org/abs/2612.06259v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_33f348842751",
+      "createdAt": "2026-12-05T07:30:14.026Z",
+      "publishedAt": "2026-12-05T07:30:14.026Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6ef17bed9d45",
+      "type": "signal",
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+          "url": "https://arxiv.org/abs/2612.06258v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+              "url": "https://arxiv.org/abs/2612.06258v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2d2b4e806310",
+      "createdAt": "2026-12-05T07:30:14.026Z",
+      "publishedAt": "2026-12-05T07:30:14.027Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_5dbaad707786",
+      "type": "signal",
+      "title": "Amazon Ergo 1.0 is now available in Token Pass",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Amazon Ergo 1.0 is now available in Token Pass",
+          "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Amazon Ergo 1.0 is now available in Token Pass”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Amazon Ergo 1.0 is now available in Token Pass",
+              "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ef1e44fa5da3",
+      "createdAt": "2026-12-05T07:30:14.021Z",
+      "publishedAt": "2026-12-05T07:30:14.023Z",
+      "autoPublished": true
+    },
     {
       "id": "post_dea3d054d052",
       "type": "signal",
@@ -7465,170 +7627,6 @@
       "clusterId": "clu_acb644956fd4",
       "createdAt": "2026-11-20T11:23:31.967Z",
       "publishedAt": "2026-11-20T11:23:31.968Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_42fa7751e3ee",
-      "type": "signal",
-      "title": "Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs",
-          "url": "https://arxiv.org/abs/2611.24880v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Local AI Agents in Power Electronics Simulation: Deployment, Measurements and Costs",
-              "url": "https://arxiv.org/abs/2611.24880v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d964a5210139",
-      "createdAt": "2026-11-20T03:01:35.257Z",
-      "publishedAt": "2026-11-20T03:01:35.257Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_de0be78b0e7b",
-      "type": "signal",
-      "title": "Auditing black-box clinical prediction models with a large language model through queries alone: a blinded test with planted flaws",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Auditing black-box clinical prediction models with a large language model through queries alone: a blinded test with planted flaws",
-          "url": "https://arxiv.org/abs/2611.24877v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Auditing black-box clinical prediction models with a large language model through queries alone: a blinded test with planted flaws”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Auditing black-box clinical prediction models with a large language model through queries alone: a blinded test with planted flaws",
-              "url": "https://arxiv.org/abs/2611.24877v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_19adc8527697",
-      "createdAt": "2026-11-20T03:01:35.257Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"clinical\" — claims like this need human verification"
-      ]
-    },
-    {
-      "id": "post_3d785359fde2",
-      "type": "signal",
-      "title": "Ground, Iterate, Trace: Decomposing AI Research Ideation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Ground, Iterate, Trace: Decomposing AI Research Ideation",
-          "url": "https://arxiv.org/abs/2611.24887v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Ground, Iterate, Trace: Decomposing AI Research Ideation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Ground, Iterate, Trace: Decomposing AI Research Ideation",
-              "url": "https://arxiv.org/abs/2611.24887v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_a21c30320581",
-      "createdAt": "2026-11-20T03:01:35.253Z",
-      "publishedAt": "2026-11-20T03:01:35.254Z",
       "autoPublished": true
     }
   ]
