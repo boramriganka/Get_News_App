@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-12-06T21:46:41.114Z",
+  "updatedAt": "2026-12-07T03:20:49.394Z",
   "items": [
+    {
+      "id": "post_9ffc6a1843fd",
+      "type": "signal",
+      "title": "Learnings from running an LLM honeypot network",
+      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
+      "sources": [
+        {
+          "title": "Learnings from running an LLM honeypot network",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Learnings from running an LLM honeypot network",
+          "url": "https://news.ycombinator.com/item?id=50787125",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Learnings from running an LLM honeypot network”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (64 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Learnings from running an LLM honeypot network",
+              "url": "https://vectoral.com/blog/llm-honeypot-network",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Learnings from running an LLM honeypot network",
+              "url": "https://news.ycombinator.com/item?id=50787125",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_24cbfb884907",
+      "createdAt": "2026-12-07T03:20:49.394Z",
+      "publishedAt": "2026-12-07T03:20:49.394Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e70c3919d0ac",
+      "type": "signal",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Mid-conversation system instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Mid-conversation system instructions in the Gemini API",
+          "url": "https://news.ycombinator.com/item?id=50785466",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Mid-conversation system instructions in the Gemini API”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (28 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mid-conversation system instructions in the Gemini API",
+              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Mid-conversation system instructions in the Gemini API",
+              "url": "https://news.ycombinator.com/item?id=50785466",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_86d8f0fc6e19",
+      "createdAt": "2026-12-07T03:20:49.394Z",
+      "publishedAt": "2026-12-07T03:20:49.394Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_2c2a210303ad",
+      "type": "signal",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Claude now burns your own tokens preparing bug reports for Anthropic",
+          "url": "https://news.ycombinator.com/item?id=50788769",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Claude now burns your own tokens preparing bug reports for Anthropic”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (94 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+              "url": "https://twitter.com/game00dev/status/2129709935953076495",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Claude now burns your own tokens preparing bug reports for Anthropic",
+              "url": "https://news.ycombinator.com/item?id=50788769",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_adcd23e3d551",
+      "createdAt": "2026-12-07T03:20:49.391Z",
+      "publishedAt": "2026-12-07T03:20:49.391Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3fc7031677e6",
       "type": "signal",
@@ -7519,185 +7702,6 @@
       "clusterId": "clu_8072fe6f29a4",
       "createdAt": "2026-11-22T03:01:31.838Z",
       "publishedAt": "2026-11-22T03:01:31.839Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ab0845eb1897",
-      "type": "signal",
-      "title": "Vue v3.6.0-rc.16",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Vue v3.6.0-rc.16",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.16",
-          "source": "Vue releases"
-        }
-      ],
-      "tags": [
-        "vue"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vue releases published “Vue v3.6.0-rc.16”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.6.0-rc.16",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.16",
-              "source": "Vue releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4fa111d76638",
-      "createdAt": "2026-11-21T23:05:23.525Z",
-      "publishedAt": "2026-11-21T23:05:23.525Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_624c4fd086f2",
-      "type": "signal",
-      "title": "Show HN: OpenComputer – an open source alternative to Devin",
-      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: OpenComputer – an open source alternative to Devin",
-          "url": "https://github.com/diggerhq/opencomputer",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: OpenComputer – an open source alternative to Devin",
-          "url": "https://news.ycombinator.com/item?id=50581403",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: OpenComputer – an open source alternative to Devin”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (66 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: OpenComputer – an open source alternative to Devin",
-              "url": "https://github.com/diggerhq/opencomputer",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: OpenComputer – an open source alternative to Devin",
-              "url": "https://news.ycombinator.com/item?id=50581403",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e4b5bdac6490",
-      "createdAt": "2026-11-21T23:05:23.524Z",
-      "publishedAt": "2026-11-21T23:05:23.524Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_67e52d41b569",
-      "type": "signal",
-      "title": "ClawDOS – An AI coding agent for DOS",
-      "dek": "Signal note · 1 source · importance 0.82 · generated draft",
-      "sources": [
-        {
-          "title": "ClawDOS – An AI coding agent for DOS",
-          "url": "http://ricapar.net/ClawDOS",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: ClawDOS – An AI coding agent for DOS",
-          "url": "https://news.ycombinator.com/item?id=50586292",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “ClawDOS – An AI coding agent for DOS”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (128 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ClawDOS – An AI coding agent for DOS",
-              "url": "http://ricapar.net/ClawDOS",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: ClawDOS – An AI coding agent for DOS",
-              "url": "https://news.ycombinator.com/item?id=50586292",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8429bc14dcde",
-      "createdAt": "2026-11-21T23:05:23.520Z",
-      "publishedAt": "2026-11-21T23:05:23.521Z",
       "autoPublished": true
     }
   ]
