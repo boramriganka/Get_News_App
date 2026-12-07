@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-07T03:20:49.394Z",
+  "updatedAt": "2026-12-07T15:03:15.076Z",
   "items": [
+    {
+      "id": "post_7be0c8abb834",
+      "type": "signal",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "dek": "Signal note · 1 source · importance 0.62 · generated draft",
+      "sources": [
+        {
+          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "url": "https://news.ycombinator.com/item?id=50790538",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Sovereign Agents: The Pathway to Irreversible Loss of Control”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (94 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+              "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Sovereign Agents: The Pathway to Irreversible Loss of Control",
+              "url": "https://news.ycombinator.com/item?id=50790538",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_901e2aba00ca",
+      "createdAt": "2026-12-07T15:03:15.072Z",
+      "publishedAt": "2026-12-07T15:03:15.073Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9ffc6a1843fd",
       "type": "signal",
@@ -7651,57 +7712,6 @@
       "clusterId": "clu_b6ccccc4a054",
       "createdAt": "2026-11-22T03:01:31.843Z",
       "publishedAt": "2026-11-22T03:01:31.843Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9dfeee1812e0",
-      "type": "signal",
-      "title": "Vue v3.5.46",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Vue v3.5.46",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
-          "source": "Vue releases"
-        }
-      ],
-      "tags": [
-        "vue"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vue releases published “Vue v3.5.46”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.5.46",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.5.46",
-              "source": "Vue releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8072fe6f29a4",
-      "createdAt": "2026-11-22T03:01:31.838Z",
-      "publishedAt": "2026-11-22T03:01:31.839Z",
       "autoPublished": true
     }
   ]
