@@ -1,6 +1,186 @@
 {
-  "updatedAt": "2026-12-08T03:08:24.772Z",
+  "updatedAt": "2026-12-08T04:15:57.917Z",
   "items": [
+    {
+      "id": "post_6e1a25ab577a",
+      "type": "signal",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "url": "https://wasmdroid.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "url": "https://news.ycombinator.com/item?id=50792971",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (297 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+              "url": "https://wasmdroid.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+              "url": "https://news.ycombinator.com/item?id=50792971",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_48bc53e47800",
+      "createdAt": "2026-12-08T04:15:57.916Z",
+      "publishedAt": "2026-12-08T04:15:57.916Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ab6d47af0c62",
+      "type": "signal",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "dek": "Signal note · 1 source · importance 0.57 · generated draft",
+      "sources": [
+        {
+          "title": "Materia-UI: A Final Fantasy VII UI component library",
+          "url": "https://www.materia-ui.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Materia-UI: A Final Fantasy VII UI component library",
+          "url": "https://news.ycombinator.com/item?id=50795676",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Materia-UI: A Final Fantasy VII UI component library”. The radar grouped this as a single-source story from Hacker News on the Design systems beat. It is drawing attention on Hacker News (690 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Design-system and CSS shifts compound across every surface that consumes the tokens or components."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check the accessibility and theming implications before rolling into a shared component library."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Materia-UI: A Final Fantasy VII UI component library",
+              "url": "https://www.materia-ui.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Materia-UI: A Final Fantasy VII UI component library",
+              "url": "https://news.ycombinator.com/item?id=50795676",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e240b4b82961",
+      "createdAt": "2026-12-08T04:15:57.916Z",
+      "publishedAt": "2026-12-08T04:15:57.917Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_08f454b964d6",
+      "type": "signal",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “Copilot Fusion: #1 among coding agents, at one-third the cost”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d9f558e77b24",
+      "createdAt": "2026-12-08T04:15:57.912Z",
+      "publishedAt": "2026-12-08T04:15:57.914Z",
+      "autoPublished": true
+    },
     {
       "id": "post_eb469994c015",
       "type": "briefing",
@@ -7594,179 +7774,6 @@
       "clusterId": "clu_cccd7f68febd",
       "createdAt": "2026-11-22T11:07:35.337Z",
       "publishedAt": "2026-11-22T11:07:35.337Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_812abed22fef",
-      "type": "signal",
-      "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-          "url": "https://tasklet.ai/careers",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-          "url": "https://news.ycombinator.com/item?id=50593679",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-              "url": "https://tasklet.ai/careers",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-              "url": "https://news.ycombinator.com/item?id=50593679",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8508066e13f6",
-      "createdAt": "2026-11-22T11:07:35.337Z",
-      "publishedAt": "2026-11-22T11:07:35.337Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9304b9fd1a19",
-      "type": "signal",
-      "title": "Data Processing Incidents on Inference Providers",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "Data Processing Incidents on Inference Providers",
-          "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Data Processing Incidents on Inference Providers",
-          "url": "https://news.ycombinator.com/item?id=50595554",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Data Processing Incidents on Inference Providers”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (147 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Data Processing Incidents on Inference Providers",
-              "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Data Processing Incidents on Inference Providers",
-              "url": "https://news.ycombinator.com/item?id=50595554",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1a702a31a019",
-      "createdAt": "2026-11-22T11:07:35.334Z",
-      "publishedAt": "2026-11-22T11:07:35.335Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_103fd3da0b1b",
-      "type": "signal",
-      "title": "Vercel completes ISO/IEC 42001:2023 certification",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel completes ISO/IEC 42001:2023 certification",
-          "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel completes ISO/IEC 42001:2023 certification”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel completes ISO/IEC 42001:2023 certification",
-              "url": "https://vercel.com/blog/vercel-completes-iso-iec-42001-2023-certification",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_934d48b195b9",
-      "createdAt": "2026-11-22T03:01:31.843Z",
-      "publishedAt": "2026-11-22T03:01:31.843Z",
       "autoPublished": true
     }
   ]
