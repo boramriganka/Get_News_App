@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-07T15:03:15.076Z",
+  "updatedAt": "2026-12-08T03:08:24.772Z",
   "items": [
+    {
+      "id": "post_eb469994c015",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-08",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+          "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "url": "https://wasmdroid.dev/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Materia-UI: A Final Fantasy VII UI component library",
+          "url": "https://www.materia-ui.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Workflow SDK adds durable rate limits",
+          "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+          "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "agents",
+        "ai-papers",
+        "browser",
+        "design-systems"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, Developer productivity, AI coding tools beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Copilot Fusion: #1 among coding agents, at one-third the cost — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
+            "Sovereign Agents: The Pathway to Irreversible Loss of Control — 1 source, importance 0.62, on the AI agents beat.",
+            "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel) — 1 source, importance 0.6, on the Browser internals beat.",
+            "Materia-UI: A Final Fantasy VII UI component library — 1 source, importance 0.57, on the Design systems beat.",
+            "Workflow SDK adds durable rate limits — 1 source, importance 0.43, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+              "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+              "url": "https://wasmdroid.dev/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Materia-UI: A Final Fantasy VII UI component library",
+              "url": "https://www.materia-ui.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Workflow SDK adds durable rate limits",
+              "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+              "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+              "source": "Vercel Blog"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-08",
+      "createdAt": "2026-12-08T03:08:24.771Z",
+      "publishedAt": "2026-12-08T03:08:24.772Z",
+      "autoPublished": true
+    },
     {
       "id": "post_7be0c8abb834",
       "type": "signal",
@@ -7649,67 +7765,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_934d48b195b9",
-      "createdAt": "2026-11-22T03:01:31.843Z",
-      "publishedAt": "2026-11-22T03:01:31.843Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6bd60937a97b",
-      "type": "signal",
-      "title": "Vibecoding an inference chip",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "Vibecoding an inference chip",
-          "url": "https://ankitg.me/blog/vibecoding-inference-chip",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Vibecoding an inference chip",
-          "url": "https://news.ycombinator.com/item?id=50579297",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Vibecoding an inference chip”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (144 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vibecoding an inference chip",
-              "url": "https://ankitg.me/blog/vibecoding-inference-chip",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Vibecoding an inference chip",
-              "url": "https://news.ycombinator.com/item?id=50579297",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b6ccccc4a054",
       "createdAt": "2026-11-22T03:01:31.843Z",
       "publishedAt": "2026-11-22T03:01:31.843Z",
       "autoPublished": true
