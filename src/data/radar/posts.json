@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-08T16:33:28.686Z",
+  "updatedAt": "2026-12-09T00:16:32.862Z",
   "items": [
+    {
+      "id": "post_a13ad374548f",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-09",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite v8.4.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+          "source": "Vite releases"
+        },
+        {
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ask HN: I'm burned out",
+          "url": "https://news.ycombinator.com/item?id=50808749",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Secure your repository in two minutes with gh secure",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Local LLM development is here?",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "browser",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite v8.4.2 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
+            "On Donald Knuth’s lecture “Claude and The Art of Computer Programming” — 1 source, importance 0.66, on the LLMs beat.",
+            "Ask HN: I'm burned out — 1 source, importance 0.66, on the AI agents beat.",
+            "Secure your repository in two minutes with gh secure — 1 source, importance 0.64, on the Developer productivity beat.",
+            "Local LLM development is here? — 1 source, importance 0.63, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite v8.4.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+              "source": "Vite releases"
+            },
+            {
+              "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+              "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Ask HN: I'm burned out",
+              "url": "https://news.ycombinator.com/item?id=50808749",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Secure your repository in two minutes with gh secure",
+              "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Local LLM development is here?",
+              "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+              "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-09",
+      "createdAt": "2026-12-09T00:16:32.860Z",
+      "publishedAt": "2026-12-09T00:16:32.862Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8ab8a0ae1a22",
       "type": "signal",
@@ -7692,67 +7806,6 @@
       "digestDate": "2026-11-22",
       "createdAt": "2026-11-22T20:27:07.200Z",
       "publishedAt": "2026-11-22T20:27:07.201Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e2dceae8e1c5",
-      "type": "signal",
-      "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
-      "sources": [
-        {
-          "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-          "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-          "url": "https://news.ycombinator.com/item?id=50583117",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “The Hungry Butler Effect: Concealed Commercial Incentives in LLMs”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (14 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-              "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
-              "url": "https://news.ycombinator.com/item?id=50583117",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1c3cfc8d1315",
-      "createdAt": "2026-11-22T18:28:00.519Z",
-      "publishedAt": "2026-11-22T18:28:00.519Z",
       "autoPublished": true
     }
   ]
