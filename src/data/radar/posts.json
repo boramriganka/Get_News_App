@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-12-10T06:46:04.856Z",
+  "updatedAt": "2026-12-10T23:58:38.769Z",
   "items": [
+    {
+      "id": "post_10faf65d0588",
+      "type": "signal",
+      "title": "On the science of autonomous research and discovery I",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "On the science of autonomous research and discovery I",
+          "url": "https://arxiv.org/abs/2612.15488v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “On the science of autonomous research and discovery I”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "On the science of autonomous research and discovery I",
+              "url": "https://arxiv.org/abs/2612.15488v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_b81821afa717",
+      "createdAt": "2026-12-10T23:58:38.768Z",
+      "publishedAt": "2026-12-10T23:58:38.768Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_f33a6efb427b",
+      "type": "signal",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+          "url": "https://arxiv.org/abs/2612.15487v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+              "url": "https://arxiv.org/abs/2612.15487v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e1900abdef35",
+      "createdAt": "2026-12-10T23:58:38.768Z",
+      "publishedAt": "2026-12-10T23:58:38.769Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1cfd12dd6db7",
+      "type": "signal",
+      "title": "GitHub availability report: November 2026",
+      "dek": "Signal note · 1 source · importance 0.91 · generated draft",
+      "sources": [
+        {
+          "title": "GitHub availability report: November 2026",
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “GitHub availability report: November 2026”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GitHub availability report: November 2026",
+              "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d19e3f93a6c3",
+      "createdAt": "2026-12-10T23:58:38.765Z",
+      "publishedAt": "2026-12-10T23:58:38.766Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e34300421045",
       "type": "signal",
@@ -7567,168 +7736,6 @@
       "clusterId": "clu_1dbe763c871e",
       "createdAt": "2026-11-25T02:18:31.327Z",
       "publishedAt": "2026-11-25T02:18:31.328Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e734291c83ce",
-      "type": "signal",
-      "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
-          "url": "https://arxiv.org/abs/2611.31223v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Agentic AI for Intent Management and Control in Autonomous Communication Networks”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
-              "url": "https://arxiv.org/abs/2611.31223v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ddba975c14e2",
-      "createdAt": "2026-11-24T17:31:29.380Z",
-      "publishedAt": "2026-11-24T17:31:29.380Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_39d9e0e9f208",
-      "type": "signal",
-      "title": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
-          "url": "https://arxiv.org/abs/2611.31211v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
-              "url": "https://arxiv.org/abs/2611.31211v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_43488c250dc9",
-      "createdAt": "2026-11-24T17:31:29.380Z",
-      "publishedAt": "2026-11-24T17:31:29.381Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8e4b6400e5e2",
-      "type": "signal",
-      "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
-          "url": "https://arxiv.org/abs/2611.31228v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
-              "url": "https://arxiv.org/abs/2611.31228v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e0f275ac1da0",
-      "createdAt": "2026-11-24T17:31:29.375Z",
-      "publishedAt": "2026-11-24T17:31:29.376Z",
       "autoPublished": true
     }
   ]
