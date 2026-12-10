@@ -1,6 +1,123 @@
 {
-  "updatedAt": "2026-12-09T16:24:32.962Z",
+  "updatedAt": "2026-12-10T04:29:21.334Z",
   "items": [
+    {
+      "id": "post_8f76244c3a96",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-10",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Node.js 2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+          "url": "https://commonplace-technologies.github.io/kernel/testbed",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Vercel Board now supports MCP Events",
+          "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Creative coding from algoraves to quantum computing",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "source": "Hacker News"
+        },
+        {
+          "title": "12 years of the GitHub Security Bug Bounty program",
+          "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "ai-coding",
+        "agents",
+        "ai-papers",
+        "dev-productivity",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 31 signals from 4 sources in the last 24 hours. The strongest activity sits on the JavaScript, AI agents, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Node.js 2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95 — 3 sources, importance 0.76, on the JavaScript beat.",
+            "Show HN: A modeling kernel for architecture based on paper surfaces, built solo — 1 source, importance 0.75, on the TypeScript, AI coding tools beat.",
+            "Vercel Board now supports MCP Events — 1 source, importance 0.74, on the AI agents beat.",
+            "Creative coding from algoraves to quantum computing — 1 source, importance 0.64, on the Developer productivity beat.",
+            "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges — 1 source, importance 0.64, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v22.24.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+              "url": "https://commonplace-technologies.github.io/kernel/testbed",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Vercel Board now supports MCP Events",
+              "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Creative coding from algoraves to quantum computing",
+              "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+              "source": "Hacker News"
+            },
+            {
+              "title": "12 years of the GitHub Security Bug Bounty program",
+              "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+              "source": "GitHub Engineering"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-10",
+      "createdAt": "2026-12-10T04:29:21.333Z",
+      "publishedAt": "2026-12-10T04:29:21.334Z",
+      "autoPublished": true
+    },
     {
       "id": "post_efd41312054a",
       "type": "signal",
@@ -7626,115 +7743,6 @@
       "clusterId": "clu_3bf60e1ccbd4",
       "createdAt": "2026-11-24T05:56:10.053Z",
       "publishedAt": "2026-11-24T05:56:10.056Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a02bb4a2b47e",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-11-24",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "AI Gateway now runs canary ZDR audits",
-          "url": "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Introducing Audited ZDR on AI Gateway",
-          "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-          "url": "https://z.ai/blog/glm-5.4",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Catch missing feature flags before they reach production",
-          "url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
-          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-          "url": "https://spelunkr.tv/",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 18 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs beat. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI Gateway now runs canary ZDR audits — 1 source, importance 0.74, on the LLMs beat.",
-            "Introducing Audited ZDR on AI Gateway — 1 source, importance 0.74, on the LLMs beat.",
-            "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer — 1 source, importance 0.65, on the LLMs beat.",
-            "Catch missing feature flags before they reach production — 1 source, importance 0.43, on the engineering beat.",
-            "Lean Verification of the Riemann Hypothesis - Joint statement by... — 3 sources, importance 0.36, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "AI Gateway now runs canary ZDR audits",
-              "url": "https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Introducing Audited ZDR on AI Gateway",
-              "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-              "url": "https://z.ai/blog/glm-5.4",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Catch missing feature flags before they reach production",
-              "url": "https://vercel.com/changelog/catch-missing-feature-flags-before-they-reach-production",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
-              "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-              "url": "https://spelunkr.tv/",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-11-24",
-      "createdAt": "2026-11-24T01:09:38.597Z",
-      "publishedAt": "2026-11-24T01:09:38.599Z",
       "autoPublished": true
     }
   ]
