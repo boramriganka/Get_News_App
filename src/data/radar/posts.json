@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-10T23:58:38.769Z",
+  "updatedAt": "2026-12-11T06:46:11.588Z",
   "items": [
+    {
+      "id": "post_9f4e763d4a2c",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-11",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+          "url": "https://arxiv.org/abs/2612.16641v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Failure Channel Exclusion is All Network Pruning Methods Need",
+          "url": "https://arxiv.org/abs/2612.16624v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+          "url": "https://arxiv.org/abs/2612.16618v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+          "url": "https://arxiv.org/abs/2612.16607v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+          "url": "https://arxiv.org/abs/2612.16603v1",
+          "source": "arXiv AI"
+        },
+        {
+          "title": "CS-LoRA: Gradient-Guided Channel Aggregation and Sparse Output Mapping for Low-Rank Adaptation",
+          "url": "https://arxiv.org/abs/2612.16596v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "performance",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 57 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Failure Channel Exclusion is All Network Pruning Methods Need — 1 source, importance 0.9, on the AI papers, Frontend performance beat.",
+            "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked — 1 source, importance 0.9, on the AI papers, LLMs beat.",
+            "PicoVMs: Agent Environments as Deterministic State Machines — 1 source, importance 0.9, on the AI papers, AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+              "url": "https://arxiv.org/abs/2612.16641v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Failure Channel Exclusion is All Network Pruning Methods Need",
+              "url": "https://arxiv.org/abs/2612.16624v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+              "url": "https://arxiv.org/abs/2612.16618v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+              "url": "https://arxiv.org/abs/2612.16607v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+              "url": "https://arxiv.org/abs/2612.16603v1",
+              "source": "arXiv AI"
+            },
+            {
+              "title": "CS-LoRA: Gradient-Guided Channel Aggregation and Sparse Output Mapping for Low-Rank Adaptation",
+              "url": "https://arxiv.org/abs/2612.16596v1",
+              "source": "arXiv AI"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-11",
+      "createdAt": "2026-12-11T06:46:11.587Z",
+      "publishedAt": "2026-12-11T06:46:11.588Z",
+      "autoPublished": true
+    },
     {
       "id": "post_10faf65d0588",
       "type": "signal",
@@ -7682,60 +7796,6 @@
       "clusterId": "clu_2d25a914f364",
       "createdAt": "2026-11-25T02:18:31.330Z",
       "publishedAt": "2026-11-25T02:18:31.331Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_6bdc6095f2cc",
-      "type": "signal",
-      "title": "Inkling 2 Mini now available on AI Gateway",
-      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Inkling 2 Mini now available on AI Gateway",
-          "url": "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "agents",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Inkling 2 Mini now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Inkling 2 Mini now available on AI Gateway",
-              "url": "https://vercel.com/changelog/inkling-2-mini-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1dbe763c871e",
-      "createdAt": "2026-11-25T02:18:31.327Z",
-      "publishedAt": "2026-11-25T02:18:31.328Z",
       "autoPublished": true
     }
   ]
