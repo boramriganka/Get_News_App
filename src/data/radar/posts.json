@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-12-11T14:54:14.457Z",
+  "updatedAt": "2026-12-12T06:43:01.760Z",
   "items": [
+    {
+      "id": "post_c7e562418da5",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-12",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.19",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.19",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "Hacker News"
+        },
+        {
+          "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Stop the STOP CSAM Act",
+          "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "url": "https://openface.co/",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "vue",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 26 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, Vue beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vue v3.6.0-rc.19 — 1 source, importance 0.79, on the Vue beat.",
+            "Dario Amodei wants to destroy open LLMs through the TRACE Act? — 1 source, importance 0.67, on the LLMs beat.",
+            "GPT-6.3 Astra — 1 source, importance 0.66, on the LLMs beat.",
+            "We May Not Need Backpropagation to Fine-Tune LLMs Anymore — 1 source, importance 0.62, on the LLMs beat.",
+            "Stop the STOP CSAM Act — 1 source, importance 0.35, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.19",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.19",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+              "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT-6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "source": "Hacker News"
+            },
+            {
+              "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+              "url": "https://arxiv.org/abs/2509.24372",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Stop the STOP CSAM Act",
+              "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenFace – A permanent archive for open-source AI models",
+              "url": "https://openface.co/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-12",
+      "createdAt": "2026-12-12T06:43:01.760Z",
+      "publishedAt": "2026-12-12T06:43:01.760Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2c7005f0b05b",
       "type": "signal",
@@ -7738,62 +7849,6 @@
       "createdAt": "2026-11-25T12:39:55.182Z",
       "publishedAt": "2026-11-25T12:39:55.182Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_379df9e08e6f",
-      "type": "signal",
-      "title": "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
-          "url": "https://arxiv.org/abs/2611.32957v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
-              "url": "https://arxiv.org/abs/2611.32957v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f2d400fdf3ea",
-      "createdAt": "2026-11-25T12:39:55.181Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"scam\" — claims like this need human verification"
-      ]
     }
   ]
 }
