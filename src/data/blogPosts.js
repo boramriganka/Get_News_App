@@ -1,6 +1,7 @@
 // Blog content index. Posts are structured data: arrays of typed blocks
-// (p / h2 / h3 / quote / ul) so the post page can render editorial elements
-// without a markdown dependency. Authored content lives in ./posts/* split by
+// (p / h2 / h3 / quote / ul / image) so the post page can render editorial
+// elements without a markdown dependency. An image block is
+// { type: 'image', src, alt, caption }, with src rooted at public/. Authored content lives in ./posts/* split by
 // theme; this module merges and sorts it and owns the author identity.
 
 import colorPalettePosts from './posts/colorPalette';
@@ -30,7 +31,47 @@ const blogPosts = [
 
 export const getPostBySlug = (slug) => blogPosts.find((p) => p.slug === slug);
 
-// Blocks carry either `text` (p/h2/h3/quote) or `items` (ul)
+// Front-page taxonomy for the essays. Every post's first tag is one of these
+// four, so the set covers the whole archive with nothing orphaned. Counts use
+// any-tag matching so a card's number always agrees with what its tag page
+// actually lists.
+const ESSAY_CATEGORIES = [
+  {
+    tag: 'Engineering',
+    label: 'Engineering Essays',
+    blurb: 'Vue and React at scale, build tooling, types, and what the migrations taught.',
+  },
+  {
+    tag: 'Design',
+    label: 'Design Essays',
+    blurb: 'Typography, color, layout, and accessibility, worked out from an engineer\'s desk.',
+  },
+  {
+    tag: 'Craft',
+    label: 'Craft and Practice',
+    blurb: 'Focus, habits, reading systems, and the working practice underneath the code.',
+  },
+  {
+    tag: 'Case Study',
+    label: 'Case Files',
+    blurb: 'Real builds from this site, with the decisions and the trade-offs left in.',
+  },
+];
+
+export const postsByTag = (tag) =>
+  blogPosts.filter((p) => p.tags.some((t) => t.toLowerCase() === tag.toLowerCase()));
+
+export const tagPath = (tag) => `/blog/tag/${encodeURIComponent(tag.toLowerCase())}`;
+
+export const essayCategories = () =>
+  ESSAY_CATEGORIES.map((c) => ({
+    ...c,
+    count: postsByTag(c.tag).length,
+    to: tagPath(c.tag),
+  }));
+
+// Blocks carry either `text` (p/h2/h3/quote) or `items` (ul); image blocks
+// carry neither and contribute no words to the estimate
 export const postReadingTime = (post) =>
   estimateReadingTime(
     post.content.map((b) => b.text || (b.items || []).join(' ')).join(' ')

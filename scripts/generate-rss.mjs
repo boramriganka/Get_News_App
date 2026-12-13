@@ -15,7 +15,7 @@ const PUBLIC = resolve(ROOT, 'public');
 
 // ---- Blog post data (loaded as raw JS via dynamic import) ----
 // We read the combined posts files directly and flatten them.
-// Each post: { slug, title, excerpt, date, tags, content: [{ type, text?, items? }] }
+// Each post: { slug, title, excerpt, date, tags, content: [{ type, text?, items?, caption? }] }
 
 let blogPosts = [];
 try {
@@ -66,6 +66,7 @@ function flattenBlocks(blocks) {
         case 'quote': return `"${text}"`;
         case 'ul':
         case 'list': return (block.items ?? []).join('. ');
+        case 'image': return block.caption ?? block.alt ?? '';
         case 'code': return text;
         default: return text;
       }
