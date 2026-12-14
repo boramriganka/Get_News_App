@@ -1,6 +1,112 @@
 {
-  "updatedAt": "2026-12-13T13:12:39.605Z",
+  "updatedAt": "2026-12-14T04:33:04.120Z",
   "items": [
+    {
+      "id": "post_71402c775b4f",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-14",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Disappearing White Christmas",
+          "url": "https://www.adriankrebs.ch/blog/white-christmas",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Memory safe C and C++, checked at compile time",
+          "url": "https://safe-c-project.github.io/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Apple's password reset is offline with error 503",
+          "url": "https://iforgot.apple.com/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+          "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+          "source": "Hacker News"
+        },
+        {
+          "title": "First Steps on a New Server",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+          "source": "Hacker News"
+        },
+        {
+          "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 10 signals from 1 source in the last 24 hours. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Disappearing White Christmas — 1 source, importance 0.33, on the engineering beat.",
+            "Memory safe C and C++, checked at compile time — 1 source, importance 0.33, on the engineering beat.",
+            "Apple's password reset is offline with error 503 — 1 source, importance 0.32, on the engineering beat.",
+            "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection — 1 source, importance 0.32, on the engineering beat.",
+            "First Steps on a New Server — 1 source, importance 0.31, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Disappearing White Christmas",
+              "url": "https://www.adriankrebs.ch/blog/white-christmas",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Memory safe C and C++, checked at compile time",
+              "url": "https://safe-c-project.github.io/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Apple's password reset is offline with error 503",
+              "url": "https://iforgot.apple.com/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+              "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+              "source": "Hacker News"
+            },
+            {
+              "title": "First Steps on a New Server",
+              "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
+              "source": "Hacker News"
+            },
+            {
+              "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+              "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-14",
+      "createdAt": "2026-12-14T04:33:04.118Z",
+      "publishedAt": "2026-12-14T04:33:04.120Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f382043790c0",
       "type": "signal",
@@ -7802,60 +7908,6 @@
       "digestDate": "2026-11-26",
       "createdAt": "2026-11-26T22:32:31.943Z",
       "publishedAt": "2026-11-26T22:32:31.944Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_80b4e9c48fcd",
-      "type": "signal",
-      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-          "url": "https://arxiv.org/abs/2611.34930v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “A gene informed benchmark for BioScoring of pathology foundation models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "A gene informed benchmark for BioScoring of pathology foundation models",
-              "url": "https://arxiv.org/abs/2611.34930v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_5f45e5109c42",
-      "createdAt": "2026-11-26T15:00:59.080Z",
-      "publishedAt": "2026-11-26T15:00:59.080Z",
       "autoPublished": true
     }
   ]
