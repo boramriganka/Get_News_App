@@ -1,6 +1,170 @@
 {
-  "updatedAt": "2026-12-17T19:41:02.728Z",
+  "updatedAt": "2026-12-17T23:32:39.657Z",
   "items": [
+    {
+      "id": "post_40fbd3c1cfe4",
+      "type": "signal",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+          "url": "https://arxiv.org/abs/2612.27115v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+              "url": "https://arxiv.org/abs/2612.27115v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_dd1edc6f4ff2",
+      "createdAt": "2026-12-17T23:32:39.657Z",
+      "publishedAt": "2026-12-17T23:32:39.657Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_6b6575fa96e8",
+      "type": "signal",
+      "title": "Feature Selection for Trajectory Inference",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Feature Selection for Trajectory Inference",
+          "url": "https://arxiv.org/abs/2612.27113v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Feature Selection for Trajectory Inference”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Feature Selection for Trajectory Inference",
+              "url": "https://arxiv.org/abs/2612.27113v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bcb0c31b1ec3",
+      "createdAt": "2026-12-17T23:32:39.657Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"election\" — claims like this need human verification"
+      ]
+    },
+    {
+      "id": "post_127f48adaba1",
+      "type": "signal",
+      "title": "TypeScript TypeScript 7.1.2",
+      "dek": "Signal note · 1 source · importance 0.98 · generated draft",
+      "sources": [
+        {
+          "title": "TypeScript TypeScript 7.1.2",
+          "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+          "source": "TypeScript releases"
+        }
+      ],
+      "tags": [
+        "typescript",
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "TypeScript releases published “TypeScript TypeScript 7.1.2”. The radar grouped this as a single-source story from TypeScript releases on the TypeScript, JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first.",
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "TypeScript TypeScript 7.1.2",
+              "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+              "source": "TypeScript releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_d67e8087cacd",
+      "createdAt": "2026-12-17T23:32:39.654Z",
+      "publishedAt": "2026-12-17T23:32:39.655Z",
+      "autoPublished": true
+    },
     {
       "id": "post_c5c9109a05fa",
       "type": "signal",
@@ -7652,192 +7816,6 @@
       "digestDate": "2026-11-29",
       "createdAt": "2026-11-29T21:26:02.173Z",
       "publishedAt": "2026-11-29T21:26:02.174Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_23044fb0b5da",
-      "type": "signal",
-      "title": "Google account banned due to Gemini usage",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Google account banned due to Gemini usage",
-          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Google account banned due to Gemini usage",
-          "url": "https://news.ycombinator.com/item?id=50687973",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Google account banned due to Gemini usage”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (371 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Google account banned due to Gemini usage",
-              "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Google account banned due to Gemini usage",
-              "url": "https://news.ycombinator.com/item?id=50687973",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e990b0b6bd07",
-      "createdAt": "2026-11-29T17:42:20.636Z",
-      "publishedAt": "2026-11-29T17:42:20.636Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_4708a3884c60",
-      "type": "signal",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "url": "https://news.ycombinator.com/item?id=50686688",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (399 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-              "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-              "url": "https://news.ycombinator.com/item?id=50686688",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ee55de1cd093",
-      "createdAt": "2026-11-29T17:42:20.636Z",
-      "publishedAt": "2026-11-29T17:42:20.636Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ad0aa6ff67a6",
-      "type": "signal",
-      "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-          "url": "https://www.clawdtime.com/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-          "url": "https://news.ycombinator.com/item?id=50670940",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (8 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-              "url": "https://www.clawdtime.com/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
-              "url": "https://news.ycombinator.com/item?id=50670940",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2d9e56df27a4",
-      "createdAt": "2026-11-29T17:42:20.630Z",
-      "publishedAt": "2026-11-29T17:42:20.631Z",
       "autoPublished": true
     }
   ]
