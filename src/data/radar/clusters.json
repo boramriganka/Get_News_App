@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:27:01.813Z",
+  "updatedAt": "2026-12-18T23:53:46.716Z",
   "items": [
     {
       "id": "clu_d67e8087cacd",
@@ -80,7 +80,7 @@
       ],
       "size": 2,
       "importance": 0.93,
-      "novelty": 0.63,
+      "novelty": 0.91,
       "firstSeenAt": "2026-12-17T00:00:00.000Z",
       "latestAt": "2026-12-17T18:33:57Z"
     },
@@ -100,7 +100,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.88,
+      "novelty": 0.91,
       "firstSeenAt": "2026-12-16T17:31:44.000Z",
       "latestAt": "2026-12-16T17:31:44.000Z"
     },
@@ -140,7 +140,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.85,
+      "novelty": 0.86,
       "firstSeenAt": "2026-12-17T18:58:00.000Z",
       "latestAt": "2026-12-17T18:58:00.000Z"
     },
@@ -383,7 +383,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-17T02:17:16.000Z",
       "latestAt": "2026-12-17T02:17:16.000Z"
     },
@@ -868,28 +868,6 @@
       "latestAt": "2026-12-17T12:57:20.000Z"
     },
     {
-      "id": "clu_44645d80aec7",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
-      "leadId": "sig_bb94de0eda02",
-      "memberIds": [
-        "sig_bb94de0eda02",
-        "sig_46a107ca0988",
-        "sig_2c11aa75d632"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "vercel-blog",
-        "hn"
-      ],
-      "size": 3,
-      "importance": 0.74,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-12-16T00:00:00.000Z",
-      "latestAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
       "id": "clu_cbde1189a72d",
       "title": "Timelines and audit logs for Vercel Alerts",
       "leadId": "sig_de60d15ce035",
@@ -904,7 +882,26 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.88,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-18T00:00:00.000Z",
+      "latestAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "clu_455077034f7c",
+      "title": "Gemini Helium now available on AI Gateway",
+      "leadId": "sig_2c11aa75d632",
+      "memberIds": [
+        "sig_2c11aa75d632"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.74,
+      "novelty": 0.63,
       "firstSeenAt": "2026-12-18T00:00:00.000Z",
       "latestAt": "2026-12-18T00:00:00.000Z"
     },
@@ -923,7 +920,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.6,
+      "novelty": 0.89,
       "firstSeenAt": "2026-12-17T00:00:00.000Z",
       "latestAt": "2026-12-17T00:00:00.000Z"
     },
@@ -961,7 +958,7 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-16T08:00:00.000Z",
       "latestAt": "2026-12-16T08:00:00.000Z"
     },
@@ -980,66 +977,9 @@
       ],
       "size": 1,
       "importance": 0.74,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T07:00:00.000Z",
       "latestAt": "2026-12-16T07:00:00.000Z"
-    },
-    {
-      "id": "clu_a3811abfcf72",
-      "title": "Patching the Linux kernel for 99% faster build cache initialization",
-      "leadId": "sig_7c6573d28c5f",
-      "memberIds": [
-        "sig_7c6573d28c5f"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-16T03:02:00.000Z",
-      "latestAt": "2026-12-16T03:02:00.000Z"
-    },
-    {
-      "id": "clu_09bc25492496",
-      "title": "You can now sign in to Vercel with your Claude account",
-      "leadId": "sig_63466e8a4f6d",
-      "memberIds": [
-        "sig_63466e8a4f6d"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-12-16T00:00:00.000Z",
-      "latestAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "clu_1d9cb10ad0b1",
-      "title": "Raven 1 now available on AI Gateway for free",
-      "leadId": "sig_a6fe0740536a",
-      "memberIds": [
-        "sig_a6fe0740536a"
-      ],
-      "tags": [
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.74,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-12-16T00:00:00.000Z",
-      "latestAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "clu_dd6b3a8da256",
@@ -1189,7 +1129,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-17T18:54:10.000Z",
       "latestAt": "2026-12-17T18:54:10.000Z"
     },
@@ -1246,7 +1186,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-17T18:52:19.000Z",
       "latestAt": "2026-12-17T18:52:19.000Z"
     },
@@ -1455,7 +1395,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-17T01:47:11.000Z",
       "latestAt": "2026-12-17T01:47:11.000Z"
     },
@@ -1683,7 +1623,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T18:59:00.000Z",
       "latestAt": "2026-12-16T18:59:00.000Z"
     },
@@ -1816,7 +1756,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T18:10:43.000Z",
       "latestAt": "2026-12-16T18:10:43.000Z"
     },
@@ -1835,7 +1775,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-16T18:08:02.000Z",
       "latestAt": "2026-12-16T18:08:02.000Z"
     },
@@ -1892,9 +1832,28 @@
       ],
       "size": 1,
       "importance": 0.67,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-16T23:28:40Z",
       "latestAt": "2026-12-16T23:28:40Z"
+    },
+    {
+      "id": "clu_3d7219bfd44e",
+      "title": "Gemini Helium",
+      "leadId": "sig_fb9ba942e81c",
+      "memberIds": [
+        "sig_fb9ba942e81c"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.66,
+      "novelty": 0.6,
+      "firstSeenAt": "2026-12-18T16:33:12Z",
+      "latestAt": "2026-12-18T16:33:12Z"
     },
     {
       "id": "clu_2086892a524b",
@@ -1930,47 +1889,9 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.67,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T16:03:28Z",
       "latestAt": "2026-12-16T16:03:28Z"
-    },
-    {
-      "id": "clu_df9b66eb4f6a",
-      "title": "Gemini Decision 2",
-      "leadId": "sig_e04ac360ed23",
-      "memberIds": [
-        "sig_e04ac360ed23"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.66,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-15T22:07:20Z",
-      "latestAt": "2026-12-15T22:07:20Z"
-    },
-    {
-      "id": "clu_3d7219bfd44e",
-      "title": "Gemini Helium",
-      "leadId": "sig_fb9ba942e81c",
-      "memberIds": [
-        "sig_fb9ba942e81c"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.65,
-      "novelty": 0.6,
-      "firstSeenAt": "2026-12-18T16:33:12Z",
-      "latestAt": "2026-12-18T16:33:12Z"
     },
     {
       "id": "clu_ff10286558c5",
@@ -2011,6 +1932,25 @@
       "latestAt": "2026-12-17T16:45:43Z"
     },
     {
+      "id": "clu_17c06baebb9b",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "leadId": "sig_46a107ca0988",
+      "memberIds": [
+        "sig_46a107ca0988"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.65,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-16T20:07:25Z",
+      "latestAt": "2026-12-16T20:07:25Z"
+    },
+    {
       "id": "clu_9a0574c396fc",
       "title": "Adding custom CodeQL queries to Code Scanning",
       "leadId": "sig_73873f474fc5",
@@ -2049,6 +1989,25 @@
       "latestAt": "2026-12-18T08:44:07Z"
     },
     {
+      "id": "clu_82b670a5e0b1",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "leadId": "sig_4dd9438ca941",
+      "memberIds": [
+        "sig_4dd9438ca941"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.82,
+      "firstSeenAt": "2026-12-18T19:57:18Z",
+      "latestAt": "2026-12-18T19:57:18Z"
+    },
+    {
       "id": "clu_87488a34867a",
       "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
       "leadId": "sig_c2d84007833d",
@@ -2063,28 +2022,28 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-16T19:15:05Z",
       "latestAt": "2026-12-16T19:15:05Z"
     },
     {
-      "id": "clu_97d358306a2f",
-      "title": "Way faster lossless compression with LLMs",
-      "leadId": "sig_1137d186a2f0",
+      "id": "clu_fd8f3ebfc619",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "leadId": "sig_54092eafef1c",
       "memberIds": [
-        "sig_1137d186a2f0"
+        "sig_54092eafef1c"
       ],
       "tags": [
-        "llm"
+        "ai-papers"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.63,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-16T01:42:12Z",
-      "latestAt": "2026-12-16T01:42:12Z"
+      "importance": 0.62,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-12-18T18:04:36Z",
+      "latestAt": "2026-12-18T18:04:36Z"
     },
     {
       "id": "clu_4d89bf3cf606",
@@ -2101,28 +2060,9 @@
       ],
       "size": 1,
       "importance": 0.61,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T17:40:07Z",
       "latestAt": "2026-12-16T17:40:07Z"
-    },
-    {
-      "id": "clu_fd8f3ebfc619",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "leadId": "sig_54092eafef1c",
-      "memberIds": [
-        "sig_54092eafef1c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 0.8,
-      "firstSeenAt": "2026-12-18T18:04:36Z",
-      "latestAt": "2026-12-18T18:04:36Z"
     },
     {
       "id": "clu_d9c3806ec7df",
@@ -2158,7 +2098,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T04:35:52Z",
       "latestAt": "2026-12-16T04:35:52Z"
     },
@@ -2182,23 +2122,38 @@
       "latestAt": "2026-12-17T16:40:27Z"
     },
     {
-      "id": "clu_07f33ab25d8f",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "leadId": "sig_a20a939e35b4",
+      "id": "clu_68d8fdd30480",
+      "title": "Holiday bundle: $10 for Pro and Token Pass",
+      "leadId": "sig_6b7b0dce4066",
       "memberIds": [
-        "sig_a20a939e35b4"
+        "sig_6b7b0dce4066"
       ],
-      "tags": [
-        "dev-productivity"
-      ],
+      "tags": [],
       "sources": [
-        "hn"
+        "vercel-blog"
       ],
       "size": 1,
-      "importance": 0.57,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-16T00:26:59Z",
-      "latestAt": "2026-12-16T00:26:59Z"
+      "importance": 0.43,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-12-18T21:35:00.000Z",
+      "latestAt": "2026-12-18T21:35:00.000Z"
+    },
+    {
+      "id": "clu_f0c8b1612761",
+      "title": "Token Pass now starts at $5 for up to $100 in tokens",
+      "leadId": "sig_a82b18da178f",
+      "memberIds": [
+        "sig_a82b18da178f"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-18T21:30:00.000Z",
+      "latestAt": "2026-12-18T21:30:00.000Z"
     },
     {
       "id": "clu_2db0de4efec5",
@@ -2213,7 +2168,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.57,
+      "novelty": 0.63,
       "firstSeenAt": "2026-12-18T00:00:00.000Z",
       "latestAt": "2026-12-18T00:00:00.000Z"
     },
@@ -2233,6 +2188,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-12-18T00:00:00.000Z",
       "latestAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "clu_d4f5b7761e63",
+      "title": "Vercel Cron Jobs will migrate to Schedules",
+      "leadId": "sig_74ea8e6f6983",
+      "memberIds": [
+        "sig_74ea8e6f6983"
+      ],
+      "tags": [],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.43,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-17T21:50:00.000Z",
+      "latestAt": "2026-12-17T21:50:00.000Z"
     },
     {
       "id": "clu_82f90c1a736c",
@@ -2264,7 +2236,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.63,
+      "novelty": 0.78,
       "firstSeenAt": "2026-12-17T17:00:00.000Z",
       "latestAt": "2026-12-17T17:00:00.000Z"
     },
@@ -2281,7 +2253,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.75,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-16T12:33:00.000Z",
       "latestAt": "2026-12-16T12:33:00.000Z"
     },
@@ -2303,72 +2275,21 @@
       "latestAt": "2026-12-16T07:00:00.000Z"
     },
     {
-      "id": "clu_8255fea08b54",
-      "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
-      "leadId": "sig_fc4c597fae65",
+      "id": "clu_b6357a1ae634",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "leadId": "sig_4a96f2ab217a",
       "memberIds": [
-        "sig_fc4c597fae65"
+        "sig_4a96f2ab217a"
       ],
       "tags": [],
       "sources": [
-        "vercel-blog"
+        "hn"
       ],
       "size": 1,
-      "importance": 0.43,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-12-16T00:00:00.000Z",
-      "latestAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "clu_23b27dbf3137",
-      "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
-      "leadId": "sig_e8399ea0b1e3",
-      "memberIds": [
-        "sig_e8399ea0b1e3"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-16T00:00:00.000Z",
-      "latestAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "clu_bf15ae01f08c",
-      "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
-      "leadId": "sig_5c739b7dc501",
-      "memberIds": [
-        "sig_5c739b7dc501"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-16T00:00:00.000Z",
-      "latestAt": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "clu_721fbd48d556",
-      "title": "How we make Vercel Flags fast",
-      "leadId": "sig_483400dde290",
-      "memberIds": [
-        "sig_483400dde290"
-      ],
-      "tags": [],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.43,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-15T22:05:00.000Z",
-      "latestAt": "2026-12-15T22:05:00.000Z"
+      "importance": 0.36,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-12-18T18:06:01Z",
+      "latestAt": "2026-12-18T18:06:01Z"
     },
     {
       "id": "clu_6ced0ee8d5f0",
@@ -2525,21 +2446,21 @@
       "latestAt": "2026-12-16T18:58:40Z"
     },
     {
-      "id": "clu_90dea673cf20",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "leadId": "sig_99279744a8b4",
+      "id": "clu_b7bdc5f4816e",
+      "title": "Anthropic's Rattle Language",
+      "leadId": "sig_5a77f8cdd42c",
       "memberIds": [
-        "sig_99279744a8b4"
+        "sig_5a77f8cdd42c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-16T00:36:57Z",
-      "latestAt": "2026-12-16T00:36:57Z"
+      "importance": 0.35,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-12-18T16:15:01Z",
+      "latestAt": "2026-12-18T16:15:01Z"
     },
     {
       "id": "clu_3d9a842d1d87",
@@ -2606,7 +2527,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-12-18T04:55:30Z",
       "latestAt": "2026-12-18T04:55:30Z"
     },
@@ -2623,7 +2544,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-17T20:30:57Z",
       "latestAt": "2026-12-17T20:30:57Z"
     },
@@ -2640,7 +2561,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-12-17T17:43:42Z",
       "latestAt": "2026-12-17T17:43:42Z"
     },
@@ -2657,7 +2578,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.85,
+      "novelty": 0.88,
       "firstSeenAt": "2026-12-17T14:24:41Z",
       "latestAt": "2026-12-17T14:24:41Z"
     },
@@ -2691,7 +2612,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-12-17T00:04:32Z",
       "latestAt": "2026-12-17T00:04:32Z"
     },
@@ -2725,7 +2646,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-16T16:23:17Z",
       "latestAt": "2026-12-16T16:23:17Z"
     },
@@ -2745,40 +2666,6 @@
       "novelty": 0.85,
       "firstSeenAt": "2026-12-16T16:22:03Z",
       "latestAt": "2026-12-16T16:22:03Z"
-    },
-    {
-      "id": "clu_b6357a1ae634",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "leadId": "sig_4a96f2ab217a",
-      "memberIds": [
-        "sig_4a96f2ab217a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-12-18T18:06:01Z",
-      "latestAt": "2026-12-18T18:06:01Z"
-    },
-    {
-      "id": "clu_b7bdc5f4816e",
-      "title": "Anthropic's Rattle Language",
-      "leadId": "sig_5a77f8cdd42c",
-      "memberIds": [
-        "sig_5a77f8cdd42c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-12-18T16:15:01Z",
-      "latestAt": "2026-12-18T16:15:01Z"
     },
     {
       "id": "clu_00c05cf703dc",
@@ -2810,7 +2697,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-17T20:44:55Z",
       "latestAt": "2026-12-17T20:44:55Z"
     },
@@ -2929,7 +2816,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-16T15:54:59Z",
       "latestAt": "2026-12-16T15:54:59Z"
     },
@@ -2997,26 +2884,60 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T03:26:39Z",
       "latestAt": "2026-12-16T03:26:39Z"
     },
     {
-      "id": "clu_338f41b51cb5",
-      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-      "leadId": "sig_dd4f3b58134a",
+      "id": "clu_1e5c41a83539",
+      "title": "Muse Glimmer 1.5",
+      "leadId": "sig_c0c7f0abf1ca",
       "memberIds": [
-        "sig_dd4f3b58134a"
+        "sig_c0c7f0abf1ca"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
+      "importance": 0.33,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-12-18T21:24:54Z",
+      "latestAt": "2026-12-18T21:24:54Z"
+    },
+    {
+      "id": "clu_43e9388e0672",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "leadId": "sig_92642746f4c0",
+      "memberIds": [
+        "sig_92642746f4c0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-18T18:20:59Z",
+      "latestAt": "2026-12-18T18:20:59Z"
+    },
+    {
+      "id": "clu_6786be22442d",
+      "title": "The Future of Libjpeg-Turbo",
+      "leadId": "sig_7dff58e606bf",
+      "memberIds": [
+        "sig_7dff58e606bf"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.33,
       "novelty": 1,
-      "firstSeenAt": "2026-12-15T20:48:44Z",
-      "latestAt": "2026-12-15T20:48:44Z"
+      "firstSeenAt": "2026-12-18T14:18:32Z",
+      "latestAt": "2026-12-18T14:18:32Z"
     },
     {
       "id": "clu_1d57281994d5",
@@ -3048,7 +2969,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.8,
+      "novelty": 0.85,
       "firstSeenAt": "2026-12-18T12:25:18Z",
       "latestAt": "2026-12-18T12:25:18Z"
     },
@@ -3206,28 +3127,11 @@
       "latestAt": "2026-12-16T12:02:30Z"
     },
     {
-      "id": "clu_a20c69a5f5b0",
-      "title": "AI was cheap until we couldn't work without it",
-      "leadId": "sig_2a27334f1cea",
+      "id": "clu_bd8912de9543",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "leadId": "sig_7ed6d7f30860",
       "memberIds": [
-        "sig_2a27334f1cea"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-15T21:57:34Z",
-      "latestAt": "2026-12-15T21:57:34Z"
-    },
-    {
-      "id": "clu_43e9388e0672",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "leadId": "sig_92642746f4c0",
-      "memberIds": [
-        "sig_92642746f4c0"
+        "sig_7ed6d7f30860"
       ],
       "tags": [],
       "sources": [
@@ -3235,16 +3139,50 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-18T18:20:59Z",
-      "latestAt": "2026-12-18T18:20:59Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-12-18T21:27:37Z",
+      "latestAt": "2026-12-18T21:27:37Z"
     },
     {
-      "id": "clu_6786be22442d",
-      "title": "The Future of Libjpeg-Turbo",
-      "leadId": "sig_7dff58e606bf",
+      "id": "clu_b4d628443514",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "leadId": "sig_c226ed6d151d",
       "memberIds": [
-        "sig_7dff58e606bf"
+        "sig_c226ed6d151d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-12-18T20:56:56Z",
+      "latestAt": "2026-12-18T20:56:56Z"
+    },
+    {
+      "id": "clu_118f8192f5fe",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "leadId": "sig_a9046309e32d",
+      "memberIds": [
+        "sig_a9046309e32d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-18T20:50:26Z",
+      "latestAt": "2026-12-18T20:50:26Z"
+    },
+    {
+      "id": "clu_a4fa4c904ca2",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "leadId": "sig_51ee449fa4ff",
+      "memberIds": [
+        "sig_51ee449fa4ff"
       ],
       "tags": [],
       "sources": [
@@ -3253,8 +3191,42 @@
       "size": 1,
       "importance": 0.32,
       "novelty": 1,
-      "firstSeenAt": "2026-12-18T14:18:32Z",
-      "latestAt": "2026-12-18T14:18:32Z"
+      "firstSeenAt": "2026-12-18T18:48:12Z",
+      "latestAt": "2026-12-18T18:48:12Z"
+    },
+    {
+      "id": "clu_da9386f26c37",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "leadId": "sig_fddb1fea5de4",
+      "memberIds": [
+        "sig_fddb1fea5de4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-18T16:59:32Z",
+      "latestAt": "2026-12-18T16:59:32Z"
+    },
+    {
+      "id": "clu_12ddc7513ac2",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "leadId": "sig_2955448204d9",
+      "memberIds": [
+        "sig_2955448204d9"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-18T14:57:47Z",
+      "latestAt": "2026-12-18T14:57:47Z"
     },
     {
       "id": "clu_9d11c1dd6b11",
@@ -3405,7 +3377,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-17T10:19:50Z",
       "latestAt": "2026-12-17T10:19:50Z"
     },
@@ -3439,7 +3411,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-12-16T20:31:53Z",
       "latestAt": "2026-12-16T20:31:53Z"
     },
@@ -3473,50 +3445,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-16T16:24:50Z",
       "latestAt": "2026-12-16T16:24:50Z"
     },
     {
-      "id": "clu_d94e3a52e463",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "leadId": "sig_1f7f07bd1467",
+      "id": "clu_1a921f3a0854",
+      "title": "Immich v4.0",
+      "leadId": "sig_0f49f6b62704",
       "memberIds": [
-        "sig_1f7f07bd1467"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-16T00:03:43Z",
-      "latestAt": "2026-12-16T00:03:43Z"
-    },
-    {
-      "id": "clu_c2a92052d440",
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "leadId": "sig_7ee7c86e8640",
-      "memberIds": [
-        "sig_7ee7c86e8640"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-15T21:02:43Z",
-      "latestAt": "2026-12-15T21:02:43Z"
-    },
-    {
-      "id": "clu_a4fa4c904ca2",
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "leadId": "sig_51ee449fa4ff",
-      "memberIds": [
-        "sig_51ee449fa4ff"
+        "sig_0f49f6b62704"
       ],
       "tags": [],
       "sources": [
@@ -3525,15 +3463,15 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-12-18T18:48:12Z",
-      "latestAt": "2026-12-18T18:48:12Z"
+      "firstSeenAt": "2026-12-18T21:51:46Z",
+      "latestAt": "2026-12-18T21:51:46Z"
     },
     {
-      "id": "clu_12ddc7513ac2",
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "leadId": "sig_2955448204d9",
+      "id": "clu_1ebd581522a8",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "leadId": "sig_6add1454250a",
       "memberIds": [
-        "sig_2955448204d9"
+        "sig_6add1454250a"
       ],
       "tags": [],
       "sources": [
@@ -3541,9 +3479,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-12-18T14:57:47Z",
-      "latestAt": "2026-12-18T14:57:47Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-18T21:47:17Z",
+      "latestAt": "2026-12-18T21:47:17Z"
+    },
+    {
+      "id": "clu_a2dfd52e92e3",
+      "title": "Bongo Cat",
+      "leadId": "sig_5e39732661eb",
+      "memberIds": [
+        "sig_5e39732661eb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-18T20:06:49Z",
+      "latestAt": "2026-12-18T20:06:49Z"
     },
     {
       "id": "clu_14fd4dcfef6c",
@@ -3714,6 +3669,40 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-12-18T18:16:57Z",
       "latestAt": "2026-12-18T18:16:57Z"
+    },
+    {
+      "id": "clu_d66b214a1144",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "leadId": "sig_1834eeeb5a5b",
+      "memberIds": [
+        "sig_1834eeeb5a5b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-18T16:48:29Z",
+      "latestAt": "2026-12-18T16:48:29Z"
+    },
+    {
+      "id": "clu_91ab53853c2c",
+      "title": "Ask HN: Intentional Typos on HN?",
+      "leadId": "sig_ad67aa4b8280",
+      "memberIds": [
+        "sig_ad67aa4b8280"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-18T16:31:04Z",
+      "latestAt": "2026-12-18T16:31:04Z"
     },
     {
       "id": "clu_4ee269f5bd7b",
@@ -3983,7 +3972,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-12-16T11:02:32Z",
       "latestAt": "2026-12-16T11:02:32Z"
     },
@@ -4037,6 +4026,23 @@
       "novelty": 0.88,
       "firstSeenAt": "2026-12-16T04:43:43Z",
       "latestAt": "2026-12-16T04:43:43Z"
+    },
+    {
+      "id": "clu_a02278d6c04a",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "leadId": "sig_0aac0c93d4c4",
+      "memberIds": [
+        "sig_0aac0c93d4c4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.71,
+      "firstSeenAt": "2026-12-18T23:17:24Z",
+      "latestAt": "2026-12-18T23:17:24Z"
     },
     {
       "id": "clu_01e294ff08a2",
@@ -4209,11 +4215,11 @@
       "latestAt": "2026-12-16T16:05:36Z"
     },
     {
-      "id": "clu_d66b214a1144",
-      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-      "leadId": "sig_1834eeeb5a5b",
+      "id": "clu_9c57445e66e6",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "leadId": "sig_147a343cc3cb",
       "memberIds": [
-        "sig_1834eeeb5a5b"
+        "sig_147a343cc3cb"
       ],
       "tags": [],
       "sources": [
@@ -4221,9 +4227,9 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-12-18T16:48:29Z",
-      "latestAt": "2026-12-18T16:48:29Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-12-18T20:51:03Z",
+      "latestAt": "2026-12-18T20:51:03Z"
     },
     {
       "id": "clu_329a86dc45c1",
@@ -4328,40 +4334,6 @@
       "latestAt": "2026-12-16T14:11:47Z"
     },
     {
-      "id": "clu_ff3df3911bf3",
-      "title": "Statement on Blacklight Findings",
-      "leadId": "sig_921024d77d80",
-      "memberIds": [
-        "sig_921024d77d80"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-15T21:21:36Z",
-      "latestAt": "2026-12-15T21:21:36Z"
-    },
-    {
-      "id": "clu_d840540ae483",
-      "title": "Cornell-born detector that sees atoms now on the market",
-      "leadId": "sig_7d28291dadfd",
-      "memberIds": [
-        "sig_7d28291dadfd"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-15T20:34:56Z",
-      "latestAt": "2026-12-15T20:34:56Z"
-    },
-    {
       "id": "clu_34236d60a1d6",
       "title": "What Should Students of Machine Learning Still Learn?",
       "leadId": "sig_5dc4fb0b6588",
@@ -4413,6 +4385,40 @@
       "latestAt": "2026-12-18T07:13:02Z"
     },
     {
+      "id": "clu_5ab945866421",
+      "title": "Once a year, millions of marine worms rise from American Samoa's reefs",
+      "leadId": "sig_63afe8cfce5c",
+      "memberIds": [
+        "sig_63afe8cfce5c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-17T07:04:24Z",
+      "latestAt": "2026-12-17T07:04:24Z"
+    },
+    {
+      "id": "clu_c3807e408c45",
+      "title": "Solution for Noita's eye messages puzzle",
+      "leadId": "sig_a06d17ec0335",
+      "memberIds": [
+        "sig_a06d17ec0335"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-16T13:52:53Z",
+      "latestAt": "2026-12-16T13:52:53Z"
+    },
+    {
       "id": "clu_7a10afea8fb0",
       "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
       "leadId": "sig_4cc5723b648c",
@@ -4428,6 +4434,23 @@
       "novelty": 0.87,
       "firstSeenAt": "2026-12-16T08:57:42Z",
       "latestAt": "2026-12-16T08:57:42Z"
+    },
+    {
+      "id": "clu_871dc9199952",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "leadId": "sig_82d8145ebaed",
+      "memberIds": [
+        "sig_82d8145ebaed"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.24,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-18T23:14:46Z",
+      "latestAt": "2026-12-18T23:14:46Z"
     },
     {
       "id": "clu_87296a65b78b",
