@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:28:57.704Z",
+  "updatedAt": "2026-12-18T02:43:56.346Z",
   "items": [
     {
       "id": "clu_d67e8087cacd",
@@ -83,6 +83,49 @@
       "latestAt": "2026-12-15T08:00:00.000Z"
     },
     {
+      "id": "clu_a2623523ed27",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "leadId": "sig_91706a6749a5",
+      "memberIds": [
+        "sig_91706a6749a5"
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "llm"
+      ],
+      "sources": [
+        "github-eng"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.79,
+      "firstSeenAt": "2026-12-17T23:34:10.000Z",
+      "latestAt": "2026-12-17T23:34:10.000Z"
+    },
+    {
+      "id": "clu_2dd21e3763d3",
+      "title": "Mistral 5 Flash and Nano now available on AI Gateway",
+      "leadId": "sig_2cae90083547",
+      "memberIds": [
+        "sig_2cae90083547",
+        "sig_329aa057841b"
+      ],
+      "tags": [
+        "llm",
+        "ai-papers"
+      ],
+      "sources": [
+        "vercel-blog",
+        "hn"
+      ],
+      "size": 2,
+      "importance": 0.93,
+      "novelty": 0.63,
+      "firstSeenAt": "2026-12-17T00:00:00.000Z",
+      "latestAt": "2026-12-17T18:33:57Z"
+    },
+    {
       "id": "clu_63002eb53c5e",
       "title": "How to use evals to make GitHub Copilot more effective",
       "leadId": "sig_43c0f01b1d2e",
@@ -142,6 +185,207 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-15T11:26:29.000Z",
       "latestAt": "2026-12-15T11:26:29.000Z"
+    },
+    {
+      "id": "clu_478c8d0c663d",
+      "title": "Query-Aware Truncation and Evidence Recall for Long Inputs",
+      "leadId": "sig_3d86af932a68",
+      "memberIds": [
+        "sig_3d86af932a68"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-17T03:08:21.000Z",
+      "latestAt": "2026-12-17T03:08:21.000Z"
+    },
+    {
+      "id": "clu_664d08215577",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "leadId": "sig_61d9c4a4e2a8",
+      "memberIds": [
+        "sig_61d9c4a4e2a8"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-17T03:07:24.000Z",
+      "latestAt": "2026-12-17T03:07:24.000Z"
+    },
+    {
+      "id": "clu_4df0bcb08f90",
+      "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+      "leadId": "sig_36367e969755",
+      "memberIds": [
+        "sig_36367e969755"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-12-17T03:04:01.000Z",
+      "latestAt": "2026-12-17T03:04:01.000Z"
+    },
+    {
+      "id": "clu_e9132f3abb99",
+      "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+      "leadId": "sig_ef6d119ac45e",
+      "memberIds": [
+        "sig_ef6d119ac45e"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-17T02:17:16.000Z",
+      "latestAt": "2026-12-17T02:17:16.000Z"
+    },
+    {
+      "id": "clu_1f6921de92c5",
+      "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+      "leadId": "sig_0f487d60602b",
+      "memberIds": [
+        "sig_0f487d60602b"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-17T02:17:09.000Z",
+      "latestAt": "2026-12-17T02:17:09.000Z"
+    },
+    {
+      "id": "clu_d5690348ea78",
+      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+      "leadId": "sig_45a5ad56bd6f",
+      "memberIds": [
+        "sig_45a5ad56bd6f"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-17T02:11:29.000Z",
+      "latestAt": "2026-12-17T02:11:29.000Z"
+    },
+    {
+      "id": "clu_3e77ec7bde4c",
+      "title": "Inference Scaling",
+      "leadId": "sig_c1b2becc37c5",
+      "memberIds": [
+        "sig_c1b2becc37c5"
+      ],
+      "tags": [
+        "ai-papers",
+        "performance",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-12-17T01:29:58.000Z",
+      "latestAt": "2026-12-17T01:29:58.000Z"
+    },
+    {
+      "id": "clu_4a5f690f036b",
+      "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+      "leadId": "sig_5cbaf91aecbc",
+      "memberIds": [
+        "sig_5cbaf91aecbc"
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-17T01:28:29.000Z",
+      "latestAt": "2026-12-17T01:28:29.000Z"
+    },
+    {
+      "id": "clu_6891de846273",
+      "title": "PreFira: Historical Prescaling for Subspace Optimization",
+      "leadId": "sig_6e63c462764d",
+      "memberIds": [
+        "sig_6e63c462764d"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-17T01:27:31.000Z",
+      "latestAt": "2026-12-17T01:27:31.000Z"
+    },
+    {
+      "id": "clu_0313a5ccd8c8",
+      "title": "SR Data Extraction Plugin: A Browser-Based Tool for AI-Assisted Data Extraction with Source Highlighting and Human Verification in Systematic Reviews",
+      "leadId": "sig_5972ef871be1",
+      "memberIds": [
+        "sig_5972ef871be1"
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.9,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-12-17T01:17:33.000Z",
+      "latestAt": "2026-12-17T01:17:33.000Z"
     },
     {
       "id": "clu_8d7b139bee98",
@@ -301,7 +545,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-16T18:10:35.000Z",
       "latestAt": "2026-12-16T18:10:35.000Z"
     },
@@ -484,7 +728,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T18:43:33.000Z",
       "latestAt": "2026-12-15T18:43:33.000Z"
     },
@@ -524,7 +768,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T18:37:40.000Z",
       "latestAt": "2026-12-15T18:37:40.000Z"
     },
@@ -604,7 +848,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-15T18:29:18.000Z",
       "latestAt": "2026-12-15T18:29:18.000Z"
     },
@@ -644,230 +888,9 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T18:20:46.000Z",
       "latestAt": "2026-12-15T18:20:46.000Z"
-    },
-    {
-      "id": "clu_09f65d0ec97a",
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-      "leadId": "sig_593d620b5ee3",
-      "memberIds": [
-        "sig_593d620b5ee3"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-14T18:59:36.000Z",
-      "latestAt": "2026-12-14T18:59:36.000Z"
-    },
-    {
-      "id": "clu_530a5d85f885",
-      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
-      "leadId": "sig_4fbb1373f18d",
-      "memberIds": [
-        "sig_4fbb1373f18d"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-12-14T18:59:16.000Z",
-      "latestAt": "2026-12-14T18:59:16.000Z"
-    },
-    {
-      "id": "clu_e9d3df8afaee",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "leadId": "sig_325c64c98b98",
-      "memberIds": [
-        "sig_325c64c98b98"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-14T18:59:05.000Z",
-      "latestAt": "2026-12-14T18:59:05.000Z"
-    },
-    {
-      "id": "clu_98f65026a758",
-      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-      "leadId": "sig_63deffd8d14c",
-      "memberIds": [
-        "sig_63deffd8d14c"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:57:58.000Z",
-      "latestAt": "2026-12-14T18:57:58.000Z"
-    },
-    {
-      "id": "clu_bd6a81ef7ef4",
-      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-      "leadId": "sig_ee35a1dbbb4a",
-      "memberIds": [
-        "sig_ee35a1dbbb4a"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:57:31.000Z",
-      "latestAt": "2026-12-14T18:57:31.000Z"
-    },
-    {
-      "id": "clu_61956b311472",
-      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-      "leadId": "sig_729a1f21c63f",
-      "memberIds": [
-        "sig_729a1f21c63f"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-14T18:57:06.000Z",
-      "latestAt": "2026-12-14T18:57:06.000Z"
-    },
-    {
-      "id": "clu_90f3847a7fb7",
-      "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
-      "leadId": "sig_b1b1225d41a2",
-      "memberIds": [
-        "sig_b1b1225d41a2"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-12-14T18:54:06.000Z",
-      "latestAt": "2026-12-14T18:54:06.000Z"
-    },
-    {
-      "id": "clu_e6f1ce300ec3",
-      "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
-      "leadId": "sig_8905eb62303c",
-      "memberIds": [
-        "sig_8905eb62303c"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-14T18:54:04.000Z",
-      "latestAt": "2026-12-14T18:54:04.000Z"
-    },
-    {
-      "id": "clu_e6d86d22a950",
-      "title": "Automated discovery of quantum-enhanced telescopes",
-      "leadId": "sig_8a20bff602ac",
-      "memberIds": [
-        "sig_8a20bff602ac"
-      ],
-      "tags": [
-        "ai-papers",
-        "web-platform"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:52:28.000Z",
-      "latestAt": "2026-12-14T18:52:28.000Z"
-    },
-    {
-      "id": "clu_11129fcad90c",
-      "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
-      "leadId": "sig_21b297f4cad9",
-      "memberIds": [
-        "sig_21b297f4cad9"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:40:46.000Z",
-      "latestAt": "2026-12-14T18:40:46.000Z"
-    },
-    {
-      "id": "clu_8b6ca53b6f73",
-      "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
-      "leadId": "sig_5a20bd9a5b69",
-      "memberIds": [
-        "sig_5a20bd9a5b69"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:31:53.000Z",
-      "latestAt": "2026-12-14T18:31:53.000Z"
     },
     {
       "id": "clu_c58dcc567187",
@@ -1003,7 +1026,7 @@
       ],
       "size": 3,
       "importance": 0.74,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T00:00:00.000Z",
       "latestAt": "2026-12-16T20:07:25Z"
     },
@@ -1160,6 +1183,291 @@
       "latestAt": "2026-12-15T00:00:00.000Z"
     },
     {
+      "id": "clu_36fc913dcf25",
+      "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+      "leadId": "sig_3699ee6d6c5e",
+      "memberIds": [
+        "sig_3699ee6d6c5e"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-12-17T03:11:31.000Z",
+      "latestAt": "2026-12-17T03:11:31.000Z"
+    },
+    {
+      "id": "clu_bec5b57f0ae9",
+      "title": "TerriFi: Territory Fields of the Earth",
+      "leadId": "sig_2d124613cacc",
+      "memberIds": [
+        "sig_2d124613cacc"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-17T02:55:00.000Z",
+      "latestAt": "2026-12-17T02:55:00.000Z"
+    },
+    {
+      "id": "clu_d6b3b5a640b4",
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "leadId": "sig_b097129bf583",
+      "memberIds": [
+        "sig_b097129bf583"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-17T02:39:56.000Z",
+      "latestAt": "2026-12-17T02:39:56.000Z"
+    },
+    {
+      "id": "clu_6ebb0ea26c7d",
+      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+      "leadId": "sig_11d41dadf957",
+      "memberIds": [
+        "sig_11d41dadf957"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-17T02:20:46.000Z",
+      "latestAt": "2026-12-17T02:20:46.000Z"
+    },
+    {
+      "id": "clu_ffb03aa55481",
+      "title": "Generalizing Multi-Modal Learning with Causal Complete Cause Discovery",
+      "leadId": "sig_dd0227a09d07",
+      "memberIds": [
+        "sig_dd0227a09d07"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-17T02:08:24.000Z",
+      "latestAt": "2026-12-17T02:08:24.000Z"
+    },
+    {
+      "id": "clu_0e51a717d937",
+      "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
+      "leadId": "sig_825c6f28b148",
+      "memberIds": [
+        "sig_825c6f28b148"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-12-17T01:56:48.000Z",
+      "latestAt": "2026-12-17T01:56:48.000Z"
+    },
+    {
+      "id": "clu_b6a91f9506f4",
+      "title": "Towards a Faster FPRAS for #CFG",
+      "leadId": "sig_a0770b1e3fdf",
+      "memberIds": [
+        "sig_a0770b1e3fdf"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-17T01:47:11.000Z",
+      "latestAt": "2026-12-17T01:47:11.000Z"
+    },
+    {
+      "id": "clu_adb62d50bf9d",
+      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+      "leadId": "sig_e1cd0964f805",
+      "memberIds": [
+        "sig_e1cd0964f805"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-17T01:36:40.000Z",
+      "latestAt": "2026-12-17T01:36:40.000Z"
+    },
+    {
+      "id": "clu_7dfc19ff4f4f",
+      "title": "SOLAR: Neural Operator Training with Solver Online Labeling and Replay",
+      "leadId": "sig_28decd9765d4",
+      "memberIds": [
+        "sig_28decd9765d4"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.81,
+      "firstSeenAt": "2026-12-17T01:32:26.000Z",
+      "latestAt": "2026-12-17T01:32:26.000Z"
+    },
+    {
+      "id": "clu_0598b59e9192",
+      "title": "Depth- and Rank-Selective Multilinear Transformation Layers for Compact CNNs",
+      "leadId": "sig_fee5b12349dd",
+      "memberIds": [
+        "sig_fee5b12349dd"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-17T01:30:34.000Z",
+      "latestAt": "2026-12-17T01:30:34.000Z"
+    },
+    {
+      "id": "clu_18e1f8cf5c62",
+      "title": "Why can SGD prefer flatter minima? A pedagogical toy model",
+      "leadId": "sig_cd201fea4108",
+      "memberIds": [
+        "sig_cd201fea4108"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-17T01:26:56.000Z",
+      "latestAt": "2026-12-17T01:26:56.000Z"
+    },
+    {
+      "id": "clu_e991fe5527a9",
+      "title": "The Jacobian Energy Deficit in Generative Modeling",
+      "leadId": "sig_69d0f1cd84fc",
+      "memberIds": [
+        "sig_69d0f1cd84fc"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-17T01:25:55.000Z",
+      "latestAt": "2026-12-17T01:25:55.000Z"
+    },
+    {
+      "id": "clu_a2543b13f248",
+      "title": "Joint Argument Identification and Causal Relation Classification for Discourse Causality Extraction",
+      "leadId": "sig_c3f03fefa86e",
+      "memberIds": [
+        "sig_c3f03fefa86e"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-12-17T01:20:28.000Z",
+      "latestAt": "2026-12-17T01:20:28.000Z"
+    },
+    {
+      "id": "clu_6bb855cf1478",
+      "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
+      "leadId": "sig_81af739ac2ce",
+      "memberIds": [
+        "sig_81af739ac2ce"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-17T01:20:19.000Z",
+      "latestAt": "2026-12-17T01:20:19.000Z"
+    },
+    {
+      "id": "clu_d464cda7e2d1",
+      "title": "Structured Brain-to-Image Decoding via Manifold Alignment",
+      "leadId": "sig_a28e1b8587ea",
+      "memberIds": [
+        "sig_a28e1b8587ea"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "arxiv-ai"
+      ],
+      "size": 1,
+      "importance": 0.7,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-12-17T01:19:19.000Z",
+      "latestAt": "2026-12-17T01:19:19.000Z"
+    },
+    {
       "id": "clu_198a20d47040",
       "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
       "leadId": "sig_b0ee64610039",
@@ -1269,7 +1577,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.85,
+      "novelty": 0.86,
       "firstSeenAt": "2026-12-16T18:58:06.000Z",
       "latestAt": "2026-12-16T18:58:06.000Z"
     },
@@ -1421,7 +1729,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.82,
+      "novelty": 0.89,
       "firstSeenAt": "2026-12-16T18:04:13.000Z",
       "latestAt": "2026-12-16T18:04:13.000Z"
     },
@@ -1459,7 +1767,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-15T18:58:43.000Z",
       "latestAt": "2026-12-15T18:58:43.000Z"
     },
@@ -1497,7 +1805,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-15T18:56:58.000Z",
       "latestAt": "2026-12-15T18:56:58.000Z"
     },
@@ -1635,234 +1943,6 @@
       "latestAt": "2026-12-15T18:19:22.000Z"
     },
     {
-      "id": "clu_6dce782d0ba2",
-      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
-      "leadId": "sig_8714ebeef886",
-      "memberIds": [
-        "sig_8714ebeef886"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-12-14T18:59:51.000Z",
-      "latestAt": "2026-12-14T18:59:51.000Z"
-    },
-    {
-      "id": "clu_4f1f25d55278",
-      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
-      "leadId": "sig_ad2bc77d5a1b",
-      "memberIds": [
-        "sig_ad2bc77d5a1b"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.96,
-      "firstSeenAt": "2026-12-14T18:59:41.000Z",
-      "latestAt": "2026-12-14T18:59:41.000Z"
-    },
-    {
-      "id": "clu_b5a478c0daff",
-      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-      "leadId": "sig_39683144d03e",
-      "memberIds": [
-        "sig_39683144d03e"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-14T18:59:13.000Z",
-      "latestAt": "2026-12-14T18:59:13.000Z"
-    },
-    {
-      "id": "clu_d8a9f4163a77",
-      "title": "The minimax regret of convex bandits on an interval",
-      "leadId": "sig_85963cf402e2",
-      "memberIds": [
-        "sig_85963cf402e2"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:56:14.000Z",
-      "latestAt": "2026-12-14T18:56:14.000Z"
-    },
-    {
-      "id": "clu_3a968518f906",
-      "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
-      "leadId": "sig_cd0295a408fd",
-      "memberIds": [
-        "sig_cd0295a408fd"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:52:48.000Z",
-      "latestAt": "2026-12-14T18:52:48.000Z"
-    },
-    {
-      "id": "clu_af73941006a0",
-      "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
-      "leadId": "sig_d0743fd500db",
-      "memberIds": [
-        "sig_d0743fd500db"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:52:09.000Z",
-      "latestAt": "2026-12-14T18:52:09.000Z"
-    },
-    {
-      "id": "clu_f531c0deaf8a",
-      "title": "Unified Weakly Modular Function Guarantees",
-      "leadId": "sig_cb001b96f120",
-      "memberIds": [
-        "sig_cb001b96f120"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-14T18:51:28.000Z",
-      "latestAt": "2026-12-14T18:51:28.000Z"
-    },
-    {
-      "id": "clu_656a7328cbf1",
-      "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
-      "leadId": "sig_95388dce2c10",
-      "memberIds": [
-        "sig_95388dce2c10"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:50:45.000Z",
-      "latestAt": "2026-12-14T18:50:45.000Z"
-    },
-    {
-      "id": "clu_cf1735793b91",
-      "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
-      "leadId": "sig_4d4ea67cf47c",
-      "memberIds": [
-        "sig_4d4ea67cf47c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:47:20.000Z",
-      "latestAt": "2026-12-14T18:47:20.000Z"
-    },
-    {
-      "id": "clu_12bdbd8ad47e",
-      "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
-      "leadId": "sig_fdf6e6c06f4d",
-      "memberIds": [
-        "sig_fdf6e6c06f4d"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:46:28.000Z",
-      "latestAt": "2026-12-14T18:46:28.000Z"
-    },
-    {
-      "id": "clu_1d2d72dd2c2b",
-      "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
-      "leadId": "sig_ed3c0ffa1fb1",
-      "memberIds": [
-        "sig_ed3c0ffa1fb1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:46:24.000Z",
-      "latestAt": "2026-12-14T18:46:24.000Z"
-    },
-    {
-      "id": "clu_6f728d81a739",
-      "title": "Mistral 5 Nano and Flash",
-      "leadId": "sig_329aa057841b",
-      "memberIds": [
-        "sig_329aa057841b"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.67,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-12-17T18:33:57Z",
-      "latestAt": "2026-12-17T18:33:57Z"
-    },
-    {
       "id": "clu_eaa176278253",
       "title": "I don't want your goddamn Claude output",
       "leadId": "sig_ae943c8f3d36",
@@ -1880,6 +1960,25 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-12-16T23:28:40Z",
       "latestAt": "2026-12-16T23:28:40Z"
+    },
+    {
+      "id": "clu_2086892a524b",
+      "title": "Claude Conjectures",
+      "leadId": "sig_98485e87b11c",
+      "memberIds": [
+        "sig_98485e87b11c"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.66,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-12-17T17:05:34Z",
+      "latestAt": "2026-12-17T17:05:34Z"
     },
     {
       "id": "clu_a03c82e42f28",
@@ -1958,25 +2057,6 @@
       "latestAt": "2026-12-15T14:53:47Z"
     },
     {
-      "id": "clu_2086892a524b",
-      "title": "Claude Conjectures",
-      "leadId": "sig_98485e87b11c",
-      "memberIds": [
-        "sig_98485e87b11c"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.65,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-12-17T17:05:34Z",
-      "latestAt": "2026-12-17T17:05:34Z"
-    },
-    {
       "id": "clu_22af89f19555",
       "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
       "leadId": "sig_773bfe3304b7",
@@ -2048,7 +2128,7 @@
       ],
       "size": 1,
       "importance": 0.63,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-16T01:42:12Z",
       "latestAt": "2026-12-16T01:42:12Z"
     },
@@ -2067,7 +2147,7 @@
       ],
       "size": 1,
       "importance": 0.62,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T15:13:59Z",
       "latestAt": "2026-12-15T15:13:59Z"
     },
@@ -2124,7 +2204,7 @@
       ],
       "size": 1,
       "importance": 0.6,
-      "novelty": 0.86,
+      "novelty": 0.8,
       "firstSeenAt": "2026-12-17T17:02:18Z",
       "latestAt": "2026-12-17T17:02:18Z"
     },
@@ -2143,7 +2223,7 @@
       ],
       "size": 1,
       "importance": 0.59,
-      "novelty": 0.82,
+      "novelty": 0.87,
       "firstSeenAt": "2026-12-16T04:35:52Z",
       "latestAt": "2026-12-16T04:35:52Z"
     },
@@ -2387,7 +2467,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T00:00:00.000Z",
       "latestAt": "2026-12-15T00:00:00.000Z"
     },
@@ -2404,7 +2484,7 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T00:00:00.000Z",
       "latestAt": "2026-12-15T00:00:00.000Z"
     },
@@ -2424,6 +2504,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-15T00:00:00.000Z",
       "latestAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "clu_13cbc9b58805",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "leadId": "sig_883d468a9108",
+      "memberIds": [
+        "sig_883d468a9108"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-17T15:01:06Z",
+      "latestAt": "2026-12-17T15:01:06Z"
     },
     {
       "id": "clu_f7250ae1fad4",
@@ -2575,43 +2672,9 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T16:03:32Z",
       "latestAt": "2026-12-15T16:03:32Z"
-    },
-    {
-      "id": "clu_eafead40074d",
-      "title": "Skydive",
-      "leadId": "sig_250fe17bbcbb",
-      "memberIds": [
-        "sig_250fe17bbcbb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T19:02:44Z",
-      "latestAt": "2026-12-14T19:02:44Z"
-    },
-    {
-      "id": "clu_13cbc9b58805",
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "leadId": "sig_883d468a9108",
-      "memberIds": [
-        "sig_883d468a9108"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-12-17T15:01:06Z",
-      "latestAt": "2026-12-17T15:01:06Z"
     },
     {
       "id": "clu_234f42a3dbad",
@@ -2728,7 +2791,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.8,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-16T15:19:06Z",
       "latestAt": "2026-12-16T15:19:06Z"
     },
@@ -2750,21 +2813,21 @@
       "latestAt": "2026-12-15T11:35:41Z"
     },
     {
-      "id": "clu_d3c6518bd983",
-      "title": "Permission received from Arm to keep running this site",
-      "leadId": "sig_dc160bbf8123",
+      "id": "clu_6b7aa9707a5c",
+      "title": "1Password Autofill Leaked Name, Email and Card Digits",
+      "leadId": "sig_ea1cc6005f36",
       "memberIds": [
-        "sig_dc160bbf8123"
+        "sig_ea1cc6005f36"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:28:49Z",
-      "latestAt": "2026-12-14T18:28:49Z"
+      "importance": 0.34,
+      "novelty": 0.94,
+      "firstSeenAt": "2026-12-17T17:43:42Z",
+      "latestAt": "2026-12-17T17:43:42Z"
     },
     {
       "id": "clu_63fdff09fa1c",
@@ -2782,6 +2845,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-17T04:44:07Z",
       "latestAt": "2026-12-17T04:44:07Z"
+    },
+    {
+      "id": "clu_86dccc72ef50",
+      "title": "Google Search now forcing login after 30 results",
+      "leadId": "sig_fc4e8e19a6cb",
+      "memberIds": [
+        "sig_fc4e8e19a6cb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-17T00:17:40Z",
+      "latestAt": "2026-12-17T00:17:40Z"
     },
     {
       "id": "clu_07fe9091ea73",
@@ -2898,7 +2978,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-16T04:54:00Z",
       "latestAt": "2026-12-16T04:54:00Z"
     },
@@ -2952,23 +3032,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-12-17T20:44:55Z",
       "latestAt": "2026-12-17T20:44:55Z"
-    },
-    {
-      "id": "clu_6b7aa9707a5c",
-      "title": "1Password Autofill Leaked Name, Email and Card Digits",
-      "leadId": "sig_ea1cc6005f36",
-      "memberIds": [
-        "sig_ea1cc6005f36"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-17T17:43:42Z",
-      "latestAt": "2026-12-17T17:43:42Z"
     },
     {
       "id": "clu_e8272ccac9b9",
@@ -3039,23 +3102,6 @@
       "latestAt": "2026-12-17T01:12:08Z"
     },
     {
-      "id": "clu_86dccc72ef50",
-      "title": "Google Search now forcing login after 30 results",
-      "leadId": "sig_fc4e8e19a6cb",
-      "memberIds": [
-        "sig_fc4e8e19a6cb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-17T00:17:40Z",
-      "latestAt": "2026-12-17T00:17:40Z"
-    },
-    {
       "id": "clu_2031c8de4059",
       "title": "What's using all my System Data on iOS?",
       "leadId": "sig_1345cb6fc985",
@@ -3068,7 +3114,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.86,
+      "novelty": 0.9,
       "firstSeenAt": "2026-12-16T16:00:10Z",
       "latestAt": "2026-12-16T16:00:10Z"
     },
@@ -3158,55 +3204,21 @@
       "latestAt": "2026-12-15T15:31:05Z"
     },
     {
-      "id": "clu_a0e387278e25",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "leadId": "sig_a93e48f13411",
+      "id": "clu_5dae1c4b5907",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "leadId": "sig_8b76ba3d5b90",
       "memberIds": [
-        "sig_a93e48f13411"
+        "sig_8b76ba3d5b90"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.33,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-14T20:43:21Z",
-      "latestAt": "2026-12-14T20:43:21Z"
-    },
-    {
-      "id": "clu_56085ac0b857",
-      "title": "Technical Review at Oxide",
-      "leadId": "sig_f82cca77255a",
-      "memberIds": [
-        "sig_f82cca77255a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T19:25:33Z",
-      "latestAt": "2026-12-14T19:25:33Z"
-    },
-    {
-      "id": "clu_a2a4f9b5830b",
-      "title": "I got hacked and now treat local security with more care",
-      "leadId": "sig_8c968238b42b",
-      "memberIds": [
-        "sig_8c968238b42b"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-14T19:14:50Z",
-      "latestAt": "2026-12-14T19:14:50Z"
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-17T20:30:57Z",
+      "latestAt": "2026-12-17T20:30:57Z"
     },
     {
       "id": "clu_b88142574080",
@@ -3430,91 +3442,6 @@
       "latestAt": "2026-12-15T04:20:48Z"
     },
     {
-      "id": "clu_2257dae9ea15",
-      "title": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
-      "leadId": "sig_db73b9997992",
-      "memberIds": [
-        "sig_db73b9997992"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T21:31:35Z",
-      "latestAt": "2026-12-14T21:31:35Z"
-    },
-    {
-      "id": "clu_5aa99bb84815",
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "leadId": "sig_3c2b790e6b78",
-      "memberIds": [
-        "sig_3c2b790e6b78"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-14T21:12:33Z",
-      "latestAt": "2026-12-14T21:12:33Z"
-    },
-    {
-      "id": "clu_d76b5c5b0e48",
-      "title": "Ant Colony Simulation",
-      "leadId": "sig_7bca3f13a73d",
-      "memberIds": [
-        "sig_7bca3f13a73d"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T20:04:48Z",
-      "latestAt": "2026-12-14T20:04:48Z"
-    },
-    {
-      "id": "clu_cc6ff7e6d685",
-      "title": "Simulating iOS and Android",
-      "leadId": "sig_946b2566fade",
-      "memberIds": [
-        "sig_946b2566fade"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-14T18:45:56Z",
-      "latestAt": "2026-12-14T18:45:56Z"
-    },
-    {
-      "id": "clu_5dae1c4b5907",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "leadId": "sig_8b76ba3d5b90",
-      "memberIds": [
-        "sig_8b76ba3d5b90"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-12-17T20:30:57Z",
-      "latestAt": "2026-12-17T20:30:57Z"
-    },
-    {
       "id": "clu_8fe04de874c4",
       "title": "Mojo v1.3.0 Release",
       "leadId": "sig_ce76e407bb3d",
@@ -3595,7 +3522,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 0.95,
       "firstSeenAt": "2026-12-17T01:49:38Z",
       "latestAt": "2026-12-17T01:49:38Z"
     },
@@ -3615,6 +3542,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-12-16T23:36:45Z",
       "latestAt": "2026-12-16T23:36:45Z"
+    },
+    {
+      "id": "clu_19d174f51e4f",
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "leadId": "sig_2903a344fd0f",
+      "memberIds": [
+        "sig_2903a344fd0f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.57,
+      "firstSeenAt": "2026-12-16T21:53:18Z",
+      "latestAt": "2026-12-16T21:53:18Z"
     },
     {
       "id": "clu_ac5c4ce88935",
@@ -3697,9 +3641,26 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T14:54:02Z",
       "latestAt": "2026-12-15T14:54:02Z"
+    },
+    {
+      "id": "clu_0cac9a4eb070",
+      "title": "Mathocalypse Tracker",
+      "leadId": "sig_be504cf6b2a3",
+      "memberIds": [
+        "sig_be504cf6b2a3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-18T00:33:39Z",
+      "latestAt": "2026-12-18T00:33:39Z"
     },
     {
       "id": "clu_5f8bafcd5e07",
@@ -3799,7 +3760,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 0.88,
       "firstSeenAt": "2026-12-17T13:50:11Z",
       "latestAt": "2026-12-17T13:50:11Z"
     },
@@ -3838,6 +3799,23 @@
       "latestAt": "2026-12-17T13:40:46Z"
     },
     {
+      "id": "clu_aaea1f997f78",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "leadId": "sig_19e7f1c48a3a",
+      "memberIds": [
+        "sig_19e7f1c48a3a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-17T06:42:36Z",
+      "latestAt": "2026-12-17T06:42:36Z"
+    },
+    {
       "id": "clu_990a23f5e145",
       "title": "CU scientists discover first new land mammal from the US in 8 decades",
       "leadId": "sig_62e74e333cd0",
@@ -3853,23 +3831,6 @@
       "novelty": 0.92,
       "firstSeenAt": "2026-12-16T23:45:36Z",
       "latestAt": "2026-12-16T23:45:36Z"
-    },
-    {
-      "id": "clu_19d174f51e4f",
-      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-      "leadId": "sig_2903a344fd0f",
-      "memberIds": [
-        "sig_2903a344fd0f"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 0.57,
-      "firstSeenAt": "2026-12-16T21:53:18Z",
-      "latestAt": "2026-12-16T21:53:18Z"
     },
     {
       "id": "clu_e14fe1c9bf26",
@@ -4088,7 +4049,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T06:54:54Z",
       "latestAt": "2026-12-15T06:54:54Z"
     },
@@ -4108,6 +4069,91 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-15T02:48:19Z",
       "latestAt": "2026-12-15T02:48:19Z"
+    },
+    {
+      "id": "clu_4c15d8da74ed",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "leadId": "sig_1b66b2a55ac5",
+      "memberIds": [
+        "sig_1b66b2a55ac5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-18T00:32:18Z",
+      "latestAt": "2026-12-18T00:32:18Z"
+    },
+    {
+      "id": "clu_f85a52596af2",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "leadId": "sig_d4707c24b5a4",
+      "memberIds": [
+        "sig_d4707c24b5a4"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-17T22:46:15Z",
+      "latestAt": "2026-12-17T22:46:15Z"
+    },
+    {
+      "id": "clu_e5f931d38f2e",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "leadId": "sig_c2ba6bfb72c2",
+      "memberIds": [
+        "sig_c2ba6bfb72c2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-17T22:30:17Z",
+      "latestAt": "2026-12-17T22:30:17Z"
+    },
+    {
+      "id": "clu_85b7ca6fe0d5",
+      "title": "Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration",
+      "leadId": "sig_3a67313a54be",
+      "memberIds": [
+        "sig_3a67313a54be"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-17T21:19:51Z",
+      "latestAt": "2026-12-17T21:19:51Z"
+    },
+    {
+      "id": "clu_95a69a8ac9ef",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "leadId": "sig_5810c468e360",
+      "memberIds": [
+        "sig_5810c468e360"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-12-17T19:35:30Z",
+      "latestAt": "2026-12-17T19:35:30Z"
     },
     {
       "id": "clu_36d806eed7e3",
@@ -4156,7 +4202,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.9,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-16T19:34:37Z",
       "latestAt": "2026-12-16T19:34:37Z"
     },
@@ -4193,23 +4239,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-14T22:02:43Z",
       "latestAt": "2026-12-14T22:02:43Z"
-    },
-    {
-      "id": "clu_95a69a8ac9ef",
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "leadId": "sig_5810c468e360",
-      "memberIds": [
-        "sig_5810c468e360"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-12-17T19:35:30Z",
-      "latestAt": "2026-12-17T19:35:30Z"
     },
     {
       "id": "clu_329a86dc45c1",
@@ -4377,7 +4406,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-12-15T01:44:10Z",
       "latestAt": "2026-12-15T01:44:10Z"
     },
@@ -4397,23 +4426,6 @@
       "novelty": 0.91,
       "firstSeenAt": "2026-12-15T01:41:33Z",
       "latestAt": "2026-12-15T01:41:33Z"
-    },
-    {
-      "id": "clu_f85a52596af2",
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "leadId": "sig_d4707c24b5a4",
-      "memberIds": [
-        "sig_d4707c24b5a4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-12-17T22:46:15Z",
-      "latestAt": "2026-12-17T22:46:15Z"
     },
     {
       "id": "clu_d17e02f7afa9",
@@ -4448,23 +4460,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-15T00:42:17Z",
       "latestAt": "2026-12-15T00:42:17Z"
-    },
-    {
-      "id": "clu_e5f931d38f2e",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "leadId": "sig_c2ba6bfb72c2",
-      "memberIds": [
-        "sig_c2ba6bfb72c2"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-12-17T22:30:17Z",
-      "latestAt": "2026-12-17T22:30:17Z"
     },
     {
       "id": "clu_7a10afea8fb0",
