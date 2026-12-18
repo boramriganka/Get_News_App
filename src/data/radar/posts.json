@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-12-18T18:20:11.430Z",
+  "updatedAt": "2026-12-18T21:52:02.947Z",
   "items": [
+    {
+      "id": "post_6fd1ba6b5d58",
+      "type": "signal",
+      "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+          "url": "https://arxiv.org/abs/2612.29391v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Training Thermodynamic Language Models for Code by Semantic Mutational Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+              "url": "https://arxiv.org/abs/2612.29391v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a4493b0191bb",
+      "createdAt": "2026-12-18T21:52:02.947Z",
+      "publishedAt": "2026-12-18T21:52:02.947Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_1b1ed11dfebe",
+      "type": "signal",
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+          "url": "https://arxiv.org/abs/2612.29390v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+              "url": "https://arxiv.org/abs/2612.29390v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_525348a6a02f",
+      "createdAt": "2026-12-18T21:52:02.947Z",
+      "publishedAt": "2026-12-18T21:52:02.947Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_57da74da8688",
+      "type": "signal",
+      "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+          "url": "https://arxiv.org/abs/2612.29395v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+              "url": "https://arxiv.org/abs/2612.29395v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_18d737ee42b3",
+      "createdAt": "2026-12-18T21:52:02.943Z",
+      "publishedAt": "2026-12-18T21:52:02.944Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f993c3ea95cf",
       "type": "briefing",
@@ -7566,173 +7731,6 @@
       "clusterId": "clu_e850a706f57e",
       "createdAt": "2026-12-02T08:50:31.097Z",
       "publishedAt": "2026-12-02T08:50:31.097Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_48c05fec4f74",
-      "type": "signal",
-      "title": "Vite v8.4.1",
-      "dek": "Signal note · 1 source · importance 0.95 · generated draft",
-      "sources": [
-        {
-          "title": "Vite v8.4.1",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
-          "source": "Vite releases"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vite releases published “Vite v8.4.1”. The radar grouped this as a single-source story from Vite releases on the Developer productivity, Browser internals, Design systems beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
-            "Engine-level changes alter the performance and compatibility ground truth under every frontend.",
-            "Design-system and CSS shifts compound across every surface that consumes the tokens or components."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Check the accessibility and theming implications before rolling into a shared component library."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.4.1",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
-              "source": "Vite releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_31a75de8994b",
-      "createdAt": "2026-12-02T08:50:31.093Z",
-      "publishedAt": "2026-12-02T08:50:31.094Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_656e7879c221",
-      "type": "signal",
-      "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
-          "url": "https://arxiv.org/abs/2611.41071v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
-              "url": "https://arxiv.org/abs/2611.41071v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_68e65b3ec2d2",
-      "createdAt": "2026-12-01T10:44:38.933Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"election\" — claims like this need human verification"
-      ]
-    },
-    {
-      "id": "post_1b06ebb41a7a",
-      "type": "signal",
-      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
-          "url": "https://arxiv.org/abs/2611.41084v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
-              "url": "https://arxiv.org/abs/2611.41084v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fa26473092af",
-      "createdAt": "2026-12-01T10:44:38.932Z",
-      "publishedAt": "2026-12-01T10:44:38.933Z",
       "autoPublished": true
     }
   ]
