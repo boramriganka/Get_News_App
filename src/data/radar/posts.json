@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-12-19T18:17:35.326Z",
+  "updatedAt": "2026-12-19T22:00:36.799Z",
   "items": [
+    {
+      "id": "post_8f0d72ee42b5",
+      "type": "signal",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
+      "sources": [
+        {
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “MIT + NO CLAUDE License (MITNC-1.0)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (848 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+              "url": "https://github.com/the-shop/mitnc",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: MIT + NO CLAUDE License (MITNC-1.0)",
+              "url": "https://news.ycombinator.com/item?id=50966598",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7bde392cd461",
+      "createdAt": "2026-12-19T22:00:36.798Z",
+      "publishedAt": "2026-12-19T22:00:36.798Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_635e566bdccc",
+      "type": "signal",
+      "title": "Gemini Helium",
+      "dek": "Signal note · 1 source · importance 0.67 · generated draft",
+      "sources": [
+        {
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Gemini Helium",
+          "url": "https://news.ycombinator.com/item?id=50953587",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Gemini Helium”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (798 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Gemini Helium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Gemini Helium",
+              "url": "https://news.ycombinator.com/item?id=50953587",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_3d7219bfd44e",
+      "createdAt": "2026-12-19T22:00:36.798Z",
+      "publishedAt": "2026-12-19T22:00:36.799Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_109c08d7d9f3",
+      "type": "signal",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "dek": "Signal note · 1 source · importance 0.8 · generated draft",
+      "sources": [
+        {
+          "title": "Google releases an open-source tool that reduces coding agent token usage",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Google releases an open-source tool that reduces coding agent token usage",
+          "url": "https://news.ycombinator.com/item?id=50967147",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Google releases an open-source tool that reduces coding agent token usage”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (55 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Google releases an open-source tool that reduces coding agent token usage",
+              "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Google releases an open-source tool that reduces coding agent token usage",
+              "url": "https://news.ycombinator.com/item?id=50967147",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_918d97dc0e72",
+      "createdAt": "2026-12-19T22:00:36.796Z",
+      "publishedAt": "2026-12-19T22:00:36.796Z",
+      "autoPublished": true
+    },
     {
       "id": "post_abd6db4ff378",
       "type": "signal",
@@ -7371,230 +7557,6 @@
       "clusterId": "clu_ab833b30b0fe",
       "createdAt": "2026-12-04T23:50:05.727Z",
       "publishedAt": "2026-12-04T23:50:05.727Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_aaf27e8bbea5",
-      "type": "signal",
-      "title": "FireAnt: Efficient on-device agentic phone control",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "FireAnt: Efficient on-device agentic phone control",
-          "url": "https://arxiv.org/abs/2612.06285v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “FireAnt: Efficient on-device agentic phone control”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "FireAnt: Efficient on-device agentic phone control",
-              "url": "https://arxiv.org/abs/2612.06285v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e0afa879fb1f",
-      "createdAt": "2026-12-04T23:50:05.727Z",
-      "publishedAt": "2026-12-04T23:50:05.727Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3672fa820c56",
-      "type": "signal",
-      "title": "TypeScript TypeScript 7.1.1 RC",
-      "dek": "Signal note · 1 source · importance 0.98 · generated draft",
-      "sources": [
-        {
-          "title": "TypeScript TypeScript 7.1.1 RC",
-          "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1-rc",
-          "source": "TypeScript releases"
-        }
-      ],
-      "tags": [
-        "typescript",
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "TypeScript releases published “TypeScript TypeScript 7.1.1 RC”. The radar grouped this as a single-source story from TypeScript releases on the TypeScript, JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first.",
-            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TypeScript TypeScript 7.1.1 RC",
-              "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1-rc",
-              "source": "TypeScript releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b0761f0c6be1",
-      "createdAt": "2026-12-04T23:50:05.722Z",
-      "publishedAt": "2026-12-04T23:50:05.724Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_49cb9ed638bb",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-12-04",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "I quit big tech to build with AI",
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Vue v3.6.0-rc.18",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
-          "source": "Vue releases"
-        },
-        {
-          "title": "Personal Finance in Claude",
-          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Keeping HTTPS Connections Safe in Chrome",
-          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
-          "source": "Hacker News"
-        },
-        {
-          "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-          "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Qwen4-35B-A3B",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm",
-        "agents",
-        "vue",
-        "browser",
-        "design-systems"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 23 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, Vue, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "I quit big tech to build with AI — 1 source, importance 0.85, on the AI coding tools, LLMs beat.",
-            "Vue v3.6.0-rc.18 — 1 source, importance 0.79, on the Vue beat.",
-            "Personal Finance in Claude — 1 source, importance 0.62, on the LLMs beat.",
-            "Keeping HTTPS Connections Safe in Chrome — 1 source, importance 0.6, on the Browser internals beat.",
-            "macOS 27.3: New \"Accessibility\" Permission Warning — 1 source, importance 0.55, on the Design systems beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "I quit big tech to build with AI",
-              "url": "https://drawsolve.com/blog/building-with-ai",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Vue v3.6.0-rc.18",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.18",
-              "source": "Vue releases"
-            },
-            {
-              "title": "Personal Finance in Claude",
-              "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Keeping HTTPS Connections Safe in Chrome",
-              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
-              "source": "Hacker News"
-            },
-            {
-              "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-              "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Qwen4-35B-A3B",
-              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-12-04",
-      "createdAt": "2026-12-04T21:35:55.171Z",
-      "publishedAt": "2026-12-04T21:35:55.172Z",
       "autoPublished": true
     }
   ]
