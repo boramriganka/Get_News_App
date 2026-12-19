@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-12-19T14:01:22.181Z",
+  "updatedAt": "2026-12-19T17:50:08.502Z",
   "items": [
+    {
+      "id": "post_0dc50d4c9750",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-19",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+          "url": "https://github.com/emberian/swarmholler",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: ML News – Hacker News for machine learning related content",
+          "url": "https://mlnews.fyi/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Holiday bundle: $10 for Pro and Token Pass",
+          "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Token Pass now starts at $5 for up to $100 in tokens",
+          "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "url": "https://project-elyx.github.io/ATor",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "ai-papers",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 31 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, LLMs, AI papers beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) — 1 source, importance 0.65, on the LLMs beat.",
+            "Swarmholler: Search Anna's Archive and other book and paper catalogs offline — 1 source, importance 0.63, on the AI papers beat.",
+            "Show HN: ML News – Hacker News for machine learning related content — 1 source, importance 0.57, on the AI agents beat.",
+            "Holiday bundle: $10 for Pro and Token Pass — 1 source, importance 0.43, on the engineering beat.",
+            "Token Pass now starts at $5 for up to $100 in tokens — 1 source, importance 0.43, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+              "url": "https://github.com/V3sr/chonk.cpp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+              "url": "https://github.com/emberian/swarmholler",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: ML News – Hacker News for machine learning related content",
+              "url": "https://mlnews.fyi/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Holiday bundle: $10 for Pro and Token Pass",
+              "url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Token Pass now starts at $5 for up to $100 in tokens",
+              "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Anna's Archive Torrent Swarm Triage",
+              "url": "https://project-elyx.github.io/ATor",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-19",
+      "createdAt": "2026-12-19T17:50:08.502Z",
+      "publishedAt": "2026-12-19T17:50:08.502Z",
+      "autoPublished": true
+    },
     {
       "id": "post_1de6cffdbd42",
       "type": "signal",
@@ -7535,65 +7648,6 @@
       "createdAt": "2026-12-04T16:54:03.600Z",
       "publishedAt": "2026-12-04T16:54:03.601Z",
       "autoPublished": true
-    },
-    {
-      "id": "post_72f94b87e960",
-      "type": "signal",
-      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
-          "url": "https://arxiv.org/abs/2612.06134v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
-              "url": "https://arxiv.org/abs/2612.06134v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7a252df17251",
-      "createdAt": "2026-12-04T07:48:51.395Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "mentions \"vulnerability\" — claims like this need human verification"
-      ]
     }
   ]
 }
