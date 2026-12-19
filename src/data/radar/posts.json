@@ -1,6 +1,159 @@
 {
-  "updatedAt": "2026-12-19T07:46:27.910Z",
+  "updatedAt": "2026-12-19T14:01:22.181Z",
   "items": [
+    {
+      "id": "post_1de6cffdbd42",
+      "type": "signal",
+      "title": "Timelines and audit logs for Vercel Alerts",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Timelines and audit logs for Vercel Alerts",
+          "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Timelines and audit logs for Vercel Alerts”. The radar grouped this as a single-source story from Vercel Blog on the AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Timelines and audit logs for Vercel Alerts",
+              "url": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cbde1189a72d",
+      "createdAt": "2026-12-19T14:01:22.181Z",
+      "publishedAt": "2026-12-19T14:01:22.181Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_0fae459e9e35",
+      "type": "signal",
+      "title": "Gemini Helium now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "Gemini Helium now available on AI Gateway",
+          "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Gemini Helium now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Gemini Helium now available on AI Gateway",
+              "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_455077034f7c",
+      "createdAt": "2026-12-19T14:01:22.181Z",
+      "publishedAt": "2026-12-19T14:01:22.181Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_133903d858c1",
+      "type": "signal",
+      "title": "Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95”. The radar grouped this as a single-source story from Node.js releases on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+              "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_044b9d2fe45c",
+      "createdAt": "2026-12-19T14:01:22.177Z",
+      "publishedAt": "2026-12-19T14:01:22.178Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e375e52da211",
       "type": "signal",
@@ -7440,229 +7593,6 @@
       "publishedAt": null,
       "reviewReasons": [
         "mentions \"vulnerability\" — claims like this need human verification"
-      ]
-    },
-    {
-      "id": "post_07400e20b7cd",
-      "type": "signal",
-      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-          "url": "https://arxiv.org/abs/2612.06137v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-              "url": "https://arxiv.org/abs/2612.06137v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_268554de4de1",
-      "createdAt": "2026-12-04T07:48:51.394Z",
-      "publishedAt": "2026-12-04T07:48:51.395Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8811d02ffe6a",
-      "type": "signal",
-      "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
-          "url": "https://arxiv.org/abs/2612.06139v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
-              "url": "https://arxiv.org/abs/2612.06139v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f6d817e485ae",
-      "createdAt": "2026-12-04T07:48:51.390Z",
-      "publishedAt": "2026-12-04T07:48:51.391Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_765328e49d0f",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-12-03",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vercel MCP can now run AI Gateway models",
-          "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "How do you build securely when AI is writing more of the code?",
-          "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-          "source": "GitHub Engineering"
-        },
-        {
-          "title": "Truss: A programming language optimized for agent-written software",
-          "url": "https://github.com/finiteloop/truss",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Finding faster quantum algorithms with agents and formal verification",
-          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-          "source": "Hacker News"
-        },
-        {
-          "title": "NPM crossed 1T monthly downloads in September",
-          "url": "https://jonchurch.com/npm-global-trend",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents",
-        "dev-productivity",
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 20 signals from 3 sources in the last 24 hours. The strongest activity sits on the AI agents, JavaScript, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vercel MCP can now run AI Gateway models — 1 source, importance 0.74, on the AI agents beat.",
-            "How do you build securely when AI is writing more of the code? — 1 source, importance 0.64, on the Developer productivity beat.",
-            "Truss: A programming language optimized for agent-written software — 1 source, importance 0.62, on the AI agents beat.",
-            "Finding faster quantum algorithms with agents and formal verification — 1 source, importance 0.62, on the AI agents beat.",
-            "NPM crossed 1T monthly downloads in September — 1 source, importance 0.58, on the JavaScript beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel MCP can now run AI Gateway models",
-              "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "How do you build securely when AI is writing more of the code?",
-              "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-              "source": "GitHub Engineering"
-            },
-            {
-              "title": "Truss: A programming language optimized for agent-written software",
-              "url": "https://github.com/finiteloop/truss",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Finding faster quantum algorithms with agents and formal verification",
-              "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-              "source": "Hacker News"
-            },
-            {
-              "title": "NPM crossed 1T monthly downloads in September",
-              "url": "https://jonchurch.com/npm-global-trend",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-              "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
-          ]
-        }
-      ],
-      "status": "needsReview",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-12-03",
-      "createdAt": "2026-12-03T16:01:33.285Z",
-      "publishedAt": null,
-      "reviewReasons": [
-        "copies text from \"How do you build securely when AI is writing more of the code?\" — rewrite as an original summary"
       ]
     }
   ]
