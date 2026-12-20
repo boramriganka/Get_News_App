@@ -1,6 +1,179 @@
 {
-  "updatedAt": "2026-12-20T00:49:22.549Z",
+  "updatedAt": "2026-12-20T06:08:46.823Z",
   "items": [
+    {
+      "id": "post_04f7fd3cb746",
+      "type": "signal",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "url": "https://news.ycombinator.com/item?id=50956530",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (369 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+              "url": "https://github.com/V3sr/chonk.cpp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+              "url": "https://news.ycombinator.com/item?id=50956530",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_82b670a5e0b1",
+      "createdAt": "2026-12-20T06:08:46.823Z",
+      "publishedAt": "2026-12-20T06:08:46.823Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d58a4d28d185",
+      "type": "signal",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
+      "sources": [
+        {
+          "title": "Adding custom CodeQL queries to Code Scanning",
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “Adding custom CodeQL queries to Code Scanning”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Adding custom CodeQL queries to Code Scanning",
+              "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9a0574c396fc",
+      "createdAt": "2026-12-20T06:08:46.823Z",
+      "publishedAt": "2026-12-20T06:08:46.823Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_e123dea74791",
+      "type": "signal",
+      "title": "Don't pay Claude API rates",
+      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
+      "sources": [
+        {
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Don't pay Claude API rates",
+          "url": "https://news.ycombinator.com/item?id=50971112",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Don't pay Claude API rates”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (353 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Don't pay Claude API rates",
+              "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Don't pay Claude API rates",
+              "url": "https://news.ycombinator.com/item?id=50971112",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_8e1dc76e46e4",
+      "createdAt": "2026-12-20T06:08:46.819Z",
+      "publishedAt": "2026-12-20T06:08:46.820Z",
+      "autoPublished": true
+    },
     {
       "id": "post_23ed7f08fb85",
       "type": "signal",
@@ -7425,168 +7598,6 @@
       "clusterId": "clu_5f0039a9c3d8",
       "createdAt": "2026-12-05T17:05:05.850Z",
       "publishedAt": "2026-12-05T17:05:05.850Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_75a4ffebb2b5",
-      "type": "signal",
-      "title": "Emergent Symbols or Reasoning Shortcuts?",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Emergent Symbols or Reasoning Shortcuts?",
-          "url": "https://arxiv.org/abs/2612.06114v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Emergent Symbols or Reasoning Shortcuts?”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Emergent Symbols or Reasoning Shortcuts?",
-              "url": "https://arxiv.org/abs/2612.06114v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_f0668d1ad176",
-      "createdAt": "2026-12-05T17:05:05.850Z",
-      "publishedAt": "2026-12-05T17:05:05.851Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d7edf3e63cd6",
-      "type": "signal",
-      "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-          "url": "https://arxiv.org/abs/2612.06243v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
-              "url": "https://arxiv.org/abs/2612.06243v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_7f598a629e69",
-      "createdAt": "2026-12-05T17:05:05.845Z",
-      "publishedAt": "2026-12-05T17:05:05.847Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_78f04835e134",
-      "type": "signal",
-      "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
-          "url": "https://arxiv.org/abs/2612.06259v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Language to Co-Design (L2D): Towards Self Evolving Robots”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Measure your current baseline first so the improvement claim can actually be checked."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
-              "url": "https://arxiv.org/abs/2612.06259v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_33f348842751",
-      "createdAt": "2026-12-05T07:30:14.026Z",
-      "publishedAt": "2026-12-05T07:30:14.026Z",
       "autoPublished": true
     }
   ]
