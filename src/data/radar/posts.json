@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-20T17:12:44.384Z",
+  "updatedAt": "2026-12-20T17:54:35.505Z",
   "items": [
+    {
+      "id": "post_fbed426f00a8",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-20",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "source": "Hacker News"
+        },
+        {
+          "title": "SSHush – a policy-aware SSH agent",
+          "url": "https://sshu.sh/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+          "url": "https://news.ycombinator.com/item?id=50968901",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Claudnt: A chatbot that refuses every request",
+          "url": "https://www.daniellitt.com/research-preview",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "typescript",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 25 signals from 1 source in the last 24 hours. The strongest activity sits on the TypeScript, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Don't pay Claude API rates — 1 source, importance 0.67, on the LLMs beat.",
+            "TypeScript's new Content Mapper API is a big deal — 1 source, importance 0.61, on the TypeScript beat.",
+            "SSHush – a policy-aware SSH agent — 1 source, importance 0.61, on the AI agents beat.",
+            "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code — 1 source, importance 0.36, on the engineering beat.",
+            "Tell HN: LinkedIn is resorting to fraud to sell premium — 1 source, importance 0.35, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Don't pay Claude API rates",
+              "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "TypeScript's new Content Mapper API is a big deal",
+              "url": "https://colinhacks.com/essays/typescript-content-mappers",
+              "source": "Hacker News"
+            },
+            {
+              "title": "SSHush – a policy-aware SSH agent",
+              "url": "https://sshu.sh/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+              "url": "https://news.ycombinator.com/item?id=50968353",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+              "url": "https://news.ycombinator.com/item?id=50968901",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claudnt: A chatbot that refuses every request",
+              "url": "https://www.daniellitt.com/research-preview",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-20",
+      "createdAt": "2026-12-20T17:54:35.503Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"fraud\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_07218e5a73c4",
       "type": "signal",
@@ -7486,70 +7601,6 @@
       "clusterId": "clu_b538179497c6",
       "createdAt": "2026-12-06T03:54:09.424Z",
       "publishedAt": "2026-12-06T03:54:09.424Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b47ffbd34550",
-      "type": "signal",
-      "title": "All-Attention Transformer",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "All-Attention Transformer",
-          "url": "https://arxiv.org/abs/1907.01470",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: All-Attention Transformer",
-          "url": "https://news.ycombinator.com/item?id=50777717",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “All-Attention Transformer”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI papers beat. It is drawing attention on Hacker News (35 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "All-Attention Transformer",
-              "url": "https://arxiv.org/abs/1907.01470",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: All-Attention Transformer",
-              "url": "https://news.ycombinator.com/item?id=50777717",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c3a157bbe4a9",
-      "createdAt": "2026-12-06T03:54:09.419Z",
-      "publishedAt": "2026-12-06T03:54:09.420Z",
       "autoPublished": true
     }
   ]
