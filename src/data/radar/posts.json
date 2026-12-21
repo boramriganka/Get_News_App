@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-20T21:28:32.599Z",
+  "updatedAt": "2026-12-21T01:09:57.514Z",
   "items": [
+    {
+      "id": "post_5539b2fa23db",
+      "type": "signal",
+      "title": "Mixture-of-Loops Transformer",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Mixture-of-Loops Transformer",
+          "url": "https://arxiv.org/abs/2611.34923",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Mixture-of-Loops Transformer",
+          "url": "https://news.ycombinator.com/item?id=50982646",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Mixture-of-Loops Transformer”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Mixture-of-Loops Transformer",
+              "url": "https://arxiv.org/abs/2611.34923",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Mixture-of-Loops Transformer",
+              "url": "https://news.ycombinator.com/item?id=50982646",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4b41b6944c9d",
+      "createdAt": "2026-12-21T01:09:57.511Z",
+      "publishedAt": "2026-12-21T01:09:57.512Z",
+      "autoPublished": true
+    },
     {
       "id": "post_42ef894e9191",
       "type": "signal",
@@ -7538,67 +7599,6 @@
       "reviewReasons": [
         "mentions \"exploit\" — claims like this need human verification"
       ]
-    },
-    {
-      "id": "post_923f2e3d21b9",
-      "type": "signal",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "I gave Claude a $100 drone and some instructions",
-          "url": "https://oleksgorpynich.com/blog/claude-drone",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: I gave Claude a $100 drone and some instructions",
-          "url": "https://news.ycombinator.com/item?id=50778976",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “I gave Claude a $100 drone and some instructions”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (204 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "I gave Claude a $100 drone and some instructions",
-              "url": "https://oleksgorpynich.com/blog/claude-drone",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: I gave Claude a $100 drone and some instructions",
-              "url": "https://news.ycombinator.com/item?id=50778976",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_12d03862fe09",
-      "createdAt": "2026-12-06T13:16:30.362Z",
-      "publishedAt": "2026-12-06T13:16:30.362Z",
-      "autoPublished": true
     }
   ]
 }
