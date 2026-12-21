@@ -1,6 +1,122 @@
 {
-  "updatedAt": "2026-12-21T18:51:14.163Z",
+  "updatedAt": "2026-12-21T21:48:52.487Z",
   "items": [
+    {
+      "id": "post_7aaf3d247f4c",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-21",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vite create-vite@9.4.2",
+          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Vite v8.4.5",
+          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+          "source": "Vite releases"
+        },
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Vite plugin-legacy@8.2.6",
+          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
+          "source": "Vite releases"
+        },
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "typescript",
+        "browser",
+        "design-systems",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 38 signals from 4 sources in the last 24 hours. The strongest activity sits on the Developer productivity, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vite create-vite@9.4.2 — 1 source, importance 0.95, on the Developer productivity, TypeScript beat.",
+            "Vite v8.4.5 — 1 source, importance 0.95, on the Developer productivity, Browser internals beat.",
+            "These are the Copilot skills GitHub employees use every day — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
+            "Vite plugin-legacy@8.2.6 — 1 source, importance 0.67, on the Developer productivity beat.",
+            "Anthropic to block Claude from being used to pretrain new AI models — 1 source, importance 0.65, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vite create-vite@9.4.2",
+              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Vite v8.4.5",
+              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
+              "source": "Vite releases"
+            },
+            {
+              "title": "These are the Copilot skills GitHub employees use every day",
+              "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Vite plugin-legacy@8.2.6",
+              "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
+              "source": "Vite releases"
+            },
+            {
+              "title": "Anthropic to block Claude from being used to pretrain new AI models",
+              "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+              "url": "https://openai.com/index/gpt-ada-physics",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-21",
+      "createdAt": "2026-12-21T21:48:52.486Z",
+      "publishedAt": "2026-12-21T21:48:52.487Z",
+      "autoPublished": true
+    },
     {
       "id": "post_59a1701d991d",
       "type": "signal",
@@ -7465,67 +7581,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_24cbfb884907",
-      "createdAt": "2026-12-07T03:20:49.394Z",
-      "publishedAt": "2026-12-07T03:20:49.394Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e70c3919d0ac",
-      "type": "signal",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
-      "sources": [
-        {
-          "title": "Mid-conversation system instructions in the Gemini API",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Mid-conversation system instructions in the Gemini API",
-          "url": "https://news.ycombinator.com/item?id=50785466",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Mid-conversation system instructions in the Gemini API”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (28 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mid-conversation system instructions in the Gemini API",
-              "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Mid-conversation system instructions in the Gemini API",
-              "url": "https://news.ycombinator.com/item?id=50785466",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_86d8f0fc6e19",
       "createdAt": "2026-12-07T03:20:49.394Z",
       "publishedAt": "2026-12-07T03:20:49.394Z",
       "autoPublished": true
