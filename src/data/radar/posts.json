@@ -1,6 +1,181 @@
 {
-  "updatedAt": "2026-12-22T19:59:38.148Z",
+  "updatedAt": "2026-12-22T21:52:41.524Z",
   "items": [
+    {
+      "id": "post_1974ac55b85f",
+      "type": "signal",
+      "title": "Muse Glimmer 1.5 now available on AI Gateway",
+      "dek": "Signal note · 2 sources · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Muse Glimmer 1.5 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "SubQ Savant 1.5 now available on AI Gateway",
+          "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Muse Glimmer 1.5 now available on AI Gateway”. The radar grouped this as 2 related items across 1 source on the LLMs, AI agents, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Muse Glimmer 1.5 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "SubQ Savant 1.5 now available on AI Gateway",
+              "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_ce757398af3b",
+      "createdAt": "2026-12-22T21:52:41.524Z",
+      "publishedAt": "2026-12-22T21:52:41.524Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_baf18c5661a0",
+      "type": "signal",
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+          "url": "https://arxiv.org/abs/2612.35501v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+              "url": "https://arxiv.org/abs/2612.35501v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7d7e6bafe4e4",
+      "createdAt": "2026-12-22T21:52:41.524Z",
+      "publishedAt": "2026-12-22T21:52:41.524Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_29fd4a0d4f31",
+      "type": "signal",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "What if your data analytics agent can learn in between requests?",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “What if your data analytics agent can learn in between requests?”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "What if your data analytics agent can learn in between requests?",
+              "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_be69c71bf179",
+      "createdAt": "2026-12-22T21:52:41.521Z",
+      "publishedAt": "2026-12-22T21:52:41.522Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e7b11cd811f2",
       "type": "briefing",
@@ -7381,171 +7556,6 @@
       "clusterId": "clu_60030e1ac33b",
       "createdAt": "2026-12-09T16:24:32.958Z",
       "publishedAt": "2026-12-09T16:24:32.959Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e5884241ccac",
-      "type": "signal",
-      "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-          "url": "https://arxiv.org/abs/2612.11660v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-              "url": "https://arxiv.org/abs/2612.11660v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_6c236e40ca66",
-      "createdAt": "2026-12-09T02:30:00.667Z",
-      "publishedAt": "2026-12-09T02:30:00.667Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_55e01b1a2407",
-      "type": "signal",
-      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-          "url": "https://arxiv.org/abs/2612.11651v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-              "url": "https://arxiv.org/abs/2612.11651v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_df2f6e4d1f81",
-      "createdAt": "2026-12-09T02:30:00.667Z",
-      "publishedAt": "2026-12-09T02:30:00.667Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0d5ff2f1ebf8",
-      "type": "signal",
-      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-          "url": "https://arxiv.org/abs/2612.11667v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-              "url": "https://arxiv.org/abs/2612.11667v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8fba968f29cf",
-      "createdAt": "2026-12-09T02:30:00.664Z",
-      "publishedAt": "2026-12-09T02:30:00.665Z",
       "autoPublished": true
     }
   ]
