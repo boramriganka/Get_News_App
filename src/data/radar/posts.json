@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-22T16:38:54.110Z",
+  "updatedAt": "2026-12-22T19:59:38.148Z",
   "items": [
+    {
+      "id": "post_e7b11cd811f2",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-22",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "What if your data analytics agent can learn in between requests?",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Ask HN: Where did you move to from Claude Code",
+          "url": "https://news.ycombinator.com/item?id=51002896",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "url": "https://github.com/day50-dev/unrefuse",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Updates to Vercel Agent Investigations in Observability Plus",
+          "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Vercel CI now supports Cursor Origin repositories",
+          "url": "https://vercel.com/changelog/vercel-ci-now-supports-cursor-origin-repositories",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "agents",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 53 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, AI coding tools, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "What if your data analytics agent can learn in between requests? — 1 source, importance 0.93, on the Developer productivity, AI agents beat.",
+            "Ask HN: Where did you move to from Claude Code — 1 source, importance 0.86, on the AI coding tools, LLMs beat.",
+            "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals — 1 source, importance 0.81, on the AI coding tools, LLMs beat.",
+            "Updates to Vercel Agent Investigations in Observability Plus — 1 source, importance 0.74, on the AI agents beat.",
+            "Vercel CI now supports Cursor Origin repositories — 2 sources, importance 0.74, on the AI coding tools beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "What if your data analytics agent can learn in between requests?",
+              "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Ask HN: Where did you move to from Claude Code",
+              "url": "https://news.ycombinator.com/item?id=51002896",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+              "url": "https://github.com/day50-dev/unrefuse",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Updates to Vercel Agent Investigations in Observability Plus",
+              "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Vercel CI now supports Cursor Origin repositories",
+              "url": "https://vercel.com/changelog/vercel-ci-now-supports-cursor-origin-repositories",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+              "url": "https://mistral.ai/news/mistral-discovery",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-22",
+      "createdAt": "2026-12-22T19:59:38.146Z",
+      "publishedAt": "2026-12-22T19:59:38.148Z",
+      "autoPublished": true
+    },
     {
       "id": "post_eb573d2bfcbf",
       "type": "signal",
@@ -7432,120 +7546,6 @@
       "clusterId": "clu_8fba968f29cf",
       "createdAt": "2026-12-09T02:30:00.664Z",
       "publishedAt": "2026-12-09T02:30:00.665Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_a13ad374548f",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-12-09",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vite v8.4.2",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-          "source": "Vite releases"
-        },
-        {
-          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Ask HN: I'm burned out",
-          "url": "https://news.ycombinator.com/item?id=50808749",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Secure your repository in two minutes with gh secure",
-          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-          "source": "GitHub Engineering"
-        },
-        {
-          "title": "Local LLM development is here?",
-          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "browser",
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 30 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vite v8.4.2 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "On Donald Knuth’s lecture “Claude and The Art of Computer Programming” — 1 source, importance 0.66, on the LLMs beat.",
-            "Ask HN: I'm burned out — 1 source, importance 0.66, on the AI agents beat.",
-            "Secure your repository in two minutes with gh secure — 1 source, importance 0.64, on the Developer productivity beat.",
-            "Local LLM development is here? — 1 source, importance 0.63, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite v8.4.2",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-              "source": "Vite releases"
-            },
-            {
-              "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-              "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Ask HN: I'm burned out",
-              "url": "https://news.ycombinator.com/item?id=50808749",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Secure your repository in two minutes with gh secure",
-              "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-              "source": "GitHub Engineering"
-            },
-            {
-              "title": "Local LLM development is here?",
-              "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-              "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-12-09",
-      "createdAt": "2026-12-09T00:16:32.860Z",
-      "publishedAt": "2026-12-09T00:16:32.862Z",
       "autoPublished": true
     }
   ]
