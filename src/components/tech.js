@@ -9,7 +9,7 @@ const PageContainer = styled.div`
   padding: 2rem 1.5rem;
 `;
 
-const SectionTitle = styled.h2`
+const SectionTitle = styled.h1`
   font-size: 3rem;
   margin-bottom: 2rem;
   padding-bottom: 1rem;

@@ -54,6 +54,7 @@ const Stop = styled.button.withConfig({ shouldForwardProp: (p) => !p.startsWith(
 
   &:nth-child(2) { text-align: center; }
   &:last-child { text-align: right; }
+  @media (max-width: 480px) { font-size: 14px; white-space: nowrap; }
   &:hover { color: ${({ theme }) => theme.text}; }
 `;
 

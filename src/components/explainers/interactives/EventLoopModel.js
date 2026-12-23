@@ -1,6 +1,7 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import styled from 'styled-components';
-import { SCENARIOS, STATIONS, caption, lineText, run } from '../../../explainers/eventLoopModel';
+import { SCENARIOS, STATIONS, caption, lineText, run } from '../../../explainers/models/eventLoop';
+import { Btn } from './kit';
 import { usePrefersReducedMotion } from '../../../hooks/usePrefersReducedMotion';
 
 const noTransient = { shouldForwardProp: (p) => !p.startsWith('$') };
@@ -83,19 +84,6 @@ const Controls = styled.div`
   }
 
   output { font-variant-numeric: tabular-nums; color: ${({ theme }) => theme.textSecondary}; }
-`;
-
-const Btn = styled.button.withConfig(noTransient)`
-  min-height: 40px;
-  padding: 8px 13px;
-  font: 520 14px/1.2 var(--font-sans);
-  border: 1px solid ${({ theme, $on }) => ($on ? theme.text : theme.borderStrong)};
-  background: ${({ theme, $on }) => ($on ? theme.text : 'transparent')};
-  color: ${({ theme, $on }) => ($on ? theme.body : theme.text)};
-  cursor: pointer;
-
-  &:hover { border-color: ${({ theme }) => theme.text}; }
-  &:disabled { opacity: 0.4; cursor: default; }
 `;
 
 const Break = styled(Controls)`

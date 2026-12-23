@@ -47,7 +47,7 @@ const craftPosts = [
   },
   {
     slug: 'a-reading-system-that-actually-sticks',
-    title: 'A Reading System That Actually Sticks',
+    title: 'A Reading System That Stuck',
     excerpt:
       'I have abandoned every read-it-later app I ever installed. The system that finally worked has three rules, a hard ceiling, and zero new software.',
     date: '2026-04-02',
@@ -122,7 +122,7 @@ const craftPosts = [
   },
   {
     slug: 'side-projects-are-a-career-lever-if-you-finish-them',
-    title: 'Side Projects Are a Career Lever, If You Finish Them',
+    title: 'Finish Your Side Projects',
     excerpt:
       'The color tool taught me JSS internals, the news reader taught me API design, and both taught me the skill no job teaches: deciding what done means.',
     date: '2024-12-15',

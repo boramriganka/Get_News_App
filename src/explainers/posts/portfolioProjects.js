@@ -1,12 +1,10 @@
 const portfolioProjects = {
   slug: 'why-portfolio-projects-look-like-toys',
-  title: 'Why Most Portfolio Projects Look Like Toys',
-  promise: 'The difference between a project that impresses and one that gets skimmed is more specific than you think.',
+  title: "Why Portfolio Projects Look Like Toys",
+  promise: "What makes a small project convincing to someone who reads code for a living.",
   category: 'case-studies',
-  readingTime: 5,
   publishedAt: '2026-06-01',
   featured: true,
-  premium: false,
   interactiveId: 'PortfolioRubric',
   sections: [
     {

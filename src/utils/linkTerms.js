@@ -14,6 +14,8 @@ const TERMS = [
   [/\b(?:event loop)\b/i, 'javascript-event-loop'],
   [/\bReact (?:components?|apps?|developers?|hooks?|library|framework)\b/, 'react-re-renders-visualized'],
   [/\bVue(?:\.js| 3)\b/, 'vue-2-to-3-migration-simplified'],
+  [/\b[Mm]ixture[- ]of[- ][Ee]xperts\b/, 'mixture-of-experts'],
+  [/\bCore Web Vitals\b/, 'core-web-vitals'],
   [/\bFigma\b/, 'figma-canva-infinite-canvas'],
 ];
 

@@ -86,7 +86,7 @@ const Editor = styled.textarea`
   line-height: 1.7;
   color: ${({ theme }) => theme.text};
 
-  &::placeholder { color: ${({ theme }) => theme.textSecondary}; opacity: 0.7; }
+  &::placeholder { color: ${({ theme }) => theme.textSecondary}; opacity: 1; }
 `;
 
 const Footer = styled.div`

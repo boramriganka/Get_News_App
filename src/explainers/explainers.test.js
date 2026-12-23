@@ -1,10 +1,12 @@
+import fs from 'fs';
+import path from 'path';
 import allExplainers from './index';
+import { getCategory } from './categories';
+import { START_HERE } from './homeCopy';
+import { INTERACTIVES } from '../components/explainers/interactives';
+import { parseBlocks } from '../utils/richText';
 
-const KNOWN_INTERACTIVE_IDS = [
-  'TokenPipeline', 'TokenPredictor', 'AttentionMatrix', 'RAGDemo', 'AgentSteps',
-  'RenderTree', 'EventLoop', 'PromiseTimeline', 'ReactVueCompare', 'AIDevWorkflow',
-  'PRChecklist', 'ColorSystemsDemo', 'ColorPaletteExplorer', 'VueMigration', 'PortfolioRubric',
-];
+const KNOWN_INTERACTIVE_IDS = Object.keys(INTERACTIVES);
 
 const MODE_BEARING_TYPES = new Set(['analogy', 'why', 'howItWorks', 'example', 'confusion', 'takeaway']);
 const REQUIRED_SECTIONS = ['what', 'analogy', 'why', 'howItWorks', 'visual', 'example', 'confusion', 'takeaway'];
@@ -82,4 +84,36 @@ it('all explainers have a visual section', () => {
     const hasVisual = e.sections.some((s) => s.type === 'visual');
     expect(hasVisual).toBe(true);
   }
+});
+
+const textsOf = (e) => e.sections.flatMap(({ content }) =>
+  (typeof content === 'string' ? [content] : Object.values(content || {})));
+
+it('every internal link and homepage pick points at a published piece', () => {
+  const slugs = new Set(allExplainers.map((e) => e.slug));
+  START_HERE.forEach((slug) => expect(slugs).toContain(slug));
+  for (const e of allExplainers) {
+    expect(getCategory(e.category)).not.toBeNull();
+    textsOf(e).flatMap(parseBlocks).flatMap((b) => b.parts || []).filter((p) => p.href).forEach(({ href }) => {
+      expect([...slugs].map((s) => `/explained/${s}`)).toContain(href);
+      expect(href).not.toBe(`/explained/${e.slug}`);
+    });
+  }
+});
+
+it('has no find-and-replace dashes or unbalanced markup left in the text', () => {
+  for (const e of allExplainers) {
+    for (const text of [e.title, e.promise, ...textsOf(e)]) {
+      expect(text).not.toMatch(/ {2}- {2}/);
+      expect((text.match(/`/g) || []).length % 2).toBe(0);
+    }
+  }
+});
+
+it('every unpublished piece has a written reason', () => {
+  const dir = path.join(__dirname, 'posts');
+  const index = fs.readFileSync(path.join(__dirname, 'index.js'), 'utf8');
+  const notes = fs.readFileSync(path.join(__dirname, '../../docs/EDITORIAL.md'), 'utf8');
+  fs.readdirSync(dir).filter((f) => !index.includes(`./posts/${f.replace('.js', '')}'`))
+    .forEach((f) => expect(notes).toContain(f));
 });

@@ -1,12 +1,10 @@
 const aiAgents = {
   slug: 'ai-agents-and-tools',
-  title: 'AI Agents: How They Use Tools',
-  promise: 'An AI agent is a language model that can take actions in the world, not just generate text. Here is the loop that makes it work.',
+  title: "How AI Agents Use Tools",
+  promise: "A model in a loop: decide, call a tool, read the result, decide again.",
   category: 'ai',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'AgentSteps',
   sections: [
     {

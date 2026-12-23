@@ -82,16 +82,17 @@ function formatIso8601(dateStr) {
   return new Date(dateStr + 'T12:00:00Z').toISOString();
 }
 
-const SITE_URL = 'https://boramriganka.github.io/get_news_app';
+const site = JSON.parse(readFileSync(resolve(ROOT, 'src/config/site.json'), 'utf8'));
+const SITE_URL = site.url;
 const BLOG_URL = `${SITE_URL}/blog`;
-const FEED_TITLE = 'Journal Blog';
-const FEED_DESCRIPTION = 'Essays on engineering, design, and the craft of building for the web.';
-const AUTHOR_NAME = 'Mriganka Bora';
-const AUTHOR_EMAIL = 'blog@journal.dev';
-const NOW = new Date().toUTCString();
+const FEED_TITLE = site.feedTitle;
+const FEED_DESCRIPTION = site.feedDescription;
+const AUTHOR_NAME = site.author;
 const MAX_ITEMS = 20;
 
 const items = blogPosts.slice(0, MAX_ITEMS);
+// Dated by the newest post, not the build, so unchanged feeds stay byte-identical.
+const UPDATED = items[0].date;
 
 // ---- RSS 2.0 ----
 
@@ -105,6 +106,7 @@ const rssItems = items
     <link>${escapeXml(link)}</link>
     <guid isPermaLink="true">${escapeXml(link)}</guid>
     <pubDate>${formatRfc2822(post.date)}</pubDate>
+    <dc:creator>${escapeXml(AUTHOR_NAME)}</dc:creator>
     <description>${escapeXml(description)}</description>
     <content:encoded><![CDATA[${flattenBlocks(post.content)}]]></content:encoded>
     ${(post.tags ?? []).map((t) => `<category>${escapeXml(t)}</category>`).join('\n    ')}
@@ -113,15 +115,14 @@ const rssItems = items
   .join('');
 
 const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>${escapeXml(FEED_TITLE)}</title>
     <link>${escapeXml(BLOG_URL)}</link>
     <description>${escapeXml(FEED_DESCRIPTION)}</description>
     <language>en-us</language>
-    <lastBuildDate>${NOW}</lastBuildDate>
+    <lastBuildDate>${formatRfc2822(UPDATED)}</lastBuildDate>
     <atom:link href="${escapeXml(SITE_URL)}/rss.xml" rel="self" type="application/rss+xml"/>
-    <managingEditor>${escapeXml(AUTHOR_EMAIL)} (${escapeXml(AUTHOR_NAME)})</managingEditor>
     ${rssItems}
   </channel>
 </rss>`;
@@ -152,7 +153,7 @@ const atomXml = `<?xml version="1.0" encoding="UTF-8"?>
   <link href="${escapeXml(BLOG_URL)}" rel="alternate"/>
   <link href="${escapeXml(SITE_URL)}/atom.xml" rel="self"/>
   <id>${escapeXml(BLOG_URL)}/</id>
-  <updated>${new Date().toISOString()}</updated>
+  <updated>${formatIso8601(UPDATED)}</updated>
   <subtitle>${escapeXml(FEED_DESCRIPTION)}</subtitle>
   <author><name>${escapeXml(AUTHOR_NAME)}</name></author>
   ${atomEntries}

@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { CATEGORIES, getCategory } from '../../explainers/categories';
 import { getByCategory, getBySlug } from '../../explainers/index';
 import { HOME_COPY, START_HERE } from '../../explainers/homeCopy';
-import { IDEA } from '../../explainers/eventLoopModel';
+import { IDEA } from '../../explainers/models/eventLoop';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { useDepth } from '../../hooks/useDepth';
 import { benchTheme, chapter } from '../Themes';

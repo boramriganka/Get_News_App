@@ -35,7 +35,6 @@ const Fallback = styled.div`
     font-size: 0.8rem;
     margin-top: 0.5rem;
     font-family: var(--font-sans);
-    opacity: 0.6;
   }
 `;
 

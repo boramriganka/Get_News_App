@@ -1,4 +1,5 @@
 import { estimateReadingTime } from '../utils/readingTime';
+import { DEPTHS } from './depths';
 import { getCategory } from './categories';
 import howChatGPTWorks from './posts/howChatGPTWorks';
 import tokenPrediction from './posts/tokenPrediction';
@@ -27,8 +28,31 @@ import rustNoviceToConsultant from './posts/rustNoviceToConsultant';
 import pavlovianHack from './posts/pavlovianHack';
 import frontendArchitecturesAI from './posts/frontendArchitecturesAI';
 import greatDecoupling from './posts/greatDecoupling';
+import closuresAndScope from './posts/closuresAndScope';
+import reactReconciliationFiber from './posts/reactReconciliationFiber';
+import coreWebVitals from './posts/coreWebVitals';
+import browserRenderingPipeline from './posts/browserRenderingPipeline';
+import vueReactivityInternals from './posts/vueReactivityInternals';
+import tokenizationDeepDive from './posts/tokenizationDeepDive';
+import mixtureOfExperts from './posts/mixtureOfExperts';
+
+// Minutes to read a piece at its longest single depth. Nobody reads all three
+// at once, so they are not added up.
+const readingTimeOf = (explainer) =>
+  Math.max(...DEPTHS.map(({ id }) => estimateReadingTime(
+    explainer.sections
+      .map(({ content }) => (typeof content === 'string' ? content : content?.[id] || ''))
+      .join(' ')
+  )));
 
 const allExplainers = [
+  closuresAndScope,
+  reactReconciliationFiber,
+  coreWebVitals,
+  browserRenderingPipeline,
+  vueReactivityInternals,
+  tokenizationDeepDive,
+  mixtureOfExperts,
   howChatGPTWorks,
   tokenPrediction,
   attentionTransformers,
@@ -56,7 +80,9 @@ const allExplainers = [
   pavlovianHack,
   frontendArchitecturesAI,
   greatDecoupling,
-].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+]
+  .map((e) => ({ ...e, readingTime: readingTimeOf(e) }))
+  .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;
 
@@ -64,17 +90,6 @@ export const getByCategory = (categoryId) =>
   allExplainers.filter((e) => e.category === categoryId);
 
 export const getFeatured = () => allExplainers.filter((e) => e.featured);
-
-export const explainerReadingTime = (explainer) => {
-  const text = explainer.sections
-    .map((s) => {
-      if (!s.content) return '';
-      if (typeof s.content === 'string') return s.content;
-      return Object.values(s.content).join(' ');
-    })
-    .join(' ');
-  return estimateReadingTime(text);
-};
 
 export const explainerCategory = (explainer) => getCategory(explainer.category);
 

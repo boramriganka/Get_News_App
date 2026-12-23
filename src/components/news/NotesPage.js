@@ -147,7 +147,6 @@ const DelBtn = styled.button`
   border: none;
   cursor: pointer;
   color: ${({ theme }) => theme.textSecondary};
-  opacity: 0.5;
   padding: 0.25rem;
   display: flex;
   &:hover { opacity: 1; color: #e5484d; }
@@ -160,7 +159,6 @@ const Empty = styled.div`
   font-style: italic;
   font-size: 1.2rem;
   color: ${({ theme }) => theme.textSecondary};
-  opacity: 0.6;
 `;
 
 // Unified memory index: every note and highlight, grouped by article,

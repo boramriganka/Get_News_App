@@ -88,7 +88,6 @@ const Empty = styled.p`
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.3rem;
-  opacity: 0.5;
   padding: 2rem 0;
 `;
 

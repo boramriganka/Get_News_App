@@ -35,9 +35,9 @@ const ScoreChip = styled.span.withConfig({
   }};
   color: ${({ theme, $score, $max }) => {
     const pct = $score / $max;
-    if (pct >= 0.7) return '#27ae60';
+    if (pct >= 0.7) return '#7fc2a5';
     if (pct >= 0.4) return theme.accent;
-    return '#e74c3c';
+    return '#ff9a88';
   }};
   padding: 0.2rem 0.6rem;
   font-size: 0.875rem;
@@ -100,9 +100,9 @@ const ScoreDisplay = styled.span.withConfig({
   font-size: 1.4rem;
   font-weight: 560;
   color: ${({ theme, $pct }) => {
-    if ($pct >= 0.7) return '#27ae60';
+    if ($pct >= 0.7) return '#7fc2a5';
     if ($pct >= 0.4) return theme.accent;
-    return '#e74c3c';
+    return '#ff9a88';
   }};
 `;
 
@@ -120,9 +120,9 @@ const ProgressFill = styled.div.withConfig({
   height: 100%;
   width: ${({ $pct }) => $pct * 100}%;
   background: ${({ theme, $pct }) => {
-    if ($pct >= 0.7) return '#27ae60';
+    if ($pct >= 0.7) return '#7fc2a5';
     if ($pct >= 0.4) return theme.accent;
-    return '#e74c3c';
+    return '#ff9a88';
   }};
   transition: all 0.3s;
 `;
@@ -211,7 +211,7 @@ const PortfolioRubric = () => {
         <ProgressTrack>
           <ProgressFill $pct={pct} />
         </ProgressTrack>
-        <span style={{ color: pct >= 0.7 ? '#27ae60' : pct >= 0.4 ? 'inherit' : '#e74c3c' }}>
+        <span style={{ color: pct >= 0.7 ? '#7fc2a5' : pct >= 0.4 ? 'inherit' : '#ff9a88' }}>
           {pct >= 0.7 ? 'Senior-level portfolio' : pct >= 0.4 ? 'Developing' : 'Typical toy project'}
         </span>
       </TotalBar>

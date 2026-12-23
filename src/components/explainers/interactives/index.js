@@ -16,6 +16,13 @@ export const INTERACTIVES = {
   ColorPaletteExplorer: React.lazy(() => import('./ColorPaletteExplorer')),
   VueMigration: React.lazy(() => import('./VueMigration')),
   PortfolioRubric: React.lazy(() => import('./PortfolioRubric')),
+  TokenizerLab: React.lazy(() => import('./TokenizerLab')),
+  ClosureLab: React.lazy(() => import('./ClosureLab')),
+  KeysLab: React.lazy(() => import('./KeysLab')),
+  VitalsLab: React.lazy(() => import('./VitalsLab')),
+  RenderPathLab: React.lazy(() => import('./RenderPathLab')),
+  ReactivityLab: React.lazy(() => import('./ReactivityLab')),
+  ExpertsLab: React.lazy(() => import('./ExpertsLab')),
 };
 
 export const INTERACTIVE_IDS = Object.keys(INTERACTIVES);

@@ -50,7 +50,6 @@ const InfoButton = styled.button`
   cursor: pointer;
   display: flex;
   align-items: center;
-  opacity: 0.5;
   transition: opacity 0.2s;
 
   &:hover { opacity: 1; }
@@ -88,7 +87,6 @@ const ControlLabel = styled.span`
   font-size: 0.8125rem;
   font-weight: 560;
   color: ${({ theme }) => theme.textSecondary};
-  opacity: 0.7;
   margin-right: -0.5rem;
 
   @media (max-width: 600px) { display: none; }
@@ -151,7 +149,6 @@ const EmptyMuted = styled.div`
 
   p {
     font-size: 1.2rem;
-    opacity: 0.5;
     font-style: italic;
     font-family: var(--font-serif);
     margin-bottom: 1.5rem;
@@ -368,7 +365,7 @@ const Main = () => {
         </EmptyMuted>
       ) : (
         <div style={{ textAlign: 'center', padding: '6rem 0' }}>
-          <p style={{ fontSize: '1.5rem', opacity: 0.4, fontFamily: 'var(--font-serif)', fontStyle: 'italic' }}>
+          <p style={{ fontSize: '1.5rem', opacity: 0.8, fontFamily: 'var(--font-serif)', fontStyle: 'italic' }}>
             Couldn't load stories right now. Please try again shortly.
           </p>
         </div>

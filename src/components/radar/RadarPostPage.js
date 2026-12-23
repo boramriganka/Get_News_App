@@ -30,7 +30,6 @@ const NotFound = styled.div`
 
   p {
     font-size: 1.5rem;
-    opacity: 0.5;
     font-family: var(--font-serif);
     font-style: italic;
     margin-bottom: 2rem;

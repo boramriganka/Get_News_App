@@ -3,7 +3,7 @@
 const newsAppPosts = [
   {
     slug: 'building-a-news-reader-i-actually-use',
-    title: 'Building a News Reader I Actually Use',
+    title: 'Building My Own News Reader',
     excerpt:
       'Curated sources, political bias labels, a capped read-later queue, and skeleton loading. The news section of this site started as a standalone app. This is its engineering story.',
     date: '2026-05-14',

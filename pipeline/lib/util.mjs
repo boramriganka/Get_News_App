@@ -2,6 +2,9 @@
 // 20-minute ingest job can run in CI without an npm install.
 
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+
+const site = JSON.parse(readFileSync(new URL('../../src/config/site.json', import.meta.url), 'utf8'));
 
 export const sha1 = (value) => createHash('sha1').update(String(value)).digest('hex');
 
@@ -101,7 +104,7 @@ export async function fetchText(url, { timeoutMs = 15000, retries = 2 } = {}) {
         signal: AbortSignal.timeout(timeoutMs),
         redirect: 'follow',
         headers: {
-          'user-agent': 'TechRadarBot/1.0 (+https://journalofficial.vercel.app/radar)',
+          'user-agent': `TechRadarBot/1.0 (+${site.url}/radar)`,
           accept: 'application/rss+xml, application/atom+xml, application/xml, application/json, text/xml, */*',
         },
       });

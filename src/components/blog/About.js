@@ -2,6 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
 import { Wrap, Split, Facts } from '../ui/editorial';
+import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { AUTHOR } from '../../data/blogPosts';
 
 const Page = styled(Wrap)`
@@ -29,7 +30,10 @@ const Body = styled.div`
   }
 `;
 
-const About = () => (
+const About = () => {
+  useDocumentTitle('About');
+
+  return (
   <Page>
     <h1>
       Hello, I am <em>{AUTHOR.name.split(' ')[0]}</em>.
@@ -80,6 +84,7 @@ const About = () => (
     </Facts>
     </Split>
   </Page>
-);
+  );
+};
 
 export default About;

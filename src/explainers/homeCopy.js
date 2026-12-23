@@ -11,9 +11,9 @@ export const HOME_COPY = {
 // Chosen by hand, one or two per topic. Order is the order on the page.
 export const START_HERE = [
   'how-chatgpt-works',
-  'react-re-renders-visualized',
-  'rag-retrieval-augmented-generation',
-  'custom-color-palette-case-study',
-  'react-vs-vue-mental-models',
-  'promises-and-async-await',
+  'react-reconciliation-fiber',
+  'tokenization-deep-dive',
+  'core-web-vitals',
+  'closures-and-scope',
+  'vue-reactivity-internals',
 ];

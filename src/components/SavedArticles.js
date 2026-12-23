@@ -33,7 +33,7 @@ const HeaderRow = styled.div`
   flex-wrap: wrap;
 `;
 
-const SectionTitle = styled.h2`
+const SectionTitle = styled.h1`
   font-size: clamp(2.5rem, 8vw, 4rem);
   color: ${({ theme }) => theme.text};
   line-height: 1;

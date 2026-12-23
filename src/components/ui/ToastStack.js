@@ -62,7 +62,6 @@ const DismissBtn = styled.button`
   background: none;
   border: none;
   color: ${({ theme }) => theme.body};
-  opacity: 0.5;
   cursor: pointer;
   padding: 0;
   font-size: 1rem;

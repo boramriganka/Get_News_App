@@ -76,7 +76,6 @@ const CodeBlock = styled.div`
 const Caption = styled.p`
   font-family: var(--font-mono);
   font-size: 0.875rem;
-  opacity: 0.55;
   line-height: 1.5;
 `;
 
@@ -152,7 +151,7 @@ async function fetchData() {
 
 const renderStep = (step) => (
   <Stage>
-    <CodeBlock>{step.code}</CodeBlock>
+    <CodeBlock tabIndex={0}>{step.code}</CodeBlock>
     <Timeline>
       {step.promises.map((p) => (
         <PromiseRow key={p.name}>

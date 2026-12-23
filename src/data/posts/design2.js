@@ -45,7 +45,7 @@ const designPosts2 = [
   },
   {
     slug: 'what-awwwards-winners-actually-have-in-common',
-    title: 'What Awwwards Winners Actually Have in Common',
+    title: 'What Awwwards Winners Have in Common',
     excerpt:
       'Strip away the WebGL and the winners share something cheaper: one extravagant bet, total typographic discipline, and craft in the last five percent.',
     date: '2025-01-22',

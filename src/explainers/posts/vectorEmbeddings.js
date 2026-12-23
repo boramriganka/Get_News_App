@@ -3,10 +3,8 @@ const vectorEmbeddings = {
   title: 'Vector Embeddings and Semantic Search',
   promise: 'Search used to mean matching keywords. Embeddings turn meaning itself into coordinates, so a computer can find the nearest idea instead of the nearest spelling.',
   category: 'ai',
-  readingTime: 11,
   publishedAt: '2026-06-08',
   featured: false,
-  premium: false,
   sections: [
     {
       type: 'what',

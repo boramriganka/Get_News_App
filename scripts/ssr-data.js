@@ -16,4 +16,5 @@ export {
 } from '../src/data/blogPosts.js';
 export { HOME_COPY, START_HERE } from '../src/explainers/homeCopy.js';
 export { DEPTHS } from '../src/explainers/depths.js';
-export { IDEA, SCENARIOS, run as runModel, caption } from '../src/explainers/eventLoopModel.js';
+export { IDEA, SCENARIOS, run as runModel, caption } from '../src/explainers/models/eventLoop.js';
+export { parseBlocks } from '../src/utils/richText.js';

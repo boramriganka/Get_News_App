@@ -1,12 +1,10 @@
 const vueMigration = {
   slug: 'vue-2-to-3-migration-simplified',
-  title: 'Vue 2 to 3 Migration, Simplified',
-  promise: 'Vue 3 is not a rewrite of your app. It is a set of targeted breaking changes and better APIs. Here is the path.',
+  title: "Moving From Vue 2 to Vue 3",
+  promise: "What breaks, what gets better, and an order to do it in.",
   category: 'vue',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'VueMigration',
   sections: [
     {

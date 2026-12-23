@@ -105,6 +105,9 @@ const BackToTop = styled.button.withConfig({
   transition: opacity 0.2s, color 0.2s, border-color 0.2s;
   z-index: 100;
 
+  /* on a phone it would sit on top of the text */
+  @media (max-width: 700px) { display: none; }
+
   &:hover {
     color: ${({ theme }) => theme.accent};
     border-color: ${({ theme }) => theme.accent};
@@ -118,10 +121,6 @@ const ExplainerPage = () => {
   const [showTop, setShowTop] = useState(false);
 
   useDocumentTitle(explainer ? explainer.title : null);
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [slug]);
 
   useEffect(() => {
     const onScroll = () => setShowTop(window.scrollY > 300);

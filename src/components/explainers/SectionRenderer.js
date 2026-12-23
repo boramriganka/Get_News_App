@@ -1,7 +1,21 @@
 import React, { Suspense } from 'react';
 import styled, { ThemeProvider } from 'styled-components';
+import { parseBlocks, parseInline } from '../../utils/richText';
+import { Link } from 'react-router-dom';
 import { benchTheme } from '../Themes';
 import { INTERACTIVES } from './interactives/index';
+
+const Inline = ({ parts }) =>
+  parts.map((p, i) => {
+    if (p.code) return <code key={i}>{p.code}</code>;
+    if (p.href) return <Link key={i} className="prose-link" to={p.href}>{p.text}</Link>;
+    return <React.Fragment key={i}>{p.text}</React.Fragment>;
+  });
+
+const Rich = ({ children }) =>
+  parseBlocks(children).map((b, i) => (b.type === 'code'
+    ? <pre key={i} tabIndex={0}><code>{b.text}</code></pre>
+    : <p key={i}><Inline parts={b.parts} /></p>));
 
 const resolveContent = (content, mode) => {
   if (!content) return null;
@@ -34,11 +48,21 @@ const parseSteps = (text) => {
   return null;
 };
 
-const Prose = styled.p`
+const Prose = styled.div`
   font: 400 clamp(18px, 1.35vw, 21px)/1.6 var(--font-read);
   max-width: 66ch;
 
-  & + & { margin-top: 0.75em; }
+  p + p, pre + p, p + pre { margin-top: 0.75em; }
+
+  code { font: 0.86em/1.4 var(--font-mono); overflow-wrap: anywhere; }
+
+  pre {
+    padding: 14px 16px;
+    overflow-x: auto;
+    background: ${({ theme }) => theme.surface};
+  }
+
+  pre code { font-size: 15px; line-height: 1.55; overflow-wrap: normal; }
 `;
 
 // Steps are numbered in the margin, large and thin.
@@ -50,6 +74,7 @@ const StepList = styled.ol`
 `;
 
 const StepItem = styled.li`
+  code { font: 0.86em/1.4 var(--font-mono); overflow-wrap: anywhere; }
   counter-increment: step;
   display: grid;
   grid-template-columns: 48px minmax(0, 1fr);
@@ -192,7 +217,7 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
             <DeepDive key={i} id={section.type}>
               <summary>Go deeper</summary>
               <div>
-                <Prose>{section.content}</Prose>
+                <Prose><Rich>{section.content}</Rich></Prose>
                 {section.links && section.links.length > 0 && (
                   <ul>
                     {section.links.map((link) => (
@@ -217,15 +242,15 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
             {label ? <h2>{label}</h2> : <span />}
             {parsed ? (
               <div>
-                {parsed.intro && <Prose>{parsed.intro}</Prose>}
+                {parsed.intro && <Prose><Rich>{parsed.intro}</Rich></Prose>}
                 <StepList>
                   {parsed.items.map((item, j) => (
-                    <StepItem key={j}><span>{item}</span></StepItem>
+                    <StepItem key={j}><span><Inline parts={parseInline(item)} /></span></StepItem>
                   ))}
                 </StepList>
               </div>
             ) : (
-              <Prose>{content}</Prose>
+              <Prose><Rich>{content}</Rich></Prose>
             )}
           </SectionBlock>
         );

@@ -1,5 +1,5 @@
-import { SCENARIOS, run, caption, lineText } from './eventLoopModel';
-import { DEPTHS } from './depths';
+import { SCENARIOS, run, caption, lineText } from './eventLoop';
+import { DEPTHS } from '../depths';
 
 const order = (name) => run(SCENARIOS[name].program).at(-1).out;
 

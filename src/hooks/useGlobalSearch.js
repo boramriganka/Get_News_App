@@ -13,7 +13,8 @@ const EXPLAINER_INDEX = allExplainers.map((e) => ({
   title: e.title,
   excerpt: e.promise ?? '',
   route: `/explained/${e.slug}`,
-  haystack: `${e.title} ${e.promise ?? ''} ${e.category ?? ''}`.toLowerCase(),
+  // Titles are plain on purpose; the slug keeps the technical name people type.
+  haystack: `${e.title} ${e.promise ?? ''} ${e.category ?? ''} ${e.slug.replace(/-/g, ' ')}`.toLowerCase(),
 }));
 
 const BLOG_INDEX = blogPosts.map((p) => ({

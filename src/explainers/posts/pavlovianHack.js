@@ -1,13 +1,10 @@
 const pavlovianHack = {
   slug: 'pavlovian-hack-subconscious-goals',
-  title: 'The Pavlovian Hack: Why Your Subconscious Ignores Your Goals (And How to Fix It)',
-  promise:
-    'Your conscious mind is weak and your unconscious is powerfully fast. The gap between them explains most productivity failure, and a three-minute daily conditioning habit can close it.',
+  title: "Keeping a Goal in Mind by Habit",
+  promise: "The idea: spend a few minutes a day picturing why a goal matters, while you do the work it needs.",
   category: 'case-studies',
-  readingTime: 9,
   publishedAt: '2026-06-19',
   featured: true,
-  premium: false,
   sections: [
     {
       type: 'what',

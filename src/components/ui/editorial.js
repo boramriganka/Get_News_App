@@ -165,7 +165,7 @@ const Row = styled(Link)`
   }
 `;
 
-const RowTitle = styled.h3`
+const RowTitle = styled.h2`
   font-size: clamp(22px, 2vw, 30px);
   line-height: 1.15;
 `;

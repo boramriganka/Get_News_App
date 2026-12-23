@@ -1,12 +1,10 @@
 const ragExplained = {
   slug: 'rag-retrieval-augmented-generation',
-  title: 'RAG: Retrieval-Augmented Generation',
-  promise: 'Language models hallucinate because they work from memory. RAG gives them a reference book to consult first.',
+  title: "RAG: Letting a Model Look Things Up",
+  promise: "On its own, a model answers from memory. Retrieval hands it the right page first.",
   category: 'ai',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'RAGDemo',
   sections: [
     {

@@ -1,13 +1,10 @@
 const frontendArchitecturesAI = {
   slug: '6-architectures-frontend-career-ai',
-  title: 'Beyond the Code: 6 Architectures That Will Save Your Frontend Career in the Age of AI',
-  promise:
-    'AI is commoditizing frontend implementation. The engineers who stay relevant are not faster coders; they are system designers who understand the six architectural patterns that define the AI era.',
+  title: "Six Frontend Patterns to Know When AI Writes the Components",
+  promise: "Vertical slices, a backend for the frontend, monorepos, model-driven UI, server-sent events and rendering. What each one is for.",
   category: 'frontend',
-  readingTime: 11,
   publishedAt: '2026-06-19',
   featured: true,
-  premium: false,
   sections: [
     {
       type: 'what',

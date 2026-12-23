@@ -63,7 +63,6 @@ const PopDisclaimer = styled.p`
   font-size: 0.8125rem;
   line-height: 1.5;
   color: ${({ theme }) => theme.textSecondary};
-  opacity: 0.7;
   margin: 0;
   padding-top: 0.6rem;
   border-top: 1px solid ${({ theme }) => theme.border};

@@ -109,7 +109,7 @@ const ReadQueuePage = () => {
           <Title>Your reading queue</Title>
           {queueItems.length > 0 && (
             <Subtitle>
-              [{queueItems.length} articles · {totalMinutes} min total]
+              [{queueItems.length} {queueItems.length === 1 ? 'article' : 'articles'} · {totalMinutes} min total]
             </Subtitle>
           )}
         </TitleGroup>
@@ -153,7 +153,8 @@ const ReadQueuePage = () => {
         </Grid>
       ) : (
         <EmptyState
-          message="Nothing queued yet. Add articles with the bookmark icon."
+          title="Nothing queued yet"
+          message="Use the clock icon on a story to keep it for later."
         />
       )}
     </PageContainer>

@@ -41,7 +41,7 @@ const TreeNode = styled.div.withConfig({
     return theme.text;
   }};
   transition: all 0.2s;
-  opacity: ${({ $state }) => $state === 'skip' ? 0.5 : 1};
+  opacity: ${({ $state }) => $state === 'skip' ? 0.75 : 1};
 `;
 
 const Dot = styled.span.withConfig({
@@ -136,8 +136,8 @@ const renderStep = (step) => (
         <TreeNode key={node.name} $depth={node.depth} $state={node.state}>
           <Dot $state={node.state} />
           {node.name}
-          {node.state === 'rerender' && <span style={{ opacity: 0.55, marginLeft: 'auto' }}>re-render</span>}
-          {node.state === 'skip' && <span style={{ opacity: 0.4, marginLeft: 'auto' }}>skipped</span>}
+          {node.state === 'rerender' && <span style={{ marginLeft: 'auto' }}>re-render</span>}
+          {node.state === 'skip' && <span style={{ marginLeft: 'auto' }}>skipped</span>}
         </TreeNode>
       ))}
     </TreeWrapper>
@@ -145,7 +145,7 @@ const renderStep = (step) => (
       <span><LegendDot $color="accent" />Re-renders now</span>
       <span><LegendDot />Skipped (no changes needed)</span>
     </Legend>
-    <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.875rem', opacity: 0.55, lineHeight: 1.5 }}>
+    <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.875rem', opacity: 0.8, lineHeight: 1.5 }}>
       {step.caption}
     </p>
   </Stage>

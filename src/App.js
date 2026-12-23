@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import styled from 'styled-components';
 
 import Store from './store/store';
@@ -11,6 +11,7 @@ import { useDarkMode } from './components/useDarkMode';
 import Header from './components/Header';
 import { ThemeProvider } from 'styled-components';
 import { GlobalStyles } from './components/globalstyles.js';
+import site from './config/site.json';
 import { Wrap } from './components/ui/editorial';
 import { lightTheme, darkTheme } from './components/Themes';
 import ToastStack from './components/ui/ToastStack';
@@ -26,6 +27,7 @@ const MainContent = styled.main`
   flex: 1;
   width: 100%;
   padding: 0;
+  outline: none;
 `;
 
 const Footer = styled.footer`
@@ -58,16 +60,42 @@ const FooterInner = styled(Wrap)`
   }
 `;
 
-// Re-runs the page fade on every navigation. Keying on pathname
-// remounts the wrapper, which restarts the CSS animation, a lightweight
-// stand-in for the View Transitions API that works in every browser.
+const SkipLink = styled.a`
+  position: absolute;
+  left: -999px;
+
+  &:focus {
+    left: 8px;
+    top: 8px;
+    z-index: 3000;
+    padding: 12px 16px;
+    background: ${({ theme }) => theme.text};
+    color: ${({ theme }) => theme.body};
+    font: 500 15px/1.2 var(--font-sans);
+  }
+`;
+
+// A new page starts at its top, with keyboard and screen-reader focus on its
+// content. Keying on the path also restarts the short page fade.
 const RouteTransition = ({ children }) => {
-  const location = useLocation();
-  return (
-    <div className="route-transition" key={location.pathname}>
-      {children}
-    </div>
-  );
+  const { pathname, hash } = useLocation();
+  const previous = useRef(pathname);
+
+  // React has just replaced the static HTML, so find a deep link's target again.
+  useEffect(() => {
+    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    if (previous.current === pathname) return;
+    previous.current = pathname;
+    if (hash) return;
+    window.scrollTo(0, 0);
+    document.getElementById('main')?.focus({ preventScroll: true });
+  }, [pathname, hash]);
+
+  return <div className="route-transition" key={pathname}>{children}</div>;
 };
 
 const App = () => {
@@ -79,12 +107,13 @@ const App = () => {
       <ThemeProvider theme={themeMode}>
         <BrowserRouter>
           <GlobalStyles />
+          <SkipLink href="#main">Skip to content</SkipLink>
           <StorageWarningBanner />
           <ToastStack />
           <AppContainer>
             <Header theme={theme} toggleTheme={themeToggler} />
 
-            <MainContent>
+            <MainContent id="main" tabIndex={-1}>
               <RouteTransition>
                 <AppRoutes />
               </RouteTransition>
@@ -94,7 +123,7 @@ const App = () => {
               <FooterInner>
                 <p>
                   Written and built by{' '}
-                  <a href="https://mrigankabora.com" target="_blank" rel="noopener noreferrer">Mriganka Bora</a>
+                  <a href={site.authorUrl} target="_blank" rel="noopener noreferrer">{site.author}</a>
                   , {new Date().getFullYear()}.
                 </p>
                 <nav aria-label="Footer">

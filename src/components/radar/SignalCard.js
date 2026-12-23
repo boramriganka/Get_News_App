@@ -108,7 +108,6 @@ const SmallLink = styled.a`
   color: ${({ theme }) => theme.accent};
 
   &:hover {
-    opacity: 0.7;
   }
 `;
 
@@ -120,7 +119,6 @@ const NoteLink = styled(Link)`
   border-bottom: 1px solid ${({ theme }) => theme.accent};
 
   &:hover {
-    opacity: 0.7;
   }
 `;
 
@@ -139,7 +137,6 @@ const LabChip = styled.span`
 
   em {
     font-style: normal;
-    opacity: 0.65;
   }
 `;
 

@@ -1,12 +1,10 @@
 const colorPaletteCaseStudy = {
   slug: 'custom-color-palette-case-study',
-  title: 'Building a Custom Color Palette: A Case Study',
-  promise: 'How to go from a single hex value to a complete, accessible, themeable color system in an afternoon.',
+  title: "A Color Palette From One Hex Value",
+  promise: "Going from a single brand color to a full, accessible theme.",
   category: 'case-studies',
-  readingTime: 5,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'ColorPaletteExplorer',
   sections: [
     {

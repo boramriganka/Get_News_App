@@ -122,7 +122,6 @@ const LabChip = styled.span`
 
   em {
     font-style: normal;
-    opacity: 0.65;
   }
 `;
 

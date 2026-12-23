@@ -123,7 +123,6 @@ const EmptyMuted = styled.div`
 
   p {
     font-size: 1.2rem;
-    opacity: 0.5;
     font-style: italic;
     font-family: var(--font-serif);
     margin-bottom: 1.5rem;
@@ -234,7 +233,7 @@ const CategoryNews = () => {
                 </Grid>
             ) : (
                 <div style={{textAlign: 'center', padding: '6rem 0'}}>
-                    <p style={{fontSize: '1.5rem', opacity: 0.4, fontStyle: 'italic', fontFamily: 'var(--font-serif)'}}>
+                    <p style={{fontSize: '1.5rem', opacity: 0.8, fontStyle: 'italic', fontFamily: 'var(--font-serif)'}}>
                         No articles found for this category.
                     </p>
                 </div>

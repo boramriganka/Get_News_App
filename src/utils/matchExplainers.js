@@ -18,6 +18,9 @@ export const EXPLAINER_KEYWORD_INDEX = {
   'color-systems-for-developers': ['color', 'hsl', 'rgb', 'oklch', 'palette', 'contrast'],
   'custom-color-palette-case-study': ['color palette', 'design system', 'brand color', 'design tokens'],
   'vue-2-to-3-migration-simplified': ['vue', 'migration', 'composition api', 'vue 3', 'vuex'],
+  'mixture-of-experts': ['mixture of experts', 'mixture-of-experts', 'moe', 'active parameters', 'sparse model'],
+  'core-web-vitals': ['core web vitals', 'lcp', 'cls', 'page speed', 'lighthouse'],
+  'browser-rendering-pipeline': ['rendering engine', 'chromium', 'webkit', 'blink', 'render-blocking'],
   'why-portfolio-projects-look-like-toys': ['portfolio', 'side project', 'junior developer', 'hiring', 'resume'],
 };
 

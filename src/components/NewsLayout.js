@@ -2,6 +2,7 @@ import React from 'react';
 import styled from 'styled-components';
 import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useSelector } from 'react-redux';
+import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { FEATURES } from '../config/features';
 
 const SectionBar = styled.div`
@@ -65,6 +66,10 @@ const NewsLayout = () => {
     FEATURES.importArchive && { to: '/news/import', label: 'Import' },
     { to: '/news/settings', label: 'Settings' },
   ].filter(Boolean);
+
+  // An article is titled by its headline, everything else by its section.
+  const current = [...sections, ...tools].find(({ to }) => to === location.pathname);
+  useDocumentTitle(location.state?.article?.title || (current && current.to !== '/news' ? `${current.label}, News` : 'News'));
 
   const render = ({ to, label }) => {
     const active = location.pathname === to;

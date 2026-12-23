@@ -1,12 +1,10 @@
 const jsEventLoop = {
   slug: 'javascript-event-loop',
-  title: 'The JavaScript Event Loop',
-  promise: 'JavaScript can only do one thing at a time, yet it handles thousands of concurrent requests. Here is how that works.',
+  title: "How the JavaScript Event Loop Works",
+  promise: "One thread, a few queues, and a fixed order for who goes next.",
   category: 'javascript',
-  readingTime: 5,
   publishedAt: '2026-06-01',
   featured: true,
-  premium: false,
   interactiveId: 'EventLoop',
   sections: [
     {

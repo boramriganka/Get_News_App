@@ -125,7 +125,7 @@ const Columns = styled.div`
   margin: 3rem 0 2rem;
 
   @media (max-width: 980px) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 2.5rem;
   }
 `;
@@ -181,7 +181,6 @@ const EmptyState = styled.p`
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 1.3rem;
-  opacity: 0.5;
   padding: 3rem 0;
 `;
 

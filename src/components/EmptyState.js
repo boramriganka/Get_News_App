@@ -26,7 +26,7 @@ const IconWrapper = styled.div`
   color: ${({ theme }) => theme.textSecondary};
 `;
 
-const Title = styled.h3`
+const Title = styled.h2`
   font-size: 1.75rem;
   color: ${({ theme }) => theme.text};
 `;
@@ -58,7 +58,7 @@ const EmptyState = ({ title, message, icon: Icon = BookmarkBorderIcon }) => {
       <IconWrapper>
         <Icon sx={{ fontSize: 40 }} />
       </IconWrapper>
-      <Title>{title}</Title>
+      {title && <Title>{title}</Title>}
       <Message>{message}</Message>
       <BrowseButton onClick={() => navigate('/news')}>Explore Stories</BrowseButton>
     </Container>

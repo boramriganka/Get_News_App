@@ -13,7 +13,7 @@
  * When JavaScript loads, React replaces #root as usual.
  *
  * Static files take precedence over the catch-all rewrite on both Netlify and
- * Vercel. Routes with no static file (the news reader, tags, the studio) are
+ * Vercel. Routes with no static file (the news reader, the studio) are
  * rewritten to app.html, the empty shell, so they never serve the homepage's
  * content or canonical URL.
  */
@@ -27,10 +27,11 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
 const BUILD_DIR = join(ROOT, 'build');
 
-// Canonical site origin. Must NOT end with a slash.
-const SITE_URL = 'https://journalofficial.vercel.app';
-const SITE_NAME = 'Journal';
-const AUTHOR_SITE = 'https://mrigankabora.com';
+// Domain, name and author all come from src/config/site.json.
+const site = JSON.parse(readFileSync(join(ROOT, 'src/config/site.json'), 'utf8'));
+const SITE_URL = site.url;
+const SITE_NAME = site.name;
+const AUTHOR_SITE = site.authorUrl;
 
 // ── 1. Bundle the pure-data source modules for Node use ──────────────────────
 
@@ -58,6 +59,7 @@ const {
   postReadingTime,
   HOME_COPY,
   DEPTHS,
+  parseBlocks,
   IDEA,
   SCENARIOS,
   runModel,
@@ -84,7 +86,7 @@ const STATIC_CSS = `
 .static nav ul,.static nav ol{display:flex;flex-wrap:wrap;gap:8px 22px;font:480 15px/1.5 Inter,Arial,sans-serif}
 .static main{padding-block:40px}.static h1,.static h2,.static h3{font-weight:420;line-height:1.04;letter-spacing:-.025em}
 .static h1{font-size:clamp(42px,8vw,128px);margin:16px 0 24px}.static h2{font-size:clamp(28px,3.4vw,52px);margin:44px 0 14px}.static h3{font-size:28px}
-.static p{max-width:66ch;margin-bottom:.75em}.static main li{padding:12px 0;border-top:1px solid #8a837555}.static main nav li{border:0;padding:0}.static main li a{text-decoration:none}
+.static p{max-width:66ch;margin-bottom:.75em}.static main li{padding:12px 0;border-top:1px solid #8a837555}.static main nav li{border:0;padding:0}.static main li a{text-decoration:none}.static pre{overflow-x:auto;padding:14px 16px;background:#e9e3d7;margin-bottom:.75em}.static code{font:15px/1.5 "JetBrains Mono",Menlo,monospace}.static details{margin:.5em 0}.static summary{cursor:pointer;font:500 15px/2 Inter,Arial,sans-serif}
 `.replace(/\n/g, '');
 
 // ── Utilities ─────────────────────────────────────────────────────────────────
@@ -116,16 +118,16 @@ const headingId = (text) =>
  * @param {string} opts.jsonLd       – serialised JSON-LD object (no <script> wrapper)
  * @param {string} opts.bodyHtml     – semantic HTML injected inside #root
  */
-function buildPage({ title, description, canonical, jsonLd, bodyHtml }) {
+function buildPage({ title, description, canonical, jsonLd, bodyHtml, published }) {
   let html = TEMPLATE;
 
   // ── <title> ─────────────────────────────────────────────────────────────────
-  html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${e(title)}</title>`);
+  html = html.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${e(title)}</title>`);
 
   // ── <meta name="description"> ───────────────────────────────────────────────
   html = html.replace(
     /<meta\s+name="description"[^>]*>/,
-    `<meta name="description" content="${a(description)}" />`,
+    () => `<meta name="description" content="${a(description)}" />`,
   );
 
   // ── Canonical + OG + JSON-LD (injected before </head>) ──────────────────────
@@ -136,18 +138,20 @@ function buildPage({ title, description, canonical, jsonLd, bodyHtml }) {
     `<meta property="og:title" content="${a(title)}" />`,
     `<meta property="og:description" content="${a(description)}" />`,
     `<meta property="og:url" content="${a(canonical)}" />`,
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${published ? 'article' : 'website'}" />`,
+    published ? `<meta property="article:published_time" content="${a(published)}" />` : null,
+    `<meta property="og:image" content="${SITE_URL}/android-chrome-512x512.png" />`,
     `<meta name="twitter:card" content="summary" />`,
     `<meta name="twitter:title" content="${a(title)}" />`,
     `<meta name="twitter:description" content="${a(description)}" />`,
     jsonLd
-      ? `<script type="application/ld+json">${jsonLd}</script>`
+      ? `<script type="application/ld+json">${jsonLd.replace(/</g, '\\u003c')}</script>`
       : null,
   ]
     .filter(Boolean)
     .join('\n    ');
 
-  html = html.replace('</head>', `    ${headExtras}\n  </head>`);
+  html = html.replace('</head>', () => `    ${headExtras}\n  </head>`);
 
   // ── Pre-rendered content inside #root ────────────────────────────────────────
   // React replaces #root on mount; this content is for crawlers and
@@ -160,8 +164,11 @@ function buildPage({ title, description, canonical, jsonLd, bodyHtml }) {
   return html;
 }
 
+const written = [];
+
 /** Write build/<routePath>/index.html, creating dirs as needed. */
-function writeRoute(routePath, html) {
+function writeRoute(routePath, html, lastmod) {
+  written.push({ path: routePath, lastmod });
   const segments = routePath.split('/').filter(Boolean);
   const dir =
     segments.length === 0
@@ -170,7 +177,6 @@ function writeRoute(routePath, html) {
   mkdirSync(dir, { recursive: true });
   const dest = join(dir, 'index.html');
   writeFileSync(dest, html, 'utf8');
-  console.log(`  ✓  ${routePath || '/'}  →  ${dest.replace(ROOT, '')}`);
 }
 
 // ── Shared navigation snippet (inside #root) ──────────────────────────────────
@@ -191,7 +197,7 @@ const FOOTER = `
     <a href="/news">News</a> ·
     <a href="/blog">Blog</a> ·
     <a href="/about">About</a> ·
-    <a href="${AUTHOR_SITE}" rel="noopener noreferrer">mrigankabora.com</a>
+    <a href="${AUTHOR_SITE}" rel="noopener noreferrer">${new URL(AUTHOR_SITE).host}</a>
   </nav>
   <p>Journal · © ${new Date().getFullYear()} <a href="${AUTHOR_SITE}">${e(AUTHOR.name)}</a></p>
 </footer>`;
@@ -204,7 +210,6 @@ const catShort = (catId) =>
 // ROUTE: / — Homepage
 // ════════════════════════════════════════════════════════════════════════════════
 {
-  console.log('\nGenerating homepage …');
 
   const featured = START_HERE.map(getBySlug).filter(Boolean);
 
@@ -287,7 +292,6 @@ ${FOOTER}`;
 // ROUTE: /explained/:slug — Individual explainer articles
 // ════════════════════════════════════════════════════════════════════════════════
 {
-  console.log(`\nGenerating ${allExplainers.length} explainer pages …`);
 
   // Section type → display heading for the default (simple) reading mode
   const SECTION_HEADINGS = {
@@ -301,36 +305,31 @@ ${FOOTER}`;
     deeperDive: 'Go deeper',
   };
 
-  /** Extract simple-mode text from a section's content field. */
-  const extractContent = (content) => {
-    if (!content) return '';
-    if (typeof content === 'string') return content;
-    // Object with mode keys — prefer 'simple', then first available
-    return content.simple ?? Object.values(content)[0] ?? '';
-  };
+  const inline = (parts) => parts.map((p) => {
+    if (p.code) return `<code>${e(p.code)}</code>`;
+    return p.href ? `<a href="${a(p.href)}">${e(p.text)}</a>` : e(p.text);
+  }).join('');
+  const rich = (text) => parseBlocks(text)
+    .map((b) => (b.type === 'code' ? `<pre><code>${e(b.text)}</code></pre>` : `<p>${inline(b.parts)}</p>`))
+    .join('');
 
-  /** Render one section to HTML. */
+  /** One section: the first depth in full, the deeper ones folded beneath it. */
   const renderSection = (section) => {
-    if (section.type === 'visual') return ''; // interactive — skip for static
-
     const heading = SECTION_HEADINGS[section.type];
-    if (!heading) return '';
+    const { content } = section;
+    if (!heading || !content) return '';
 
-    const text = extractContent(section.content);
-    if (!text) return '';
-
-    let html = `<h2>${e(heading)}</h2><p>${e(text)}</p>`;
-
-    if (section.type === 'deeperDive' && Array.isArray(section.links)) {
-      const links = section.links
-        .map(
-          (l) =>
-            `<li><a href="${a(l.url)}" rel="noopener noreferrer">${e(l.label)}</a></li>`,
-        )
-        .join('');
-      html += `<ul>${links}</ul>`;
+    let html = `<h2 id="${section.type}">${e(heading)}</h2>`;
+    if (typeof content === 'string') {
+      html += rich(content);
+    } else {
+      html += rich(content.simple);
+      html += DEPTHS.slice(1).filter((d) => content[d.id])
+        .map((d) => `<details><summary>${e(d.label)}</summary>${rich(content[d.id])}</details>`).join('');
     }
-
+    if (section.links) {
+      html += `<ul>${section.links.map((l) => `<li><a href="${a(l.url)}" rel="noopener noreferrer">${e(l.label)}</a></li>`).join('')}</ul>`;
+    }
     return html;
   };
 
@@ -403,11 +402,12 @@ ${FOOTER}`;
       title: `${explainer.title} · ${SITE_NAME}`,
       description: explainer.promise,
       canonical: `${SITE_URL}/explained/${explainer.slug}`,
+      published: explainer.publishedAt,
       jsonLd,
       bodyHtml,
     });
 
-    writeRoute(`/explained/${explainer.slug}`, html);
+    writeRoute(`/explained/${explainer.slug}`, html, explainer.publishedAt);
   }
 }
 
@@ -415,7 +415,6 @@ ${FOOTER}`;
 // ROUTE: /topic/:categoryId — Topic index pages
 // ════════════════════════════════════════════════════════════════════════════════
 {
-  console.log(`\nGenerating ${CATEGORIES.length} topic pages …`);
 
   for (const cat of CATEGORIES) {
     const explainers = allExplainers.filter((exp) => exp.category === cat.id);
@@ -485,7 +484,6 @@ ${FOOTER}`;
 // ROUTE: /blog — Blog index
 // ════════════════════════════════════════════════════════════════════════════════
 {
-  console.log(`\nGenerating blog index …`);
 
   const items = blogPosts
     .map((post) => {
@@ -552,7 +550,6 @@ ${FOOTER}`;
 // ROUTE: /blog/:slug — Individual blog posts
 // ════════════════════════════════════════════════════════════════════════════════
 {
-  console.log(`\nGenerating ${blogPosts.length} blog post pages …`);
 
   /** Render one blog content block to HTML. */
   const renderBlock = (block, idx) => {
@@ -646,11 +643,12 @@ ${FOOTER}`;
       title: `${post.title} · ${SITE_NAME}`,
       description: post.excerpt,
       canonical: `${SITE_URL}/blog/${post.slug}`,
+      published: post.date,
       jsonLd,
       bodyHtml,
     });
 
-    writeRoute(`/blog/${post.slug}`, html);
+    writeRoute(`/blog/${post.slug}`, html, post.date);
   }
 }
 
@@ -658,7 +656,6 @@ ${FOOTER}`;
 // ROUTE: /about
 // ════════════════════════════════════════════════════════════════════════════════
 {
-  console.log('\nGenerating /about …');
 
   const bodyHtml = `
 ${NAV}
@@ -744,10 +741,51 @@ ${FOOTER}`;
   writeRoute('/about', html);
 }
 
+// ════════════════════════════════════════════════════════════════════════════════
+// ROUTE: /blog/tag/:tag
+// ════════════════════════════════════════════════════════════════════════════════
+for (const tag of [...new Set(blogPosts.flatMap((p) => p.tags))]) {
+  const posts = blogPosts.filter((p) => p.tags.includes(tag));
+  const path = `/blog/tag/${encodeURIComponent(tag.toLowerCase())}`;
+  const description = `${posts.length} ${posts.length === 1 ? 'essay' : 'essays'} about ${tag} by ${AUTHOR.name}.`;
+  const html = buildPage({
+    title: `${tag} · ${SITE_NAME}`,
+    description,
+    canonical: SITE_URL + path,
+    jsonLd: JSON.stringify({ '@context': 'https://schema.org', '@type': 'CollectionPage', name: tag, description, url: SITE_URL + path }),
+    bodyHtml: `
+${NAV}
+<main>
+  <p><a href="/blog">Blog</a></p>
+  <h1>${e(tag)}</h1>
+  <ul>${posts.map((p) => `
+    <li><h2><a href="/blog/${p.slug}">${e(p.title)}</a></h2><p>${e(p.excerpt)}</p></li>`).join('')}
+  </ul>
+</main>
+${FOOTER}`,
+  });
+  // Written decoded: static hosts decode the request path before looking it up.
+  writeRoute(decodeURIComponent(path), html);
+  written[written.length - 1].path = path;
+}
+
+// ── Sitemap and robots.txt ────────────────────────────────────────────────────
+writeFileSync(join(BUILD_DIR, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${written.map(({ path, lastmod }) => `  <url><loc>${e(SITE_URL + path)}</loc>${lastmod ? `<lastmod>${lastmod}</lastmod>` : ''}</url>`).join('\n')}
+</urlset>
+`);
+writeFileSync(join(BUILD_DIR, 'robots.txt'), `User-agent: *
+Allow: /
+Disallow: /studio
+
+Sitemap: ${SITE_URL}/sitemap.xml
+`);
+
 // ── Cleanup temp bundle ───────────────────────────────────────────────────────
 try {
   const { unlinkSync } = await import('fs');
   unlinkSync(DATA_BUNDLE);
 } catch {}
 
-console.log('\n✅ Pre-render complete.\n');
+console.log(`[prerender] ${written.length} pages, sitemap.xml and robots.txt for ${SITE_URL}`);

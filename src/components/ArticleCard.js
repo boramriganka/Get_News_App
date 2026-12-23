@@ -5,7 +5,7 @@ import BookmarkIcon from '@mui/icons-material/Bookmark';
 import WatchLaterOutlinedIcon from '@mui/icons-material/WatchLaterOutlined';
 import WatchLaterIcon from '@mui/icons-material/WatchLater';
 import MoreVertIcon from '@mui/icons-material/MoreVert';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
@@ -96,14 +96,14 @@ const ImageContainer = styled.div.withConfig({
 `;
 
 const Content = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['variant'].includes(prop),
+  shouldForwardProp: (prop) => !['variant', '$wide'].includes(prop),
 })`
   display: flex;
   flex-direction: column;
   gap: 1rem;
 
-  ${({ variant }) => variant === 'hero' && `
-    grid-column: span 4;
+  ${({ variant, $wide }) => variant === 'hero' && `
+    grid-column: span ${$wide ? 10 : 4};
     padding-top: 0.5rem;
   `}
 `;
@@ -141,6 +141,9 @@ const Headline = styled.h2.withConfig({
   -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
+
+  a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.14em; }
+  a:focus-visible { outline-offset: -2px; }
 
   @media (max-width: 768px) {
     font-size: ${({ variant }) => variant === 'hero' ? '2.25rem' : '1.25rem'};
@@ -266,9 +269,11 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
     return new Date(dateStr).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   };
 
+  const articlePath = `/news/article/${encodeURIComponent(article.title)}`;
+
   const handleCardClick = (e) => {
     if (e.target.closest('.no-nav')) return;
-    navigate(`/news/article/${encodeURIComponent(article.title)}`, { state: { article } });
+    navigate(articlePath, { state: { article } });
   };
 
   const toggleBookmark = (e) => {
@@ -317,14 +322,12 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
   return (
     <>
       <Card variant={variant} onClick={handleCardClick}>
-        <ImageContainer variant={variant}>
-          <ImageWithFallback
-            src={article.urlToImage}
-            alt={article.title}
-            className="card-image"
-          />
-        </ImageContainer>
-        <Content variant={variant}>
+        {article.urlToImage && (
+          <ImageContainer variant={variant}>
+            <ImageWithFallback src={article.urlToImage} alt="" className="card-image" />
+          </ImageContainer>
+        )}
+        <Content variant={variant} $wide={!article.urlToImage}>
           <Meta>
             <span>{article.source?.name || 'News'}</span>
             <BiasLabel sourceId={sourceId} sourceName={article.source?.name} />
@@ -342,7 +345,9 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
               </ClusterBadge>
             )}
           </Meta>
-          <Headline variant={variant}>{article.title}</Headline>
+          <Headline variant={variant}>
+            <Link className="no-nav" to={articlePath} state={{ article }}>{article.title}</Link>
+          </Headline>
           {radarTopics.length > 0 && (
             <RadarRow>
               <RadarChip>In Radar</RadarChip>

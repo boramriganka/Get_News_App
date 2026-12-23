@@ -47,6 +47,10 @@ export const GlobalStyles = createGlobalStyle`
     text-wrap: balance;
   }
 
+  p, h1, h2, h3, blockquote {
+    overflow-wrap: anywhere;
+  }
+
   p {
     text-wrap: pretty;
   }

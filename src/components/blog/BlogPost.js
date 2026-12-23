@@ -31,6 +31,9 @@ const BackToTop = styled.button.withConfig({
   transition: opacity 0.2s, color 0.2s, border-color 0.2s;
   z-index: 100;
 
+  /* on a phone it would sit on top of the text */
+  @media (max-width: 700px) { display: none; }
+
   &:hover {
     color: ${({ theme }) => theme.accent};
     border-color: ${({ theme }) => theme.accent};
@@ -186,7 +189,8 @@ const AuthorCard = styled.div`
 `;
 
 const AuthorBlurb = styled.div`
-  h4 {
+  h2 {
+    letter-spacing: 0;
     font-family: var(--font-sans);
     font-size: 0.875rem;
     font-weight: 500;
@@ -289,10 +293,6 @@ const BlogPost = () => {
     : [];
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [slug]);
-
-  useEffect(() => {
     const onScroll = () => {
       setShowTop(window.scrollY > 300);
     };
@@ -376,7 +376,7 @@ const BlogPost = () => {
 
           <AuthorCard>
             <AuthorBlurb>
-              <h4>{AUTHOR.name}</h4>
+              <h2>{AUTHOR.name}</h2>
               <p>{AUTHOR.bio}</p>
             </AuthorBlurb>
           </AuthorCard>

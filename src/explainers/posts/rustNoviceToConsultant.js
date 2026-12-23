@@ -1,13 +1,10 @@
 const rustNoviceToConsultant = {
   slug: 'novice-to-consultant-rust-roadmap',
-  title: 'From Novice to Consultant: A Strategic Roadmap to Mastering Rust',
-  promise:
-    "Rust's reputation for a steep learning curve is overstated. This six-stage roadmap moves you from zero to consultant-level mastery through consistency, not brute force.",
+  title: "Learning Rust in Six Stages",
+  promise: "Start with ownership, let the compiler teach you, then build a web service. An order that works in small sessions.",
   category: 'case-studies',
-  readingTime: 8,
   publishedAt: '2026-06-19',
   featured: true,
-  premium: false,
   sections: [
     {
       type: 'what',
