@@ -1,5 +1,6 @@
 import React, { Suspense } from 'react';
 import styled, { ThemeProvider } from 'styled-components';
+import { labelsFor } from '../../explainers/sectionLabels';
 import { parseBlocks, parseInline } from '../../utils/richText';
 import { Link } from 'react-router-dom';
 import { benchTheme } from '../Themes';
@@ -168,15 +169,30 @@ const DeepDive = styled.details`
   }
 `;
 
-const SECTION_LABELS = {
-  what: 'What is this',
-  analogy: 'Think of it like',
-  why: 'Why it matters',
-  howItWorks: 'How it works',
-  example: 'Real example',
-  confusion: 'Common confusion',
-  takeaway: 'Key takeaway',
-};
+const Steps = styled.ol`
+  list-style: none;
+  counter-reset: step;
+
+  li {
+    counter-increment: step;
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    padding: 12px 0;
+    border-top: 1px solid ${({ theme }) => theme.border};
+    font: 400 clamp(17px, 1.25vw, 19px)/1.5 var(--font-read);
+  }
+  li::before { content: counter(step); font: 500 15px/1.75 var(--font-sans); color: ${({ theme }) => theme.accent}; }
+  b { display: block; font: 560 16px/1.5 var(--font-sans); }
+`;
+
+const Numbers = styled.dl`
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 24px 28px;
+
+  dt { font: 420 clamp(30px, 3.2vw, 48px)/1.1 var(--font-serif); letter-spacing: -0.03em; color: ${({ theme }) => theme.accent}; }
+  dd { margin-top: 6px; font: 400 17px/1.45 var(--font-read); }
+`;
 
 // Contents list for a piece: only sections that will actually be drawn.
 export const sectionLinks = (explainer) =>
@@ -185,12 +201,14 @@ export const sectionLinks = (explainer) =>
       if (s.type === 'visual') {
         return INTERACTIVES[explainer.interactiveId] ? { id: 'demo', label: 'Try it' } : null;
       }
-      if (s.type === 'deeperDive') return { id: s.type, label: 'Go deeper' };
-      return SECTION_LABELS[s.type] ? { id: s.type, label: SECTION_LABELS[s.type] } : null;
+      const label = labelsFor(explainer)[s.type];
+      return label ? { id: s.type, label } : null;
     })
     .filter(Boolean);
 
-const SectionRenderer = ({ sections, interactiveId, mode }) => {
+const SectionRenderer = ({ explainer, mode }) => {
+  const { sections, interactiveId } = explainer;
+  const labels = labelsFor(explainer);
   const Interactive = interactiveId ? INTERACTIVES[interactiveId] : null;
 
   return (
@@ -214,8 +232,8 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
 
         if (section.type === 'deeperDive') {
           return (
-            <DeepDive key={i} id={section.type}>
-              <summary>Go deeper</summary>
+            <DeepDive key={i} id={section.type} open={explainer.kind === 'paper'}>
+              <summary>{labels.deeperDive}</summary>
               <div>
                 <Prose><Rich>{section.content}</Rich></Prose>
                 {section.links && section.links.length > 0 && (
@@ -232,9 +250,22 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
           );
         }
 
+        if (section.items) {
+          return (
+            <SectionBlock key={i} id={section.type}>
+              <h2>{labels[section.type]}</h2>
+              {section.type === 'numbers' ? (
+                <Numbers>{section.items.map(([n, text]) => <div key={text}><dt>{n}</dt><dd>{text}</dd></div>)}</Numbers>
+              ) : (
+                <Steps>{section.items.map(([name, text]) => <li key={name}><div><b>{name}</b>{text}</div></li>)}</Steps>
+              )}
+            </SectionBlock>
+          );
+        }
+
         const content = resolveContent(section.content, mode);
         if (!content) return null;
-        const label = SECTION_LABELS[section.type];
+        const label = labels[section.type];
         const parsed = parseSteps(content);
 
         return (

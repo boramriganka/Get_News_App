@@ -149,9 +149,15 @@ const ExplainerPage = () => {
             <Lead>{explainer.promise}</Lead>
             <Details>
               <div>
-                <dt>Published</dt>
+                <dt>{explainer.kind === 'paper' ? 'Added' : 'Published'}</dt>
                 <dd>{new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</dd>
               </div>
+              {explainer.source && (
+                <div>
+                  <dt>Source</dt>
+                  <dd>{explainer.source}</dd>
+                </div>
+              )}
               <div>
                 <dt>Length</dt>
                 <dd>{explainer.readingTime} minutes</dd>
@@ -172,8 +178,7 @@ const ExplainerPage = () => {
           </ModeBar>
 
           <SectionRenderer
-            sections={explainer.sections}
-            interactiveId={explainer.interactiveId}
+            explainer={explainer}
             mode={mode}
           />
         </article>

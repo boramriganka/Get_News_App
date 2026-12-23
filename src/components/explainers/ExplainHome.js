@@ -2,7 +2,7 @@ import React, { useContext } from 'react';
 import styled, { ThemeContext, ThemeProvider } from 'styled-components';
 import { Link } from 'react-router-dom';
 import { CATEGORIES, getCategory } from '../../explainers/categories';
-import { getByCategory, getBySlug } from '../../explainers/index';
+import { getByCategory, getBySlug, groupPieces } from '../../explainers/index';
 import { HOME_COPY, START_HERE } from '../../explainers/homeCopy';
 import { IDEA } from '../../explainers/models/eventLoop';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
@@ -138,6 +138,14 @@ const TopicHead = styled.div.withConfig(noTransient)`
   @media (max-width: 900px) { position: static; }
 `;
 
+const GroupLabel = styled.h4`
+  font: 560 15px/1.4 var(--font-sans);
+  letter-spacing: 0;
+  padding-bottom: 8px;
+
+  ul + & { margin-top: 32px; }
+`;
+
 const Pieces = styled.ul`
   list-style: none;
 
@@ -217,16 +225,23 @@ const ExplainHome = () => {
               <h3><Link to={`/topic/${cat.id}`}>{cat.short}</Link></h3>
               <p>{cat.blurb}</p>
             </TopicHead>
-            <Pieces>
-              {getByCategory(cat.id).map((e) => (
-                <li key={e.slug}>
-                  <Link to={`/explained/${e.slug}`}>
-                    {e.title}
-                    <small>{e.readingTime} min</small>
-                  </Link>
-                </li>
+            <div>
+              {groupPieces(getByCategory(cat.id)).map(({ title, pieces }) => (
+                <React.Fragment key={title || 'all'}>
+                  {title && <GroupLabel>{title}</GroupLabel>}
+                  <Pieces>
+                    {pieces.map((e) => (
+                      <li key={e.slug}>
+                        <Link to={`/explained/${e.slug}`}>
+                          {e.title}
+                          <small>{e.readingTime} min</small>
+                        </Link>
+                      </li>
+                    ))}
+                  </Pieces>
+                </React.Fragment>
               ))}
-            </Pieces>
+            </div>
           </TopicBlock>
         ))}
       </Section>
