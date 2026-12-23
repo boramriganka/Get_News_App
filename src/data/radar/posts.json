@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2026-12-23T17:11:23.823Z",
+  "updatedAt": "2026-12-23T19:40:58.820Z",
   "items": [
+    {
+      "id": "post_cd6757a78a69",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-23",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Updates to Vercel Agent Investigations in Observability Plus",
+          "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Tell HN: Claude Is Stopping My Everything",
+          "url": "https://news.ycombinator.com/item?id=51019938",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Starship Caught",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 45 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Updates to Vercel Agent Investigations in Observability Plus — 1 source, importance 0.74, on the AI agents beat.",
+            "Tell HN: Claude Is Stopping My Everything — 1 source, importance 0.66, on the LLMs beat.",
+            "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data — 1 source, importance 0.66, on the LLMs beat.",
+            "Mistral launching new Max-Tier: $1.8k in Vibe usage — 1 source, importance 0.65, on the LLMs beat.",
+            "Google got Gemini back to the frontier — 1 source, importance 0.65, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Updates to Vercel Agent Investigations in Observability Plus",
+              "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Tell HN: Claude Is Stopping My Everything",
+              "url": "https://news.ycombinator.com/item?id=51019938",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+              "url": "https://news.ycombinator.com/item?id=51016411",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+              "url": "https://mistral.ai/pricing",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Google got Gemini back to the frontier",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Starship Caught",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-23",
+      "createdAt": "2026-12-23T19:40:58.818Z",
+      "publishedAt": "2026-12-23T19:40:58.820Z",
+      "autoPublished": true
+    },
     {
       "id": "post_597804486c34",
       "type": "signal",
@@ -7445,63 +7556,6 @@
       "digestDate": "2026-12-11",
       "createdAt": "2026-12-11T06:46:11.587Z",
       "publishedAt": "2026-12-11T06:46:11.588Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_10faf65d0588",
-      "type": "signal",
-      "title": "On the science of autonomous research and discovery I",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "On the science of autonomous research and discovery I",
-          "url": "https://arxiv.org/abs/2612.15488v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “On the science of autonomous research and discovery I”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "On the science of autonomous research and discovery I",
-              "url": "https://arxiv.org/abs/2612.15488v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b81821afa717",
-      "createdAt": "2026-12-10T23:58:38.768Z",
-      "publishedAt": "2026-12-10T23:58:38.768Z",
       "autoPublished": true
     }
   ]
