@@ -22,6 +22,68 @@ The site has two primary features plus a personal section (see
 - **Personal blog** — long-form essays and case files at `/blog`, linked from
   the menu and footer.
 
+## Screenshots
+
+Captured from a local build of the app (`npm start`), light theme, desktop
+viewport.
+
+### Explainers home (`/`)
+
+The public homepage: plain-English explainers browsable by topic.
+
+![Explainers home](docs/screenshots/01-explainers-home.jpg)
+
+### Explainer detail (`/explained/:slug`)
+
+An individual explainer with reader-mode switching (ELI5 / Developer /
+Interview).
+
+![Explainer detail](docs/screenshots/02-explainer-detail.jpg)
+
+### Topic page (`/topic/:categoryId`)
+
+Explainers filtered by topic — AI, Frontend, JavaScript, React, and more.
+
+![Topic page](docs/screenshots/03-topic-page.jpg)
+
+### Tech Radar studio (`/studio`)
+
+The internal signal engine: live signal stream, published notes, daily
+briefing, and editorial queue counts.
+
+![Tech Radar studio](docs/screenshots/04-tech-radar.jpg)
+
+### Radar signal note (`/studio/post/:id`)
+
+A generated, source-attributed signal note with a "why it matters"
+breakdown.
+
+![Radar signal note](docs/screenshots/07-radar-signal-post.jpg)
+
+### Personal blog (`/blog`)
+
+Long-form essays and case files, human-written.
+
+![Personal blog](docs/screenshots/05-personal-blog.jpg)
+
+### Blog post (`/blog/:slug`)
+
+A blog post with an auto-generated table of contents.
+
+![Blog post](docs/screenshots/06-blog-post.jpg)
+
+### News reader (`/news`)
+
+The original app this repo started as — categories, filters, a read queue,
+and saved articles. Live stories require a NewsAPI key and network access,
+so a local run without both shows this reader's empty state.
+
+![News reader](docs/screenshots/08-news-reader.jpg)
+
+### About (`/about`)
+
+![About](docs/screenshots/09-about.jpg)
+
 ## Running it
 
 ```bash
