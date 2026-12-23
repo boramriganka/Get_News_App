@@ -1,0 +1,88 @@
+[
+  {
+    "route": "/",
+    "safe": "home",
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "criticalIds": [
+      "button-name(1)"
+    ],
+    "seriousIds": []
+  },
+  {
+    "route": "/explained/how-chatgpt-works",
+    "safe": "explained",
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "criticalIds": [
+      "button-name(1)"
+    ],
+    "seriousIds": []
+  },
+  {
+    "route": "/topic/ai",
+    "safe": "topic",
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "criticalIds": [
+      "button-name(1)"
+    ],
+    "seriousIds": []
+  },
+  {
+    "route": "/news",
+    "safe": "news",
+    "critical": 1,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0,
+    "criticalIds": [
+      "button-name(1)"
+    ],
+    "seriousIds": [
+      "color-contrast(2)"
+    ]
+  },
+  {
+    "route": "/news/tech",
+    "safe": "newstech",
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "criticalIds": [
+      "button-name(1)"
+    ],
+    "seriousIds": []
+  },
+  {
+    "route": "/blog",
+    "safe": "blog",
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "criticalIds": [
+      "button-name(1)"
+    ],
+    "seriousIds": []
+  },
+  {
+    "route": "/blog/building-a-news-reader-i-actually-use",
+    "safe": "blogpost",
+    "critical": 1,
+    "serious": 0,
+    "moderate": 0,
+    "minor": 0,
+    "criticalIds": [
+      "button-name(1)"
+    ],
+    "seriousIds": []
+  }
+]
