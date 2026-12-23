@@ -12,7 +12,6 @@ const Pill = styled.button.withConfig({
   border: 1px solid ${({ $color }) => $color}4D;
   font-size: 11px;
   padding: 2px 8px;
-  border-radius: 10px;
   font-weight: 500;
   white-space: nowrap;
   font-family: inherit;
@@ -45,11 +44,9 @@ const PopDot = styled.span`
 `;
 
 const PopLabel = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.text};
 `;
 
@@ -62,9 +59,8 @@ const PopNote = styled.p`
 `;
 
 const PopDisclaimer = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.04em;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   line-height: 1.5;
   color: ${({ theme }) => theme.textSecondary};
   opacity: 0.7;
@@ -113,7 +109,7 @@ const SourceInfoPopover = ({ sourceId, sourceName }) => {
           onClick={(e) => e.stopPropagation()}
           anchorOrigin={{ vertical: 'bottom', horizontal: 'left' }}
           transformOrigin={{ vertical: 'top', horizontal: 'left' }}
-          PaperProps={{ sx: { borderRadius: '10px', boxShadow: '0 10px 40px rgba(0,0,0,0.18)' } }}
+          PaperProps={{ sx: { borderRadius: 0, boxShadow: '0 10px 40px rgba(0,0,0,0.18)' } }}
         >
           <PopBody>
             <PopHeader>

@@ -12,7 +12,6 @@ const Container = styled.div`
   text-align: center;
   gap: 1.5rem;
   border: 1px dashed ${({ theme }) => theme.border};
-  border-radius: 12px;
   margin: 2rem 0;
 `;
 
@@ -43,8 +42,7 @@ const BrowseButton = styled.button`
   background: ${({ theme }) => theme.text};
   color: ${({ theme }) => theme.body};
   border: none;
-  border-radius: 4px;
-  font-weight: 700;
+  font-weight: 560;
   cursor: pointer;
   transition: transform 0.2s;
 

@@ -9,21 +9,18 @@ const TriggerBtn = styled.button.withConfig({
   display: flex;
   align-items: center;
   gap: 0.45rem;
-  background: ${({ theme, $active }) => ($active ? theme.accent : 'transparent')};
-  border: 1px solid ${({ theme, $active }) => ($active ? theme.accent : theme.border)};
-  border-radius: 6px;
+  background: ${({ theme, $active }) => ($active ? theme.text : 'transparent')};
+  border: 1px solid ${({ theme, $active }) => ($active ? theme.text : theme.border)};
   padding: 0.55rem 0.9rem;
-  font-family: var(--font-mono);
-  font-weight: 600;
-  font-size: 0.7rem;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: ${({ theme, $active }) => ($active ? '#fff' : theme.textSecondary)};
+  font-family: var(--font-sans);
+  font-weight: 560;
+  font-size: 0.875rem;
+  color: ${({ theme, $active }) => ($active ? theme.body : theme.textSecondary)};
   cursor: pointer;
   white-space: nowrap;
   transition: all 0.15s;
 
-  &:hover { border-color: ${({ theme }) => theme.accent}; color: ${({ theme, $active }) => ($active ? '#fff' : theme.text)}; }
+  &:hover { border-color: ${({ theme }) => theme.accent}; color: ${({ theme, $active }) => ($active ? theme.body : theme.text)}; }
 `;
 
 const Panel = styled.div`
@@ -42,11 +39,9 @@ const PanelHead = styled.div`
 `;
 
 const PanelTitle = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.text};
 `;
 
@@ -54,10 +49,8 @@ const TextBtn = styled.button`
   background: none;
   border: none;
   cursor: pointer;
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.accent};
   padding: 0.2rem 0.3rem;
 
@@ -69,7 +62,6 @@ const SearchBox = styled.input`
   margin: 0.75rem 1rem;
   padding: 0.55rem 0.75rem;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 6px;
   background: ${({ theme }) => theme.body};
   color: ${({ theme }) => theme.text};
   font-family: var(--font-read);
@@ -89,7 +81,6 @@ const Row = styled.label`
   align-items: center;
   gap: 0.6rem;
   padding: 0.5rem 0.6rem;
-  border-radius: 6px;
   cursor: pointer;
   font-family: var(--font-read);
   font-size: 0.9rem;
@@ -146,7 +137,7 @@ const SourceFilter = ({ sources, selected, onChange }) => {
         onClose={() => setAnchor(null)}
         anchorOrigin={{ vertical: 'bottom', horizontal: 'left' }}
         transformOrigin={{ vertical: 'top', horizontal: 'left' }}
-        PaperProps={{ sx: { borderRadius: '10px', mt: 0.5, boxShadow: '0 10px 40px rgba(0,0,0,0.18)' } }}
+        PaperProps={{ sx: { borderRadius: 0, mt: 0.5, boxShadow: '0 10px 40px rgba(0,0,0,0.18)' } }}
       >
         <Panel>
           <PanelHead>

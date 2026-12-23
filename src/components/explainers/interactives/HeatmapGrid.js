@@ -23,7 +23,7 @@ const Cell = styled.div.withConfig({
   align-items: center;
   justify-content: center;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   font-weight: ${({ $isHeader }) => $isHeader ? 600 : 400};
   background: ${({ theme, $value, $isHeader, $accent }) => {
     if ($isHeader) return theme.surface;
@@ -37,7 +37,6 @@ const Cell = styled.div.withConfig({
     if ($isHeader) return theme.textSecondary;
     return $value > 0.5 ? '#fff' : theme.text;
   }};
-  border-radius: 4px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -51,14 +50,13 @@ const Legend = styled.div`
   gap: 0.75rem;
   margin-top: 1rem;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
 `;
 
 const GradientBar = styled.div`
   width: 80px;
   height: 10px;
-  border-radius: 3px;
   background: linear-gradient(to right, rgba(106,100,90,0.1), rgba(226,103,74,0.9));
 `;
 
@@ -71,7 +69,7 @@ const HeatmapGrid = ({ rowLabels, colLabels, values, title }) => {
   return (
     <div>
       {title && (
-        <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', marginBottom: '0.75rem', opacity: 0.6, letterSpacing: '0.06em', textTransform: 'uppercase' }}>
+        <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.875rem', marginBottom: '0.75rem', opacity: 0.6, }}>
           {title}
         </p>
       )}

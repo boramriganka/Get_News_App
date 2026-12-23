@@ -43,11 +43,8 @@ const ClearButton = styled.button`
   background: none;
   border: 1px solid ${({ theme }) => theme.border};
   padding: 0.5rem 1rem;
-  border-radius: 4px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-size: 0.72rem;
+  font-weight: 560;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.text};
   cursor: pointer;
   transition: all 0.2s;
@@ -71,21 +68,18 @@ const FilterControl = styled.div`
   gap: 0.4rem;
 
   label {
-    font-size: 0.68rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    font-size: 0.8125rem;
+    font-weight: 560;
     color: ${({ theme }) => theme.textSecondary};
   }
 
   select, input {
     padding: 0.6rem 0.85rem;
     border: 1px solid ${({ theme }) => theme.border};
-    border-radius: 4px;
     background: ${({ theme }) => theme.body};
     color: ${({ theme }) => theme.text};
     font-family: inherit;
-    font-weight: 600;
+    font-weight: 560;
     font-size: 0.85rem;
 
     &:focus {
@@ -109,17 +103,15 @@ const WeekHeader = styled.div`
 `;
 
 const WeekTitle = styled.h2`
-  font-size: 1rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  font-size: 1.75rem;
+  font-weight: 420;
   margin: 0;
 `;
 
 const WeekCount = styled.span`
   font-size: 0.8rem;
   color: ${({ theme }) => theme.textSecondary};
-  font-weight: 600;
+  font-weight: 560;
 `;
 
 const HistoryRow = styled.button`
@@ -141,17 +133,17 @@ const HistoryRow = styled.button`
 const RowTitle = styled.h3`
   font-family: var(--font-serif);
   font-size: 1.15rem;
-  font-weight: 500;
+  font-weight: 400;
   margin: 0;
   line-height: 1.3;
   transition: color 0.2s;
 `;
 
 const RowMeta = styled.span`
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   white-space: nowrap;
-  font-weight: 600;
+  font-weight: 560;
 `;
 
 // ISO week key (YYYY-Www) from a local date, plus a friendly label.
@@ -269,7 +261,7 @@ const HistoryPage = () => {
             size="small"
             startIcon={<FileDownloadIcon />}
             onClick={handleExport}
-            sx={{ textTransform: 'none', fontWeight: 700, fontSize: '0.75rem' }}
+            sx={{ textTransform: 'none', fontWeight: 560, fontSize: '0.875rem' }}
           >
             Export
           </Button>

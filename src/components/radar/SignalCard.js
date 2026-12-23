@@ -14,11 +14,9 @@ const MetaRow = styled.div`
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0.4rem 1rem;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 0.7rem;
 
@@ -65,11 +63,9 @@ const TagChip = styled.button`
   background: none;
   border: 1px solid ${({ theme }) => theme.border};
   color: ${({ theme }) => theme.textSecondary};
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   padding: 0.3rem 0.6rem;
   cursor: pointer;
   transition: all 0.2s;
@@ -84,9 +80,8 @@ const Meter = styled.span`
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
-  letter-spacing: 0.08em;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
 
   i {
@@ -107,11 +102,9 @@ const Meter = styled.span`
 `;
 
 const SmallLink = styled.a`
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
 
   &:hover {
@@ -120,11 +113,9 @@ const SmallLink = styled.a`
 `;
 
 const NoteLink = styled(Link)`
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   border-bottom: 1px solid ${({ theme }) => theme.accent};
 
@@ -134,11 +125,9 @@ const NoteLink = styled(Link)`
 `;
 
 const LabChip = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   padding: 0.3rem 0.6rem;
   border: 1px dashed ${({ theme }) => theme.accent};
   color: ${({ theme }) => theme.accent};

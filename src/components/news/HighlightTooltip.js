@@ -15,13 +15,10 @@ const Tip = styled.button`
   background: ${({ theme }) => theme.text};
   color: ${({ theme }) => theme.body};
   border: none;
-  border-radius: 6px;
   padding: 0.4rem 0.7rem;
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 560;
   cursor: pointer;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
   white-space: nowrap;

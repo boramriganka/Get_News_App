@@ -43,23 +43,19 @@ const SectionHeader = styled.div`
 `;
 
 const SectionTitle = styled.h2`
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: ${({ theme }) => theme.textSecondary};
+  font-size: 1.75rem;
+  font-weight: 420;
+  color: ${({ theme }) => theme.text};
   margin: 0;
 `;
 
 const ClearBtn = styled.button`
   background: none;
   border: none;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: 0.875rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.textSecondary};
   cursor: pointer;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
 
   &:hover { color: ${({ theme }) => theme.accent}; }
 `;
@@ -79,17 +75,16 @@ const MuteRow = styled.li`
   justify-content: space-between;
   padding: 0.75rem 1rem;
   background: ${({ theme }) => theme.border}22;
-  border-radius: 4px;
   gap: 1rem;
 `;
 
 const MuteValue = styled.span`
-  font-weight: 600;
+  font-weight: 560;
   font-size: 0.95rem;
 `;
 
 const DateAdded = styled.span`
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   margin-left: auto;
 `;
@@ -102,7 +97,6 @@ const RemoveBtn = styled.button`
   display: flex;
   align-items: center;
   padding: 4px;
-  border-radius: 4px;
   transition: color 0.15s;
 
   &:hover { color: ${({ theme }) => theme.accent}; }

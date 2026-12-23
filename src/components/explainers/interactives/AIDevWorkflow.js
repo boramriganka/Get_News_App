@@ -18,9 +18,8 @@ const Tab = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   padding: 0.35rem 0.875rem;
-  border-radius: 6px;
   border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
   background: ${({ theme, $active }) => $active ? theme.accent + '18' : theme.surface};
   color: ${({ theme, $active }) => $active ? theme.accent : theme.textSecondary};

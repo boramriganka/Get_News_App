@@ -16,7 +16,7 @@ const Banner = styled.div`
   justify-content: space-between;
   gap: 1rem;
   font-size: 0.875rem;
-  font-weight: 600;
+  font-weight: 560;
 `;
 
 const BannerActions = styled.div`
@@ -28,17 +28,16 @@ const BannerActions = styled.div`
 const ManageLink = styled(Link)`
   color: #1c1c1c;
   text-decoration: underline;
-  font-weight: 800;
+  font-weight: 560;
 `;
 
 const DismissBtn = styled.button`
   background: none;
   border: 1px solid #1c1c1c44;
   color: #1c1c1c;
-  border-radius: 3px;
   padding: 0.2rem 0.6rem;
-  font-size: 0.75rem;
-  font-weight: 800;
+  font-size: 0.875rem;
+  font-weight: 560;
   cursor: pointer;
 `;
 

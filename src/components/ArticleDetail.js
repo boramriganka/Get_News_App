@@ -12,6 +12,7 @@ import { BIAS_MAP } from '../data/sourceBias';
 import ArticleCard from './ArticleCard';
 import { cleanArticleContent } from '../utils/cleanContent';
 import { markRead } from '../store/readingHistorySlice';
+import { StoryParagraphs } from './news/StoryText';
 import { matchExplainers } from '../utils/matchExplainers';
 import { STOPWORDS } from '../utils/stopwords';
 import { selectNoteForArticle } from '../store/notesSlice';
@@ -33,10 +34,8 @@ const Breadcrumb = styled.div`
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 2.5rem;
 `;
@@ -46,10 +45,8 @@ const BreadcrumbBtn = styled.button`
   border: none;
   padding: 0;
   cursor: pointer;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.accent};
 
   &:hover { text-decoration: underline; }
@@ -66,13 +63,10 @@ const ChipRow = styled.div`
 
 const SourceChip = styled.span`
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   padding: 0.2rem 0.6rem;
-  border-radius: 4px;
   background: ${({ theme }) => theme.accent}18;
   color: ${({ theme }) => theme.accent};
   border: 1px solid ${({ theme }) => theme.accent}30;
@@ -80,12 +74,9 @@ const SourceChip = styled.span`
 
 const BiasTag = styled.span`
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   padding: 0.2rem 0.55rem;
-  border-radius: 4px;
   background: ${({ theme }) => theme.border};
   color: ${({ theme }) => theme.textSecondary};
 `;
@@ -93,7 +84,7 @@ const BiasTag = styled.span`
 const Title = styled.h1`
   font-family: var(--font-serif);
   font-size: clamp(2rem, 5vw, 3.25rem);
-  font-weight: 500;
+  font-weight: 420;
   line-height: 1.1;
   letter-spacing: -0.02em;
   color: ${({ theme }) => theme.text};
@@ -115,9 +106,8 @@ const MetaRow = styled.div`
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   padding: 1.1rem 0;
   border-top: 1px solid ${({ theme }) => theme.border};
@@ -147,7 +137,6 @@ const ActionBtn = styled.button.withConfig({
   border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
   width: 30px;
   height: 30px;
-  border-radius: 6px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -180,24 +169,19 @@ const ChipStrip = styled.div`
   padding: 0.875rem 1rem;
   background: ${({ theme }) => theme.accent}0d;
   border-left: 3px solid ${({ theme }) => theme.accent};
-  border-radius: 0 4px 4px 0;
 `;
 
 const ChipLabel = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
 `;
 
 const ExplainerChip = styled(Link)`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.06em;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   padding: 0.3rem 0.7rem;
-  border-radius: 4px;
   border: 1px solid ${({ theme }) => theme.accent}50;
   color: ${({ theme }) => theme.accent};
   transition: all 0.15s;
@@ -205,7 +189,7 @@ const ExplainerChip = styled(Link)`
   &:hover {
     background: ${({ theme }) => theme.accent};
     border-color: ${({ theme }) => theme.accent};
-    color: #fff;
+    color: ${({ theme }) => theme.onAccent};
   }
 `;
 
@@ -219,12 +203,10 @@ const pulse = keyframes`
 const SummariseBtn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$loading'].includes(p),
 })`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 560;
   padding: 0.35rem 0.8rem;
-  border-radius: 6px;
   border: 1px solid ${({ theme, $loading }) => $loading ? theme.border : theme.accent};
   background: transparent;
   color: ${({ theme, $loading }) => $loading ? theme.textSecondary : theme.accent};
@@ -241,8 +223,8 @@ const SummariseBtn = styled.button.withConfig({
 `;
 
 const ErrorNote = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
   margin-left: 0.75rem;
 `;
@@ -251,7 +233,6 @@ const SummaryBox = styled.div`
   background: ${({ theme }) => theme.accent}0d;
   border-left: 3px solid ${({ theme }) => theme.accent};
   padding: 1.25rem 1.5rem;
-  border-radius: 0 6px 6px 0;
   margin-bottom: 2rem;
   font-family: var(--font-read);
   font-size: 0.95rem;
@@ -274,7 +255,7 @@ const SummaryBox = styled.div`
     &::before {
       content: '•';
       color: ${({ theme }) => theme.accent};
-      font-weight: 700;
+      font-weight: 560;
       flex-shrink: 0;
       margin-top: 0.05em;
     }
@@ -298,7 +279,6 @@ const SkeletonLine = styled.div`
   );
   background-size: 200% 100%;
   animation: ${shimmer} 1.5s infinite linear;
-  border-radius: 3px;
   margin-bottom: 1.5em;
   width: ${({ $w }) => $w || '100%'};
 `;
@@ -321,10 +301,8 @@ const ViewOriginalLink = styled.a`
   align-items: center;
   gap: 0.35rem;
   margin-top: 2.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   padding-bottom: 2px;
   border-bottom: 1px solid ${({ theme }) => theme.border};
@@ -347,7 +325,6 @@ const HighlightQuote = styled.blockquote`
   padding: 0.75rem 1.1rem;
   border-left: 3px solid ${({ theme }) => theme.accent};
   background: ${({ theme }) => theme.accent}0d;
-  border-radius: 0 6px 6px 0;
   font-family: var(--font-read);
   font-size: 0.95rem;
   font-style: italic;
@@ -362,11 +339,9 @@ const PerspectiveSection = styled.div`
 `;
 
 const SectionLabel = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 2rem;
 `;
@@ -392,10 +367,8 @@ const BackLink = styled.button`
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   cursor: pointer;
   color: ${({ theme }) => theme.textSecondary};
   transition: color 0.15s;
@@ -550,7 +523,7 @@ const ArticleDetail = () => {
         <Breadcrumb>
           <BreadcrumbBtn onClick={() => navigate(-1)}>← News</BreadcrumbBtn>
         </Breadcrumb>
-        <Title style={{ fontFamily: 'inherit', fontWeight: 900 }}>
+        <Title style={{ fontFamily: 'inherit', fontWeight: 560 }}>
           {isSearching ? 'Searching…' : 'Story not found'}
         </Title>
         <Deck>
@@ -730,13 +703,13 @@ const ArticleDetail = () => {
       <div ref={bodyRef}>
         {contentStatus === 'ready' && (
           <ArticleBody>
-            {fullContent.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+            <StoryParagraphs paragraphs={fullContent.paragraphs} />
           </ArticleBody>
         )}
 
         {contentStatus === 'failed' && (
           <ArticleBody>
-            <p>{cleanArticleContent(activeArticle.content) || activeArticle.description}</p>
+            <StoryParagraphs paragraphs={[cleanArticleContent(activeArticle.content) || activeArticle.description]} />
           </ArticleBody>
         )}
       </div>

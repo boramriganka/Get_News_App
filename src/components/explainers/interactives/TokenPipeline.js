@@ -11,9 +11,7 @@ const Stage = styled.div`
 
 const Title = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.accent};
 `;
 
@@ -29,7 +27,6 @@ const Token = styled.span.withConfig({
   font-family: var(--font-mono);
   font-size: 0.82rem;
   padding: 0.25rem 0.5rem;
-  border-radius: 5px;
   border: 1px solid ${({ theme }) => theme.border};
   background: ${({ theme, $state }) => {
     if ($state === 'active') return theme.accent;
@@ -37,7 +34,7 @@ const Token = styled.span.withConfig({
     return 'transparent';
   }};
   color: ${({ theme, $state }) => {
-    if ($state === 'active') return '#fff';
+    if ($state === 'active') return theme.onAccent;
     return theme.text;
   }};
   transition: all 0.3s;
@@ -57,13 +54,12 @@ const ProbItem = styled.div.withConfig({
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
 
   .bar {
     height: 14px;
     background: ${({ theme }) => theme.border};
-    border-radius: 3px;
     overflow: hidden;
   }
 
@@ -72,7 +68,6 @@ const ProbItem = styled.div.withConfig({
     width: ${({ $w }) => $w}%;
     background: ${({ theme }) => theme.accent};
     opacity: 0.7;
-    border-radius: 3px;
     transition: width 0.4s;
   }
 `;
@@ -88,31 +83,31 @@ const tokens = inputText.split(' ');
 
 const STEPS = [
   {
-    title: 'Step 1 — Your text becomes tokens',
+    title: '1. Your text becomes tokens',
     tokens: tokens.map((t, i) => ({ t, state: 'pending' })),
     probs: [],
     desc: 'ChatGPT does not read whole words. It reads tokens: fragments of words, punctuation, or spaces. Your sentence is split before any computation begins.',
   },
   {
-    title: 'Step 2 — Each token gets an embedding',
+    title: '2. Each token gets an embedding',
     tokens: tokens.map((t, i) => ({ t, state: i < 3 ? 'done' : 'pending' })),
     probs: [],
     desc: 'Each token is converted to a vector of numbers (its "embedding"). Similar words land near each other in this high-dimensional space. "cat" is close to "dog", far from "database".',
   },
   {
-    title: 'Step 3 — Attention: tokens look at each other',
+    title: '3. Attention: tokens look at each other',
     tokens: tokens.map((t, i) => ({ t, state: i === 3 ? 'active' : 'done' })),
     probs: [],
     desc: 'The attention mechanism lets every token ask: "which other tokens matter for understanding me right now?" The word "sat" attends strongly to "cat" and weakly to "The".',
   },
   {
-    title: 'Step 4 — 96 layers of this, repeated',
+    title: '4. 96 layers of this, repeated',
     tokens: tokens.map((t) => ({ t, state: 'done' })),
     probs: [],
     desc: 'GPT-4 runs this process through 96 transformer layers. Each layer refines the understanding. By the final layer, the model has a rich contextual representation of the entire sequence.',
   },
   {
-    title: 'Step 5 — A probability distribution over next tokens',
+    title: '5. A probability distribution over next tokens',
     tokens: tokens.map((t) => ({ t, state: 'done' })),
     probs: [
       { label: 'mat', w: 88 },

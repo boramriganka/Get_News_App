@@ -9,7 +9,6 @@ const pulse = keyframes`
 
 const SkeletonBase = styled.div`
   background: ${({ theme }) => theme.border}44;
-  border-radius: 4px;
   animation: ${pulse} 1.5s ease-in-out infinite;
 `;
 

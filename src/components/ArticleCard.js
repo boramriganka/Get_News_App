@@ -14,6 +14,7 @@ import Tooltip from '@mui/material/Tooltip';
 import ImageWithFallback from './ImageWithFallback';
 import { estimateFeedReadTime } from '../utils/readingTime';
 import { addToQueue, removeFromQueue } from '../store/readQueueSlice';
+import StoryText from './news/StoryText';
 import BiasLabel from './BiasLabel';
 import { muteSource } from '../store/muteFiltersSlice';
 import { showToast } from '../store/toastSlice';
@@ -75,9 +76,9 @@ const Card = styled.div.withConfig({
 const ImageContainer = styled.div.withConfig({
   shouldForwardProp: (prop) => !['variant'].includes(prop),
 })`
+  width: 100%;
   overflow: hidden;
   position: relative;
-  border-radius: 2px;
   aspect-ratio: 16 / 10;
   background: ${({ theme }) => theme.border}22;
 
@@ -109,12 +110,12 @@ const Content = styled.div.withConfig({
 
 const Meta = styled.div`
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  gap: 0.35rem 0.6rem;
+  white-space: nowrap;
+  font-size: 0.875rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.accent};
 
   span.dot {
@@ -135,9 +136,9 @@ const Headline = styled.h2.withConfig({
   color: ${({ theme }) => theme.text};
   margin: 0;
   line-height: 1.1;
-  font-weight: 900;
+  font-weight: 420;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
 
@@ -154,35 +155,29 @@ const RadarRow = styled.div`
 `;
 
 const RadarChip = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 560;
   padding: 0.15rem 0.5rem;
-  border-radius: 4px;
   background: ${({ theme }) => theme.accent}14;
   color: ${({ theme }) => theme.accent};
   border: 1px solid ${({ theme }) => theme.accent}33;
 `;
 
 const RadarTag = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.05em;
   color: ${({ theme }) => theme.textSecondary};
 `;
 
 const ClusterBadge = styled.span`
   display: inline-flex;
   align-items: center;
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
+  font-size: 0.8125rem;
+  font-weight: 560;
   text-transform: none;
   padding: 0.1rem 0.45rem;
-  border-radius: 10px;
   background: ${({ theme }) => theme.border};
   color: ${({ theme }) => theme.textSecondary};
 `;
@@ -217,15 +212,9 @@ const AuthorInfo = styled.div`
   padding-right: 1rem;
 
   span {
-    font-weight: 700;
+    font-weight: 560;
     color: ${({ theme }) => theme.text};
   }
-`;
-
-const ReadingTime = styled.span`
-  font-size: 12px;
-  color: #888;
-  margin-right: auto;
 `;
 
 const BookmarkBtn = styled.button`
@@ -363,13 +352,12 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
             </RadarRow>
           )}
           {(variant === 'hero' || variant === 'featured') && (
-            <Summary variant={variant}>{article.description}</Summary>
+            <Summary variant={variant}><StoryText>{article.description}</StoryText></Summary>
           )}
           <Footer>
             <AuthorInfo>
               By <span>{article.author || 'Editorial Staff'}</span>
             </AuthorInfo>
-            <ReadingTime>{readingTime} min read</ReadingTime>
             <div className="no-nav" style={{ display: 'flex', gap: '4px', alignItems: 'center' }}>
               <Tooltip title={isInQueue ? "Remove from queue" : "Read later"}>
                 <BookmarkBtn
@@ -420,7 +408,7 @@ const ArticleCard = ({ article, variant = 'compact' }) => {
         onClose={handleMenuClose}
         onClick={(e) => e.stopPropagation()}
         MenuListProps={{ role: 'menu', 'aria-label': 'Article actions' }}
-        PaperProps={{ sx: { minWidth: 200, borderRadius: '8px' } }}
+        PaperProps={{ sx: { minWidth: 200, borderRadius: 0 } }}
       >
         <MenuItem role="menuitem" onClick={handleMuteSource} disabled={!article.source?.name}>
           Mute this source

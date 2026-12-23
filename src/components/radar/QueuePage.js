@@ -15,11 +15,9 @@ const Page = styled.div`
 
 const BackLink = styled(Link)`
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 2.5rem;
   transition: color 0.2s;
@@ -31,7 +29,7 @@ const BackLink = styled(Link)`
 
 const Title = styled.h1`
   font-size: clamp(2rem, 5vw, 3.4rem);
-  font-weight: 460;
+  font-weight: 420;
   letter-spacing: -0.025em;
   margin-bottom: 1.25rem;
 `;
@@ -53,11 +51,9 @@ const DraftRow = styled(Link)`
 
   small {
     display: block;
-    font-family: var(--font-mono);
-    font-size: 0.66rem;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
     font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     color: ${({ theme }) => theme.accent};
     margin-bottom: 0.5rem;
 
@@ -111,7 +107,7 @@ const HowTo = styled.div`
   }
 
   pre {
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.8rem;
     line-height: 1.7;
     overflow-x: auto;
@@ -123,7 +119,7 @@ const QueuePage = () => (
     <BackLink to="/radar">Back to the radar</BackLink>
     <Title>Editorial queue</Title>
     <Lede>
-      Machine-drafted, human-gated. Nothing here is published — these drafts wait for review,
+      Machine-drafted, human-gated. Nothing here is published. These drafts wait for review,
       and the full article formats always do.
     </Lede>
 
@@ -143,7 +139,7 @@ const QueuePage = () => (
     )}
 
     <HowTo>
-      <p>Reviewing happens in the repo — approve or reject a draft, then commit and push to deploy:</p>
+      <p>Reviewing happens in the repo: approve or reject a draft, then commit and push to deploy:</p>
       <pre>{`npm run radar:review
 npm run radar:approve -- <postId>
 npm run radar:reject  -- <postId>`}</pre>

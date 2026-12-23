@@ -12,11 +12,9 @@ const Page = styled.div`
 
 const BackLink = styled(Link)`
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 3rem;
   transition: color 0.2s;

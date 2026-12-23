@@ -13,8 +13,8 @@ import { showToast } from '../store/toastSlice';
 import { buildJsonExport, buildMarkdownExport, triggerDownload } from '../utils/exportArticles';
 
 const PageContainer = styled.div`
-  padding: 2rem 1.5rem;
-  max-width: 1280px;
+  padding: 2rem var(--gut);
+  max-width: 1760px;
   margin: 0 auto;
 `;
 
@@ -43,7 +43,7 @@ const Title = styled.h1`
   font-size: clamp(2.5rem, 8vw, 4rem);
   line-height: 1;
   margin: 0;
-  font-weight: 900;
+  font-weight: 420;
 `;
 
 const Subtitle = styled.p`
@@ -57,11 +57,8 @@ const ClearButton = styled.button`
   background: none;
   border: 1px solid ${({ theme }) => theme.border};
   padding: 0.75rem 1.5rem;
-  border-radius: 4px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  font-size: 0.75rem;
+  font-weight: 560;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.text};
   cursor: pointer;
   transition: all 0.2s;
@@ -124,7 +121,7 @@ const ReadQueuePage = () => {
               onClick={(e) => setExportAnchor(e.currentTarget)}
               aria-haspopup="menu"
               aria-expanded={Boolean(exportAnchor)}
-              sx={{ textTransform: 'none', fontWeight: 700, fontSize: '0.75rem' }}
+              sx={{ textTransform: 'none', fontWeight: 560, fontSize: '0.875rem' }}
             >
               Export
             </Button>

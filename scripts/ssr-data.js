@@ -1,5 +1,5 @@
 // Entry point compiled by esbuild for the prerender script.
-// Only imports pure-data modules — no JSX, no browser APIs.
+// Only imports pure-data modules: no JSX, no browser APIs.
 export {
   default as allExplainers,
   getBySlug,
@@ -14,3 +14,6 @@ export {
   formatPostDate,
   postReadingTime,
 } from '../src/data/blogPosts.js';
+export { HOME_COPY, START_HERE } from '../src/explainers/homeCopy.js';
+export { DEPTHS } from '../src/explainers/depths.js';
+export { IDEA, SCENARIOS, run as runModel, caption } from '../src/explainers/eventLoopModel.js';

@@ -24,11 +24,9 @@ const Page = styled.div`
 
 const BackLink = styled(Link)`
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 2rem;
   transition: color 0.2s;
@@ -47,11 +45,9 @@ const Tabs = styled.div`
 const Tab = styled(Link).withConfig({
   shouldForwardProp: (prop) => !['$active'].includes(prop),
 })`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   padding: 0.6rem 1rem;
   border: 1px solid ${({ theme, $active }) => ($active ? theme.text : theme.border)};
   background: ${({ theme, $active }) => ($active ? theme.text : 'none')};
@@ -60,7 +56,7 @@ const Tab = styled(Link).withConfig({
 
 const Title = styled.h1`
   font-size: clamp(2rem, 5vw, 3.4rem);
-  font-weight: 460;
+  font-weight: 420;
   letter-spacing: -0.025em;
   line-height: 1.05;
   margin-bottom: 1.25rem;
@@ -77,11 +73,8 @@ const Lede = styled.p`
 `;
 
 const GroupLabel = styled.h2`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 1.75rem;
+  font-weight: 420;
   color: ${({ theme }) => theme.accent};
   margin: 2.5rem 0 0.75rem;
 `;
@@ -105,11 +98,9 @@ const Row = styled.div`
 
   small {
     display: block;
-    font-family: var(--font-mono);
-    font-size: 0.64rem;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
     font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     color: ${({ theme }) => theme.textSecondary};
     margin-top: 0.35rem;
   }
@@ -136,7 +127,7 @@ const ComputedDigest = ({ days, title, lede }) => {
       <Title>{title}</Title>
       <Lede>{lede}</Lede>
       {windowClusters.length === 0 ? (
-        <Empty>Nothing in this window yet — the radar will fill it in.</Empty>
+        <Empty>Nothing in this window yet. The radar will fill it in.</Empty>
       ) : (
         <>
           <GroupLabel>Top clusters · last {days === 1 ? '24 hours' : `${days} days`}</GroupLabel>
@@ -158,7 +149,7 @@ const ComputedDigest = ({ days, title, lede }) => {
               <GroupLabel>Activity by beat</GroupLabel>
               {topBeats.map(([tag, count]) => (
                 <Row key={tag}>
-                  <small style={{ marginTop: 0 }}>{topicLabel(tag)} — {count} signal{count === 1 ? '' : 's'}</small>
+                  <small style={{ marginTop: 0 }}>{topicLabel(tag)}, {count} signal{count === 1 ? '' : 's'}</small>
                 </Row>
               ))}
             </>
@@ -185,7 +176,7 @@ const DigestPage = () => {
         <ComputedDigest
           days={7}
           title="Weekly digest"
-          lede="The last seven days of the signal stream, grouped and ranked — clusters first, then where the activity concentrated."
+          lede="The last seven days of the signal stream, grouped and ranked: clusters first, then where the activity concentrated."
         />
       ) : latestBriefing ? (
         <PostArticle post={latestBriefing} />
@@ -193,7 +184,7 @@ const DigestPage = () => {
         <ComputedDigest
           days={1}
           title="Daily briefing"
-          lede="No published briefing yet — this is the live view of the last 24 hours. The pipeline publishes a reviewed-or-gated briefing once a day."
+          lede="No published briefing yet. This is the live view of the last 24 hours. The pipeline publishes a reviewed-or-gated briefing once a day."
         />
       )}
     </Page>

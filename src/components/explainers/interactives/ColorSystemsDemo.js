@@ -19,23 +19,20 @@ const Swatch = styled.div.withConfig({
 })`
   width: 52px;
   height: 52px;
-  border-radius: 8px;
   background: ${({ $bg }) => $bg};
   display: flex;
   align-items: flex-end;
   padding: 4px;
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: 0.8125rem;
   color: ${({ $text }) => $text};
   cursor: default;
 `;
 
 const ScaleLabel = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   margin-bottom: 0.5rem;
 `;
 

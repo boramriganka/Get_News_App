@@ -22,8 +22,8 @@ import { Link } from 'react-router-dom';
 const BATCH = 24; // articles rendered per lazy-load increment
 
 const PageContainer = styled.div`
-  padding: 2rem 1.5rem;
-  max-width: 1280px;
+  padding: 2rem var(--gut);
+  max-width: 1760px;
   margin: 0 auto;
 `;
 
@@ -37,7 +37,7 @@ const Title = styled.h1`
   font-size: clamp(3rem, 10vw, 6rem);
   line-height: 1;
   margin: 0;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.035em;
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -84,11 +84,9 @@ const Controls = styled.div`
 `;
 
 const ControlLabel = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.textSecondary};
   opacity: 0.7;
   margin-right: -0.5rem;
@@ -100,7 +98,6 @@ const SortGroup = styled.div`
   display: flex;
   align-items: center;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 6px;
   overflow: hidden;
   flex-shrink: 0;
 `;
@@ -111,16 +108,14 @@ const SortBtn = styled.button.withConfig({
   display: flex;
   align-items: center;
   gap: 0.4rem;
-  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  background: ${({ theme, $active }) => $active ? theme.text : 'transparent'};
   border: none;
   border-right: 1px solid ${({ theme }) => theme.border};
   padding: 0.55rem 0.9rem;
-  font-family: var(--font-mono);
-  font-weight: 600;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
+  font-family: var(--font-sans);
+  font-weight: 560;
+  font-size: 0.875rem;
+  color: ${({ theme, $active }) => $active ? theme.body : theme.textSecondary};
   cursor: pointer;
   white-space: nowrap;
   transition: all 0.15s;
@@ -128,14 +123,14 @@ const SortBtn = styled.button.withConfig({
   &:last-child { border-right: none; }
 
   &:hover:not(:disabled) {
-    background: ${({ theme, $active }) => $active ? theme.accent : theme.border};
-    color: ${({ theme, $active }) => $active ? '#fff' : theme.text};
+    background: ${({ theme, $active }) => $active ? theme.text : theme.border};
+    color: ${({ theme, $active }) => $active ? theme.body : theme.text};
   }
 `;
 
 const LengthBtn = styled(SortBtn)`
   padding: 0.55rem 0.8rem;
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
 `;
 
 const Sentinel = styled.div`
@@ -145,10 +140,8 @@ const Sentinel = styled.div`
 const LoadingMore = styled.div`
   text-align: center;
   padding: 2.5rem 0;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
 `;
 
@@ -166,9 +159,7 @@ const EmptyMuted = styled.div`
 
   a, button {
     font-size: 0.8rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+    font-weight: 560;
     color: ${({ theme }) => theme.accent};
     background: none;
     border: none;
@@ -284,9 +275,9 @@ const Main = () => {
           onClose={() => setAnchorEl(null)}
           anchorOrigin={{ vertical: 'bottom', horizontal: 'left' }}
           transformOrigin={{ vertical: 'top', horizontal: 'left' }}
-          PaperProps={{ sx: { p: 3, maxWidth: 350, boxShadow: '0 10px 40px rgba(0,0,0,0.15)', borderRadius: '12px' } }}
+          PaperProps={{ sx: { p: 3, maxWidth: 350, borderRadius: 0 } }}
         >
-          <Typography variant="h6" sx={{ fontWeight: 800, mb: 1, fontFamily: 'Inter' }}>
+          <Typography variant="h6" sx={{ fontWeight: 560, mb: 1, fontFamily: 'var(--font-sans)' }}>
             About Political Bias Labels
           </Typography>
           <Typography variant="body2" sx={{ color: 'text.secondary', lineHeight: 1.6 }}>
@@ -298,7 +289,7 @@ const Main = () => {
         <Subtitle>
           {loading
             ? 'Gathering stories from every source…'
-            : `${rawArticles.length} stories from ${sourceList.length} sources, mixed for you.`}
+            : `${rawArticles.length} stories from ${sourceList.length} ${sourceList.length === 1 ? 'source' : 'sources'}, mixed for you.`}
         </Subtitle>
 
         <Controls>

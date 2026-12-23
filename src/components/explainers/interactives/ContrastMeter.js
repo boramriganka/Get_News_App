@@ -4,7 +4,6 @@ import styled from 'styled-components';
 const Wrapper = styled.div`
   background: ${({ theme }) => theme.surface};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 12px;
   padding: 1.5rem;
 `;
 
@@ -27,10 +26,8 @@ const ColorInput = styled.div`
 
 const Label = styled.label`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
 `;
 
@@ -44,7 +41,6 @@ const Swatch = styled.input`
   width: 44px;
   height: 44px;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 8px;
   cursor: pointer;
   padding: 2px;
   background: none;
@@ -56,7 +52,6 @@ const Hex = styled.input`
   font-size: 0.88rem;
   background: ${({ theme }) => theme.body};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 6px;
   padding: 0.5rem 0.75rem;
   color: ${({ theme }) => theme.text};
   outline: none;
@@ -71,7 +66,6 @@ const PreviewBox = styled.div.withConfig({
 })`
   background: ${({ $bg }) => $bg};
   color: ${({ $fg }) => $fg};
-  border-radius: 8px;
   padding: 1.25rem 1.5rem;
   margin-bottom: 1.5rem;
   font-size: 1.1rem;
@@ -91,7 +85,7 @@ const RatioDisplay = styled.div.withConfig({
 })`
   font-family: var(--font-mono);
   font-size: 1.6rem;
-  font-weight: 600;
+  font-weight: 560;
   color: ${({ theme, $pass }) => $pass ? theme.accent : '#c0392b'};
 `;
 
@@ -105,11 +99,9 @@ const Badge = styled.span.withConfig({
   shouldForwardProp: (p) => !['$pass'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
   padding: 0.25rem 0.6rem;
-  border-radius: 4px;
   background: ${({ theme, $pass }) => $pass ? theme.accent + '22' : theme.border};
   color: ${({ theme, $pass }) => $pass ? theme.accent : theme.textSecondary};
   border: 1px solid ${({ theme, $pass }) => $pass ? theme.accent + '44' : theme.border};

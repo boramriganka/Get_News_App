@@ -12,8 +12,10 @@
  * Crawlers (curl, Googlebot with JS off) see the real content immediately.
  * When JavaScript loads, React replaces #root as usual.
  *
- * Static files take precedence over the catch-all redirect rule on both
- * Netlify and Vercel, so no changes to netlify.toml / vercel.json are needed.
+ * Static files take precedence over the catch-all rewrite on both Netlify and
+ * Vercel. Routes with no static file (the news reader, tags, the studio) are
+ * rewritten to app.html, the empty shell, so they never serve the homepage's
+ * content or canonical URL.
  */
 
 import { readFileSync, writeFileSync, mkdirSync } from 'fs';
@@ -54,6 +56,14 @@ const {
   AUTHOR,
   formatPostDate,
   postReadingTime,
+  HOME_COPY,
+  DEPTHS,
+  IDEA,
+  SCENARIOS,
+  runModel,
+  caption,
+  START_HERE,
+  getBySlug,
 } = await import(DATA_BUNDLE);
 
 // ── 3. Load the CRA build template ───────────────────────────────────────────
@@ -62,6 +72,20 @@ const {
 // webpack. We keep those intact and only mutate <head> metadata and #root.
 
 const TEMPLATE = readFileSync(join(BUILD_DIR, 'index.html'), 'utf8');
+if (!TEMPLATE.includes('<div id="root"></div>')) {
+  throw new Error('build/index.html is not a fresh CRA shell; run `npm run build`.');
+}
+writeFileSync(join(BUILD_DIR, 'app.html'), TEMPLATE, 'utf8');
+
+// Enough styling for the static page to look like the site before React mounts.
+const STATIC_CSS = `
+.static{max-width:1760px;margin:0 auto;padding:18px clamp(16px,4vw,64px);font:400 19px/1.55 Newsreader,Georgia,serif}.static h1,.static h2,.static h3{font-family:Fraunces,Georgia,serif}
+.static *{margin:0;padding:0}.static ul,.static ol{list-style:none}.static a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+.static nav ul,.static nav ol{display:flex;flex-wrap:wrap;gap:8px 22px;font:480 15px/1.5 Inter,Arial,sans-serif}
+.static main{padding-block:40px}.static h1,.static h2,.static h3{font-weight:420;line-height:1.04;letter-spacing:-.025em}
+.static h1{font-size:clamp(42px,8vw,128px);margin:16px 0 24px}.static h2{font-size:clamp(28px,3.4vw,52px);margin:44px 0 14px}.static h3{font-size:28px}
+.static p{max-width:66ch;margin-bottom:.75em}.static main li{padding:12px 0;border-top:1px solid #8a837555}.static main nav li{border:0;padding:0}.static main li a{text-decoration:none}
+`.replace(/\n/g, '');
 
 // ── Utilities ─────────────────────────────────────────────────────────────────
 
@@ -106,6 +130,7 @@ function buildPage({ title, description, canonical, jsonLd, bodyHtml }) {
 
   // ── Canonical + OG + JSON-LD (injected before </head>) ──────────────────────
   const headExtras = [
+    `<style>${STATIC_CSS}</style>`,
     `<link rel="canonical" href="${a(canonical)}" />`,
     `<meta property="og:site_name" content="${a(SITE_NAME)}" />`,
     `<meta property="og:title" content="${a(title)}" />`,
@@ -129,7 +154,7 @@ function buildPage({ title, description, canonical, jsonLd, bodyHtml }) {
   // users whose JS is slow / disabled.
   html = html.replace(
     '<div id="root"></div>',
-    `<div id="root">\n${bodyHtml}\n</div>`,
+    () => `<div id="root"><div class="static">\n${bodyHtml}\n</div></div>`,
   );
 
   return html;
@@ -169,7 +194,6 @@ const FOOTER = `
     <a href="${AUTHOR_SITE}" rel="noopener noreferrer">mrigankabora.com</a>
   </nav>
   <p>Journal · © ${new Date().getFullYear()} <a href="${AUTHOR_SITE}">${e(AUTHOR.name)}</a></p>
-  <p>Explainers, news, and essays on the web and AI</p>
 </footer>`;
 
 // ── Helper: category label lookup ─────────────────────────────────────────────
@@ -182,19 +206,23 @@ const catShort = (catId) =>
 {
   console.log('\nGenerating homepage …');
 
-  const featured = allExplainers.filter((exp) => exp.featured);
+  const featured = START_HERE.map(getBySlug).filter(Boolean);
 
-  const categoryItems = CATEGORIES.map((cat) => {
-    const count = allExplainers.filter((exp) => exp.category === cat.id).length;
-    return `
-      <li>
-        <a href="/topic/${cat.id}">
-          <h2>${e(cat.label)}</h2>
-          <span>${count} explainer${count !== 1 ? 's' : ''}</span>
-          <p>${e(cat.blurb)}</p>
-        </a>
-      </li>`;
-  }).join('');
+  const topicBlocks = CATEGORIES.map((cat) => `
+    <section aria-label="${a(cat.label)}">
+      <h3><a href="/topic/${cat.id}">${e(cat.short)}</a></h3>
+      <p>${e(cat.blurb)}</p>
+      <ul>${allExplainers.filter((exp) => exp.category === cat.id).map((exp) => `
+        <li><a href="/explained/${exp.slug}">${e(exp.title)}</a> <small>${exp.readingTime} min</small></li>`).join('')}
+      </ul>
+    </section>`).join('');
+
+  // The live model, written out: the idea at each depth, then what happens.
+  const modelStates = runModel(SCENARIOS.plain.program);
+  const model = DEPTHS.map(({ id, label }) => `
+    <h3>${e(label)}: ${e(IDEA[id].title)}</h3>
+    <p>${e(IDEA[id].text)}</p>
+    <ol>${modelStates.map((state) => `<li>${e(caption(state, id))}</li>`).join('')}</ol>`).join('');
 
   const featuredItems = featured.map((exp) => `
       <li>
@@ -208,40 +236,27 @@ const catShort = (catId) =>
         </article>
       </li>`).join('');
 
-  const allItems = allExplainers.map((exp) => `
-      <li>
-        <a href="/explained/${exp.slug}">
-          <span>${e(catShort(exp.category))}</span>
-          <strong>${e(exp.title)}</strong>
-          <small>${exp.readingTime} min</small>
-        </a>
-      </li>`).join('');
-
   const bodyHtml = `
 ${NAV}
 <main>
   <section aria-labelledby="hero-heading">
-    <h1 id="hero-heading">Technology explained in plain English.</h1>
-    <p>Every explainer is 3–5 minutes, has an interactive visual, and comes in three
-    modes: ELI5, Developer, and Interview. Pick the one that fits where you are right now.</p>
+    <h1 id="hero-heading">${e(HOME_COPY.title)}</h1>
+    <p>${e(HOME_COPY.lead)}</p>
   </section>
 
-  <section aria-labelledby="topics-heading">
-    <h2 id="topics-heading">Browse by topic</h2>
-    <ul>${categoryItems}
-    </ul>
+  <section aria-labelledby="model-heading">
+    <h2 id="model-heading">The event loop, at three depths</h2>${model}
+    <p><a href="/explained/javascript-event-loop">Read the whole piece on the event loop</a></p>
   </section>
 
   <section aria-labelledby="featured-heading">
-    <h2 id="featured-heading">Featured explainers</h2>
+    <h2 id="featured-heading">${e(HOME_COPY.startTitle)}</h2>
     <ul>${featuredItems}
     </ul>
   </section>
 
   <section aria-labelledby="all-heading">
-    <h2 id="all-heading">All explainers</h2>
-    <ul>${allItems}
-    </ul>
+    <h2 id="all-heading">${e(HOME_COPY.allTitle)}</h2>${topicBlocks}
   </section>
 </main>
 ${FOOTER}`;
@@ -252,14 +267,14 @@ ${FOOTER}`;
     name: SITE_NAME,
     url: SITE_URL + '/',
     description:
-      'Technology explained in plain English. Explainers, news, and essays on the web and AI.',
+      HOME_COPY.description,
     author: { '@type': 'Person', name: AUTHOR.name, url: AUTHOR_SITE },
   });
 
   const html = buildPage({
-    title: `${SITE_NAME} · Technology Explained in Plain English`,
+    title: `${SITE_NAME}: ${HOME_COPY.title}`,
     description:
-      'Technology explained in plain English. Every explainer is 3–5 minutes with an interactive visual in ELI5, Developer, and Interview modes.',
+      HOME_COPY.description,
     canonical: SITE_URL + '/',
     jsonLd,
     bodyHtml,
@@ -276,14 +291,14 @@ ${FOOTER}`;
 
   // Section type → display heading for the default (simple) reading mode
   const SECTION_HEADINGS = {
-    what: 'What is it?',
-    analogy: 'The simple version',
+    what: 'What is this',
+    analogy: 'Think of it like',
     why: 'Why it matters',
     howItWorks: 'How it works',
-    example: 'In practice',
-    confusion: 'Common misunderstanding',
+    example: 'Real example',
+    confusion: 'Common confusion',
     takeaway: 'Key takeaway',
-    deeperDive: 'Dive deeper',
+    deeperDive: 'Go deeper',
   };
 
   /** Extract simple-mode text from a section's content field. */
@@ -430,7 +445,7 @@ ${NAV}
     </ol>
   </nav>
 
-  <h1>${e(cat.label)}</h1>
+  <h1>${e(cat.short)}</h1>
   <p>${e(cat.blurb)}</p>
 
   <ul>${items}
@@ -499,7 +514,7 @@ ${FOOTER}`;
   const bodyHtml = `
 ${NAV}
 <main>
-  <h1>Personal blog</h1>
+  <h1>Blog</h1>
   <p>Essays and case studies on engineering, design, and craft by ${e(AUTHOR.name)}.</p>
   <ul>${items}
   </ul>
@@ -695,9 +710,9 @@ ${NAV}
   <nav aria-label="Explore the site">
     <h2>Explore</h2>
     <ul>
-      <li><a href="/">Explainers</a> — Technology explained in plain English</li>
-      <li><a href="/blog">Blog</a> — Essays and case studies</li>
-      <li><a href="/news">News</a> — Curated engineering news reader</li>
+      <li><a href="/">Explainers</a>: how AI, browsers and JavaScript work</li>
+      <li><a href="/blog">Blog</a>: essays and case studies</li>
+      <li><a href="/news">News</a>: the reader I built for myself</li>
     </ul>
   </nav>
 </main>

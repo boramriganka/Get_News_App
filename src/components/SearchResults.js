@@ -9,8 +9,8 @@ import { applyMuteFilters } from '../utils/applyMuteFilters';
 import { selectMuteItems } from '../store/muteFiltersSlice';
 
 const PageContainer = styled.div`
-  padding: 2rem 1.5rem;
-  max-width: 1280px;
+  padding: 2rem var(--gut);
+  max-width: 1760px;
   margin: 0 auto;
 `;
 

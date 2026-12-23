@@ -14,8 +14,8 @@ import { showToast } from '../store/toastSlice';
 import { buildJsonExport, buildMarkdownExport, triggerDownload } from '../utils/exportArticles';
 
 const PageContainer = styled.div`
-  padding: 2rem 1.5rem;
-  max-width: 1280px;
+  padding: 2rem var(--gut);
+  max-width: 1760px;
   margin: 0 auto;
 `;
 
@@ -50,7 +50,6 @@ const SortGroup = styled.div`
   display: flex;
   align-items: center;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 6px;
   overflow: hidden;
 `;
 
@@ -60,16 +59,14 @@ const SortBtn = styled.button.withConfig({
   display: flex;
   align-items: center;
   gap: 0.4rem;
-  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
+  background: ${({ theme, $active }) => $active ? theme.text : 'transparent'};
   border: none;
   border-right: 1px solid ${({ theme }) => theme.border};
   padding: 0.55rem 0.9rem;
-  font-family: var(--font-mono);
-  font-weight: 600;
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
+  font-family: var(--font-sans);
+  font-weight: 560;
+  font-size: 0.875rem;
+  color: ${({ theme, $active }) => $active ? theme.body : theme.textSecondary};
   cursor: pointer;
   white-space: nowrap;
   transition: all 0.15s;
@@ -77,8 +74,8 @@ const SortBtn = styled.button.withConfig({
   &:last-child { border-right: none; }
 
   &:hover:not(:disabled) {
-    background: ${({ theme, $active }) => $active ? theme.accent : theme.border};
-    color: ${({ theme, $active }) => $active ? '#fff' : theme.text};
+    background: ${({ theme, $active }) => $active ? theme.text : theme.border};
+    color: ${({ theme, $active }) => $active ? theme.body : theme.text};
   }
 `;
 
@@ -143,7 +140,7 @@ const SavedArticles = () => {
                     aria-haspopup="menu"
                     aria-expanded={Boolean(exportAnchor)}
                     title={bookmarks.length === 0 ? 'No items to export yet' : 'Export bookmarks'}
-                    sx={{ textTransform: 'none', fontWeight: 700, fontSize: '0.75rem' }}
+                    sx={{ textTransform: 'none', fontWeight: 560, fontSize: '0.875rem' }}
                   >
                     Export
                   </Button>

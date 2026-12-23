@@ -9,7 +9,6 @@ const Wrapper = styled.div`
 
 const Category = styled.div`
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 10px;
   overflow: hidden;
 `;
 
@@ -20,10 +19,8 @@ const CategoryHeader = styled.div`
   justify-content: space-between;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.accent};
 `;
 
@@ -43,8 +40,7 @@ const ScoreChip = styled.span.withConfig({
     return '#e74c3c';
   }};
   padding: 0.2rem 0.6rem;
-  border-radius: 4px;
-  font-size: 0.72rem;
+  font-size: 0.875rem;
 `;
 
 const CriterionRow = styled.div`
@@ -73,12 +69,11 @@ const RatingBtn = styled.button.withConfig({
 })`
   width: 28px;
   height: 28px;
-  border-radius: 4px;
   border: 1px solid ${({ theme, $selected }) => $selected ? theme.accent : theme.border};
   background: ${({ theme, $selected }) => $selected ? theme.accent : theme.surface};
-  color: ${({ theme, $selected }) => $selected ? '#fff' : theme.textSecondary};
+  color: ${({ theme, $selected }) => $selected ? theme.onAccent : theme.textSecondary};
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   cursor: pointer;
   transition: all 0.15s;
 
@@ -91,7 +86,6 @@ const RatingBtn = styled.button.withConfig({
 const TotalBar = styled.div`
   background: ${({ theme }) => theme.surface};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 10px;
   padding: 1rem 1.25rem;
   display: flex;
   justify-content: space-between;
@@ -104,7 +98,7 @@ const ScoreDisplay = styled.span.withConfig({
   shouldForwardProp: (p) => !['$pct'].includes(p),
 })`
   font-size: 1.4rem;
-  font-weight: 700;
+  font-weight: 560;
   color: ${({ theme, $pct }) => {
     if ($pct >= 0.7) return '#27ae60';
     if ($pct >= 0.4) return theme.accent;
@@ -115,7 +109,6 @@ const ScoreDisplay = styled.span.withConfig({
 const ProgressTrack = styled.div`
   height: 6px;
   background: ${({ theme }) => theme.border};
-  border-radius: 3px;
   flex: 1;
   margin: 0 1rem;
   overflow: hidden;
@@ -131,7 +124,6 @@ const ProgressFill = styled.div.withConfig({
     if ($pct >= 0.4) return theme.accent;
     return '#e74c3c';
   }};
-  border-radius: 3px;
   transition: all 0.3s;
 `;
 

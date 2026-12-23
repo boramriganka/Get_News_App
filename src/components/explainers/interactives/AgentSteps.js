@@ -35,9 +35,9 @@ const Avatar = styled.div.withConfig({
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-family: var(--font-mono);
-  font-weight: 600;
+  font-weight: 560;
   color: ${({ theme, $role }) => $role === 'agent' ? theme.accent : theme.textSecondary};
 `;
 
@@ -45,7 +45,6 @@ const Bubble = styled.div.withConfig({
   shouldForwardProp: (p) => !['$role'].includes(p),
 })`
   padding: 0.625rem 0.875rem;
-  border-radius: 10px;
   font-size: 0.88rem;
   line-height: 1.5;
   max-width: 85%;
@@ -61,18 +60,15 @@ const Bubble = styled.div.withConfig({
 
   code {
     font-family: var(--font-mono);
-    font-size: 0.78rem;
+    font-size: 0.875rem;
     background: ${({ theme }) => theme.body};
     padding: 0.1em 0.35em;
-    border-radius: 3px;
   }
 `;
 
 const RoleTag = styled.span`
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
   display: block;
   margin-bottom: 0.2rem;
@@ -133,7 +129,7 @@ const renderStep = (step) => (
         </div>
       </MessageBubble>
     ))}
-    <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', opacity: 0.55, lineHeight: 1.5 }}>
+    <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.875rem', opacity: 0.55, lineHeight: 1.5 }}>
       {step.caption}
     </p>
   </Stage>

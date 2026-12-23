@@ -1,102 +1,40 @@
 import React from 'react';
 import styled from 'styled-components';
 import { Link } from 'react-router-dom';
+import { Wrap, Split, Facts } from '../ui/editorial';
 import { AUTHOR } from '../../data/blogPosts';
 
-const PageContainer = styled.div`
-  padding: 4.5rem 1.5rem;
-  max-width: 720px;
-  margin: 0 auto;
-`;
+const Page = styled(Wrap)`
+  padding-block: clamp(32px, 4vw, 64px);
 
-const Kicker = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: ${({ theme }) => theme.accent};
-  margin-bottom: 2rem;
-`;
-
-const Title = styled.h1`
-  font-size: clamp(2.8rem, 7vw, 5.2rem);
-  font-weight: 460;
-  line-height: 1.02;
-  letter-spacing: -0.03em;
-  margin-bottom: 3rem;
-
-  em {
-    font-style: italic;
-    color: ${({ theme }) => theme.accent};
+  h1 {
+    font-size: clamp(40px, 7vw, 116px);
+    font-weight: 420;
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+    margin: 10px 0 clamp(36px, 5vw, 80px) -0.03em;
   }
 `;
 
 const Body = styled.div`
-  font-family: var(--font-read);
+  font: 400 clamp(19px, 1.5vw, 23px)/1.55 var(--font-read);
 
-  p {
-    font-size: 1.22rem;
-    line-height: 1.72;
-    margin-bottom: 1.75rem;
-    color: ${({ theme }) => theme.text};
-    max-width: 64ch;
-  }
+  p { max-width: 62ch; }
+  p + p { margin-top: 0.9em; }
 
   a {
-    color: ${({ theme }) => theme.accent};
-    background-image: linear-gradient(${({ theme }) => theme.accent}, ${({ theme }) => theme.accent});
-    background-size: 0% 1px;
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    transition: background-size 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
-    padding-bottom: 1px;
-
-    &:hover {
-      background-size: 100% 1px;
-    }
-  }
-`;
-
-const Facts = styled.dl`
-  margin: 3.5rem 0 0;
-  border-top: 2px solid ${({ theme }) => theme.text};
-
-  div {
-    display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 2rem;
-    padding: 1.1rem 0;
-    border-bottom: 1px solid ${({ theme }) => theme.border};
-
-    @media (max-width: 560px) {
-      grid-template-columns: 1fr;
-      gap: 0.35rem;
-    }
-  }
-
-  dt {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: ${({ theme }) => theme.textSecondary};
-  }
-
-  dd {
-    font-family: var(--font-read);
-    font-size: 1.05rem;
-    line-height: 1.5;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
   }
 `;
 
 const About = () => (
-  <PageContainer>
-    <Kicker>About</Kicker>
-    <Title>
+  <Page>
+    <h1>
       Hello, I am <em>{AUTHOR.name.split(' ')[0]}</em>.
-    </Title>
+    </h1>
+    <Split $even>
     <Body>
       <p>
         I am a software engineer who builds for the web, with years of work in
@@ -140,7 +78,8 @@ const About = () => (
         <dd>Assam, India</dd>
       </div>
     </Facts>
-  </PageContainer>
+    </Split>
+  </Page>
 );
 
 export default About;

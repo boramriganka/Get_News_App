@@ -18,7 +18,7 @@ const PageContainer = styled.div`
 const Title = styled.h1`
   font-family: var(--font-serif);
   font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 500;
+  font-weight: 420;
   letter-spacing: -0.02em;
   margin: 0 0 0.5rem;
 `;
@@ -39,13 +39,11 @@ const DropZone = styled.button`
   gap: 0.75rem;
   padding: 3rem 1.5rem;
   border: 2px dashed ${({ theme, $drag }) => ($drag ? theme.accent : theme.border)};
-  border-radius: 12px;
   background: ${({ theme, $drag }) => ($drag ? `${theme.accent}0d` : 'transparent')};
   color: ${({ theme }) => theme.textSecondary};
   cursor: pointer;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: 0.8rem;
-  letter-spacing: 0.05em;
   transition: all 0.15s;
 
   &:hover { border-color: ${({ theme }) => theme.accent}; color: ${({ theme }) => theme.text}; }
@@ -54,7 +52,6 @@ const DropZone = styled.button`
 const ErrorBox = styled.div`
   margin-top: 1.5rem;
   padding: 1rem 1.25rem;
-  border-radius: 8px;
   background: #e5484d18;
   border-left: 3px solid #e5484d;
   font-family: var(--font-read);
@@ -66,15 +63,11 @@ const Preview = styled.div`
   margin-top: 2rem;
   padding: 1.5rem;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 12px;
 `;
 
 const PreviewTitle = styled.h2`
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 1.75rem;
+  font-weight: 420;
   margin: 0 0 1rem;
   color: ${({ theme }) => theme.text};
 `;
@@ -90,7 +83,7 @@ const CountRow = styled.label`
   cursor: pointer;
 
   input { width: 16px; height: 16px; accent-color: ${({ theme }) => theme.accent}; }
-  .count { margin-left: auto; font-family: var(--font-mono); font-size: 0.8rem; color: ${({ theme }) => theme.textSecondary}; }
+  .count { margin-left: auto; font-family: var(--font-sans); font-size: 0.8rem; color: ${({ theme }) => theme.textSecondary}; }
 `;
 
 const ModeRow = styled.div`
@@ -104,15 +97,12 @@ const ModeBtn = styled.button.withConfig({
 })`
   flex: 1;
   padding: 0.7rem;
-  border: 1px solid ${({ theme, $active }) => ($active ? theme.accent : theme.border)};
-  background: ${({ theme, $active }) => ($active ? theme.accent : 'transparent')};
-  color: ${({ theme, $active }) => ($active ? '#fff' : theme.textSecondary)};
-  border-radius: 8px;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  border: 1px solid ${({ theme, $active }) => ($active ? theme.text : theme.border)};
+  background: ${({ theme, $active }) => ($active ? theme.text : 'transparent')};
+  color: ${({ theme, $active }) => ($active ? theme.body : theme.textSecondary)};
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 560;
   cursor: pointer;
 
   small { display: block; text-transform: none; font-weight: 400; opacity: 0.85; margin-top: 0.2rem; letter-spacing: 0; }
@@ -123,14 +113,11 @@ const ImportBtn = styled.button`
   margin-top: 0.5rem;
   padding: 0.9rem;
   border: none;
-  border-radius: 8px;
   background: ${({ theme }) => theme.text};
   color: ${({ theme }) => theme.body};
-  font-family: var(--font-mono);
-  font-weight: 700;
+  font-family: var(--font-sans);
+  font-weight: 560;
   font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   cursor: pointer;
 
   &:disabled { opacity: 0.4; cursor: not-allowed; }
@@ -221,7 +208,7 @@ const ImportPage = () => {
       <Title>Import Journal Archive</Title>
       <Intro>
         Restore bookmarks, your read queue, notes, and highlights from a file you previously
-        exported. Everything is processed in your browser — nothing is uploaded.
+        exported. Everything is processed in your browser. Nothing is uploaded.
       </Intro>
 
       <DropZone

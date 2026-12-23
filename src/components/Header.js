@@ -2,129 +2,76 @@ import React, { useEffect, useRef, useState } from 'react';
 import styled from 'styled-components';
 import { Link, useLocation } from 'react-router-dom';
 import Toggle from './Toggler';
-import SearchIcon from '@mui/icons-material/Search';
-import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder';
-import BookmarkIcon from '@mui/icons-material/Bookmark';
-import CloseIcon from '@mui/icons-material/Close';
-import MenuIcon from '@mui/icons-material/Menu';
+import { HeaderButton } from './ui/HeaderButton';
 import { useSelector } from 'react-redux';
-import Badge from '@mui/material/Badge';
 import GlobalSearchResults from './GlobalSearchResults';
 
-const NavContainer = styled.nav`
+const NavContainer = styled.header`
   position: sticky;
   top: 0;
   z-index: 1000;
   background: ${({ theme }) => theme.body};
   border-bottom: 1px solid ${({ theme }) => theme.border};
-  padding: 0 1.5rem;
-  height: 70px;
-  display: flex;
-  align-items: center;
-  backdrop-filter: blur(12px);
-  background: ${({ theme }) => theme.body}ee;
 `;
 
 const NavInner = styled.div`
-  max-width: 1440px;
-  width: 100%;
+  max-width: 1760px;
+  min-height: 56px;
   margin: 0 auto;
+  padding-inline: var(--gut);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: relative;
+  gap: 20px;
 `;
 
 const Logo = styled(Link)`
-  font-family: var(--font-serif);
-  font-size: 1.6rem;
-  font-weight: 500;
-  letter-spacing: -0.03em;
+  font: 420 22px/1 var(--font-serif);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
   color: ${({ theme }) => theme.text};
-  display: flex;
-  align-items: center;
-  z-index: 10;
 
-  span {
-    color: ${({ theme }) => theme.accent};
-    font-style: italic;
-  }
+  span { color: ${({ theme }) => theme.accent}; }
 `;
 
-const NavLinks = styled.div`
+const NavLinks = styled.nav`
   display: flex;
-  gap: 2rem;
   align-items: center;
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+  gap: 4px;
+  margin-right: auto;
+  margin-left: clamp(12px, 3vw, 48px);
 
-  @media (max-width: 1100px) {
-    position: static;
-    transform: none;
-    margin-left: 2rem;
-    flex: 1;
-  }
-
-  @media (max-width: 900px) {
-    display: none;
-  }
-`;
-
-const NavLink = styled(Link).withConfig({
-  shouldForwardProp: (prop) => !['$active'].includes(prop),
-})`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: ${({ theme, $active }) => $active ? theme.text : theme.textSecondary};
-  padding: 1.5rem 0;
-  border-bottom: 1px solid ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
-  transition: all 0.2s;
-
-  &:hover {
-    color: ${({ theme }) => theme.text};
-  }
+  @media (max-width: 900px) { display: none; }
 `;
 
 const ActionGroup = styled.div`
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  z-index: 10;
+  gap: 4px;
+  margin-right: -11px;
 `;
 
-const HeaderIconButton = styled.button.withConfig({
-  shouldForwardProp: (prop) => !['$active'].includes(prop),
-})`
-  background: none;
-  border: none;
-  color: ${({ theme, $active }) => $active ? theme.accent : theme.text};
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  transition: all 0.2s;
-  flex-shrink: 0;
-
-  &:hover {
-    background: ${({ theme }) => theme.border}44;
-  }
+const Wide = styled.span`
+  display: contents;
+  @media (max-width: 900px) { display: none; }
 `;
 
-// Hamburger trigger — the mobile nav entry point, hidden on desktop where
-// the inline links are visible.
-const MenuButton = styled(HeaderIconButton)`
+const MenuButton = styled(HeaderButton)`
   display: none;
+  @media (max-width: 900px) { display: inline-flex; }
+`;
 
-  @media (max-width: 900px) {
-    display: flex;
-  }
+// How far down the page you are, drawn along the header rule.
+const Progress = styled.div`
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: ${({ theme }) => theme.accent};
+  transform: scaleX(0);
+  transform-origin: 0 0;
+  pointer-events: none;
 `;
 
 const Overlay = styled.div.withConfig({
@@ -139,40 +86,27 @@ const Overlay = styled.div.withConfig({
   z-index: 2000;
   display: flex;
   flex-direction: column;
-  padding: 2rem 1.5rem;
+  padding: 6px var(--gut) 2rem;
+  overflow-y: auto;
   transform: ${({ $visible }) => $visible ? 'translateY(0)' : 'translateY(-100%)'};
   visibility: ${({ $visible }) => $visible ? 'visible' : 'hidden'};
   transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
-              visibility 0.4s;
+              visibility 0s ${({ $visible }) => ($visible ? '0s' : '0.4s')};
 `;
 
 const OverlayHeader = styled.div`
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 38px;
+  min-height: 56px;
+  margin-right: -11px;
 `;
 
 const MenuList = styled.nav`
-  max-width: 800px;
   width: 100%;
-  margin: 3rem auto 0;
+  margin: 1.5rem 0 0;
   display: flex;
   flex-direction: column;
-`;
-
-const MenuLabel = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.accent};
-  margin: 2.5rem 0 0.5rem;
-
-  &:first-child {
-    margin-top: 0;
-  }
 `;
 
 const MenuItem = styled(Link).withConfig({
@@ -183,7 +117,7 @@ const MenuItem = styled(Link).withConfig({
   gap: 1rem;
   font-family: var(--font-serif);
   font-size: ${({ $secondary }) => ($secondary ? '1.5rem' : 'clamp(2.2rem, 9vw, 3.2rem)')};
-  font-weight: 460;
+  font-weight: 420;
   letter-spacing: -0.02em;
   line-height: 1.1;
   color: ${({ theme, $active }) => ($active ? theme.accent : theme.text)};
@@ -196,11 +130,9 @@ const MenuItem = styled(Link).withConfig({
   }
 
   small {
-    font-family: var(--font-mono);
-    font-size: 0.66rem;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
     font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
     color: ${({ theme }) => theme.textSecondary};
   }
 `;
@@ -210,11 +142,12 @@ const SearchOverlay = styled(Overlay)``;
 const SearchHeader = styled.div`
   display: flex;
   justify-content: flex-end;
-  margin-bottom: 4rem;
+  min-height: 56px;
+  margin: 0 -11px 3rem 0;
 `;
 
 const SearchContent = styled.div`
-  max-width: 800px;
+  max-width: 900px;
   width: 100%;
   margin: 0 auto;
 `;
@@ -223,30 +156,34 @@ const SearchInputLarge = styled.input`
   width: 100%;
   background: none;
   border: none;
-  border-bottom: 4px solid ${({ theme }) => theme.text};
+  border-bottom: 1px solid ${({ theme }) => theme.text};
   font-size: clamp(2rem, 5vw, 4rem);
   font-family: var(--font-serif);
   color: ${({ theme }) => theme.text};
   padding: 1rem 0;
   outline: none;
-  font-weight: 500;
+  font-weight: 420;
+  letter-spacing: -0.03em;
+
+  &:focus-visible {
+    outline: none;
+    border-bottom-color: ${({ theme }) => theme.accent};
+  }
 
   &::placeholder {
-    opacity: 0.2;
+    color: inherit;
+    opacity: 0.35;
   }
 `;
 
-// Primary nav = the product (Radar + News). The personal blog and about
-// page are secondary, reachable from the menu and the footer.
-const PRIMARY_ITEMS = [
-  { to: '/', label: 'Explainers', hint: 'Technology, explained', isActive: (p) => p === '/' || p.startsWith('/explained') || p.startsWith('/topic') },
-  { to: '/news', label: 'News', hint: 'Reader', isActive: (p) => p.startsWith('/news') },
-];
-
-const SECONDARY_ITEMS = [
+const NAV_ITEMS = [
+  { to: '/', label: 'Explainers', isActive: (p) => p === '/' || p.startsWith('/explained') || p.startsWith('/topic') },
+  { to: '/news', label: 'News', isActive: (p) => p.startsWith('/news') && p !== '/news/saved' },
   { to: '/blog', label: 'Blog', isActive: (p) => p.startsWith('/blog') },
   { to: '/about', label: 'About', isActive: (p) => p === '/about' },
 ];
+
+const isTyping = (el) => el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName));
 
 const Header = ({ theme, toggleTheme }) => {
   const [showSearch, setShowSearch] = useState(false);
@@ -256,6 +193,32 @@ const Header = ({ theme, toggleTheme }) => {
   const queueCount = useSelector(state => state.ReadQueue.items.length);
   const menuCloseRef = useRef(null);
   const menuButtonRef = useRef(null);
+  const progressRef = useRef(null);
+  const searchRef = useRef(null);
+
+  useEffect(() => {
+    const onScroll = () => {
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      if (progressRef.current) {
+        progressRef.current.style.transform = `scaleX(${total > 0 ? Math.min(1, window.scrollY / total) : 0})`;
+      }
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [location.pathname]);
+
+  // "/" opens search from anywhere, unless you are already typing.
+  useEffect(() => {
+    const onSlash = (e) => {
+      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || isTyping(e.target)) return;
+      e.preventDefault();
+      setShowMenu(false);
+      setShowSearch(true);
+    };
+    window.addEventListener('keydown', onSlash);
+    return () => window.removeEventListener('keydown', onSlash);
+  }, []);
 
   // Close any overlay when the route changes (a menu link was followed).
   useEffect(() => {
@@ -286,87 +249,69 @@ const Header = ({ theme, toggleTheme }) => {
     if (showMenu) menuCloseRef.current?.focus();
   }, [showMenu]);
 
-  // Reset the query each time the search overlay is dismissed so the next open
-  // starts clean. Enter handling now lives in GlobalSearchResults, which knows
+  // Focus the field when search opens, and reset the query when it is dismissed
+  // so the next open starts clean. Enter handling now lives in GlobalSearchResults, which knows
   // whether a result is highlighted.
   useEffect(() => {
-    if (!showSearch) setQuery('');
+    if (showSearch) searchRef.current?.focus();
+    else setQuery('');
   }, [showSearch]);
 
   const closeSearch = () => setShowSearch(false);
 
   const isSavedPage = location.pathname === '/news/saved';
 
+  const queueNote = queueCount > 0 ? `, ${queueCount} queued` : '';
+
   return (
     <>
       <NavContainer>
         <NavInner>
-          <Logo to="/" aria-label="Journal — home">
-            JOURNAL<span>.</span>
-          </Logo>
+          <Logo to="/" aria-label="Journal, home">Journal<span>.</span></Logo>
 
           <NavLinks aria-label="Primary">
-            {PRIMARY_ITEMS.map((item) => (
-              <NavLink key={item.to} to={item.to} $active={item.isActive(location.pathname)}>
-                {item.label}
-                {item.to === '/news' && queueCount > 0 && (
-                  <Badge
-                    badgeContent={queueCount}
-                    color="error"
-                    sx={{ ml: 1, '& .MuiBadge-badge': { fontSize: '0.6rem', height: '16px', minWidth: '16px' } }}
-                  />
-                )}
-              </NavLink>
-            ))}
+            {NAV_ITEMS.map((item) => {
+              const active = item.isActive(location.pathname);
+              return (
+                <HeaderButton key={item.to} as={Link} to={item.to} $active={active} aria-current={active ? 'page' : undefined}>
+                  {item.label}{item.to === '/news' ? queueNote : ''}
+                </HeaderButton>
+              );
+            })}
           </NavLinks>
 
           <ActionGroup>
-            <HeaderIconButton onClick={() => setShowSearch(true)} aria-label="Open search">
-              <SearchIcon sx={{ fontSize: 22 }} />
-            </HeaderIconButton>
-            <HeaderIconButton as={Link} to="/news/saved" $active={isSavedPage} aria-label="Saved articles">
-              {isSavedPage ? <BookmarkIcon sx={{ fontSize: 24 }} /> : <BookmarkBorderIcon sx={{ fontSize: 24 }} />}
-            </HeaderIconButton>
+            <HeaderButton onClick={() => setShowSearch(true)}>
+              Search <kbd aria-hidden="true">/</kbd>
+            </HeaderButton>
+            <Wide>
+              <HeaderButton as={Link} to="/news/saved" $active={isSavedPage}>Saved</HeaderButton>
+            </Wide>
             <Toggle theme={theme} toggleTheme={toggleTheme} />
             <MenuButton
               ref={menuButtonRef}
               onClick={() => setShowMenu(true)}
-              aria-label="Open menu"
               aria-expanded={showMenu}
               aria-controls="site-menu"
             >
-              <MenuIcon sx={{ fontSize: 24 }} />
+              Menu
             </MenuButton>
           </ActionGroup>
         </NavInner>
+        <Progress ref={progressRef} aria-hidden="true" />
       </NavContainer>
 
       <Overlay id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" $visible={showMenu}>
         <OverlayHeader>
-          <Logo to="/" aria-label="Journal — home">
-            JOURNAL<span>.</span>
-          </Logo>
-          <HeaderIconButton ref={menuCloseRef} onClick={() => setShowMenu(false)} aria-label="Close menu">
-            <CloseIcon sx={{ fontSize: 28 }} />
-          </HeaderIconButton>
+          <Logo to="/" aria-label="Journal, home">Journal<span>.</span></Logo>
+          <HeaderButton ref={menuCloseRef} onClick={() => setShowMenu(false)}>Close</HeaderButton>
         </OverlayHeader>
 
         <MenuList aria-label="Site">
-          <MenuLabel>Journal</MenuLabel>
-          {PRIMARY_ITEMS.map((item) => (
+          {[...NAV_ITEMS, { to: '/news/saved', label: 'Saved', isActive: () => isSavedPage }].map((item) => (
             <MenuItem key={item.to} to={item.to} $active={item.isActive(location.pathname)}>
               {item.label}
-              <small>
-                {item.hint}
-                {item.to === '/news' && queueCount > 0 ? ` · ${queueCount} queued` : ''}
-              </small>
-            </MenuItem>
-          ))}
-
-          <MenuLabel>Personal</MenuLabel>
-          {SECONDARY_ITEMS.map((item) => (
-            <MenuItem key={item.to} to={item.to} $active={item.isActive(location.pathname)} $secondary>
-              {item.label}
+              {item.to === '/news' && queueCount > 0 && <small>{queueCount} queued</small>}
             </MenuItem>
           ))}
         </MenuList>
@@ -374,19 +319,21 @@ const Header = ({ theme, toggleTheme }) => {
 
       <SearchOverlay role="dialog" aria-modal="true" aria-label="Search" $visible={showSearch}>
         <SearchHeader>
-          <HeaderIconButton onClick={() => setShowSearch(false)} aria-label="Close search">
-            <CloseIcon sx={{ fontSize: 32 }} />
-          </HeaderIconButton>
+          <HeaderButton onClick={() => setShowSearch(false)}>Close</HeaderButton>
         </SearchHeader>
         <SearchContent>
-          <SearchInputLarge
-            placeholder="Type to search..."
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            autoFocus={showSearch}
-            aria-label="Search Journal"
-          />
-          {showSearch && <GlobalSearchResults query={query} onClose={closeSearch} />}
+          {showSearch && (
+            <>
+              <SearchInputLarge
+                placeholder="Search Journal"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                ref={searchRef}
+                aria-label="Search Journal"
+              />
+              <GlobalSearchResults query={query} onClose={closeSearch} />
+            </>
+          )}
         </SearchContent>
       </SearchOverlay>
     </>

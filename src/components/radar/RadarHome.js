@@ -30,11 +30,9 @@ const Hero = styled.section`
 `;
 
 const HeroLabel = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   margin-bottom: 1.5rem;
 
@@ -45,7 +43,7 @@ const HeroLabel = styled.p`
 
 const HeroTitle = styled.h1`
   font-size: clamp(2.6rem, 6vw, 5rem);
-  font-weight: 460;
+  font-weight: 420;
   line-height: 1.02;
   letter-spacing: -0.03em;
   margin-bottom: 1.5rem;
@@ -65,11 +63,9 @@ const HeroDek = styled.p`
 `;
 
 const SeededNotice = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   border: 1px dashed ${({ theme }) => theme.accent};
   padding: 0.8rem 1rem;
@@ -85,11 +81,9 @@ const StatStrip = styled.div`
   padding: 1rem 0;
   border-top: 1px solid ${({ theme }) => theme.border};
   border-bottom: 1px solid ${({ theme }) => theme.border};
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
 
   b {
@@ -106,11 +100,9 @@ const DigestStrip = styled.div`
 `;
 
 const DigestLink = styled(Link)`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   padding: 0.65rem 1rem;
   border: 1px solid ${({ theme }) => theme.border};
   color: ${({ theme }) => theme.text};
@@ -139,12 +131,9 @@ const Columns = styled.div`
 `;
 
 const SectionTitle = styled.h2`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.textSecondary};
+  font-size: 1.75rem;
+  font-weight: 420;
+  color: ${({ theme }) => theme.text};
   padding-bottom: 0.9rem;
   border-bottom: 2px solid ${({ theme }) => theme.text};
   margin-bottom: 0.5rem;
@@ -165,11 +154,9 @@ const FilterChip = styled.button.withConfig({
   background: ${({ theme, $active }) => ($active ? theme.text : 'none')};
   border: 1px solid ${({ theme, $active }) => ($active ? theme.text : theme.border)};
   color: ${({ theme, $active }) => ($active ? theme.body : theme.textSecondary)};
-  font-family: var(--font-mono);
-  font-size: 0.64rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   padding: 0.35rem 0.7rem;
   cursor: pointer;
   transition: all 0.2s;
@@ -184,9 +171,8 @@ const SourceSelect = styled.select`
   background: ${({ theme }) => theme.body};
   border: 1px solid ${({ theme }) => theme.border};
   color: ${({ theme }) => theme.text};
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.05em;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   padding: 0.4rem 0.6rem;
   cursor: pointer;
 `;
@@ -211,11 +197,9 @@ const NoteRow = styled(Link)`
 
   small {
     display: block;
-    font-family: var(--font-mono);
-    font-size: 0.62rem;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
     font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     color: ${({ theme }) => theme.accent};
     margin-bottom: 0.4rem;
 
@@ -282,7 +266,7 @@ const RadarHome = () => {
         <HeroDek>{radarConfig.identity.dek}</HeroDek>
         {meta.seeded && (
           <SeededNotice>
-            Curated starter set — real stories, hand-picked. The scheduled pipeline replaces this
+            Curated starter set: real stories, hand-picked. The scheduled pipeline replaces this
             with live signals after its first run.
           </SeededNotice>
         )}
@@ -361,7 +345,7 @@ const RadarHome = () => {
           </NoteList>
           <SideNote>
             Short signal notes and the daily briefing can publish automatically when they pass the
-            safety gate — source-linked, no copied text, no risky claims. Everything else waits in
+            safety gate: source-linked, no copied text, no risky claims. Everything else waits in
             the editorial queue for a human.
           </SideNote>
         </aside>
