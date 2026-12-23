@@ -1,12 +1,10 @@
 const reactVsVue = {
   slug: 'react-vs-vue-mental-models',
-  title: 'React vs Vue: The Mental Models',
-  promise: 'React and Vue solve the same problem with different philosophies. Here is what each one asks you to believe.',
+  title: "React and Vue Think Differently",
+  promise: "React runs your component again. Vue watches what you read. Most other differences follow from that.",
   category: 'vue',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'ReactVueCompare',
   sections: [
     {

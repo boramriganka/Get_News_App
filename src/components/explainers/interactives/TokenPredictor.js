@@ -19,9 +19,8 @@ const BtnPrompt = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   padding: 0.4rem 0.875rem;
-  border-radius: 6px;
   border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
   background: ${({ theme, $active }) => $active ? theme.accent + '22' : theme.surface};
   color: ${({ theme, $active }) => $active ? theme.accent : theme.textSecondary};
@@ -42,16 +41,13 @@ const PromptText = styled.p`
   padding: 0.875rem 1.125rem;
   background: ${({ theme }) => theme.surface};
   border-left: 3px solid ${({ theme }) => theme.accent};
-  border-radius: 0 6px 6px 0;
   line-height: 1.6;
 `;
 
 const SectionLabel = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 0.5rem;
 `;

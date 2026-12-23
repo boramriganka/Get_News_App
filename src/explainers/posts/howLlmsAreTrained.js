@@ -3,10 +3,8 @@ const howLlmsAreTrained = {
   title: 'How Large Language Models Are Trained',
   promise: 'Understand the full training pipeline that turns raw internet text into a helpful assistant: pretraining, fine-tuning, and alignment, plus what compute and emergence really mean.',
   category: 'ai',
-  readingTime: 11,
   publishedAt: '2026-06-10',
   featured: false,
-  premium: false,
   sections: [
     {
       type: 'what',

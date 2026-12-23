@@ -9,10 +9,8 @@ const Wrapper = styled.div`
 
 const Label = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   margin-bottom: 0.5rem;
 `;
 
@@ -27,7 +25,6 @@ const SwatchBtn = styled.button.withConfig({
 })`
   width: 44px;
   height: 44px;
-  border-radius: 8px;
   background: ${({ $bg }) => $bg};
   border: 2px solid ${({ $selected }) => $selected ? '#fff' : 'transparent'};
   outline: ${({ $selected }) => $selected ? '2px solid #000' : 'none'};
@@ -41,7 +38,6 @@ const PreviewCard = styled.div.withConfig({
   shouldForwardProp: (p) => !['$bg', '$accent', '$text'].includes(p),
 })`
   background: ${({ $bg }) => $bg};
-  border-radius: 12px;
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
@@ -70,13 +66,11 @@ const PreviewBtn = styled.button.withConfig({
 })`
   display: inline-block;
   padding: 0.5rem 1rem;
-  border-radius: 6px;
   background: ${({ $bg }) => $bg};
   color: ${({ $color }) => $color};
   border: none;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  font-size: 0.875rem;
   cursor: default;
   width: fit-content;
 `;
@@ -140,7 +134,7 @@ const ColorPaletteExplorer = () => {
           <PreviewTitle $color={active.text}>{active.name}</PreviewTitle>
           <PaletteRow>
             {active.swatches.map((s) => (
-              <div key={s} style={{ width: 36, height: 36, borderRadius: 6, background: s, border: '1px solid rgba(0,0,0,0.1)' }} />
+              <div key={s} style={{ width: 36, height: 36, borderRadius: 0, background: s, border: '1px solid rgba(0,0,0,0.1)' }} />
             ))}
           </PaletteRow>
           <PreviewBody $color={active.text}>

@@ -1,12 +1,10 @@
 const jsEventLoop = {
   slug: 'javascript-event-loop',
-  title: 'The JavaScript Event Loop',
-  promise: 'JavaScript can only do one thing at a time, yet it handles thousands of concurrent requests. Here is how that works.',
+  title: "How the JavaScript Event Loop Works",
+  promise: "One thread, a few queues, and a fixed order for who goes next.",
   category: 'javascript',
-  readingTime: 5,
   publishedAt: '2026-06-01',
   featured: true,
-  premium: false,
   interactiveId: 'EventLoop',
   sections: [
     {
@@ -43,7 +41,7 @@ const jsEventLoop = {
     {
       type: 'example',
       content: {
-        simple: 'Walk through the visualization above: "start" and "end" print immediately because they are synchronous. The Promise callback prints before the setTimeout callback, even though both were scheduled at roughly the same time. This is the microtask priority rule: Promise callbacks run before timer callbacks. This is why async/await (which is Promise-based) resolves before setTimeout callbacks do.',
+        simple: 'Press play on the kitchen above. Bread and water go out first, because they are quick jobs on the list. The salt comes next, because it was written on a note, and notes are done as soon as the list is finished. The steak comes last, even though it went in the oven before the note was written. In JavaScript the notes are Promise callbacks and the oven is setTimeout. Now keep the cook busy with potatoes: the steak is ready on time and still has to wait.',
         dev: 'A classic interview question: what does this print? async function foo() { console.log("b"); await Promise.resolve(); console.log("c"); } console.log("a"); foo(); console.log("d"); Answer: a, b, d, c. Reasoning: "a" is synchronous. foo() starts, prints "b", then hits await. The await yields, putting the rest of foo as a microtask. "d" is synchronous, prints next. Then the call stack empties, microtask runs, prints "c". The await keyword is precisely a yield point that releases the call stack and schedules resumption as a microtask.',
         interview: 'requestAnimationFrame (rAF) sits at a specific point in the event loop: after microtasks, before the next paint, and after macrotasks. This positioning is intentional: rAF callbacks see the latest DOM mutations from this iteration and can make additional changes that get batched into the same paint. Scheduling animations via rAF (rather than setTimeout) ensures smooth 60fps animations because callbacks are aligned with display refresh cycles, not executed at arbitrary times determined by timer precision.',
       },

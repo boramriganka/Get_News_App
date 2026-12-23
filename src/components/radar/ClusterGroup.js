@@ -11,11 +11,9 @@ const ClusterBar = styled.div`
   display: flex;
   align-items: baseline;
   gap: 1rem;
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   margin-top: 1.5rem;
 
@@ -31,11 +29,9 @@ const RelatedToggle = styled.button`
   background: none;
   border: none;
   cursor: pointer;
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
   padding: 0.9rem 0;
 

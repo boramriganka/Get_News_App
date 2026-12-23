@@ -1,13 +1,10 @@
 const greatDecoupling = {
   slug: 'great-decoupling-open-source-offline',
-  title: 'The Great De-Coupling: Why the Next Tech Revolution is Both Open-Source and Offline',
-  promise:
-    'A dual-front resistance is forming against the surveillance economy: open-source AI is dismantling corporate monopolies on intelligence, while a Neo-Luddite generation is reclaiming physical space from the digital extractors.',
+  title: "Open Models and Offline Lives",
+  promise: "Some people are moving AI onto their own machines. Others are leaving their phones at home. Two answers to the same discomfort.",
   category: 'case-studies',
-  readingTime: 10,
   publishedAt: '2026-06-19',
   featured: true,
-  premium: false,
   sections: [
     {
       type: 'what',

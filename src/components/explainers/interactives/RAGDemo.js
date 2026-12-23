@@ -22,7 +22,6 @@ const QueryInput = styled.input`
   font-size: 0.95rem;
   background: ${({ theme }) => theme.surface};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 8px;
   padding: 0.6rem 1rem;
   color: ${({ theme }) => theme.text};
   outline: none;
@@ -34,14 +33,11 @@ const QueryInput = styled.input`
 
 const SearchBtn = styled.button`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
   padding: 0.6rem 1.25rem;
-  border-radius: 8px;
   border: none;
   background: ${({ theme }) => theme.accent};
-  color: #fff;
+  color: ${({ theme }) => theme.onAccent};
   cursor: pointer;
   white-space: nowrap;
 
@@ -50,10 +46,8 @@ const SearchBtn = styled.button`
 
 const SectionLabel = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   margin-bottom: 0.5rem;
 `;
@@ -68,7 +62,6 @@ const DocCard = styled.div.withConfig({
   shouldForwardProp: (p) => !['$retrieved', '$score'].includes(p),
 })`
   padding: 0.75rem 1rem;
-  border-radius: 8px;
   border: 1px solid ${({ theme, $retrieved }) => $retrieved ? theme.accent + '60' : theme.border};
   background: ${({ theme, $retrieved }) => $retrieved ? theme.accent + '08' : theme.surface};
   font-size: 0.88rem;
@@ -83,8 +76,8 @@ const DocScore = styled.span.withConfig({
   shouldForwardProp: (p) => !['$retrieved'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 600;
+  font-size: 0.8125rem;
+  font-weight: 560;
   color: ${({ theme, $retrieved }) => $retrieved ? theme.accent : theme.textSecondary};
   min-width: 36px;
   padding-top: 2px;
@@ -99,7 +92,6 @@ const AnswerBox = styled.div`
   background: ${({ theme }) => theme.surface};
   border: 1px solid ${({ theme }) => theme.border};
   border-left: 3px solid ${({ theme }) => theme.accent};
-  border-radius: 0 8px 8px 0;
   padding: 1rem 1.25rem;
   font-size: 0.92rem;
   line-height: 1.65;
@@ -108,7 +100,7 @@ const AnswerBox = styled.div`
 
 const Note = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   line-height: 1.5;
 `;

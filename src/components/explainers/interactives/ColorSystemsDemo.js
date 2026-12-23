@@ -19,23 +19,20 @@ const Swatch = styled.div.withConfig({
 })`
   width: 52px;
   height: 52px;
-  border-radius: 8px;
   background: ${({ $bg }) => $bg};
   display: flex;
   align-items: flex-end;
   padding: 4px;
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: 0.8125rem;
   color: ${({ $text }) => $text};
   cursor: default;
 `;
 
 const ScaleLabel = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   margin-bottom: 0.5rem;
 `;
 
@@ -50,8 +47,8 @@ const SCALE = [
   { step: '100', hex: '#fdefd5', text: '#333' },
   { step: '200', hex: '#f9d8a0', text: '#333' },
   { step: '300', hex: '#f4ba60', text: '#333' },
-  { step: '400', hex: '#e89830', text: '#fff' },
-  { step: '500', hex: '#d47814', text: '#fff' },
+  { step: '400', hex: '#e89830', text: '#1a1206' },
+  { step: '500', hex: '#d47814', text: '#1a1206' },
   { step: '600', hex: '#b35c0a', text: '#fff' },
   { step: '700', hex: '#8c4208', text: '#fff' },
   { step: '800', hex: '#662e08', text: '#fff' },

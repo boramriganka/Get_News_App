@@ -1,12 +1,10 @@
 const cursorAndClaude = {
   slug: 'cursor-and-claude-for-developers',
-  title: 'How Cursor and Claude Help Developers',
-  promise: 'These tools do not replace developer judgment. They remove the friction between thinking and doing.',
+  title: "Where Cursor and Claude Help",
+  promise: "They are good at boilerplate, unfamiliar code and refactoring. Deciding what to build is still your job.",
   category: 'tools',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: true,
-  premium: false,
   interactiveId: 'AIDevWorkflow',
   sections: [
     {

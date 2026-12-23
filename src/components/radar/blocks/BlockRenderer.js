@@ -12,10 +12,8 @@ const Section = styled.section`
 
 const SectionLabel = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   margin-bottom: 1rem;
 `;
@@ -86,9 +84,7 @@ const SourceList = styled.ol`
   small {
     display: block;
     font-family: var(--font-mono);
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.8125rem;
     color: ${({ theme }) => theme.textSecondary};
     margin-top: 0.3rem;
   }
@@ -117,9 +113,7 @@ const TimelineList = styled.ol`
 
   time {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.875rem;
     color: ${({ theme }) => theme.textSecondary};
     display: block;
     margin-bottom: 0.25rem;
@@ -156,9 +150,7 @@ const Table = styled.table`
 
   th {
     font-family: var(--font-mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-size: 0.875rem;
     text-align: left;
     color: ${({ theme }) => theme.textSecondary};
     padding: 0.6rem 0.75rem;

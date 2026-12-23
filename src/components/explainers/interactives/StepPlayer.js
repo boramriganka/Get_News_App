@@ -5,7 +5,6 @@ import { usePrefersReducedMotion } from '../../../hooks/usePrefersReducedMotion'
 const Wrapper = styled.div`
   background: ${({ theme }) => theme.surface};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 12px;
   overflow: hidden;
 `;
 
@@ -14,6 +13,7 @@ const Stage = styled.div`
   padding: 2rem;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   justify-content: center;
 `;
 
@@ -30,15 +30,12 @@ const Btn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$primary'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   padding: 0.5rem 1rem;
-  border-radius: 6px;
   border: 1px solid ${({ theme }) => theme.border};
   background: ${({ theme, $primary }) => $primary ? theme.accent : theme.surface};
-  color: ${({ theme, $primary }) => $primary ? '#fff' : theme.text};
+  color: ${({ theme, $primary }) => $primary ? theme.onAccent : theme.text};
   cursor: pointer;
   transition: opacity 0.2s;
 
@@ -69,10 +66,10 @@ const Dot = styled.span.withConfig({
 `;
 
 const StepLabel = styled.span`
+  white-space: nowrap;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
-  letter-spacing: 0.06em;
 `;
 
 const StepPlayer = ({ steps, autoPlay = false, interval = 1800, renderStep }) => {

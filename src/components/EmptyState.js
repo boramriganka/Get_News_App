@@ -12,7 +12,6 @@ const Container = styled.div`
   text-align: center;
   gap: 1.5rem;
   border: 1px dashed ${({ theme }) => theme.border};
-  border-radius: 12px;
   margin: 2rem 0;
 `;
 
@@ -27,7 +26,7 @@ const IconWrapper = styled.div`
   color: ${({ theme }) => theme.textSecondary};
 `;
 
-const Title = styled.h3`
+const Title = styled.h2`
   font-size: 1.75rem;
   color: ${({ theme }) => theme.text};
 `;
@@ -43,8 +42,7 @@ const BrowseButton = styled.button`
   background: ${({ theme }) => theme.text};
   color: ${({ theme }) => theme.body};
   border: none;
-  border-radius: 4px;
-  font-weight: 700;
+  font-weight: 560;
   cursor: pointer;
   transition: transform 0.2s;
 
@@ -60,7 +58,7 @@ const EmptyState = ({ title, message, icon: Icon = BookmarkBorderIcon }) => {
       <IconWrapper>
         <Icon sx={{ fontSize: 40 }} />
       </IconWrapper>
-      <Title>{title}</Title>
+      {title && <Title>{title}</Title>}
       <Message>{message}</Message>
       <BrowseButton onClick={() => navigate('/news')}>Explore Stories</BrowseButton>
     </Container>

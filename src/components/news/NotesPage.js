@@ -32,16 +32,14 @@ const HeaderRow = styled.div`
 const Title = styled.h1`
   font-family: var(--font-serif);
   font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 500;
+  font-weight: 420;
   letter-spacing: -0.02em;
   margin: 0;
 `;
 
 const Sub = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   margin: 0.5rem 0 2rem;
 `;
@@ -58,7 +56,6 @@ const SearchInput = styled.input`
   min-width: 200px;
   padding: 0.6rem 0.9rem;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 6px;
   background: ${({ theme }) => theme.body};
   color: ${({ theme }) => theme.text};
   font-family: var(--font-read);
@@ -70,27 +67,24 @@ const SearchInput = styled.input`
 const FilterGroup = styled.div`
   display: flex;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 6px;
   overflow: hidden;
 `;
 
 const FilterBtn = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
-  background: ${({ theme, $active }) => ($active ? theme.accent : 'transparent')};
-  color: ${({ theme, $active }) => ($active ? '#fff' : theme.textSecondary)};
+  background: ${({ theme, $active }) => ($active ? theme.text : 'transparent')};
+  color: ${({ theme, $active }) => ($active ? theme.body : theme.textSecondary)};
   border: none;
   border-right: 1px solid ${({ theme }) => theme.border};
   padding: 0.55rem 0.85rem;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 560;
   cursor: pointer;
 
   &:last-child { border-right: none; }
-  &:hover { background: ${({ theme, $active }) => ($active ? theme.accent : theme.border)}; }
+  &:hover { background: ${({ theme, $active }) => ($active ? theme.text : theme.border)}; }
 `;
 
 const ArticleGroup = styled.div`
@@ -111,10 +105,8 @@ const GroupTitle = styled(Link)`
 `;
 
 const GroupSource = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
 `;
 
@@ -128,7 +120,6 @@ const Item = styled.div`
 const ItemBody = styled.div`
   flex: 1;
   padding: 0.75rem 1rem;
-  border-radius: 6px;
   background: ${({ theme, $highlight }) => ($highlight ? `${theme.accent}0d` : theme.border + '44')};
   border-left: 3px solid ${({ theme, $highlight }) => ($highlight ? theme.accent : theme.border)};
   font-family: var(--font-read);
@@ -141,13 +132,10 @@ const ItemBody = styled.div`
 
 const Kind = styled.span`
   flex-shrink: 0;
-  font-family: var(--font-mono);
-  font-size: 0.58rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 560;
   padding: 0.25rem 0.45rem;
-  border-radius: 4px;
   margin-top: 0.2rem;
   background: ${({ theme }) => theme.border};
   color: ${({ theme }) => theme.textSecondary};
@@ -159,7 +147,6 @@ const DelBtn = styled.button`
   border: none;
   cursor: pointer;
   color: ${({ theme }) => theme.textSecondary};
-  opacity: 0.5;
   padding: 0.25rem;
   display: flex;
   &:hover { opacity: 1; color: #e5484d; }
@@ -172,7 +159,6 @@ const Empty = styled.div`
   font-style: italic;
   font-size: 1.2rem;
   color: ${({ theme }) => theme.textSecondary};
-  opacity: 0.6;
 `;
 
 // Unified memory index: every note and highlight, grouped by article,
@@ -250,7 +236,7 @@ const NotesPage = () => {
           onClick={total > 0 ? (e) => setExportAnchor(e.currentTarget) : undefined}
           disabled={total === 0}
           aria-haspopup="menu"
-          sx={{ textTransform: 'none', fontWeight: 700 }}
+          sx={{ textTransform: 'none', fontWeight: 560 }}
         >
           Export
         </Button>

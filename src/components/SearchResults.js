@@ -9,8 +9,8 @@ import { applyMuteFilters } from '../utils/applyMuteFilters';
 import { selectMuteItems } from '../store/muteFiltersSlice';
 
 const PageContainer = styled.div`
-  padding: 2rem 1.5rem;
-  max-width: 1280px;
+  padding: 2rem var(--gut);
+  max-width: 1760px;
   margin: 0 auto;
 `;
 
@@ -105,7 +105,7 @@ const SearchResults = () => {
                 </Grid>
             ) : (
                 <div style={{textAlign: 'center', padding: '6rem 0'}}>
-                    <p style={{fontSize: '1.5rem', opacity: 0.4, fontStyle: 'italic', fontFamily: 'var(--font-serif)'}}>
+                    <p style={{fontSize: '1.5rem', opacity: 0.8, fontStyle: 'italic', fontFamily: 'var(--font-serif)'}}>
                         No results found for your search.
                     </p>
                 </div>

@@ -1,12 +1,10 @@
 const tokenPrediction = {
   slug: 'tokens-and-next-word-prediction',
-  title: 'Tokens and Next-Word Prediction',
-  promise: 'Every AI language model is, at its core, a very sophisticated next-word guesser. Here is exactly how that works.',
+  title: "Guessing the Next Word",
+  promise: "A language model scores every token it knows, then picks one. What those scores look like.",
   category: 'ai',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'TokenPredictor',
   sections: [
     {

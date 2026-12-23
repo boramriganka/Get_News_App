@@ -23,7 +23,7 @@ const PromiseRow = styled.div`
 
 const PromiseName = styled.span`
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   min-width: 80px;
 `;
@@ -32,11 +32,9 @@ const StateChip = styled.span.withConfig({
   shouldForwardProp: (p) => !['$state'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 0.875rem;
+  font-weight: 560;
   padding: 0.2rem 0.6rem;
-  border-radius: 4px;
   background: ${({ theme, $state }) => {
     if ($state === 'fulfilled') return '#2ecc7125';
     if ($state === 'rejected') return '#e74c3c25';
@@ -56,7 +54,7 @@ const StateChip = styled.span.withConfig({
 
 const ValueDisplay = styled.span`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.accent};
   overflow: hidden;
   text-overflow: ellipsis;
@@ -66,10 +64,9 @@ const ValueDisplay = styled.span`
 const CodeBlock = styled.div`
   background: ${({ theme }) => theme.body};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 8px;
   padding: 0.875rem 1rem;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.875rem;
   line-height: 1.65;
   color: ${({ theme }) => theme.text};
   white-space: pre;
@@ -78,8 +75,7 @@ const CodeBlock = styled.div`
 
 const Caption = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  opacity: 0.55;
+  font-size: 0.875rem;
   line-height: 1.5;
 `;
 
@@ -155,7 +151,7 @@ async function fetchData() {
 
 const renderStep = (step) => (
   <Stage>
-    <CodeBlock>{step.code}</CodeBlock>
+    <CodeBlock tabIndex={0}>{step.code}</CodeBlock>
     <Timeline>
       {step.promises.map((p) => (
         <PromiseRow key={p.name}>

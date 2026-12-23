@@ -2,23 +2,12 @@ import React, { useEffect, useState, useCallback } from 'react';
 import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
 import blogPosts, { AUTHOR, getPostBySlug, formatPostDate, postReadingTime } from '../../data/blogPosts';
+import { useDocumentTitle } from '../../hooks/useDocumentTitle';
+import { Wrap, Lead } from '../ui/editorial';
 import RelatedPosts from './RelatedPosts';
 
 export const headingId = (text) =>
   text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-
-const ProgressBar = styled.div.withConfig({
-  shouldForwardProp: (prop) => !['$progress'].includes(prop),
-})`
-  position: fixed;
-  top: 0;
-  left: 0;
-  height: 2px;
-  width: ${({ $progress }) => $progress}%;
-  background: ${({ theme }) => theme.accent};
-  z-index: 2001;
-  transition: width 0.1s linear;
-`;
 
 const BackToTop = styled.button.withConfig({
   shouldForwardProp: (p) => !['$visible'].includes(p),
@@ -42,47 +31,46 @@ const BackToTop = styled.button.withConfig({
   transition: opacity 0.2s, color 0.2s, border-color 0.2s;
   z-index: 100;
 
+  /* on a phone it would sit on top of the text */
+  @media (max-width: 700px) { display: none; }
+
   &:hover {
     color: ${({ theme }) => theme.accent};
     border-color: ${({ theme }) => theme.accent};
   }
 `;
 
-const Layout = styled.div`
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 3.5rem 1.5rem 2rem;
-
-  @media (min-width: 1240px) {
-    max-width: 1060px;
-    display: grid;
-    grid-template-columns: 240px minmax(0, 720px);
-    gap: 5rem;
-    align-items: start;
-  }
+const Layout = styled(Wrap)`
+  padding-block: clamp(32px, 4vw, 64px);
 `;
 
-const PageContainer = styled.article`
+const Columns = styled.div`
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  gap: clamp(24px, 4vw, 72px);
+  border-top: 1px solid ${({ theme }) => theme.text};
+  padding-top: clamp(24px, 3vw, 44px);
+
+  @media (max-width: 1000px) { grid-template-columns: minmax(0, 1fr); }
+`;
+
+const PageContainer = styled.div`
   min-width: 0;
 `;
 
 const TocAside = styled.aside`
-  display: none;
+  @media (max-width: 1000px) { display: none; }
 
-  @media (min-width: 1240px) {
-    display: block;
+  nav {
     position: sticky;
-    top: 110px;
-    padding-top: 8.5rem;
+    top: 96px;
   }
 `;
 
 const TocLabel = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 1.25rem;
 `;
@@ -107,11 +95,9 @@ const TocLink = styled.a.withConfig({
 `;
 
 const BackLink = styled(Link)`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
   color: ${({ theme }) => theme.textSecondary};
   transition: color 0.2s;
 
@@ -122,88 +108,49 @@ const BackLink = styled(Link)`
 
 const Kicker = styled.div`
   display: flex;
-  align-items: baseline;
   flex-wrap: wrap;
-  gap: 0.4rem 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  margin: 3.5rem 0 1.75rem;
+  gap: 6px 18px;
+  font: 420 15px/1.5 var(--font-sans);
+  color: ${({ theme }) => theme.textSecondary};
 
   a {
-    color: ${({ theme }) => theme.accent};
-    transition: opacity 0.2s;
-
-    &:hover {
-      opacity: 0.7;
-    }
-  }
-
-  span {
-    color: ${({ theme }) => theme.textSecondary};
+    color: ${({ theme }) => theme.text};
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
   }
 `;
 
 const Title = styled.h1`
-  font-size: clamp(2.4rem, 5.5vw, 4.4rem);
-  font-weight: 460;
-  line-height: 1.03;
-  letter-spacing: -0.028em;
-  margin-bottom: 1.75rem;
-`;
-
-const Lede = styled.p`
-  font-family: var(--font-read);
-  font-style: italic;
-  font-size: 1.4rem;
-  line-height: 1.55;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-bottom: 2.5rem;
-  max-width: 56ch;
-`;
-
-const Rule = styled.hr`
-  border: none;
-  height: 2px;
-  width: 64px;
-  background: ${({ theme }) => theme.accent};
-  margin: 0 0 3.5rem;
+  font-size: clamp(36px, 5.6vw, 96px);
+  font-weight: 420;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  max-width: 18ch;
+  margin: 16px 0 clamp(18px, 2.4vw, 34px) -0.03em;
 `;
 
 const Body = styled.div`
   font-family: var(--font-read);
 
   p {
-    font-size: 1.22rem;
-    line-height: 1.72;
+    font-size: clamp(18px, 1.35vw, 21px);
+    line-height: 1.6;
     margin-bottom: 1.75rem;
     color: ${({ theme }) => theme.text};
     max-width: 66ch;
   }
 
-  /* Editorial drop cap on the opening paragraph */
-  > p:first-child::first-letter {
-    font-family: var(--font-serif);
-    font-size: 4.6em;
-    font-weight: 460;
-    float: left;
-    line-height: 0.76;
-    padding: 0.08em 0.14em 0 0;
-    color: ${({ theme }) => theme.accent};
-  }
-
   h2 {
-    font-size: 1.85rem;
-    font-weight: 500;
+    font-size: clamp(28px, 3vw, 46px);
+    font-weight: 420;
     margin: 3.25rem 0 1.25rem;
     scroll-margin-top: 100px;
   }
 
   h3 {
-    font-size: 1.35rem;
-    font-weight: 500;
+    font-size: clamp(23px, 2vw, 30px);
+    font-weight: 400;
     margin: 2.5rem 0 1rem;
   }
 
@@ -214,68 +161,39 @@ const Body = styled.div`
   }
 
   li {
-    font-size: 1.15rem;
-    line-height: 1.65;
-    padding: 0.65rem 0 0.65rem 1.5rem;
-    position: relative;
-    border-bottom: 1px solid ${({ theme }) => theme.border};
-
-    &::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 1.35rem;
-      width: 6px;
-      height: 6px;
-      background: ${({ theme }) => theme.accent};
-    }
+    font-size: clamp(18px, 1.3vw, 20px);
+    line-height: 1.55;
+    padding: 12px 0;
+    border-top: 1px solid ${({ theme }) => theme.border};
   }
 
   blockquote {
-    font-family: var(--font-serif);
-    font-size: 1.7rem;
-    font-weight: 460;
-    font-style: italic;
-    line-height: 1.35;
-    letter-spacing: -0.015em;
-    border-left: 2px solid ${({ theme }) => theme.accent};
-    padding: 0.5rem 0 0.5rem 1.75rem;
-    margin: 3rem 0;
-    max-width: 60ch;
+    font-size: clamp(28px, 3.4vw, 54px);
+    font-weight: 420;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: ${({ theme }) => theme.accent};
+    margin: clamp(32px, 4vw, 60px) 0;
+    max-width: 24ch;
+    text-wrap: balance;
   }
 `;
 
 const AuthorCard = styled.div`
   margin-top: 4.5rem;
   padding-top: 2.5rem;
-  border-top: 2px solid ${({ theme }) => theme.text};
+  border-top: 1px solid ${({ theme }) => theme.text};
   display: flex;
   gap: 1.5rem;
   align-items: flex-start;
 `;
 
-const AuthorMonogram = styled.div`
-  width: 60px;
-  height: 60px;
-  border-radius: 50%;
-  flex-shrink: 0;
-  background: ${({ theme }) => theme.text};
-  color: ${({ theme }) => theme.body};
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-serif);
-  font-size: 1.6rem;
-  font-weight: 500;
-`;
-
 const AuthorBlurb = styled.div`
-  h4 {
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
+  h2 {
+    letter-spacing: 0;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
     font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
     margin-bottom: 0.6rem;
   }
 
@@ -308,11 +226,9 @@ const PostNavLink = styled(Link).withConfig({
 
   small {
     display: block;
-    font-family: var(--font-mono);
-    font-size: 0.68rem;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
     font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
     color: ${({ theme }) => theme.textSecondary};
     margin-bottom: 0.6rem;
   }
@@ -367,22 +283,17 @@ const renderBlock = (block, i) => {
 const BlogPost = () => {
   const { slug } = useParams();
   const post = getPostBySlug(slug);
-  const [progress, setProgress] = useState(0);
   const [activeHeading, setActiveHeading] = useState('');
   const [showTop, setShowTop] = useState(false);
+
+  useDocumentTitle(post ? post.title : null);
 
   const headings = post
     ? post.content.filter((b) => b.type === 'h2').map((b) => b.text)
     : [];
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [slug]);
-
-  useEffect(() => {
     const onScroll = () => {
-      const total = document.documentElement.scrollHeight - window.innerHeight;
-      setProgress(total > 0 ? Math.min(100, (window.scrollY / total) * 100) : 0);
       setShowTop(window.scrollY > 300);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -429,9 +340,21 @@ const BlogPost = () => {
 
   return (
     <>
-      <ProgressBar $progress={progress} />
       <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
-      <Layout>
+      <Layout as="article">
+        <Kicker>
+          {post.tags.map((tag) => (
+            <Link key={tag} to={`/blog/tag/${encodeURIComponent(tag.toLowerCase())}`}>
+              {tag}
+            </Link>
+          ))}
+          <span>{formatPostDate(post.date)}</span>
+          <span>{postReadingTime(post)} min</span>
+        </Kicker>
+        <Title>{post.title}</Title>
+        <Lead style={{ maxWidth: '48ch', marginBottom: 'clamp(28px, 4vw, 56px)' }}>{post.excerpt}</Lead>
+
+        <Columns>
         <TocAside>
           {headings.length > 0 && (
             <nav aria-label="Table of contents">
@@ -449,28 +372,11 @@ const BlogPost = () => {
         </TocAside>
 
         <PageContainer>
-          <BackLink to="/blog">Back to the index</BackLink>
-
-          <Kicker>
-            {post.tags.map((tag) => (
-              <Link key={tag} to={`/blog/tag/${encodeURIComponent(tag.toLowerCase())}`}>
-                {tag}
-              </Link>
-            ))}
-            <span>{formatPostDate(post.date)}</span>
-            <span>{postReadingTime(post)} min read</span>
-          </Kicker>
-
-          <Title>{post.title}</Title>
-          <Lede>{post.excerpt}</Lede>
-          <Rule />
-
           <Body>{post.content.map(renderBlock)}</Body>
 
           <AuthorCard>
-            <AuthorMonogram>{AUTHOR.name.charAt(0)}</AuthorMonogram>
             <AuthorBlurb>
-              <h4>{AUTHOR.name}</h4>
+              <h2>{AUTHOR.name}</h2>
               <p>{AUTHOR.bio}</p>
             </AuthorBlurb>
           </AuthorCard>
@@ -492,6 +398,7 @@ const BlogPost = () => {
 
           <RelatedPosts currentPost={post} />
         </PageContainer>
+        </Columns>
       </Layout>
     </>
   );

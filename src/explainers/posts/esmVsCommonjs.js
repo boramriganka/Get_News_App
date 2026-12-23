@@ -3,10 +3,8 @@ const esmVsCommonjs = {
   title: 'Modules: ESM vs CommonJS',
   promise: 'JavaScript has two module systems that look superficially similar but behave very differently. Understanding both explains most of the import errors you hit in modern projects.',
   category: 'javascript',
-  readingTime: 11,
   publishedAt: '2026-05-29',
   featured: false,
-  premium: false,
   sections: [
     {
       type: 'what',

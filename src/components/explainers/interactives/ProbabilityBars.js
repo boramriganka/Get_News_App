@@ -19,7 +19,7 @@ const Label = styled.span.withConfig({
   shouldForwardProp: (p) => !['$highlight'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: ${({ $highlight }) => ($highlight ? 600 : 400)};
   color: ${({ theme, $highlight }) => $highlight ? theme.accent : theme.text};
   text-align: right;
@@ -29,7 +29,6 @@ const Label = styled.span.withConfig({
 const BarTrack = styled.div`
   height: 20px;
   background: ${({ theme }) => theme.border};
-  border-radius: 4px;
   overflow: hidden;
 `;
 
@@ -39,7 +38,6 @@ const BarFill = styled.div.withConfig({
   height: 100%;
   width: ${({ $pct }) => $pct}%;
   background: ${({ theme, $highlight }) => $highlight ? theme.accent : theme.textSecondary};
-  border-radius: 4px;
   transition: width 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
   opacity: ${({ $highlight }) => $highlight ? 1 : 0.45};
 `;
@@ -48,7 +46,7 @@ const Pct = styled.span.withConfig({
   shouldForwardProp: (p) => !['$highlight'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   color: ${({ theme, $highlight }) => $highlight ? theme.accent : theme.textSecondary};
   font-weight: ${({ $highlight }) => ($highlight ? 600 : 400)};
 `;

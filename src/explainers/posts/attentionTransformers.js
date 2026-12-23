@@ -1,12 +1,10 @@
 const attentionTransformers = {
   slug: 'attention-and-transformers',
-  title: 'Attention and Transformers',
-  promise: 'The attention mechanism is the idea that changed everything in AI. This is how it actually works.',
+  title: "What Attention Does in a Transformer",
+  promise: "How a model works out which other words matter to the one it is reading.",
   category: 'ai',
-  readingTime: 5,
   publishedAt: '2026-06-01',
   featured: true,
-  premium: false,
   interactiveId: 'AttentionMatrix',
   sections: [
     {

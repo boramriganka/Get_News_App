@@ -1,6 +1,21 @@
 import React, { Suspense } from 'react';
-import styled from 'styled-components';
+import styled, { ThemeProvider } from 'styled-components';
+import { parseBlocks, parseInline } from '../../utils/richText';
+import { Link } from 'react-router-dom';
+import { benchTheme } from '../Themes';
 import { INTERACTIVES } from './interactives/index';
+
+const Inline = ({ parts }) =>
+  parts.map((p, i) => {
+    if (p.code) return <code key={i}>{p.code}</code>;
+    if (p.href) return <Link key={i} className="prose-link" to={p.href}>{p.text}</Link>;
+    return <React.Fragment key={i}>{p.text}</React.Fragment>;
+  });
+
+const Rich = ({ children }) =>
+  parseBlocks(children).map((b, i) => (b.type === 'code'
+    ? <pre key={i} tabIndex={0}><code>{b.text}</code></pre>
+    : <p key={i}><Inline parts={b.parts} /></p>));
 
 const resolveContent = (content, mode) => {
   if (!content) return null;
@@ -33,126 +48,124 @@ const parseSteps = (text) => {
   return null;
 };
 
-const Prose = styled.p`
-  font-family: var(--font-read);
-  font-size: 1.05rem;
-  line-height: 1.75;
-  color: ${({ theme }) => theme.text};
-  margin: 0;
+const Prose = styled.div`
+  font: 400 clamp(18px, 1.35vw, 21px)/1.6 var(--font-read);
+  max-width: 66ch;
+
+  p + p, pre + p, p + pre { margin-top: 0.75em; }
+
+  code { font: 0.86em/1.4 var(--font-mono); overflow-wrap: anywhere; }
+
+  pre {
+    padding: 14px 16px;
+    overflow-x: auto;
+    background: ${({ theme }) => theme.surface};
+  }
+
+  pre code { font-size: 15px; line-height: 1.55; overflow-wrap: normal; }
 `;
 
-const ProseIntro = styled.p`
-  font-family: var(--font-read);
-  font-size: 1.05rem;
-  line-height: 1.75;
-  color: ${({ theme }) => theme.text};
-  margin: 0 0 0.75rem;
-`;
-
+// Steps are numbered in the margin, large and thin.
 const StepList = styled.ol`
-  font-family: var(--font-read);
-  font-size: 1.05rem;
-  line-height: 1.75;
-  color: ${({ theme }) => theme.text};
-  margin: 0;
-  padding-left: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+  list-style: none;
+  counter-reset: step;
+  margin-top: 18px;
+  max-width: 760px;
 `;
 
 const StepItem = styled.li`
-  padding-left: 0.25rem;
+  code { font: 0.86em/1.4 var(--font-mono); overflow-wrap: anywhere; }
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  padding: 14px 0;
+  border-top: 1px solid ${({ theme }) => theme.border};
+  font: 400 clamp(18px, 1.3vw, 20px)/1.55 var(--font-read);
+
+  &::before {
+    content: counter(step);
+    font: 420 34px/1 var(--font-serif);
+    font-variant-numeric: lining-nums;
+    color: ${({ theme }) => theme.accent};
+  }
 `;
 
-const SectionBlock = styled.div`
-  margin: 2.5rem 0;
+const SectionBlock = styled.section`
+  scroll-margin-top: 140px;
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 14px clamp(20px, 3vw, 48px);
+  padding: clamp(24px, 3vw, 44px) 0;
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+
+  > h2 {
+    font-size: clamp(24px, 2.2vw, 34px);
+    font-weight: 420;
+  }
+
+  @media (max-width: 900px) { grid-template-columns: minmax(0, 1fr); }
 `;
 
-const SectionLabel = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.accent};
-  margin-bottom: 0.75rem;
+const Bench = styled.section`
+  scroll-margin-top: 140px;
+  margin: clamp(28px, 4vw, 56px) 0;
+  background: ${({ theme }) => theme.body};
+  color: ${({ theme }) => theme.text};
+  color-scheme: dark;
+
+  > h2 {
+    font: 560 17px/1.3 var(--font-sans);
+    letter-spacing: 0;
+    padding: 14px 18px;
+    border-bottom: 1px solid ${({ theme }) => theme.border};
+  }
+
+  > div {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: clamp(16px, 2.6vw, 36px);
+  }
 `;
 
-const VisualWrapper = styled.div`
-  margin: 2.5rem 0;
-  background: ${({ theme }) => theme.surface};
-  border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 12px;
-  padding: 1.5rem;
-`;
-
-const SuspenseFallback = styled.div`
+const SuspenseFallback = styled.p`
   min-height: 280px;
-  background: ${({ theme }) => theme.surface};
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  display: grid;
+  place-content: center;
+  font: 420 15px/1.4 var(--font-sans);
   color: ${({ theme }) => theme.textSecondary};
-  letter-spacing: 0.06em;
 `;
 
-const DeepDiveWrapper = styled.details`
-  margin: 2.5rem 0;
-  border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 10px;
-  overflow: hidden;
+const DeepDive = styled.details`
+  border-bottom: 1px solid ${({ theme }) => theme.border};
 
   summary {
-    padding: 1rem 1.25rem;
-    cursor: pointer;
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: ${({ theme }) => theme.textSecondary};
-    list-style: none;
     display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    transition: color 0.2s;
+    align-items: baseline;
+    gap: 14px;
+    padding: 20px 0;
+    cursor: pointer;
+    list-style: none;
+    font: 420 clamp(24px, 2.2vw, 34px)/1.1 var(--font-serif);
+    letter-spacing: -0.022em;
 
-    &:hover { color: ${({ theme }) => theme.text}; }
     &::-webkit-details-marker { display: none; }
+    &::before { content: '+'; width: 0.7em; font-family: var(--font-sans); font-weight: 420; }
   }
 
-  &[open] summary {
-    border-bottom: 1px solid ${({ theme }) => theme.border};
-    color: ${({ theme }) => theme.text};
+  &[open] summary::before { content: '\\2212'; }
+
+  > div { padding: 0 0 32px; }
+
+  ul { list-style: none; margin-top: 18px; }
+  li { padding: 6px 0; font: 480 15px/1.4 var(--font-sans); }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    text-decoration-color: ${({ theme }) => theme.borderStrong};
+    &:hover { text-decoration-color: currentColor; }
   }
-`;
-
-const DeepDiveContent = styled.div`
-  padding: 1.25rem;
-  font-family: var(--font-read);
-  font-size: 0.95rem;
-  line-height: 1.7;
-  color: ${({ theme }) => theme.textSecondary};
-`;
-
-const DeepDiveLinks = styled.div`
-  margin-top: 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-`;
-
-const DeepDiveLink = styled.a`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: ${({ theme }) => theme.accent};
-  letter-spacing: 0.04em;
-
-  &:hover { text-decoration: underline; }
 `;
 
 const SECTION_LABELS = {
@@ -165,6 +178,18 @@ const SECTION_LABELS = {
   takeaway: 'Key takeaway',
 };
 
+// Contents list for a piece: only sections that will actually be drawn.
+export const sectionLinks = (explainer) =>
+  explainer.sections
+    .map((s) => {
+      if (s.type === 'visual') {
+        return INTERACTIVES[explainer.interactiveId] ? { id: 'demo', label: 'Try it' } : null;
+      }
+      if (s.type === 'deeperDive') return { id: s.type, label: 'Go deeper' };
+      return SECTION_LABELS[s.type] ? { id: s.type, label: SECTION_LABELS[s.type] } : null;
+    })
+    .filter(Boolean);
+
 const SectionRenderer = ({ sections, interactiveId, mode }) => {
   const Interactive = interactiveId ? INTERACTIVES[interactiveId] : null;
 
@@ -174,31 +199,36 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
         if (section.type === 'visual') {
           if (!Interactive) return null;
           return (
-            <VisualWrapper key={i}>
-              <Suspense fallback={<SuspenseFallback>Loading interactive...</SuspenseFallback>}>
-                <Interactive />
-              </Suspense>
-            </VisualWrapper>
+            <ThemeProvider key={i} theme={benchTheme}>
+              <Bench id="demo">
+                <h2>Try it</h2>
+                <div>
+                  <Suspense fallback={<SuspenseFallback>Loading the demo</SuspenseFallback>}>
+                    <Interactive mode={mode} />
+                  </Suspense>
+                </div>
+              </Bench>
+            </ThemeProvider>
           );
         }
 
         if (section.type === 'deeperDive') {
           return (
-            <DeepDiveWrapper key={i}>
-              <summary>+ Deeper dive</summary>
-              <DeepDiveContent>
-                {section.content}
+            <DeepDive key={i} id={section.type}>
+              <summary>Go deeper</summary>
+              <div>
+                <Prose><Rich>{section.content}</Rich></Prose>
                 {section.links && section.links.length > 0 && (
-                  <DeepDiveLinks>
+                  <ul>
                     {section.links.map((link) => (
-                      <DeepDiveLink key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">
-                        {link.label}
-                      </DeepDiveLink>
+                      <li key={link.url}>
+                        <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
+                      </li>
                     ))}
-                  </DeepDiveLinks>
+                  </ul>
                 )}
-              </DeepDiveContent>
-            </DeepDiveWrapper>
+              </div>
+            </DeepDive>
           );
         }
 
@@ -208,17 +238,19 @@ const SectionRenderer = ({ sections, interactiveId, mode }) => {
         const parsed = parseSteps(content);
 
         return (
-          <SectionBlock key={i}>
-            {label && <SectionLabel>{label}</SectionLabel>}
+          <SectionBlock key={i} id={section.type}>
+            {label ? <h2>{label}</h2> : <span />}
             {parsed ? (
-              <>
-                {parsed.intro && <ProseIntro>{parsed.intro}</ProseIntro>}
+              <div>
+                {parsed.intro && <Prose><Rich>{parsed.intro}</Rich></Prose>}
                 <StepList>
-                  {parsed.items.map((item, j) => <StepItem key={j}>{item}</StepItem>)}
+                  {parsed.items.map((item, j) => (
+                    <StepItem key={j}><span><Inline parts={parseInline(item)} /></span></StepItem>
+                  ))}
                 </StepList>
-              </>
+              </div>
             ) : (
-              <Prose>{content}</Prose>
+              <Prose><Rich>{content}</Rich></Prose>
             )}
           </SectionBlock>
         );

@@ -47,7 +47,7 @@ const KeywordMuteDialog = ({ open, onClose, initialValue = '' }) => {
       maxWidth="xs"
       fullWidth
     >
-      <DialogTitle id="keyword-mute-dialog-title" sx={{ fontWeight: 800 }}>
+      <DialogTitle id="keyword-mute-dialog-title" sx={{ fontWeight: 560 }}>
         Block a keyword
       </DialogTitle>
       <DialogContent>

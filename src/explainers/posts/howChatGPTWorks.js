@@ -1,12 +1,10 @@
 const howChatGPTWorks = {
   slug: 'how-chatgpt-works',
-  title: 'How ChatGPT Works',
-  promise: 'ChatGPT is a very convincing autocomplete engine. Here is the machinery behind it.',
+  title: "How ChatGPT Works",
+  promise: "It predicts the next piece of text, over and over. What happens between your question and the reply.",
   category: 'ai',
-  readingTime: 5,
   publishedAt: '2026-06-01',
   featured: true,
-  premium: false,
   interactiveId: 'TokenPipeline',
   sections: [
     {

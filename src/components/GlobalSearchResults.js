@@ -14,11 +14,9 @@ const Group = styled.div`
 `;
 
 const GroupLabel = styled.p`
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   margin-bottom: 0.75rem;
 `;
@@ -37,7 +35,6 @@ const ResultRow = styled.button.withConfig({
   border-left: 3px solid ${({ theme, $active }) => ($active ? theme.accent : 'transparent')};
   padding: 0.85rem 1rem;
   cursor: pointer;
-  border-radius: 4px;
   transition: background 0.15s;
 
   &:hover {
@@ -65,11 +62,9 @@ const ResultExcerpt = styled.span`
 const SeeAll = styled.button`
   background: none;
   border: none;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.textSecondary};
   cursor: pointer;
   padding: 0.5rem 1rem;

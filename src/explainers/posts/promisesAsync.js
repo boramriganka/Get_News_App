@@ -1,12 +1,10 @@
 const promisesAsync = {
   slug: 'promises-and-async-await',
-  title: 'Promises and Async/Await',
-  promise: 'Async code is hard to read when written badly and effortless to read when written well. Here is the model that makes the difference.',
+  title: "What Promises and await Do",
+  promise: "A promise stands in for a value you do not have yet. What await does with it, and where errors go.",
   category: 'javascript',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'PromiseTimeline',
   sections: [
     {

@@ -13,11 +13,9 @@ const Kicker = styled.div`
   align-items: baseline;
   flex-wrap: wrap;
   gap: 0.4rem 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
   margin-bottom: 1.5rem;
 
   strong {
@@ -32,7 +30,7 @@ const Kicker = styled.div`
 
 const Title = styled.h1`
   font-size: clamp(2rem, 5vw, 3.6rem);
-  font-weight: 460;
+  font-weight: 420;
   line-height: 1.05;
   letter-spacing: -0.025em;
   margin-bottom: 1.25rem;
@@ -65,11 +63,9 @@ const ReviewBanner = styled.div`
   max-width: 64ch;
 
   p {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
     font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: ${({ theme }) => theme.accent};
     line-height: 1.7;
   }
@@ -99,7 +95,7 @@ const Disclosure = styled.div`
   }
 
   code {
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-size: 0.8rem;
   }
 `;
@@ -112,11 +108,9 @@ const LabRow = styled.div`
 `;
 
 const LabChip = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   padding: 0.4rem 0.7rem;
   border: 1px dashed ${({ theme }) => theme.accent};
   color: ${({ theme }) => theme.accent};
@@ -128,7 +122,6 @@ const LabChip = styled.span`
 
   em {
     font-style: normal;
-    opacity: 0.65;
   }
 `;
 
@@ -157,7 +150,7 @@ const PostArticle = ({ post }) => {
 
       {post.status === 'needsReview' && (
         <ReviewBanner>
-          <p>Draft — awaiting human review</p>
+          <p>Draft, awaiting human review</p>
           {post.reviewReasons?.length > 0 && (
             <small>Held because: {post.reviewReasons.join('; ')}</small>
           )}

@@ -6,7 +6,6 @@ const Wrapper = styled.div`
   flex-direction: column;
   gap: 0;
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 10px;
   overflow: hidden;
 `;
 
@@ -36,10 +35,8 @@ const CategoryHeader = styled.div`
   background: ${({ theme }) => theme.surface};
   border-bottom: 1px solid ${({ theme }) => theme.border};
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
 `;
 
@@ -49,7 +46,6 @@ const Checkbox = styled.div.withConfig({
   width: 18px;
   height: 18px;
   min-width: 18px;
-  border-radius: 4px;
   border: 2px solid ${({ theme, $checked }) => $checked ? theme.accent : theme.border};
   background: ${({ theme, $checked }) => $checked ? theme.accent : 'transparent'};
   margin-top: 2px;
@@ -57,7 +53,7 @@ const Checkbox = styled.div.withConfig({
   align-items: center;
   justify-content: center;
   transition: all 0.15s;
-  color: #fff;
+  color: ${({ theme }) => theme.onAccent};
   font-size: 11px;
 `;
 
@@ -83,7 +79,7 @@ const Progress = styled.div`
   background: ${({ theme }) => theme.surface};
   border-top: 1px solid ${({ theme }) => theme.border};
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   color: ${({ theme }) => theme.textSecondary};
   display: flex;
   justify-content: space-between;
@@ -95,7 +91,6 @@ const ProgressBar = styled.div.withConfig({
 })`
   height: 3px;
   background: ${({ theme }) => theme.border};
-  border-radius: 2px;
   flex: 1;
   margin: 0 1rem;
   overflow: hidden;
@@ -106,7 +101,6 @@ const ProgressBar = styled.div.withConfig({
     height: 100%;
     width: ${({ $pct }) => $pct}%;
     background: ${({ theme }) => theme.accent};
-    border-radius: 2px;
     transition: width 0.3s ease;
   }
 `;

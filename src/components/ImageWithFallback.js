@@ -26,7 +26,7 @@ const Fallback = styled.div`
   justify-content: center;
   color: ${({ theme }) => theme.textSecondary};
   font-family: var(--font-serif);
-  font-weight: 700;
+  font-weight: 560;
   text-align: center;
   padding: 1rem;
   background: ${({ theme }) => theme.border}22;
@@ -35,9 +35,6 @@ const Fallback = styled.div`
     font-size: 0.8rem;
     margin-top: 0.5rem;
     font-family: var(--font-sans);
-    opacity: 0.6;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
   }
 `;
 

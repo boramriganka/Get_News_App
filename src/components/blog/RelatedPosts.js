@@ -10,11 +10,9 @@ const Section = styled.section`
 `;
 
 const Label = styled.h2`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 420;
   color: ${({ theme }) => theme.textSecondary};
   margin-bottom: 0.5rem;
 `;
@@ -39,18 +37,16 @@ const Row = styled(Link)`
 
 const PostTitle = styled.h3`
   font-size: 1.25rem;
-  font-weight: 480;
+  font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.015em;
   transition: color 0.2s;
 `;
 
 const Meta = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.textSecondary};
   white-space: nowrap;
 

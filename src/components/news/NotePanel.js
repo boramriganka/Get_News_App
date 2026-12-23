@@ -23,7 +23,6 @@ const Panel = styled.aside`
   width: min(420px, 100vw);
   background: ${({ theme }) => theme.body};
   border-left: 1px solid ${({ theme }) => theme.border};
-  box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15);
   z-index: 9101;
   display: flex;
   flex-direction: column;
@@ -40,11 +39,9 @@ const Header = styled.div`
 `;
 
 const HeaderTitle = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.text};
 `;
 
@@ -55,7 +52,6 @@ const CloseBtn = styled.button`
   color: ${({ theme }) => theme.textSecondary};
   display: flex;
   padding: 0.25rem;
-  border-radius: 4px;
 
   &:hover { color: ${({ theme }) => theme.text}; }
 `;
@@ -72,10 +68,8 @@ const ArticleRef = styled.div`
     margin: 0 0 0.35rem;
   }
   .source {
-    font-family: var(--font-mono);
-    font-size: 0.65rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
     color: ${({ theme }) => theme.textSecondary};
   }
 `;
@@ -92,7 +86,7 @@ const Editor = styled.textarea`
   line-height: 1.7;
   color: ${({ theme }) => theme.text};
 
-  &::placeholder { color: ${({ theme }) => theme.textSecondary}; opacity: 0.7; }
+  &::placeholder { color: ${({ theme }) => theme.textSecondary}; opacity: 1; }
 `;
 
 const Footer = styled.div`
@@ -101,9 +95,8 @@ const Footer = styled.div`
   justify-content: space-between;
   padding: 0.9rem 1.5rem;
   border-top: 1px solid ${({ theme }) => theme.border};
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.05em;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
 `;
 

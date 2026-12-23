@@ -1,143 +1,86 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import styled from 'styled-components';
+import styled, { ThemeProvider } from 'styled-components';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { getBySlug, explainerCategory } from '../../explainers/index';
-import SectionRenderer from './SectionRenderer';
+import { getBySlug, getByCategory, explainerCategory } from '../../explainers/index';
+import { chapter } from '../Themes';
+import { Wrap, Lead, TextLink } from '../ui/editorial';
+import DepthControl from '../ui/DepthControl';
+import { useDepth } from '../../hooks/useDepth';
+import SectionRenderer, { sectionLinks } from './SectionRenderer';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 
-const MODES = [
-  { id: 'simple', label: 'ELI5' },
-  { id: 'dev', label: 'Developer' },
-  { id: 'interview', label: 'Interview' },
-];
-
-const STORAGE_KEY = 'journal_reader_mode';
-
-const Layout = styled.div`
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 3rem 1.5rem 4rem;
-`;
-
-const Breadcrumb = styled.div`
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-bottom: 2.5rem;
-
-  a {
-    color: ${({ theme }) => theme.accent};
-    &:hover { text-decoration: underline; }
-  }
-`;
-
-const CategoryChip = styled(Link)`
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 0.2rem 0.6rem;
-  border-radius: 4px;
-  background: ${({ theme }) => theme.accent}18;
-  color: ${({ theme }) => theme.accent};
-  border: 1px solid ${({ theme }) => theme.accent}30;
-  margin-bottom: 1rem;
-  display: block;
-  width: fit-content;
+const Layout = styled(Wrap)`
+  padding-block: clamp(32px, 4vw, 64px);
 `;
 
 const Title = styled.h1`
-  font-family: var(--font-serif);
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.025em;
-  color: ${({ theme }) => theme.text};
-  margin: 0.75rem 0 1rem;
+  font-size: clamp(36px, 5.6vw, 96px);
+  font-weight: 420;
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+  max-width: 20ch;
+  margin: 14px 0 clamp(20px, 2.4vw, 36px) -0.03em;
 `;
 
-const Dek = styled.p`
-  font-family: var(--font-read);
-  font-size: 1.15rem;
-  font-style: italic;
-  color: ${({ theme }) => theme.textSecondary};
-  line-height: 1.55;
-  margin-bottom: 2rem;
+const Intro = styled.div`
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  gap: 28px clamp(24px, 8vw, 140px);
+  align-items: end;
+
+  @media (max-width: 900px) { grid-template-columns: minmax(0, 1fr); }
 `;
 
-const Meta = styled.div`
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-bottom: 2rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid ${({ theme }) => theme.border};
-  flex-wrap: wrap;
-`;
+const Details = styled.dl`
+  font: 420 15px/1.45 var(--font-sans);
 
-const ModeBar = styled.div`
-  display: flex;
-  gap: 0.4rem;
-  align-items: center;
-  margin-bottom: 2.5rem;
-  flex-wrap: wrap;
-`;
+  div {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    padding: 8px 0;
+    border-top: 1px solid ${({ theme }) => theme.border};
+  }
 
-const ModeLabel = styled.span`
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-right: 0.25rem;
-`;
-
-const ModeBtn = styled.button.withConfig({
-  shouldForwardProp: (p) => !['$active'].includes(p),
-})`
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: ${({ $active }) => $active ? 600 : 400};
-  letter-spacing: 0.06em;
-  padding: 0.35rem 0.75rem;
-  border-radius: 6px;
-  border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
-  background: ${({ theme, $active }) => $active ? theme.accent : 'transparent'};
-  color: ${({ theme, $active }) => $active ? '#fff' : theme.textSecondary};
-  cursor: pointer;
-  transition: all 0.15s;
-
-  &:hover:not(:disabled) {
-    border-color: ${({ theme }) => theme.accent};
-    color: ${({ theme, $active }) => $active ? '#fff' : theme.accent};
+  dt { color: ${({ theme }) => theme.textSecondary}; }
+  dd a {
+    display: inline-block;
+    margin: 0 14px 4px 0;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
   }
 `;
 
-const BackLink = styled(Link)`
-  display: inline-flex;
+// The reading switch stays under the header while you read.
+const ModeBar = styled.div`
+  position: sticky;
+  top: 57px;
+  z-index: 20;
+  display: flex;
   align-items: center;
-  gap: 0.4rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  color: ${({ theme }) => theme.textSecondary};
-  margin-top: 3rem;
-  padding-top: 2rem;
-  border-top: 1px solid ${({ theme }) => theme.border};
+  margin-top: clamp(28px, 4vw, 56px);
+  padding-block: 6px 10px;
+  background: ${({ theme }) => theme.body};
+  border-top: 1px solid ${({ theme }) => theme.text};
+  border-bottom: 1px solid ${({ theme }) => theme.border};
+`;
 
-  &:hover { color: ${({ theme }) => theme.accent}; }
+const Next = styled(Link)`
+  display: block;
+  border-top: 1px solid ${({ theme }) => theme.text};
+  padding: 18px 0 28px;
+
+  span { font: 420 15px/1.4 var(--font-sans); }
+
+  strong {
+    display: block;
+    margin-top: 12px;
+    font: 420 clamp(28px, 4vw, 64px)/1 var(--font-serif);
+    letter-spacing: -0.035em;
+    max-width: 24ch;
+  }
+
+  &:hover strong { font-style: italic; }
 `;
 
 const BackToTop = styled.button.withConfig({
@@ -162,6 +105,9 @@ const BackToTop = styled.button.withConfig({
   transition: opacity 0.2s, color 0.2s, border-color 0.2s;
   z-index: 100;
 
+  /* on a phone it would sit on top of the text */
+  @media (max-width: 700px) { display: none; }
+
   &:hover {
     color: ${({ theme }) => theme.accent};
     border-color: ${({ theme }) => theme.accent};
@@ -171,16 +117,10 @@ const BackToTop = styled.button.withConfig({
 const ExplainerPage = () => {
   const { slug } = useParams();
   const explainer = getBySlug(slug);
-  const [mode, setMode] = useState(() => {
-    try { return localStorage.getItem(STORAGE_KEY) || 'simple'; } catch { return 'simple'; }
-  });
+  const [mode, setMode] = useDepth();
   const [showTop, setShowTop] = useState(false);
 
   useDocumentTitle(explainer ? explainer.title : null);
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [slug]);
 
   useEffect(() => {
     const onScroll = () => setShowTop(window.scrollY > 300);
@@ -188,54 +128,64 @@ const ExplainerPage = () => {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  useEffect(() => {
-    try { localStorage.setItem(STORAGE_KEY, mode); } catch {}
-  }, [mode]);
-
   const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), []);
 
   if (!explainer) return <Navigate to="/" replace />;
 
   const cat = explainerCategory(explainer);
+  const siblings = getByCategory(explainer.category);
+  const next = siblings.length > 1
+    ? siblings[(siblings.indexOf(explainer) + 1) % siblings.length]
+    : null;
 
   return (
-    <>
-    <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
-    <Layout>
-      <Breadcrumb>
-        <Link to="/">Explainers</Link>
-        <span>/</span>
-        {cat && <Link to={`/topic/${cat.id}`}>{cat.short}</Link>}
-      </Breadcrumb>
+    <ThemeProvider theme={(t) => ({ ...t, accent: chapter(explainer.category, t).spot })}>
+      <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
+      <Layout>
+        <article>
+          {cat && <TextLink to={`/topic/${cat.id}`}>{cat.short}</TextLink>}
+          <Title>{explainer.title}</Title>
+          <Intro>
+            <Lead>{explainer.promise}</Lead>
+            <Details>
+              <div>
+                <dt>Published</dt>
+                <dd>{new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</dd>
+              </div>
+              <div>
+                <dt>Length</dt>
+                <dd>{explainer.readingTime} minutes</dd>
+              </div>
+              <div>
+                <dt>Contents</dt>
+                <dd>
+                  {sectionLinks(explainer).map(({ id, label }) => (
+                    <a key={id} href={`#${id}`}>{label}</a>
+                  ))}
+                </dd>
+              </div>
+            </Details>
+          </Intro>
 
-      {cat && <CategoryChip to={`/topic/${cat.id}`}>{cat.short}</CategoryChip>}
+          <ModeBar>
+            <DepthControl depth={mode} onChange={setMode} />
+          </ModeBar>
 
-      <Title>{explainer.title}</Title>
-      <Dek>{explainer.promise}</Dek>
+          <SectionRenderer
+            sections={explainer.sections}
+            interactiveId={explainer.interactiveId}
+            mode={mode}
+          />
+        </article>
 
-      <Meta>
-        <span>{explainer.readingTime} min read</span>
-        <span>{new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
-      </Meta>
-
-      <ModeBar>
-        <ModeLabel>Mode</ModeLabel>
-        {MODES.map((m) => (
-          <ModeBtn key={m.id} $active={mode === m.id} onClick={() => setMode(m.id)}>
-            {m.label}
-          </ModeBtn>
-        ))}
-      </ModeBar>
-
-      <SectionRenderer
-        sections={explainer.sections}
-        interactiveId={explainer.interactiveId}
-        mode={mode}
-      />
-
-      <BackLink to="/">Back to all explainers</BackLink>
-    </Layout>
-    </>
+        {next && (
+          <Next to={`/explained/${next.slug}`}>
+            <span>Next in {cat ? cat.short : 'this topic'}</span>
+            <strong>{next.title}</strong>
+          </Next>
+        )}
+      </Layout>
+    </ThemeProvider>
   );
 };
 

@@ -1,12 +1,10 @@
 const colorSystems = {
   slug: 'color-systems-for-developers',
-  title: 'Color Systems for Developers',
-  promise: 'A color system is not a collection of hex values. It is a set of relationships. Here is how to build one that scales.',
+  title: "Building a Color System",
+  promise: "Shades, roles and contrast, so that adding a color is not a guess.",
   category: 'frontend',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'ColorSystemsDemo',
   sections: [
     {

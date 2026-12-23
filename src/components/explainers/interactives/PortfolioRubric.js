@@ -9,7 +9,6 @@ const Wrapper = styled.div`
 
 const Category = styled.div`
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 10px;
   overflow: hidden;
 `;
 
@@ -20,10 +19,8 @@ const CategoryHeader = styled.div`
   justify-content: space-between;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 560;
   color: ${({ theme }) => theme.accent};
 `;
 
@@ -38,13 +35,12 @@ const ScoreChip = styled.span.withConfig({
   }};
   color: ${({ theme, $score, $max }) => {
     const pct = $score / $max;
-    if (pct >= 0.7) return '#27ae60';
+    if (pct >= 0.7) return '#7fc2a5';
     if (pct >= 0.4) return theme.accent;
-    return '#e74c3c';
+    return '#ff9a88';
   }};
   padding: 0.2rem 0.6rem;
-  border-radius: 4px;
-  font-size: 0.72rem;
+  font-size: 0.875rem;
 `;
 
 const CriterionRow = styled.div`
@@ -73,12 +69,11 @@ const RatingBtn = styled.button.withConfig({
 })`
   width: 28px;
   height: 28px;
-  border-radius: 4px;
   border: 1px solid ${({ theme, $selected }) => $selected ? theme.accent : theme.border};
   background: ${({ theme, $selected }) => $selected ? theme.accent : theme.surface};
-  color: ${({ theme, $selected }) => $selected ? '#fff' : theme.textSecondary};
+  color: ${({ theme, $selected }) => $selected ? theme.onAccent : theme.textSecondary};
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   cursor: pointer;
   transition: all 0.15s;
 
@@ -91,7 +86,6 @@ const RatingBtn = styled.button.withConfig({
 const TotalBar = styled.div`
   background: ${({ theme }) => theme.surface};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 10px;
   padding: 1rem 1.25rem;
   display: flex;
   justify-content: space-between;
@@ -104,18 +98,17 @@ const ScoreDisplay = styled.span.withConfig({
   shouldForwardProp: (p) => !['$pct'].includes(p),
 })`
   font-size: 1.4rem;
-  font-weight: 700;
+  font-weight: 560;
   color: ${({ theme, $pct }) => {
-    if ($pct >= 0.7) return '#27ae60';
+    if ($pct >= 0.7) return '#7fc2a5';
     if ($pct >= 0.4) return theme.accent;
-    return '#e74c3c';
+    return '#ff9a88';
   }};
 `;
 
 const ProgressTrack = styled.div`
   height: 6px;
   background: ${({ theme }) => theme.border};
-  border-radius: 3px;
   flex: 1;
   margin: 0 1rem;
   overflow: hidden;
@@ -127,11 +120,10 @@ const ProgressFill = styled.div.withConfig({
   height: 100%;
   width: ${({ $pct }) => $pct * 100}%;
   background: ${({ theme, $pct }) => {
-    if ($pct >= 0.7) return '#27ae60';
+    if ($pct >= 0.7) return '#7fc2a5';
     if ($pct >= 0.4) return theme.accent;
-    return '#e74c3c';
+    return '#ff9a88';
   }};
-  border-radius: 3px;
   transition: all 0.3s;
 `;
 
@@ -219,7 +211,7 @@ const PortfolioRubric = () => {
         <ProgressTrack>
           <ProgressFill $pct={pct} />
         </ProgressTrack>
-        <span style={{ color: pct >= 0.7 ? '#27ae60' : pct >= 0.4 ? 'inherit' : '#e74c3c' }}>
+        <span style={{ color: pct >= 0.7 ? '#7fc2a5' : pct >= 0.4 ? 'inherit' : '#ff9a88' }}>
           {pct >= 0.7 ? 'Senior-level portfolio' : pct >= 0.4 ? 'Developing' : 'Typical toy project'}
         </span>
       </TotalBar>

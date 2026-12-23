@@ -7,7 +7,6 @@ const Grid = styled.div`
   gap: 1px;
   background: ${({ theme }) => theme.border};
   border: 1px solid ${({ theme }) => theme.border};
-  border-radius: 10px;
   overflow: hidden;
 
   @media (max-width: 600px) {
@@ -22,10 +21,8 @@ const Pane = styled.div`
 
 const PaneLabel = styled.p`
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: ${({ theme }) => theme.accent};
   margin-bottom: 0.75rem;
 `;
@@ -40,7 +37,6 @@ const PaneContent = styled.div`
     font-size: 0.82rem;
     background: ${({ theme }) => theme.body};
     padding: 0.75rem 1rem;
-    border-radius: 6px;
     overflow-x: auto;
     display: block;
     margin-top: 0.5rem;

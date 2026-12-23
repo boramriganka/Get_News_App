@@ -2,35 +2,57 @@ import { createGlobalStyle } from "styled-components";
 
 export const GlobalStyles = createGlobalStyle`
   :root {
-    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     --font-serif: 'Fraunces', Georgia, "Times New Roman", serif;
     --font-read: 'Newsreader', Georgia, "Times New Roman", serif;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --out: cubic-bezier(0.16, 1, 0.3, 1);
+    /* on at once, off gently: moving down a list leaves a soft trail */
+    --hover-off: 0.15s;
+    --quick: 0.12s;
+    --regular: 0.25s;
+    --gut: clamp(16px, 4vw, 64px);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
   }
 
   * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+  }
+
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+    color-scheme: ${({ theme }) => theme.name};
   }
 
   body {
     background: ${({ theme }) => theme.body};
     color: ${({ theme }) => theme.text};
     font-family: var(--font-sans);
-    transition: background 0.4s ease, color 0.4s ease;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-    overflow-x: hidden;
-    font-feature-settings: "kern", "liga";
+    font-optical-sizing: auto;
+    transition: background 0.3s ease, color 0.3s ease;
+    overflow-x: clip;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-serif);
     font-optical-sizing: auto;
-    font-weight: 500;
-    line-height: 1.04;
+    font-weight: 420;
+    line-height: 1.08;
     letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+
+  p, h1, h2, h3, blockquote {
+    overflow-wrap: anywhere;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   a {
@@ -38,69 +60,64 @@ export const GlobalStyles = createGlobalStyle`
     color: inherit;
   }
 
-  button {
+  button, input, select, textarea {
     font-family: inherit;
+    border-radius: 0;
   }
 
-  /* Mono metadata label, used across the editorial UI */
-  .label {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+  :focus-visible {
+    outline: 2px solid ${({ theme }) => theme.accent};
+    outline-offset: 3px;
   }
 
-  /* Inline prose link: animated rule reveal */
   .prose-link, article p a {
-    background-image: linear-gradient(${({ theme }) => theme.accent}, ${({ theme }) => theme.accent});
-    background-size: 0% 1px;
-    background-repeat: no-repeat;
-    background-position: left bottom;
-    transition: background-size 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
-    color: ${({ theme }) => theme.accent};
-    padding-bottom: 1px;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    text-decoration-color: ${({ theme }) => theme.borderStrong};
 
     &:hover {
-      background-size: 100% 1px;
+      text-decoration-color: currentColor;
     }
   }
 
+  /* MUI popovers and menus sit on the same paper as everything else */
+  .MuiPaper-root.MuiPaper-root {
+    border-radius: 0;
+    background: ${({ theme }) => theme.surface};
+    color: ${({ theme }) => theme.text};
+    border: 1px solid ${({ theme }) => theme.border};
+    box-shadow: none;
+  }
+
+  .MuiPaper-root .MuiTypography-root,
+  .MuiPaper-root .MuiMenuItem-root {
+    font-family: var(--font-sans);
+  }
+
   ::selection {
-    background: ${({ theme }) => theme.accent};
+    background: ${({ theme }) => theme.text};
     color: ${({ theme }) => theme.body};
   }
 
-  /* Scroll-reveal */
   .reveal {
     opacity: 0;
-    transform: translateY(18px);
-    transition: opacity 0.8s cubic-bezier(0.165, 0.84, 0.44, 1),
-                transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+    transform: translateY(14px);
+    transition: opacity 0.6s var(--out), transform 0.6s var(--out);
   }
 
   .reveal.is-visible {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
   }
 
-  @keyframes route-enter {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
+  @keyframes page-enter {
+    from { opacity: 0; }
+    to { opacity: 1; }
   }
 
   .route-transition {
-    animation: route-enter 0.5s cubic-bezier(0.165, 0.84, 0.44, 1) both;
-  }
-
-  @keyframes letter-rise {
-    from { opacity: 0; transform: translateY(0.5em); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .kinetic-letter {
-    display: inline-block;
-    animation: letter-rise 0.8s cubic-bezier(0.165, 0.84, 0.44, 1) both;
+    animation: page-enter var(--regular) ease-out;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -112,12 +129,4 @@ export const GlobalStyles = createGlobalStyle`
     }
     .reveal { opacity: 1; transform: none; }
   }
-
-  ::-webkit-scrollbar { width: 9px; }
-  ::-webkit-scrollbar-track { background: ${({ theme }) => theme.body}; }
-  ::-webkit-scrollbar-thumb {
-    background: ${({ theme }) => theme.border};
-    border-radius: 10px;
-  }
-  ::-webkit-scrollbar-thumb:hover { background: ${({ theme }) => theme.textSecondary}; }
 `;

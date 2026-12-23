@@ -33,9 +33,8 @@ const Toast = styled.div`
   padding: 0.85rem 1.25rem;
   background: ${({ theme }) => theme.text};
   color: ${({ theme }) => theme.body};
-  border-radius: 6px;
   font-size: 0.875rem;
-  font-weight: 600;
+  font-weight: 560;
   max-width: 360px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
   animation: ${slideIn} 0.2s ease;
@@ -49,12 +48,9 @@ const UndoBtn = styled.button`
   background: none;
   border: 1px solid ${({ theme }) => theme.body}66;
   color: ${({ theme }) => theme.body};
-  border-radius: 3px;
   padding: 0.2rem 0.6rem;
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+  font-weight: 560;
   cursor: pointer;
   white-space: nowrap;
   transition: background 0.15s;
@@ -66,7 +62,6 @@ const DismissBtn = styled.button`
   background: none;
   border: none;
   color: ${({ theme }) => theme.body};
-  opacity: 0.5;
   cursor: pointer;
   padding: 0;
   font-size: 1rem;

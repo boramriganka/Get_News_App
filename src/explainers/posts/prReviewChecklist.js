@@ -1,12 +1,10 @@
 const prReviewChecklist = {
   slug: 'frontend-pr-review-checklist',
-  title: 'Frontend PR Review Checklist',
-  promise: 'A great code review catches what tests do not. Here is a systematic approach that covers what matters.',
+  title: "What to Look For in a Frontend PR",
+  promise: "The things tests tend to miss: edge cases, performance, accessibility.",
   category: 'tools',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: false,
-  premium: false,
   interactiveId: 'PRChecklist',
   sections: [
     {

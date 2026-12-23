@@ -1,12 +1,10 @@
 const reactReRenders = {
   slug: 'react-re-renders-visualized',
-  title: 'React Re-renders, Visualized',
-  promise: 'React re-renders are not magic. They are a deterministic consequence of state and props changing. Here is the exact logic.',
+  title: "Why React Re-renders",
+  promise: "State changed, or a parent rendered. What runs again, what does not, and when to care.",
   category: 'react',
-  readingTime: 4,
   publishedAt: '2026-06-01',
   featured: true,
-  premium: false,
   interactiveId: 'RenderTree',
   sections: [
     {

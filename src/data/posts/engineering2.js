@@ -3,7 +3,7 @@
 const engineeringPosts2 = [
   {
     slug: 'building-a-component-library-people-actually-adopt',
-    title: 'Building a Component Library People Actually Adopt',
+    title: 'Building a Component Library People Adopt',
     excerpt:
       'I built a reusable TypeScript component library for customer-facing products. The hard problems were API design and trust, not React.',
     date: '2025-02-12',

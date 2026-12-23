@@ -14,7 +14,7 @@ const TreeWrapper = styled.div`
   flex-direction: column;
   gap: 0.25rem;
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.875rem;
 `;
 
 const TreeNode = styled.div.withConfig({
@@ -25,7 +25,6 @@ const TreeNode = styled.div.withConfig({
   gap: 0.5rem;
   padding: 0.3rem 0.6rem;
   margin-left: ${({ $depth }) => $depth * 1.5}rem;
-  border-radius: 5px;
   border: 1px solid ${({ theme, $state }) => {
     if ($state === 'rerender') return theme.accent;
     if ($state === 'skip') return theme.border;
@@ -42,7 +41,7 @@ const TreeNode = styled.div.withConfig({
     return theme.text;
   }};
   transition: all 0.2s;
-  opacity: ${({ $state }) => $state === 'skip' ? 0.5 : 1};
+  opacity: ${({ $state }) => $state === 'skip' ? 0.75 : 1};
 `;
 
 const Dot = styled.span.withConfig({
@@ -64,7 +63,7 @@ const Legend = styled.div`
   gap: 1rem;
   flex-wrap: wrap;
   font-family: var(--font-mono);
-  font-size: 0.68rem;
+  font-size: 0.8125rem;
   color: ${({ theme }) => theme.textSecondary};
 `;
 
@@ -137,8 +136,8 @@ const renderStep = (step) => (
         <TreeNode key={node.name} $depth={node.depth} $state={node.state}>
           <Dot $state={node.state} />
           {node.name}
-          {node.state === 'rerender' && <span style={{ opacity: 0.55, marginLeft: 'auto' }}>re-render</span>}
-          {node.state === 'skip' && <span style={{ opacity: 0.4, marginLeft: 'auto' }}>skipped</span>}
+          {node.state === 'rerender' && <span style={{ marginLeft: 'auto' }}>re-render</span>}
+          {node.state === 'skip' && <span style={{ marginLeft: 'auto' }}>skipped</span>}
         </TreeNode>
       ))}
     </TreeWrapper>
@@ -146,7 +145,7 @@ const renderStep = (step) => (
       <span><LegendDot $color="accent" />Re-renders now</span>
       <span><LegendDot />Skipped (no changes needed)</span>
     </Legend>
-    <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', opacity: 0.55, lineHeight: 1.5 }}>
+    <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.875rem', opacity: 0.8, lineHeight: 1.5 }}>
       {step.caption}
     </p>
   </Stage>

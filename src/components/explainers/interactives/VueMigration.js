@@ -19,9 +19,8 @@ const Tab = styled.button.withConfig({
   shouldForwardProp: (p) => !['$active'].includes(p),
 })`
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   padding: 0.35rem 0.875rem;
-  border-radius: 6px;
   border: 1px solid ${({ theme, $active }) => $active ? theme.accent : theme.border};
   background: ${({ theme, $active }) => $active ? theme.accent + '18' : theme.surface};
   color: ${({ theme, $active }) => $active ? theme.accent : theme.textSecondary};
@@ -92,7 +91,7 @@ const VueMigration = () => {
         <>
           <TabRow>
             {COMPARISONS.map((c) => (
-              <Tab key={c.id} $active={activeComp.id === c.id} onClick={() => setActiveComp(c)} style={{ fontSize: '0.68rem' }}>
+              <Tab key={c.id} $active={activeComp.id === c.id} onClick={() => setActiveComp(c)} style={{ fontSize: '0.8125rem' }}>
                 {c.label}
               </Tab>
             ))}
