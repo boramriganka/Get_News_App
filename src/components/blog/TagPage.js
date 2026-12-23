@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
-import blogPosts, { formatPostDate, postReadingTime } from '../../data/blogPosts';
+import { postsByTag, formatPostDate, postReadingTime } from '../../data/blogPosts';
 import useScrollReveal from '../../hooks/useScrollReveal';
 
 const PageContainer = styled.div`
@@ -139,9 +139,7 @@ const TagPage = () => {
   const { tag } = useParams();
   const listRef = useScrollReveal();
   const decoded = decodeURIComponent(tag || '');
-  const posts = blogPosts.filter((p) =>
-    p.tags.some((t) => t.toLowerCase() === decoded.toLowerCase())
-  );
+  const posts = postsByTag(decoded);
   const displayTag = posts[0]
     ? posts[0].tags.find((t) => t.toLowerCase() === decoded.toLowerCase())
     : decoded;

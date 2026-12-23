@@ -3,6 +3,7 @@ import styled from 'styled-components';
 import { Link } from 'react-router-dom';
 import { CATEGORIES } from '../../explainers/categories';
 import allExplainers, { getFeatured } from '../../explainers/index';
+import blogPosts, { essayCategories, postReadingTime } from '../../data/blogPosts';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 
@@ -174,7 +175,29 @@ const CardPromise = styled.p`
   margin: 0;
 `;
 
-const AllSection = styled.section``;
+const AllSection = styled.section`
+  margin-bottom: 4rem;
+`;
+
+const SectionIntro = styled.p`
+  font-family: var(--font-read);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: ${({ theme }) => theme.textSecondary};
+  max-width: 56ch;
+  margin: -0.75rem 0 1.5rem;
+`;
+
+const SectionFooterLink = styled(Link)`
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.accent};
+`;
 
 const AllGrid = styled.div`
   display: grid;
@@ -234,6 +257,9 @@ const ExplainHome = () => {
   const heroRef = useScrollReveal();
   const featuredRef = useScrollReveal();
   const allRef = useScrollReveal();
+  const essayCatRef = useScrollReveal();
+  const essayAllRef = useScrollReveal();
+  const essayCats = essayCategories();
 
   return (
     <Page>
@@ -263,6 +289,23 @@ const ExplainHome = () => {
         })}
       </CategoryGrid>
 
+      <SectionLabel>Essays by theme</SectionLabel>
+      <SectionIntro>
+        Longer, human-written pieces rather than explainers: engineering decisions, design
+        notes, case files from things I built, and the working practice underneath the code.
+      </SectionIntro>
+      <CategoryGrid ref={essayCatRef}>
+        {essayCats.map((cat) => (
+          <CategoryCard key={cat.tag} to={cat.to}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+              <CategoryName>{cat.label}</CategoryName>
+              <CategoryCount>{cat.count} essay{cat.count !== 1 ? 's' : ''}</CategoryCount>
+            </div>
+            <CategoryBlurb>{cat.blurb}</CategoryBlurb>
+          </CategoryCard>
+        ))}
+      </CategoryGrid>
+
       <FeaturedSection>
         <SectionLabel>Featured</SectionLabel>
         <FeaturedGrid ref={featuredRef}>
@@ -290,6 +333,20 @@ const ExplainHome = () => {
             </AllCard>
           ))}
         </AllGrid>
+      </AllSection>
+
+      <AllSection>
+        <SectionLabel>All essays</SectionLabel>
+        <AllGrid ref={essayAllRef}>
+          {blogPosts.map((post) => (
+            <AllCard key={post.slug} to={`/blog/${post.slug}`}>
+              <AllCat>{post.tags[0]}</AllCat>
+              <AllTitle>{post.title}</AllTitle>
+              <AllMeta>{postReadingTime(post)} min</AllMeta>
+            </AllCard>
+          ))}
+        </AllGrid>
+        <SectionFooterLink to="/blog">The full journal index &rarr;</SectionFooterLink>
       </AllSection>
     </Page>
   );
