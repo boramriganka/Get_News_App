@@ -35,17 +35,51 @@ import browserRenderingPipeline from './posts/browserRenderingPipeline';
 import vueReactivityInternals from './posts/vueReactivityInternals';
 import tokenizationDeepDive from './posts/tokenizationDeepDive';
 import mixtureOfExperts from './posts/mixtureOfExperts';
+import servingManyPeople from './posts/servingManyPeople';
+import smallerNumbers from './posts/smallerNumbers';
+import fixingRetrieval from './posts/fixingRetrieval';
+import secretsInSearch from './posts/secretsInSearch';
+import teachOrTell from './posts/teachOrTell';
+import safeAgents from './posts/safeAgents';
+import didItGetBetter from './posts/didItGetBetter';
+import cheaperAnswers from './posts/cheaperAnswers';
+import whatComesFirst from './posts/whatComesFirst';
+import onCallHelper from './posts/onCallHelper';
+import paperMetaRootCause from './posts/paperMetaRootCause';
+import paperUberQueryGpt from './posts/paperUberQueryGpt';
+import paperDoorDashSupport from './posts/paperDoorDashSupport';
+import paperLinkedInAssistant from './posts/paperLinkedInAssistant';
+import paperAnthropicResearch from './posts/paperAnthropicResearch';
+import paperFrugalGpt from './posts/paperFrugalGpt';
+import paperYoutubeRecs from './posts/paperYoutubeRecs';
 
 // Minutes to read a piece at its longest single depth. Nobody reads all three
 // at once, so they are not added up.
 const readingTimeOf = (explainer) =>
   Math.max(...DEPTHS.map(({ id }) => estimateReadingTime(
     explainer.sections
-      .map(({ content }) => (typeof content === 'string' ? content : content?.[id] || ''))
+      .map(({ content, items }) => (typeof content === 'string' ? content : content?.[id] || (items || []).flat().join(' ')))
       .join(' ')
   )));
 
 const allExplainers = [
+  servingManyPeople,
+  smallerNumbers,
+  fixingRetrieval,
+  secretsInSearch,
+  teachOrTell,
+  safeAgents,
+  didItGetBetter,
+  cheaperAnswers,
+  whatComesFirst,
+  onCallHelper,
+  paperMetaRootCause,
+  paperUberQueryGpt,
+  paperDoorDashSupport,
+  paperLinkedInAssistant,
+  paperAnthropicResearch,
+  paperFrugalGpt,
+  paperYoutubeRecs,
   closuresAndScope,
   reactReconciliationFiber,
   coreWebVitals,
@@ -88,6 +122,16 @@ export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) ||
 
 export const getByCategory = (categoryId) =>
   allExplainers.filter((e) => e.category === categoryId);
+
+// Within a topic, other people's papers are listed apart from our own pieces.
+export const groupPieces = (pieces) => {
+  const papers = pieces.filter((e) => e.kind === 'paper');
+  if (!papers.length) return [{ title: null, pieces }];
+  return [
+    { title: 'Ideas', pieces: pieces.filter((e) => e.kind !== 'paper') },
+    { title: 'Papers and write-ups', pieces: papers },
+  ];
+};
 
 export const getFeatured = () => allExplainers.filter((e) => e.featured);
 

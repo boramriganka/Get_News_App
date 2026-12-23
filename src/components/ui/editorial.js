@@ -188,11 +188,11 @@ const RowFigure = styled(RowMeta)`
   font-variant-numeric: tabular-nums;
 `;
 
-export const LedgerRow = ({ to, title, text, meta, figure }) => (
+export const LedgerRow = ({ to, title, text, meta, figure, heading = 'h2' }) => (
   <li>
     <Row to={to}>
       <span>
-        <RowTitle>{title}</RowTitle>
+        <RowTitle as={heading}>{title}</RowTitle>
         {text && <RowText>{text}</RowText>}
       </span>
       <RowMeta>{meta}</RowMeta>

@@ -13,6 +13,22 @@ finished is not enough. Before publishing, check that:
 Titles say what the piece explains. No promises, no "ultimate", no "actually".
 Slugs never change once published.
 
+## Papers and write-ups
+
+Pieces with `kind: 'paper'` describe other people's work. They have their own
+headings, and a test checks for a source, a link to the original and a section on
+what to doubt. Rules for them:
+
+- check every number against the original, or leave it out
+- say who measured it, and whether they say how
+- say what the piece does not show
+
+Checked on 2026-12-23: Anthropic's two posts were read directly. For Meta, Uber,
+DoorDash, LinkedIn, FrugalGPT and YouTube the originals could not be opened from
+the build environment, so figures were checked against search extracts of the
+originals and independent summaries. Worth a second look by someone who can open
+them.
+
 ## Held back
 
 These are in `src/explainers/posts/` but not listed on the site.

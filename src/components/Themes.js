@@ -42,6 +42,7 @@ export const benchTheme = {
 // spot is the same hue tuned to be readable as text on each paper.
 const CHAPTERS = {
   ai: { field: '#a8331f', on: '#fff8ef', light: '#a8331f', dark: '#e8765a' },
+  'building-with-ai': { field: '#d9c7a3', on: '#16140f', light: '#6d5423', dark: '#d9c7a3' },
   frontend: { field: '#c9d5c4', on: '#16140f', light: '#41603a', dark: '#a9c49f' },
   javascript: { field: '#e9b949', on: '#16140f', light: '#7d5a06', dark: '#e9b949' },
   react: { field: '#26465a', on: '#f3efe7', light: '#26465a', dark: '#94bcd4' },

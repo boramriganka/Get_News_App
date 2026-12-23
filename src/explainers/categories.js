@@ -10,6 +10,13 @@ export const CATEGORIES = [
     blurb: 'What happens between your prompt and the reply: tokens, attention, retrieval, agents.',
   },
   {
+    id: 'building-with-ai',
+    label: 'Building with AI',
+    short: 'Building with AI',
+    blurb: 'What it takes to run a model for real: speed, cost, safety, knowing whether it works, and how other teams did it.',
+    ordered: true,
+  },
+  {
     id: 'frontend',
     label: 'Frontend Explained',
     short: 'Frontend',

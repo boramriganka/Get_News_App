@@ -13,6 +13,7 @@ export const START_HERE = [
   'how-chatgpt-works',
   'react-reconciliation-fiber',
   'tokenization-deep-dive',
+  'agent-safety',
   'core-web-vitals',
   'closures-and-scope',
   'vue-reactivity-internals',

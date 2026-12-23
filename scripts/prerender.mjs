@@ -60,6 +60,8 @@ const {
   HOME_COPY,
   DEPTHS,
   parseBlocks,
+  labelsFor,
+  groupPieces,
   IDEA,
   SCENARIOS,
   runModel,
@@ -293,18 +295,6 @@ ${FOOTER}`;
 // ════════════════════════════════════════════════════════════════════════════════
 {
 
-  // Section type → display heading for the default (simple) reading mode
-  const SECTION_HEADINGS = {
-    what: 'What is this',
-    analogy: 'Think of it like',
-    why: 'Why it matters',
-    howItWorks: 'How it works',
-    example: 'Real example',
-    confusion: 'Common confusion',
-    takeaway: 'Key takeaway',
-    deeperDive: 'Go deeper',
-  };
-
   const inline = (parts) => parts.map((p) => {
     if (p.code) return `<code>${e(p.code)}</code>`;
     return p.href ? `<a href="${a(p.href)}">${e(p.text)}</a>` : e(p.text);
@@ -314,9 +304,15 @@ ${FOOTER}`;
     .join('');
 
   /** One section: the first depth in full, the deeper ones folded beneath it. */
-  const renderSection = (section) => {
-    const heading = SECTION_HEADINGS[section.type];
-    const { content } = section;
+  const renderSection = (section, labels) => {
+    const heading = labels[section.type];
+    const { content, items } = section;
+    if (heading && items) {
+      const list = section.type === 'numbers'
+        ? `<dl>${items.map(([n, text]) => `<dt><strong>${e(n)}</strong></dt><dd>${e(text)}</dd>`).join('')}</dl>`
+        : `<ol>${items.map(([name, text]) => `<li><strong>${e(name)}</strong> ${e(text)}</li>`).join('')}</ol>`;
+      return `<h2 id="${section.type}">${e(heading)}</h2>${list}`;
+    }
     if (!heading || !content) return '';
 
     let html = `<h2 id="${section.type}">${e(heading)}</h2>`;
@@ -335,7 +331,7 @@ ${FOOTER}`;
 
   for (const explainer of allExplainers) {
     const cat = CATEGORIES.find((c) => c.id === explainer.category);
-    const sections = explainer.sections.map(renderSection).filter(Boolean).join('\n    ');
+    const sections = explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
     const pubDate = new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString(
       'en-US',
       { year: 'numeric', month: 'long', day: 'numeric' },
@@ -419,20 +415,13 @@ ${FOOTER}`;
   for (const cat of CATEGORIES) {
     const explainers = allExplainers.filter((exp) => exp.category === cat.id);
 
-    const items = explainers
-      .map(
-        (exp) => `
-      <li>
-        <article>
-          <a href="/explained/${exp.slug}">
-            <h2>${e(exp.title)}</h2>
-            <p>${e(exp.promise)}</p>
-            <small>${exp.readingTime} min read${exp.featured ? ' · Featured' : ''}</small>
-          </a>
-        </article>
-      </li>`,
-      )
-      .join('');
+    const items = groupPieces(explainers).map(({ title, pieces }) => {
+      const h = title ? 'h3' : 'h2';
+      return `${title ? `<h2>${e(title)}</h2>` : ''}
+  <ul>${pieces.map((exp) => `
+    <li><${h}><a href="/explained/${exp.slug}">${e(exp.title)}</a></${h}><p>${e(exp.promise)}</p><small>${exp.source ? `${e(exp.source)}, ` : ''}${exp.readingTime} min</small></li>`).join('')}
+  </ul>`;
+    }).join('');
 
     const bodyHtml = `
 ${NAV}
@@ -447,8 +436,7 @@ ${NAV}
   <h1>${e(cat.short)}</h1>
   <p>${e(cat.blurb)}</p>
 
-  <ul>${items}
-  </ul>
+  ${items}
 
   <p><a href="/">← Back to all topics</a></p>
 </main>

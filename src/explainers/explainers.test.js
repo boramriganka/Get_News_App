@@ -38,7 +38,7 @@ it('all explainers have required fields', () => {
 });
 
 it('all explainers have the required section types', () => {
-  for (const e of allExplainers) {
+  for (const e of allExplainers.filter((x) => x.kind !== 'paper')) {
     const types = e.sections.map((s) => s.type);
     for (const required of REQUIRED_SECTIONS) {
       expect(types).toContain(required);
@@ -80,7 +80,7 @@ it('no explainer content contains em dashes or en dashes', () => {
 });
 
 it('all explainers have a visual section', () => {
-  for (const e of allExplainers) {
+  for (const e of allExplainers.filter((x) => x.kind !== 'paper')) {
     const hasVisual = e.sections.some((s) => s.type === 'visual');
     expect(hasVisual).toBe(true);
   }
@@ -116,4 +116,15 @@ it('every unpublished piece has a written reason', () => {
   const notes = fs.readFileSync(path.join(__dirname, '../../docs/EDITORIAL.md'), 'utf8');
   fs.readdirSync(dir).filter((f) => !index.includes(`./posts/${f.replace('.js', '')}'`))
     .forEach((f) => expect(notes).toContain(f));
+});
+
+it('papers name their source, link to the original and say what to doubt', () => {
+  const papers = allExplainers.filter((e) => e.kind === 'paper');
+  expect(papers.length).toBeGreaterThan(0);
+  for (const e of papers) {
+    expect(e.source).toMatch(/, \d{4}$/);
+    const types = e.sections.map((s) => s.type);
+    ['what', 'howItWorks', 'pipeline', 'numbers', 'confusion', 'takeaway', 'deeperDive'].forEach((t) => expect(types).toContain(t));
+    expect(e.sections.find((s) => s.type === 'deeperDive').links[0].url).toMatch(/^https:/);
+  }
 });
