@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:21:52.299Z",
+  "updatedAt": "2026-12-24T20:14:31.339Z",
   "items": [
     {
       "id": "clu_9e4830dd6440",
@@ -23,6 +23,26 @@
       "latestAt": "2026-12-22T10:44:25.000Z"
     },
     {
+      "id": "clu_bf6d74ded7b3",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "leadId": "sig_3be47f65739a",
+      "memberIds": [
+        "sig_3be47f65739a"
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-24T19:00:00.000Z",
+      "latestAt": "2026-12-24T19:00:00.000Z"
+    },
+    {
       "id": "clu_76f9caeaf2a1",
       "title": "Vite v8.5.0-beta.0",
       "leadId": "sig_ef0b50931297",
@@ -41,6 +61,46 @@
       "novelty": 0.67,
       "firstSeenAt": "2026-12-24T11:07:08.000Z",
       "latestAt": "2026-12-24T11:07:08.000Z"
+    },
+    {
+      "id": "clu_35ea6bec980f",
+      "title": "Nitro v3 on Vercel",
+      "leadId": "sig_fe61e4547002",
+      "memberIds": [
+        "sig_fe61e4547002"
+      ],
+      "tags": [
+        "agents",
+        "web-platform"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-12-24T07:00:00.000Z",
+      "latestAt": "2026-12-24T07:00:00.000Z"
+    },
+    {
+      "id": "clu_73cf933a5cdc",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "leadId": "sig_63011f7c0b01",
+      "memberIds": [
+        "sig_63011f7c0b01"
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "sources": [
+        "vercel-blog"
+      ],
+      "size": 1,
+      "importance": 0.93,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-24T07:00:00.000Z",
+      "latestAt": "2026-12-24T07:00:00.000Z"
     },
     {
       "id": "clu_c2bd7e758000",
@@ -158,7 +218,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.87,
+      "novelty": 0.88,
       "firstSeenAt": "2026-12-23T18:59:41.000Z",
       "latestAt": "2026-12-23T18:59:41.000Z"
     },
@@ -487,7 +547,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.87,
+      "novelty": 0.91,
       "firstSeenAt": "2026-12-22T18:24:47.000Z",
       "latestAt": "2026-12-22T18:24:47.000Z"
     },
@@ -570,7 +630,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T18:13:47.000Z",
       "latestAt": "2026-12-22T18:13:47.000Z"
     },
@@ -632,7 +692,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.87,
+      "novelty": 0.91,
       "firstSeenAt": "2026-12-22T18:06:18.000Z",
       "latestAt": "2026-12-22T18:06:18.000Z"
     },
@@ -678,128 +738,6 @@
       "latestAt": "2026-12-22T18:01:23.000Z"
     },
     {
-      "id": "clu_dfbbc77de0df",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "leadId": "sig_1a62cf4c2786",
-      "memberIds": [
-        "sig_1a62cf4c2786"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T18:59:57.000Z",
-      "latestAt": "2026-12-21T18:59:57.000Z"
-    },
-    {
-      "id": "clu_2e90319fce8d",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "leadId": "sig_e61ad6ab80d4",
-      "memberIds": [
-        "sig_e61ad6ab80d4"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T18:59:27.000Z",
-      "latestAt": "2026-12-21T18:59:27.000Z"
-    },
-    {
-      "id": "clu_13f9e6908ed3",
-      "title": "Signals and Limits of Black-Box Text Watermark Detection",
-      "leadId": "sig_f97bbc9fc9ac",
-      "memberIds": [
-        "sig_f97bbc9fc9ac"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T18:58:36.000Z",
-      "latestAt": "2026-12-21T18:58:36.000Z"
-    },
-    {
-      "id": "clu_7d7e6bafe4e4",
-      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
-      "leadId": "sig_c5a2934300c8",
-      "memberIds": [
-        "sig_c5a2934300c8"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T18:56:08.000Z",
-      "latestAt": "2026-12-21T18:56:08.000Z"
-    },
-    {
-      "id": "clu_8329a68a1e83",
-      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-      "leadId": "sig_b5b5827a2122",
-      "memberIds": [
-        "sig_b5b5827a2122"
-      ],
-      "tags": [
-        "ai-papers",
-        "performance",
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T18:53:11.000Z",
-      "latestAt": "2026-12-21T18:53:11.000Z"
-    },
-    {
-      "id": "clu_dd85632727ee",
-      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-      "leadId": "sig_4a2a7c33d57d",
-      "memberIds": [
-        "sig_4a2a7c33d57d"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T18:50:39.000Z",
-      "latestAt": "2026-12-21T18:50:39.000Z"
-    },
-    {
       "id": "clu_02f2d8881b0d",
       "title": "Ask HN: Where did you move to from Claude Code",
       "leadId": "sig_4df21df891e2",
@@ -819,26 +757,6 @@
       "novelty": 0.77,
       "firstSeenAt": "2026-12-22T07:21:28Z",
       "latestAt": "2026-12-22T07:21:28Z"
-    },
-    {
-      "id": "clu_9792cb49277f",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "leadId": "sig_27cc86e273ba",
-      "memberIds": [
-        "sig_27cc86e273ba"
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.85,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-21T19:52:37Z",
-      "latestAt": "2026-12-21T19:52:37Z"
     },
     {
       "id": "clu_d13aa663b83a",
@@ -879,6 +797,26 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-12-22T18:44:32Z",
       "latestAt": "2026-12-22T18:44:32Z"
+    },
+    {
+      "id": "clu_db0b0c970396",
+      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+      "leadId": "sig_c58ab1301747",
+      "memberIds": [
+        "sig_c58ab1301747"
+      ],
+      "tags": [
+        "react",
+        "typescript"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.78,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-24T18:29:22Z",
+      "latestAt": "2026-12-24T18:29:22Z"
     },
     {
       "id": "clu_386b91c1e957",
@@ -943,8 +881,7 @@
       "title": "Vercel CI now supports Cursor Origin repositories",
       "leadId": "sig_f8473a3836ed",
       "memberIds": [
-        "sig_f8473a3836ed",
-        "sig_d24b71ef6609"
+        "sig_f8473a3836ed"
       ],
       "tags": [
         "ai-coding"
@@ -952,7 +889,7 @@
       "sources": [
         "vercel-blog"
       ],
-      "size": 2,
+      "size": 1,
       "importance": 0.74,
       "novelty": 1,
       "firstSeenAt": "2026-12-21T22:50:00.000Z",
@@ -992,7 +929,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-23T18:54:28.000Z",
       "latestAt": "2026-12-23T18:54:28.000Z"
     },
@@ -1087,7 +1024,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.82,
+      "novelty": 0.88,
       "firstSeenAt": "2026-12-23T18:35:56.000Z",
       "latestAt": "2026-12-23T18:35:56.000Z"
     },
@@ -1182,7 +1119,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.88,
+      "novelty": 0.89,
       "firstSeenAt": "2026-12-22T18:59:11.000Z",
       "latestAt": "2026-12-22T18:59:11.000Z"
     },
@@ -1201,7 +1138,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T18:57:35.000Z",
       "latestAt": "2026-12-22T18:57:35.000Z"
     },
@@ -1296,7 +1233,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T18:37:30.000Z",
       "latestAt": "2026-12-22T18:37:30.000Z"
     },
@@ -1334,7 +1271,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-22T18:26:51.000Z",
       "latestAt": "2026-12-22T18:26:51.000Z"
     },
@@ -1391,28 +1328,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T18:09:15.000Z",
       "latestAt": "2026-12-22T18:09:15.000Z"
-    },
-    {
-      "id": "clu_7c0434e19306",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "leadId": "sig_b9a6c3edd3b1",
-      "memberIds": [
-        "sig_b9a6c3edd3b1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T18:59:59.000Z",
-      "latestAt": "2026-12-21T18:59:59.000Z"
     },
     {
       "id": "clu_a6508d54cf6d",
@@ -1469,7 +1387,7 @@
       ],
       "size": 1,
       "importance": 0.67,
-      "novelty": 0.94,
+      "novelty": 0.95,
       "firstSeenAt": "2026-12-22T06:05:14Z",
       "latestAt": "2026-12-22T06:05:14Z"
     },
@@ -1488,28 +1406,9 @@
       ],
       "size": 1,
       "importance": 0.67,
-      "novelty": 0.9,
+      "novelty": 1,
       "firstSeenAt": "2026-12-21T23:34:20Z",
       "latestAt": "2026-12-21T23:34:20Z"
-    },
-    {
-      "id": "clu_02de4db534cd",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "leadId": "sig_945597f48594",
-      "memberIds": [
-        "sig_945597f48594"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.67,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T19:36:02Z",
-      "latestAt": "2026-12-21T19:36:02Z"
     },
     {
       "id": "clu_0b761bc4a919",
@@ -1564,9 +1463,28 @@
       ],
       "size": 1,
       "importance": 0.66,
-      "novelty": 0.67,
+      "novelty": 0.88,
       "firstSeenAt": "2026-12-22T00:09:39Z",
       "latestAt": "2026-12-22T00:09:39Z"
+    },
+    {
+      "id": "clu_c70abdf0ba8f",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "leadId": "sig_99e5b6940ba1",
+      "memberIds": [
+        "sig_99e5b6940ba1"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.65,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-24T06:01:58Z",
+      "latestAt": "2026-12-24T06:01:58Z"
     },
     {
       "id": "clu_17cded1e578c",
@@ -1640,28 +1558,9 @@
       ],
       "size": 1,
       "importance": 0.65,
-      "novelty": 0.75,
+      "novelty": 0.77,
       "firstSeenAt": "2026-12-22T17:21:32Z",
       "latestAt": "2026-12-22T17:21:32Z"
-    },
-    {
-      "id": "clu_c70abdf0ba8f",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "leadId": "sig_99e5b6940ba1",
-      "memberIds": [
-        "sig_99e5b6940ba1"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.64,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-12-24T06:01:58Z",
-      "latestAt": "2026-12-24T06:01:58Z"
     },
     {
       "id": "clu_063ce94dd6f6",
@@ -1757,25 +1656,6 @@
       "novelty": 0.67,
       "firstSeenAt": "2026-12-22T18:13:58Z",
       "latestAt": "2026-12-22T18:13:58Z"
-    },
-    {
-      "id": "clu_d13458125cac",
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "leadId": "sig_36e4185433d9",
-      "memberIds": [
-        "sig_36e4185433d9"
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.6,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T21:46:34Z",
-      "latestAt": "2026-12-21T21:46:34Z"
     },
     {
       "id": "clu_90bda528e24c",
@@ -1935,6 +1815,23 @@
       "latestAt": "2026-12-22T00:00:00.000Z"
     },
     {
+      "id": "clu_59b80495333f",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "leadId": "sig_d259095bd86a",
+      "memberIds": [
+        "sig_d259095bd86a"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-12-24T11:33:09Z",
+      "latestAt": "2026-12-24T11:33:09Z"
+    },
+    {
       "id": "clu_6aa831389a22",
       "title": "Shellvetica",
       "leadId": "sig_5bd99d32468b",
@@ -1964,7 +1861,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.75,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T19:46:26Z",
       "latestAt": "2026-12-22T19:46:26Z"
     },
@@ -2037,6 +1934,23 @@
       "latestAt": "2026-12-22T02:18:16Z"
     },
     {
+      "id": "clu_d33271e00310",
+      "title": "Tell HN: Merry Christmas",
+      "leadId": "sig_9385db998b2e",
+      "memberIds": [
+        "sig_9385db998b2e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-24T15:58:26Z",
+      "latestAt": "2026-12-24T15:58:26Z"
+    },
+    {
       "id": "clu_4b313f763db7",
       "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
       "leadId": "sig_7e080304ea3d",
@@ -2066,7 +1980,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.75,
+      "novelty": 0.83,
       "firstSeenAt": "2026-12-23T23:53:32Z",
       "latestAt": "2026-12-23T23:53:32Z"
     },
@@ -2202,26 +2116,9 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.8,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-21T23:59:00Z",
       "latestAt": "2026-12-21T23:59:00Z"
-    },
-    {
-      "id": "clu_ba6b1daea4d0",
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "leadId": "sig_1ffb32e6c778",
-      "memberIds": [
-        "sig_1ffb32e6c778"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-12-21T20:45:25Z",
-      "latestAt": "2026-12-21T20:45:25Z"
     },
     {
       "id": "clu_7cc263a382cf",
@@ -2242,11 +2139,11 @@
       "latestAt": "2026-12-24T11:45:46Z"
     },
     {
-      "id": "clu_59b80495333f",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "leadId": "sig_d259095bd86a",
+      "id": "clu_0320cac6af69",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "leadId": "sig_1701629c505b",
       "memberIds": [
-        "sig_d259095bd86a"
+        "sig_1701629c505b"
       ],
       "tags": [],
       "sources": [
@@ -2254,9 +2151,9 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.73,
-      "firstSeenAt": "2026-12-24T11:33:09Z",
-      "latestAt": "2026-12-24T11:33:09Z"
+      "novelty": 0.94,
+      "firstSeenAt": "2026-12-24T11:23:22Z",
+      "latestAt": "2026-12-24T11:23:22Z"
     },
     {
       "id": "clu_240ad43a070e",
@@ -2274,6 +2171,23 @@
       "novelty": 0.83,
       "firstSeenAt": "2026-12-23T19:26:21Z",
       "latestAt": "2026-12-23T19:26:21Z"
+    },
+    {
+      "id": "clu_7620079247c0",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "leadId": "sig_026de195031c",
+      "memberIds": [
+        "sig_026de195031c"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-23T19:17:45Z",
+      "latestAt": "2026-12-23T19:17:45Z"
     },
     {
       "id": "clu_b688c835d8b9",
@@ -2339,7 +2253,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-12-23T07:10:24Z",
       "latestAt": "2026-12-23T07:10:24Z"
     },
@@ -2412,21 +2326,21 @@
       "latestAt": "2026-12-22T07:34:38Z"
     },
     {
-      "id": "clu_1ee6fda406fe",
-      "title": "New York governor vetoes threat to the open web",
-      "leadId": "sig_a1a229d1a96d",
+      "id": "clu_7d2a77eabe81",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "leadId": "sig_c239d2e73714",
       "memberIds": [
-        "sig_a1a229d1a96d"
+        "sig_c239d2e73714"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.34,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-21T22:11:36Z",
-      "latestAt": "2026-12-21T22:11:36Z"
+      "importance": 0.33,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-24T15:42:51Z",
+      "latestAt": "2026-12-24T15:42:51Z"
     },
     {
       "id": "clu_30ab5c1ddb5a",
@@ -2441,7 +2355,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.8,
+      "novelty": 0.91,
       "firstSeenAt": "2026-12-24T02:13:48Z",
       "latestAt": "2026-12-24T02:13:48Z"
     },
@@ -2633,11 +2547,11 @@
       "latestAt": "2026-12-21T23:42:42Z"
     },
     {
-      "id": "clu_0320cac6af69",
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "leadId": "sig_1701629c505b",
+      "id": "clu_4f7fdbe708f6",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "leadId": "sig_8097098cc0a4",
       "memberIds": [
-        "sig_1701629c505b"
+        "sig_8097098cc0a4"
       ],
       "tags": [],
       "sources": [
@@ -2645,9 +2559,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-24T11:23:22Z",
-      "latestAt": "2026-12-24T11:23:22Z"
+      "novelty": 0.82,
+      "firstSeenAt": "2026-12-24T11:07:04Z",
+      "latestAt": "2026-12-24T11:07:04Z"
+    },
+    {
+      "id": "clu_c44bd67b4aea",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "leadId": "sig_bc0515750efc",
+      "memberIds": [
+        "sig_bc0515750efc"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-24T10:20:46Z",
+      "latestAt": "2026-12-24T10:20:46Z"
     },
     {
       "id": "clu_03e03ffbece9",
@@ -2866,7 +2797,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-22T17:56:45Z",
       "latestAt": "2026-12-22T17:56:45Z"
     },
@@ -2951,101 +2882,16 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T00:48:53Z",
       "latestAt": "2026-12-22T00:48:53Z"
     },
     {
-      "id": "clu_e6867ad073f4",
-      "title": "Starship Flight 16",
-      "leadId": "sig_942ae02548ae",
+      "id": "clu_8cac4dd5c801",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "leadId": "sig_f723a10a3f87",
       "memberIds": [
-        "sig_942ae02548ae"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T21:10:34Z",
-      "latestAt": "2026-12-21T21:10:34Z"
-    },
-    {
-      "id": "clu_a88cb12347f7",
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "leadId": "sig_c5220f5fe303",
-      "memberIds": [
-        "sig_c5220f5fe303"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T20:57:27Z",
-      "latestAt": "2026-12-21T20:57:27Z"
-    },
-    {
-      "id": "clu_4de588d4ddef",
-      "title": "macOS Golden Gate 27.3.1 Released",
-      "leadId": "sig_5b4a6bc07f51",
-      "memberIds": [
-        "sig_5b4a6bc07f51"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T20:56:46Z",
-      "latestAt": "2026-12-21T20:56:46Z"
-    },
-    {
-      "id": "clu_fe4e3a91c7bf",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "leadId": "sig_506f726f03eb",
-      "memberIds": [
-        "sig_506f726f03eb"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-21T19:10:16Z",
-      "latestAt": "2026-12-21T19:10:16Z"
-    },
-    {
-      "id": "clu_4f7fdbe708f6",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-      "leadId": "sig_8097098cc0a4",
-      "memberIds": [
-        "sig_8097098cc0a4"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.82,
-      "firstSeenAt": "2026-12-24T11:07:04Z",
-      "latestAt": "2026-12-24T11:07:04Z"
-    },
-    {
-      "id": "clu_c44bd67b4aea",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
-      "leadId": "sig_bc0515750efc",
-      "memberIds": [
-        "sig_bc0515750efc"
+        "sig_f723a10a3f87"
       ],
       "tags": [],
       "sources": [
@@ -3054,8 +2900,8 @@
       "size": 1,
       "importance": 0.31,
       "novelty": 0.92,
-      "firstSeenAt": "2026-12-24T10:20:46Z",
-      "latestAt": "2026-12-24T10:20:46Z"
+      "firstSeenAt": "2026-12-24T17:05:01Z",
+      "latestAt": "2026-12-24T17:05:01Z"
     },
     {
       "id": "clu_af3914ac5ca7",
@@ -3211,6 +3057,23 @@
       "latestAt": "2026-12-23T07:02:00Z"
     },
     {
+      "id": "clu_e648e6b7cc08",
+      "title": "Community Sans: an average of crowdsourced handwriting",
+      "leadId": "sig_7ced8d392cf6",
+      "memberIds": [
+        "sig_7ced8d392cf6"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-23T01:25:21Z",
+      "latestAt": "2026-12-23T01:25:21Z"
+    },
+    {
       "id": "clu_202d1853485f",
       "title": "ChromaType: Syntax Highlighting Baked into the Font",
       "leadId": "sig_c52745ebd561",
@@ -3325,7 +3188,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T11:50:33Z",
       "latestAt": "2026-12-22T11:50:33Z"
     },
@@ -3379,23 +3242,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-22T02:39:45Z",
       "latestAt": "2026-12-22T02:39:45Z"
-    },
-    {
-      "id": "clu_47359c0e1d49",
-      "title": "GNM – Google's new open-source 3D digital human head engine",
-      "leadId": "sig_ee0624683589",
-      "memberIds": [
-        "sig_ee0624683589"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-21T20:41:55Z",
-      "latestAt": "2026-12-21T20:41:55Z"
     },
     {
       "id": "clu_5de761b2a9dc",
@@ -3482,6 +3328,23 @@
       "novelty": 0.8,
       "firstSeenAt": "2026-12-23T20:41:53Z",
       "latestAt": "2026-12-23T20:41:53Z"
+    },
+    {
+      "id": "clu_1dedd66baedb",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "leadId": "sig_0039b0956ac0",
+      "memberIds": [
+        "sig_0039b0956ac0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-23T20:34:29Z",
+      "latestAt": "2026-12-23T20:34:29Z"
     },
     {
       "id": "clu_e56479e2c17e",
@@ -3666,26 +3529,94 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-21T22:56:11Z",
       "latestAt": "2026-12-21T22:56:11Z"
     },
     {
-      "id": "clu_5f3b63ebe6ab",
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "leadId": "sig_dbd822dd1e89",
+      "id": "clu_22cf85720bcf",
+      "title": "An Ode to Header Files",
+      "leadId": "sig_d7e0467025cc",
       "memberIds": [
-        "sig_dbd822dd1e89"
+        "sig_d7e0467025cc"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 0.95,
-      "firstSeenAt": "2026-12-21T22:00:36Z",
-      "latestAt": "2026-12-21T22:00:36Z"
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-24T18:33:57Z",
+      "latestAt": "2026-12-24T18:33:57Z"
+    },
+    {
+      "id": "clu_08505f010b0e",
+      "title": "The App Store and the end of software scarcity",
+      "leadId": "sig_cee5bc5a9a9b",
+      "memberIds": [
+        "sig_cee5bc5a9a9b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.63,
+      "firstSeenAt": "2026-12-24T17:56:56Z",
+      "latestAt": "2026-12-24T17:56:56Z"
+    },
+    {
+      "id": "clu_a49a4ef0c67d",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "leadId": "sig_d918a652c32d",
+      "memberIds": [
+        "sig_d918a652c32d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-24T03:58:11Z",
+      "latestAt": "2026-12-24T03:58:11Z"
+    },
+    {
+      "id": "clu_1c260258fa76",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "leadId": "sig_0412a1533ed2",
+      "memberIds": [
+        "sig_0412a1533ed2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-23T23:50:16Z",
+      "latestAt": "2026-12-23T23:50:16Z"
+    },
+    {
+      "id": "clu_9e2654bcd17a",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "leadId": "sig_ecbb83b5e626",
+      "memberIds": [
+        "sig_ecbb83b5e626"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-23T20:50:59Z",
+      "latestAt": "2026-12-23T20:50:59Z"
     },
     {
       "id": "clu_ba0f741cf8e1",
@@ -3870,9 +3801,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T18:13:00Z",
       "latestAt": "2026-12-22T18:13:00Z"
+    },
+    {
+      "id": "clu_40918996802e",
+      "title": "White-tailed deer glow under UV light, generating photoluminescence",
+      "leadId": "sig_126ac6d614fb",
+      "memberIds": [
+        "sig_126ac6d614fb"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-22T17:27:32Z",
+      "latestAt": "2026-12-22T17:27:32Z"
     },
     {
       "id": "clu_c2404460a0ea",
@@ -3926,6 +3874,40 @@
       "latestAt": "2026-12-22T09:46:26Z"
     },
     {
+      "id": "clu_e20925c1bdb9",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "leadId": "sig_1eb7512eccc7",
+      "memberIds": [
+        "sig_1eb7512eccc7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-24T10:33:33Z",
+      "latestAt": "2026-12-24T10:33:33Z"
+    },
+    {
+      "id": "clu_f7660298321c",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "leadId": "sig_1d9714cc59c3",
+      "memberIds": [
+        "sig_1d9714cc59c3"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-24T07:51:17Z",
+      "latestAt": "2026-12-24T07:51:17Z"
+    },
+    {
       "id": "clu_fea6c2e6f777",
       "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
       "leadId": "sig_ef83dc53c965",
@@ -3941,6 +3923,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-24T00:50:46Z",
       "latestAt": "2026-12-24T00:50:46Z"
+    },
+    {
+      "id": "clu_603bbb82d731",
+      "title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "leadId": "sig_0247a9936793",
+      "memberIds": [
+        "sig_0247a9936793"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-24T00:09:53Z",
+      "latestAt": "2026-12-24T00:09:53Z"
     },
     {
       "id": "clu_f40a3b530039",
@@ -4011,6 +4010,23 @@
       "latestAt": "2026-12-23T11:41:05Z"
     },
     {
+      "id": "clu_c216523540ed",
+      "title": "Einstein and Gödel, Reversed",
+      "leadId": "sig_828f2c69b4d0",
+      "memberIds": [
+        "sig_828f2c69b4d0"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-23T04:50:36Z",
+      "latestAt": "2026-12-23T04:50:36Z"
+    },
+    {
       "id": "clu_f4bfbb9aa759",
       "title": "OLED ink jet printing: introduction and market status (2025)",
       "leadId": "sig_1dbb2a40d68b",
@@ -4028,6 +4044,23 @@
       "latestAt": "2026-12-23T00:50:00Z"
     },
     {
+      "id": "clu_b29580c7bf5b",
+      "title": "Anatomy of a Shakespeare Discovery",
+      "leadId": "sig_7998256521a7",
+      "memberIds": [
+        "sig_7998256521a7"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-22T23:19:21Z",
+      "latestAt": "2026-12-22T23:19:21Z"
+    },
+    {
       "id": "clu_d31e1757f0a9",
       "title": "An update on OpenAI's approach to safety cases",
       "leadId": "sig_c0efd3bb69fc",
@@ -4040,7 +4073,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T22:40:46Z",
       "latestAt": "2026-12-22T22:40:46Z"
     },
@@ -4074,7 +4107,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-22T06:00:29Z",
       "latestAt": "2026-12-22T06:00:29Z"
     },
@@ -4130,6 +4163,23 @@
       "latestAt": "2026-12-23T11:58:33Z"
     },
     {
+      "id": "clu_76c00ed378f1",
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "leadId": "sig_e413b28df911",
+      "memberIds": [
+        "sig_e413b28df911"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.27,
+      "novelty": 0.83,
+      "firstSeenAt": "2026-12-23T05:48:59Z",
+      "latestAt": "2026-12-23T05:48:59Z"
+    },
+    {
       "id": "clu_39d85aae79de",
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
       "leadId": "sig_866465beedc6",
@@ -4162,23 +4212,6 @@
       "novelty": 0.9,
       "firstSeenAt": "2026-12-23T04:04:57Z",
       "latestAt": "2026-12-23T04:04:57Z"
-    },
-    {
-      "id": "clu_e648e6b7cc08",
-      "title": "Community Sans: an average of crowdsourced handwriting",
-      "leadId": "sig_7ced8d392cf6",
-      "memberIds": [
-        "sig_7ced8d392cf6"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-12-23T01:25:21Z",
-      "latestAt": "2026-12-23T01:25:21Z"
     },
     {
       "id": "clu_495b55e30e78",
@@ -4266,23 +4299,6 @@
       "latestAt": "2026-12-22T03:33:41Z"
     },
     {
-      "id": "clu_3a000af7ed92",
-      "title": "The unreasonable effectiveness of affine transformations",
-      "leadId": "sig_409c445a1e67",
-      "memberIds": [
-        "sig_409c445a1e67"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T22:14:26Z",
-      "latestAt": "2026-12-21T22:14:26Z"
-    },
-    {
       "id": "clu_de1af34b0b64",
       "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
       "leadId": "sig_441ff49cd3e5",
@@ -4366,23 +4382,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-22T14:57:21Z",
       "latestAt": "2026-12-22T14:57:21Z"
-    },
-    {
-      "id": "clu_955da8bb1c50",
-      "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
-      "leadId": "sig_41a89d98fb22",
-      "memberIds": [
-        "sig_41a89d98fb22"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-21T19:21:41Z",
-      "latestAt": "2026-12-21T19:21:41Z"
     },
     {
       "id": "clu_3a783695334f",
