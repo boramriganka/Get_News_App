@@ -13,6 +13,12 @@ finished is not enough. Before publishing, check that:
 Titles say what the piece explains. No promises, no "ultimate", no "actually".
 Slugs never change once published.
 
+## Working from notes
+
+Study notes tell us what is worth explaining. They are not a draft. Use our own
+example, our own demo and our own numbers, link to official documentation, and
+check that no phrases came across before publishing.
+
 ## Papers and write-ups
 
 Pieces with `kind: 'paper'` describe other people's work. They have their own

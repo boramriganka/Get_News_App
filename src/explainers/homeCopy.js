@@ -12,9 +12,11 @@ export const HOME_COPY = {
 export const START_HERE = [
   'how-chatgpt-works',
   'react-reconciliation-fiber',
+  'editing-the-same-document',
   'tokenization-deep-dive',
   'agent-safety',
   'core-web-vitals',
+  'lost-updates',
   'closures-and-scope',
   'vue-reactivity-internals',
 ];

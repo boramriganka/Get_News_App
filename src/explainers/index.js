@@ -52,6 +52,19 @@ import paperLinkedInAssistant from './posts/paperLinkedInAssistant';
 import paperAnthropicResearch from './posts/paperAnthropicResearch';
 import paperFrugalGpt from './posts/paperFrugalGpt';
 import paperYoutubeRecs from './posts/paperYoutubeRecs';
+import editingTogether from './posts/editingTogether';
+import draggingShapes from './posts/draggingShapes';
+import samePostTwice from './posts/samePostTwice';
+import longLists from './posts/longLists';
+import wallOfPictures from './posts/wallOfPictures';
+import buyTwice from './posts/buyTwice';
+import whereState from './posts/whereState';
+import staleSearch from './posts/staleSearch';
+import fifthTask from './posts/fifthTask';
+import halfACharacter from './posts/halfACharacter';
+import slowDown from './posts/slowDown';
+import lostUpdate from './posts/lostUpdate';
+import slowFew from './posts/slowFew';
 
 // Minutes to read a piece at its longest single depth. Nobody reads all three
 // at once, so they are not added up.
@@ -63,6 +76,19 @@ const readingTimeOf = (explainer) =>
   )));
 
 const allExplainers = [
+  editingTogether,
+  draggingShapes,
+  samePostTwice,
+  longLists,
+  wallOfPictures,
+  buyTwice,
+  whereState,
+  staleSearch,
+  fifthTask,
+  halfACharacter,
+  slowDown,
+  lostUpdate,
+  slowFew,
   servingManyPeople,
   smallerNumbers,
   fixingRetrieval,
