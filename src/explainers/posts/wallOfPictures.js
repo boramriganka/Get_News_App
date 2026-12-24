@@ -41,7 +41,7 @@ const wallOfPictures = {
     {
       type: 'example',
       content: {
-        simple: "In the demo, let pictures take turns with three columns and note the difference between the longest and the shortest. Then send each to the shortest column. The same fourteen pictures, a much flatter edge.",
+        simple: "In the demo, let pictures take turns with three columns and note the difference between the longest and the shortest. Then send each to the shortest column. The gap drops from 180 pixels to 120. The rest comes from one tall picture arriving late, and no rule that keeps the order can avoid that entirely.",
         dev: "Images arrive in random order on a slow line, so pictures pop up all over the wall. Download them at the same time but reveal them in order, with a time limit so that one slow picture cannot hold back the rest.",
         interview: "Placing the tallest first would pack more evenly. It would also ignore the order that somebody ranked the pictures in. Here order wins, and a small gap at the bottom is an acceptable price.",
       },
