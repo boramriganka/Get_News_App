@@ -1,6 +1,170 @@
 {
-  "updatedAt": "2026-12-24T19:38:42.410Z",
+  "updatedAt": "2026-12-24T23:25:26.095Z",
   "items": [
+    {
+      "id": "post_6043841ef6a7",
+      "type": "signal",
+      "title": "Nitro v3 on Vercel",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Nitro v3 on Vercel",
+          "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "agents",
+        "web-platform"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Nitro v3 on Vercel”. The radar grouped this as a single-source story from Vercel Blog on the AI agents, Web platform beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products.",
+            "Platform changes redefine what needs a framework or polyfill and what the browser now does for free."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Check Baseline/interop status before shipping reliance on the new capability."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Nitro v3 on Vercel",
+              "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_35ea6bec980f",
+      "createdAt": "2026-12-24T23:25:26.094Z",
+      "publishedAt": "2026-12-24T23:25:26.094Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_608a92234ff5",
+      "type": "signal",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Building vgpu, a WebGPU library designed by and for agents",
+          "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “Building vgpu, a WebGPU library designed by and for agents”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Building vgpu, a WebGPU library designed by and for agents",
+              "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_73cf933a5cdc",
+      "createdAt": "2026-12-24T23:25:26.094Z",
+      "publishedAt": "2026-12-24T23:25:26.094Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_aa2925b9273d",
+      "type": "signal",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+          "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “GLM 5.4 from Z.ai is now available on Vercel Token Pass”. The radar grouped this as a single-source story from Vercel Blog on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+              "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bf6d74ded7b3",
+      "createdAt": "2026-12-24T23:25:26.089Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"GLM 5.4 from Z.ai is now available on Vercel Token Pass\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_3c1f6e1f7007",
       "type": "briefing",
@@ -7205,234 +7369,6 @@
       "clusterId": "clu_6fd14b66d4a2",
       "createdAt": "2026-12-14T04:58:32.894Z",
       "publishedAt": "2026-12-14T04:58:32.895Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_71402c775b4f",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-12-14",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Disappearing White Christmas",
-          "url": "https://www.adriankrebs.ch/blog/white-christmas",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Memory safe C and C++, checked at compile time",
-          "url": "https://safe-c-project.github.io/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Apple's password reset is offline with error 503",
-          "url": "https://iforgot.apple.com/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-          "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-          "source": "Hacker News"
-        },
-        {
-          "title": "First Steps on a New Server",
-          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
-          "source": "Hacker News"
-        },
-        {
-          "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-          "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 10 signals from 1 source in the last 24 hours. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Disappearing White Christmas — 1 source, importance 0.33, on the engineering beat.",
-            "Memory safe C and C++, checked at compile time — 1 source, importance 0.33, on the engineering beat.",
-            "Apple's password reset is offline with error 503 — 1 source, importance 0.32, on the engineering beat.",
-            "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection — 1 source, importance 0.32, on the engineering beat.",
-            "First Steps on a New Server — 1 source, importance 0.31, on the engineering beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Disappearing White Christmas",
-              "url": "https://www.adriankrebs.ch/blog/white-christmas",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Memory safe C and C++, checked at compile time",
-              "url": "https://safe-c-project.github.io/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Apple's password reset is offline with error 503",
-              "url": "https://iforgot.apple.com/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-              "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-              "source": "Hacker News"
-            },
-            {
-              "title": "First Steps on a New Server",
-              "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
-              "source": "Hacker News"
-            },
-            {
-              "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-              "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-12-14",
-      "createdAt": "2026-12-14T04:33:04.118Z",
-      "publishedAt": "2026-12-14T04:33:04.120Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_f382043790c0",
-      "type": "signal",
-      "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-      "dek": "Signal note · 1 source · importance 0.64 · generated draft",
-      "sources": [
-        {
-          "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “We May Not Need Backpropagation to Fine-Tune LLMs Anymore”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (208 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-              "url": "https://arxiv.org/abs/2509.24372",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
-              "url": "https://news.ycombinator.com/item?id=50855968",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9559b1da3a25",
-      "createdAt": "2026-12-13T13:12:39.605Z",
-      "publishedAt": "2026-12-13T13:12:39.605Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_c205b1d28f56",
-      "type": "signal",
-      "title": "I found re-used images in Alzheimer's papers",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "I found re-used images in Alzheimer's papers",
-          "url": "https://science.caseyhandmer.com/alzheimers",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: I found re-used images in Alzheimer's papers",
-          "url": "https://news.ycombinator.com/item?id=50870018",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “I found re-used images in Alzheimer's papers”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (328 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "I found re-used images in Alzheimer's papers",
-              "url": "https://science.caseyhandmer.com/alzheimers",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: I found re-used images in Alzheimer's papers",
-              "url": "https://news.ycombinator.com/item?id=50870018",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e36166a133d9",
-      "createdAt": "2026-12-13T13:12:39.605Z",
-      "publishedAt": "2026-12-13T13:12:39.605Z",
       "autoPublished": true
     }
   ]
