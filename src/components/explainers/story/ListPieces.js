@@ -453,7 +453,7 @@ const Names = styled.div`
   gap: 6px;
   min-height: 74px;
   span { min-width: 34px; padding: 6px 5px 4px; background: #f1ece2; color: #16140f; text-align: center; font: 400 27px/1.1 var(--font-serif); }
-  small { display: block; margin-top: 4px; font: 480 12px/1.2 var(--font-mono); color: #645e52; }
+  small { display: block; margin-top: 4px; font: 480 12px/1.2 var(--font-mono); color: #2b271f; }
   span[data-who='A'] { background: ${HERS}; }
   span[data-who='R'] { background: ${HIS}; }
 `;
