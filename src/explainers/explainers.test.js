@@ -7,6 +7,7 @@ import { INTERACTIVES } from '../components/explainers/interactives';
 import guides from './guides/all';
 import { GUIDES, loadGuide } from './guides';
 import { PIECES } from '../components/explainers/story/Pieces';
+import { KITE_PIECES } from '../components/explainers/story/KitePieces';
 import { LIST_PIECES } from '../components/explainers/story/ListPieces';
 import { parseBlocks } from '../utils/richText';
 
@@ -95,7 +96,7 @@ const guideTexts = (g) => g.chapters.flatMap((c) => [
   ...c.cards.flat(), ...(c.play?.items || []).flat().filter((x) => typeof x === 'string'),
 ]).filter(Boolean);
 
-const storyTexts = (s) => [...s.opening, ...s.scenes.flatMap((x) => [...x.say, ...(x.then || []), ...(x.under || [])]), ...s.ending.say, s.ending.then];
+const storyTexts = (s) => [...s.opening, ...s.scenes.flatMap((x) => [...x.say, ...(x.then || []), ...(x.under || []), ...(x.more || []).flat()]), ...s.ending.say, s.ending.then, ...(s.ending.after || [])];
 
 const textsOf = (e) => e.kind === 'story' ? storyTexts(e) : e.kind === 'guide' ? guideTexts(guides.find((g) => g.slug === e.slug)) : e.sections.flatMap(({ content }) =>
   (typeof content === 'string' ? [content] : Object.values(content || {})));
@@ -182,7 +183,7 @@ it('a story has its pictures, short words before each piece, and pieces that exi
     e.scenes.forEach((s) => {
       expect([s.id, s.say.join(' ').split(/\s+/).length <= 125]).toEqual([s.id, true]);
       if (s.image) expect(fs.existsSync(path.join(__dirname, '../../public', s.image.src))).toBe(true);
-      if (s.piece) expect([s.piece, !!{ ...PIECES, ...LIST_PIECES }[s.piece]]).toEqual([s.piece, true]);
+      if (s.piece) expect([s.piece, !!{ ...PIECES, ...LIST_PIECES, ...KITE_PIECES }[s.piece]]).toEqual([s.piece, true]);
     });
   });
 });

@@ -4,11 +4,10 @@ import nodeCode from './nodeCode';
 import nodeLoop from './nodeLoop';
 import nodeBytes from './nodeBytes';
 import nodeReal from './nodeReal';
-import appDrawing from './appDrawing';
 import appFeed from './appFeed';
 import appWall from './appWall';
 import appShop from './appShop';
 
-const guides = [react, nodeCode, nodeLoop, nodeBytes, nodeReal, appDrawing, appFeed, appWall, appShop];
+const guides = [react, nodeCode, nodeLoop, nodeBytes, nodeReal, appFeed, appWall, appShop];
 
 export default guides;

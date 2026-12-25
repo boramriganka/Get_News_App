@@ -8,10 +8,12 @@ import { Btn, Row } from '../interactives/kit';
 import { Inline } from '../SectionRenderer';
 import Companion from './Companion';
 import Ink from './Ink';
+import { KITE_PIECES, KiteSky } from './KitePieces';
 import { LIST_PIECES } from './ListPieces';
 import { PIECES } from './Pieces';
 
-const ALL = { ...PIECES, ...LIST_PIECES };
+const ALL = { ...PIECES, ...LIST_PIECES, ...KITE_PIECES };
+const ONLY_ITS_OWN = ['list', 'kites'];
 
 const Hero = styled(Wrap).withConfig({ shouldForwardProp: (p) => !p.startsWith('$') })`
   min-height: ${({ $short }) => ($short ? '0' : 'calc(100vh - 57px)')};
@@ -89,6 +91,7 @@ const Under = styled.details`
   max-width: 44em;
   margin-top: clamp(24px, 2.6vw, 40px);
   border-block: 1px solid ${({ theme }) => theme.border};
+  & + & { margin-top: 0; border-top: 0; }
 
   summary { min-height: 48px; padding: 13px 0; cursor: pointer; font: 540 17px/1.3 var(--font-sans); }
   > div { padding-bottom: 22px; font: 400 18px/1.6 var(--font-read); }
@@ -102,6 +105,13 @@ const Yours = styled(Scene).withConfig({ shouldForwardProp: (p) => !p.startsWith
 
 const Say = ({ children }) => (
   <Words>{children.map((t) => <p key={t}><Inline parts={parseBlocks(t)[0].parts} /></p>)}</Words>
+);
+
+const Fold = ({ of: [title, text] }) => (
+  <Under>
+    <summary>How it works: {title.charAt(0).toLowerCase() + title.slice(1)}</summary>
+    <div>{parseBlocks(text).map((b, i) => <p key={i}><Inline parts={b.parts} /></p>)}</div>
+  </Under>
 );
 
 // Counts down like any other, on purpose.
@@ -172,7 +182,7 @@ const Ending = ({ ending, start }) => {
 
 const StoryPage = ({ story, topic }) => {
   const theme = useContext(ThemeContext);
-  const list = story.look === 'list';
+  const list = ONLY_ITS_OWN.includes(story.look);
   const Last = ALL[story.ending.piece];
   const [start] = useState(() => Date.now());
   const from = useRef(null);
@@ -184,12 +194,14 @@ const StoryPage = ({ story, topic }) => {
         <nav aria-label="You are here">
           <TextLink to="/">Explainers</TextLink><span aria-hidden="true">/</span><TextLink to={`/topic/${topic.id}`}>{topic.short}</TextLink>
         </nav>
-        {list ? (
+        {story.look === 'list' && (
           <>
             <h1 style={{ marginTop: 'clamp(40px, 9vw, 150px)', fontSize: 'clamp(56px, 13vw, 220px)', lineHeight: 0.86, letterSpacing: '-0.055em' }}>{story.title}</h1>
             <Words style={{ marginTop: 'clamp(22px, 3vw, 48px)' }}><p>{story.promise}</p></Words>
           </>
-        ) : (
+        )}
+        {story.look === 'kites' && <div style={{ marginTop: 24 }}><KiteSky title={story.title} text={story.promise} /></div>}
+        {!list && (
           <>
             <Countdown />
             <h1>{story.title}</h1>
@@ -208,12 +220,8 @@ const StoryPage = ({ story, topic }) => {
               {s.image && <Picture><img src={s.image.src} width={s.image.w} height={s.image.h} alt={s.image.alt} loading="lazy" /></Picture>}
               {Piece && <ThemeProvider theme={benchTheme}><Bench><div><Piece /></div></Bench></ThemeProvider>}
               {s.then && <Say>{s.then}</Say>}
-              {s.under && (
-                <Under>
-                  <summary>How it works: {s.under[0].charAt(0).toLowerCase() + s.under[0].slice(1)}</summary>
-                  <div>{parseBlocks(s.under[1]).map((b, i) => <p key={i}><Inline parts={b.parts} /></p>)}</div>
-                </Under>
-              )}
+              {s.under && <Fold of={s.under} />}
+              {s.more?.map((u) => <Fold key={u[0]} of={u} />)}
             </Scene>
           );
         })}
@@ -224,6 +232,7 @@ const StoryPage = ({ story, topic }) => {
               <Say>{story.ending.say}</Say>
               <ThemeProvider theme={benchTheme}><Bench><div><Last /></div></Bench></ThemeProvider>
               <Say>{[story.ending.then]}</Say>
+              {story.ending.after && <Fold of={story.ending.after} />}
             </>
           ) : <Ending ending={story.ending} start={start} />}
         </Yours>

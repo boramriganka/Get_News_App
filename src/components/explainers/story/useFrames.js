@@ -32,3 +32,20 @@ export const useFrames = (ref, draw, on = true) => {
 };
 
 export const still = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+// On a phone a finger that lands on something may drag it; one that lands beside it scrolls the page.
+export const useGrab = (ref, hits) => {
+  const latest = useRef(hits);
+  latest.current = hits;
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return undefined;
+    const start = (e) => {
+      const b = el.getBoundingClientRect();
+      const t = e.changedTouches[0];
+      if (latest.current([t.clientX - b.left, t.clientY - b.top])) e.preventDefault();
+    };
+    el.addEventListener('touchstart', start, { passive: false });
+    return () => el.removeEventListener('touchstart', start);
+  }, [ref]);
+};

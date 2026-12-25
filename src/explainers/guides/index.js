@@ -497,115 +497,6 @@ export const GUIDES = [
     "sections": []
   },
   {
-    "slug": "build-a-drawing-tool",
-    "title": "How to Build a Drawing Tool",
-    "promise": "A canvas like Figma or Excalidraw: ten thousand shapes, sixty pictures a second, and an undo that never surprises anybody.",
-    "category": "apps",
-    "chapterCount": 13,
-    "chapterList": [
-      {
-        "id": "four-ways-to-draw-a-rectangle",
-        "title": "Four ways to draw a rectangle",
-        "ask": "You need 20,000 shapes that can be moved smoothly. Which one is likely to struggle first?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "every-change-through-one-door",
-        "title": "Every change through one door",
-        "ask": "You can move a shape with the mouse, the arrow keys, a number field, and a plugin. How many pieces of code should do the moving?",
-        "names": "MOVE_SELECTION",
-        "labs": []
-      },
-      {
-        "id": "what-is-in-the-file-and-what-is-not",
-        "title": "What is in the file, and what is not",
-        "ask": "You zoom to 200% and select a shape. Which of these belongs in the saved file?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "three-kinds-of-coordinates",
-        "title": "Three kinds of coordinates",
-        "ask": "The zoom is 200%. Your finger moves 100 pixels to the right. How far does the shape move on the page?",
-        "names": "",
-        "labs": [
-          "DragLab"
-        ]
-      },
-      {
-        "id": "what-did-you-click-on",
-        "title": "What did you click on?",
-        "ask": "Two shapes overlap. You click where both are. Which one is meant?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "dragging-resizing-turning",
-        "title": "Dragging, resizing, turning",
-        "ask": "You drag a shape across the screen, and 60 pointer events come in. How many steps should undo have?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "clicking-into-line",
-        "title": "Clicking into line",
-        "ask": "A shape is 6 pixels from lining up with its neighbour. Should it jump there?",
-        "names": "",
-        "labs": [
-          "SnapLab"
-        ]
-      },
-      {
-        "id": "undo-without-surprises",
-        "title": "Undo without surprises",
-        "ask": "You undo three steps and then draw something new. What happens to those three?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "sixty-pictures-a-second",
-        "title": "Sixty pictures a second",
-        "ask": "You have about 16 ms for each picture. The pointer sends 120 events a second. What do you do?",
-        "names": "requestAnimationFrame",
-        "labs": []
-      },
-      {
-        "id": "copy-paste-and-shortcuts",
-        "title": "Copy, paste and shortcuts",
-        "ask": "You copy a shape and paste it into an email. What should arrive?",
-        "names": "when",
-        "labs": []
-      },
-      {
-        "id": "saving-offline-and-export",
-        "title": "Saving, offline and export",
-        "ask": "The browser crashes in the middle of drawing. How much work may be lost?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "drawing-together",
-        "title": "Drawing together",
-        "ask": "Two people drag the same rectangle at the same time. What is a good result?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "plugins-and-people-who-cannot-see-the-canvas",
-        "title": "Plugins, and people who cannot see the canvas",
-        "ask": "A plugin wants to rename 500 layers. How should it change the drawing?",
-        "names": "",
-        "labs": []
-      }
-    ],
-    "readingTime": 22,
-    "kind": "guide",
-    "publishedAt": "2026-12-24",
-    "featured": false,
-    "sections": []
-  },
-  {
     "slug": "build-a-news-feed",
     "title": "How to Build a News Feed",
     "promise": "A list that never ends, changes while you look at it, and stays open for hours. What it takes to keep it quick, correct and safe.",
@@ -886,7 +777,6 @@ export const loadGuide = {
   'the-event-loop-and-the-waiting': () => import(/* webpackChunkName: "guide-nodeLoop" */ './nodeLoop'),
   'bytes-streams-and-the-network': () => import(/* webpackChunkName: "guide-nodeBytes" */ './nodeBytes'),
   'running-node-for-real': () => import(/* webpackChunkName: "guide-nodeReal" */ './nodeReal'),
-  'build-a-drawing-tool': () => import(/* webpackChunkName: "guide-appDrawing" */ './appDrawing'),
   'build-a-news-feed': () => import(/* webpackChunkName: "guide-appFeed" */ './appFeed'),
   'build-a-wall-of-pictures': () => import(/* webpackChunkName: "guide-appWall" */ './appWall'),
   'build-an-online-shop': () => import(/* webpackChunkName: "guide-appShop" */ './appShop'),
