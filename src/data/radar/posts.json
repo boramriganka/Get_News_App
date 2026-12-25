@@ -1,6 +1,175 @@
 {
-  "updatedAt": "2026-12-25T19:44:29.564Z",
+  "updatedAt": "2026-12-25T23:52:59.248Z",
   "items": [
+    {
+      "id": "post_cf3d35f4990e",
+      "type": "signal",
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Improved Analysis of Stein Variational Gradient Descent",
+          "url": "https://arxiv.org/abs/2612.41400v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Improved Analysis of Stein Variational Gradient Descent”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Improved Analysis of Stein Variational Gradient Descent",
+              "url": "https://arxiv.org/abs/2612.41400v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_73357f23f314",
+      "createdAt": "2026-12-25T23:52:59.248Z",
+      "publishedAt": "2026-12-25T23:52:59.248Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_39c906f43f52",
+      "type": "signal",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+          "url": "https://arxiv.org/abs/2612.41397v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+              "url": "https://arxiv.org/abs/2612.41397v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cea0275e859c",
+      "createdAt": "2026-12-25T23:52:59.248Z",
+      "publishedAt": "2026-12-25T23:52:59.248Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d91371487b2d",
+      "type": "signal",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+          "url": "https://arxiv.org/abs/2612.41406v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "ai-coding",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+              "url": "https://arxiv.org/abs/2612.41406v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7fe49ae7fbd9",
+      "createdAt": "2026-12-25T23:52:59.243Z",
+      "publishedAt": "2026-12-25T23:52:59.244Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e990a6528eff",
       "type": "signal",
@@ -7126,168 +7295,6 @@
       "clusterId": "clu_63002eb53c5e",
       "createdAt": "2026-12-17T00:52:58.617Z",
       "publishedAt": "2026-12-17T00:52:58.618Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_df8bf8602f2f",
-      "type": "signal",
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-          "url": "https://arxiv.org/abs/2612.25122v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-              "url": "https://arxiv.org/abs/2612.25122v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8a52f4282300",
-      "createdAt": "2026-12-16T18:52:18.081Z",
-      "publishedAt": "2026-12-16T18:52:18.081Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d33c42648537",
-      "type": "signal",
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-          "url": "https://arxiv.org/abs/2612.25139v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-              "url": "https://arxiv.org/abs/2612.25139v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8ea8ec9beb3b",
-      "createdAt": "2026-12-16T18:52:18.080Z",
-      "publishedAt": "2026-12-16T18:52:18.080Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_dbe6d5cce481",
-      "type": "signal",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-          "url": "https://arxiv.org/abs/2612.25148v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “ReSight: Agentic Tracking for Referring Video Object Segmentation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-              "url": "https://arxiv.org/abs/2612.25148v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d7c740192b00",
-      "createdAt": "2026-12-16T18:52:18.077Z",
-      "publishedAt": "2026-12-16T18:52:18.078Z",
       "autoPublished": true
     }
   ]
