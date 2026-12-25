@@ -2,14 +2,14 @@ import React, { Suspense } from 'react';
 import styled, { ThemeProvider } from 'styled-components';
 import { labelsFor } from '../../explainers/sectionLabels';
 import { parseBlocks, parseInline } from '../../utils/richText';
-import { Link } from 'react-router-dom';
 import { benchTheme } from '../Themes';
+import LinkPreview from './LinkPreview';
 import { INTERACTIVES } from './interactives/index';
 
-const Inline = ({ parts }) =>
+export const Inline = ({ parts }) =>
   parts.map((p, i) => {
     if (p.code) return <code key={i}>{p.code}</code>;
-    if (p.href) return <Link key={i} className="prose-link" to={p.href}>{p.text}</Link>;
+    if (p.href) return <LinkPreview key={i} to={p.href}>{p.text}</LinkPreview>;
     return <React.Fragment key={i}>{p.text}</React.Fragment>;
   });
 
@@ -49,7 +49,7 @@ const parseSteps = (text) => {
   return null;
 };
 
-const Prose = styled.div`
+export const Prose = styled.div`
   font: 400 clamp(18px, 1.35vw, 21px)/1.6 var(--font-read);
   max-width: 66ch;
 
@@ -107,14 +107,14 @@ const SectionBlock = styled.section`
   @media (max-width: 900px) { grid-template-columns: minmax(0, 1fr); }
 `;
 
-const Bench = styled.section`
+export const Bench = styled.section`
   scroll-margin-top: 140px;
   margin: clamp(28px, 4vw, 56px) 0;
   background: ${({ theme }) => theme.body};
   color: ${({ theme }) => theme.text};
   color-scheme: dark;
 
-  > h2 {
+  > h2, > h3 {
     font: 560 17px/1.3 var(--font-sans);
     letter-spacing: 0;
     padding: 14px 18px;

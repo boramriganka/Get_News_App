@@ -34,6 +34,19 @@ export const INTERACTIVES = {
   CascadeLab: React.lazy(() => import('./CascadeLab')),
   PagerLab: React.lazy(() => import('./PagerLab')),
   ElectionLab: React.lazy(() => import('./ElectionLab')),
+  MergeLab: React.lazy(() => import('./MergeLab')),
+  DragLab: React.lazy(() => import('./DragLab')),
+  PagingLab: React.lazy(() => import('./PagingLab')),
+  WindowLab: React.lazy(() => import('./WindowLab')),
+  WallLab: React.lazy(() => import('./WallLab')),
+  BuyLab: React.lazy(() => import('./BuyLab')),
+  SearchRaceLab: React.lazy(() => import('./SearchRaceLab')),
+  StatePlaceLab: React.lazy(() => import('./StatePlaceLab')),
+  PoolLab: React.lazy(() => import('./PoolLab')),
+  ChunkLab: React.lazy(() => import('./ChunkLab')),
+  BackpressureLab: React.lazy(() => import('./BackpressureLab')),
+  LastSeatLab: React.lazy(() => import('./LastSeatLab')),
+  TailLab: React.lazy(() => import('./TailLab')),
 };
 
 export const INTERACTIVE_IDS = Object.keys(INTERACTIVES);

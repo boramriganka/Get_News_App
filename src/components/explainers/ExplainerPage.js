@@ -1,16 +1,28 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { Suspense, useState, useEffect, useCallback } from 'react';
 import styled, { ThemeProvider } from 'styled-components';
-import { Link, useParams, Navigate } from 'react-router-dom';
-import { getBySlug, getByCategory, explainerCategory } from '../../explainers/index';
+import { useParams, Navigate } from 'react-router-dom';
+import { getBySlug, explainerCategory } from '../../explainers/index';
 import { chapter } from '../Themes';
 import { Wrap, Lead, TextLink } from '../ui/editorial';
 import DepthControl from '../ui/DepthControl';
 import { useDepth } from '../../hooks/useDepth';
+import { helpsToKnow } from '../../explainers/discover';
+import { rememberPiece } from '../../hooks/useRecent';
+import LinkPreview from './LinkPreview';
+import WhereNext from './WhereNext';
 import SectionRenderer, { sectionLinks } from './SectionRenderer';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 
+const StoryPage = React.lazy(() => import('./story/StoryPage'));
+
 const Layout = styled(Wrap)`
   padding-block: clamp(32px, 4vw, 64px);
+`;
+
+const Trail = styled.nav`
+  display: flex;
+  gap: 10px;
+  font: 480 15px/1.4 var(--font-sans);
 `;
 
 const Title = styled.h1`
@@ -65,24 +77,6 @@ const ModeBar = styled.div`
   border-bottom: 1px solid ${({ theme }) => theme.border};
 `;
 
-const Next = styled(Link)`
-  display: block;
-  border-top: 1px solid ${({ theme }) => theme.text};
-  padding: 18px 0 28px;
-
-  span { font: 420 15px/1.4 var(--font-sans); }
-
-  strong {
-    display: block;
-    margin-top: 12px;
-    font: 420 clamp(28px, 4vw, 64px)/1 var(--font-serif);
-    letter-spacing: -0.035em;
-    max-width: 24ch;
-  }
-
-  &:hover strong { font-style: italic; }
-`;
-
 const BackToTop = styled.button.withConfig({
   shouldForwardProp: (p) => !['$visible'].includes(p),
 })`
@@ -128,22 +122,33 @@ const ExplainerPage = () => {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  useEffect(() => { if (explainer) rememberPiece(explainer.slug); }, [explainer]);
+
   const scrollToTop = useCallback(() => window.scrollTo({ top: 0, behavior: 'smooth' }), []);
 
   if (!explainer) return <Navigate to="/" replace />;
 
   const cat = explainerCategory(explainer);
-  const siblings = getByCategory(explainer.category);
-  const next = siblings.length > 1
-    ? siblings[(siblings.indexOf(explainer) + 1) % siblings.length]
-    : null;
+  if (explainer.kind === 'story') {
+    return (
+      <ThemeProvider theme={(t) => ({ ...t, accent: chapter(explainer.category, t).spot })}>
+        <Suspense fallback={<div style={{ minHeight: '100vh' }} />}><StoryPage story={explainer} topic={cat} /></Suspense>
+        <Layout><WhereNext explainer={explainer} /></Layout>
+      </ThemeProvider>
+    );
+  }
+
+  const first = helpsToKnow(explainer);
 
   return (
     <ThemeProvider theme={(t) => ({ ...t, accent: chapter(explainer.category, t).spot })}>
       <BackToTop $visible={showTop} onClick={scrollToTop} aria-label="Back to top">↑</BackToTop>
       <Layout>
         <article>
-          {cat && <TextLink to={`/topic/${cat.id}`}>{cat.short}</TextLink>}
+          <Trail aria-label="You are here">
+            <TextLink to="/">Explainers</TextLink>
+            {cat && <><span aria-hidden="true">/</span><TextLink to={`/topic/${cat.id}`}>{cat.short}</TextLink></>}
+          </Trail>
           <Title>{explainer.title}</Title>
           <Intro>
             <Lead>{explainer.promise}</Lead>
@@ -162,6 +167,12 @@ const ExplainerPage = () => {
                 <dt>Length</dt>
                 <dd>{explainer.readingTime} minutes</dd>
               </div>
+              {first.length > 0 && (
+                <div>
+                  <dt>Read first</dt>
+                  <dd>{first.map((x) => <LinkPreview key={x.slug} to={`/explained/${x.slug}`}>{x.title}</LinkPreview>)}</dd>
+                </div>
+              )}
               <div>
                 <dt>Contents</dt>
                 <dd>
@@ -177,18 +188,10 @@ const ExplainerPage = () => {
             <DepthControl depth={mode} onChange={setMode} />
           </ModeBar>
 
-          <SectionRenderer
-            explainer={explainer}
-            mode={mode}
-          />
+          <SectionRenderer explainer={explainer} mode={mode} />
         </article>
 
-        {next && (
-          <Next to={`/explained/${next.slug}`}>
-            <span>Next in {cat ? cat.short : 'this topic'}</span>
-            <strong>{next.title}</strong>
-          </Next>
-        )}
+        <WhereNext explainer={explainer} />
       </Layout>
     </ThemeProvider>
   );

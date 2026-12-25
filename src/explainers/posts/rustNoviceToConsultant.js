@@ -89,7 +89,7 @@ const rustNoviceToConsultant = {
     {
       type: 'deeperDive',
       content:
-        'The Rust Book is available free at doc.rust-lang.org/book. Rustlings is at github.com/rust-lang/rustlings. The NeetCode roadmap is at neetcode.io; focus on the Arrays and Hashing, Two Pointers, and Sliding Window sections first. Exercism\'s Rust track is at exercism.org/tracks/rust. Zero to Production in Rust by Luca Palmieri is widely regarded as the best practical Rust backend resource. Rust for Rustaceans by Jon Gjengset covers the design space unavailable in introductory resources.',
+        'The Rust Book is available free at doc.rust-lang.org/book. Rustlings is at github.com/rust-lang/rustlings. The NeetCode roadmap is at neetcode.io; focus on the Arrays and Hashing, Two Pointers, and Sliding Window sections first. Exercism\'s Rust track is at exercism.org/tracks/rust. Zero to Production in Rust is widely regarded as the best practical Rust backend resource. Rust for Rustaceans covers the design space unavailable in introductory resources.',
     },
   ],
 };

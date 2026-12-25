@@ -66,7 +66,7 @@ const aiAgents = {
       type: 'deeperDive',
       content: 'The ReAct paper ("ReAct: Synergizing Reasoning and Acting in Language Models") introduced the reasoning+acting pattern. Anthropic\'s tool use documentation describes the Claude-specific implementation. For multi-agent systems, the AutoGen framework from Microsoft Research and CrewAI are well-documented open-source implementations. The SWE-bench benchmark provides the clearest empirical view of current agent capabilities and limitations on real software engineering tasks.',
       links: [
-        { label: 'ReAct paper (Yao et al., 2022)', url: 'https://arxiv.org/abs/2210.03629' },
+        { label: 'ReAct paper (2022)', url: 'https://arxiv.org/abs/2210.03629' },
         { label: 'SWE-bench benchmark', url: 'https://www.swebench.com' },
       ],
     },

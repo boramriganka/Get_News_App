@@ -47,7 +47,7 @@ const expensiveSecretToWinning = {
         dev:
           'The "Half-Life" decision framework is particularly actionable: every decision has a duration before it must be revisited. Tactical decisions (what to eat) have a 4-hour half-life. Strategic hires and proprietary systems have a multi-year half-life. Optimize for high half-life decisions. The "100 Units of Time" productivity system operationalizes this: track 24 hours/day for 7 days, categorize everything into buckets, ruthlessly eliminate anything that does not move the primary metric. Task-switching costs are real: a 1-minute distraction costs 30 - 60 minutes of lost deep work.',
         interview:
-          'The five principles map to classic strategic frameworks. "Excruciatingly hard advantages" is a restatement of Barriers to Entry (Porter). "Ruthless elimination" aligns with the Theory of Constraints (Goldratt); throughput is limited by the weakest link, so eliminating non-core activities raises the throughput ceiling. "High half-life decisions" is a form of optionality thinking (Taleb), decisions with uncapped upside and truncated downside. "Avoiding the lifestyle beast" is reinvestment compounding, the core of Buffett\'s capital allocation philosophy. "Asymmetric warfare" is Blue Ocean Strategy (Kim & Mauborgne).',
+          'The five principles map to classic strategic frameworks. "Excruciatingly hard advantages" is a restatement of Barriers to Entry. "Ruthless elimination" aligns with the Theory of Constraints; throughput is limited by the weakest link, so eliminating non-core activities raises the throughput ceiling. "High half-life decisions" is a form of optionality thinking, decisions with uncapped upside and truncated downside. "Avoiding the lifestyle beast" is reinvestment compounding, the core of Buffett\'s capital allocation philosophy. "Asymmetric warfare" is Blue Ocean Strategy.',
       },
     },
     {
@@ -89,7 +89,7 @@ const expensiveSecretToWinning = {
     {
       type: 'deeperDive',
       content:
-        'The concepts here connect directly to Porter\'s Five Forces (moats as structural barriers), Buffett\'s capital allocation philosophy (reinvestment compounding), Blue Ocean Strategy (asymmetric warfare by changing the competitive dimension), and Cal Newport\'s Deep Work (protecting cognitive bandwidth as a strategic resource). The "half-life" decision framework is a practical operationalization of second-order thinking: asking not just "what is the immediate effect?" but "what is the duration and compounding effect of this decision?"',
+        'The concepts here connect directly to Porter\'s Five Forces (moats as structural barriers), Buffett\'s capital allocation philosophy (reinvestment compounding), Blue Ocean Strategy (asymmetric warfare by changing the competitive dimension), and Deep Work (protecting cognitive bandwidth as a strategic resource). The "half-life" decision framework is a practical operationalization of second-order thinking: asking not just "what is the immediate effect?" but "what is the duration and compounding effect of this decision?"',
     },
   ],
 };

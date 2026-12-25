@@ -89,7 +89,7 @@ const frontendArchitecturesAI = {
     {
       type: 'deeperDive',
       content:
-        "The Backend-for-Frontend pattern was documented by Sam Newman in 'Building Microservices' (O'Reilly) and in his blog post 'Pattern: Backends For Frontends' (2015). Conway's Law is from Melvin Conway's 1968 paper 'How Do Committees Invent?' The MCP (Model Context Protocol) specification is maintained by Anthropic and describes the protocol for tool use and structured model output. Server-Sent Events are specified in the W3C EventSource specification and the WHATWG Fetch specification for ReadableStream consumption. Core Web Vitals are documented at web.dev/vitals: LCP, INP, and CLS are the three metrics used in Google's Page Experience ranking signal.",
+        "The Backend-for-Frontend pattern was documented in 'Building Microservices' (O'Reilly) and in the blog post 'Pattern: Backends For Frontends' (2015). Conway's Law is from a 1968 paper 'How Do Committees Invent?' The MCP (Model Context Protocol) specification is maintained by Anthropic and describes the protocol for tool use and structured model output. Server-Sent Events are specified in the W3C EventSource specification and the WHATWG Fetch specification for ReadableStream consumption. Core Web Vitals are documented at web.dev/vitals: LCP, INP, and CLS are the three metrics used in Google's Page Experience ranking signal.",
     },
   ],
 };

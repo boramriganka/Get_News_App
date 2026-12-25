@@ -68,6 +68,10 @@ const {
   caption,
   START_HERE,
   getBySlug,
+  QUESTIONS,
+  helpsToKnow,
+  nextIn,
+  related,
 } = await import(DATA_BUNDLE);
 
 // ── 3. Load the CRA build template ───────────────────────────────────────────
@@ -249,6 +253,7 @@ ${NAV}
   <section aria-labelledby="hero-heading">
     <h1 id="hero-heading">${e(HOME_COPY.title)}</h1>
     <p>${e(HOME_COPY.lead)}</p>
+    <ul>${QUESTIONS.map(([q, to]) => `<li><a href="${a(to)}">${e(q)}</a></li>`).join('')}</ul>
   </section>
 
   <section aria-labelledby="model-heading">
@@ -329,22 +334,28 @@ ${FOOTER}`;
     return html;
   };
 
+  /** A story: every scene in words, with its pictures, the engineering folded. */
+  const renderStory = (s) => {
+    const words = (list) => (list || []).map((t) => `<p>${inline(parseBlocks(t)[0].parts)}</p>`).join('');
+    return `${words(s.opening)}
+    ${s.scenes.map((x) => `<section id="${x.id}"><h2>${e(x.title)}</h2>${words(x.say)}${x.notes ? `<ul>${x.notes.map((n) => `<li>${e(n)}</li>`).join('')}</ul>` : ''}${x.image ? `<img src="${a(x.image.src)}" width="${x.image.w}" height="${x.image.h}" alt="${a(x.image.alt)}" loading="lazy">` : ''}${words(x.then)}${x.under ? `<details><summary>${e(x.under[0])}</summary>${rich(x.under[1])}</details>` : ''}</section>`).join('\n    ')}
+    <p><a href="${a(s.ending.link[1])}" rel="noopener noreferrer">${e(s.ending.link[0])}</a></p>`;
+  };
+
   for (const explainer of allExplainers) {
     const cat = CATEGORIES.find((c) => c.id === explainer.category);
-    const sections = explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
+    const sections = explainer.kind === 'story' ? renderStory(explainer) : explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
     const pubDate = new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString(
       'en-US',
       { year: 'numeric', month: 'long', day: 'numeric' },
     );
 
-    const moreInCat = allExplainers
-      .filter((exp) => exp.category === explainer.category && exp.slug !== explainer.slug)
-      .slice(0, 4)
-      .map(
-        (exp) =>
-          `<li><a href="/explained/${exp.slug}">${e(exp.title)}</a></li>`,
-      )
-      .join('');
+    const next = nextIn(explainer);
+    const first = helpsToKnow(explainer);
+    const whereNext = [
+      ...(next ? [{ piece: next, why: `Next in ${cat.short}`, to: `/explained/${next.slug}` }] : []),
+      ...related(explainer),
+    ].map(({ piece, why, to }) => `<li>${e(why)}: <a href="${a(to)}">${e(piece.title)}</a></li>`).join('');
 
     const bodyHtml = `
 ${NAV}
@@ -365,18 +376,15 @@ ${NAV}
       <time datetime="${a(explainer.publishedAt)}">${pubDate}</time>
       · ${explainer.readingTime} min read
     </p>
+    ${first.length ? `<p>Read first: ${first.map((x) => `<a href="/explained/${x.slug}">${e(x.title)}</a>`).join(', ')}</p>` : ''}
 
     ${sections}
   </article>
 
-  ${
-    moreInCat
-      ? `<aside aria-label="More in ${e(cat?.short ?? '')}">
-    <h2>More ${e(cat?.label ?? '')} explainers</h2>
-    <ul>${moreInCat}</ul>
-  </aside>`
-      : ''
-  }
+  <nav aria-label="Where to go from here">
+    <h2>Where to go from here</h2>
+    <ul>${whereNext}</ul>
+  </nav>
 
   <p><a href="/">← Back to all explainers</a></p>
 </main>

@@ -89,9 +89,9 @@ const javascriptThisKeyword = {
     {
       type: 'deeperDive',
       content:
-        'The definitive reference is Kyle Simpson\'s "You Don\'t Know JS: this & Object Prototypes," which provides the most thorough treatment of the binding rules and their interactions. The ECMAScript specification\'s "OrdinaryCallBindThis" operation defines the exact resolution algorithm. For arrow functions, the spec\'s "ArrowFunction" definition explicitly states that arrow functions do not have a [[ThisValue]] slot, which is why `.bind()` cannot override their `this`.',
+        'The definitive reference is "You Don\'t Know JS: this & Object Prototypes," which provides the most thorough treatment of the binding rules and their interactions. The ECMAScript specification\'s "OrdinaryCallBindThis" operation defines the exact resolution algorithm. For arrow functions, the spec\'s "ArrowFunction" definition explicitly states that arrow functions do not have a [[ThisValue]] slot, which is why `.bind()` cannot override their `this`.',
       links: [
-        { label: "Kyle Simpson, You Don't Know JS: this & Object Prototypes", url: 'https://github.com/getify/You-Dont-Know-JS/tree/2nd-ed/objects-classes' },
+        { label: "You Don't Know JS: this & Object Prototypes", url: 'https://github.com/getify/You-Dont-Know-JS/tree/2nd-ed/objects-classes' },
       ],
     },
   ],

@@ -1,21 +1,6 @@
 import { useState, useEffect, useMemo } from 'react';
-import allExplainers from '../explainers';
+import { searchPieces } from '../explainers/discover';
 import blogPosts from '../data/blogPosts';
-import signalsData from '../data/radar/signals.json';
-
-const signalItems = Array.isArray(signalsData?.items) ? signalsData.items : [];
-
-// Pre-build lightweight search indexes once at module load. Each entry carries
-// only the fields the overlay renders, plus a lowercased haystack for matching.
-const EXPLAINER_INDEX = allExplainers.map((e) => ({
-  type: 'explainer',
-  id: e.slug,
-  title: e.title,
-  excerpt: e.promise ?? '',
-  route: `/explained/${e.slug}`,
-  // Titles are plain on purpose; the slug keeps the technical name people type.
-  haystack: `${e.title} ${e.promise ?? ''} ${e.category ?? ''} ${e.slug.replace(/-/g, ' ')}`.toLowerCase(),
-}));
 
 const BLOG_INDEX = blogPosts.map((p) => ({
   type: 'blog',
@@ -26,16 +11,6 @@ const BLOG_INDEX = blogPosts.map((p) => ({
   haystack: `${p.title} ${p.excerpt ?? ''} ${(p.tags ?? []).join(' ')}`.toLowerCase(),
 }));
 
-// Radar signals: search title + tags only (not rawSnippet/summary) for speed.
-const RADAR_INDEX = signalItems.map((s) => ({
-  type: 'radar',
-  id: s.id,
-  title: s.title,
-  excerpt: s.sourceName ?? s.source ?? '',
-  route: `/studio/post/${s.id}`,
-  haystack: `${s.title} ${(s.tags ?? []).join(' ')}`.toLowerCase(),
-}));
-
 function filterIndex(index, q, limit) {
   const terms = q.split(/\s+/).filter(Boolean);
   return index
@@ -44,7 +19,7 @@ function filterIndex(index, q, limit) {
 }
 
 /**
- * Global search across local content (explainers, blog, radar) plus a
+ * Global search across local content (explainers, their chapters, blog) plus a
  * debounced NewsAPI fetch for live news results.
  * @param {string} query
  */
@@ -53,12 +28,11 @@ export function useGlobalSearch(query) {
 
   const localResults = useMemo(() => {
     if (trimmed.length < 2) {
-      return { explainers: [], blog: [], radar: [] };
+      return { explainers: [], blog: [] };
     }
     return {
-      explainers: filterIndex(EXPLAINER_INDEX, trimmed, 3),
+      explainers: searchPieces(trimmed, 8),
       blog: filterIndex(BLOG_INDEX, trimmed, 3),
-      radar: filterIndex(RADAR_INDEX, trimmed, 3),
     };
   }, [trimmed]);
 

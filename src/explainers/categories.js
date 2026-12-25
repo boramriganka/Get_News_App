@@ -23,6 +23,13 @@ export const CATEGORIES = [
     blurb: 'How a page gets on screen, what makes it feel slow, and how to build a color system.',
   },
   {
+    id: 'apps',
+    label: 'How Apps Are Built',
+    short: 'How Apps Are Built',
+    blurb: 'Shared documents, drawing tools, feeds, photo walls and checkouts, and the one hard problem inside each.',
+    ordered: true,
+  },
+  {
     id: 'javascript',
     label: 'JavaScript Explained',
     short: 'JavaScript',
@@ -33,6 +40,13 @@ export const CATEGORIES = [
     label: 'React Explained',
     short: 'React',
     blurb: 'Why your component ran again, and how React decides what to change.',
+  },
+  {
+    id: 'node',
+    label: 'Node.js Explained',
+    short: 'Node.js',
+    blurb: 'What happens on the server: queues you cannot see, data in pieces, and why some requests are slow.',
+    ordered: true,
   },
   {
     id: 'vue',

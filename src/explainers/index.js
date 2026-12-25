@@ -52,6 +52,23 @@ import paperLinkedInAssistant from './posts/paperLinkedInAssistant';
 import paperAnthropicResearch from './posts/paperAnthropicResearch';
 import paperFrugalGpt from './posts/paperFrugalGpt';
 import paperYoutubeRecs from './posts/paperYoutubeRecs';
+import editingTogether from './posts/editingTogether';
+import draggingShapes from './posts/draggingShapes';
+import samePostTwice from './posts/samePostTwice';
+import longLists from './posts/longLists';
+import wallOfPictures from './posts/wallOfPictures';
+import buyTwice from './posts/buyTwice';
+import whereState from './posts/whereState';
+import staleSearch from './posts/staleSearch';
+import fifthTask from './posts/fifthTask';
+import halfACharacter from './posts/halfACharacter';
+import slowDown from './posts/slowDown';
+import lostUpdate from './posts/lostUpdate';
+import slowFew from './posts/slowFew';
+import focusTimers from './stories/focusTimers';
+
+// A story is read once, from top to bottom, with the pieces in it.
+const storyWords = (s) => [...s.opening, ...s.scenes.flatMap((x) => [x.title, ...x.say, ...(x.then || []), ...(x.under || [])])].join(' ');
 
 // Minutes to read a piece at its longest single depth. Nobody reads all three
 // at once, so they are not added up.
@@ -63,6 +80,19 @@ const readingTimeOf = (explainer) =>
   )));
 
 const allExplainers = [
+  editingTogether,
+  draggingShapes,
+  samePostTwice,
+  longLists,
+  wallOfPictures,
+  buyTwice,
+  whereState,
+  staleSearch,
+  fifthTask,
+  halfACharacter,
+  slowDown,
+  lostUpdate,
+  slowFew,
   servingManyPeople,
   smallerNumbers,
   fixingRetrieval,
@@ -116,6 +146,7 @@ const allExplainers = [
   greatDecoupling,
 ]
   .map((e) => ({ ...e, readingTime: readingTimeOf(e) }))
+  .concat({ ...focusTimers, readingTime: estimateReadingTime(storyWords(focusTimers)) + 4 })
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;
@@ -123,14 +154,15 @@ export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) ||
 export const getByCategory = (categoryId) =>
   allExplainers.filter((e) => e.category === categoryId);
 
-// Within a topic, other people's papers are listed apart from our own pieces.
+// Within a topic, stories come first and other people's papers last.
 export const groupPieces = (pieces) => {
-  const papers = pieces.filter((e) => e.kind === 'paper');
-  if (!papers.length) return [{ title: null, pieces }];
-  return [
-    { title: 'Ideas', pieces: pieces.filter((e) => e.kind !== 'paper') },
-    { title: 'Papers and write-ups', pieces: papers },
-  ];
+  const of = (kind) => pieces.filter((e) => e.kind === kind);
+  const groups = [
+    { title: 'A story to walk through', pieces: of('story') },
+    { title: of('paper').length ? 'Ideas' : 'Short pieces', pieces: of(undefined) },
+    { title: 'Papers and write-ups', pieces: of('paper') },
+  ].filter((g) => g.pieces.length);
+  return groups.length > 1 ? groups : [{ title: null, pieces }];
 };
 
 export const getFeatured = () => allExplainers.filter((e) => e.featured);
