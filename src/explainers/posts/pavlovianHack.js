@@ -89,7 +89,7 @@ const pavlovianHack = {
     {
       type: 'deeperDive',
       content:
-        "The dual-process framework is detailed in Daniel Kahneman's 'Thinking, Fast and Slow.' The Pavlovian conditioning mechanism is documented in Ivan Pavlov's original work and extended by modern behavioral psychologists. The motivational underpinning relates to Self-Determination Theory (Deci and Ryan) and Expectancy-Value Theory (Eccles). The Why chain technique is structurally similar to the '5 Whys' method developed by Sakichi Toyoda and used in root cause analysis, applied here to motivational diagnosis rather than defect analysis. Research on ego-threat motivation is documented in work on self-affirmation theory (Steele, 1988) and ego depletion (Baumeister et al.).",
+        "The dual-process framework is detailed in 'Thinking, Fast and Slow.' The Pavlovian conditioning mechanism is documented in Ivan Pavlov's original work and extended by modern behavioral psychologists. The motivational underpinning relates to Self-Determination Theory and Expectancy-Value Theory. The Why chain technique is structurally similar to the '5 Whys' method developed by Sakichi Toyoda and used in root cause analysis, applied here to motivational diagnosis rather than defect analysis. Research on ego-threat motivation is documented in work on self-affirmation theory and ego depletion.",
     },
   ],
 };

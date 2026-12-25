@@ -1,12 +1,14 @@
 import React, { useMemo, useState, useEffect, useRef } from 'react';
 import styled from 'styled-components';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useGlobalSearch } from '../hooks/useGlobalSearch';
+import { readRecent } from '../hooks/useRecent';
+import { getBySlug } from '../explainers';
+import { CATEGORIES } from '../explainers/categories';
+import { QUESTIONS } from '../explainers/discover';
 
 const Results = styled.div`
-  margin-top: 2.5rem;
-  max-height: 60vh;
-  overflow-y: auto;
+  margin-top: 1.5rem;
 `;
 
 const Group = styled.div`
@@ -51,7 +53,7 @@ const ResultTitle = styled.span`
 `;
 
 const ResultExcerpt = styled.span`
-  font-size: 0.8rem;
+  font: 400 1rem/1.4 var(--font-read);
   color: ${({ theme }) => theme.textSecondary};
   display: -webkit-box;
   -webkit-line-clamp: 1;
@@ -80,134 +82,161 @@ const EmptyHint = styled.p`
   padding: 1rem;
 `;
 
+const Where = styled.span`
+  font: 480 0.875rem/1.4 var(--font-sans);
+  color: ${({ theme }) => theme.accent};
+`;
+
+const Mark = styled.mark`
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.14em;
+`;
+
+const Start = styled.div`
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 2.2rem clamp(24px, 5vw, 72px);
+  margin-top: 2rem;
+
+  @media (max-width: 760px) { grid-template-columns: minmax(0, 1fr); }
+
+  h2 { margin-bottom: 0.5rem; font: 560 0.9375rem/1.4 var(--font-sans); letter-spacing: 0; color: ${({ theme }) => theme.accent}; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li + li { border-top: 1px solid ${({ theme }) => theme.border}; }
+  a { display: block; padding: 11px 0; font: 420 1.25rem/1.3 var(--font-serif); }
+  a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+  section + section { margin-top: 2rem; }
+`;
+
 const GROUP_META = {
-  news: { label: 'In the news', seeAll: '/news/search' },
-  explainer: { label: 'Explainers', seeAll: '/' },
+  explainer: { label: 'Explainers and chapters' },
   blog: { label: 'Blog posts', seeAll: '/blog' },
-  radar: { label: 'Radar signals', seeAll: '/studio' },
+  news: { label: 'In the news', seeAll: '/news/search' },
+};
+
+const Marked = ({ text, query }) => {
+  const words = query.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2);
+  if (!words.length) return text;
+  return text.split(new RegExp(`(${words.join('|')})`, 'gi')).map((part, i) => (i % 2 ? <Mark key={i}>{part}</Mark> : part));
+};
+
+const Browse = ({ onClose }) => {
+  const recent = readRecent().map(getBySlug).filter(Boolean).slice(0, 4);
+  const list = (items) => <ul>{items.map(([label, to]) => <li key={to}><Link to={to} onClick={onClose}>{label}</Link></li>)}</ul>;
+  return (
+    <Start>
+      <section>
+        <h2>Things people wonder about</h2>
+        {list(QUESTIONS)}
+      </section>
+      <div>
+        {recent.length > 0 && (
+          <section>
+            <h2>You were reading</h2>
+            {list(recent.map((e) => [e.title, `/explained/${e.slug}`]))}
+          </section>
+        )}
+        <section>
+          <h2>Browse by topic</h2>
+          {list(CATEGORIES.map((c) => [c.short, `/topic/${c.id}`]))}
+        </section>
+      </div>
+    </Start>
+  );
 };
 
 const GlobalSearchResults = ({ query, onClose }) => {
   const navigate = useNavigate();
   const { localResults, newsResults, isLoading } = useGlobalSearch(query);
   const [activeIndex, setActiveIndex] = useState(-1);
-  const containerRef = useRef(null);
+  const listRef = useRef(null);
 
   // Flat, ordered list used for keyboard navigation. Order matches render order.
-  const ordered = useMemo(() => {
-    const groups = [
-      { key: 'news', items: newsResults },
+  const { groups, flat } = useMemo(() => {
+    const all = [
       { key: 'explainer', items: localResults.explainers },
       { key: 'blog', items: localResults.blog },
-      { key: 'radar', items: localResults.radar },
+      { key: 'news', items: newsResults },
     ];
-    const flat = [];
-    groups.forEach(({ key, items }) => items.forEach((item) => flat.push({ ...item, group: key })));
-    return { groups, flat };
+    return { groups: all, flat: all.flatMap(({ items }) => items) };
   }, [newsResults, localResults]);
 
-  // Reset highlight whenever the result set changes.
-  useEffect(() => {
-    setActiveIndex(-1);
-  }, [query]);
-
-  const go = (item) => {
-    if (!item) return;
-    onClose?.();
-    if (item.type === 'news') {
-      navigate(`/news/article/${encodeURIComponent(item.title)}`, { state: { article: item.article } });
-    } else {
-      navigate(item.route);
-    }
-  };
-
-  useEffect(() => {
-    const flat = ordered.flat;
-    const onKeyDown = (e) => {
-      if (e.key === 'ArrowDown') {
-        e.preventDefault();
-        setActiveIndex((i) => Math.min(i + 1, flat.length - 1));
-      } else if (e.key === 'ArrowUp') {
-        e.preventDefault();
-        setActiveIndex((i) => Math.max(i - 1, -1));
-      } else if (e.key === 'Enter') {
-        if (activeIndex >= 0 && flat[activeIndex]) {
-          e.preventDefault();
-          e.stopPropagation();
-          go(flat[activeIndex]);
-        } else if (query.trim()) {
-          e.preventDefault();
-          onClose?.();
-          navigate(`/news/search?q=${encodeURIComponent(query.trim())}`);
-        }
-      }
-    };
-    window.addEventListener('keydown', onKeyDown, true);
-    return () => window.removeEventListener('keydown', onKeyDown, true);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [ordered, activeIndex, query]);
+  useEffect(() => { setActiveIndex(-1); }, [query]);
 
   const trimmed = (query ?? '').trim();
-  if (trimmed.length < 2) {
-    return <EmptyHint>Search explainers, blog posts, radar signals, and live news.</EmptyHint>;
-  }
 
-  const totalLocal = ordered.flat.length;
-  if (totalLocal === 0 && !isLoading) {
+  const go = (item) => {
+    onClose?.();
+    if (item.type === 'news') navigate(`/news/article/${encodeURIComponent(item.title)}`, { state: { article: item.article } });
+    else navigate(item.route);
+  };
+
+  const latest = useRef(null);
+  latest.current = (e) => {
+    if (e.isComposing || trimmed.length < 2) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      setActiveIndex((i) => Math.max(-1, Math.min(i + (e.key === 'ArrowDown' ? 1 : -1), flat.length - 1)));
+    } else if (e.key === 'Enter' && e.target.tagName === 'INPUT') {
+      // With nothing picked, Enter opens the best match, which is the first one.
+      const item = flat[Math.max(activeIndex, 0)];
+      if (item) { e.preventDefault(); go(item); }
+    }
+  };
+  useEffect(() => {
+    const onKeyDown = (e) => latest.current(e);
+    window.addEventListener('keydown', onKeyDown, true);
+    return () => window.removeEventListener('keydown', onKeyDown, true);
+  }, []);
+
+  useEffect(() => {
+    listRef.current?.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest' });
+  }, [activeIndex]);
+
+  if (trimmed.length < 2) return <Browse onClose={onClose} />;
+
+  if (flat.length === 0 && !isLoading) {
     return (
-      <Results>
-        <EmptyHint>
-          No matches yet.{' '}
-          <SeeAll as="span" onClick={() => { onClose?.(); navigate(`/news/search?q=${encodeURIComponent(trimmed)}`); }}>
-            Search news for "{trimmed}" →
-          </SeeAll>
-        </EmptyHint>
-      </Results>
+      <>
+        <EmptyHint role="status">Nothing here for &ldquo;{trimmed}&rdquo;. Try a plainer word, or start from one of these.</EmptyHint>
+        <Browse onClose={onClose} />
+      </>
     );
   }
 
-  let runningIndex = -1;
-
+  let at = -1;
   return (
-    <Results ref={containerRef} role="listbox" aria-label="Search results">
-      {ordered.groups.map(({ key, items }) => {
-        if (items.length === 0) {
-          if (key === 'news' && isLoading) {
-            return (
-              <Group key={key}>
-                <GroupLabel>{GROUP_META[key].label}</GroupLabel>
-                <EmptyHint style={{ fontSize: '0.9rem' }}>Searching…</EmptyHint>
-              </Group>
-            );
-          }
-          return null;
-        }
-        return (
-          <Group key={key}>
-            <GroupLabel>{GROUP_META[key].label}</GroupLabel>
+    <Results ref={listRef}>
+      <div role="listbox" aria-label="Search results">
+        {groups.filter(({ items }) => items.length).map(({ key, items }) => (
+          <Group key={key} role="group" aria-label={GROUP_META[key].label}>
+            <GroupLabel aria-hidden="true">{GROUP_META[key].label}</GroupLabel>
             {items.map((item) => {
-              runningIndex += 1;
-              const idx = runningIndex;
+              at += 1;
+              const i = at;
               return (
                 <ResultRow
-                  key={`${key}-${item.id}`}
+                  key={item.id}
+                  type="button"
                   role="option"
-                  aria-selected={activeIndex === idx}
-                  $active={activeIndex === idx}
-                  onMouseEnter={() => setActiveIndex(idx)}
-                  onClick={() => go({ ...item, group: key })}
+                  aria-selected={activeIndex === i}
+                  $active={activeIndex === i}
+                  onClick={() => go(item)}
                 >
-                  <ResultTitle>{item.title}</ResultTitle>
+                  {item.where && <Where>{item.where}</Where>}
+                  <ResultTitle><Marked text={item.title} query={trimmed} /></ResultTitle>
                   {item.excerpt && <ResultExcerpt>{item.excerpt}</ResultExcerpt>}
                 </ResultRow>
               );
             })}
-            <SeeAll onClick={() => { onClose?.(); navigate(GROUP_META[key].seeAll); }}>
-              See all →
-            </SeeAll>
           </Group>
-        );
-      })}
+        ))}
+      </div>
+      {isLoading && <EmptyHint role="status">Looking through the news too</EmptyHint>}
+      <SeeAll type="button" onClick={() => { onClose?.(); navigate(`/news/search?q=${encodeURIComponent(trimmed)}`); }}>Search the news for &ldquo;{trimmed}&rdquo;</SeeAll>
     </Results>
   );
 };

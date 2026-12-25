@@ -1,4 +1,4 @@
-import React, { useContext } from 'react';
+import React, { useContext, useState } from 'react';
 import styled, { ThemeContext, ThemeProvider } from 'styled-components';
 import { Link } from 'react-router-dom';
 import { CATEGORIES, getCategory } from '../../explainers/categories';
@@ -8,6 +8,11 @@ import { IDEA } from '../../explainers/models/eventLoop';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { useDepth } from '../../hooks/useDepth';
 import { benchTheme, chapter } from '../Themes';
+import { QUESTIONS } from '../../explainers/discover';
+import { GUIDES } from '../../explainers/guides';
+import { guideProgress } from '../../hooks/useGuideProgress';
+import { readRecent } from '../../hooks/useRecent';
+import { openSearch } from '../ui/openSearch';
 import DepthControl from '../ui/DepthControl';
 import EventLoopModel from './interactives/EventLoopModel';
 import { Wrap, Section, Lead } from '../ui/editorial';
@@ -174,9 +179,76 @@ const Pieces = styled.ul`
   }
 `;
 
+const Finder = styled.div`
+  margin-top: clamp(22px, 2.4vw, 36px);
+
+  > button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 560px;
+    min-height: 58px;
+    padding: 8px 18px;
+    border: 1px solid ${({ theme }) => theme.text};
+    background: transparent;
+    font: 400 clamp(18px, 1.4vw, 21px)/1.3 var(--font-read);
+    color: ${({ theme }) => theme.textSecondary};
+    text-align: left;
+    cursor: text;
+  }
+  > button:hover { background: ${({ theme }) => theme.surface}; }
+  kbd { padding: 2px 8px; border: 1px solid ${({ theme }) => theme.borderStrong}; font: 480 14px/1.4 var(--font-sans); }
+
+  ul { margin-top: 12px; padding: 0; list-style: none; }
+  li a {
+    display: inline-block;
+    padding: 6px 0;
+    font: 480 16px/1.4 var(--font-sans);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    text-decoration-color: ${({ theme }) => theme.borderStrong};
+  }
+  li a:hover { text-decoration-color: currentColor; }
+`;
+
+const Resume = styled(Link)`
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding: 18px 0;
+  border-block: 1px solid ${({ theme }) => theme.text};
+
+  small { grid-column: 1 / -1; font: 480 15px/1.4 var(--font-sans); color: ${({ theme }) => theme.accent}; }
+  strong { font: 420 clamp(24px, 2.6vw, 40px)/1.1 var(--font-serif); letter-spacing: -0.02em; }
+  span { font: 420 15px/1.4 var(--font-sans); color: ${({ theme }) => theme.textSecondary}; }
+  &:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.12em; }
+`;
+
+// The guide you are part of the way through, or else the last piece you opened.
+const whereYouWere = () => {
+  const recent = readRecent();
+  const started = GUIDES.map((g) => ({ g, read: guideProgress(g.slug).read }))
+    .filter(({ g, read }) => read.length > 0 && read.length < g.chapterCount)
+    .sort((a, b) => (recent.indexOf(a.g.slug) + 1 || 99) - (recent.indexOf(b.g.slug) + 1 || 99))[0];
+  if (started) {
+    const { g, read } = started;
+    const next = g.chapterList.find((c) => !read.includes(c.id));
+    return { to: `/explained/${g.slug}#${next.id}`, title: next.title, note: `${g.title}, ${read.length} of ${g.chapterCount} chapters done` };
+  }
+  const last = getBySlug(recent[0]);
+  return last ? { to: `/explained/${last.slug}`, title: last.title, note: `${getCategory(last.category)?.short}, ${last.readingTime} min` } : null;
+};
+
+const SHOWN = 6;
+
 const ExplainHome = () => {
   const theme = useContext(ThemeContext);
   const [depth, setDepth] = useDepth();
+  const [resume] = useState(whereYouWere);
   useDocumentTitle(null);
 
   return (
@@ -186,6 +258,12 @@ const ExplainHome = () => {
           <div>
             <h1>Tech, in <em>plain English</em></h1>
             <Lead>{HOME_COPY.lead}</Lead>
+            <Finder>
+              <button type="button" onClick={() => openSearch()}>What are you curious about? <kbd aria-hidden="true">/</kbd></button>
+              <ul aria-label="Questions people ask">
+                {QUESTIONS.slice(0, 3).map(([q, to]) => <li key={to}><Link to={to}>{q}</Link></li>)}
+              </ul>
+            </Finder>
           </div>
           <DepthControl depth={depth} onChange={setDepth} />
         </Pitch>
@@ -198,6 +276,33 @@ const ExplainHome = () => {
           </Stage>
         </ThemeProvider>
       </Hero>
+
+      {resume && (
+        <Wrap style={{ paddingTop: 'clamp(24px, 3vw, 48px)' }}>
+          <Resume to={resume.to}><small>Carry on</small><strong>{resume.title}</strong><span>{resume.note}</span></Resume>
+        </Wrap>
+      )}
+
+      <section style={{ paddingTop: 'clamp(44px, 6vw, 96px)' }}>
+        <Wrap>
+          <SectionTitle>{HOME_COPY.guidesTitle}</SectionTitle>
+          <Lead style={{ marginTop: 14 }}>{HOME_COPY.guidesLead}</Lead>
+        </Wrap>
+        <Strip tabIndex={0} aria-label={HOME_COPY.guidesTitle}>
+          {GUIDES.map((g, i) => {
+            const { field, on } = chapter(g.category);
+            return (
+              <li key={g.slug}>
+                <Card to={`/explained/${g.slug}`} $field={field} $on={on} $w={CARD_WIDTHS[i % CARD_WIDTHS.length]}>
+                  <span>{getCategory(g.category)?.short}, {g.chapterCount} chapters</span>
+                  <h3>{g.title}</h3>
+                  <p>{g.promise}</p>
+                </Card>
+              </li>
+            );
+          })}
+        </Strip>
+      </section>
 
       <section style={{ paddingTop: 'clamp(44px, 6vw, 96px)' }}>
         <Wrap><SectionTitle>{HOME_COPY.startTitle}</SectionTitle></Wrap>
@@ -230,7 +335,7 @@ const ExplainHome = () => {
                 <React.Fragment key={title || 'all'}>
                   {title && <GroupLabel>{title}</GroupLabel>}
                   <Pieces>
-                    {pieces.map((e) => (
+                    {pieces.slice(0, SHOWN).map((e) => (
                       <li key={e.slug}>
                         <Link to={`/explained/${e.slug}`}>
                           {e.title}
@@ -238,6 +343,7 @@ const ExplainHome = () => {
                         </Link>
                       </li>
                     ))}
+                    {pieces.length > SHOWN && <li><Link to={`/topic/${cat.id}`}>All {pieces.length} {title ? `under ${title}` : `in ${cat.short}`}</Link></li>}
                   </Pieces>
                 </React.Fragment>
               ))}

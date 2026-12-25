@@ -5,6 +5,9 @@ import Toggle from './Toggler';
 import { HeaderButton } from './ui/HeaderButton';
 import { useSelector } from 'react-redux';
 import GlobalSearchResults from './GlobalSearchResults';
+import { OPEN_SEARCH } from './ui/openSearch';
+import { CATEGORIES } from '../explainers/categories';
+import { getByCategory } from '../explainers';
 
 const NavContainer = styled.header`
   position: sticky;
@@ -102,6 +105,47 @@ const OverlayHeader = styled.div`
   margin-right: -11px;
 `;
 
+// Every topic, one click away from any page.
+const TopicPanel = styled.nav`
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: ${({ theme }) => theme.body};
+  border-block: 1px solid ${({ theme }) => theme.border};
+
+  ul {
+    max-width: 1760px;
+    margin: 0 auto;
+    padding: 22px var(--gut) 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 6px 36px;
+    list-style: none;
+  }
+  a { display: block; padding: 12px 0; border-top: 1px solid ${({ theme }) => theme.border}; }
+  strong { display: block; font: 420 24px/1.15 var(--font-serif); letter-spacing: -0.015em; }
+  a:hover strong, a[aria-current] strong { color: ${({ theme }) => theme.accent}; }
+  span { font: 420 14px/1.5 var(--font-sans); color: ${({ theme }) => theme.textSecondary}; }
+  @media (max-width: 900px) { display: none; }
+`;
+
+const TopicList = styled.ul`
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 20px;
+  margin: 1.2rem 0 1.8rem;
+  padding: 0;
+  list-style: none;
+  a { display: block; min-height: 44px; padding: 11px 0; border-bottom: 1px solid ${({ theme }) => theme.border}; font: 480 17px/1.3 var(--font-sans); }
+`;
+
+const summary = (id) => {
+  const pieces = getByCategory(id);
+  const guides = pieces.filter((e) => e.kind === 'guide').length;
+  return `${pieces.length} pieces${guides ? `, ${guides} full ${guides === 1 ? 'guide' : 'guides'}` : ''}`;
+};
+
 const MenuList = styled.nav`
   width: 100%;
   margin: 1.5rem 0 0;
@@ -143,7 +187,7 @@ const SearchHeader = styled.div`
   display: flex;
   justify-content: flex-end;
   min-height: 56px;
-  margin: 0 -11px 3rem 0;
+  margin: 0 -11px 0.5rem 0;
 `;
 
 const SearchContent = styled.div`
@@ -157,7 +201,7 @@ const SearchInputLarge = styled.input`
   background: none;
   border: none;
   border-bottom: 1px solid ${({ theme }) => theme.text};
-  font-size: clamp(2rem, 5vw, 4rem);
+  font-size: clamp(1.7rem, 4vw, 3rem);
   font-family: var(--font-serif);
   color: ${({ theme }) => theme.text};
   padding: 1rem 0;
@@ -188,6 +232,9 @@ const isTyping = (el) => el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT
 const Header = ({ theme, toggleTheme }) => {
   const [showSearch, setShowSearch] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
+  const [showTopics, setShowTopics] = useState(false);
+  const topicsButtonRef = useRef(null);
+  const barRef = useRef(null);
   const [query, setQuery] = useState('');
   const location = useLocation();
   const queueCount = useSelector(state => state.ReadQueue.items.length);
@@ -220,11 +267,33 @@ const Header = ({ theme, toggleTheme }) => {
     return () => window.removeEventListener('keydown', onSlash);
   }, []);
 
+  // The search field on the homepage, and links elsewhere, open the same panel.
+  useEffect(() => {
+    const onOpen = (e) => { setShowMenu(false); setQuery(e.detail || ''); setShowSearch(true); };
+    window.addEventListener(OPEN_SEARCH, onOpen);
+    return () => window.removeEventListener(OPEN_SEARCH, onOpen);
+  }, []);
+
+  useEffect(() => {
+    if (!showTopics) return undefined;
+    const outside = (e) => { if (!barRef.current?.contains(e.target)) setShowTopics(false); };
+    const onKey = (e) => { if (e.key === 'Escape') { setShowTopics(false); topicsButtonRef.current?.focus(); } };
+    document.addEventListener('pointerdown', outside);
+    document.addEventListener('focusin', outside);
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('pointerdown', outside);
+      document.removeEventListener('focusin', outside);
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [showTopics]);
+
   // Close any overlay when the route changes (a menu link was followed).
   useEffect(() => {
     setShowMenu(false);
     setShowSearch(false);
-  }, [location.pathname]);
+    setShowTopics(false);
+  }, [location.pathname, location.hash]);
 
   // Escape closes, and the page behind an open overlay must not scroll.
   useEffect(() => {
@@ -265,7 +334,7 @@ const Header = ({ theme, toggleTheme }) => {
 
   return (
     <>
-      <NavContainer>
+      <NavContainer ref={barRef}>
         <NavInner>
           <Logo to="/" aria-label="Journal, home">Journal<span>.</span></Logo>
 
@@ -273,9 +342,22 @@ const Header = ({ theme, toggleTheme }) => {
             {NAV_ITEMS.map((item) => {
               const active = item.isActive(location.pathname);
               return (
-                <HeaderButton key={item.to} as={Link} to={item.to} $active={active} aria-current={active ? 'page' : undefined}>
-                  {item.label}{item.to === '/news' ? queueNote : ''}
-                </HeaderButton>
+                <React.Fragment key={item.to}>
+                  <HeaderButton as={Link} to={item.to} $active={active} aria-current={active ? 'page' : undefined}>
+                    {item.label}{item.to === '/news' ? queueNote : ''}
+                  </HeaderButton>
+                  {item.to === '/' && (
+                    <HeaderButton
+                      ref={topicsButtonRef}
+                      type="button"
+                      aria-expanded={showTopics}
+                      aria-controls="topics-panel"
+                      onClick={() => setShowTopics(!showTopics)}
+                    >
+                      Topics <span aria-hidden="true">{showTopics ? '\u2212' : '+'}</span>
+                    </HeaderButton>
+                  )}
+                </React.Fragment>
               );
             })}
           </NavLinks>
@@ -298,6 +380,19 @@ const Header = ({ theme, toggleTheme }) => {
             </MenuButton>
           </ActionGroup>
         </NavInner>
+        {showTopics && (
+          <TopicPanel id="topics-panel" aria-label="Topics">
+            <ul>
+              {CATEGORIES.map((c) => (
+                <li key={c.id}>
+                  <Link to={`/topic/${c.id}`} aria-current={location.pathname === `/topic/${c.id}` ? 'page' : undefined}>
+                    <strong>{c.short}</strong><span>{summary(c.id)}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </TopicPanel>
+        )}
         <Progress ref={progressRef} aria-hidden="true" />
       </NavContainer>
 
@@ -309,10 +404,17 @@ const Header = ({ theme, toggleTheme }) => {
 
         <MenuList aria-label="Site">
           {[...NAV_ITEMS, { to: '/news/saved', label: 'Saved', isActive: () => isSavedPage }].map((item) => (
-            <MenuItem key={item.to} to={item.to} $active={item.isActive(location.pathname)}>
-              {item.label}
-              {item.to === '/news' && queueCount > 0 && <small>{queueCount} queued</small>}
-            </MenuItem>
+            <React.Fragment key={item.to}>
+              <MenuItem to={item.to} $active={item.isActive(location.pathname)} $secondary={item.to !== '/'}>
+                {item.label}
+                {item.to === '/news' && queueCount > 0 && <small>{queueCount} queued</small>}
+              </MenuItem>
+              {item.to === '/' && (
+                <TopicList aria-label="Topics">
+                  {CATEGORIES.map((c) => <li key={c.id}><Link to={`/topic/${c.id}`}>{c.short}</Link></li>)}
+                </TopicList>
+              )}
+            </React.Fragment>
           ))}
         </MenuList>
       </Overlay>
@@ -325,7 +427,7 @@ const Header = ({ theme, toggleTheme }) => {
           {showSearch && (
             <>
               <SearchInputLarge
-                placeholder="Search Journal"
+                placeholder="What are you curious about?"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 ref={searchRef}

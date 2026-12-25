@@ -64,7 +64,7 @@ const prReviewChecklist = {
     },
     {
       type: 'deeperDive',
-      content: 'Google\'s engineering practices documentation on code review ("How to do a code review") is one of the most thorough and widely referenced guides. The "Code Review Best Practices" article by Trisha Gee covers the communication dimension. For automated enforcement of the mechanical parts of review (formatting, basic errors), ESLint with type-aware rules and a Prettier config removes entire categories from the review conversation, freeing reviewers to focus on logic and design.',
+      content: 'Google\'s engineering practices documentation on code review ("How to do a code review") is one of the most thorough and widely referenced guides. The "Code Review Best Practices" article covers the communication dimension. For automated enforcement of the mechanical parts of review (formatting, basic errors), ESLint with type-aware rules and a Prettier config removes entire categories from the review conversation, freeing reviewers to focus on logic and design.',
       links: [
         { label: 'Google Engineering Practices: Code Review', url: 'https://google.github.io/eng-practices/review/' },
         { label: 'WCAG Contrast Checker', url: 'https://webaim.org/resources/contrastchecker/' },

@@ -13,6 +13,20 @@ finished is not enough. Before publishing, check that:
 Titles say what the piece explains. No promises, no "ultimate", no "actually".
 Slugs never change once published.
 
+## Full guides
+
+Guides live as plain text in `content/guides/`. `npm run build:guides` turns them
+into the modules the site reads, and every build runs it. The format is described
+at the top of `scripts/build-guides.mjs`. A test holds each chapter to the same
+shape: a question first, the whole explanation, something to do, where people
+slip, what to say in an interview, and at least two recall cards.
+
+Search terms and "read this first" live in `src/explainers/discover.js`. When a
+piece is added, give the technical words people type a place to lead to.
+
+Do not name the people who wrote the material behind a piece. Titles and links to
+the originals stay.
+
 ## Working from notes
 
 Study notes tell us what is worth explaining. They are not a draft. Use our own

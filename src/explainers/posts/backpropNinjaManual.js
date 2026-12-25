@@ -12,7 +12,7 @@ const backpropNinjaManual = {
         simple:
           'A "Backprop Ninja" is an engineer who does not treat the autograd engine as a black box. When a model fails (loss stagnates, outputs are gibberish, training is unstable) the practitioner who understands what is happening at the tensor level diagnoses the problem in minutes. The one who does not spends days adjusting random hyperparameters.',
         dev:
-          'The makemore series (Andrej Karpathy) builds a character-level language model from scratch, implementing every component, embedding lookup, matrix multiplication, tanh, BatchNorm, softmax, cross-entropy, without calling high-level abstractions. The goal is not to avoid PyTorch; it is to understand exactly what PyTorch does, so that when the autograd engine produces unexpected behavior, you know where to look. The five lessons below are the most counter-intuitive insights from that process.',
+          'The makemore series builds a character-level language model from scratch, implementing every component, embedding lookup, matrix multiplication, tanh, BatchNorm, softmax, cross-entropy, without calling high-level abstractions. The goal is not to avoid PyTorch; it is to understand exactly what PyTorch does, so that when the autograd engine produces unexpected behavior, you know where to look. The five lessons below are the most counter-intuitive insights from that process.',
         interview:
           'The pedagogical value of manual backpropagation is the development of "gradient intuition": the ability to predict, before running code, how a change in architecture or initialization will affect gradient flow. This intuition is what distinguishes engineers who "tune and hope" from engineers who diagnose from first principles. It is also directly applicable to modern architectures: the same gradient dynamics that cause dead neurons in a 2-layer MLP cause gradient vanishing in a 100-layer transformer, just at larger scale.',
       },
@@ -89,11 +89,11 @@ const backpropNinjaManual = {
     {
       type: 'deeperDive',
       content:
-        'The "makemore" series by Andrej Karpathy (YouTube / GitHub) is the direct source for all concepts in this explainer. The manual backpropagation implementation is the subject of "Building makemore Part 4: Becoming a Backprop Ninja." The Kaiming initialization paper is He et al. (2015), "Delving Deep into Rectifiers." The BatchNorm paper is Ioffe & Szegedy (2015). The WaveNet architecture that motivates the hierarchical fusion discussion is van den Oord et al. (2016).',
+        'The "makemore" series (YouTube / GitHub) is the direct source for all concepts in this explainer. The manual backpropagation implementation is the subject of "Building makemore Part 4: Becoming a Backprop Ninja." The Kaiming initialization paper is "Delving Deep into Rectifiers" (2015). The BatchNorm paper is also from 2015. The WaveNet architecture that motivates the hierarchical fusion discussion was published in 2016.',
       links: [
-        { label: 'Andrej Karpathy, makemore (GitHub)', url: 'https://github.com/karpathy/makemore' },
-        { label: 'He et al. (2015), Kaiming Initialization', url: 'https://arxiv.org/abs/1502.01852' },
-        { label: 'Ioffe & Szegedy (2015), Batch Normalization', url: 'https://arxiv.org/abs/1502.03167' },
+        { label: 'makemore (GitHub)', url: 'https://github.com/karpathy/makemore' },
+        { label: 'Kaiming initialization (2015)', url: 'https://arxiv.org/abs/1502.01852' },
+        { label: 'Batch Normalization (2015)', url: 'https://arxiv.org/abs/1502.03167' },
       ],
     },
   ],

@@ -64,7 +64,7 @@ const attentionTransformers = {
     },
     {
       type: 'deeperDive',
-      content: 'The original "Attention Is All You Need" paper (2017) is worth reading even without a deep ML background, as the architectural description is clear and the motivation well-explained. The "Illustrated Transformer" by Jay Alammar is one of the best visual explanations of the architecture available. For the mechanistic interpretability angle, Anthropic\'s "A Mathematical Framework for Transformer Circuits" paper explains how attention heads compose into identifiable reasoning circuits.',
+      content: 'The original "Attention Is All You Need" paper (2017) is worth reading even without a deep ML background, as the architectural description is clear and the motivation well-explained. The "Illustrated Transformer" is one of the best visual explanations of the architecture available. For the mechanistic interpretability angle, Anthropic\'s "A Mathematical Framework for Transformer Circuits" paper explains how attention heads compose into identifiable reasoning circuits.',
       links: [
         { label: 'The Illustrated Transformer', url: 'https://jalammar.github.io/illustrated-transformer/' },
         { label: 'Attention Is All You Need', url: 'https://arxiv.org/abs/1706.03762' },

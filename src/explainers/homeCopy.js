@@ -4,6 +4,8 @@ export const HOME_COPY = {
   title: 'Tech, in plain English',
   lead: 'I write about how AI, browsers and JavaScript work. Every piece comes in three depths, so tell me where you are.',
   description: 'How AI, browsers and JavaScript work, written at three depths: new to it, writing code, or facing an interview.',
+  guidesTitle: 'Learn one thing properly',
+  guidesLead: 'Full guides with a question, an explanation and something to try in every chapter. Your place is kept.',
   startTitle: 'Good places to start',
   allTitle: 'Everything, by topic',
 };

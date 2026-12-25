@@ -47,6 +47,17 @@ export const INTERACTIVES = {
   BackpressureLab: React.lazy(() => import('./BackpressureLab')),
   LastSeatLab: React.lazy(() => import('./LastSeatLab')),
   TailLab: React.lazy(() => import('./TailLab')),
+  FlickerLab: React.lazy(() => import('./FlickerLab')),
+  PortalLab: React.lazy(() => import('./PortalLab')),
+  BoundaryLab: React.lazy(() => import('./BoundaryLab')),
+  PatternsLab: React.lazy(() => import('./PatternsLab')),
+  ReuseLab: React.lazy(() => import('./ReuseLab')),
+  HeapLab: React.lazy(() => import('./HeapLab')),
+  TimeoutLab: React.lazy(() => import('./TimeoutLab')),
+  RenderWhereLab: React.lazy(() => import('./RenderWhereLab')),
+  MarkupLab: React.lazy(() => import('./MarkupLab')),
+  SnapLab: React.lazy(() => import('./SnapLab')),
+  WorkerLab: React.lazy(() => import('./WorkerLab')),
 };
 
 export const INTERACTIVE_IDS = Object.keys(INTERACTIVES);

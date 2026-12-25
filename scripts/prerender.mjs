@@ -68,6 +68,11 @@ const {
   caption,
   START_HERE,
   getBySlug,
+  guides,
+  QUESTIONS,
+  helpsToKnow,
+  nextIn,
+  related,
 } = await import(DATA_BUNDLE);
 
 // ── 3. Load the CRA build template ───────────────────────────────────────────
@@ -249,6 +254,15 @@ ${NAV}
   <section aria-labelledby="hero-heading">
     <h1 id="hero-heading">${e(HOME_COPY.title)}</h1>
     <p>${e(HOME_COPY.lead)}</p>
+    <ul>${QUESTIONS.map(([q, to]) => `<li><a href="${a(to)}">${e(q)}</a></li>`).join('')}</ul>
+  </section>
+
+  <section aria-labelledby="guides-heading">
+    <h2 id="guides-heading">${e(HOME_COPY.guidesTitle)}</h2>
+    <p>${e(HOME_COPY.guidesLead)}</p>
+    <ul>${allExplainers.filter((exp) => exp.kind === 'guide').map((g) => `
+      <li><h3><a href="/explained/${g.slug}">${e(g.title)}</a></h3><p>${e(g.promise)}</p><small>${g.chapterCount} chapters</small></li>`).join('')}
+    </ul>
   </section>
 
   <section aria-labelledby="model-heading">
@@ -329,22 +343,33 @@ ${FOOTER}`;
     return html;
   };
 
+  /** A guide: every chapter in full, answers folded, a contents list first. */
+  const renderGuide = ({ chapters }) => {
+    const text = (t) => inline(parseBlocks(t)[0].parts);
+    return `<nav aria-label="Chapters"><h2>Chapters</h2><ol>${chapters.map((c) => `<li><a href="#${c.id}">${e(c.title)}</a></li>`).join('')}</ol></nav>
+    ${chapters.map((c) => `<section id="${c.id}"><h2>${e(c.title)}</h2>
+      ${c.ask ? `<p><strong>${text(c.ask.q)}</strong></p><details><summary>Answer</summary><p>${text(c.ask.options[c.ask.answer])}. ${text(c.ask.why)}</p></details>` : ''}
+      ${rich(c.body)}
+      ${c.trap ? `<h3>Where people slip</h3>${rich(c.trap)}` : ''}
+      ${c.interview ? `<details><summary>If you are asked this in an interview</summary>${rich(c.interview)}</details>` : ''}
+    </section>`).join('\n    ')}
+    <h2>From memory</h2><dl>${chapters.flatMap((c) => c.cards).map(([q, answer]) => `<dt>${text(q)}</dt><dd>${text(answer)}</dd>`).join('')}</dl>`;
+  };
+
   for (const explainer of allExplainers) {
     const cat = CATEGORIES.find((c) => c.id === explainer.category);
-    const sections = explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
+    const sections = explainer.kind === 'guide' ? renderGuide(guides.find((g) => g.slug === explainer.slug)) : explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
     const pubDate = new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString(
       'en-US',
       { year: 'numeric', month: 'long', day: 'numeric' },
     );
 
-    const moreInCat = allExplainers
-      .filter((exp) => exp.category === explainer.category && exp.slug !== explainer.slug)
-      .slice(0, 4)
-      .map(
-        (exp) =>
-          `<li><a href="/explained/${exp.slug}">${e(exp.title)}</a></li>`,
-      )
-      .join('');
+    const next = nextIn(explainer);
+    const first = helpsToKnow(explainer);
+    const whereNext = [
+      ...(next ? [{ piece: next, why: `Next in ${cat.short}`, to: `/explained/${next.slug}` }] : []),
+      ...related(explainer),
+    ].map(({ piece, why, to }) => `<li>${e(why)}: <a href="${a(to)}">${e(piece.title)}</a></li>`).join('');
 
     const bodyHtml = `
 ${NAV}
@@ -365,18 +390,15 @@ ${NAV}
       <time datetime="${a(explainer.publishedAt)}">${pubDate}</time>
       · ${explainer.readingTime} min read
     </p>
+    ${first.length ? `<p>Read first: ${first.map((x) => `<a href="/explained/${x.slug}">${e(x.title)}</a>`).join(', ')}</p>` : ''}
 
     ${sections}
   </article>
 
-  ${
-    moreInCat
-      ? `<aside aria-label="More in ${e(cat?.short ?? '')}">
-    <h2>More ${e(cat?.label ?? '')} explainers</h2>
-    <ul>${moreInCat}</ul>
-  </aside>`
-      : ''
-  }
+  <nav aria-label="Where to go from here">
+    <h2>Where to go from here</h2>
+    <ul>${whereNext}</ul>
+  </nav>
 
   <p><a href="/">← Back to all explainers</a></p>
 </main>
