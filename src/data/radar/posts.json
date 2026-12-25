@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-25T13:32:55.501Z",
+  "updatedAt": "2026-12-25T19:26:07.141Z",
   "items": [
+    {
+      "id": "post_8f158f5bf93a",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-25",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Vue v3.6.0-rc.21",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.21",
+          "source": "Vue releases"
+        },
+        {
+          "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+          "url": "https://github.com/cl3m/swift-native",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+          "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "source": "Hacker News"
+        },
+        {
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "url": "https://calif.io/research/airdrop",
+          "source": "Hacker News"
+        },
+        {
+          "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "vue",
+        "react",
+        "ai-coding",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 26 signals from 2 sources in the last 24 hours. The strongest activity sits on the React, AI coding tools, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Vue v3.6.0-rc.21 — 1 source, importance 0.79, on the Vue beat.",
+            "Show HN: Swift Native – iOS and Android apps in Swift with hot reload — 1 source, importance 0.76, on the React, AI coding tools beat.",
+            "Opus had silently removed full protein sequences from our mutation SFT data — 1 source, importance 0.36, on the engineering beat.",
+            "Backdoor in upstream anacron since Dec 2025 — 1 source, importance 0.35, on the engineering beat.",
+            "A full 0-click AirDrop chain from a TLS bug — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.6.0-rc.21",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.21",
+              "source": "Vue releases"
+            },
+            {
+              "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+              "url": "https://github.com/cl3m/swift-native",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+              "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Backdoor in upstream anacron since Dec 2025",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+              "source": "Hacker News"
+            },
+            {
+              "title": "A full 0-click AirDrop chain from a TLS bug",
+              "url": "https://calif.io/research/airdrop",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+              "url": "https://github.com/openai/codex/issues/70477",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading.",
+            "Skim the linked notes against your component patterns and React version before adopting anything.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-25",
+      "createdAt": "2026-12-25T19:26:07.139Z",
+      "publishedAt": "2026-12-25T19:26:07.141Z",
+      "autoPublished": true
+    },
     {
       "id": "post_22a41be700f7",
       "type": "signal",
@@ -7180,121 +7294,6 @@
       "clusterId": "clu_2895dd94215a",
       "createdAt": "2026-12-16T07:59:06.708Z",
       "publishedAt": "2026-12-16T07:59:06.708Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ccedac973801",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-12-16",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-          "source": "GitHub Engineering"
-        },
-        {
-          "title": "Vite v8.4.4",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Ask HN: How do I stop getting dumber",
-          "url": "https://news.ycombinator.com/item?id=50906074",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Go Contributions in the LLM Era",
-          "url": "https://go.dev/blog/llm-era",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Gemini Decision 2",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Browser in the Agent API",
-          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "ai-coding",
-        "agents",
-        "browser",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 28 signals from 4 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "How GitHub Copilot Fusion can save energy on coding agent tasks — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
-            "Vite v8.4.4 — 1 source, importance 0.93, on the Developer productivity, Browser internals beat.",
-            "Ask HN: How do I stop getting dumber — 1 source, importance 0.66, on the AI agents beat.",
-            "Go Contributions in the LLM Era — 1 source, importance 0.65, on the LLMs beat.",
-            "Gemini Decision 2 — 1 source, importance 0.62, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-              "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-              "source": "GitHub Engineering"
-            },
-            {
-              "title": "Vite v8.4.4",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Ask HN: How do I stop getting dumber",
-              "url": "https://news.ycombinator.com/item?id=50906074",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Go Contributions in the LLM Era",
-              "url": "https://go.dev/blog/llm-era",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Gemini Decision 2",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Browser in the Agent API",
-              "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-12-16",
-      "createdAt": "2026-12-16T06:45:52.786Z",
-      "publishedAt": "2026-12-16T06:45:52.786Z",
       "autoPublished": true
     }
   ]
