@@ -12,6 +12,7 @@ export const HOME_COPY = {
 
 // Chosen by hand, one or two per topic. Order is the order on the page.
 export const START_HERE = [
+  'a-timer-with-somebody-in-it',
   'how-chatgpt-works',
   'react-reconciliation-fiber',
   'editing-the-same-document',

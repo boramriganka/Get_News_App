@@ -39,7 +39,7 @@ const TopicPage = () => {
                 title={e.title}
                 text={e.promise}
                 heading={title ? 'h3' : 'h2'}
-                meta={e.source || (e.kind === 'guide' ? `${e.chapterCount} chapters` : e.interactiveId ? 'Has something to play with' : '')}
+                meta={e.source || (e.kind === 'guide' ? `${e.chapterCount} chapters` : e.kind === 'story' ? 'Full of things to touch' : e.interactiveId ? 'Has something to play with' : '')}
                 figure={`${e.readingTime} min`}
               />
             ))}

@@ -6,6 +6,7 @@ import { START_HERE } from './homeCopy';
 import { INTERACTIVES } from '../components/explainers/interactives';
 import guides from './guides/all';
 import { GUIDES, loadGuide } from './guides';
+import { PIECES } from '../components/explainers/story/Pieces';
 import { parseBlocks } from '../utils/richText';
 
 const KNOWN_INTERACTIVE_IDS = Object.keys(INTERACTIVES);
@@ -35,7 +36,7 @@ it('all explainers have required fields', () => {
     expect(typeof e.category).toBe('string');
     expect(typeof e.readingTime).toBe('number');
     expect(Array.isArray(e.sections)).toBe(true);
-    if (e.kind !== 'guide') expect(e.sections.length).toBeGreaterThan(0);
+    if (!['guide', 'story'].includes(e.kind)) expect(e.sections.length).toBeGreaterThan(0);
   }
 });
 
@@ -93,7 +94,9 @@ const guideTexts = (g) => g.chapters.flatMap((c) => [
   ...c.cards.flat(), ...(c.play?.items || []).flat().filter((x) => typeof x === 'string'),
 ]).filter(Boolean);
 
-const textsOf = (e) => e.kind === 'guide' ? guideTexts(guides.find((g) => g.slug === e.slug)) : e.sections.flatMap(({ content }) =>
+const storyTexts = (s) => [...s.opening, ...s.scenes.flatMap((x) => [...x.say, ...(x.then || []), ...(x.under || [])]), ...s.ending.say, s.ending.then];
+
+const textsOf = (e) => e.kind === 'story' ? storyTexts(e) : e.kind === 'guide' ? guideTexts(guides.find((g) => g.slug === e.slug)) : e.sections.flatMap(({ content }) =>
   (typeof content === 'string' ? [content] : Object.values(content || {})));
 
 it('every internal link and homepage pick points at a published piece', () => {
@@ -170,4 +173,15 @@ it('guides are built from the current text files', () => {
     expect((text.match(/^## /gm) || []).length).toBe(guide.chapters.length);
     guide.chapters.forEach((c) => expect(text).toContain(c.body.slice(-60)));
   }
+});
+
+it('a story has its pictures, short words before each piece, and pieces that exist', () => {
+  allExplainers.filter((e) => e.kind === 'story').forEach((e) => {
+    expect(findDashes(e, e.slug)).toEqual([]);
+    e.scenes.forEach((s) => {
+      expect([s.id, s.say.join(' ').split(/\s+/).length <= 125]).toEqual([s.id, true]);
+      if (s.image) expect(fs.existsSync(path.join(__dirname, '../../public', s.image.src))).toBe(true);
+      if (s.piece) expect([s.piece, !!PIECES[s.piece]]).toEqual([s.piece, true]);
+    });
+  });
 });

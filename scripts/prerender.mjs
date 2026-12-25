@@ -356,9 +356,17 @@ ${FOOTER}`;
     <h2>From memory</h2><dl>${chapters.flatMap((c) => c.cards).map(([q, answer]) => `<dt>${text(q)}</dt><dd>${text(answer)}</dd>`).join('')}</dl>`;
   };
 
+  /** A story: every scene in words, with its pictures, the engineering folded. */
+  const renderStory = (s) => {
+    const words = (list) => (list || []).map((t) => `<p>${inline(parseBlocks(t)[0].parts)}</p>`).join('');
+    return `${words(s.opening)}
+    ${s.scenes.map((x) => `<section id="${x.id}"><h2>${e(x.title)}</h2>${words(x.say)}${x.notes ? `<ul>${x.notes.map((n) => `<li>${e(n)}</li>`).join('')}</ul>` : ''}${x.image ? `<img src="${a(x.image.src)}" width="${x.image.w}" height="${x.image.h}" alt="${a(x.image.alt)}" loading="lazy">` : ''}${words(x.then)}${x.under ? `<details><summary>${e(x.under[0])}</summary>${rich(x.under[1])}</details>` : ''}</section>`).join('\n    ')}
+    <p><a href="${a(s.ending.link[1])}" rel="noopener noreferrer">${e(s.ending.link[0])}</a></p>`;
+  };
+
   for (const explainer of allExplainers) {
     const cat = CATEGORIES.find((c) => c.id === explainer.category);
-    const sections = explainer.kind === 'guide' ? renderGuide(guides.find((g) => g.slug === explainer.slug)) : explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
+    const sections = explainer.kind === 'story' ? renderStory(explainer) : explainer.kind === 'guide' ? renderGuide(guides.find((g) => g.slug === explainer.slug)) : explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
     const pubDate = new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString(
       'en-US',
       { year: 'numeric', month: 'long', day: 'numeric' },

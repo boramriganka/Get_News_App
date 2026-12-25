@@ -62,6 +62,7 @@ const MEANS = Object.entries({
   '#closing-down-politely': 'shutdown sigterm',
   'backpressure #when-the-writer': 'highwatermark drain',
   'core-web-vitals': 'lcp inp cls lighthouse',
+  'a-timer-with-somebody-in-it': 'pomodoro timer timers focus dearmemory webgl shader animation storytelling',
   'color-systems-for-developers': 'colour colours palette',
 }).flatMap(([places, terms]) => terms.split(' ').map((t) => [t, places.split(' ')]))
   .reduce((map, [t, places]) => ({ ...map, [t]: [...(map[t] || []), ...places] }), {});
@@ -79,7 +80,7 @@ const entry = (type, title, sub, route, names, body, extra) => ({
   titleWords: split(title), nameWords: split(names), bodyWords: new Set(split(body)), ...extra,
 });
 
-const textsOf = (e) => e.sections.flatMap(({ content }) => (typeof content === 'string' ? [content] : Object.values(content || {})));
+const textsOf = (e) => (e.kind === 'story' ? e.scenes.flatMap((x) => [x.title, ...x.say, ...(x.then || []), x.under?.[1] || '']) : e.sections.flatMap(({ content }) => (typeof content === 'string' ? [content] : Object.values(content || {}))));
 
 let built = null;
 const index = () => {

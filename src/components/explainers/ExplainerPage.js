@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { Suspense, useState, useEffect, useCallback } from 'react';
 import styled, { ThemeProvider } from 'styled-components';
 import { useParams, Navigate } from 'react-router-dom';
 import { getBySlug, explainerCategory } from '../../explainers/index';
@@ -13,6 +13,8 @@ import LinkPreview from './LinkPreview';
 import WhereNext from './WhereNext';
 import SectionRenderer, { sectionLinks } from './SectionRenderer';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
+
+const StoryPage = React.lazy(() => import('./story/StoryPage'));
 
 const Layout = styled(Wrap)`
   padding-block: clamp(32px, 4vw, 64px);
@@ -128,6 +130,15 @@ const ExplainerPage = () => {
   if (!explainer) return <Navigate to="/" replace />;
 
   const cat = explainerCategory(explainer);
+  if (explainer.kind === 'story') {
+    return (
+      <ThemeProvider theme={(t) => ({ ...t, accent: chapter(explainer.category, t).spot })}>
+        <Suspense fallback={<div style={{ minHeight: '100vh' }} />}><StoryPage story={explainer} topic={cat} /></Suspense>
+        <Layout><WhereNext explainer={explainer} /></Layout>
+      </ThemeProvider>
+    );
+  }
+
   const first = helpsToKnow(explainer);
 
   return (

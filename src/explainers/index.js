@@ -66,6 +66,10 @@ import slowDown from './posts/slowDown';
 import lostUpdate from './posts/lostUpdate';
 import slowFew from './posts/slowFew';
 import { GUIDES } from './guides';
+import focusTimers from './stories/focusTimers';
+
+// A story is read once, from top to bottom, with the pieces in it.
+const storyWords = (s) => [...s.opening, ...s.scenes.flatMap((x) => [x.title, ...x.say, ...(x.then || []), ...(x.under || [])])].join(' ');
 
 // Minutes to read a piece at its longest single depth. Nobody reads all three
 // at once, so they are not added up.
@@ -143,7 +147,7 @@ const allExplainers = [
   greatDecoupling,
 ]
   .map((e) => ({ ...e, readingTime: readingTimeOf(e) }))
-  .concat(GUIDES)
+  .concat(GUIDES, { ...focusTimers, readingTime: estimateReadingTime(storyWords(focusTimers)) + 4 })
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;
@@ -155,6 +159,7 @@ export const getByCategory = (categoryId) =>
 export const groupPieces = (pieces) => {
   const of = (kind) => pieces.filter((e) => e.kind === kind);
   const groups = [
+    { title: 'A story to walk through', pieces: of('story') },
     { title: 'Full guides', pieces: of('guide') },
     { title: of('paper').length ? 'Ideas' : 'Short pieces', pieces: of(undefined) },
     { title: 'Papers and write-ups', pieces: of('paper') },
