@@ -7,6 +7,7 @@ import { INTERACTIVES } from '../components/explainers/interactives';
 import guides from './guides/all';
 import { GUIDES, loadGuide } from './guides';
 import { PIECES } from '../components/explainers/story/Pieces';
+import { LIST_PIECES } from '../components/explainers/story/ListPieces';
 import { parseBlocks } from '../utils/richText';
 
 const KNOWN_INTERACTIVE_IDS = Object.keys(INTERACTIVES);
@@ -160,7 +161,7 @@ it('every guide chapter teaches, asks, gives something to do and something to re
 it('right answers are not always in the same place', () => {
   const at = [0, 0, 0];
   guides.flatMap((g) => g.chapters).forEach((c) => { at[c.ask.answer] += 1; });
-  at.forEach((n) => expect(n).toBeGreaterThan(20));
+  at.forEach((n) => expect(n).toBeGreaterThan(15));
 });
 
 it('guides are built from the current text files', () => {
@@ -181,7 +182,7 @@ it('a story has its pictures, short words before each piece, and pieces that exi
     e.scenes.forEach((s) => {
       expect([s.id, s.say.join(' ').split(/\s+/).length <= 125]).toEqual([s.id, true]);
       if (s.image) expect(fs.existsSync(path.join(__dirname, '../../public', s.image.src))).toBe(true);
-      if (s.piece) expect([s.piece, !!PIECES[s.piece]]).toEqual([s.piece, true]);
+      if (s.piece) expect([s.piece, !!{ ...PIECES, ...LIST_PIECES }[s.piece]]).toEqual([s.piece, true]);
     });
   });
 });

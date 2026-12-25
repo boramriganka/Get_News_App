@@ -497,92 +497,6 @@ export const GUIDES = [
     "sections": []
   },
   {
-    "slug": "build-a-shared-document-editor",
-    "title": "How to Build a Shared Document Editor",
-    "promise": "Many people, one text, a network that delays and drops things. The whole design, one decision at a time.",
-    "category": "apps",
-    "chapterCount": 10,
-    "chapterList": [
-      {
-        "id": "what-it-has-to-do",
-        "title": "What it has to do",
-        "ask": "Somebody opens the same document in two tabs. How should the system treat that?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "what-to-send",
-        "title": "What to send",
-        "ask": "You type one letter in a 200-page document. What goes over the wire?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "who-is-in-charge",
-        "title": "Who is in charge",
-        "ask": "Browsers could send changes directly to each other. Why use a server?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "nobody-waits-for-a-turn",
-        "title": "Nobody waits for a turn",
-        "ask": "You lock a paragraph while somebody types in it. What is the drawback?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "making-late-changes-fit",
-        "title": "Making late changes fit",
-        "ask": "The text is ABCDE. Asha deletes the letter at position 3. At the same moment, Ravi deletes the one at position 1. Asha's change is applied first. What should happen to Ravi's?",
-        "names": "",
-        "labs": [
-          "MergeLab"
-        ]
-      },
-      {
-        "id": "one-letter-in-the-post-at-a-time",
-        "title": "One letter in the post at a time",
-        "ask": "You type quickly. When should your changes be sent?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "the-list-that-remembers-everything",
-        "title": "The list that remembers everything",
-        "ask": "Where does the server keep the document?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "undo-that-is-yours-alone",
-        "title": "Undo that is yours alone",
-        "ask": "You type a word. Then Asha types a sentence. You press undo. What should go?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "a-connection-that-fails-politely",
-        "title": "A connection that fails politely",
-        "ask": "The WebSocket drops for ten seconds. What does it do about what was sent in the meantime?",
-        "names": "",
-        "labs": []
-      },
-      {
-        "id": "how-the-parts-fit-together",
-        "title": "How the parts fit together",
-        "ask": "The part that draws the text, and the part that talks to the server. Which one should know about the other?",
-        "names": "contenteditable",
-        "labs": []
-      }
-    ],
-    "readingTime": 16,
-    "kind": "guide",
-    "publishedAt": "2026-12-24",
-    "featured": false,
-    "sections": []
-  },
-  {
     "slug": "build-a-drawing-tool",
     "title": "How to Build a Drawing Tool",
     "promise": "A canvas like Figma or Excalidraw: ten thousand shapes, sixty pictures a second, and an undo that never surprises anybody.",
@@ -972,7 +886,6 @@ export const loadGuide = {
   'the-event-loop-and-the-waiting': () => import(/* webpackChunkName: "guide-nodeLoop" */ './nodeLoop'),
   'bytes-streams-and-the-network': () => import(/* webpackChunkName: "guide-nodeBytes" */ './nodeBytes'),
   'running-node-for-real': () => import(/* webpackChunkName: "guide-nodeReal" */ './nodeReal'),
-  'build-a-shared-document-editor': () => import(/* webpackChunkName: "guide-appEditor" */ './appEditor'),
   'build-a-drawing-tool': () => import(/* webpackChunkName: "guide-appDrawing" */ './appDrawing'),
   'build-a-news-feed': () => import(/* webpackChunkName: "guide-appFeed" */ './appFeed'),
   'build-a-wall-of-pictures': () => import(/* webpackChunkName: "guide-appWall" */ './appWall'),

@@ -67,6 +67,7 @@ import lostUpdate from './posts/lostUpdate';
 import slowFew from './posts/slowFew';
 import { GUIDES } from './guides';
 import focusTimers from './stories/focusTimers';
+import guestList from './stories/guestList';
 
 // A story is read once, from top to bottom, with the pieces in it.
 const storyWords = (s) => [...s.opening, ...s.scenes.flatMap((x) => [x.title, ...x.say, ...(x.then || []), ...(x.under || [])])].join(' ');
@@ -147,7 +148,7 @@ const allExplainers = [
   greatDecoupling,
 ]
   .map((e) => ({ ...e, readingTime: readingTimeOf(e) }))
-  .concat(GUIDES, { ...focusTimers, readingTime: estimateReadingTime(storyWords(focusTimers)) + 4 })
+  .concat(GUIDES, [focusTimers, guestList].map((s) => ({ ...s, readingTime: estimateReadingTime(storyWords(s)) + 4 })))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;

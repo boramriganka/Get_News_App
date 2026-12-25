@@ -31,7 +31,9 @@ the originals stay.
 
 A story (`kind: 'story'`, in `src/explainers/stories/`) is a page of its own:
 scenes with at most about a hundred words before something to touch or look at,
-and the engineering folded underneath. Everything told in it has to have happened.
+and the engineering folded underneath. What it tells about real work has to have happened. A
+made-up example is fine if its people are plainly made up and what runs on the
+page is real (`guestList.js` and its `sync.js`).
 Where a piece can run the real code, it does: `stories/engine` holds files taken
 unchanged from Dear Memory.
 

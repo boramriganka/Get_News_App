@@ -8,11 +8,14 @@ import { Btn, Row } from '../interactives/kit';
 import { Inline } from '../SectionRenderer';
 import Companion from './Companion';
 import Ink from './Ink';
+import { LIST_PIECES } from './ListPieces';
 import { PIECES } from './Pieces';
 
-const Hero = styled(Wrap)`
-  min-height: calc(100vh - 57px);
-  padding-block: 28px 130px;
+const ALL = { ...PIECES, ...LIST_PIECES };
+
+const Hero = styled(Wrap).withConfig({ shouldForwardProp: (p) => !p.startsWith('$') })`
+  min-height: ${({ $short }) => ($short ? '0' : 'calc(100vh - 57px)')};
+  padding-block: 28px ${({ $short }) => ($short ? 'clamp(28px, 4vw, 60px)' : '130px')};
   display: flex;
   flex-direction: column;
 
@@ -92,8 +95,8 @@ const Under = styled.details`
   p + p { margin-top: 0.8em; }
 `;
 
-const Yours = styled(Scene)`
-  padding-bottom: 190px;
+const Yours = styled(Scene).withConfig({ shouldForwardProp: (p) => !p.startsWith('$') })`
+  padding-bottom: ${({ $short }) => ($short ? '80px' : '190px')};
   figure { margin: 34px 0; }
 `;
 
@@ -169,23 +172,34 @@ const Ending = ({ ending, start }) => {
 
 const StoryPage = ({ story, topic }) => {
   const theme = useContext(ThemeContext);
+  const list = story.look === 'list';
+  const Last = ALL[story.ending.piece];
   const [start] = useState(() => Date.now());
   const from = useRef(null);
   const to = useRef(null);
 
   return (
     <article ref={from}>
-      <Hero as="header">
+      <Hero as="header" $short={list}>
         <nav aria-label="You are here">
           <TextLink to="/">Explainers</TextLink><span aria-hidden="true">/</span><TextLink to={`/topic/${topic.id}`}>{topic.short}</TextLink>
         </nav>
-        <Countdown />
-        <h1>{story.title}</h1>
+        {list ? (
+          <>
+            <h1 style={{ marginTop: 'clamp(40px, 9vw, 150px)', fontSize: 'clamp(56px, 13vw, 220px)', lineHeight: 0.86, letterSpacing: '-0.055em' }}>{story.title}</h1>
+            <Words style={{ marginTop: 'clamp(22px, 3vw, 48px)' }}><p>{story.promise}</p></Words>
+          </>
+        ) : (
+          <>
+            <Countdown />
+            <h1>{story.title}</h1>
+          </>
+        )}
       </Hero>
       <Wrap>
         <Scene aria-label="How it began" style={{ paddingTop: 0 }}><Say>{story.opening}</Say></Scene>
         {story.scenes.map((s) => {
-          const Piece = PIECES[s.piece];
+          const Piece = ALL[s.piece];
           return (
             <Scene key={s.id} id={s.id} aria-labelledby={`${s.id}-t`}>
               <h2 id={`${s.id}-t`}>{s.title}</h2>
@@ -203,12 +217,18 @@ const StoryPage = ({ story, topic }) => {
             </Scene>
           );
         })}
-        <Yours id="yours" aria-labelledby="yours-t">
+        <Yours id="yours" $short={list} aria-labelledby="yours-t">
           <h2 id="yours-t" ref={to}>{story.ending.title}</h2>
-          <Ending ending={story.ending} start={start} />
+          {Last ? (
+            <>
+              <Say>{story.ending.say}</Say>
+              <ThemeProvider theme={benchTheme}><Bench><div><Last /></div></Bench></ThemeProvider>
+              <Say>{[story.ending.then]}</Say>
+            </>
+          ) : <Ending ending={story.ending} start={start} />}
         </Yours>
       </Wrap>
-      <Companion from={from} to={to} ink={theme.text} />
+      {!list && <Companion from={from} to={to} ink={theme.text} />}
     </article>
   );
 };
