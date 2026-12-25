@@ -398,7 +398,7 @@ const Lines = styled.ol`
   list-style: none;
   font: 450 16px/1.4 var(--font-sans);
   li { display: grid; grid-template-columns: 34px 62px minmax(0, 1fr); gap: 8px; padding: 9px 0; border-top: 1px solid ${({ theme }) => theme.border}; }
-  li[data-off='true'] { opacity: 0.4; }
+  li[data-off='true'] { opacity: 0.7; text-decoration: line-through; text-decoration-thickness: 1px; }
 `;
 
 const Page = styled.pre`
