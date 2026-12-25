@@ -141,9 +141,8 @@ const TopicList = styled.ul`
 `;
 
 const summary = (id) => {
-  const pieces = getByCategory(id);
-  const guides = pieces.filter((e) => e.kind === 'guide').length;
-  return `${pieces.length} pieces${guides ? `, ${guides} full ${guides === 1 ? 'guide' : 'guides'}` : ''}`;
+  const n = getByCategory(id).length;
+  return `${n} ${n === 1 ? 'piece' : 'pieces'}`;
 };
 
 const MenuList = styled.nav`

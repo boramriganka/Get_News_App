@@ -65,7 +65,6 @@ import halfACharacter from './posts/halfACharacter';
 import slowDown from './posts/slowDown';
 import lostUpdate from './posts/lostUpdate';
 import slowFew from './posts/slowFew';
-import { GUIDES } from './guides';
 import focusTimers from './stories/focusTimers';
 
 // A story is read once, from top to bottom, with the pieces in it.
@@ -147,7 +146,7 @@ const allExplainers = [
   greatDecoupling,
 ]
   .map((e) => ({ ...e, readingTime: readingTimeOf(e) }))
-  .concat(GUIDES, { ...focusTimers, readingTime: estimateReadingTime(storyWords(focusTimers)) + 4 })
+  .concat({ ...focusTimers, readingTime: estimateReadingTime(storyWords(focusTimers)) + 4 })
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;
@@ -155,12 +154,11 @@ export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) ||
 export const getByCategory = (categoryId) =>
   allExplainers.filter((e) => e.category === categoryId);
 
-// Within a topic, full guides come first and other people's papers last.
+// Within a topic, stories come first and other people's papers last.
 export const groupPieces = (pieces) => {
   const of = (kind) => pieces.filter((e) => e.kind === kind);
   const groups = [
     { title: 'A story to walk through', pieces: of('story') },
-    { title: 'Full guides', pieces: of('guide') },
     { title: of('paper').length ? 'Ideas' : 'Short pieces', pieces: of(undefined) },
     { title: 'Papers and write-ups', pieces: of('paper') },
   ].filter((g) => g.pieces.length);

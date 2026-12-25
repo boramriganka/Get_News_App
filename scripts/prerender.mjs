@@ -68,7 +68,6 @@ const {
   caption,
   START_HERE,
   getBySlug,
-  guides,
   QUESTIONS,
   helpsToKnow,
   nextIn,
@@ -257,14 +256,6 @@ ${NAV}
     <ul>${QUESTIONS.map(([q, to]) => `<li><a href="${a(to)}">${e(q)}</a></li>`).join('')}</ul>
   </section>
 
-  <section aria-labelledby="guides-heading">
-    <h2 id="guides-heading">${e(HOME_COPY.guidesTitle)}</h2>
-    <p>${e(HOME_COPY.guidesLead)}</p>
-    <ul>${allExplainers.filter((exp) => exp.kind === 'guide').map((g) => `
-      <li><h3><a href="/explained/${g.slug}">${e(g.title)}</a></h3><p>${e(g.promise)}</p><small>${g.chapterCount} chapters</small></li>`).join('')}
-    </ul>
-  </section>
-
   <section aria-labelledby="model-heading">
     <h2 id="model-heading">The event loop, at three depths</h2>${model}
     <p><a href="/explained/javascript-event-loop">Read the whole piece on the event loop</a></p>
@@ -343,19 +334,6 @@ ${FOOTER}`;
     return html;
   };
 
-  /** A guide: every chapter in full, answers folded, a contents list first. */
-  const renderGuide = ({ chapters }) => {
-    const text = (t) => inline(parseBlocks(t)[0].parts);
-    return `<nav aria-label="Chapters"><h2>Chapters</h2><ol>${chapters.map((c) => `<li><a href="#${c.id}">${e(c.title)}</a></li>`).join('')}</ol></nav>
-    ${chapters.map((c) => `<section id="${c.id}"><h2>${e(c.title)}</h2>
-      ${c.ask ? `<p><strong>${text(c.ask.q)}</strong></p><details><summary>Answer</summary><p>${text(c.ask.options[c.ask.answer])}. ${text(c.ask.why)}</p></details>` : ''}
-      ${rich(c.body)}
-      ${c.trap ? `<h3>Where people slip</h3>${rich(c.trap)}` : ''}
-      ${c.interview ? `<details><summary>If you are asked this in an interview</summary>${rich(c.interview)}</details>` : ''}
-    </section>`).join('\n    ')}
-    <h2>From memory</h2><dl>${chapters.flatMap((c) => c.cards).map(([q, answer]) => `<dt>${text(q)}</dt><dd>${text(answer)}</dd>`).join('')}</dl>`;
-  };
-
   /** A story: every scene in words, with its pictures, the engineering folded. */
   const renderStory = (s) => {
     const words = (list) => (list || []).map((t) => `<p>${inline(parseBlocks(t)[0].parts)}</p>`).join('');
@@ -366,7 +344,7 @@ ${FOOTER}`;
 
   for (const explainer of allExplainers) {
     const cat = CATEGORIES.find((c) => c.id === explainer.category);
-    const sections = explainer.kind === 'story' ? renderStory(explainer) : explainer.kind === 'guide' ? renderGuide(guides.find((g) => g.slug === explainer.slug)) : explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
+    const sections = explainer.kind === 'story' ? renderStory(explainer) : explainer.sections.map((s) => renderSection(s, labelsFor(explainer))).filter(Boolean).join('\n    ');
     const pubDate = new Date(explainer.publishedAt + 'T00:00:00').toLocaleDateString(
       'en-US',
       { year: 'numeric', month: 'long', day: 'numeric' },

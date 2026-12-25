@@ -112,7 +112,7 @@ const Start = styled.div`
 `;
 
 const GROUP_META = {
-  explainer: { label: 'Explainers and chapters' },
+  explainer: { label: 'Explainers' },
   blog: { label: 'Blog posts', seeAll: '/blog' },
   news: { label: 'In the news', seeAll: '/news/search' },
 };

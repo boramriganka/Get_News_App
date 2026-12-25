@@ -19,10 +19,9 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "prebuild": "node scripts/generate-rss.mjs && node scripts/build-guides.mjs",
+    "prebuild": "node scripts/generate-rss.mjs",
     "build": "react-scripts build",
     "postbuild": "node scripts/prerender.mjs",
-    "build:guides": "node scripts/build-guides.mjs",
     "build:rss": "node scripts/generate-rss.mjs",
     "test": "react-scripts test",
     "eject": "react-scripts eject",

@@ -8,7 +8,6 @@ import DepthControl from '../ui/DepthControl';
 import { useDepth } from '../../hooks/useDepth';
 import { helpsToKnow } from '../../explainers/discover';
 import { rememberPiece } from '../../hooks/useRecent';
-import GuidePage from './guide/GuidePage';
 import LinkPreview from './LinkPreview';
 import WhereNext from './WhereNext';
 import SectionRenderer, { sectionLinks } from './SectionRenderer';
@@ -65,8 +64,8 @@ const Details = styled.dl`
 `;
 
 // The reading switch stays under the header while you read.
-const ModeBar = styled.div.withConfig({ shouldForwardProp: (p) => p !== '$still' })`
-  position: ${({ $still }) => ($still ? 'static' : 'sticky')};
+const ModeBar = styled.div`
+  position: sticky;
   top: 57px;
   z-index: 20;
   display: flex;
@@ -174,12 +173,6 @@ const ExplainerPage = () => {
                   <dd>{first.map((x) => <LinkPreview key={x.slug} to={`/explained/${x.slug}`}>{x.title}</LinkPreview>)}</dd>
                 </div>
               )}
-              {explainer.kind === 'guide' ? (
-                <div>
-                  <dt>Contents</dt>
-                  <dd>{explainer.chapterCount} chapters, each with something to do</dd>
-                </div>
-              ) : (
               <div>
                 <dt>Contents</dt>
                 <dd>
@@ -188,17 +181,14 @@ const ExplainerPage = () => {
                   ))}
                 </dd>
               </div>
-              )}
             </Details>
           </Intro>
 
-          <ModeBar $still={explainer.kind === 'guide'}>
+          <ModeBar>
             <DepthControl depth={mode} onChange={setMode} />
           </ModeBar>
 
-          {explainer.kind === 'guide'
-            ? <GuidePage slug={explainer.slug} mode={mode} />
-            : <SectionRenderer explainer={explainer} mode={mode} />}
+          <SectionRenderer explainer={explainer} mode={mode} />
         </article>
 
         <WhereNext explainer={explainer} />
