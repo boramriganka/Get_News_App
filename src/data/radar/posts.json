@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-12-26T17:59:43.973Z",
+  "updatedAt": "2026-12-26T18:18:17.216Z",
   "items": [
+    {
+      "id": "post_d24e5e37397e",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-26",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Happy Eyeballs v3 in Firefox",
+          "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+          "source": "Hacker News"
+        },
+        {
+          "title": "End of an Era",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "url": "https://news.ycombinator.com/item?id=51053147",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 1 source in the last 24 hours. The strongest activity sits on the LLMs, Browser internals beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Evil Attractor States in LLMs — 1 source, importance 0.63, on the LLMs beat.",
+            "Abandonment of safe medical advice by LLMs under patient resistance — 1 source, importance 0.62, on the LLMs beat.",
+            "Happy Eyeballs v3 in Firefox — 1 source, importance 0.58, on the Browser internals beat.",
+            "End of an Era — 1 source, importance 0.35, on the engineering beat.",
+            "Ask HN: What fiction books have you been reading in 2026? — 1 source, importance 0.34, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Evil Attractor States in LLMs",
+              "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+              "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Happy Eyeballs v3 in Firefox",
+              "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+              "source": "Hacker News"
+            },
+            {
+              "title": "End of an Era",
+              "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Ask HN: What fiction books have you been reading in 2026?",
+              "url": "https://news.ycombinator.com/item?id=51053147",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+              "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-26",
+      "createdAt": "2026-12-26T18:18:17.214Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"medical\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_92d63b45c86a",
       "type": "signal",
@@ -7199,120 +7312,6 @@
       "clusterId": "clu_892063dbf8ab",
       "createdAt": "2026-12-17T19:41:02.724Z",
       "publishedAt": "2026-12-17T19:41:02.725Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_abfeeafab1d7",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-12-17",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-          "url": "https://arxiv.org/abs/2612.27211v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-          "url": "https://arxiv.org/abs/2612.27189v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-          "url": "https://arxiv.org/abs/2612.27167v1",
-          "source": "arXiv AI"
-        },
-        {
-          "title": "Node.js 2026-12-17 Node.js v26.15.1 Lithium (LTS) Release",
-          "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
-          "source": "Node.js releases"
-        },
-        {
-          "title": "Agent Plugins 1.1 brings portable hooks to agents",
-          "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Gemini Decision 2 now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents",
-        "llm",
-        "javascript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 43 signals from 4 sources in the last 24 hours. The strongest activity sits on the AI papers, LLMs, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design — 1 source, importance 0.9, on the AI papers, AI agents beat.",
-            "Conformal Prediction Under Calibration Data Leakage in Language Models — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Object-side Representation Engineering: Social Representations and their Function in Large Language Models — 1 source, importance 0.9, on the AI papers, LLMs beat.",
-            "Node.js 2026-12-17 Node.js v26.15.1 Lithium (LTS) Release — 1 source, importance 0.76, on the JavaScript beat.",
-            "Agent Plugins 1.1 brings portable hooks to agents — 1 source, importance 0.74, on the AI agents beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-              "url": "https://arxiv.org/abs/2612.27211v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-              "url": "https://arxiv.org/abs/2612.27189v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-              "url": "https://arxiv.org/abs/2612.27167v1",
-              "source": "arXiv AI"
-            },
-            {
-              "title": "Node.js 2026-12-17 Node.js v26.15.1 Lithium (LTS) Release",
-              "url": "https://github.com/nodejs/node/releases/tag/v26.15.1",
-              "source": "Node.js releases"
-            },
-            {
-              "title": "Agent Plugins 1.1 brings portable hooks to agents",
-              "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Gemini Decision 2 now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-12-17",
-      "createdAt": "2026-12-17T18:36:13.896Z",
-      "publishedAt": "2026-12-17T18:36:13.897Z",
       "autoPublished": true
     }
   ]
