@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026-12-27T08:41:26.145Z",
+  "updatedAt": "2026-12-27T16:01:15.321Z",
   "items": [
+    {
+      "id": "post_2dc6a035de65",
+      "type": "signal",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "dek": "Signal note · 1 source · importance 0.6 · generated draft",
+      "sources": [
+        {
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Dedicated Cryptanalysis Safeguards for Gemini”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (34 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Dedicated Cryptanalysis Safeguards for Gemini",
+              "url": "https://news.ycombinator.com/item?id=51074534",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_75e752beeca2",
+      "createdAt": "2026-12-27T16:01:15.320Z",
+      "publishedAt": "2026-12-27T16:01:15.320Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_cbfbf279071d",
+      "type": "signal",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Happy Eyeballs v3 in Firefox",
+          "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Happy Eyeballs v3 in Firefox",
+          "url": "https://news.ycombinator.com/item?id=51058181",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Happy Eyeballs v3 in Firefox”. The radar grouped this as a single-source story from Hacker News on the Browser internals beat. It is drawing attention on Hacker News (149 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Engine-level changes alter the performance and compatibility ground truth under every frontend."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Verify against real devices or traces rather than assuming the engine change is invisible."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Happy Eyeballs v3 in Firefox",
+              "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Happy Eyeballs v3 in Firefox",
+              "url": "https://news.ycombinator.com/item?id=51058181",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_368ba86aa988",
+      "createdAt": "2026-12-27T16:01:15.320Z",
+      "publishedAt": "2026-12-27T16:01:15.321Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_690c0d439959",
+      "type": "signal",
+      "title": "Ask HN: What software is made by humans?",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: What software is made by humans?",
+          "url": "https://news.ycombinator.com/item?id=51073954",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: What software is made by humans?”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (39 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: What software is made by humans?",
+              "url": "https://news.ycombinator.com/item?id=51073954",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_def1ec33d71b",
+      "createdAt": "2026-12-27T16:01:15.316Z",
+      "publishedAt": "2026-12-27T16:01:15.317Z",
+      "autoPublished": true
+    },
     {
       "id": "post_36d910721c89",
       "type": "signal",
@@ -7157,168 +7333,6 @@
       "clusterId": "clu_b8f090237593",
       "createdAt": "2026-12-18T17:39:19.826Z",
       "publishedAt": "2026-12-18T17:39:19.827Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5b24be8513a2",
-      "type": "signal",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-          "url": "https://arxiv.org/abs/2612.29424v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-              "url": "https://arxiv.org/abs/2612.29424v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_925750a67f29",
-      "createdAt": "2026-12-18T11:12:02.199Z",
-      "publishedAt": "2026-12-18T11:12:02.199Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_35c586699a05",
-      "type": "signal",
-      "title": "Executable annotations of SAE features",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Executable annotations of SAE features",
-          "url": "https://arxiv.org/abs/2612.29416v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Executable annotations of SAE features”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Executable annotations of SAE features",
-              "url": "https://arxiv.org/abs/2612.29416v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_79e021b874c7",
-      "createdAt": "2026-12-18T11:12:02.199Z",
-      "publishedAt": "2026-12-18T11:12:02.199Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8857b634fbd6",
-      "type": "signal",
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-          "url": "https://arxiv.org/abs/2612.29447v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Self-Sparsifying Representations in Joint-Embedding Predictive Architectures”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-              "url": "https://arxiv.org/abs/2612.29447v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_ece5ba1cd218",
-      "createdAt": "2026-12-18T11:12:02.195Z",
-      "publishedAt": "2026-12-18T11:12:02.196Z",
       "autoPublished": true
     }
   ]
