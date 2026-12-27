@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-27T16:01:15.321Z",
+  "updatedAt": "2026-12-27T18:33:46.191Z",
   "items": [
+    {
+      "id": "post_e4cd71e65504",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-27",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Ask HN: What software is made by humans?",
+          "url": "https://news.ycombinator.com/item?id=51073954",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Auto Routing is now available on AI Gateway",
+          "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        },
+        {
+          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Rust's LLM policy doesn't work",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Stryker – What is mutation testing?",
+          "url": "https://stryker-mutator.io/docs",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Parrot – Find tests that pass without testing anything",
+          "url": "https://github.com/ghassan-gaidi/parrot",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents",
+        "ai-papers",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 32 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Ask HN: What software is made by humans? — 1 source, importance 0.79, on the LLMs, AI agents beat.",
+            "Auto Routing is now available on AI Gateway — 1 source, importance 0.72, on the AI papers beat.",
+            "Dedicated Cryptanalysis Safeguards for Gemini — 1 source, importance 0.6, on the LLMs beat.",
+            "Rust's LLM policy doesn't work — 1 source, importance 0.56, on the LLMs beat.",
+            "Stryker – What is mutation testing? — 1 source, importance 0.5, on the Developer productivity beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: What software is made by humans?",
+              "url": "https://news.ycombinator.com/item?id=51073954",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Auto Routing is now available on AI Gateway",
+              "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            },
+            {
+              "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Rust's LLM policy doesn't work",
+              "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Stryker – What is mutation testing?",
+              "url": "https://stryker-mutator.io/docs",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Parrot – Find tests that pass without testing anything",
+              "url": "https://github.com/ghassan-gaidi/parrot",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-27",
+      "createdAt": "2026-12-27T18:33:46.189Z",
+      "publishedAt": "2026-12-27T18:33:46.191Z",
+      "autoPublished": true
+    },
     {
       "id": "post_2dc6a035de65",
       "type": "signal",
@@ -7279,60 +7393,6 @@
       "clusterId": "clu_e625944ac13f",
       "createdAt": "2026-12-18T17:39:19.830Z",
       "publishedAt": "2026-12-18T17:39:19.831Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e93cefa9b510",
-      "type": "signal",
-      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-          "url": "https://arxiv.org/abs/2612.29411v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "performance"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “What Your Policy Cannot See: Robot Data Curation via Observability Estimation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-              "url": "https://arxiv.org/abs/2612.29411v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b8f090237593",
-      "createdAt": "2026-12-18T17:39:19.826Z",
-      "publishedAt": "2026-12-18T17:39:19.827Z",
       "autoPublished": true
     }
   ]
