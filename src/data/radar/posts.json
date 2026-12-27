@@ -1,6 +1,67 @@
 {
-  "updatedAt": "2026-12-27T18:33:46.191Z",
+  "updatedAt": "2026-12-27T20:34:23.898Z",
   "items": [
+    {
+      "id": "post_1dbe1e9a34ed",
+      "type": "signal",
+      "title": "Rust's LLM policy doesn't work",
+      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
+      "sources": [
+        {
+          "title": "Rust's LLM policy doesn't work",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Rust's LLM policy doesn't work",
+          "url": "https://news.ycombinator.com/item?id=51074176",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Rust's LLM policy doesn't work”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (6 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Rust's LLM policy doesn't work",
+              "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Rust's LLM policy doesn't work",
+              "url": "https://news.ycombinator.com/item?id=51074176",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_4ead04d66a3b",
+      "createdAt": "2026-12-27T20:34:23.896Z",
+      "publishedAt": "2026-12-27T20:34:23.897Z",
+      "autoPublished": true
+    },
     {
       "id": "post_e4cd71e65504",
       "type": "briefing",
@@ -7339,60 +7400,6 @@
       "clusterId": "clu_def9ca81e5ad",
       "createdAt": "2026-12-18T17:39:19.830Z",
       "publishedAt": "2026-12-18T17:39:19.830Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_26b8d06f6fc6",
-      "type": "signal",
-      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-          "url": "https://arxiv.org/abs/2612.29397v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
-              "url": "https://arxiv.org/abs/2612.29397v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_e625944ac13f",
-      "createdAt": "2026-12-18T17:39:19.830Z",
-      "publishedAt": "2026-12-18T17:39:19.831Z",
       "autoPublished": true
     }
   ]
