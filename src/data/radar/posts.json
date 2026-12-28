@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-12-28T18:54:27.695Z",
+  "updatedAt": "2026-12-28T23:29:32.985Z",
   "items": [
+    {
+      "id": "post_f1af7ef13d5f",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-28",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Show HN: Multiplayer ADE for Teams Alignment",
+          "url": "https://chord.xerus.ai/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "source": "Hacker News"
+        },
+        {
+          "title": "U.S. has launched military strike on Cuba",
+          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "dev-productivity",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 33 signals from 2 sources in the last 24 hours. The strongest activity sits on the AI agents, Developer productivity, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Anthropic engineer confirms putting a trojan in Claude Desktop — 1 source, importance 0.67, on the LLMs beat.",
+            "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack — 1 source, importance 0.64, on the Developer productivity beat.",
+            "FastAPI now supports MCP (powered by FastMCP) — 1 source, importance 0.62, on the AI agents beat.",
+            "Show HN: Multiplayer ADE for Teams Alignment — 1 source, importance 0.58, on the AI agents beat.",
+            "Anthropic is stealing researchers' work and banning their accounts? — 1 source, importance 0.36, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+              "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+              "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "FastAPI now supports MCP (powered by FastMCP)",
+              "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: Multiplayer ADE for Teams Alignment",
+              "url": "https://chord.xerus.ai/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic is stealing researchers' work and banning their accounts?",
+              "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+              "source": "Hacker News"
+            },
+            {
+              "title": "U.S. has launched military strike on Cuba",
+              "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-28",
+      "createdAt": "2026-12-28T23:29:32.984Z",
+      "publishedAt": "2026-12-28T23:29:32.985Z",
+      "autoPublished": true
+    },
     {
       "id": "post_550190c20bad",
       "type": "signal",
@@ -7305,60 +7418,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_664d08215577",
-      "createdAt": "2026-12-19T01:11:45.788Z",
-      "publishedAt": "2026-12-19T01:11:45.788Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_727a5eb5b5d4",
-      "type": "signal",
-      "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
-          "url": "https://arxiv.org/abs/2612.27802v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
-              "url": "https://arxiv.org/abs/2612.27802v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4df0bcb08f90",
       "createdAt": "2026-12-19T01:11:45.788Z",
       "publishedAt": "2026-12-19T01:11:45.788Z",
       "autoPublished": true
