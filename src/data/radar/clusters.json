@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:02:30.561Z",
+  "updatedAt": "2026-12-28T06:58:52.832Z",
   "items": [
     {
       "id": "clu_bf6d74ded7b3",
@@ -77,7 +77,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T07:00:00.000Z",
       "latestAt": "2026-12-24T07:00:00.000Z"
     },
@@ -100,26 +100,6 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-24T05:12:18.000Z",
       "latestAt": "2026-12-24T05:12:18.000Z"
-    },
-    {
-      "id": "clu_80b9863d4e1e",
-      "title": "Vercel Drives are now accessible without a Sandbox",
-      "leadId": "sig_c1e453e57e1d",
-      "memberIds": [
-        "sig_c1e453e57e1d"
-      ],
-      "tags": [
-        "javascript",
-        "agents"
-      ],
-      "sources": [
-        "vercel-blog"
-      ],
-      "size": 1,
-      "importance": 0.93,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T20:52:00.000Z",
-      "latestAt": "2026-12-23T20:52:00.000Z"
     },
     {
       "id": "clu_cb2c300128ac",
@@ -301,7 +281,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T18:37:23.000Z",
       "latestAt": "2026-12-24T18:37:23.000Z"
     },
@@ -321,7 +301,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.89,
+      "novelty": 0.91,
       "firstSeenAt": "2026-12-24T18:33:29.000Z",
       "latestAt": "2026-12-24T18:33:29.000Z"
     },
@@ -426,26 +406,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-12-24T17:55:10.000Z",
       "latestAt": "2026-12-24T17:55:10.000Z"
-    },
-    {
-      "id": "clu_dd6bd76694bf",
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "leadId": "sig_565797c14a58",
-      "memberIds": [
-        "sig_565797c14a58"
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T18:59:57.000Z",
-      "latestAt": "2026-12-23T18:59:57.000Z"
     },
     {
       "id": "clu_def1ec33d71b",
@@ -656,7 +616,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-24T18:52:48.000Z",
       "latestAt": "2026-12-24T18:52:48.000Z"
     },
@@ -756,6 +716,25 @@
       "latestAt": "2026-12-24T17:48:26.000Z"
     },
     {
+      "id": "clu_bf6e8161d83c",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "leadId": "sig_5837efec41d7",
+      "memberIds": [
+        "sig_5837efec41d7"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.67,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-28T02:32:15Z",
+      "latestAt": "2026-12-28T02:32:15Z"
+    },
+    {
       "id": "clu_249a9a1bd87c",
       "title": "Inference Cooperative is AI under users' control",
       "leadId": "sig_b6e88a239882",
@@ -813,6 +792,25 @@
       "latestAt": "2026-12-24T06:01:58Z"
     },
     {
+      "id": "clu_492914394d9b",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "leadId": "sig_594b78570a58",
+      "memberIds": [
+        "sig_594b78570a58"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.64,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-27T23:05:55Z",
+      "latestAt": "2026-12-27T23:05:55Z"
+    },
+    {
       "id": "clu_8d81dc34df4f",
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "leadId": "sig_4c240012d94f",
@@ -846,7 +844,7 @@
       ],
       "size": 1,
       "importance": 0.64,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-23T23:51:07Z",
       "latestAt": "2026-12-23T23:51:07Z"
     },
@@ -889,23 +887,23 @@
       "latestAt": "2026-12-25T23:17:07Z"
     },
     {
-      "id": "clu_17cf1b1054bb",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "leadId": "sig_3ac06279d1ef",
+      "id": "clu_e058abfa8921",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "leadId": "sig_d8942b519024",
       "memberIds": [
-        "sig_3ac06279d1ef"
+        "sig_d8942b519024"
       ],
       "tags": [
-        "agents"
+        "llm"
       ],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.63,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-12-23T19:56:25Z",
-      "latestAt": "2026-12-23T19:56:25Z"
+      "importance": 0.61,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-27T22:55:25Z",
+      "latestAt": "2026-12-27T22:55:25Z"
     },
     {
       "id": "clu_479bea8ce752",
@@ -963,6 +961,25 @@
       "novelty": 0.69,
       "firstSeenAt": "2026-12-25T17:03:56Z",
       "latestAt": "2026-12-25T17:03:56Z"
+    },
+    {
+      "id": "clu_71a180184d91",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "leadId": "sig_ed2bbdf87589",
+      "memberIds": [
+        "sig_ed2bbdf87589"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.58,
+      "novelty": 0.78,
+      "firstSeenAt": "2026-12-28T03:23:34Z",
+      "latestAt": "2026-12-28T03:23:34Z"
     },
     {
       "id": "clu_368ba86aa988",
@@ -1072,9 +1089,26 @@
       ],
       "size": 1,
       "importance": 0.43,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T05:00:00.000Z",
       "latestAt": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "id": "clu_87880b54c44c",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "leadId": "sig_4d1fe06858b5",
+      "memberIds": [
+        "sig_4d1fe06858b5"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.36,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-27T15:02:38Z",
+      "latestAt": "2026-12-27T15:02:38Z"
     },
     {
       "id": "clu_88598eb20fd1",
@@ -1174,7 +1208,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.8,
+      "novelty": 0.89,
       "firstSeenAt": "2026-12-24T15:58:26Z",
       "latestAt": "2026-12-24T15:58:26Z"
     },
@@ -1191,7 +1225,7 @@
       ],
       "size": 1,
       "importance": 0.36,
-      "novelty": 0.89,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-24T11:33:09Z",
       "latestAt": "2026-12-24T11:33:09Z"
     },
@@ -1213,21 +1247,38 @@
       "latestAt": "2026-12-24T11:23:22Z"
     },
     {
-      "id": "clu_7620079247c0",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "leadId": "sig_026de195031c",
+      "id": "clu_7a57c55d95f7",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "leadId": "sig_e63f087357f1",
       "memberIds": [
-        "sig_026de195031c"
+        "sig_e63f087357f1"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T19:17:45Z",
-      "latestAt": "2026-12-23T19:17:45Z"
+      "importance": 0.35,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-27T16:51:00Z",
+      "latestAt": "2026-12-27T16:51:00Z"
+    },
+    {
+      "id": "clu_ce84f7a0b746",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "leadId": "sig_9544241178be",
+      "memberIds": [
+        "sig_9544241178be"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.35,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-27T11:10:56Z",
+      "latestAt": "2026-12-27T11:10:56Z"
     },
     {
       "id": "clu_8a4f5cd0aa91",
@@ -1276,7 +1327,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.77,
+      "novelty": 0.78,
       "firstSeenAt": "2026-12-25T19:53:20Z",
       "latestAt": "2026-12-25T19:53:20Z"
     },
@@ -1327,7 +1378,7 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.93,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-25T12:45:18Z",
       "latestAt": "2026-12-25T12:45:18Z"
     },
@@ -1395,16 +1446,16 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.88,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-23T23:53:32Z",
       "latestAt": "2026-12-23T23:53:32Z"
     },
     {
-      "id": "clu_87880b54c44c",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "leadId": "sig_4d1fe06858b5",
+      "id": "clu_2370b0637dd4",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "leadId": "sig_9622b49c6e40",
       "memberIds": [
-        "sig_4d1fe06858b5"
+        "sig_9622b49c6e40"
       ],
       "tags": [],
       "sources": [
@@ -1412,16 +1463,16 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-27T15:02:38Z",
-      "latestAt": "2026-12-27T15:02:38Z"
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-28T00:56:44Z",
+      "latestAt": "2026-12-28T00:56:44Z"
     },
     {
-      "id": "clu_ce84f7a0b746",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "leadId": "sig_9544241178be",
+      "id": "clu_c6e5808e8ab9",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "leadId": "sig_3c93c85dd4f9",
       "memberIds": [
-        "sig_9544241178be"
+        "sig_3c93c85dd4f9"
       ],
       "tags": [],
       "sources": [
@@ -1430,8 +1481,25 @@
       "size": 1,
       "importance": 0.34,
       "novelty": 0.9,
-      "firstSeenAt": "2026-12-27T11:10:56Z",
-      "latestAt": "2026-12-27T11:10:56Z"
+      "firstSeenAt": "2026-12-27T13:45:12Z",
+      "latestAt": "2026-12-27T13:45:12Z"
+    },
+    {
+      "id": "clu_b391c6e47fb6",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "leadId": "sig_2439b5d51133",
+      "memberIds": [
+        "sig_2439b5d51133"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.34,
+      "novelty": 0.85,
+      "firstSeenAt": "2026-12-27T13:29:24Z",
+      "latestAt": "2026-12-27T13:29:24Z"
     },
     {
       "id": "clu_9ecb8f7a63ef",
@@ -1571,28 +1639,11 @@
       "latestAt": "2026-12-24T11:45:46Z"
     },
     {
-      "id": "clu_240ad43a070e",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "leadId": "sig_a2b4d40c2b16",
+      "id": "clu_234785d3eb85",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "leadId": "sig_9715a9f88bb0",
       "memberIds": [
-        "sig_a2b4d40c2b16"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.34,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T19:26:21Z",
-      "latestAt": "2026-12-23T19:26:21Z"
-    },
-    {
-      "id": "clu_7a57c55d95f7",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "leadId": "sig_e63f087357f1",
-      "memberIds": [
-        "sig_e63f087357f1"
+        "sig_9715a9f88bb0"
       ],
       "tags": [],
       "sources": [
@@ -1600,43 +1651,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.91,
-      "firstSeenAt": "2026-12-27T16:51:00Z",
-      "latestAt": "2026-12-27T16:51:00Z"
-    },
-    {
-      "id": "clu_c6e5808e8ab9",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "leadId": "sig_3c93c85dd4f9",
-      "memberIds": [
-        "sig_3c93c85dd4f9"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-12-27T13:45:12Z",
-      "latestAt": "2026-12-27T13:45:12Z"
-    },
-    {
-      "id": "clu_b391c6e47fb6",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "leadId": "sig_2439b5d51133",
-      "memberIds": [
-        "sig_2439b5d51133"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.85,
-      "firstSeenAt": "2026-12-27T13:29:24Z",
-      "latestAt": "2026-12-27T13:29:24Z"
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-27T15:05:27Z",
+      "latestAt": "2026-12-27T15:05:27Z"
     },
     {
       "id": "clu_bf86441ecb12",
@@ -1669,7 +1686,7 @@
       ],
       "size": 2,
       "importance": 0.33,
-      "novelty": 0.89,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-27T10:48:46Z",
       "latestAt": "2026-12-27T10:48:46Z"
     },
@@ -1942,7 +1959,7 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T17:05:01Z",
       "latestAt": "2026-12-24T17:05:01Z"
     },
@@ -2049,62 +2066,11 @@
       "latestAt": "2026-12-23T23:50:16Z"
     },
     {
-      "id": "clu_4ba4afa4cea8",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "leadId": "sig_b54de68aeb69",
+      "id": "clu_bd807417b7d4",
+      "title": "Writing Leads to Thinking",
+      "leadId": "sig_5885f4111c95",
       "memberIds": [
-        "sig_b54de68aeb69"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T21:18:15Z",
-      "latestAt": "2026-12-23T21:18:15Z"
-    },
-    {
-      "id": "clu_3895681f69bd",
-      "title": "Paged Out Issue #10 [pdf]",
-      "leadId": "sig_c6aedf67deb0",
-      "memberIds": [
-        "sig_c6aedf67deb0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T20:57:30Z",
-      "latestAt": "2026-12-23T20:57:30Z"
-    },
-    {
-      "id": "clu_1dedd66baedb",
-      "title": "Show HN: Say Sans – see how English sounds",
-      "leadId": "sig_0039b0956ac0",
-      "memberIds": [
-        "sig_0039b0956ac0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.33,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-23T20:34:29Z",
-      "latestAt": "2026-12-23T20:34:29Z"
-    },
-    {
-      "id": "clu_234785d3eb85",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
-      "leadId": "sig_9715a9f88bb0",
-      "memberIds": [
-        "sig_9715a9f88bb0"
+        "sig_5885f4111c95"
       ],
       "tags": [],
       "sources": [
@@ -2112,9 +2078,9 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.86,
-      "firstSeenAt": "2026-12-27T15:05:27Z",
-      "latestAt": "2026-12-27T15:05:27Z"
+      "novelty": 1,
+      "firstSeenAt": "2026-12-28T02:59:06Z",
+      "latestAt": "2026-12-28T02:59:06Z"
     },
     {
       "id": "clu_6210b872bdb7",
@@ -2440,6 +2406,23 @@
       "latestAt": "2026-12-25T02:49:27Z"
     },
     {
+      "id": "clu_5746066d8563",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "leadId": "sig_d5e4b015911d",
+      "memberIds": [
+        "sig_d5e4b015911d"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-25T02:05:02Z",
+      "latestAt": "2026-12-25T02:05:02Z"
+    },
+    {
       "id": "clu_e20925c1bdb9",
       "title": "I built a live commentator for my kids' table hockey game",
       "leadId": "sig_1eb7512eccc7",
@@ -2520,7 +2503,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T01:38:28Z",
       "latestAt": "2026-12-24T01:38:28Z"
     },
@@ -2542,55 +2525,73 @@
       "latestAt": "2026-12-23T23:10:10Z"
     },
     {
-      "id": "clu_9e2654bcd17a",
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "leadId": "sig_ecbb83b5e626",
+      "id": "clu_5ca3470ffb7d",
+      "title": "Ask HN: Christmas HN Edition?",
+      "leadId": "sig_577c38c99564",
       "memberIds": [
-        "sig_ecbb83b5e626"
+        "sig_577c38c99564",
+        "sig_aa21764f8b92"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
-      "size": 1,
-      "importance": 0.32,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-23T20:50:59Z",
-      "latestAt": "2026-12-23T20:50:59Z"
+      "size": 2,
+      "importance": 0.31,
+      "novelty": 0.67,
+      "firstSeenAt": "2026-12-25T16:21:43Z",
+      "latestAt": "2026-12-28T01:14:56Z"
     },
     {
-      "id": "clu_1bf4acff2489",
-      "title": "Ask HN: Books where one page holds what took you years to learn?",
-      "leadId": "sig_b25b0c7bdc80",
+      "id": "clu_833e70e0d1b7",
+      "title": "Why people don't use RSS readers",
+      "leadId": "sig_86423bdb1c5b",
       "memberIds": [
-        "sig_b25b0c7bdc80"
+        "sig_86423bdb1c5b"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-23T20:49:18Z",
-      "latestAt": "2026-12-23T20:49:18Z"
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-28T01:08:01Z",
+      "latestAt": "2026-12-28T01:08:01Z"
     },
     {
-      "id": "clu_c10475ade34b",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "leadId": "sig_d4358d66df50",
+      "id": "clu_b04ee3c51801",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "leadId": "sig_77eac869cb5d",
       "memberIds": [
-        "sig_d4358d66df50"
+        "sig_77eac869cb5d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T20:02:11Z",
-      "latestAt": "2026-12-23T20:02:11Z"
+      "importance": 0.31,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-28T00:46:43Z",
+      "latestAt": "2026-12-28T00:46:43Z"
+    },
+    {
+      "id": "clu_addb0a01f95f",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "leadId": "sig_3ad82c17e831",
+      "memberIds": [
+        "sig_3ad82c17e831"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-28T00:19:36Z",
+      "latestAt": "2026-12-28T00:19:36Z"
     },
     {
       "id": "clu_ef178d26322c",
@@ -2792,7 +2793,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.91,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-25T22:34:07Z",
       "latestAt": "2026-12-25T22:34:07Z"
     },
@@ -2829,23 +2830,6 @@
       "novelty": 0.86,
       "firstSeenAt": "2026-12-25T19:23:56Z",
       "latestAt": "2026-12-25T19:23:56Z"
-    },
-    {
-      "id": "clu_5ca3470ffb7d",
-      "title": "Ask HN: Christmas HN Edition?",
-      "leadId": "sig_577c38c99564",
-      "memberIds": [
-        "sig_577c38c99564"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.67,
-      "firstSeenAt": "2026-12-25T16:21:43Z",
-      "latestAt": "2026-12-25T16:21:43Z"
     },
     {
       "id": "clu_7279990861dc",
@@ -2962,7 +2946,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.86,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T12:27:54Z",
       "latestAt": "2026-12-24T12:27:54Z"
     },
@@ -2984,72 +2968,55 @@
       "latestAt": "2026-12-24T05:09:37Z"
     },
     {
-      "id": "clu_af3914ac5ca7",
-      "title": "The Tragedy of WebRTC",
-      "leadId": "sig_1f9520342a31",
+      "id": "clu_cca4cd3afa14",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "leadId": "sig_fbba19c6832d",
       "memberIds": [
-        "sig_1f9520342a31"
+        "sig_fbba19c6832d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T22:12:22Z",
-      "latestAt": "2026-12-23T22:12:22Z"
+      "importance": 0.3,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-28T03:45:35Z",
+      "latestAt": "2026-12-28T03:45:35Z"
     },
     {
-      "id": "clu_f9c59afd0b38",
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "leadId": "sig_0e1a9fcbfb14",
+      "id": "clu_ad748a98eaad",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "leadId": "sig_0c31ac91734c",
       "memberIds": [
-        "sig_0e1a9fcbfb14"
+        "sig_0c31ac91734c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T21:04:41Z",
-      "latestAt": "2026-12-23T21:04:41Z"
+      "importance": 0.3,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-28T01:49:16Z",
+      "latestAt": "2026-12-28T01:49:16Z"
     },
     {
-      "id": "clu_9c53e8141b80",
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "leadId": "sig_ca1f60f2fe74",
+      "id": "clu_fd496b2d9250",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "leadId": "sig_c32f2225fc4d",
       "memberIds": [
-        "sig_ca1f60f2fe74"
+        "sig_c32f2225fc4d"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T20:45:35Z",
-      "latestAt": "2026-12-23T20:45:35Z"
-    },
-    {
-      "id": "clu_81d33ec39ba4",
-      "title": "The Technobenedictine Way",
-      "leadId": "sig_80fad2774f5c",
-      "memberIds": [
-        "sig_80fad2774f5c"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T19:21:30Z",
-      "latestAt": "2026-12-23T19:21:30Z"
+      "importance": 0.3,
+      "novelty": 0.87,
+      "firstSeenAt": "2026-12-28T00:21:13Z",
+      "latestAt": "2026-12-28T00:21:13Z"
     },
     {
       "id": "clu_294d8267f398",
@@ -3235,7 +3202,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.83,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-26T06:32:15Z",
       "latestAt": "2026-12-26T06:32:15Z"
     },
@@ -3337,7 +3304,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.85,
+      "novelty": 0.89,
       "firstSeenAt": "2026-12-25T15:19:36Z",
       "latestAt": "2026-12-25T15:19:36Z"
     },
@@ -3354,7 +3321,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-12-25T12:03:11Z",
       "latestAt": "2026-12-25T12:03:11Z"
     },
@@ -3406,7 +3373,7 @@
       ],
       "size": 2,
       "importance": 0.3,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T05:23:39Z",
       "latestAt": "2026-12-24T12:47:51Z"
     },
@@ -3440,43 +3407,26 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.91,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T07:01:01Z",
       "latestAt": "2026-12-24T07:01:01Z"
     },
     {
-      "id": "clu_cac51f02f018",
-      "title": "Ono-Sendai Model 7",
-      "leadId": "sig_eff1e3cd2885",
+      "id": "clu_48276780157d",
+      "title": "My Little Software Factory",
+      "leadId": "sig_51d8bfedd670",
       "memberIds": [
-        "sig_eff1e3cd2885"
+        "sig_51d8bfedd670"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T23:06:06Z",
-      "latestAt": "2026-12-23T23:06:06Z"
-    },
-    {
-      "id": "clu_2487bfda6f1a",
-      "title": "Perplexity for Engineering",
-      "leadId": "sig_041cb7ac78ea",
-      "memberIds": [
-        "sig_041cb7ac78ea"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.3,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T20:41:53Z",
-      "latestAt": "2026-12-23T20:41:53Z"
+      "importance": 0.29,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-28T02:42:00Z",
+      "latestAt": "2026-12-28T02:42:00Z"
     },
     {
       "id": "clu_9a4c921dc63b",
@@ -3661,7 +3611,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.83,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-24T07:51:17Z",
       "latestAt": "2026-12-24T07:51:17Z"
     },
@@ -3678,9 +3628,26 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T00:09:53Z",
       "latestAt": "2026-12-24T00:09:53Z"
+    },
+    {
+      "id": "clu_9e93c8ac43f1",
+      "title": "FM Radio Cartridge for Game Boy",
+      "leadId": "sig_21c4d14e6093",
+      "memberIds": [
+        "sig_21c4d14e6093"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-28T04:39:26Z",
+      "latestAt": "2026-12-28T04:39:26Z"
     },
     {
       "id": "clu_38514e72c5ed",
@@ -3717,6 +3684,23 @@
       "latestAt": "2026-12-27T00:26:40Z"
     },
     {
+      "id": "clu_0f3b9a097500",
+      "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+      "leadId": "sig_a1a96e09ea05",
+      "memberIds": [
+        "sig_a1a96e09ea05"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.89,
+      "firstSeenAt": "2026-12-26T14:08:57Z",
+      "latestAt": "2026-12-26T14:08:57Z"
+    },
+    {
       "id": "clu_c6689672992b",
       "title": "Glibc cbrt is not monotonic",
       "leadId": "sig_ec3e9f9e102f",
@@ -3732,6 +3716,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-26T08:55:13Z",
       "latestAt": "2026-12-26T08:55:13Z"
+    },
+    {
+      "id": "clu_7466c7805d2e",
+      "title": "The Fate of Classics",
+      "leadId": "sig_fdf5acc4c287",
+      "memberIds": [
+        "sig_fdf5acc4c287"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-26T07:25:32Z",
+      "latestAt": "2026-12-26T07:25:32Z"
     },
     {
       "id": "clu_1d85dd04b975",
@@ -3831,7 +3832,7 @@
       ],
       "size": 1,
       "importance": 0.28,
-      "novelty": 0.89,
+      "novelty": 1,
       "firstSeenAt": "2026-12-24T12:00:17Z",
       "latestAt": "2026-12-24T12:00:17Z"
     },
@@ -3870,38 +3871,21 @@
       "latestAt": "2026-12-23T23:22:17Z"
     },
     {
-      "id": "clu_4b729126a71c",
-      "title": "Ironies of Automation [pdf]",
-      "leadId": "sig_89534d454640",
+      "id": "clu_3a040e3c850b",
+      "title": "How to make atomically precise materials",
+      "leadId": "sig_3c5999a1da63",
       "memberIds": [
-        "sig_89534d454640"
+        "sig_3c5999a1da63"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.28,
-      "novelty": 0.83,
-      "firstSeenAt": "2026-12-23T21:53:41Z",
-      "latestAt": "2026-12-23T21:53:41Z"
-    },
-    {
-      "id": "clu_f7bc2d6671ca",
-      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
-      "leadId": "sig_295ceaae4699",
-      "memberIds": [
-        "sig_295ceaae4699"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.28,
+      "importance": 0.27,
       "novelty": 1,
-      "firstSeenAt": "2026-12-23T19:02:35Z",
-      "latestAt": "2026-12-23T19:02:35Z"
+      "firstSeenAt": "2026-12-28T01:53:02Z",
+      "latestAt": "2026-12-28T01:53:02Z"
     },
     {
       "id": "clu_9309294dc2bd",
@@ -4018,7 +4002,7 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-12-25T12:30:48Z",
       "latestAt": "2026-12-25T12:30:48Z"
     },
@@ -4125,21 +4109,21 @@
       "latestAt": "2026-12-24T06:35:52Z"
     },
     {
-      "id": "clu_f69bed9cbefb",
-      "title": "Lost in the Labyrinth: A Collector's Guide to Ergodic Literature",
-      "leadId": "sig_283c7629aa06",
+      "id": "clu_52469d33a13e",
+      "title": "Do we need a cloud for small software?",
+      "leadId": "sig_5f788e69d234",
       "memberIds": [
-        "sig_283c7629aa06"
+        "sig_5f788e69d234"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.27,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-23T20:31:40Z",
-      "latestAt": "2026-12-23T20:31:40Z"
+      "importance": 0.26,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-12-28T04:52:40Z",
+      "latestAt": "2026-12-28T04:52:40Z"
     },
     {
       "id": "clu_3479c904cb8a",
@@ -4295,21 +4279,21 @@
       "latestAt": "2026-12-24T13:12:45Z"
     },
     {
-      "id": "clu_5d8df3ce6f65",
-      "title": "The Museum of Modern A.I. opens its doors",
-      "leadId": "sig_372776fc3feb",
+      "id": "clu_40ae2ad79e4e",
+      "title": "DotMatrix: A coding font struck dot by dot",
+      "leadId": "sig_0a6b6767cb4f",
       "memberIds": [
-        "sig_372776fc3feb"
+        "sig_0a6b6767cb4f"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.24,
+      "importance": 0.25,
       "novelty": 1,
-      "firstSeenAt": "2026-12-23T23:04:51Z",
-      "latestAt": "2026-12-23T23:04:51Z"
+      "firstSeenAt": "2026-12-24T12:51:29Z",
+      "latestAt": "2026-12-24T12:51:29Z"
     }
   ]
 }
