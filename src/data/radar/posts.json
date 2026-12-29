@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-29T18:44:34.554Z",
+  "updatedAt": "2026-12-29T20:56:26.070Z",
   "items": [
+    {
+      "id": "post_7c98aec30eb5",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-29",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "Hacker News"
+        },
+        {
+          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "url": "https://github.com/simeronAI/marlin",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "agents",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 33 signals from 2 sources in the last 24 hours. The strongest activity sits on the LLMs, Developer productivity, AI agents beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong — 1 source, importance 0.93, on the Developer productivity, AI agents beat.",
+            "Removing a fraud prevention test from Claude — 1 source, importance 0.67, on the LLMs beat.",
+            "Google says attacker copied Gemini 4 Hydrogen and Carbon code — 1 source, importance 0.66, on the LLMs beat.",
+            "Anthropic removes Claude feature that silently scanned your devices — 1 source, importance 0.65, on the LLMs beat.",
+            "I'm starting to feel like I need a lawyer present when talking to Claude — 1 source, importance 0.64, on the LLMs beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+              "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Removing a fraud prevention test from Claude",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic removes Claude feature that silently scanned your devices",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+              "source": "Hacker News"
+            },
+            {
+              "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+              "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+              "url": "https://github.com/simeronAI/marlin",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-29",
+      "createdAt": "2026-12-29T20:56:26.069Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "mentions \"fraud\" — claims like this need human verification"
+      ]
+    },
     {
       "id": "post_b1bce2afc4ff",
       "type": "signal",
@@ -7353,57 +7468,6 @@
       "generated": true,
       "generator": "template",
       "clusterId": "clu_dd6b3a8da256",
-      "createdAt": "2026-12-19T18:17:35.326Z",
-      "publishedAt": "2026-12-19T18:17:35.326Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_cab5223409dc",
-      "type": "signal",
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
-      "sources": [
-        {
-          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-          "url": "https://arxiv.org/abs/2612.29444v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-              "url": "https://arxiv.org/abs/2612.29444v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_031817ca36f9",
       "createdAt": "2026-12-19T18:17:35.326Z",
       "publishedAt": "2026-12-19T18:17:35.326Z",
       "autoPublished": true
