@@ -1,6 +1,189 @@
 {
-  "updatedAt": "2026-12-28T23:29:32.985Z",
+  "updatedAt": "2026-12-29T02:19:35.745Z",
   "items": [
+    {
+      "id": "post_ca1e6c9fcd3f",
+      "type": "signal",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "dek": "Signal note · 1 source · importance 0.59 · generated draft",
+      "sources": [
+        {
+          "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+          "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+          "url": "https://news.ycombinator.com/item?id=51093486",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (27 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+              "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+              "url": "https://news.ycombinator.com/item?id=51093486",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_0eef6ba98dd5",
+      "createdAt": "2026-12-29T02:19:35.745Z",
+      "publishedAt": "2026-12-29T02:19:35.745Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_d51052902f0f",
+      "type": "signal",
+      "title": "Inference Cooperative",
+      "dek": "Signal note · 1 source · importance 0.58 · generated draft",
+      "sources": [
+        {
+          "title": "Inference Cooperative",
+          "url": "https://inference.coop/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Inference Cooperative",
+          "url": "https://news.ycombinator.com/item?id=51096845",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Inference Cooperative”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (12 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Inference Cooperative",
+              "url": "https://inference.coop/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Inference Cooperative",
+              "url": "https://news.ycombinator.com/item?id=51096845",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_891e39d602f3",
+      "createdAt": "2026-12-29T02:19:35.745Z",
+      "publishedAt": "2026-12-29T02:19:35.745Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3e449202e810",
+      "type": "signal",
+      "title": "Check if Claude's trojan ran on your device",
+      "dek": "Signal note · 1 source · importance 0.66 · generated draft",
+      "sources": [
+        {
+          "title": "Check if Claude's trojan ran on your device",
+          "url": "https://github.com/LayoutXML/Umber-Finch-check",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Discussion: Check if Claude's trojan ran on your device",
+          "url": "https://news.ycombinator.com/item?id=51093851",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Check if Claude's trojan ran on your device”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (640 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Check if Claude's trojan ran on your device",
+              "url": "https://github.com/LayoutXML/Umber-Finch-check",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Discussion: Check if Claude's trojan ran on your device",
+              "url": "https://news.ycombinator.com/item?id=51093851",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_5e92d9128fe4",
+      "createdAt": "2026-12-29T02:19:35.741Z",
+      "publishedAt": "2026-12-29T02:19:35.742Z",
+      "autoPublished": true
+    },
     {
       "id": "post_f1af7ef13d5f",
       "type": "briefing",
@@ -7264,162 +7447,6 @@
       "clusterId": "clu_34bcbe5a2e42",
       "createdAt": "2026-12-19T07:46:27.910Z",
       "publishedAt": "2026-12-19T07:46:27.910Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_9ebf7bd628a9",
-      "type": "signal",
-      "title": "TypeScript vscode-typescript/v1.1.0",
-      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
-      "sources": [
-        {
-          "title": "TypeScript vscode-typescript/v1.1.0",
-          "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
-          "source": "TypeScript releases"
-        }
-      ],
-      "tags": [
-        "typescript"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "TypeScript releases published “TypeScript vscode-typescript/v1.1.0”. The radar grouped this as a single-source story from TypeScript releases on the TypeScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Compiler behavior changes can reclassify previously valid code, which shows up as CI noise first."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "TypeScript vscode-typescript/v1.1.0",
-              "url": "https://github.com/microsoft/TypeScript/releases/tag/vscode-typescript%2Fv1.1.0",
-              "source": "TypeScript releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_de859e060b16",
-      "createdAt": "2026-12-19T07:46:27.910Z",
-      "publishedAt": "2026-12-19T07:46:27.910Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_0811ff77fff1",
-      "type": "signal",
-      "title": "Vue v3.6.0-rc.20",
-      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
-      "sources": [
-        {
-          "title": "Vue v3.6.0-rc.20",
-          "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.20",
-          "source": "Vue releases"
-        }
-      ],
-      "tags": [
-        "vue"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vue releases published “Vue v3.6.0-rc.20”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vue v3.6.0-rc.20",
-              "url": "https://github.com/vuejs/core/releases/tag/v3.6.0-rc.20",
-              "source": "Vue releases"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_191c4ee98971",
-      "createdAt": "2026-12-19T07:46:27.905Z",
-      "publishedAt": "2026-12-19T07:46:27.908Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d13377272b40",
-      "type": "signal",
-      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
-          "url": "https://arxiv.org/abs/2612.27806v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
-              "url": "https://arxiv.org/abs/2612.27806v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_664d08215577",
-      "createdAt": "2026-12-19T01:11:45.788Z",
-      "publishedAt": "2026-12-19T01:11:45.788Z",
       "autoPublished": true
     }
   ]
