@@ -1,6 +1,176 @@
 {
-  "updatedAt": "2026-12-30T20:24:40.990Z",
+  "updatedAt": "2026-12-30T21:59:19.131Z",
   "items": [
+    {
+      "id": "post_c454bff0d9c0",
+      "type": "signal",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+          "url": "https://arxiv.org/abs/2612.47121v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+              "url": "https://arxiv.org/abs/2612.47121v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_f751ebe25db9",
+      "createdAt": "2026-12-30T21:59:19.131Z",
+      "publishedAt": "2026-12-30T21:59:19.131Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_3aa285494d98",
+      "type": "signal",
+      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+          "url": "https://arxiv.org/abs/2612.47113v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "performance"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems”. The radar grouped this as a single-source story from arXiv AI on the AI papers, Frontend performance beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Performance characteristics shift under teams silently — the metrics move before anyone changes code."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-run your Core Web Vitals or bundle budgets after adopting; do not trust the headline numbers."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+              "url": "https://arxiv.org/abs/2612.47113v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_1cbdba1e6e2d",
+      "createdAt": "2026-12-30T21:59:19.131Z",
+      "publishedAt": "2026-12-30T21:59:19.131Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4acc8df451ba",
+      "type": "signal",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "dek": "Signal note · 1 source · importance 0.93 · generated draft",
+      "sources": [
+        {
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+          "source": "GitHub Engineering"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "GitHub Engineering published “Coding agents, automation, and Git under the hood: Top blog posts of 2026”. The radar grouped this as a single-source story from GitHub Engineering on the Developer productivity, AI coding tools, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit.",
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+              "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+              "source": "GitHub Engineering"
+            }
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_df3e6b76ef15",
+      "createdAt": "2026-12-30T21:59:19.126Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"Coding agents, automation, and Git under the hood: Top blog posts of 2026\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_e6b4b0b27635",
       "type": "briefing",
@@ -7292,189 +7462,6 @@
       "clusterId": "clu_f9016537d77b",
       "createdAt": "2026-12-20T17:12:44.380Z",
       "publishedAt": "2026-12-20T17:12:44.381Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_317cb0441214",
-      "type": "signal",
-      "title": "Linux in the Land of LLMs [video]",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "Linux in the Land of LLMs [video]",
-          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Linux in the Land of LLMs [video]",
-          "url": "https://news.ycombinator.com/item?id=50966500",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Linux in the Land of LLMs [video]”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (58 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Linux in the Land of LLMs [video]",
-              "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Linux in the Land of LLMs [video]",
-              "url": "https://news.ycombinator.com/item?id=50966500",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_28a223952bf2",
-      "createdAt": "2026-12-20T12:02:18.671Z",
-      "publishedAt": "2026-12-20T12:02:18.671Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7672d612c915",
-      "type": "signal",
-      "title": "SSHush – a policy-aware SSH agent",
-      "dek": "Signal note · 1 source · importance 0.61 · generated draft",
-      "sources": [
-        {
-          "title": "SSHush – a policy-aware SSH agent",
-          "url": "https://sshu.sh/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: SSHush – a policy-aware SSH agent",
-          "url": "https://news.ycombinator.com/item?id=50970919",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “SSHush – a policy-aware SSH agent”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (60 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "SSHush – a policy-aware SSH agent",
-              "url": "https://sshu.sh/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: SSHush – a policy-aware SSH agent",
-              "url": "https://news.ycombinator.com/item?id=50970919",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_36466be82948",
-      "createdAt": "2026-12-20T12:02:18.670Z",
-      "publishedAt": "2026-12-20T12:02:18.670Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_71c7256616b7",
-      "type": "signal",
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-          "url": "https://github.com/emberian/swarmholler",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-          "url": "https://news.ycombinator.com/item?id=50954980",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Swarmholler: Search Anna's Archive and other book and paper catalogs offline”. The radar grouped this as a single-source story from Hacker News on the AI papers beat. It is drawing attention on Hacker News (328 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-              "url": "https://github.com/emberian/swarmholler",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-              "url": "https://news.ycombinator.com/item?id=50954980",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_fd8f3ebfc619",
-      "createdAt": "2026-12-20T12:02:18.666Z",
-      "publishedAt": "2026-12-20T12:02:18.667Z",
       "autoPublished": true
     }
   ]
