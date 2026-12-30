@@ -1,6 +1,124 @@
 {
-  "updatedAt": "2026-12-30T15:58:46.047Z",
+  "updatedAt": "2026-12-30T20:24:40.990Z",
   "items": [
+    {
+      "id": "post_e6b4b0b27635",
+      "type": "briefing",
+      "title": "Daily briefing — 2026-12-30",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+          "source": "GitHub Engineering"
+        },
+        {
+          "title": "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+          "source": "Node.js releases"
+        },
+        {
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "source": "Hacker News"
+        },
+        {
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Shrooms.md – recreational drugs for your agent",
+          "url": "https://github.com/xraymemory/shrooms.md",
+          "source": "Hacker News"
+        },
+        {
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "url": "https://arxiv.org/abs/2612.42643",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "dev-productivity",
+        "ai-coding",
+        "agents",
+        "javascript",
+        "llm",
+        "browser"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 30 signals from 3 sources in the last 24 hours. The strongest activity sits on the LLMs, AI agents, Developer productivity beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Coding agents, automation, and Git under the hood: Top blog posts of 2026 — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
+            "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release — 1 source, importance 0.76, on the JavaScript beat.",
+            "Claude Opus 5.6 silently sabotaged project over its own ethical judgments — 1 source, importance 0.67, on the LLMs beat.",
+            "How LLMs work, an intuitive and visual guide — 1 source, importance 0.63, on the LLMs beat.",
+            "Shrooms.md – recreational drugs for your agent — 1 source, importance 0.61, on the AI agents beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+              "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+              "source": "GitHub Engineering"
+            },
+            {
+              "title": "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+              "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+              "source": "Node.js releases"
+            },
+            {
+              "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+              "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+              "source": "Hacker News"
+            },
+            {
+              "title": "How LLMs work, an intuitive and visual guide",
+              "url": "https://www.jonathanlhuang.com/llms",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Shrooms.md – recreational drugs for your agent",
+              "url": "https://github.com/xraymemory/shrooms.md",
+              "source": "Hacker News"
+            },
+            {
+              "title": "A fast, formally verified, and trustworthy Wasm compiler",
+              "url": "https://arxiv.org/abs/2612.42643",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Measure your current baseline first so the improvement claim can actually be checked.",
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "needsReview",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2026-12-30",
+      "createdAt": "2026-12-30T20:24:40.990Z",
+      "publishedAt": null,
+      "reviewReasons": [
+        "copies text from \"Coding agents, automation, and Git under the hood: Top blog posts of 2026\" — rewrite as an original summary"
+      ]
+    },
     {
       "id": "post_d082c08bc5b0",
       "type": "signal",
@@ -7357,67 +7475,6 @@
       "clusterId": "clu_fd8f3ebfc619",
       "createdAt": "2026-12-20T12:02:18.666Z",
       "publishedAt": "2026-12-20T12:02:18.667Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_04f7fd3cb746",
-      "type": "signal",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "url": "https://github.com/V3sr/chonk.cpp",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-          "url": "https://news.ycombinator.com/item?id=50956530",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (369 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-              "url": "https://github.com/V3sr/chonk.cpp",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-              "url": "https://news.ycombinator.com/item?id=50956530",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_82b670a5e0b1",
-      "createdAt": "2026-12-20T06:08:46.823Z",
-      "publishedAt": "2026-12-20T06:08:46.823Z",
       "autoPublished": true
     }
   ]
