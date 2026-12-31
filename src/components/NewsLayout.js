@@ -4,6 +4,7 @@ import { Link, Outlet, useLocation } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { FEATURES } from '../config/features';
+import { selectUserPrefs } from '../store/userPrefsSlice';
 
 const SectionBar = styled.div`
   border-bottom: 1px solid ${({ theme }) => theme.border};
@@ -51,8 +52,10 @@ const NewsLayout = () => {
   const location = useLocation();
   const queueCount = useSelector((state) => state.ReadQueue.items.length);
 
-  const sections = [
-    { to: '/news', label: 'Top stories' },
+  // The paper has its own pages for the sections.
+  const paper = useSelector(selectUserPrefs).feedView !== 'list';
+  const sections = paper && location.pathname === '/news' ? [{ to: '/news', label: 'Today’s paper' }] : [
+    { to: '/news', label: paper ? 'Today’s paper' : 'Top stories' },
     { to: '/news/category/technology', label: 'Technology' },
     { to: '/news/category/business', label: 'Business' },
     { to: '/news/category/entertainment', label: 'Entertainment' },

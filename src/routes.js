@@ -15,7 +15,7 @@ import About from "./components/blog/About";
 
 // News section
 import NewsLayout from "./components/NewsLayout";
-import Main from "./components/main";
+import NewsHome from "./components/paper/NewsHome";
 import Tech from "./components/tech";
 import ArticleDetail from "./components/ArticleDetail";
 import CategoryNews from "./components/CategoryNews";
@@ -77,7 +77,7 @@ const AppRoutes = () => (
 
     {/* News reader section */}
     <Route path="/news" element={<NewsLayout />}>
-      <Route index element={<Main />} />
+      <Route index element={<NewsHome />} />
       <Route path="tech" element={<Tech />} />
       <Route path="category/:id" element={<CategoryNews />} />
       <Route path="search" element={<SearchResults />} />

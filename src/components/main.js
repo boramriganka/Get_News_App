@@ -172,7 +172,7 @@ const LoadingGrid = () => (
   </Grid>
 );
 
-const Main = () => {
+const Main = ({ switcher }) => {
   const [loading, setLoading] = useState(true);
   const [anchorEl, setAnchorEl] = useState(null);
   const [selectedSources, setSelectedSources] = useState(new Set());
@@ -182,12 +182,15 @@ const Main = () => {
   const open = Boolean(anchorEl);
 
   const customNewsSelector = useSelector((state) => state.CustomSearch);
+  const rawArticles = customNewsSelector.customNews;
+  const alreadyHere = useRef(rawArticles.some((a) => a.rank !== undefined)); // the paper has fetched it
   const muteItems = useSelector(selectMuteItems);
   const { feedSort, feedLength, dedupe } = useSelector(selectUserPrefs);
   const dispatch = useDispatch();
 
   // Aggregate every category from all sources on first visit, once.
   useEffect(() => {
+    if (alreadyHere.current) { setLoading(false); return undefined; }
     let active = true;
     setLoading(true);
     dispatch(fetchAggregatedNews()).finally(() => {
@@ -196,7 +199,6 @@ const Main = () => {
     return () => { active = false; };
   }, [dispatch]);
 
-  const rawArticles = customNewsSelector.customNews;
 
   const filtered = useMemo(
     () => applyMuteFilters(rawArticles, muteItems),
@@ -290,6 +292,7 @@ const Main = () => {
         </Subtitle>
 
         <Controls>
+          {switcher}
           <SourceFilter
             sources={sourceList}
             selected={selectedSources}
