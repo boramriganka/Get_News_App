@@ -19,6 +19,7 @@ const Cell = styled.article`
     line-height: 1.02;
     letter-spacing: -0.022em;
     text-wrap: balance;
+    padding-right: 2px;
   }
   &[data-lead='true'] h2 { font-weight: 420; line-height: 0.95; letter-spacing: -0.04em; padding-bottom: 0.1em; }
   &[data-small='true'] h2 { font-weight: 560; letter-spacing: -0.01em; line-height: 1.1; }
@@ -87,7 +88,7 @@ const Text = styled.div`
 `;
 
 const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
-  const { lead: a, papers } = story;
+  const { lead: a, papers, subject } = story;
   const box = useRef(null);
   const title = useRef(null);
   const text = useRef(null);
@@ -161,7 +162,7 @@ const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
       ref={box} data-lead={!!lead} data-story={story.id} lang="en"
       onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); onOpen(story, box.current); }}
     >
-      <Small>{papers > 1 && <><b>In {papers} papers</b>, </>}{[a.source?.name, ago(a.publishedAt, now)].filter(Boolean).join(', ')}</Small>
+      <Small>{papers > 1 ? <><b>In {papers} papers</b>, </> : subject && <><b>{subject.papers} papers on {subject.name}</b>, </>}{[a.source?.name, ago(a.publishedAt, now)].filter(Boolean).join(', ')}</Small>
       <h2 ref={title}><a href={`/news?read=${story.id}`}><span>{headline(a)}</span></a></h2>
       {has && <Photo style={picture ? undefined : { display: 'none' }}><img src={a.urlToImage} alt="" loading={lead ? 'eager' : 'lazy'} referrerPolicy="no-referrer" onError={() => setBroken(true)} /></Photo>}
       {words.length > 0 && <Text ref={text}>{words.map((p, i) => <p key={i}>{p}</p>)}</Text>}

@@ -143,7 +143,7 @@ const Panel = styled.div`
   button:disabled { opacity: 0.4; cursor: default; }
 `;
 
-const Reader = ({ story, from, to, leaving, onClose, next, onNext }) => {
+const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) => {
   const a = story.lead;
   const dispatch = useDispatch();
   const saved = useSelector((s) => s.Bookmarks.bookmarks.some((b) => b.title === a.title));
@@ -340,7 +340,8 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext }) => {
                 {text ? 'That was the whole article. ' : "Only the beginning of this one is here. "}
                 <a href={a.url} target="_blank" rel="noopener noreferrer">{text ? `See it at ${source}` : `Read the rest at ${source}`}</a>
                 {story.others.length > 0 && <>. Also in {story.others.slice(0, 4).map((o, i) => <React.Fragment key={o.url}>{i > 0 && ', '}<a href={o.url} target="_blank" rel="noopener noreferrer">{o.source?.name}</a></React.Fragment>)}</>}.
-                {next && <button type="button" onClick={onNext}><small>Next in the paper</small><strong>{headline(next.lead)}</strong></button>}
+                {more.map((s) => <button key={s.id} type="button" onClick={() => onNext(s)}><small>Also on {story.subject.name}, from {s.lead.source?.name}</small><strong>{headline(s.lead)}</strong></button>)}
+                {next && !more.includes(next) && <button type="button" onClick={() => onNext(next)}><small>Next in the paper</small><strong>{headline(next.lead)}</strong></button>}
               </div>
             )}
           </Flow>

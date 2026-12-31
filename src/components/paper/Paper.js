@@ -108,7 +108,7 @@ const Inside = styled.header`
   align-items: baseline;
   gap: 20px;
   @media (max-width: 640px) { display: block; p { padding-bottom: 8px; } br { display: none; } }
-  h1 { margin: 0; overflow-wrap: normal; font: 400 clamp(48px, 7vw, 108px)/1 var(--font-serif); letter-spacing: -0.045em; padding-bottom: 0.08em; }
+  h1 { margin: 0; overflow-wrap: normal; font: 400 clamp(48px, 7vw, 108px)/1 var(--font-serif); letter-spacing: -0.045em; padding-bottom: 0.17em; }
   p { font: 440 14px/1.4 var(--font-sans); white-space: nowrap; }
 `;
 
@@ -308,7 +308,8 @@ const Paper = ({ switcher }) => {
   }, [navigate, setParams]);
 
   const next = reading && all[(all.findIndex((s) => s.id === reading.story.id) + 1) % all.length];
-  const readNext = useCallback(() => { if (next) { setReading({ story: next, from: null }); setParams((p) => { const q = new URLSearchParams(p); q.set('read', next.id); return q; }, { replace: true, preventScrollReset: true }); } }, [next, setParams]);
+  const more = reading?.story.subject ? all.filter((s) => s.subject?.key === reading.story.subject.key && s.id !== reading.story.id).slice(0, 3) : [];
+  const readNext = useCallback((s) => { if (s) { setReading({ story: s, from: null }); setParams((p) => { const q = new URLSearchParams(p); q.set('read', s.id); return q; }, { replace: true, preventScrollReset: true }); } }, [setParams]);
 
   useEffect(() => {
     if (reading) return undefined;
@@ -337,7 +338,7 @@ const Paper = ({ switcher }) => {
         <Sheet ref={sheet} data-landing={landing} onAnimationEnd={(e) => { if (e.target === sheet.current) setLanding(false); }} aria-label={page ? page.name : 'Today’s paper'} aria-busy={status === 'loading'}>
           {at === 0 ? (
             <Mast>
-              <p>The more papers carry a story, and the newer it is, the larger it is printed here. Nobody pays for a place.</p>
+              <p>The larger it is printed, the more papers write about it, the higher they put it, and the newer it is. Nobody pays for a place.</p>
               <h1>Journal</h1>
               <p>{date}<br />{status === 'ready' ? `${edition(today)} edition, from ${papers} papers` : 'Going to press'}</p>
             </Mast>
@@ -371,7 +372,7 @@ const Paper = ({ switcher }) => {
           {at < pages.length - 1 && <Corner type="button" tabIndex={-1} aria-hidden="true" onClick={() => turn(at + 1)} />}
         </Sheet>
       </div>
-      {reading && <Reader key={reading.story.id} story={reading.story} from={reading.from} to={leaving ? target : null} leaving={leaving} onClose={close} next={next} onNext={readNext} now={now} />}
+      {reading && <Reader key={reading.story.id} story={reading.story} from={reading.from} to={leaving ? target : null} leaving={leaving} onClose={close} next={next} onNext={readNext} more={more} now={now} />}
     </Table>
   );
 };

@@ -1,8 +1,10 @@
 // The editor of the paper: decides how important a story is, which page it goes on, and how
-// much room it gets. Nothing here is a matter of taste. The feed says who carries a story, how
-// high it was placed and when it came in, and that is all that counts.
+// much room it gets. Nothing here is a matter of taste. The feed says how many
+// papers write about something, how high a story was placed and when it came in, and that is
+// all that counts.
 import { clusterArticles } from './deduplicateArticles';
 import { cleanArticleContent } from './cleanContent';
+import { findSubjects } from './subjects';
 
 const HOUR = 3600000;
 
@@ -24,22 +26,35 @@ const plain = (t) => (t || '').replace(/<[^>]+>/g, ' ')
 // Headlines arrive as "Headline - Paper". The paper is printed elsewhere.
 export const headline = (a) => {
   const name = a.source?.name;
-  const title = plain(a.title);
-  return name && title.toLowerCase().endsWith(` - ${name.toLowerCase()}`) ? title.slice(0, -name.length - 3) : title;
+  let title = plain(a.title);
+  if (name && title.toLowerCase().endsWith(` - ${name.toLowerCase()}`)) title = title.slice(0, -name.length - 3);
+  // Some sign twice, or under another name: "- GSMArena.com news", "- WSJ".
+  const [, rest, sign] = title.match(/^(.{12,}) [-–|] ([^-–|]{2,40})$/) || [];
+  if (!sign) return title;
+  const flat = (t) => (t || '').toLowerCase().replace(/^the |\.(com|org|net)\b|[^a-z0-9]/g, '');
+  const place = flat(name) + (a.url || '').replace(/^https?:\/\/(www\.)?/, '').split('/')[0].replace(/[^a-z0-9]/g, '');
+  const known = /^[A-Z0-9]/.test(sign) && sign.split(/\s+/).map(flat).some((w) => w.length > 3 && w !== 'news' && place.includes(w));
+  return known || place.includes(flat(sign)) || /^(AP|BBC|Yahoo|WSJ|ABC|NBC|CBS|Fox)\b|\.com$/i.test(sign) ? rest : title;
 };
+
+// What a website puts around an article, and nobody wants to read in one.
+const CLUTTER = /(hide|toggle) caption|\badd .{2,40} (to|on) google|required part of this site|ad blocker|^\W*(share|advertisement|sign up|subscribe|read more|listen|image credit|follow us|\d+ comments?)\b|all rights reserved|getty images|min(ute)? read\b|newsletter|javascript is/i;
+export const isClutter = (p) => p.length < 420 && CLUTTER.test(p);
 
 // What there is to print before the whole text has been fetched.
 export const opening = (a) => {
   const first = plain(a.description);
-  const rest = plain(cleanArticleContent(a.content)).replace(/\s*…\s*$/, '…');
+  const raw = plain(cleanArticleContent(a.content));
+  const rest = (isClutter(raw) ? '' : raw).replace(/\s*…\s*$/, '…');
   if (!rest || !first) return first || rest;
   return rest.slice(0, 40) === first.slice(0, 40) ? (rest.length > first.length ? rest : first) : `${first} ${rest}`;
 };
 
 /* ---------- How important? ---------- */
 
-export const importance = ({ lead, papers }, now) => {
-  const carried = Math.min(1, Math.log2(Math.max(1, papers)) / 3); // eight papers or more is the most
+export const importance = ({ lead, papers, subject }, now) => {
+  // Writing about the same subject is less than carrying the same story.
+  const carried = Math.min(1, Math.log2(Math.max(1, papers, (subject?.papers || 0) * 0.6)) / 3); // eight papers or more is the most
   const placed = 1 / (1 + (lead.rank ?? 20) / 6);
   const age = Math.max(0, now - new Date(lead.publishedAt || 0)) / HOUR;
   const fresh = Math.exp(-age / 18);
@@ -77,7 +92,9 @@ const picturedFirst = (list) => {
 export const makeEdition = (articles, now = Date.now()) => {
   // The very same headline in two papers is one story, however short it is.
   const same = {};
-  const stories = clusterArticles((articles || []).filter((a) => a?.title && a.url)
+  const list = (articles || []).filter((a) => a?.title && a.url);
+  const subjectOf = findSubjects(list.map((a) => ({ ...a, title: headline(a), description: plain(a.description) })));
+  const stories = clusterArticles([...list]
     .sort((a, b) => (a.rank ?? 99) - (b.rank ?? 99) || (a.url < b.url ? -1 : 1))
     .filter((a) => { const k = headline(a).toLowerCase(); if (same[k]) { same[k].push(a); return false; } same[k] = [a]; return true; })
     .map((a) => ({ ...a, title: headline(a) })))
@@ -85,18 +102,21 @@ export const makeEdition = (articles, now = Date.now()) => {
       const members = c.members.flatMap((a) => same[a.title.toLowerCase()]);
       const papers = new Set(members.map((a) => a.source?.name).filter(Boolean)).size;
       const lead = members.reduce((best, a) => ((!!a.urlToImage - !!best.urlToImage || (best.rank ?? 99) - (a.rank ?? 99)) > 0 ? a : best));
-      const story = { id: lead._id, lead, papers: Math.max(1, papers), others: members.filter((m) => m !== lead), section: sectionOf(lead) };
+      const story = { id: lead._id, lead, papers: Math.max(1, papers), others: members.filter((m) => m !== lead), section: sectionOf(lead), subject: subjectOf(headline(lead)) };
       return { ...story, score: importance(story, now) };
     })
     .sort((a, b) => b.score - a.score || (a.id < b.id ? -1 : 1));
   if (!stories.length) return [];
 
   // No more than three from one section on the front, or a day with a big match is all sport.
+  // And no more than two on one subject.
   const count = {};
   const front = [];
   stories.forEach((s) => {
     const room = s.section === SECTIONS[0][0] ? 6 : 3;
-    if (front.length < FRONT && (count[s.section] || 0) < room) { count[s.section] = (count[s.section] || 0) + 1; front.push(s); }
+    if (front.length < FRONT && (count[s.section] || 0) < room && (!s.subject || (count[`#${s.subject.key}`] || 0) < 2)) {
+      [s.section, `#${s.subject?.key}`].forEach((k) => { count[k] = (count[k] || 0) + 1; });
+      front.push(s); }
   });
   const taken = new Set(front);
   const pages = [{ name: 'Front page', stories: weigh(picturedFirst(front)) }];

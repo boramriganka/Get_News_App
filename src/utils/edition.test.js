@@ -1,4 +1,5 @@
-import { ago, headline, importance, layOut, makeEdition, opening } from './edition';
+import { findSubjects } from './subjects';
+import { ago, headline, isClutter, importance, layOut, makeEdition, opening } from './edition';
 
 const NOW = Date.parse('2026-12-31T09:00:00Z');
 const cats = ['general', 'business', 'technology', 'science', 'health', 'entertainment', 'sports'];
@@ -72,4 +73,35 @@ it('cleans up what the feed sends', () => {
   expect(opening({ description: 'Ravi&#x27;s <b>boat</b> &amp; oars &bogus;' })).toBe("Ravi's boat & oars &bogus;");
   expect(ago(NOW - 90 * 60000, NOW)).toBe('2 hours ago');
   expect(ago('nonsense', NOW)).toBe('');
+});
+
+it('finds what the day is about, and is not fooled by a first name', () => {
+  const a = (source, title, description) => ({ title, description, source: { name: source } });
+  const of = findSubjects([
+    a('A', 'Ministers fly to Cuba', 'The talks in Cuba begin on Tuesday.'),
+    a('B', 'What next?', 'People in Cuba wait, and Cuban farmers do too.'),
+    a('C', 'Harbour closed', 'Ships for Cuba turn back.'),
+    a('D', 'Coach pleased', 'The coach praised Aaron Glenn on Tuesday.'),
+    a('E', 'Late goal', 'It was scored by Aaron Rodgers on Tuesday.'),
+    a('F', 'A quiet game', 'Nobody saw Aaron Judge on Tuesday.'),
+  ]);
+  expect(of('Cuba waits')).toEqual({ key: 'cuba', name: 'Cuba', papers: 3 });
+  expect(of('Aaron wins')).toBeNull();
+  const wizard = findSubjects(['A', 'B', 'C'].map((n) => a(n, 'New series', 'The new Harry Potter series begins.')).concat(a('D', 'A wedding', 'The guests saw Harry there.')));
+  expect(wizard('Harry Potter is back')).toMatchObject({ name: 'Harry Potter', papers: 3 });
+  expect(wizard('Harry sends a message')).toBeNull();
+  expect(of('What happened on Tuesday')).toBeNull();
+});
+
+it('takes the paper’s name off a headline, and nothing else', () => {
+  const h = (title, name, url) => headline({ title, source: { name }, url: `https://${url}/x` });
+  expect(h('The phone may get a better camera - GSMArena.com news - GSMArena.com', 'GSMArena.com', 'www.gsmarena.com')).toBe('The phone may get a better camera');
+  expect(h('Stocks edge up ahead of minutes - WSJ', 'The Wall Street Journal', 'www.wsj.com')).toBe('Stocks edge up ahead of minutes');
+  expect(h('Google kills a camera feature - Gizmodo', 'Gizmodo.com', 'gizmodo.com')).toBe('Google kills a camera feature');
+  expect(h('Snow closes the pass - for a third day', 'North Wire', 'northwire.example')).toBe('Snow closes the pass - for a third day');
+});
+
+it('leaves the website out of the article', () => {
+  ['Share Add NBC News to Google Dec. 30, 2026', 'Alex Brandon/AP hide caption', 'A required part of this site couldn’t load.', '132 Comments Add Defector to Google'].forEach((t) => expect([t, isClutter(t)]).toEqual([t, true]));
+  ['She shared the bread with the dog.', 'The council will subscribe to the plan in May.'].forEach((t) => expect([t, isClutter(t)]).toEqual([t, false]));
 });
