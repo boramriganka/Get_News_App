@@ -8,6 +8,7 @@ import { headline, opening } from '../../utils/edition';
 import HighlightTooltip from '../news/HighlightTooltip';
 import { StoryParagraphs } from '../news/StoryText';
 import { fetchText } from './articleText';
+import { byHand, known, learn } from './knows';
 
 const calm = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -50,8 +51,6 @@ const Bar = styled.div`
   gap: 4px 20px;
   min-height: 58px;
   padding: 0 clamp(14px, 3vw, 40px);
-  transition: opacity 0.25s;
-  &[data-off='true'] { opacity: 0; pointer-events: none; }
 
   > span { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; text-align: center; font: 440 14px/1.3 var(--font-sans); color: var(--soft); }
   button { min-width: 44px; min-height: 44px; padding: 0 4px; border: 0; background: none; }
@@ -105,21 +104,50 @@ const Flow = styled.div`
 
 const Foot = styled.div`
   display: grid;
-  grid-template-columns: minmax(80px, 1fr) minmax(0, 5fr) minmax(80px, 1fr);
+  grid-template-columns: 48px minmax(78px, 1fr) minmax(0, 5fr) minmax(78px, 1fr) 48px;
   align-items: center;
-  gap: 18px;
+  gap: 12px;
   min-height: 58px;
-  padding: 0 clamp(14px, 3vw, 40px);
+  padding: 0 clamp(4px, 2vw, 28px) env(safe-area-inset-bottom);
+  button { color: var(--ink); }
+  @media (max-width: 640px) { grid-template-columns: 48px minmax(0, 1fr) auto 48px; gap: 8px; input { display: none; } }
   font: 440 14px/1.3 var(--font-sans);
   color: var(--soft);
   font-variant-numeric: tabular-nums;
-  span:last-child { text-align: right; }
+  span + input + span { text-align: right; }
 
   input { width: 100%; height: 44px; margin: 0; appearance: none; background: none; cursor: pointer; color: var(--ink); }
   input::-webkit-slider-runnable-track { height: 2px; background: linear-gradient(90deg, var(--ink) var(--done), var(--line) var(--done)); }
   input::-moz-range-track { height: 2px; background: linear-gradient(90deg, var(--ink) var(--done), var(--line) var(--done)); }
   input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; margin-top: -7px; border-radius: 50%; background: var(--ink); }
   input::-moz-range-thumb { width: 16px; height: 16px; border: 0; border-radius: 50%; background: var(--ink); }
+`;
+
+const Turn = styled.button`
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: none;
+  &:disabled { opacity: 0.25; cursor: default; }
+`;
+
+const Tip = styled.p`
+  position: absolute;
+  left: 50%;
+  bottom: calc(70px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 40px);
+  padding: 11px 18px;
+  background: var(--ink);
+  color: var(--back);
+  text-align: center;
+  font: 500 15px/1.35 var(--font-sans);
+  pointer-events: none;
+  @media (min-width: 641px) { bottom: 8px; }
 `;
 
 const Panel = styled.div`
@@ -143,6 +171,10 @@ const Panel = styled.div`
   button:disabled { opacity: 0.4; cursor: default; }
 `;
 
+export const Chevron = ({ back }) => (
+  <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d={back ? 'M14 4 7 11l7 7' : 'm8 4 7 7-7 7'} /></svg>
+);
+
 const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) => {
   const a = story.lead;
   const dispatch = useDispatch();
@@ -150,7 +182,7 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
   const marks = useSelector(selectHighlightsForArticle(story.id));
   const [how, setHow] = useState(() => load(KEY, { paper: null, face: 'Book', size: 2, gap: 'Normal', side: 'Normal' }));
   const [panel, setPanel] = useState(false);
-  const [bars, setBars] = useState(true);
+  const [tip, setTip] = useState(false);
   const [text, setText] = useState(undefined); // undefined while it comes, null if it does not
   const [arrived, setArrived] = useState(!from || calm());
   const [broken, setBroken] = useState(false);
@@ -162,6 +194,7 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
   const flow = useRef(null);
   const place = useRef(load(PLACES, {})[story.id] || 0); // the first paragraph on the page you were on
   const down = useRef(null);
+  const nudge = useRef(null);
 
   const night = useContext(ThemeContext).name !== 'light';
   const look = PAPERS[how.paper] ? how.paper : night ? 'Night' : 'Paper';
@@ -237,6 +270,8 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
 
   const go = useCallback((to_) => {
     const n = Math.max(0, Math.min(m.pages - 1, to_));
+    nudge.current?.cancel();
+    if (n) { learn('leaf'); setTip(false); }
     setPage(n);
     if (!text) return;
     const start = flow.current.getBoundingClientRect().left;
@@ -248,6 +283,21 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
     const kept = Object.entries(load(PLACES, {})).filter(([id]) => id !== story.id).slice(-60);
     store(PLACES, Object.fromEntries(first > 0 ? [...kept, [story.id, first]] : kept));
   }, [m, text, paragraphs, story.id]);
+
+  // The first time, the page moves a little to the side, so you can see there is another.
+  useEffect(() => {
+    if (!arrived || !text || m.pages < 2 || page || known().leaf) return undefined;
+    setTip(true);
+    if (calm()) return undefined;
+    const id = setTimeout(() => { nudge.current = flow.current?.animate([{ transform: 'none' }, { transform: 'translateX(-46px)', offset: 0.45 }, { transform: 'none' }], { duration: 950, easing: 'ease-in-out' }); }, 700);
+    return () => clearTimeout(id);
+  }, [arrived, text, m.pages > 1, page > 0]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => {
+    if (!tip) return undefined;
+    const id = setTimeout(() => setTip(false), 5000);
+    return () => clearTimeout(id);
+  }, [tip]);
 
   /* ---------- Marked passages ---------- */
 
@@ -300,7 +350,7 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
     if (e.pointerType !== 'mouse' && Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.4) { go(page + (dx < 0 ? 1 : -1)); return; }
     if (Math.hypot(dx, dy) > 8 || Date.now() - d.t > 450 || String(window.getSelection())) return;
     const x = e.clientX / window.innerWidth;
-    if (x < 0.28) go(page - 1); else if (x > 0.62) go(page + 1); else setBars(!bars);
+    if (x < 0.3) go(page - 1); else go(page + 1);
   };
 
   const share = m.pages > 1 ? page / (m.pages - 1) : 1;
@@ -319,7 +369,7 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
     <Shell ref={shell} role="dialog" aria-modal="true" aria-label={headline(a)} style={{ ...vars, colorScheme: look === 'Night' ? 'dark' : 'light' }}>
       <div className="leaf" ref={leaf} />
       <div className="all" style={{ opacity: arrived && !leaving ? 1 : 0, transition: leaving ? 'opacity .12s' : 'opacity .28s' }}>
-        <Bar data-off={!bars}>
+        <Bar>
           <button type="button" onClick={onClose} aria-label="Back to the paper">Back<span className="wide"> to the paper</span></button>
           <span>{source}</span>
           <button type="button" aria-pressed={saved} onClick={() => dispatch({ type: 'TOGGLE_BOOKMARK', payload: a })}>{saved ? 'Saved' : 'Save'}</button>
@@ -348,10 +398,13 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
           </div>
         </Glass>
         <Foot>
+          <Turn type="button" disabled={page === 0} onClick={() => go(page - 1)} aria-label="Previous page"><Chevron back /></Turn>
           <span aria-live="polite">Page {page + 1} of {m.pages}</span>
           <input type="range" min="0" max={Math.max(1, m.pages - 1)} value={page} disabled={m.pages < 2} onChange={(e) => go(Number(e.target.value))} aria-label="Page" aria-valuetext={`Page ${page + 1} of ${m.pages}`} />
           <span>{!text ? '' : left < 1 ? 'Last page' : `${left} min left`}</span>
+          <Turn type="button" disabled={page >= m.pages - 1} onClick={() => go(page + 1)} aria-label="Next page"><Chevron /></Turn>
         </Foot>
+        {tip && !panel && <Tip>{byHand() ? 'Tap or swipe for the next page' : 'Click the page, or use the arrow keys'}</Tip>}
         {panel && (
           <Panel role="group" aria-label="Type and paper">
             <fieldset>

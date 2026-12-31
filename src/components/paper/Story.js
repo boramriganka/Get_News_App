@@ -77,6 +77,7 @@ const Photo = styled.div`
 
 const Text = styled.div`
   flex: none;
+  position: relative;
   margin-top: 10px;
   overflow: hidden;
   font-family: var(--font-read);
@@ -85,6 +86,21 @@ const Text = styled.div`
   column-gap: 20px;
   column-rule: 1px solid ${({ theme }) => theme.border};
   p + p { text-indent: 1.1em; }
+`;
+
+// Sits on the end of the last line when there is more, as "continued on page 4" would.
+const On = styled.span`
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding-left: 30px;
+  background: linear-gradient(90deg, transparent, ${({ theme }) => (theme.name === 'light' ? '#f4eee0' : '#1a1814')} 24px);
+  color: ${({ theme }) => theme.accent};
+  font: 560 0.88em/inherit var(--font-sans);
+  line-height: inherit;
+  hyphens: manual;
+  &[hidden] { display: none; }
+  ${Cell}:hover & { text-decoration: underline; text-underline-offset: 3px; }
 `;
 
 const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
@@ -139,12 +155,15 @@ const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
     t.style.lineHeight = `${line}px`;
     t.style.columnCount = cols;
     t.style.textAlign = w / cols < 210 ? 'left' : 'justify';
+    const on = t.lastElementChild;
+    on.hidden = true;
     t.style.height = 'auto';
     const all = Math.ceil(t.scrollHeight / line);
     const free = Math.max(0, h - small - h2.offsetHeight - 10);
     const lines = Math.min(all, Math.floor((show ? free * (lead ? 0.34 : 0.42) : free) / line));
     t.style.height = `${lines * line}px`;
     t.style.display = lines > 0 ? 'block' : 'none';
+    on.hidden = lines >= all;
   }, [has, lead]);
 
   useLayoutEffect(() => { if (text.current) text.current.style.display = 'block'; fit(); }, [fit, height, paragraphs, picture]);
@@ -165,7 +184,7 @@ const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
       <Small>{papers > 1 ? <><b>In {papers} papers</b>, </> : subject && <><b>{subject.papers} papers on {subject.name}</b>, </>}{[a.source?.name, ago(a.publishedAt, now)].filter(Boolean).join(', ')}</Small>
       <h2 ref={title}><a href={`/news?read=${story.id}`}><span>{headline(a)}</span></a></h2>
       {has && <Photo style={picture ? undefined : { display: 'none' }}><img src={a.urlToImage} alt="" loading={lead ? 'eager' : 'lazy'} referrerPolicy="no-referrer" onError={() => setBroken(true)} /></Photo>}
-      {words.length > 0 && <Text ref={text}>{words.map((p, i) => <p key={i}>{p}</p>)}</Text>}
+      {words.length > 0 && <Text ref={text}>{words.map((p, i) => <p key={i}>{p}</p>)}<On aria-hidden="true" hidden>read on</On></Text>}
     </Cell>
   );
 };

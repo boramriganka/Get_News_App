@@ -1,12 +1,13 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import styled, { keyframes } from 'styled-components';
+import styled, { createGlobalStyle, keyframes } from 'styled-components';
 import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate, useSearchParams, Link } from 'react-router-dom';
 import { fetchAggregatedNews } from '../../actions/fetch_aggregated_news';
 import { selectMuteItems } from '../../store/muteFiltersSlice';
 import { applyMuteFilters } from '../../utils/applyMuteFilters';
 import { layOut, makeEdition } from '../../utils/edition';
-import Reader from './Reader';
+import { byHand, known, learn } from './knows';
+import Reader, { Chevron } from './Reader';
 import Story from './Story';
 
 const calm = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -31,6 +32,7 @@ const Top = styled.div`
   color: ${({ theme }) => theme.text};
 
   nav { display: flex; gap: 2px 20px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  @media (max-width: 760px) { nav { padding-right: 34px; mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); } }
   @media (max-width: 760px) { flex-wrap: nowrap; > :last-child { flex: none; } }
   nav button {
     flex: none;
@@ -63,6 +65,7 @@ const Sheet = styled.section`
   color: ${({ theme }) => theme.text};
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset, 0 2px 3px rgba(40, 28, 8, 0.2), 0 26px 60px -18px rgba(40, 28, 8, 0.5);
   backface-visibility: hidden;
+  touch-action: pan-y pinch-zoom;
 
   &[data-landing='true'] { animation: ${land} 1.15s cubic-bezier(0.16, 0.8, 0.3, 1) both; }
   @media (prefers-reduced-motion: reduce) { &[data-landing='true'] { animation: none; } }
@@ -170,6 +173,43 @@ const Feet = styled.footer`
 `;
 
 const ink = keyframes`from { transform: scaleX(0); } to { transform: scaleX(1); }`;
+// Always at hand on a phone, where the end of the page is a long way down.
+const Pager = styled.nav`
+  display: none;
+  @media (max-width: 900px) {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 20;
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr) 56px;
+    align-items: center;
+    padding-bottom: env(safe-area-inset-bottom);
+    background: ${({ theme }) => theme.text};
+    color: ${({ theme }) => theme.body};
+    text-align: center;
+    font: 540 15px/1.25 var(--font-sans);
+    small { display: block; font: 440 13px/1.3 var(--font-sans); opacity: 0.8; }
+    > span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+    button { height: 56px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+    button:disabled { opacity: 0.3; }
+    button:focus-visible { outline: 3px solid ${({ theme }) => theme.body}; outline-offset: -5px; }
+    svg { display: block; margin: auto; }
+  }
+`;
+
+const RoomForPager = createGlobalStyle`@media (max-width: 900px) { body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); } }`;
+
+const Hint = styled.p`
+  padding: 10px 0 9px;
+  border-bottom: 1px solid ${({ theme }) => theme.borderStrong}99;
+  text-align: center;
+  font: italic 400 18px/1.35 var(--font-read);
+`;
+
+const Unseen = styled.p`position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;`;
+
 const Press = styled.div`
   columns: 4 200px;
   column-gap: 34px;
@@ -201,6 +241,13 @@ const Paper = ({ switcher }) => {
   const [landing, setLanding] = useState(false);
   const [reading, setReading] = useState(null); // { story, from }
   const [leaving, setLeaving] = useState(false);
+  const [knows, setKnows] = useState(known);
+  const [hand] = useState(byHand);
+  const [said, setSaid] = useState('');
+  const tabs = useRef(null);
+  const finger = useRef(null);
+  const swiped = useRef(0);
+  const found = useCallback((what) => { learn(what); setKnows(known()); }, []);
 
   const load = useCallback(() => {
     setStatus('loading');
@@ -231,6 +278,8 @@ const Paper = ({ switcher }) => {
 
   const turn = useCallback((to) => {
     if (to === at || to < 0 || to >= pages.length) return;
+    found('turn');
+    setSaid(`${pages[to].name}, page ${to + 1} of ${pages.length}`);
     const el = sheet.current;
     const go = () => setParams((p) => { const q = new URLSearchParams(p); if (to) q.set('page', to + 1); else q.delete('page'); return q; }, { replace: true, preventScrollReset: true });
     const up = () => { const y = el.getBoundingClientRect().top + window.scrollY - 70; if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y), behavior: 'instant' }); };
@@ -253,7 +302,22 @@ const Paper = ({ switcher }) => {
       { transform: `rotateY(${side * 62}deg) skewY(${side * 2.5}deg)`, filter: 'brightness(.86)', offset: 0.6 },
       { transform: `rotateY(${side * 94}deg)`, filter: 'brightness(.6)' },
     ], { duration: 720, easing: 'cubic-bezier(.45,.05,.4,1)', fill: 'forwards' }).finished.catch(() => {}).then(() => copy.remove());
-  }, [at, pages.length, setParams]);
+  }, [at, pages, setParams, found]);
+
+  useEffect(() => {
+    const nav = tabs.current;
+    const tab = nav?.children[at];
+    if (tab) nav.scrollTo({ left: tab.offsetLeft - nav.offsetLeft - 20, behavior: calm() ? 'auto' : 'smooth' });
+  }, [at, pages.length]);
+
+  // A finger drawn across the paper turns it. Up and down still scrolls.
+  const lift = (e) => {
+    const f = finger.current;
+    if (!f || f.id !== e.pointerId) return;
+    finger.current = null;
+    const [dx, dy] = [e.clientX - f.x, e.clientY - f.y];
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.6 && (window.visualViewport?.scale || 1) < 1.05) { swiped.current = Date.now(); turn(at + (dx < 0 ? 1 : -1)); }
+  };
 
   /* ---------- Flying into a story, and back out ---------- */
 
@@ -277,13 +341,15 @@ const Paper = ({ switcher }) => {
   const pushed = useRef(false);
 
   const open = useCallback((story, el) => {
+    if (Date.now() - swiped.current < 400) return;
+    found('open');
     const r = el.getBoundingClientRect();
     last.current = { left: r.left, top: r.top, width: r.width, height: r.height };
     pushed.current = true;
     fly(last.current);
     setReading({ story, from: last.current });
     setParams((p) => { const q = new URLSearchParams(p); q.set('read', story.id); return q; }, { preventScrollReset: true });
-  }, [fly, setParams]);
+  }, [fly, setParams, found]);
 
   // The address decides what is open, so the back button closes the story, and a link opens it.
   useEffect(() => {
@@ -326,16 +392,20 @@ const Paper = ({ switcher }) => {
   const date = today.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const target = reading && sheet.current?.querySelector(`[data-story="${reading.story.id}"]`)?.getBoundingClientRect();
 
+  // The bar stays outside of the table: inside, its perspective would keep it from the window's edge.
   return (
+    <>
     <Table>
       <Top>
-        <nav aria-label="Pages of the paper">
+        <nav aria-label="Pages of the paper" ref={tabs}>
           {pages.map((p, i) => <button key={p.name} type="button" aria-current={i === at ? 'page' : undefined} onClick={() => turn(i)}>{p.name}</button>)}
         </nav>
         {switcher}
       </Top>
       <div style={{ position: 'relative', transformStyle: 'preserve-3d' }}>
-        <Sheet ref={sheet} data-landing={landing} onAnimationEnd={(e) => { if (e.target === sheet.current) setLanding(false); }} aria-label={page ? page.name : 'Today’s paper'} aria-busy={status === 'loading'}>
+        <Sheet ref={sheet} data-landing={landing} onAnimationEnd={(e) => { if (e.target === sheet.current) setLanding(false); }} aria-label={page ? page.name : 'Today’s paper'} aria-busy={status === 'loading'}
+          onPointerDown={(e) => { finger.current = e.pointerType === 'mouse' || !e.isPrimary ? null : { id: e.pointerId, x: e.clientX, y: e.clientY }; }} onPointerUp={lift} onPointerCancel={() => { finger.current = null; }}
+        >
           {at === 0 ? (
             <Mast>
               <p>The larger it is printed, the more papers write about it, the higher they put it, and the newer it is. Nobody pays for a place.</p>
@@ -346,6 +416,12 @@ const Paper = ({ switcher }) => {
             <Inside><h1>{page.name}</h1><p>Page {at + 1}, <br />{date}</p></Inside>
           )}
           <Double />
+          {page && !(knows.open && knows.turn) && (
+            <Hint>
+              {!knows.open && `${hand ? 'Tap' : 'Click'} any story to read it.`}{!knows.open && !knows.turn && ' '}
+              {!knows.turn && pages.length > 1 && (hand ? 'Swipe to turn the page.' : 'The arrow keys turn the page.')}
+            </Hint>
+          )}
           <div ref={inner}>
             {status === 'loading' && <Press role="status" aria-label="Printing today’s paper">{Array.from({ length: 64 }, (_, i) => <i key={i} style={{ width: `${i % 7 === 6 ? 46 : 88 + ((i * 7) % 13)}%`, animationDelay: `${i * 28}ms` }} />)}</Press>}
             {status === 'failed' && <Empty><p>No paper today. The news did not arrive, which is usually over in a few minutes.</p><button type="button" onClick={load}>Ask again</button></Empty>}
@@ -372,8 +448,18 @@ const Paper = ({ switcher }) => {
           {at < pages.length - 1 && <Corner type="button" tabIndex={-1} aria-hidden="true" onClick={() => turn(at + 1)} />}
         </Sheet>
       </div>
+      <Unseen role="status">{said}</Unseen>
       {reading && <Reader key={reading.story.id} story={reading.story} from={reading.from} to={leaving ? target : null} leaving={leaving} onClose={close} next={next} onNext={readNext} more={more} now={now} />}
     </Table>
+      {page && pages.length > 1 && !reading && (
+        <Pager aria-label="Turn the page">
+          <RoomForPager />
+          <button type="button" disabled={at === 0} onClick={() => turn(at - 1)} aria-label={at ? `Back to ${pages[at - 1].name}` : 'Previous page'}><Chevron back /></button>
+          <span>{page.name}<small>{at < pages.length - 1 ? `Page ${at + 1} of ${pages.length}, next ${pages[at + 1].name}` : `Page ${at + 1}, the last one`}</small></span>
+          <button type="button" disabled={at === pages.length - 1} onClick={() => turn(at + 1)} aria-label={at < pages.length - 1 ? `Turn to ${pages[at + 1].name}` : 'Next page'}><Chevron /></button>
+        </Pager>
+      )}
+    </>
   );
 };
 
