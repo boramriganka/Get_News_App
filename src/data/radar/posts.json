@@ -1,6 +1,174 @@
 {
-  "updatedAt": "2026-12-31T10:36:27.717Z",
+  "updatedAt": "2026-12-31T18:36:49.124Z",
   "items": [
+    {
+      "id": "post_01a7fe428a9b",
+      "type": "signal",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+          "url": "https://arxiv.org/abs/2612.49102v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+              "url": "https://arxiv.org/abs/2612.49102v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_bdbd5b19d934",
+      "createdAt": "2026-12-31T18:36:49.124Z",
+      "publishedAt": "2026-12-31T18:36:49.124Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_df311bb841a1",
+      "type": "signal",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+          "url": "https://arxiv.org/abs/2612.49111v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+              "url": "https://arxiv.org/abs/2612.49111v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_9f312eed5bd7",
+      "createdAt": "2026-12-31T18:36:49.123Z",
+      "publishedAt": "2026-12-31T18:36:49.124Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9e7a12c654e2",
+      "type": "signal",
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+          "url": "https://arxiv.org/abs/2612.49124v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "dev-productivity"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Optimizing Differentially Private Inference for Heterogeneous Data Partitions”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, Developer productivity beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Tooling changes pay compound interest — small build or test improvements scale across every commit."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Measure your current baseline first so the improvement claim can actually be checked."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+              "url": "https://arxiv.org/abs/2612.49124v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_cb18d175253f",
+      "createdAt": "2026-12-31T18:36:49.121Z",
+      "publishedAt": "2026-12-31T18:36:49.122Z",
+      "autoPublished": true
+    },
     {
       "id": "post_9655e92c2053",
       "type": "signal",
@@ -7186,189 +7354,6 @@
       "clusterId": "clu_2ece6472f89d",
       "createdAt": "2026-12-21T08:45:11.391Z",
       "publishedAt": "2026-12-21T08:45:11.391Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_e4d83e486182",
-      "type": "signal",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "dek": "Signal note · 1 source · importance 0.63 · generated draft",
-      "sources": [
-        {
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://news.ycombinator.com/item?id=50984133",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “OpenAI halts AI experiment after agents begin pursuing own goals”. The radar grouped this as a single-source story from Hacker News on the AI agents beat. It is drawing attention on Hacker News (160 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-              "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: OpenAI halts AI experiment after agents begin pursuing own goals",
-              "url": "https://news.ycombinator.com/item?id=50984133",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_1c3032bb6432",
-      "createdAt": "2026-12-21T08:45:11.391Z",
-      "publishedAt": "2026-12-21T08:45:11.392Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_b5b9f451e34a",
-      "type": "signal",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "dek": "Signal note · 1 source · importance 0.65 · generated draft",
-      "sources": [
-        {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://news.ycombinator.com/item?id=50984048",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Anthropic to block Claude from being used to pretrain new AI models”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (400 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Anthropic to block Claude from being used to pretrain new AI models",
-              "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Anthropic to block Claude from being used to pretrain new AI models",
-              "url": "https://news.ycombinator.com/item?id=50984048",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c04106fd9f9f",
-      "createdAt": "2026-12-21T08:45:11.386Z",
-      "publishedAt": "2026-12-21T08:45:11.387Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_5539b2fa23db",
-      "type": "signal",
-      "title": "Mixture-of-Loops Transformer",
-      "dek": "Signal note · 1 source · importance 0.56 · generated draft",
-      "sources": [
-        {
-          "title": "Mixture-of-Loops Transformer",
-          "url": "https://arxiv.org/abs/2611.34923",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Mixture-of-Loops Transformer",
-          "url": "https://news.ycombinator.com/item?id=50982646",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Mixture-of-Loops Transformer”. The radar grouped this as a single-source story from Hacker News on the LLMs beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Mixture-of-Loops Transformer",
-              "url": "https://arxiv.org/abs/2611.34923",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Mixture-of-Loops Transformer",
-              "url": "https://news.ycombinator.com/item?id=50982646",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_4b41b6944c9d",
-      "createdAt": "2026-12-21T01:09:57.511Z",
-      "publishedAt": "2026-12-21T01:09:57.512Z",
       "autoPublished": true
     }
   ]
