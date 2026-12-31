@@ -64,7 +64,7 @@ const portfolioProjects = {
     },
     {
       type: 'deeperDive',
-      content: 'Swyx\'s "Learn in Public" philosophy covers the portfolio-as-documentation approach: building in public, writing about what you learned, and treating your portfolio as a learning journal rather than a credential collection. The "Show Your Work" principle from Austin Kleon\'s book of the same name applies directly: sharing the process (decisions, trade-offs, failures) is more valuable than just sharing the output. Patrick McKenzie\'s writing on side projects as learning investments is the best thinking available on choosing what to build.',
+      content: 'Swyx\'s "Learn in Public" philosophy covers the portfolio-as-documentation approach: building in public, writing about what you learned, and treating your portfolio as a learning journal rather than a credential collection. The "Show Your Work" principle from the book of the same name applies directly: sharing the process (decisions, trade-offs, failures) is more valuable than just sharing the output. The well-known writing on side projects as learning investments is the best thinking available on choosing what to build.',
       links: [
         { label: 'Swyx: Learn in Public', url: 'https://www.swyx.io/learn-in-public' },
         { label: 'How to build portfolio projects (Fireship)', url: 'https://fireship.io/lessons/build-portfolio-project/' },

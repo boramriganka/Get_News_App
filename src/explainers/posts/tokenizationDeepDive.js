@@ -64,11 +64,11 @@ const tokenizationDeepDive = {
     },
     {
       type: 'deeperDive',
-      content: "OpenAI's tiktoken is quick to try and lets you see each piece. Hugging Face's summary compares BPE, WordPiece and unigram side by side. Andrej Karpathy's lecture builds a full tokenizer from nothing and spends a good while on what goes wrong.",
+      content: "OpenAI's tiktoken is quick to try and lets you see each piece. Hugging Face's summary compares BPE, WordPiece and unigram side by side. The minbpe project builds a full tokenizer from nothing in code short enough to read in one sitting.",
       links: [
         { label: "tiktoken on GitHub", url: 'https://github.com/openai/tiktoken' },
         { label: "Hugging Face: Summary of the tokenizers", url: 'https://huggingface.co/docs/transformers/en/tokenizer_summary' },
-        { label: "Karpathy: minbpe", url: 'https://github.com/karpathy/minbpe' },
+        { label: "minbpe", url: 'https://github.com/karpathy/minbpe' },
       ],
     },
   ],

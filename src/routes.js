@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import { Routes, Route, Navigate, useParams, useLocation } from "react-router-dom";
 
 // Explainer platform (public homepage)
@@ -6,11 +6,6 @@ import ExplainHome from "./components/explainers/ExplainHome";
 import ExplainerPage from "./components/explainers/ExplainerPage";
 import TopicPage from "./components/explainers/TopicPage";
 
-// Tech Radar (internal studio, unlinked from main nav)
-import RadarHome from "./components/radar/RadarHome";
-import RadarPostPage from "./components/radar/RadarPostPage";
-import DigestPage from "./components/radar/DigestPage";
-import QueuePage from "./components/radar/QueuePage";
 
 // Personal blog
 import BlogHome from "./components/blog/BlogHome";
@@ -20,7 +15,7 @@ import About from "./components/blog/About";
 
 // News section
 import NewsLayout from "./components/NewsLayout";
-import Main from "./components/main";
+import NewsHome from "./components/paper/NewsHome";
 import Tech from "./components/tech";
 import ArticleDetail from "./components/ArticleDetail";
 import CategoryNews from "./components/CategoryNews";
@@ -31,6 +26,14 @@ import MuteSettingsPage from "./components/news/MuteSettingsPage";
 import HistoryPage from "./components/news/HistoryPage";
 import NotesPage from "./components/news/NotesPage";
 import ImportPage from "./components/news/ImportPage";
+
+// Internal studio, unlinked from the main navigation. Its data is large, so it
+// only loads for whoever opens it.
+const RadarHome = React.lazy(() => import("./components/radar/RadarHome"));
+const RadarPostPage = React.lazy(() => import("./components/radar/RadarPostPage"));
+const DigestPage = React.lazy(() => import("./components/radar/DigestPage"));
+const QueuePage = React.lazy(() => import("./components/radar/QueuePage"));
+const Later = ({ children }) => <Suspense fallback={<p style={{ padding: 40 }}>Loading</p>}>{children}</Suspense>;
 
 const LegacyCategoryRedirect = () => {
   const { id } = useParams();
@@ -56,10 +59,10 @@ const AppRoutes = () => (
     <Route path="/topic/:categoryId" element={<TopicPage />} />
 
     {/* Tech Radar studio — internal, unlinked from main navigation */}
-    <Route path="/studio" element={<RadarHome />} />
-    <Route path="/studio/post/:id" element={<RadarPostPage />} />
-    <Route path="/studio/digest/:period" element={<DigestPage />} />
-    <Route path="/studio/queue" element={<QueuePage />} />
+    <Route path="/studio" element={<Later><RadarHome /></Later>} />
+    <Route path="/studio/post/:id" element={<Later><RadarPostPage /></Later>} />
+    <Route path="/studio/digest/:period" element={<Later><DigestPage /></Later>} />
+    <Route path="/studio/queue" element={<Later><QueuePage /></Later>} />
     {/* Legacy radar URLs redirect to studio */}
     <Route path="/radar" element={<Navigate to="/studio" replace />} />
     <Route path="/radar/post/:id" element={<Navigate to="/studio" replace />} />
@@ -74,7 +77,7 @@ const AppRoutes = () => (
 
     {/* News reader section */}
     <Route path="/news" element={<NewsLayout />}>
-      <Route index element={<Main />} />
+      <Route index element={<NewsHome />} />
       <Route path="tech" element={<Tech />} />
       <Route path="category/:id" element={<CategoryNews />} />
       <Route path="search" element={<SearchResults />} />

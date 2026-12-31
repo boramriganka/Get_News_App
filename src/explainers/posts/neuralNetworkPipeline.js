@@ -14,7 +14,7 @@ const neuralNetworkPipeline = {
         dev:
           'The pipeline has five distinct stages: (1) tokenization, mapping characters to integers via a vocabulary, (2) embedding, converting integers to dense vectors via a lookup table (Matrix C), (3) concatenation/view, flattening context vectors into a single input tensor, (4) hidden layer, applying learned weights W1, bias B1, and a tanh non-linearity, (5) output, projecting to logits via W2/B2, applying softmax to get probabilities, and computing cross-entropy loss against the target.',
         interview:
-          'The architecture implements the Bengio et al. (2003) Neural Probabilistic Language Model. It addresses the curse of dimensionality that makes count-based n-gram models intractable at scale: a 27-character vocabulary with a context length of 10 requires 27^10 ≈ 2×10^14 possible context combinations in a count-based model, most of which will never appear in training data. The neural approach learns a continuous representation (embeddings) that generalizes across unseen context combinations by leveraging structural similarity in the embedding space.',
+          'The architecture implements the 2003 Neural Probabilistic Language Model. It addresses the curse of dimensionality that makes count-based n-gram models intractable at scale: a 27-character vocabulary with a context length of 10 requires 27^10 ≈ 2×10^14 possible context combinations in a count-based model, most of which will never appear in training data. The neural approach learns a continuous representation (embeddings) that generalizes across unseen context combinations by leveraging structural similarity in the embedding space.',
       },
     },
     {
@@ -89,10 +89,10 @@ const neuralNetworkPipeline = {
     {
       type: 'deeperDive',
       content:
-        'This pipeline is the subject of Andrej Karpathy\'s "makemore" series on neural network character-level language models, which builds the architecture from scratch in PyTorch. The foundational paper is Bengio et al. (2003), "A Neural Probabilistic Language Model." For the initialization techniques, see the Kaiming He et al. (2015) paper on weight initialization for deep networks ("Delving Deep into Rectifiers"). For softmax numerical stability, the derivation is covered in any numerical linear algebra text.',
+        'This pipeline is the subject of the "makemore" series on neural network character-level language models, which builds the architecture from scratch in PyTorch. The foundational paper, from 2003, is "A Neural Probabilistic Language Model." For the initialization techniques, see the 2015 paper on weight initialization for deep networks, "Delving Deep into Rectifiers". For softmax numerical stability, the derivation is covered in any numerical linear algebra text.',
       links: [
-        { label: 'Bengio et al. (2003), Neural Probabilistic Language Model', url: 'https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf' },
-        { label: 'Andrej Karpathy, makemore series', url: 'https://github.com/karpathy/makemore' },
+        { label: 'A Neural Probabilistic Language Model (2003)', url: 'https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf' },
+        { label: 'The makemore series', url: 'https://github.com/karpathy/makemore' },
       ],
     },
   ],

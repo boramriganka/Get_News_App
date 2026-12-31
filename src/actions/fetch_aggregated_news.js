@@ -28,7 +28,7 @@ export const fetchAggregatedNews = () => async (dispatch) => {
     fetch(`/api/news?endpoint=top-headlines&country=us&category=${category}&pageSize=100`)
       .then((res) => res.json())
       .then((data) => (data.status === 'ok' && Array.isArray(data.articles)
-        ? data.articles.map((a) => ({ ...a, category }))
+        ? data.articles.map((a, rank) => ({ ...a, category, rank })) // where the feed placed it
         : []))
       .catch(() => [])
   );

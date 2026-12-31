@@ -64,11 +64,11 @@ const reactReconciliationFiber = {
     },
     {
       type: 'deeperDive',
-      content: "The React docs on preserving and resetting state cover the rules you use every day. Andrew Clark's notes on Fiber explain why the rewrite happened. They are from 2016, so read them for the reasoning and not for current internals.",
+      content: "The React docs on preserving and resetting state cover the rules you use every day. The original notes on Fiber explain why the rewrite happened. They are from 2016, so read them for the reasoning and not for current internals.",
       links: [
         { label: "React docs: Preserving and Resetting State", url: 'https://react.dev/learn/preserving-and-resetting-state' },
         { label: "React docs: Render and Commit", url: 'https://react.dev/learn/render-and-commit' },
-        { label: "Andrew Clark: React Fiber Architecture", url: 'https://github.com/acdlite/react-fiber-architecture' },
+        { label: "React Fiber Architecture", url: 'https://github.com/acdlite/react-fiber-architecture' },
       ],
     },
   ],

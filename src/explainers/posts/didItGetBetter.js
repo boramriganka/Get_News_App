@@ -64,10 +64,10 @@ const didItGetBetter = {
     },
     {
       type: 'deeperDive',
-      content: "Hamel Husain's guide is the most practical thing written on judges, and starts where you should, with reading your data. Eugene Yan surveys the research on when they can be trusted.",
+      content: "The first link is the most practical guide to judges there is, and starts where you should, with reading your data. The second surveys the research on when they can be trusted.",
       links: [
-        { label: "Hamel Husain: Using LLM-as-a-Judge", url: 'https://hamel.dev/blog/posts/llm-judge/' },
-        { label: "Eugene Yan: Evaluating LLM-evaluators", url: 'https://eugeneyan.com/writing/llm-evaluators/' },
+        { label: "Using LLM-as-a-Judge", url: 'https://hamel.dev/blog/posts/llm-judge/' },
+        { label: "Evaluating LLM-evaluators", url: 'https://eugeneyan.com/writing/llm-evaluators/' },
         { label: "tau-bench", url: 'https://arxiv.org/abs/2406.12045' },
       ],
     },

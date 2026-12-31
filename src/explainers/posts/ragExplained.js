@@ -64,9 +64,9 @@ const ragExplained = {
     },
     {
       type: 'deeperDive',
-      content: 'The original RAG paper ("Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks") by Lewis et al. (2020) introduced the concept. LangChain and LlamaIndex are the dominant open-source frameworks for building RAG pipelines. The RAGAS framework provides automated evaluation metrics for RAG quality. For production deployments, Pinecone, Weaviate, and pgvector are common vector store choices with different trade-offs for scale, simplicity, and existing infrastructure compatibility.',
+      content: 'The original RAG paper ("Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks") (2020) introduced the concept. LangChain and LlamaIndex are the dominant open-source frameworks for building RAG pipelines. The RAGAS framework provides automated evaluation metrics for RAG quality. For production deployments, Pinecone, Weaviate, and pgvector are common vector store choices with different trade-offs for scale, simplicity, and existing infrastructure compatibility.',
       links: [
-        { label: 'RAG paper (Lewis et al., 2020)', url: 'https://arxiv.org/abs/2005.11401' },
+        { label: 'RAG paper (2020)', url: 'https://arxiv.org/abs/2005.11401' },
         { label: 'RAGAS evaluation framework', url: 'https://docs.ragas.io' },
       ],
     },

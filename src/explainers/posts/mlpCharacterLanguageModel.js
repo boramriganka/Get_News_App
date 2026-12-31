@@ -10,11 +10,11 @@ const mlpCharacterLanguageModel = {
       type: 'what',
       content: {
         simple:
-          'The MLP character language model (from Bengio et al., 2003) is the architectural bridge between simple count-based bigram models and modern deep learning. Instead of storing a giant table of "how often does A follow B?", it learns a compact set of vectors and weights that can generalize to patterns never seen in training data.',
+          'The MLP character language model (from a 2003 paper) is the architectural bridge between simple count-based bigram models and modern deep learning. Instead of storing a giant table of "how often does A follow B?", it learns a compact set of vectors and weights that can generalize to patterns never seen in training data.',
         dev:
           'The architecture has four subsystems: (1) Embedding: a lookup table mapping each token to a dense vector in continuous space. (2) Hidden Layer: a linear transformation (W1 × input + B1) followed by a tanh non-linearity, synthesizing the concatenated context embeddings. (3) Output Layer: a second linear transformation (W2 + B2) projecting to raw logits over the vocabulary. (4) Loss: F.cross_entropy comparing logits to targets, with built-in softmax stability via the max-subtraction trick. The full parameter set: C (embedding table), W1, B1 (hidden), W2, B2 (output).',
         interview:
-          'The Bengio et al. (2003) MLP LM addresses two fundamental limitations of count-based n-gram models: the curse of dimensionality and data sparsity. For a 27-character vocabulary with context length n, count-based models require 27^n table entries, most zero. At n=10, that is ~2×10^14 entries. The MLP approach parameterizes the distribution as a composition of learned functions (embedding lookup followed by non-linear projection) whose parameter count grows linearly with context length, not exponentially. The key generalization mechanism is spatial similarity in the embedding space: contexts that map to nearby points in embedding space produce similar output distributions.',
+          'The 2003 MLP language model addresses two fundamental limitations of count-based n-gram models: the curse of dimensionality and data sparsity. For a 27-character vocabulary with context length n, count-based models require 27^n table entries, most zero. At n=10, that is ~2×10^14 entries. The MLP approach parameterizes the distribution as a composition of learned functions (embedding lookup followed by non-linear projection) whose parameter count grows linearly with context length, not exponentially. The key generalization mechanism is spatial similarity in the embedding space: contexts that map to nearby points in embedding space produce similar output distributions.',
       },
     },
     {
@@ -36,7 +36,7 @@ const mlpCharacterLanguageModel = {
         dev:
           'The specific engineering decisions in the MLP LM (embedding lookup via index instead of matrix multiply, .view() instead of .cat(), F.cross_entropy instead of manual softmax, train/val/test splits) are not artifacts of a toy model. They are the same decisions, at the same scale, that matter in production deep learning. The .view() vs .cat() performance difference, for instance, is the same optimization principle that underlies memory-efficient attention implementations in modern transformers. Learning it at small scale internalizes the principle.',
         interview:
-          'The Bengio et al. (2003) paper is the foundational reference for the neural probabilistic language model. Its contributions (discrete to continuous representation, composition via non-linear projection, maximum likelihood training) defined the trajectory of the field for two decades. The subsequent advances (word2vec, LSTMs, transformers) are refinements of the same basic insight: that language structure can be learned by mapping tokens to continuous vectors and training a function to predict the next token. Understanding the original MLP formulation is the shortest path to understanding why each subsequent advance was necessary and what problem it solved.',
+          'The 2003 paper "A Neural Probabilistic Language Model" is the foundational reference for the neural probabilistic language model. Its contributions (discrete to continuous representation, composition via non-linear projection, maximum likelihood training) defined the trajectory of the field for two decades. The subsequent advances (word2vec, LSTMs, transformers) are refinements of the same basic insight: that language structure can be learned by mapping tokens to continuous vectors and training a function to predict the next token. Understanding the original MLP formulation is the shortest path to understanding why each subsequent advance was necessary and what problem it solved.',
       },
     },
     {
@@ -91,8 +91,8 @@ const mlpCharacterLanguageModel = {
       content:
         'The "Update-to-Data Ratio" is a practical diagnostic for training health: compute std(gradient × learning_rate) / std(weights) for each layer. The target ratio is ~1e-3 (0.001). A ratio of 1e-5 means the network is learning too slowly to converge in a reasonable time. A ratio of 1e-1 means the learning rate is too aggressive and weights are being destroyed. Plotting this ratio across layers throughout training reveals whether gradients are flowing correctly through the full depth of the network: the deep learning equivalent of checking blood pressure across the circulatory system.',
       links: [
-        { label: 'Bengio et al. (2003), Neural Probabilistic Language Model', url: 'https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf' },
-        { label: 'Kaiming He et al. (2015), Delving Deep into Rectifiers', url: 'https://arxiv.org/abs/1502.01852' },
+        { label: 'A Neural Probabilistic Language Model (2003)', url: 'https://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf' },
+        { label: 'Delving Deep into Rectifiers (2015)', url: 'https://arxiv.org/abs/1502.01852' },
       ],
     },
   ],

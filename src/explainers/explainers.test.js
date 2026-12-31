@@ -4,6 +4,7 @@ import allExplainers from './index';
 import { getCategory } from './categories';
 import { START_HERE } from './homeCopy';
 import { INTERACTIVES } from '../components/explainers/interactives';
+import { PIECES } from '../components/explainers/story/Pieces';
 import { parseBlocks } from '../utils/richText';
 
 const KNOWN_INTERACTIVE_IDS = Object.keys(INTERACTIVES);
@@ -33,12 +34,12 @@ it('all explainers have required fields', () => {
     expect(typeof e.category).toBe('string');
     expect(typeof e.readingTime).toBe('number');
     expect(Array.isArray(e.sections)).toBe(true);
-    expect(e.sections.length).toBeGreaterThan(0);
+    if (e.kind !== 'story') expect(e.sections.length).toBeGreaterThan(0);
   }
 });
 
 it('all explainers have the required section types', () => {
-  for (const e of allExplainers.filter((x) => x.kind !== 'paper')) {
+  for (const e of allExplainers.filter((x) => !x.kind)) {
     const types = e.sections.map((s) => s.type);
     for (const required of REQUIRED_SECTIONS) {
       expect(types).toContain(required);
@@ -80,13 +81,15 @@ it('no explainer content contains em dashes or en dashes', () => {
 });
 
 it('all explainers have a visual section', () => {
-  for (const e of allExplainers.filter((x) => x.kind !== 'paper')) {
+  for (const e of allExplainers.filter((x) => !x.kind)) {
     const hasVisual = e.sections.some((s) => s.type === 'visual');
     expect(hasVisual).toBe(true);
   }
 });
 
-const textsOf = (e) => e.sections.flatMap(({ content }) =>
+const storyTexts = (s) => [...s.opening, ...s.scenes.flatMap((x) => [...x.say, ...(x.then || []), ...(x.under || [])]), ...s.ending.say, s.ending.then];
+
+const textsOf = (e) => e.kind === 'story' ? storyTexts(e) : e.sections.flatMap(({ content }) =>
   (typeof content === 'string' ? [content] : Object.values(content || {})));
 
 it('every internal link and homepage pick points at a published piece', () => {
@@ -127,4 +130,15 @@ it('papers name their source, link to the original and say what to doubt', () =>
     ['what', 'howItWorks', 'pipeline', 'numbers', 'confusion', 'takeaway', 'deeperDive'].forEach((t) => expect(types).toContain(t));
     expect(e.sections.find((s) => s.type === 'deeperDive').links[0].url).toMatch(/^https:/);
   }
+});
+
+it('a story has its pictures, short words before each piece, and pieces that exist', () => {
+  allExplainers.filter((e) => e.kind === 'story').forEach((e) => {
+    expect(findDashes(e, e.slug)).toEqual([]);
+    e.scenes.forEach((s) => {
+      expect([s.id, s.say.join(' ').split(/\s+/).length <= 125]).toEqual([s.id, true]);
+      if (s.image) expect(fs.existsSync(path.join(__dirname, '../../public', s.image.src))).toBe(true);
+      if (s.piece) expect([s.piece, !!PIECES[s.piece]]).toEqual([s.piece, true]);
+    });
+  });
 });

@@ -64,9 +64,9 @@ const whatComesFirst = {
     },
     {
       type: 'deeperDive',
-      content: "Eugene Yan's article compares how a dozen companies build this and finds nearly the same diagram each time. That is a good sign it is the right one.",
+      content: "The first link compares how a dozen companies build this and finds nearly the same diagram each time. That is a good sign it is the right one.",
       links: [
-        { label: "Eugene Yan: System design for recommendations and search", url: 'https://eugeneyan.com/writing/system-design-for-discovery/' },
+        { label: "System design for recommendations and search", url: 'https://eugeneyan.com/writing/system-design-for-discovery/' },
         { label: "Recommending What Video to Watch Next (YouTube, 2019)", url: 'https://dl.acm.org/doi/10.1145/3298689.3346997' },
       ],
     },

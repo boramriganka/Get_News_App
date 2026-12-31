@@ -64,7 +64,7 @@ const reactVsVue = {
     },
     {
       type: 'deeperDive',
-      content: 'Ryan Carniato (SolidJS creator) has written extensively on the reactivity model spectrum, from React\'s pull-based model to Solid\'s fine-grained push-based model. The Vue 3 RFC for the Composition API explains the design decisions in detail, including why it is additive rather than replacing the Options API. For React, the "Thinking in React" documentation section remains the clearest explanation of the React mental model.',
+      content: 'The creator of SolidJS has written extensively on the reactivity model spectrum, from React\'s pull-based model to Solid\'s fine-grained push-based model. The Vue 3 RFC for the Composition API explains the design decisions in detail, including why it is additive rather than replacing the Options API. For React, the "Thinking in React" documentation section remains the clearest explanation of the React mental model.',
       links: [
         { label: 'Vue Composition API RFC', url: 'https://github.com/vuejs/rfcs/blob/master/active-rfcs/0013-composition-api.md' },
         { label: 'Thinking in React', url: 'https://react.dev/learn/thinking-in-react' },

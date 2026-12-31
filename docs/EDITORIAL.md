@@ -13,6 +13,28 @@ finished is not enough. Before publishing, check that:
 Titles say what the piece explains. No promises, no "ultimate", no "actually".
 Slugs never change once published.
 
+## Search and suggestions
+
+Search terms and "read this first" live in `src/explainers/discover.js`. When a
+piece is added, give the technical words people type a place to lead to.
+
+Do not name the people who wrote the material behind a piece. Titles and links to
+the originals stay.
+
+## Stories
+
+A story (`kind: 'story'`, in `src/explainers/stories/`) is a page of its own:
+scenes with at most about a hundred words before something to touch or look at,
+and the engineering folded underneath. Everything told in it has to have happened.
+Where a piece can run the real code, it does: `stories/engine` holds files taken
+unchanged from Dear Memory.
+
+## Working from notes
+
+Study notes tell us what is worth explaining. They are not a draft. Use our own
+example, our own demo and our own numbers, link to official documentation, and
+check that no phrases came across before publishing.
+
 ## Papers and write-ups
 
 Pieces with `kind: 'paper'` describe other people's work. They have their own

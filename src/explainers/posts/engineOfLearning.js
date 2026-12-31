@@ -89,10 +89,10 @@ const engineOfLearning = {
     {
       type: 'deeperDive',
       content:
-        'The "hockey stick" initialization problem is documented in the makemore series by Andrej Karpathy. The empirical work on learning rate schedules is covered in the "Cyclical Learning Rates" paper (Smith, 2017) and the "1cycle policy" paper (Smith & Topin, 2018). The test set leakage problem is empirically documented in the CIFAR-10.1 paper (Recht et al., 2019). For gradient clipping vs loss clipping, the LSTM paper (Pascanu et al., 2013) introduced the gradient norm clipping technique as the correct intervention for exploding gradients.',
+        'The "hockey stick" initialization problem is documented in the makemore series. The empirical work on learning rate schedules is covered in the "Cyclical Learning Rates" paper (2017) and the "1cycle policy" paper (2018). The test set leakage problem is empirically documented in the CIFAR-10.1 paper. For gradient clipping vs loss clipping, a 2013 paper on training recurrent networks introduced gradient norm clipping as the correct intervention for exploding gradients.',
       links: [
-        { label: 'Smith (2017), Cyclical Learning Rates', url: 'https://arxiv.org/abs/1506.01186' },
-        { label: 'Recht et al. (2019), CIFAR-10.1 benchmark leakage', url: 'https://arxiv.org/abs/1806.00451' },
+        { label: 'Cyclical Learning Rates (2017)', url: 'https://arxiv.org/abs/1506.01186' },
+        { label: 'CIFAR-10.1 benchmark leakage', url: 'https://arxiv.org/abs/1806.00451' },
       ],
     },
   ],

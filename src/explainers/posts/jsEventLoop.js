@@ -64,10 +64,10 @@ const jsEventLoop = {
     },
     {
       type: 'deeperDive',
-      content: 'Philip Roberts\' "What the heck is the event loop anyway?" is the canonical talk that made this model accessible to a broad audience. The HTML Living Standard\'s "Processing model" section is the authoritative specification for the event loop in browsers. Jake Archibald\'s "Tasks, microtasks, queues and schedules" article provides a detailed, interactive exploration of the ordering rules. For Node.js, the libuv documentation explains how the event loop is implemented outside the browser.',
+      content: '"What the heck is the event loop anyway?" is the canonical talk that made this model accessible to a broad audience. The HTML Living Standard\'s "Processing model" section is the authoritative specification for the event loop in browsers. The "Tasks, microtasks, queues and schedules" article provides a detailed, interactive exploration of the ordering rules. For Node.js, the libuv documentation explains how the event loop is implemented outside the browser.',
       links: [
-        { label: 'Jake Archibald: Tasks, microtasks, queues and schedules', url: 'https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/' },
-        { label: 'Philip Roberts: What the heck is the event loop?', url: 'https://www.youtube.com/watch?v=8aGhZQkoFbQ' },
+        { label: 'Tasks, microtasks, queues and schedules', url: 'https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/' },
+        { label: 'What the heck is the event loop?', url: 'https://www.youtube.com/watch?v=8aGhZQkoFbQ' },
       ],
     },
   ],

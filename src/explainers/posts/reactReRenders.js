@@ -64,9 +64,9 @@ const reactReRenders = {
     },
     {
       type: 'deeperDive',
-      content: 'Dan Abramov\'s "Before You memo()" article makes the case that structural changes (like composition) are more effective than memoization for solving most re-render problems. The React documentation\'s "Preserving and Resetting State" section explains how component identity in the tree affects when state is preserved or reset. For concurrent mode internals, the React 18 working group notes explain how Suspense, transitions, and concurrent features interact with the rendering model.',
+      content: 'The article "Before You memo()" makes the case that structural changes (like composition) are more effective than memoization for solving most re-render problems. The React documentation\'s "Preserving and Resetting State" section explains how component identity in the tree affects when state is preserved or reset. For concurrent mode internals, the React 18 working group notes explain how Suspense, transitions, and concurrent features interact with the rendering model.',
       links: [
-        { label: 'Before You memo() by Dan Abramov', url: 'https://overreacted.io/before-you-memo/' },
+        { label: 'Before You memo()', url: 'https://overreacted.io/before-you-memo/' },
         { label: 'React Compiler docs', url: 'https://react.dev/learn/react-compiler' },
       ],
     },

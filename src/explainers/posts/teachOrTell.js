@@ -64,11 +64,11 @@ const teachOrTell = {
     },
     {
       type: 'deeperDive',
-      content: "The original LoRA paper is short and clear. Sebastian Raschka's notes come from running hundreds of experiments and answer the practical questions: which rank, which layers, how many epochs.",
+      content: "The original LoRA paper is short and clear. The practical notes linked below come from running hundreds of experiments and answer the practical questions: which rank, which layers, how many epochs.",
       links: [
-        { label: "LoRA (Hu et al., 2021)", url: 'https://arxiv.org/abs/2106.09685' },
+        { label: "LoRA paper (2021)", url: 'https://arxiv.org/abs/2106.09685' },
         { label: "LoRA Learns Less and Forgets Less", url: 'https://arxiv.org/abs/2405.09673' },
-        { label: "Raschka: practical tips for finetuning with LoRA", url: 'https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms' },
+        { label: "Practical tips for finetuning with LoRA", url: 'https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms' },
       ],
     },
   ],

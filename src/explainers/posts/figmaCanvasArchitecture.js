@@ -89,7 +89,7 @@ const figmaCanvasArchitecture = {
     {
       type: 'deeperDive',
       content:
-        'Figma\'s engineering blog has documented their use of Emscripten and WebGL for the core renderer. The Pretext library documentation describes the canvas-native text layout approach. For spatial indexing, the RBush library (R-tree implementation in JavaScript) is the standard open-source reference. The "retained mode vs immediate mode" distinction is covered in depth in Casey Muratori\'s "Immediate Mode GUI" essay, which applies equally to canvas rendering systems.',
+        'Figma\'s engineering blog has documented their use of Emscripten and WebGL for the core renderer. The Pretext library documentation describes the canvas-native text layout approach. For spatial indexing, the RBush library (R-tree implementation in JavaScript) is the standard open-source reference. The "retained mode vs immediate mode" distinction is covered in depth in the original "Immediate Mode GUI" material, which applies equally to canvas rendering systems.',
       links: [
         { label: 'Figma Engineering Blog', url: 'https://www.figma.com/blog/figma-is-powered-by-webassembly/' },
         { label: 'RBush, Fast R-tree spatial index', url: 'https://github.com/mourner/rbush' },

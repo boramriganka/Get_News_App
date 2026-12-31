@@ -64,11 +64,11 @@ const safeAgents = {
     },
     {
       type: 'deeperDive',
-      content: "Anthropic's guide makes the case for simple workflows before agents, with patterns for each. Simon Willison has written about prompt injection for years, and his posts are the clearest account of why it is hard to fix.",
+      content: "Anthropic's guide makes the case for simple workflows before agents, with patterns for each. The posts on prompt injection linked below go back years and are the clearest account of why it is hard to fix.",
       links: [
         { label: "Anthropic: Building effective agents", url: 'https://www.anthropic.com/engineering/building-effective-agents' },
         { label: "Defeating Prompt Injections by Design (CaMeL)", url: 'https://arxiv.org/abs/2503.18813' },
-        { label: "Simon Willison on prompt injection", url: 'https://simonwillison.net/tags/prompt-injection/' },
+        { label: "Posts on prompt injection", url: 'https://simonwillison.net/tags/prompt-injection/' },
       ],
     },
   ],
