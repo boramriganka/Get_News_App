@@ -1,6 +1,162 @@
 {
-  "updatedAt": "2027-01-01T00:18:46.528Z",
+  "updatedAt": "2027-01-01T08:04:35.268Z",
   "items": [
+    {
+      "id": "post_3046f5a887ea",
+      "type": "signal",
+      "title": "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+      "dek": "Signal note · 1 source · importance 0.76 · generated draft",
+      "sources": [
+        {
+          "title": "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+          "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+          "source": "Node.js releases"
+        }
+      ],
+      "tags": [
+        "javascript"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Node.js releases published “Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release”. The radar grouped this as a single-source story from Node.js releases on the JavaScript beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Runtime and language changes move the baseline every JavaScript codebase quietly depends on."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Check whether your Node/runtime version range is affected before this reaches production dependencies."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Node.js 2026-12-30 Node.js v27.0.0-alpha.0.6.0 (Alpha) Release",
+              "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0",
+              "source": "Node.js releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_7a8e13536ea2",
+      "createdAt": "2027-01-01T08:04:35.268Z",
+      "publishedAt": "2027-01-01T08:04:35.268Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_584a8f80edc2",
+      "type": "signal",
+      "title": "Vue v3.5.49",
+      "dek": "Signal note · 1 source · importance 0.79 · generated draft",
+      "sources": [
+        {
+          "title": "Vue v3.5.49",
+          "url": "https://github.com/vuejs/core/releases/tag/v3.5.49",
+          "source": "Vue releases"
+        }
+      ],
+      "tags": [
+        "vue"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vue releases published “Vue v3.5.49”. The radar grouped this as a single-source story from Vue releases on the Vue beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Changes in the Vue core or ecosystem tend to surface first as subtle reactivity or tooling differences."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "If you maintain a Vue app, scan the changelog for reactivity and SSR changes before upgrading."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Vue v3.5.49",
+              "url": "https://github.com/vuejs/core/releases/tag/v3.5.49",
+              "source": "Vue releases"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_a17a919f4673",
+      "createdAt": "2027-01-01T08:04:35.267Z",
+      "publishedAt": "2027-01-01T08:04:35.267Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_9713cd5bcc02",
+      "type": "signal",
+      "title": "Learning with empirical measures: practical transformers with universality guarantees",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Learning with empirical measures: practical transformers with universality guarantees",
+          "url": "https://arxiv.org/abs/2612.49054v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Learning with empirical measures: practical transformers with universality guarantees”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Learning with empirical measures: practical transformers with universality guarantees",
+              "url": "https://arxiv.org/abs/2612.49054v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_305f724418d9",
+      "createdAt": "2027-01-01T08:04:35.263Z",
+      "publishedAt": "2027-01-01T08:04:35.264Z",
+      "autoPublished": true
+    },
     {
       "id": "post_8b0561addcf7",
       "type": "signal",
@@ -7142,270 +7298,6 @@
       "clusterId": "clu_c5e3f442b250",
       "createdAt": "2026-12-22T01:18:46.506Z",
       "publishedAt": "2026-12-22T01:18:46.506Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fd29dc9d0025",
-      "type": "signal",
-      "title": "Gemini Helium now available on AI Gateway",
-      "dek": "Signal note · 4 sources · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Seedance 2.6 now available on AI Gateway",
-          "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Gemini Helium now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "raven-1 now available on AI Gateway for free",
-          "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "Deepgram now available on AI Gateway",
-          "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Gemini Helium now available on AI Gateway”. The radar grouped this as 4 related items across 1 source on the LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Seedance 2.6 now available on AI Gateway",
-              "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Gemini Helium now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "raven-1 now available on AI Gateway for free",
-              "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "Deepgram now available on AI Gateway",
-              "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_2db0de4efec5",
-      "createdAt": "2026-12-22T01:18:46.506Z",
-      "publishedAt": "2026-12-22T01:18:46.507Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_53962b74adde",
-      "type": "signal",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "dek": "Signal note · 1 source · importance 0.83 · generated draft",
-      "sources": [
-        {
-          "title": "Upload your agent logs to accelerate open-source LLM research",
-          "url": "https://commontraces.org/",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Upload your agent logs to accelerate open-source LLM research",
-          "url": "https://news.ycombinator.com/item?id=50996047",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "llm",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Upload your agent logs to accelerate open-source LLM research”. The radar grouped this as a single-source story from Hacker News on the LLMs, AI agents beat. It is drawing attention on Hacker News (234 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Upload your agent logs to accelerate open-source LLM research",
-              "url": "https://commontraces.org/",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Upload your agent logs to accelerate open-source LLM research",
-              "url": "https://news.ycombinator.com/item?id=50996047",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_9792cb49277f",
-      "createdAt": "2026-12-22T01:18:46.502Z",
-      "publishedAt": "2026-12-22T01:18:46.502Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_7aaf3d247f4c",
-      "type": "briefing",
-      "title": "Daily briefing — 2026-12-21",
-      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
-      "sources": [
-        {
-          "title": "Vite create-vite@9.4.2",
-          "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Vite v8.4.5",
-          "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
-          "source": "Vite releases"
-        },
-        {
-          "title": "These are the Copilot skills GitHub employees use every day",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-          "source": "GitHub Engineering"
-        },
-        {
-          "title": "Vite plugin-legacy@8.2.6",
-          "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
-          "source": "Vite releases"
-        },
-        {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "source": "Hacker News"
-        },
-        {
-          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "dev-productivity",
-        "typescript",
-        "browser",
-        "design-systems",
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "The radar ingested 38 signals from 4 sources in the last 24 hours. The strongest activity sits on the Developer productivity, AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Vite create-vite@9.4.2 — 1 source, importance 0.95, on the Developer productivity, TypeScript beat.",
-            "Vite v8.4.5 — 1 source, importance 0.95, on the Developer productivity, Browser internals beat.",
-            "These are the Copilot skills GitHub employees use every day — 1 source, importance 0.93, on the Developer productivity, AI coding tools beat.",
-            "Vite plugin-legacy@8.2.6 — 1 source, importance 0.67, on the Developer productivity beat.",
-            "Anthropic to block Claude from being used to pretrain new AI models — 1 source, importance 0.65, on the LLMs beat."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vite create-vite@9.4.2",
-              "url": "https://github.com/vitejs/vite/releases/tag/create-vite%409.4.2",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Vite v8.4.5",
-              "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5",
-              "source": "Vite releases"
-            },
-            {
-              "title": "These are the Copilot skills GitHub employees use every day",
-              "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-              "source": "GitHub Engineering"
-            },
-            {
-              "title": "Vite plugin-legacy@8.2.6",
-              "url": "https://github.com/vitejs/vite/releases/tag/plugin-legacy%408.2.6",
-              "source": "Vite releases"
-            },
-            {
-              "title": "Anthropic to block Claude from being used to pretrain new AI models",
-              "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-              "source": "Hacker News"
-            },
-            {
-              "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-              "url": "https://openai.com/index/gpt-ada-physics",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "type": "checklist",
-          "items": [
-            "Read the linked originals — this digest is a map, not the territory.",
-            "Check whether anything here touches a dependency you ship to production.",
-            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
-            "Measure your current baseline first so the improvement claim can actually be checked.",
-            "Run your strictest tsconfig against the new version in a branch before bumping the toolchain.",
-            "Verify against real devices or traces rather than assuming the engine change is invisible."
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": null,
-      "digestDate": "2026-12-21",
-      "createdAt": "2026-12-21T21:48:52.486Z",
-      "publishedAt": "2026-12-21T21:48:52.487Z",
       "autoPublished": true
     }
   ]
