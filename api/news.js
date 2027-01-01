@@ -18,6 +18,11 @@ module.exports = async (req, res) => {
       }
     });
     const data = await response.json();
+    // One answer serves everybody for three hours. The free account may ask 50 questions in 12
+    // hours and a full paper takes seven, so without this the eighth visitor gets no news.
+    if (response.ok && data.status === 'ok' && endpoint === 'top-headlines') {
+      res.setHeader('Cache-Control', 'public, s-maxage=10800, stale-while-revalidate=86400, stale-if-error=86400');
+    }
     res.status(response.status).json(data);
   } catch (error) {
     console.error('Proxy error:', error);

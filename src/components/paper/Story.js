@@ -42,6 +42,7 @@ const Small = styled.p`
   font: 520 12.5px/1.3 var(--font-sans);
   color: ${({ theme }) => theme.textSecondary};
   b { font-weight: 620; color: ${({ theme }) => theme.accent}; }
+  ${Cell}[data-hand='true'] & { padding-bottom: 9px; font-size: 18px; }
 `;
 
 // Printed in black, with dots. It gets its colours back when you look at it.
@@ -103,7 +104,7 @@ const On = styled.span`
   ${Cell}:hover & { text-decoration: underline; text-underline-offset: 3px; }
 `;
 
-const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
+const Story = ({ story, lead, height, onOpen, fetchAll, now, hand }) => {
   const { lead: a, papers, subject } = story;
   const box = useRef(null);
   const title = useRef(null);
@@ -130,9 +131,9 @@ const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
     const pad = parseFloat(getComputedStyle(el).paddingTop) + parseFloat(getComputedStyle(el).paddingBottom);
     const h = el.clientHeight - pad;
     const small = title.current.previousSibling?.offsetHeight || 0;
-    const show = has && w >= 170 && h >= (w > 300 ? 270 : 300);
-    const room = h * (lead ? (show ? 0.36 : 0.56) : show ? 0.4 : text.current ? 0.62 : 0.9);
-    let low = 16;
+    const show = has && w >= 170 && h >= (hand ? 330 : w > 300 ? 270 : 300);
+    const room = h * (lead ? (show ? (hand ? 0.42 : 0.36) : 0.56) : show ? 0.4 : text.current ? 0.62 : 0.9);
+    let low = hand ? 23 : 16;
     let high = lead ? Math.min(118, w / 4.4) : Math.min(58, w / 5.2);
     if (high < low) high = low;
     const h2 = title.current;
@@ -144,13 +145,13 @@ const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
     }
     h2.style.fontSize = `${low}px`;
     h2.style.overflowWrap = h2.scrollWidth > w ? 'anywhere' : 'normal';
-    el.dataset.small = String(low < 24 && !lead);
+    el.dataset.small = String(low < (hand ? 30 : 24) && !lead);
     setPicture(show);
     const t = text.current;
     if (!t) return;
-    const size = lead ? 17 : w > 260 ? 16 : 15;
+    const size = hand ? 20 : lead ? 17 : w > 260 ? 16 : 15;
     const line = Math.round(size * 1.36);
-    const cols = w > 560 ? 2 : 1;
+    const cols = w > (hand ? 380 : 560) ? 2 : 1;
     t.style.fontSize = `${size}px`;
     t.style.lineHeight = `${line}px`;
     t.style.columnCount = cols;
@@ -163,8 +164,8 @@ const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
     const lines = Math.min(all, Math.floor((show ? free * (lead ? 0.34 : 0.42) : free) / line));
     t.style.height = `${lines * line}px`;
     t.style.display = lines > 0 ? 'block' : 'none';
-    on.hidden = lines >= all;
-  }, [has, lead]);
+    on.hidden = lines >= all || (hand && lines < 2);
+  }, [has, lead, hand]);
 
   useLayoutEffect(() => { if (text.current) text.current.style.display = 'block'; fit(); }, [fit, height, paragraphs, picture]);
   useEffect(() => {
@@ -178,7 +179,7 @@ const Story = ({ story, lead, height, onOpen, fetchAll, now }) => {
   const words = paragraphs || [opening(a)].filter(Boolean);
   return (
     <Cell
-      ref={box} data-lead={!!lead} data-story={story.id} lang="en"
+      ref={box} data-hand={!!hand} data-lead={!!lead} data-story={story.id} lang="en"
       onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); onOpen(story, box.current); }}
     >
       <Small>{papers > 1 ? <><b>In {papers} papers</b>, </> : subject && <><b>{subject.papers} papers on {subject.name}</b>, </>}{[a.source?.name, ago(a.publishedAt, now)].filter(Boolean).join(', ')}</Small>

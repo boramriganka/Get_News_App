@@ -12,6 +12,7 @@ import { QUESTIONS } from '../../explainers/discover';
 import { readRecent } from '../../hooks/useRecent';
 import { openSearch } from '../ui/openSearch';
 import DepthControl from '../ui/DepthControl';
+import FoldedPaper from '../paper/FoldedPaper';
 import EventLoopModel from './interactives/EventLoopModel';
 import { Wrap, Section, Lead } from '../ui/editorial';
 
@@ -22,7 +23,12 @@ const Hero = styled.section`
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
 
-  @media (max-width: 1000px) { grid-template-columns: minmax(0, 1fr); }
+  @media (max-width: 1000px) {
+    grid-template-columns: minmax(0, 1fr);
+    /* on a phone the paper comes before the kitchen */
+    > :nth-child(2) { order: 3; }
+    > :nth-child(3) { order: 2; }
+  }
 `;
 
 const Pitch = styled.div`
@@ -264,6 +270,7 @@ const ExplainHome = () => {
             <Link to="/explained/javascript-event-loop">Read the whole piece on the event loop</Link>
           </Stage>
         </ThemeProvider>
+        <FoldedPaper />
       </Hero>
 
       {resume && (

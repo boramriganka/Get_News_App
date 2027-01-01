@@ -9,6 +9,7 @@ import HighlightTooltip from '../news/HighlightTooltip';
 import { StoryParagraphs } from '../news/StoryText';
 import { fetchText } from './articleText';
 import { byHand, known, learn } from './knows';
+import { SETTLE, rest, useSwipe } from './useSwipe';
 
 const calm = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -240,14 +241,18 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
     const w = g.clientWidth;
     const size = SIZES[how.size];
     const cols = w >= 1000 && w / size > 46 ? 2 : 1;
-    const gap = cols === 2 ? Math.round(w * 0.07) : 60;
+    let gap = cols === 2 ? Math.round(w * 0.07) : 60;
     const most = size * 33; // about 66 letters
     const side = Math.max(w < 600 ? 20 * SIDES[how.side] : w * 0.05 * SIDES[how.side], (w - (cols * most * (how.side === 'Narrow' ? 1.25 : how.side === 'Wide' ? 0.82 : 1) + (cols - 1) * gap)) / 2);
     const col = Math.floor((w - side * 2 - (cols - 1) * gap) / cols);
     const f = flow.current;
     const open = col * cols + gap * (cols - 1);
-    Object.assign(f.parentNode.style, { width: `${open}px`, marginLeft: `${Math.round((w - open) / 2)}px` }); // hides the pages on either side
-    Object.assign(f.style, { columnWidth: `${col}px`, columnCount: cols, columnGap: `${gap}px` });
+    const edge = Math.round((w - open) / 2);
+    // One column: the next page begins exactly where the window ends, so it can be pushed in from
+    // there. Two columns: a frame hides the pages on either side.
+    if (cols === 1) gap = w - col;
+    Object.assign(f.parentNode.style, cols === 1 ? { width: '100%', marginLeft: 0 } : { width: `${open}px`, marginLeft: `${edge}px` });
+    Object.assign(f.style, { width: `${open}px`, marginLeft: cols === 1 ? `${edge}px` : 0, columnWidth: `${col}px`, columnCount: cols, columnGap: `${gap}px` });
     const step = (col + gap) * cols;
     const pages = Math.max(1, Math.ceil((f.scrollWidth - 2) / step));
     setM({ pages, step, cols, col, gap });
@@ -338,6 +343,25 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
     return () => document.removeEventListener('keydown', key);
   }, [panel, onClose, go, page, m.pages]);
 
+  const at = useCallback((x) => { flow.current.style.transform = `translate3d(${x}px, 0, 0)`; }, []);
+  useSwipe(glass, {
+    off: m.pages < 2,
+    can: (dir) => page + dir >= 0 && page + dir < m.pages,
+    start: () => {
+      const now = new DOMMatrix(getComputedStyle(flow.current).transform).e;
+      nudge.current?.cancel();
+      flow.current.style.transition = 'none';
+      return now + page * m.step; // caught while it was still moving
+    },
+    move: (d) => at(-page * m.step + d),
+    end: (dir, d, speed) => {
+      const to = page + dir;
+      flow.current.style.transition = calm() ? 'none' : `transform ${rest(Math.abs((page - to) * m.step - d), speed)}ms ${SETTLE}`;
+      at(-to * m.step);
+      if (dir) go(to);
+    },
+  });
+
   // A focused link in a column further on must not drag the text sideways.
   const still = (e) => { e.currentTarget.scrollLeft = 0; };
 
@@ -346,9 +370,7 @@ const Reader = ({ story, from, to, leaving, onClose, next, onNext, more = [] }) 
     down.current = null;
     if (!d || e.target.closest('a, button')) return;
     if (panel) { setPanel(false); return; }
-    const [dx, dy] = [e.clientX - d.x, e.clientY - d.y];
-    if (e.pointerType !== 'mouse' && Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.4) { go(page + (dx < 0 ? 1 : -1)); return; }
-    if (Math.hypot(dx, dy) > 8 || Date.now() - d.t > 450 || String(window.getSelection())) return;
+    if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > 8 || Date.now() - d.t > 450 || String(window.getSelection())) return;
     const x = e.clientX / window.innerWidth;
     if (x < 0.3) go(page - 1); else go(page + 1);
   };

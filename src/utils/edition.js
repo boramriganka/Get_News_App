@@ -89,7 +89,8 @@ const picturedFirst = (list) => {
   return i > 0 ? [list[i], ...list.slice(0, i), ...list.slice(i + 1)] : list;
 };
 
-export const makeEdition = (articles, now = Date.now()) => {
+export const makeEdition = (articles, now = Date.now(), most = 0) => {
+  const [onFront, onEach] = most ? [most, most] : [FRONT, INSIDE]; // a small sheet has room for fewer
   // The very same headline in two papers is one story, however short it is.
   const same = {};
   const list = (articles || []).filter((a) => a?.title && a.url);
@@ -114,14 +115,14 @@ export const makeEdition = (articles, now = Date.now()) => {
   const front = [];
   stories.forEach((s) => {
     const room = s.section === SECTIONS[0][0] ? 6 : 3;
-    if (front.length < FRONT && (count[s.section] || 0) < room && (!s.subject || (count[`#${s.subject.key}`] || 0) < 2)) {
+    if (front.length < onFront && (count[s.section] || 0) < room && (!s.subject || (count[`#${s.subject.key}`] || 0) < 2)) {
       [s.section, `#${s.subject?.key}`].forEach((k) => { count[k] = (count[k] || 0) + 1; });
       front.push(s); }
   });
   const taken = new Set(front);
   const pages = [{ name: 'Front page', stories: weigh(picturedFirst(front)) }];
   SECTIONS.forEach(([name]) => {
-    const rest = stories.filter((s) => s.section === name && !taken.has(s)).slice(0, INSIDE);
+    const rest = stories.filter((s) => s.section === name && !taken.has(s)).slice(0, onEach);
     if (rest.length >= LEAST) pages.push({ name, stories: weigh(picturedFirst(rest)) });
   });
   return pages;
@@ -178,7 +179,8 @@ const filling = (s) => (s.lead?.urlToImage ? 1 : 0.5 + 0.2 * Math.min(1, opening
 
 const HEIGHT = { 12: [270, 820], 8: [280, 640], 4: [250, 560] };
 
-export const layOut = (stories, width, flip = false) => {
+// With a height, the bands are stretched or pressed until the sheet is exactly full.
+export const layOut = (stories, width, flip = false, tall = 0) => {
   const cols = width >= 1040 ? 12 : width >= 640 ? 8 : 4;
   const plan = PLANS[cols];
   const [low, high] = HEIGHT[cols];
@@ -202,5 +204,9 @@ export const layOut = (stories, width, flip = false) => {
     let at = 1;
     return { height, groups: groups.map((g, i) => { const from = at; at += wide[i]; return { from, cols: wide[i], stories: g.map((s) => ({ story: s, part: s.weight / sums[i] })) }; }) };
   });
+  if (tall) {
+    const all = bands.reduce((a, b) => a + b.height, 0);
+    bands.forEach((b) => { b.height = (b.height * tall) / all; });
+  }
   return { cols, bands };
 };
