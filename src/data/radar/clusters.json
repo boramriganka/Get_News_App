@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:26:56.340Z",
+  "updatedAt": "2027-01-01T02:08:06.172Z",
   "items": [
     {
       "id": "clu_df3e6b76ef15",
@@ -18,7 +18,7 @@
       ],
       "size": 1,
       "importance": 0.93,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-30T16:00:00.000Z",
       "latestAt": "2026-12-30T16:00:00.000Z"
     },
@@ -58,7 +58,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.88,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-30T18:59:37.000Z",
       "latestAt": "2026-12-30T18:59:37.000Z"
     },
@@ -241,7 +241,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-30T18:32:42.000Z",
       "latestAt": "2026-12-30T18:32:42.000Z"
     },
@@ -443,7 +443,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-29T18:06:09.000Z",
       "latestAt": "2026-12-29T18:06:09.000Z"
     },
@@ -485,7 +485,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.67,
+      "novelty": 1,
       "firstSeenAt": "2026-12-29T17:56:38.000Z",
       "latestAt": "2026-12-29T17:56:38.000Z"
     },
@@ -586,7 +586,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-29T04:38:14.000Z",
       "latestAt": "2026-12-29T04:38:14.000Z"
     },
@@ -607,7 +607,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 0.91,
       "firstSeenAt": "2026-12-29T04:37:30.000Z",
       "latestAt": "2026-12-29T04:37:30.000Z"
     },
@@ -688,7 +688,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.9,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-29T04:24:12.000Z",
       "latestAt": "2026-12-29T04:24:12.000Z"
     },
@@ -709,7 +709,7 @@
       ],
       "size": 1,
       "importance": 0.9,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-29T04:23:12.000Z",
       "latestAt": "2026-12-29T04:23:12.000Z"
     },
@@ -774,124 +774,23 @@
       "latestAt": "2026-12-29T04:12:24.000Z"
     },
     {
-      "id": "clu_24f89a036903",
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "leadId": "sig_c742e00880a2",
+      "id": "clu_a17a919f4673",
+      "title": "Vue v3.5.49",
+      "leadId": "sig_a5a85a548068",
       "memberIds": [
-        "sig_c742e00880a2"
+        "sig_a5a85a548068"
       ],
       "tags": [
-        "ai-papers",
-        "agents"
+        "vue"
       ],
       "sources": [
-        "arxiv-ai"
+        "rel-vue"
       ],
       "size": 1,
-      "importance": 0.9,
+      "importance": 0.79,
       "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:59:43.000Z",
-      "latestAt": "2026-12-28T18:59:43.000Z"
-    },
-    {
-      "id": "clu_bf4802a5ea27",
-      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-      "leadId": "sig_f35a86486b19",
-      "memberIds": [
-        "sig_f35a86486b19"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.89,
-      "firstSeenAt": "2026-12-28T18:59:05.000Z",
-      "latestAt": "2026-12-28T18:59:05.000Z"
-    },
-    {
-      "id": "clu_11b0012eea3e",
-      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-      "leadId": "sig_3561cb1df91f",
-      "memberIds": [
-        "sig_3561cb1df91f"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:58:01.000Z",
-      "latestAt": "2026-12-28T18:58:01.000Z"
-    },
-    {
-      "id": "clu_36683dd0f706",
-      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-      "leadId": "sig_a6cbbaea0c95",
-      "memberIds": [
-        "sig_a6cbbaea0c95"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-28T18:56:44.000Z",
-      "latestAt": "2026-12-28T18:56:44.000Z"
-    },
-    {
-      "id": "clu_ca32dce59875",
-      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-      "leadId": "sig_9ccb8d2acee0",
-      "memberIds": [
-        "sig_9ccb8d2acee0"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:56:11.000Z",
-      "latestAt": "2026-12-28T18:56:11.000Z"
-    },
-    {
-      "id": "clu_1d9bdc85e857",
-      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-      "leadId": "sig_498504bc0829",
-      "memberIds": [
-        "sig_498504bc0829"
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.9,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:49:10.000Z",
-      "latestAt": "2026-12-28T18:49:10.000Z"
+      "firstSeenAt": "2027-01-01T01:37:42.000Z",
+      "latestAt": "2027-01-01T01:37:42.000Z"
     },
     {
       "id": "clu_7a8e13536ea2",
@@ -1250,7 +1149,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-29T18:53:44.000Z",
       "latestAt": "2026-12-29T18:53:44.000Z"
     },
@@ -1364,7 +1263,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.93,
+      "novelty": 0.94,
       "firstSeenAt": "2026-12-29T18:35:46.000Z",
       "latestAt": "2026-12-29T18:35:46.000Z"
     },
@@ -1497,7 +1396,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-12-29T04:51:46.000Z",
       "latestAt": "2026-12-29T04:51:46.000Z"
     },
@@ -1535,7 +1434,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.82,
+      "novelty": 0.88,
       "firstSeenAt": "2026-12-29T04:43:45.000Z",
       "latestAt": "2026-12-29T04:43:45.000Z"
     },
@@ -1573,7 +1472,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-29T04:29:21.000Z",
       "latestAt": "2026-12-29T04:29:21.000Z"
     },
@@ -1611,7 +1510,7 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-29T04:28:15.000Z",
       "latestAt": "2026-12-29T04:28:15.000Z"
     },
@@ -1649,104 +1548,9 @@
       ],
       "size": 1,
       "importance": 0.7,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-29T04:16:03.000Z",
       "latestAt": "2026-12-29T04:16:03.000Z"
-    },
-    {
-      "id": "clu_e9e5b39ce705",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "leadId": "sig_503066114949",
-      "memberIds": [
-        "sig_503066114949"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-28T18:59:09.000Z",
-      "latestAt": "2026-12-28T18:59:09.000Z"
-    },
-    {
-      "id": "clu_e630e3dd6438",
-      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
-      "leadId": "sig_186aaca5da9c",
-      "memberIds": [
-        "sig_186aaca5da9c"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:50:34.000Z",
-      "latestAt": "2026-12-28T18:50:34.000Z"
-    },
-    {
-      "id": "clu_82757bd196e3",
-      "title": "A predictive framework for non-stationary change-point detection",
-      "leadId": "sig_2eb377354372",
-      "memberIds": [
-        "sig_2eb377354372"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:49:54.000Z",
-      "latestAt": "2026-12-28T18:49:54.000Z"
-    },
-    {
-      "id": "clu_dd4337efe010",
-      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-      "leadId": "sig_9c00ffe0d40e",
-      "memberIds": [
-        "sig_9c00ffe0d40e"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:48:13.000Z",
-      "latestAt": "2026-12-28T18:48:13.000Z"
-    },
-    {
-      "id": "clu_4827983dc368",
-      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
-      "leadId": "sig_7e66b5910f1f",
-      "memberIds": [
-        "sig_7e66b5910f1f"
-      ],
-      "tags": [
-        "ai-papers"
-      ],
-      "sources": [
-        "arxiv-ai"
-      ],
-      "size": 1,
-      "importance": 0.7,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T18:47:21.000Z",
-      "latestAt": "2026-12-28T18:47:21.000Z"
     },
     {
       "id": "clu_0616c39594be",
@@ -1801,7 +1605,7 @@
       ],
       "size": 1,
       "importance": 0.67,
-      "novelty": 0.94,
+      "novelty": 0.92,
       "firstSeenAt": "2026-12-29T14:16:35Z",
       "latestAt": "2026-12-29T14:16:35Z"
     },
@@ -1844,6 +1648,25 @@
       "latestAt": "2026-12-28T20:36:56Z"
     },
     {
+      "id": "clu_e7693469daaf",
+      "title": "Claude Sift Beacon Evidence",
+      "leadId": "sig_30ad3e9051d1",
+      "memberIds": [
+        "sig_30ad3e9051d1"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.66,
+      "novelty": 0.75,
+      "firstSeenAt": "2026-12-31T08:50:46Z",
+      "latestAt": "2026-12-31T08:50:46Z"
+    },
+    {
       "id": "clu_91f37e0091cb",
       "title": "Shrooms.md – recreational drugs for your agent",
       "leadId": "sig_6396aec831b3",
@@ -1880,25 +1703,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-12-29T15:45:09Z",
       "latestAt": "2026-12-29T15:45:09Z"
-    },
-    {
-      "id": "clu_e7693469daaf",
-      "title": "Claude Sift Beacon Evidence",
-      "leadId": "sig_30ad3e9051d1",
-      "memberIds": [
-        "sig_30ad3e9051d1"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.65,
-      "novelty": 0.75,
-      "firstSeenAt": "2026-12-31T08:50:46Z",
-      "latestAt": "2026-12-31T08:50:46Z"
     },
     {
       "id": "clu_0f868dbcaad7",
@@ -1977,6 +1781,25 @@
       "latestAt": "2026-12-29T14:26:54Z"
     },
     {
+      "id": "clu_4b5c9db27077",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "leadId": "sig_a9aeabbf6af6",
+      "memberIds": [
+        "sig_a9aeabbf6af6"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.63,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-12-31T22:05:00Z",
+      "latestAt": "2026-12-31T22:05:00Z"
+    },
+    {
       "id": "clu_f5e0f60c9330",
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "leadId": "sig_29fab4f810db",
@@ -2032,6 +1855,44 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-29T00:18:46Z",
       "latestAt": "2026-12-29T00:18:46Z"
+    },
+    {
+      "id": "clu_6d3dd4b585dc",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "leadId": "sig_289ee55cfadf",
+      "memberIds": [
+        "sig_289ee55cfadf"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.8,
+      "firstSeenAt": "2026-12-31T23:58:38Z",
+      "latestAt": "2026-12-31T23:58:38Z"
+    },
+    {
+      "id": "clu_297cd87b9505",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "leadId": "sig_d80a30cbf72e",
+      "memberIds": [
+        "sig_d80a30cbf72e"
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.61,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-31T22:05:10Z",
+      "latestAt": "2026-12-31T22:05:10Z"
     },
     {
       "id": "clu_1faf52af8aba",
@@ -2167,25 +2028,6 @@
       "latestAt": "2026-12-29T06:07:01Z"
     },
     {
-      "id": "clu_0eef6ba98dd5",
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "leadId": "sig_c47fdff204bd",
-      "memberIds": [
-        "sig_c47fdff204bd"
-      ],
-      "tags": [
-        "llm"
-      ],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.59,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-28T20:15:36Z",
-      "latestAt": "2026-12-28T20:15:36Z"
-    },
-    {
       "id": "clu_99d4c8d95208",
       "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
       "leadId": "sig_9948be96ad71",
@@ -2203,6 +2045,25 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-29T00:58:12Z",
       "latestAt": "2026-12-29T00:58:12Z"
+    },
+    {
+      "id": "clu_ddbf0977caa3",
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "leadId": "sig_148a50ec16e5",
+      "memberIds": [
+        "sig_148a50ec16e5"
+      ],
+      "tags": [
+        "agents"
+      ],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.55,
+      "novelty": 1,
+      "firstSeenAt": "2027-01-01T01:24:45Z",
+      "latestAt": "2027-01-01T01:24:45Z"
     },
     {
       "id": "clu_b9f93c4f2b46",
@@ -2345,38 +2206,39 @@
       "latestAt": "2026-12-29T16:56:17Z"
     },
     {
-      "id": "clu_98504d22bd20",
-      "title": "Time to DeClaude",
-      "leadId": "sig_4534ed39f70b",
+      "id": "clu_5b7ef9f47f1a",
+      "title": "Grok 5",
+      "leadId": "sig_bf63ea3e0bc6",
       "memberIds": [
-        "sig_4534ed39f70b"
+        "sig_bf63ea3e0bc6",
+        "sig_8b75178096b7"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
-      "size": 1,
-      "importance": 0.36,
+      "size": 2,
+      "importance": 0.35,
       "novelty": 1,
-      "firstSeenAt": "2026-12-28T20:36:07Z",
-      "latestAt": "2026-12-28T20:36:07Z"
+      "firstSeenAt": "2026-12-31T20:43:39Z",
+      "latestAt": "2026-12-31T23:40:31Z"
     },
     {
-      "id": "clu_746400ee27c1",
-      "title": "The Mind of a DeepSeek Engineer",
-      "leadId": "sig_e2333778a880",
+      "id": "clu_38d33cacad38",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "leadId": "sig_90f724a692a3",
       "memberIds": [
-        "sig_e2333778a880"
+        "sig_90f724a692a3"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.36,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T19:51:59Z",
-      "latestAt": "2026-12-28T19:51:59Z"
+      "importance": 0.35,
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-31T18:35:42Z",
+      "latestAt": "2026-12-31T18:35:42Z"
     },
     {
       "id": "clu_84e120fa5fa6",
@@ -2459,43 +2321,9 @@
       ],
       "size": 1,
       "importance": 0.35,
-      "novelty": 0.93,
+      "novelty": 1,
       "firstSeenAt": "2026-12-29T01:30:04Z",
       "latestAt": "2026-12-29T01:30:04Z"
-    },
-    {
-      "id": "clu_e7a6092226ec",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "leadId": "sig_e462367be38a",
-      "memberIds": [
-        "sig_e462367be38a"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T20:16:25Z",
-      "latestAt": "2026-12-28T20:16:25Z"
-    },
-    {
-      "id": "clu_057606ca01ed",
-      "title": "What will enter the public domain in 2027?",
-      "leadId": "sig_d07916855ac0",
-      "memberIds": [
-        "sig_d07916855ac0"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.35,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T19:39:32Z",
-      "latestAt": "2026-12-28T19:39:32Z"
     },
     {
       "id": "clu_769ac09e9a42",
@@ -2663,7 +2491,7 @@
       ],
       "size": 1,
       "importance": 0.34,
-      "novelty": 0.92,
+      "novelty": 0.93,
       "firstSeenAt": "2026-12-29T17:06:32Z",
       "latestAt": "2026-12-29T17:06:32Z"
     },
@@ -2737,11 +2565,11 @@
       "latestAt": "2026-12-28T20:39:57Z"
     },
     {
-      "id": "clu_38d33cacad38",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "leadId": "sig_90f724a692a3",
+      "id": "clu_be853f3934cc",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "leadId": "sig_4c6ab9431c9c",
       "memberIds": [
-        "sig_90f724a692a3"
+        "sig_4c6ab9431c9c"
       ],
       "tags": [],
       "sources": [
@@ -2749,9 +2577,9 @@
       ],
       "size": 1,
       "importance": 0.33,
-      "novelty": 0.88,
-      "firstSeenAt": "2026-12-31T18:35:42Z",
-      "latestAt": "2026-12-31T18:35:42Z"
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-31T22:33:02Z",
+      "latestAt": "2026-12-31T22:33:02Z"
     },
     {
       "id": "clu_cf13dffe7665",
@@ -3009,11 +2837,11 @@
       "latestAt": "2026-12-29T01:13:50Z"
     },
     {
-      "id": "clu_5b7ef9f47f1a",
-      "title": "Grok 5",
-      "leadId": "sig_bf63ea3e0bc6",
+      "id": "clu_d52a205c09fd",
+      "title": "What Do People Do All Day?",
+      "leadId": "sig_9cb19dde0797",
       "memberIds": [
-        "sig_bf63ea3e0bc6"
+        "sig_9cb19dde0797"
       ],
       "tags": [],
       "sources": [
@@ -3021,9 +2849,26 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-31T20:43:39Z",
-      "latestAt": "2026-12-31T20:43:39Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2026-12-31T23:45:18Z",
+      "latestAt": "2026-12-31T23:45:18Z"
+    },
+    {
+      "id": "clu_9e97fe7adc40",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "leadId": "sig_0da21465f344",
+      "memberIds": [
+        "sig_0da21465f344"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.32,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-31T16:39:45Z",
+      "latestAt": "2026-12-31T16:39:45Z"
     },
     {
       "id": "clu_6ef68d8f73cc",
@@ -3174,7 +3019,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-30T19:51:05Z",
       "latestAt": "2026-12-30T19:51:05Z"
     },
@@ -3242,7 +3087,7 @@
       ],
       "size": 1,
       "importance": 0.32,
-      "novelty": 0.8,
+      "novelty": 1,
       "firstSeenAt": "2026-12-29T03:48:08Z",
       "latestAt": "2026-12-29T03:48:08Z"
     },
@@ -3281,21 +3126,55 @@
       "latestAt": "2026-12-28T22:35:04Z"
     },
     {
-      "id": "clu_6cfabe8551c1",
-      "title": "Mosquito biting preferences at a large music festival",
-      "leadId": "sig_8ba1d283fedd",
+      "id": "clu_b43f9e01c640",
+      "title": "Open Problems in History",
+      "leadId": "sig_0919f6cffa22",
       "memberIds": [
-        "sig_8ba1d283fedd"
+        "sig_0919f6cffa22"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.32,
+      "importance": 0.31,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-31T22:28:34Z",
+      "latestAt": "2026-12-31T22:28:34Z"
+    },
+    {
+      "id": "clu_6f33c8577f8d",
+      "title": "Fil-C Forks",
+      "leadId": "sig_faa72d34b080",
+      "memberIds": [
+        "sig_faa72d34b080"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
       "novelty": 1,
-      "firstSeenAt": "2026-12-28T19:36:56Z",
-      "latestAt": "2026-12-28T19:36:56Z"
+      "firstSeenAt": "2026-12-31T21:41:33Z",
+      "latestAt": "2026-12-31T21:41:33Z"
+    },
+    {
+      "id": "clu_2dab8cb31cbf",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "leadId": "sig_e012674e3526",
+      "memberIds": [
+        "sig_e012674e3526"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.31,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-31T19:20:25Z",
+      "latestAt": "2026-12-31T19:20:25Z"
     },
     {
       "id": "clu_1d67c2750b4e",
@@ -3313,23 +3192,6 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-12-31T18:04:40Z",
       "latestAt": "2026-12-31T18:04:40Z"
-    },
-    {
-      "id": "clu_9e97fe7adc40",
-      "title": "Nimony 6.0.0 – The final evolution of Nim",
-      "leadId": "sig_0da21465f344",
-      "memberIds": [
-        "sig_0da21465f344"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.31,
-      "novelty": 0.9,
-      "firstSeenAt": "2026-12-31T16:39:45Z",
-      "latestAt": "2026-12-31T16:39:45Z"
     },
     {
       "id": "clu_fbf0e980cb40",
@@ -3582,7 +3444,7 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.82,
+      "novelty": 0.88,
       "firstSeenAt": "2026-12-29T05:12:17Z",
       "latestAt": "2026-12-29T05:12:17Z"
     },
@@ -3616,26 +3478,43 @@
       ],
       "size": 1,
       "importance": 0.31,
-      "novelty": 0.95,
+      "novelty": 1,
       "firstSeenAt": "2026-12-28T20:39:24Z",
       "latestAt": "2026-12-28T20:39:24Z"
     },
     {
-      "id": "clu_1d2228a11c43",
-      "title": "Old cRPGs on a Cheap Plastic Handheld",
-      "leadId": "sig_00f43aeed659",
+      "id": "clu_3158b9228a63",
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "leadId": "sig_b68c4a588697",
       "memberIds": [
-        "sig_00f43aeed659"
+        "sig_b68c4a588697"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.31,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T19:48:43Z",
-      "latestAt": "2026-12-28T19:48:43Z"
+      "importance": 0.3,
+      "novelty": 0.9,
+      "firstSeenAt": "2026-12-31T22:13:04Z",
+      "latestAt": "2026-12-31T22:13:04Z"
+    },
+    {
+      "id": "clu_ee6608f355f9",
+      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
+      "leadId": "sig_985e3526496b",
+      "memberIds": [
+        "sig_985e3526496b"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-31T20:11:10Z",
+      "latestAt": "2026-12-31T20:11:10Z"
     },
     {
       "id": "clu_86fd5d9e75c4",
@@ -3684,7 +3563,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.88,
+      "novelty": 0.9,
       "firstSeenAt": "2026-12-30T14:28:52Z",
       "latestAt": "2026-12-30T14:28:52Z"
     },
@@ -3721,6 +3600,23 @@
       "novelty": 0.93,
       "firstSeenAt": "2026-12-30T05:06:33Z",
       "latestAt": "2026-12-30T05:06:33Z"
+    },
+    {
+      "id": "clu_47dba1b8f063",
+      "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+      "leadId": "sig_c34a357842a2",
+      "memberIds": [
+        "sig_c34a357842a2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.3,
+      "novelty": 0.91,
+      "firstSeenAt": "2026-12-29T21:27:10Z",
+      "latestAt": "2026-12-29T21:27:10Z"
     },
     {
       "id": "clu_f2c5601d9716",
@@ -3803,7 +3699,7 @@
       ],
       "size": 1,
       "importance": 0.3,
-      "novelty": 0.92,
+      "novelty": 1,
       "firstSeenAt": "2026-12-28T23:09:32Z",
       "latestAt": "2026-12-28T23:09:32Z"
     },
@@ -3825,21 +3721,21 @@
       "latestAt": "2026-12-28T22:25:55Z"
     },
     {
-      "id": "clu_40d043225a01",
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "leadId": "sig_6a21c6f1d84f",
+      "id": "clu_622dbd349e9d",
+      "title": "The $25B Eigenvector [pdf]",
+      "leadId": "sig_e1352b931355",
       "memberIds": [
-        "sig_6a21c6f1d84f"
+        "sig_e1352b931355"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.3,
-      "novelty": 0.94,
-      "firstSeenAt": "2026-12-28T20:35:37Z",
-      "latestAt": "2026-12-28T20:35:37Z"
+      "importance": 0.29,
+      "novelty": 0.9,
+      "firstSeenAt": "2027-01-01T00:33:49Z",
+      "latestAt": "2027-01-01T00:33:49Z"
     },
     {
       "id": "clu_704d523809ca",
@@ -3857,23 +3753,6 @@
       "novelty": 0.89,
       "firstSeenAt": "2026-12-31T19:26:24Z",
       "latestAt": "2026-12-31T19:26:24Z"
-    },
-    {
-      "id": "clu_2dab8cb31cbf",
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "leadId": "sig_e012674e3526",
-      "memberIds": [
-        "sig_e012674e3526"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.29,
-      "novelty": 0.93,
-      "firstSeenAt": "2026-12-31T19:20:25Z",
-      "latestAt": "2026-12-31T19:20:25Z"
     },
     {
       "id": "clu_0bb1337820b0",
@@ -3976,6 +3855,23 @@
       "novelty": 1,
       "firstSeenAt": "2026-12-29T20:16:18Z",
       "latestAt": "2026-12-29T20:16:18Z"
+    },
+    {
+      "id": "clu_bef4f0ac9886",
+      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "leadId": "sig_a937810f8cea",
+      "memberIds": [
+        "sig_a937810f8cea"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.29,
+      "novelty": 0.93,
+      "firstSeenAt": "2026-12-29T15:33:06Z",
+      "latestAt": "2026-12-29T15:33:06Z"
     },
     {
       "id": "clu_76e6fab1ee3b",
@@ -4092,7 +3988,7 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.88,
+      "novelty": 1,
       "firstSeenAt": "2026-12-28T21:28:47Z",
       "latestAt": "2026-12-28T21:28:47Z"
     },
@@ -4109,9 +4005,43 @@
       ],
       "size": 1,
       "importance": 0.29,
-      "novelty": 0.83,
+      "novelty": 1,
       "firstSeenAt": "2026-12-28T20:36:38Z",
       "latestAt": "2026-12-28T20:36:38Z"
+    },
+    {
+      "id": "clu_13eb36e15bef",
+      "title": "Plaud – Cybersecurity Incident",
+      "leadId": "sig_1047a7a43b5e",
+      "memberIds": [
+        "sig_1047a7a43b5e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.86,
+      "firstSeenAt": "2026-12-31T23:32:05Z",
+      "latestAt": "2026-12-31T23:32:05Z"
+    },
+    {
+      "id": "clu_4b4e3cae8264",
+      "title": "Firecracker for macOS",
+      "leadId": "sig_3928909d088f",
+      "memberIds": [
+        "sig_3928909d088f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 1,
+      "firstSeenAt": "2026-12-31T23:20:07Z",
+      "latestAt": "2026-12-31T23:20:07Z"
     },
     {
       "id": "clu_7fa9a5ede1a3",
@@ -4199,6 +4129,23 @@
       "latestAt": "2026-12-29T14:27:01Z"
     },
     {
+      "id": "clu_d178f9581db3",
+      "title": "Eliminating Dead Code: Strategies and Risks",
+      "leadId": "sig_3a48ada7f56e",
+      "memberIds": [
+        "sig_3a48ada7f56e"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.28,
+      "novelty": 0.92,
+      "firstSeenAt": "2026-12-29T12:45:45Z",
+      "latestAt": "2026-12-29T12:45:45Z"
+    },
+    {
       "id": "clu_8dd8cca5d4b2",
       "title": "Scientists turned fish cells into lasers",
       "leadId": "sig_8ae15274167e",
@@ -4233,11 +4180,11 @@
       "latestAt": "2026-12-29T03:01:36Z"
     },
     {
-      "id": "clu_ee6608f355f9",
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf]",
-      "leadId": "sig_985e3526496b",
+      "id": "clu_e12e01d923d0",
+      "title": "AI isn't out of control. Its CEOs are",
+      "leadId": "sig_fa35ced1d3e0",
       "memberIds": [
-        "sig_985e3526496b"
+        "sig_fa35ced1d3e0"
       ],
       "tags": [],
       "sources": [
@@ -4245,9 +4192,9 @@
       ],
       "size": 1,
       "importance": 0.27,
-      "novelty": 0.92,
-      "firstSeenAt": "2026-12-31T20:11:10Z",
-      "latestAt": "2026-12-31T20:11:10Z"
+      "novelty": 0.88,
+      "firstSeenAt": "2027-01-01T01:20:18Z",
+      "latestAt": "2027-01-01T01:20:18Z"
     },
     {
       "id": "clu_f3c6c83baa19",
@@ -4318,21 +4265,55 @@
       "latestAt": "2026-12-28T21:47:36Z"
     },
     {
-      "id": "clu_3b78b9bee0d3",
-      "title": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
-      "leadId": "sig_2ae6f5dc11b9",
+      "id": "clu_7439d8b4ea36",
+      "title": "Interesting Research from 1926",
+      "leadId": "sig_0b4022af368c",
       "memberIds": [
-        "sig_2ae6f5dc11b9"
+        "sig_0b4022af368c"
       ],
       "tags": [],
       "sources": [
         "hn"
       ],
       "size": 1,
-      "importance": 0.27,
+      "importance": 0.26,
+      "novelty": 0.92,
+      "firstSeenAt": "2027-01-01T01:27:11Z",
+      "latestAt": "2027-01-01T01:27:11Z"
+    },
+    {
+      "id": "clu_5fc0a5010e5f",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "leadId": "sig_89d21443e7e2",
+      "memberIds": [
+        "sig_89d21443e7e2"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
+      "novelty": 0.9,
+      "firstSeenAt": "2027-01-01T01:22:38Z",
+      "latestAt": "2027-01-01T01:22:38Z"
+    },
+    {
+      "id": "clu_cc84c1552d12",
+      "title": "Wriston, Havelock, and the Return of Orality",
+      "leadId": "sig_5db1d955316f",
+      "memberIds": [
+        "sig_5db1d955316f"
+      ],
+      "tags": [],
+      "sources": [
+        "hn"
+      ],
+      "size": 1,
+      "importance": 0.26,
       "novelty": 1,
-      "firstSeenAt": "2026-12-28T19:37:21Z",
-      "latestAt": "2026-12-28T19:37:21Z"
+      "firstSeenAt": "2027-01-01T00:47:08Z",
+      "latestAt": "2027-01-01T00:47:08Z"
     },
     {
       "id": "clu_b0756fefdb6a",
@@ -4386,23 +4367,6 @@
       "latestAt": "2026-12-28T22:40:34Z"
     },
     {
-      "id": "clu_04ede1360ac1",
-      "title": "Wayeb'",
-      "leadId": "sig_cc14424284ce",
-      "memberIds": [
-        "sig_cc14424284ce"
-      ],
-      "tags": [],
-      "sources": [
-        "hn"
-      ],
-      "size": 1,
-      "importance": 0.26,
-      "novelty": 1,
-      "firstSeenAt": "2026-12-28T20:22:30Z",
-      "latestAt": "2026-12-28T20:22:30Z"
-    },
-    {
       "id": "clu_6bb4811896f1",
       "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
       "leadId": "sig_84d3c944d6fb",
@@ -4432,7 +4396,7 @@
       ],
       "size": 1,
       "importance": 0.25,
-      "novelty": 0.94,
+      "novelty": 1,
       "firstSeenAt": "2026-12-29T21:38:24Z",
       "latestAt": "2026-12-29T21:38:24Z"
     },
