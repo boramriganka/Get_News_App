@@ -12,19 +12,14 @@ const cheaperAnswers = {
       content: "Large models can cost twenty times as much as small ones, and many questions are easy. A cascade asks the small model first and moves to the large one only when the small one is unsure. Put a cache in front for questions you have already answered, and the bill can fall a long way with little change in quality.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "At a clinic, repeat questions are answered by a sign on the wall. Most patients see a general doctor. The few who need it are sent to a specialist. It works because the general doctor is honest about what they do not know. An overconfident one is dangerous, and a nervous one sends everybody upstairs.",
         dev: "It is a tiered cache with a fuzzy hit condition. A normal cache knows whether it has the answer. Here the first tier returns something every time, and you have to estimate whether it is right.",
         interview: "Name three families of saving: send less, reuse answers, and use a cheaper model where you can. Then go deep on the third, because that is where the design decisions are.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It can be the difference between a feature you can afford to give everyone and one that stays a demo.",
-        dev: "The saving is easy to estimate before you build. If a small model costs 1 and a large one 20, 20% of questions hit the cache and 70% of the rest are handled by the small model, the average is 5.6. That is 72% less.",
-        interview: "It forces you to define \"same quality\" and measure it. A cascade without an evaluation set is a way of making the product worse without noticing.",
       },
     },
     {
@@ -34,9 +29,6 @@ const cheaperAnswers = {
         dev: "The arithmetic:\n\n```\ncost = (1 - hits) * (small + escalated * large)\n     = 0.8 * (1 + 0.3 * 20) = 5.6\n```\n\nThe hard part is `escalated`: how to tell that an answer is not good enough. Options, from cheap to costly: token probabilities, a small trained classifier, or asking twice and checking that the answers agree. Choose the threshold on your evaluation set, not by feel.",
         interview: "A cascade judges the answer, a router judges the question. Routers predict difficulty and pick one model, so hard questions are not paid for twice in time. But they decide without seeing any answer. You can combine them: route what is clearly hard, cascade the rest.\n\nBe careful with caches that match on meaning. \"Cancel my order\" and \"do not cancel my order\" sit very close together as vectors.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

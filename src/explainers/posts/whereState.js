@@ -12,19 +12,14 @@ const whereState = {
       content: "When a piece of state changes, React runs the component that owns it again, and by default everything that component renders. So where the state lives decides how much work each change causes. [Why React re-renders](/explained/react-re-renders-visualized) explains the rule. This is about using it.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "A light switch in the hall that turns on every lamp in the house works. It is just in the wrong place. You do not need better lamps. You need the switch in the room it belongs to.",
         dev: "Think of state as the top of a blast radius that points down. Everything beneath it is hit, unless something stops it. Move the state down and the radius shrinks.",
         interview: "There are three tools, in order of preference: put state lower, pass finished elements through, and only then compare props with `memo`. The first two remove work. The third adds a check in the hope of skipping work.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It is the difference between an app that answers when you type and one that feels sticky, with the same components in both.",
-        dev: "`memo` is easy to add and easy to break. Someone passes a new object a month later, nothing fails, and the page is slow again. Structure does not wear off like that.",
-        interview: "Candidates often go straight to `useMemo`. Starting with \"who owns this state, and who really needs it?\" is a better opening, and frequently the end of the matter.",
       },
     },
     {
@@ -34,9 +29,6 @@ const whereState = {
         dev: "When the state has to wrap something heavy, pass the heavy part in:\n\n```\nfunction Page() {\n  return <Shell><Chart /></Shell>;\n}\nfunction Shell({ children }) {\n  const [open, setOpen] = useState(false);\n  return <div>…{children}</div>;\n}\n```\n\n`Page` creates the `<Chart />` element. When `Shell` runs again, `children` is the very same object, and React skips it.",
         interview: "React can stop early when the element it gets is identical to the last one, with no change in context or state below. That is why `children` works: the reference is unchanged because its creator did not run. `memo` replaces the identity check with a shallow comparison of props, so one inline object or function defeats it.\n\nContext goes past all of this. Every component that reads a context runs again when its value changes, `memo` or not. Keep the value stable and split what changes often from what does not.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

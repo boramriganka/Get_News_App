@@ -12,19 +12,14 @@ const fifthTask = {
       content: "Node is known for doing everything on a single thread. That is true of your code. Behind it sits a small group of helper threads that handle file access, some name lookups, and heavy jobs such as hashing passwords and compressing data. There are four by default, and everybody shares them.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "A post office with one clerk at the front and four people in the back room. The clerk is quick, because anything slow goes to the back. Then four large parcels come in at once. Your single letter now waits behind them, and the clerk looks completely idle.",
         dev: "It is a fixed-size worker pool with one unbounded queue in front of it, shared by features that have nothing to do with each other.",
         interview: "Asynchronous tells you who waits, not how much can run at once. The caller is free. The work still needs a place to run, and there are four.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "A site can become slow at reading tiny files because many people are signing in. Nobody would guess those two are connected.",
-        dev: "Your usual graphs look healthy. The event loop is quiet, the CPU may be moderate, and yet every request that touches a file takes 200 ms longer.",
-        interview: "It tests whether you can go one step past \"Node is single-threaded\" without falling into \"Node is multi-threaded\". The useful answer names which work goes where.",
       },
     },
     {
@@ -34,9 +29,6 @@ const fifthTask = {
         dev: "To the pool: nearly all of `fs`, `dns.lookup`, and the asynchronous forms of `crypto.pbkdf2`, `crypto.scrypt` and `zlib`. Not to the pool: ordinary network traffic. Sockets are watched by the operating system, which is why Node can hold thousands of connections with so few threads.\n\n```\nUV_THREADPOOL_SIZE=8 node server.js\n```\n\nIt is read once, at startup, so set it outside your code.",
         interview: "The pool belongs to libuv and there is one per process, so worker threads do not each bring their own. An outgoing HTTP call can end up in it as well, because the host name goes through `dns.lookup`, which calls the blocking `getaddrinfo`. A slow name server can then hold up your file reads.\n\nMore threads help when the work is waiting for a disk. For hashing, they help up to the number of cores and then only add switching.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

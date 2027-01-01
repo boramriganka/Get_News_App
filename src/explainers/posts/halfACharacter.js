@@ -12,19 +12,14 @@ const halfACharacter = {
       content: "Files and network connections deliver data in pieces, and the pieces are cut wherever it suits the machinery. A cut can fall in the middle of a line, a message or a single character. A program that treats each piece as complete works in testing and breaks now and then in real life.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "A long letter is sent on several postcards, and the writer simply continues on the next card when one is full. A word can start on one and end on the other. If you read each card separately, you get nonsense at the edges. Lay them side by side first.",
         dev: "A stream is a pipe of bytes, not a queue of messages. The sender's three writes can arrive as one piece, or as seven.",
         interview: "Byte streams keep order, not boundaries. Any boundary you need has to be part of the data, and whoever reads it needs memory that lasts between pieces.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It hits names and prices first: é, ₹, नमस्ते, emoji. Plain English letters are one byte each and cannot be cut in half, so the people who write the tests rarely see it.",
-        dev: "It depends on size and timing. Adding a field to a response can move a cut into the middle of a character that was safe yesterday.",
-        interview: "One question covers encoding, stream semantics and parser state. Two of the three are usually forgotten.",
       },
     },
     {
@@ -34,9 +29,6 @@ const halfACharacter = {
         dev: "```\nstream.setEncoding(\"utf8\");         // Node holds back unfinished characters\n\nlet rest = \"\";\nfor await (const piece of stream) {\n  const lines = (rest + piece).split(\"\\n\");\n  rest = lines.pop();                // maybe half a line\n  lines.forEach(handle);\n}\nif (rest) handle(rest);\n```\n\nThe first line deals with characters, the loop with lines. You need both. In a browser, `TextDecoder` with `{ stream: true }` does the job of the first.",
         interview: "In UTF-8, the first byte says how long the character is, and every following byte starts with the bits `10`. So a decoder knows when it is in the middle of one, and it can find its place again after damage.\n\nFor messages, choose a separator or put the length in front. A separator must not appear inside the data, or must be escaped. A length must be checked against a limit before you set aside memory for it. In both cases, decide what happens if the connection ends halfway.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

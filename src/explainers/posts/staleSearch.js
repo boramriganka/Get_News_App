@@ -12,19 +12,14 @@ const staleSearch = {
       content: "A search box that looks things up as you type sends several requests, one after another. They do not have to come back in that order. If the page shows whatever arrives, a slow answer to an old question can replace the right one. This is called a race condition.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "You text a friend \"what time does it start?\" and then \"never mind, where is it?\". One reply arrives: \"seven\". Then another: \"the library\". Fine. The other way round you would be left staring at \"seven\", thinking it was an address.",
         dev: "Each request is a message with no return address. The callback sets state without asking whether anyone still wants that answer.",
         interview: "It is a missing check for whether a response is still relevant. The response is correct for its request and wrong for the current state.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "The page is confidently wrong. There is no error, and the results look perfectly normal. People just decide that your search is bad.",
-        dev: "You will not see it locally, where every answer takes four milliseconds. It appears on trains.",
-        interview: "It is a favourite because the code looks finished. The fix is short, and explaining why it works shows that you understand effects, cleanup and closures together.",
       },
     },
     {
@@ -34,9 +29,6 @@ const staleSearch = {
         dev: "In an effect, the cleanup runs before the next one starts, so it is the right place to mark the old one as unwanted:\n\n```\nuseEffect(() => {\n  const c = new AbortController();\n  fetch(\"/search?q=\" + encodeURIComponent(q), { signal: c.signal })\n    .then((r) => r.json())\n    .then(setResults)\n    .catch((e) => { if (e.name !== \"AbortError\") setError(e); });\n  return () => c.abort();\n}, [q]);\n```",
         interview: "Two separate things are going on. Correctness: an old answer must not reach the screen. A flag captured by the closure is enough. Economy: an old request should stop using a connection. That needs `abort()`.\n\nAborting also rejects a body that is still being read, so it covers both in this code. If something between you and `fetch` ignores the signal, such as a cache or a wrapper, keep the flag as well.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

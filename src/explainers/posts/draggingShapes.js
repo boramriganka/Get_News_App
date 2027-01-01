@@ -12,19 +12,14 @@ const draggingShapes = {
       content: "A drawing tool shows you a window onto a much larger sheet. You touch the window, but the shapes live on the sheet. Dragging one box correctly means translating between the two, showing the move as it happens, and remembering it as a single action.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Look at a city map through a magnifying glass. Move your finger two centimetres across the glass and you have crossed less of the map than it seems. To say how far you went in the city, you have to know how strong the glass is.",
         dev: "The canvas has its own units, and the screen is only a view of them: `screen = canvas × zoom + pan`. Every pointer event has to be run through that formula backwards before it means anything.",
         interview: "There are usually three spaces: screen, page, and the inside of a parent group. Most dragging bugs are a value from one space used in another.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "You notice it at once when it is wrong. The box runs ahead of your finger, or lags behind it. It feels broken long before you could say why.",
-        dev: "The same translation is behind selecting, resizing, snapping, pasting at the cursor and zooming towards a point. Do it in one place and all of these work. Do it in each handler and each will be wrong in its own way.",
-        interview: "The question behind the question is state design. What belongs in the saved file, what belongs only to this moment, and what counts as one step in the history?",
       },
     },
     {
@@ -34,9 +29,6 @@ const draggingShapes = {
         dev: "Convert at the edge, then forget about pixels.\n\n```\nonPointerMove: draft = start + (pointer - pointerStart) / zoom\nonPointerUp:   commit({ type: \"move\", ids, dx, dy })\nonCancel:      draft = null\n```\n\nThe draft is drawn but is not part of the document. Only the commit goes to the history, to autosave and to other people.",
         interview: "Separate the intent from the change. \"Nudge the selection right\" depends on what is selected on your screen. \"Move shape 17 by 10, 0\" does not. Turn the first into the second before you store it, because only the second can be replayed later or on someone else's machine.\n\nFor a shape inside a rotated group, the movement has to go through the inverse of the group's transform as well. Moving a shape to another group means recomputing its position so that it does not jump.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

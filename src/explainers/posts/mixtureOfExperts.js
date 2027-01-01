@@ -12,19 +12,14 @@ const mixtureOfExperts = {
       content: "In an ordinary language model, every part works on every token. In a mixture of experts, some layers are split into several smaller networks called experts, and a small router sends each token to one or two of them. The rest do nothing for that token. The model can hold far more than it has to compute.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "A hospital has many specialists. You see the front desk, then one or two of them. The hospital is large, but your visit is not. It still has to pay for the whole building.",
         dev: "It is a request router in front of a pool of services, and each request touches two of them. Compute per request stays flat as the pool grows. Memory does not, because every service has to be running. And like any router, it can develop hot spots.",
         interview: "Call it conditional computation: which parameters run depends on the input. Then give the two numbers that matter, total parameters and active parameters, and say what each one costs.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "Bigger models tend to know more, but they are slower and cost more to run. This is a way to get some of the first without all of the second.",
-        dev: "Running cost follows the parameters that do work, so adding experts adds capacity at almost no extra arithmetic per token. DeepSeek-V3 is a clear case: 671 billion parameters, about 37 billion at work on any token.",
-        interview: "At the same compute, a sparse model usually reaches a lower loss than a dense one. The price is memory, traffic between devices and a harder training problem. If you serve few users at a time, the idle experts are expensive furniture.",
       },
     },
     {
@@ -34,9 +29,6 @@ const mixtureOfExperts = {
         dev: "The router is one linear layer:\n\n```\nscores  = x @ W_router\ntop     = the k highest scores\nweights = softmax(top)\ny       = sum(weights[i] * expert[i](x))\n```\n\nOnly the feed-forward layers are split like this. [Attention](/explained/attention-and-transformers) is still shared by every token.",
         interview: "Left alone, routers collapse: an expert that gets more tokens improves faster, so it gets even more. The standard remedy adds a loss that grows when the load is uneven. DeepSeek-V3 instead adjusts a small bias per expert, which avoids pulling against the main objective.\n\nIn a batch, each expert has a capacity. Tokens over the limit may be dropped, meaning they skip the layer. With experts spread over many devices, every such layer also needs two all-to-all exchanges, and that is often the real bottleneck.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

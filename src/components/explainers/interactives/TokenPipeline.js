@@ -101,10 +101,10 @@ const STEPS = [
     desc: 'The attention mechanism lets every token ask: "which other tokens matter for understanding me right now?" The word "sat" attends strongly to "cat" and weakly to "The".',
   },
   {
-    title: '4. 96 layers of this, repeated',
+    title: '4. Many layers of this, repeated',
     tokens: tokens.map((t) => ({ t, state: 'done' })),
     probs: [],
-    desc: 'GPT-4 runs this process through 96 transformer layers. Each layer refines the understanding. By the final layer, the model has a rich contextual representation of the entire sequence.',
+    desc: 'Large models do this dozens of times in a row. Each layer starts from what the one before it worked out.',
   },
   {
     title: '5. A probability distribution over next tokens',

@@ -12,19 +12,14 @@ const servingManyPeople = {
       content: "A language model writes its answer one token at a time, and every token needs to look back at everything before it. The KV cache is where the model keeps its notes on that earlier text, so it does not work them out again. Batching means running many conversations through the machine together. Between them they decide how many people one GPU can serve.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Picture a shared auto. It burns the same fuel with one passenger as with four, so it pays to fill the seats. A good driver does not wait for everyone's trip to end before picking up someone new. As soon as one person gets off, the next gets on.",
         dev: "The cache is memoization for attention: keys and values for old tokens never change, so keep them. Batching is about memory traffic. Each step reads all the weights from GPU memory, and that read costs the same whether it produces one token or thirty-two.",
         interview: "Two phases with different limits. Prefill processes the prompt in parallel and is limited by compute. Decode makes one token per step and is limited by memory bandwidth. Say that early and most of the follow-ups answer themselves.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It is why a long chat costs more than a short one, even if your last question was tiny. The notes on the whole conversation have to be kept ready.",
-        dev: "The cache is often what fills the GPU, not the model. If you size a deployment by the weights alone, it works in testing and falls over when people have long conversations at the same time.",
-        interview: "It connects several things that look separate: price per token, context limits, time to first token, and why hosted prompt caching is cheap. All of them are about reusing or moving keys and values.",
       },
     },
     {
@@ -34,9 +29,6 @@ const servingManyPeople = {
         dev: "The size is easy to work out:\n\n```\nbytes per token = 2 x layers x kv_heads x head_dim x bytes\nLlama 3 8B      = 2 x 32 x 8 x 128 x 2 = 128 KiB\n```\n\nEight thousand tokens for 32 people is 32 GiB. The model itself is about 15.\n\nContinuous batching rebuilds the batch at every step: finished requests leave, waiting ones join. PagedAttention stores the cache in small blocks, like memory pages, so no request has to reserve space for the longest answer it might give.",
         interview: "The cache removes recomputation, not reading. Each step still attends to every earlier token, so work per step grows with length. Grouped-query attention shrinks the cache by letting several query heads share one key and value head: Llama 3 8B has 32 and 8, a fourfold saving.\n\nSpeculative decoding attacks the sequential part. A small model drafts a few tokens, the large one checks them in a single pass, and rejection sampling keeps the output distribution the same as before.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

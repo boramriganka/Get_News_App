@@ -12,19 +12,14 @@ const reactReconciliationFiber = {
       content: "When state changes, React calls your component again and gets a new description of the page. It compares that with the previous description and changes only what differs. The comparison is called reconciliation. Fiber is the name of the engine that does it: it keeps track of the work in small pieces, so React can stop partway and come back.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "You are updating a seating chart. You could clear the room and seat everyone again, or you could compare the old chart with the new one and move the few people who changed places. React does the second. It works much better if the guests have name cards.",
         dev: "It resembles a diff between two versions of a file, with shortcuts. React does not search for the smallest possible edit. It compares position by position, gives up on a subtree when the type changes, and trusts your keys to say which list items are the same.",
         interview: "Keep three things apart. Elements are the description your component returns. Reconciliation is comparing two descriptions. Fiber is the data structure and scheduler that lets that comparison be paused.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "You get to describe the page as it should be, not the steps to get there. And because React keeps the parts that did not change, the text you typed and the box you scrolled stay as they were.",
-        dev: "It explains bugs that otherwise look random. State disappears because a wrapper changed from `div` to `section`. A note jumps to the wrong row because the key was an index. Both follow directly from how the comparison works.",
-        interview: "Comparing two arbitrary trees optimally takes roughly cubic time. React uses rules that make it linear and accepts that it will sometimes do more work than needed. Fiber addresses a different problem: a long render used to block typing, because a recursive walk cannot be paused.",
       },
     },
     {
@@ -34,9 +29,6 @@ const reactReconciliationFiber = {
         dev: "There are two rules. A different element type at the same position means the old subtree is unmounted, along with its state. Children of a list are matched by `key`, or by position if there is none.\n\nThe work happens in two phases. The render phase calls your components and works out the changes, touching nothing on the page. The commit phase applies them in one go. React may run the render phase more than once, so it has to be free of side effects.",
         interview: "React keeps two trees of fibers, the current one and a work-in-progress copy. Each fiber points to its child, sibling and parent, so the walk is a loop over linked nodes and not a recursion on the call stack. That is what makes it possible to stop between nodes.\n\nChanges are recorded as flags on the fibers. Commit walks the flagged subtrees, mutates the DOM synchronously, then the work-in-progress tree becomes current. Not every update is interruptible: a click handler's `setState` normally renders straight through, while work inside `startTransition` can be paused or thrown away.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

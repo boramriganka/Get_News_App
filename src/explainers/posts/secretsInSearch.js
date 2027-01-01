@@ -12,19 +12,14 @@ const secretsInSearch = {
       content: "A company assistant can usually read more than any one person asking it. If it finds a document you are not allowed to open and uses it in the answer, that is a leak, even when no link is shown. The rule is simple to state: the model must never be given text that the person asking could not open themselves.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "A librarian has keys to every room. You have keys to two. A careful librarian checks your keys before fetching books. A careless one reads everything, then tries not to mention the locked rooms while answering. Sooner or later something slips out.",
         dev: "Treat the model as a function that may print any of its input. You would not pass another user's rows into a template and hope the template does not show them. Same here: filter first, then build the prompt.",
         interview: "Lead with the invariant, then the mechanism. The invariant: every passage in the prompt is readable by the caller. Then discuss where in the pipeline you can enforce that, and what each place costs.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "Search used to protect badly shared files by being bad. Nobody stumbled on the salary sheet. An assistant finds it in a second.",
-        dev: "It decides your index design. Each chunk has to carry its access list, permissions have to stay in sync with the source, and caches have to know who they were filled for. Adding that later means indexing everything again.",
-        interview: "This is the part that separates a demo from something a company can use. The model is rarely the reason such a project stalls. Permissions are.",
       },
     },
     {
@@ -34,9 +29,6 @@ const secretsInSearch = {
         dev: "There are three places to check, and one is a trap:\n\n(1) After the answer: hide sources the person cannot open. Too late, since the model has already read them. (2) After the search: drop forbidden passages from the results. Safe, but if the best five were all forbidden you are left with nothing. (3) Inside the search: apply the filter while looking for neighbours. Safe and complete, and it needs an index that supports it.",
         interview: "Permissions name groups, not people, so expand the caller's groups at query time from the identity provider and cache that briefly. Treat the delay in syncing permissions as a security property: when access is revoked, the passage should vanish from search in minutes, along with cached answers and logs that contain it.\n\nCaches are the usual hole. A cached answer belongs to the set of permissions it was made with. Put that in the key.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

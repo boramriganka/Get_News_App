@@ -33,6 +33,8 @@ Start with the thing itself, and let them touch it. For every section ask what i
 it for them, and whether they would miss it. Dates, commit counts, library names,
 file sizes and how we went about it are almost never for them. Posts stay under 380
 words and stories under 1,000. There are tests for both.
+Explainers open with a situation the reader knows, then the demo, then how it works,
+one example, one confusion and one takeaway, and no level runs past 400 words.
 
 Pieces about our own projects sound like a person explaining their work: say what
 the problem was, what the code does about it and what that costs. Use contractions

@@ -12,19 +12,14 @@ const longLists = {
       content: "A page gets slower with every element on it. A chat or a feed can have thousands of rows, but you see perhaps eight. So the app draws those, plus a few spare, and swaps them as you scroll. This is called virtualization, or windowing.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "From a train window you see a few houses at a time. Imagine a film crew that builds only the houses you are about to pass and takes down the ones behind you. From your seat, it is a whole country.",
         dev: "It is paging, as an operating system does it: a large address space, a small amount of real memory, and a rule for what is loaded now. Here the address is the scroll position.",
         interview: "You trade memory and layout work for bookkeeping. The browser stops owning the list, and scrolling, focus and search inside it become partly your problem.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "A long chat that stutters as you scroll is often doing nothing wrong except holding every message you ever scrolled past.",
-        dev: "Each element takes part in style, layout and memory, visible or not. The cost shows up in places that seem unrelated, such as a slow keystroke in a box beside the list.",
-        interview: "It shows whether you know what the browser does for free. Anyone can say \"virtualize it\". The good answer lists what breaks.",
       },
     },
     {
@@ -34,9 +29,6 @@ const longLists = {
         dev: "With equal row heights it is a few lines:\n\n```\nfirst = floor(scrollTop / rowHeight) - spare\nlast  = ceil((scrollTop + height) / rowHeight) + spare\n```\n\nThe spare rows cover the moment between scrolling and drawing. Too few and you see gaps on a fast flick, too many and you are back where you started.",
         interview: "Unequal heights are the real work. Guess a height, measure each row once it is drawn, store the result by id, and correct the total. If a row above the view turns out taller than guessed, move the scroll position by the difference in the same frame, or the text jumps.\n\nThere is also a lighter option. CSS `content-visibility: auto` keeps every row in the page but lets the browser skip the layout and painting of those out of view. Search and links keep working. Try it first.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

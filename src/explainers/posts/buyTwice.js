@@ -12,19 +12,14 @@ const buyTwice = {
       content: "When a request gets no answer, you cannot tell whether it was never received or whether only the reply went missing. Trying again is sensible in the first case and expensive in the second. Shops solve this by putting a label on the decision to buy, so a repeat can be recognised.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "You post a cheque and hear nothing. Do you send another? If both carry the same invoice number, the other side can cash one and bin the second. Without a number, they see two payments.",
         dev: "The label turns \"do this\" into \"make sure this has been done\". The second kind of request can be repeated as often as you like. The word for that is idempotent.",
         interview: "Exactly-once delivery over an unreliable network is not on offer. At-least-once delivery with an effect that happens once is, and it is what people mean when they say it.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "People press again. So do browsers, phones that change from Wi-Fi to mobile, and servers talking to other servers. Everything that can be sent will some day be sent twice.",
-        dev: "Disabling the button after a click helps with double clicks. It does nothing about a retry in your HTTP library, a proxy, or someone who reloads the page.",
-        interview: "It separates people who have run a system from people who have drawn one. The happy path takes a minute. The reply that never came takes the rest of the interview.",
       },
     },
     {
@@ -34,9 +29,6 @@ const buyTwice = {
         dev: "```\nconst key = crypto.randomUUID();        // once, when they decide to buy\nawait retry(() => fetch(\"/orders\", {\n  method: \"POST\",\n  headers: { \"Idempotency-Key\": key },  // the same on every try\n  body,\n}));\n```\n\nOn the server, store the key under a unique constraint in the same transaction as the order. If the insert fails because the key exists, return the saved result.",
         interview: "The same transaction matters. Save the key first and crash, and the order is lost, because every retry is told it has been handled. Save the order first and crash, and it can happen twice.\n\nThree more cases to name. The same key with different contents is an error. Two requests with one key at the same moment: one waits or gets a conflict. Keys expire, so say after how long. Stripe, for one, may remove them after 24 hours.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

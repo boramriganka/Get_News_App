@@ -12,19 +12,14 @@ const vueReactivityInternals = {
       content: "In Vue you change a value and the right parts of the page update. There is no list of dependencies to maintain. Vue wraps your data so that it notices every read and every write. While a piece of code runs, Vue notes what it reads. When one of those things changes, Vue runs that code again.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Imagine a librarian who writes down who borrowed which book. When a book gets a new edition, she writes to exactly those people. Nobody signed up for updates. Borrowing the book was the sign-up.",
         dev: "It is publish and subscribe where the subscribing happens by accident. Reading `cart.price` inside a render subscribes that render to `price`. Writing it publishes. You never call either one yourself.",
         interview: "Describe a graph with two kinds of nodes: properties, and the functions that read them. Reading adds an edge, writing follows the edges, and each run of a function redraws its own.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "You cannot forget to update something, because you never had to remember. And Vue does not redo the whole page to find one changed number.",
-        dev: "It removes a chore React leaves to you. There is no dependency array to get wrong, and much less need for memoization, because a component only runs again when something it read has changed. [React and Vue think differently](/explained/react-vs-vue-mental-models) compares the two.",
-        interview: "The cost is moved, not removed. Every read goes through a Proxy, and the graph takes memory. In return, an update costs about as much as the number of things that depend on it, not the size of the tree.",
       },
     },
     {
@@ -34,9 +29,6 @@ const vueReactivityInternals = {
         dev: "The core fits in a few lines:\n\n```\nlet active = null;\nconst readers = {};\n\nconst reactive = (obj) => new Proxy(obj, {\n  get(o, key) {\n    if (active) (readers[key] ??= new Set()).add(active);\n    return o[key];\n  },\n  set(o, key, value) {\n    o[key] = value;\n    readers[key]?.forEach((run) => run());\n    return true;\n  },\n});\n```\n\nA component's render is one of those functions. So is every `computed` and `watch`. Vue adds batching: changes made together lead to one update, in a microtask.",
         interview: "`track` records the active effect against a target and key, `trigger` finds the effects for a key and queues them. A `computed` is lazy: when a source changes it is only marked as possibly out of date, and it recalculates when next read. Ten readers cause one calculation, and no readers cause none.\n\nThe data structures changed in Vue 3.5. Sets and dirty flags gave way to linked lists and version numbers, mainly to save memory. The behavior described here is the same, but say which version you mean if you go into detail.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',
