@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2027-01-01T08:04:35.268Z",
+  "updatedAt": "2027-01-01T16:34:48.169Z",
   "items": [
+    {
+      "id": "post_c1bfe9eb91b0",
+      "type": "signal",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+          "url": "https://arxiv.org/abs/2612.51130v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+              "url": "https://arxiv.org/abs/2612.51130v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_e2feae4bc9db",
+      "createdAt": "2027-01-01T16:34:48.169Z",
+      "publishedAt": "2027-01-01T16:34:48.169Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_f26b57915db5",
+      "type": "signal",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+          "url": "https://arxiv.org/abs/2612.51117v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+              "url": "https://arxiv.org/abs/2612.51117v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_2e06d585865c",
+      "createdAt": "2027-01-01T16:34:48.169Z",
+      "publishedAt": "2027-01-01T16:34:48.169Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_4ee37a94b502",
+      "type": "signal",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
+      "sources": [
+        {
+          "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+          "url": "https://arxiv.org/abs/2612.51184v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers",
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products.",
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+              "url": "https://arxiv.org/abs/2612.51184v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_09ea4e11f3da",
+      "createdAt": "2027-01-01T16:34:48.165Z",
+      "publishedAt": "2027-01-01T16:34:48.165Z",
+      "autoPublished": true
+    },
     {
       "id": "post_3046f5a887ea",
       "type": "signal",
@@ -7119,185 +7284,6 @@
       "clusterId": "clu_0901c7c66883",
       "createdAt": "2026-12-22T08:44:44.272Z",
       "publishedAt": "2026-12-22T08:44:44.272Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_840213670c6f",
-      "type": "signal",
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "dek": "Signal note · 1 source · importance 0.75 · generated draft",
-      "sources": [
-        {
-          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-          "url": "https://github.com/day50-dev/unrefuse",
-          "source": "Hacker News"
-        },
-        {
-          "title": "Discussion: Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-          "url": "https://news.ycombinator.com/item?id=51001491",
-          "source": "Hacker News"
-        }
-      ],
-      "tags": [
-        "ai-coding",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Hacker News published “Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, LLMs beat. It is drawing attention on Hacker News (5 points). The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-              "url": "https://github.com/day50-dev/unrefuse",
-              "source": "Hacker News"
-            },
-            {
-              "title": "Discussion: Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-              "url": "https://news.ycombinator.com/item?id=51001491",
-              "source": "Hacker News"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d13aa663b83a",
-      "createdAt": "2026-12-22T08:44:44.272Z",
-      "publishedAt": "2026-12-22T08:44:44.272Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_1282e04c27f3",
-      "type": "signal",
-      "title": "GPT-Live 1.2 now available on AI Gateway",
-      "dek": "Signal note · 2 sources · importance 0.93 · generated draft",
-      "sources": [
-        {
-          "title": "Deepgram now available on AI Gateway",
-          "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        },
-        {
-          "title": "GPT-Live 1.2 now available on AI Gateway",
-          "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "llm",
-        "ai-papers"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “GPT-Live 1.2 now available on AI Gateway”. The radar grouped this as 2 related items across 1 source on the LLMs, AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs.",
-            "Papers signal where model capabilities head 6–12 months before they appear in products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Deepgram now available on AI Gateway",
-              "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            },
-            {
-              "title": "GPT-Live 1.2 now available on AI Gateway",
-              "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_d3730680bc27",
-      "createdAt": "2026-12-22T08:44:44.267Z",
-      "publishedAt": "2026-12-22T08:44:44.269Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_d20ee26f5388",
-      "type": "signal",
-      "title": "Vercel CI now supports Cursor Origin repositories",
-      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
-      "sources": [
-        {
-          "title": "Vercel CI now supports Cursor Origin repositories",
-          "url": "https://vercel.com/changelog/vercel-ci-now-supports-cursor-origin-repositories",
-          "source": "Vercel Blog"
-        }
-      ],
-      "tags": [
-        "ai-coding"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "Vercel Blog published “Vercel CI now supports Cursor Origin repositories”. The radar grouped this as a single-source story from Vercel Blog on the AI coding tools beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Vercel CI now supports Cursor Origin repositories",
-              "url": "https://vercel.com/changelog/vercel-ci-now-supports-cursor-origin-repositories",
-              "source": "Vercel Blog"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_c5e3f442b250",
-      "createdAt": "2026-12-22T01:18:46.506Z",
-      "publishedAt": "2026-12-22T01:18:46.506Z",
       "autoPublished": true
     }
   ]
