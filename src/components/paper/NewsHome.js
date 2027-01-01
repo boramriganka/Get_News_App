@@ -32,7 +32,7 @@ const NewsHome = () => {
       ))}
     </Pick>
   );
-  return feedView === 'list' ? <Main switcher={switcher} /> : <Paper switcher={switcher} />;
+  return feedView === 'list' ? <Main switcher={switcher} /> : <Paper switcher={switcher} onList={() => dispatch(setFeedView('list'))} />;
 };
 
 export default NewsHome;

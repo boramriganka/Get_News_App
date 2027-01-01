@@ -1,5 +1,5 @@
 import { findSubjects } from './subjects';
-import { ago, headline, isClutter, importance, layOut, makeEdition, opening } from './edition';
+import { ago, headline, isClutter, withoutButtons, importance, layOut, makeEdition, opening } from './edition';
 
 const NOW = Date.parse('2026-12-31T09:00:00Z');
 const cats = ['general', 'business', 'technology', 'science', 'health', 'entertainment', 'sports'];
@@ -104,4 +104,9 @@ it('takes the paper’s name off a headline, and nothing else', () => {
 it('leaves the website out of the article', () => {
   ['Share Add NBC News to Google Dec. 30, 2026', 'Alex Brandon/AP hide caption', 'A required part of this site couldn’t load.', '132 Comments Add Defector to Google'].forEach((t) => expect([t, isClutter(t)]).toEqual([t, true]));
   ['She shared the bread with the dog.', 'The council will subscribe to the plan in May.'].forEach((t) => expect([t, isClutter(t)]).toEqual([t, false]));
+});
+
+it('takes a row of sharing buttons out of a paragraph, and leaves a sentence alone', () => {
+  expect(withoutButtons('Security See all topics Email Copy link Post to X Post to Facebook Post to Threads Link Copied! Download app Follow Add CNN on Google Summary Officials said so.')).toBe('Security Officials said so.');
+  expect(withoutButtons('They share the email and follow the post.')).toBe('They share the email and follow the post.');
 });

@@ -13,6 +13,11 @@ const SectionBar = styled.div`
   overflow-x: auto;
 `;
 
+// In the hand the paper takes the whole screen; its index has these links.
+const PaperBar = styled(SectionBar)`
+  @media (max-width: 900px) { display: none; }
+`;
+
 const SectionInner = styled.div`
   max-width: 1632px;
   margin: 0 auto;
@@ -74,6 +79,8 @@ const NewsLayout = () => {
   const current = [...sections, ...tools].find(({ to }) => to === location.pathname);
   useDocumentTitle(location.state?.article?.title || (current && current.to !== '/news' ? `${current.label}, News` : 'News'));
 
+  const Bar = paper && location.pathname === '/news' ? PaperBar : SectionBar;
+
   const render = ({ to, label }) => {
     const active = location.pathname === to;
     return (
@@ -85,12 +92,12 @@ const NewsLayout = () => {
 
   return (
     <>
-      <SectionBar as="nav" aria-label="News">
+      <Bar as="nav" aria-label="News">
         <SectionInner>
           {sections.map(render)}
           <Tools role="group" aria-label="Your reading">{tools.map(render)}</Tools>
         </SectionInner>
-      </SectionBar>
+      </Bar>
       <Outlet />
     </>
   );

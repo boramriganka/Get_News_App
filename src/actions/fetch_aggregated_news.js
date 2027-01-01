@@ -1,4 +1,5 @@
 import { deriveArticleId } from '../utils/articleId';
+import { keepPaper, lastPaper } from '../utils/newsCache';
 import { shuffle } from '../utils/shuffle';
 
 // Every NewsAPI top-headlines category, plus the uncategorised general feed.
@@ -24,6 +25,12 @@ function dedupeByUrl(articles) {
 // shuffles once so no single source dominates the top of the feed. Resolves to
 // the aggregated article array (also dispatched into the CustomSearch slice).
 export const fetchAggregatedNews = () => async (dispatch) => {
+  const last = lastPaper();
+  if (last?.fresh) {
+    const again = shuffle(last.articles);
+    dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: again });
+    return again;
+  }
   const requests = CATEGORIES.map((category) =>
     fetch(`/api/news?endpoint=top-headlines&country=us&category=${category}&pageSize=100`)
       .then((res) => res.json())
@@ -38,7 +45,8 @@ export const fetchAggregatedNews = () => async (dispatch) => {
     .filter((a) => a && a.title && a.title !== '[Removed]' && a.url)
     .map((a) => ({ ...a, _id: deriveArticleId(a) }));
 
-  const shuffled = shuffle(merged);
+  if (merged.length >= 30) keepPaper(merged);
+  const shuffled = shuffle(merged.length ? merged : last?.articles || []);
   dispatch({ type: 'FETCH_CUSTOM_NEWS', payload: shuffled });
   return shuffled;
 };

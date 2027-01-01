@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import styled, { createGlobalStyle, keyframes } from 'styled-components';
+import styled, { keyframes } from 'styled-components';
 import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate, useSearchParams, Link } from 'react-router-dom';
 import { fetchAggregatedNews } from '../../actions/fetch_aggregated_news';
@@ -7,12 +7,13 @@ import { selectMuteItems } from '../../store/muteFiltersSlice';
 import { applyMuteFilters } from '../../utils/applyMuteFilters';
 import { layOut, makeEdition } from '../../utils/edition';
 import { byHand, known, learn } from './knows';
-import Reader, { Chevron } from './Reader';
-import Story from './Story';
+import Reader from './Reader';
+import Handheld from './Handheld';
+import { arc, fold, polygon } from './fold';
+import { Band, Column, Double, Inside, Mast, NOISE, StoryAt, dark, edition } from './print';
 
 const calm = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 const EASE = 'cubic-bezier(.6,.02,.16,1)';
-const dark = (theme) => theme.name !== 'light';
 
 const Table = styled.div`
   overflow: clip;
@@ -54,8 +55,6 @@ const land = keyframes`
   to { transform: none; }
 `;
 
-const NOISE = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .16 0 0 0 .55 -.18'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.34'/%3E%3C/svg%3E\")";
-
 const Sheet = styled.section`
   position: relative;
   max-width: 1420px;
@@ -81,64 +80,6 @@ const Sheet = styled.section`
     pointer-events: none;
     background: linear-gradient(rgba(60, 40, 10, 0) 0, rgba(60, 40, 10, 0.075) 49%, rgba(255, 255, 255, ${({ theme }) => (dark(theme) ? 0.05 : 0.5)}) 51%, rgba(255, 255, 255, 0));
   }
-`;
-
-const Mast = styled.header`
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: end;
-  gap: 8px 26px;
-
-  h1 {
-    margin: 0;
-    font: 400 clamp(76px, 15.5vw, 236px)/0.8 var(--font-serif);
-    letter-spacing: -0.065em;
-    padding: 0.02em 0.05em 0.1em 0;
-  }
-  p { max-width: 21em; padding-bottom: 14px; font: 440 14px/1.4 var(--font-sans); }
-  p:last-child { justify-self: end; text-align: right; }
-
-  @media (max-width: 760px) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    h1 { grid-column: 1 / -1; grid-row: 1; font-size: 27vw; }
-    p { padding-bottom: 8px; font-size: 13px; }
-  }
-`;
-
-const Inside = styled.header`
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 20px;
-  @media (max-width: 640px) { display: block; p { padding-bottom: 8px; } br { display: none; } }
-  h1 { margin: 0; overflow-wrap: normal; font: 400 clamp(48px, 7vw, 108px)/1 var(--font-serif); letter-spacing: -0.045em; padding-bottom: 0.17em; }
-  p { font: 440 14px/1.4 var(--font-sans); white-space: nowrap; }
-`;
-
-const Double = styled.div`
-  height: 6px;
-  border-block: 3px solid ${({ theme }) => theme.text};
-  border-bottom-width: 1px;
-`;
-
-const Band = styled.div`
-  display: grid;
-  border-bottom: 1px solid ${({ theme }) => theme.text};
-  &:last-of-type { border-bottom: 0; }
-`;
-
-const Column = styled.div`
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  min-height: 0;
-  padding: 0 clamp(9px, 1.15vw, 18px);
-  border-left: 1px solid ${({ theme }) => theme.borderStrong}99;
-  &[data-first='true'] { padding-left: 0; border-left: 0; }
-  &[data-last='true'] { padding-right: 0; }
-
-  article { padding-block: 13px; }
-  > div + div article { border-top: 1px solid ${({ theme }) => theme.borderStrong}99; }
 `;
 
 const Corner = styled.button`
@@ -173,34 +114,6 @@ const Feet = styled.footer`
 `;
 
 const ink = keyframes`from { transform: scaleX(0); } to { transform: scaleX(1); }`;
-// Always at hand on a phone, where the end of the page is a long way down.
-const Pager = styled.nav`
-  display: none;
-  @media (max-width: 900px) {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 20;
-    display: grid;
-    grid-template-columns: 56px minmax(0, 1fr) 56px;
-    align-items: center;
-    padding-bottom: env(safe-area-inset-bottom);
-    background: ${({ theme }) => theme.text};
-    color: ${({ theme }) => theme.body};
-    text-align: center;
-    font: 540 15px/1.25 var(--font-sans);
-    small { display: block; font: 440 13px/1.3 var(--font-sans); opacity: 0.8; }
-    > span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-    button { height: 56px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
-    button:disabled { opacity: 0.3; }
-    button:focus-visible { outline: 3px solid ${({ theme }) => theme.body}; outline-offset: -5px; }
-    svg { display: block; margin: auto; }
-  }
-`;
-
-const RoomForPager = createGlobalStyle`@media (max-width: 900px) { body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); } }`;
-
 const Hint = styled.p`
   padding: 10px 0 9px;
   border-bottom: 1px solid ${({ theme }) => theme.borderStrong}99;
@@ -225,9 +138,9 @@ const Empty = styled.div`
   button { min-height: 48px; margin-top: 22px; padding: 0 20px; border: 0; background: ${({ theme }) => theme.text}; color: ${({ theme }) => theme.body}; font: 560 16px/1 var(--font-sans); cursor: pointer; }
 `;
 
-const edition = (d) => (d.getHours() < 11 ? 'Morning' : d.getHours() < 17 ? 'Midday' : 'Evening');
+const SMALL = '(max-width: 900px)';
 
-const Paper = ({ switcher }) => {
+const Paper = ({ switcher, onList }) => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
@@ -245,8 +158,6 @@ const Paper = ({ switcher }) => {
   const [hand] = useState(byHand);
   const [said, setSaid] = useState('');
   const tabs = useRef(null);
-  const finger = useRef(null);
-  const swiped = useRef(0);
   const found = useCallback((what) => { learn(what); setKnows(known()); }, []);
 
   const load = useCallback(() => {
@@ -260,18 +171,26 @@ const Paper = ({ switcher }) => {
   }, [dispatch]);
   useEffect(() => { if (status === 'loading') load(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const pages = useMemo(() => (status === 'ready' ? makeEdition(applyMuteFilters(raw.filter((a) => a.rank !== undefined), mute), now) : []), [status, raw, mute, now]);
+  const [small, setSmall] = useState(() => window.matchMedia(SMALL).matches);
+  useEffect(() => {
+    const q = window.matchMedia(SMALL);
+    const on = () => setSmall(q.matches);
+    q.addEventListener('change', on);
+    return () => q.removeEventListener('change', on);
+  }, []);
+  const pages = useMemo(() => (status === 'ready' ? makeEdition(applyMuteFilters(raw.filter((a) => a.rank !== undefined), mute), now, small ? 6 : undefined) : []), [status, raw, mute, now, small]);
   const at = Math.min(Math.max(0, (Number(params.get('page')) || 1) - 1), Math.max(0, pages.length - 1));
   const page = pages[at];
   const papers = useMemo(() => new Set(raw.map((a) => a.source?.name).filter(Boolean)).size, [raw]);
 
   useLayoutEffect(() => {
+    if (!inner.current) return undefined;
     const measure = () => setWidth(inner.current?.clientWidth || 0);
     measure();
     const eye = new ResizeObserver(measure);
     eye.observe(inner.current);
     return () => eye.disconnect();
-  }, []);
+  }, [small, status]);
   const plan = useMemo(() => (page && width ? layOut(page.stories, width, at % 2 === 1) : null), [page, width, at]);
 
   /* ---------- Turning a page ---------- */
@@ -296,12 +215,37 @@ const Paper = ({ switcher }) => {
     Object.assign(copy.style, { position: 'absolute', left: `${el.offsetLeft}px`, top: `${el.offsetTop + shift}px`, width: `${el.offsetWidth}px`, height: `${el.offsetHeight}px`, margin: 0, zIndex: 5, transformOrigin: to > at ? '0 50%' : '100% 50%', overflow: 'hidden' });
     el.parentNode.appendChild(copy);
     go();
-    const side = to > at ? -1 : 1;
-    copy.animate([
-      { transform: 'rotateY(0deg)', filter: 'brightness(1)' },
-      { transform: `rotateY(${side * 62}deg) skewY(${side * 2.5}deg)`, filter: 'brightness(.86)', offset: 0.6 },
-      { transform: `rotateY(${side * 94}deg)`, filter: 'brightness(.6)' },
-    ], { duration: 720, easing: 'cubic-bezier(.45,.05,.4,1)', fill: 'forwards' }).finished.catch(() => {}).then(() => copy.remove());
+    const [W, H] = [el.offsetWidth, el.offsetHeight];
+    const back = document.createElement('div');
+    back.setAttribute('aria-hidden', 'true');
+    Object.assign(back.style, { position: 'absolute', left: copy.style.left, top: copy.style.top, width: `${W}px`, height: `${H}px`, zIndex: 6, transformOrigin: '0 0', background: getComputedStyle(el).backgroundColor, overflow: 'hidden' });
+    const print = copy.cloneNode(true); // what shines through from the other side
+    print.removeAttribute('style');
+    Object.assign(print.style, { position: 'absolute', inset: 0, margin: 0, maxWidth: 'none', height: `${H}px`, opacity: 0.1, boxShadow: 'none' });
+    back.appendChild(print);
+    const shade = document.createElement('div');
+    Object.assign(shade.style, { position: 'absolute', left: 0, top: 0, width: '260px', height: `${H * 3}px`, transformOrigin: '0 50%', background: 'linear-gradient(90deg, rgba(40,25,5,.42), rgba(40,25,5,.06) 14%, rgba(255,255,255,.5) 30%, rgba(255,255,255,0) 60%)' });
+    back.appendChild(shade);
+    el.parentNode.appendChild(back);
+    // To go back, the page you leave is folded from the other side: the same sheet, mirrored.
+    const flip = to < at;
+    const cy = H;
+    const began = performance.now();
+    const step = (time) => {
+      const t = Math.min(1, (time - began) / 780);
+      const e = t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2;
+      const f = fold(arc(e, W, H, cy), W, H, cy);
+      const mx = (pts) => (flip ? pts.map(([x, y]) => [W - x, y]) : pts);
+      copy.style.clipPath = polygon(mx(f.front));
+      if (!f.flat) {
+        const [a, b, c, d, x, y] = f.matrix;
+        back.style.clipPath = polygon(mx(f.flap));
+        back.style.transform = flip ? `matrix(${a},${-b},${-c},${d},${W - a * W - x},${b * W + y})` : `matrix(${f.matrix.join(',')})`;
+        shade.style.transform = `translate(${flip ? W - f.crease[0] : f.crease[0]}px, ${f.crease[1] - H * 1.5}px) rotate(${flip ? Math.PI - f.angle : f.angle}rad)`;
+      }
+      if (t < 1) requestAnimationFrame(step); else { copy.remove(); back.remove(); }
+    };
+    requestAnimationFrame(step);
   }, [at, pages, setParams, found]);
 
   useEffect(() => {
@@ -310,14 +254,7 @@ const Paper = ({ switcher }) => {
     if (tab) nav.scrollTo({ left: tab.offsetLeft - nav.offsetLeft - 20, behavior: calm() ? 'auto' : 'smooth' });
   }, [at, pages.length]);
 
-  // A finger drawn across the paper turns it. Up and down still scrolls.
-  const lift = (e) => {
-    const f = finger.current;
-    if (!f || f.id !== e.pointerId) return;
-    finger.current = null;
-    const [dx, dy] = [e.clientX - f.x, e.clientY - f.y];
-    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.6 && (window.visualViewport?.scale || 1) < 1.05) { swiped.current = Date.now(); turn(at + (dx < 0 ? 1 : -1)); }
-  };
+  const jump = useCallback((to) => setParams((p) => { const q = new URLSearchParams(p); if (to) q.set('page', to + 1); else q.delete('page'); return q; }, { replace: true, preventScrollReset: true }), [setParams]);
 
   /* ---------- Flying into a story, and back out ---------- */
 
@@ -341,7 +278,6 @@ const Paper = ({ switcher }) => {
   const pushed = useRef(false);
 
   const open = useCallback((story, el) => {
-    if (Date.now() - swiped.current < 400) return;
     found('open');
     const r = el.getBoundingClientRect();
     last.current = { left: r.left, top: r.top, width: r.width, height: r.height };
@@ -393,6 +329,17 @@ const Paper = ({ switcher }) => {
   const target = reading && sheet.current?.querySelector(`[data-story="${reading.story.id}"]`)?.getBoundingClientRect();
 
   // The bar stays outside of the table: inside, its perspective would keep it from the window's edge.
+  const reader = reading && <Reader key={reading.story.id} story={reading.story} from={reading.from} to={leaving ? target : null} leaving={leaving} onClose={close} next={next} onNext={readNext} more={more} now={now} />;
+
+  if (small && page) {
+    return (
+      <>
+        <Handheld pages={pages} at={at} go={jump} sheet={sheet} landing={landing} landed={() => setLanding(false)} onOpen={open} busy={!!reading} now={now} date={date} papers={papers} onList={onList} knows={knows} found={found} />
+        {reader}
+      </>
+    );
+  }
+
   return (
     <>
     <Table>
@@ -403,9 +350,7 @@ const Paper = ({ switcher }) => {
         {switcher}
       </Top>
       <div style={{ position: 'relative', transformStyle: 'preserve-3d' }}>
-        <Sheet ref={sheet} data-landing={landing} onAnimationEnd={(e) => { if (e.target === sheet.current) setLanding(false); }} aria-label={page ? page.name : 'Today’s paper'} aria-busy={status === 'loading'}
-          onPointerDown={(e) => { finger.current = e.pointerType === 'mouse' || !e.isPrimary ? null : { id: e.pointerId, x: e.clientX, y: e.clientY }; }} onPointerUp={lift} onPointerCancel={() => { finger.current = null; }}
-        >
+        <Sheet ref={sheet} data-landing={landing} onAnimationEnd={(e) => { if (e.target === sheet.current) setLanding(false); }} aria-label={page ? page.name : 'Today’s paper'} aria-busy={status === 'loading'}>
           {at === 0 ? (
             <Mast>
               <p>The larger it is printed, the more papers write about it, the higher they put it, and the newer it is. Nobody pays for a place.</p>
@@ -424,7 +369,7 @@ const Paper = ({ switcher }) => {
           )}
           <div ref={inner}>
             {status === 'loading' && <Press role="status" aria-label="Printing today’s paper">{Array.from({ length: 64 }, (_, i) => <i key={i} style={{ width: `${i % 7 === 6 ? 46 : 88 + ((i * 7) % 13)}%`, animationDelay: `${i * 28}ms` }} />)}</Press>}
-            {status === 'failed' && <Empty><p>No paper today. The news did not arrive, which is usually over in a few minutes.</p><button type="button" onClick={load}>Ask again</button></Empty>}
+            {status === 'failed' && <Empty><p>The paper has not arrived yet. Sometimes it takes a few hours.</p><button type="button" onClick={load}>Ask again</button></Empty>}
             {status === 'ready' && !pages.length && <Empty><p>You have muted everything that is in the paper. <Link to="/news/settings">Look at what you muted</Link>.</p></Empty>}
             {plan?.bands.map((band, n) => (
               <Band key={`${at}-${n}`} style={{ gridTemplateColumns: `repeat(${plan.cols}, minmax(0, 1fr))`, height: band.height }}>
@@ -449,22 +394,10 @@ const Paper = ({ switcher }) => {
         </Sheet>
       </div>
       <Unseen role="status">{said}</Unseen>
-      {reading && <Reader key={reading.story.id} story={reading.story} from={reading.from} to={leaving ? target : null} leaving={leaving} onClose={close} next={next} onNext={readNext} more={more} now={now} />}
+      {reader}
     </Table>
-      {page && pages.length > 1 && !reading && (
-        <Pager aria-label="Turn the page">
-          <RoomForPager />
-          <button type="button" disabled={at === 0} onClick={() => turn(at - 1)} aria-label={at ? `Back to ${pages[at - 1].name}` : 'Previous page'}><Chevron back /></button>
-          <span>{page.name}<small>{at < pages.length - 1 ? `Page ${at + 1} of ${pages.length}, next ${pages[at + 1].name}` : `Page ${at + 1}, the last one`}</small></span>
-          <button type="button" disabled={at === pages.length - 1} onClick={() => turn(at + 1)} aria-label={at < pages.length - 1 ? `Turn to ${pages[at + 1].name}` : 'Next page'}><Chevron /></button>
-        </Pager>
-      )}
     </>
   );
 };
-
-const StoryAt = ({ part, ...props }) => (
-  <div style={{ flex: `${part} 1 0`, minHeight: 0, minWidth: 0, display: 'grid' }}><Story {...props} /></div>
-);
 
 export default Paper;

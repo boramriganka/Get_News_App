@@ -59,6 +59,16 @@ const Wide = styled.span`
   @media (max-width: 900px) { display: none; }
 `;
 
+// On a phone there is room for four words. News is one of them, and the light is in the menu.
+const Narrow = styled.span`
+  display: none;
+  @media (max-width: 900px) { display: contents; }
+`;
+const NotOnPhones = styled.span`
+  display: contents;
+  @media (max-width: 560px) { display: none; }
+`;
+
 const MenuButton = styled(HeaderButton)`
   display: none;
   @media (max-width: 900px) { display: inline-flex; }
@@ -362,13 +372,16 @@ const Header = ({ theme, toggleTheme }) => {
           </NavLinks>
 
           <ActionGroup>
+            <Narrow>
+              <HeaderButton as={Link} to="/news" $active={location.pathname.startsWith('/news') && !isSavedPage} aria-current={location.pathname === '/news' ? 'page' : undefined}>News</HeaderButton>
+            </Narrow>
             <HeaderButton onClick={() => setShowSearch(true)}>
               Search <kbd aria-hidden="true">/</kbd>
             </HeaderButton>
             <Wide>
               <HeaderButton as={Link} to="/news/saved" $active={isSavedPage}>Saved</HeaderButton>
             </Wide>
-            <Toggle theme={theme} toggleTheme={toggleTheme} />
+            <NotOnPhones><Toggle theme={theme} toggleTheme={toggleTheme} /></NotOnPhones>
             <MenuButton
               ref={menuButtonRef}
               onClick={() => setShowMenu(true)}
@@ -398,7 +411,10 @@ const Header = ({ theme, toggleTheme }) => {
       <Overlay id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" $visible={showMenu}>
         <OverlayHeader>
           <Logo to="/" aria-label="Journal, home">Journal<span>.</span></Logo>
-          <HeaderButton ref={menuCloseRef} onClick={() => setShowMenu(false)}>Close</HeaderButton>
+          <ActionGroup style={{ marginRight: 0 }}>
+            <Toggle theme={theme} toggleTheme={toggleTheme} />
+            <HeaderButton ref={menuCloseRef} onClick={() => setShowMenu(false)}>Close</HeaderButton>
+          </ActionGroup>
         </OverlayHeader>
 
         <MenuList aria-label="Site">
