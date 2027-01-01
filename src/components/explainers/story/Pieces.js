@@ -233,74 +233,6 @@ const Steps = () => {
 
 /* ---------- The mist ---------- */
 
-const Glass = styled.div`
-  position: relative;
-  overflow: hidden;
-  background: #0d1416;
-  img { display: block; width: 100%; height: auto; }
-  img + img { position: absolute; inset: 0; height: 100%; }
-`;
-
-const Mist = () => {
-  const [much, setMuch] = useState(100);
-  const [asked, setAsked] = useState(false);
-  return (
-    <>
-      <Glass>
-        <img src={`${base}touch.webp`} width="894" height="514" loading="lazy" alt="Something very large, seen through lit fog. The end of one limb is open on the glass like a star, and a woman holds up her hand beside it." />
-        <img src={`${base}touch.webp`} alt="" loading="lazy" style={{ filter: `blur(${much * 0.16}px) brightness(${1 + much * 0.0022}) contrast(${1 - much * 0.0035})`, opacity: much ? 1 : 0, maskImage: 'linear-gradient(#000 40%, #0008 75%, #0000)', WebkitMaskImage: 'linear-gradient(#000 40%, #0008 75%, #0000)', transform: 'scale(1.04)' }} />
-      </Glass>
-      <Tools>
-        <Row>
-          <span>Mist</span>
-          <Range min="0" max="100" value={much} onChange={(e) => setMuch(Number(e.target.value))} aria-label="How much mist there is, in percent" />
-          <output>{much}%</output>
-          <Btn type="button" onClick={() => setAsked(true)}>That much</Btn>
-        </Row>
-        <Say aria-live="polite">{!asked ? 'Set it to where you think it looks best, then compare.' : `You chose ${much} percent. I asked for it to be cut down to 30.`}</Say>
-      </Tools>
-    </>
-  );
-};
-
-/* ---------- The first second ---------- */
-
-const Phones = styled.div`
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  small { display: block; margin-bottom: 8px; font: 480 15px/1.4 var(--font-sans); color: ${({ theme }) => theme.textSecondary}; }
-  div > span { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #000; }
-  img { display: block; width: 100%; height: 100%; object-fit: cover; transition: filter 0.7s, opacity 0.4s; }
-`;
-
-const Wait = () => {
-  const [t, setT] = useState(null);
-  useEffect(() => {
-    if (t === null || t >= 10.6) return undefined;
-    const id = setTimeout(() => setT((x) => x + 0.1), 100);
-    return () => clearTimeout(id);
-  }, [t]);
-  const shows = (soft, sharpAt) => ({ opacity: t !== null && t >= soft ? 1 : 0, filter: t >= sharpAt ? 'none' : 'blur(5px)' });
-  return (
-    <>
-      <Phones>
-        <div><small>Before</small><span><img src={`${base}stairs.webp`} alt="" style={shows(10, 10)} /></span></div>
-        <div><small>After</small><span><img src={`${base}stairs.webp`} alt="" style={shows(1, 5.8)} /></span></div>
-      </Phones>
-      <Tools>
-        <Row>
-          <Btn type="button" $on={t === null || t >= 10.6} disabled={t !== null && t < 10.6} onClick={() => setT(0)}>Open Focus on a slow phone</Btn>
-          <output>{t === null ? '' : `${Math.min(10, t).toFixed(1)} s`}</output>
-        </Row>
-        <Say aria-live="polite">{t === null ? 'The old version on the left and the new one on the right, at the speed they were measured.' : t < 1 ? 'Nothing on either one yet.' : t < 5.8 ? 'The new version is showing its blurred picture.' : t < 10 ? 'The live scene is running on the right. The old version is still black.' : 'The old version is ready after about ten seconds.'}</Say>
-      </Tools>
-    </>
-  );
-};
-
-/* ---------- One whole session, by hand ---------- */
-
 const Film = styled.div`
   position: relative;
   aspect-ratio: 895 / 501;
@@ -311,7 +243,6 @@ const Film = styled.div`
 
 const REELS = {
   valley: { shots: ['Fog, and a hut with grass on the roof.', 'He has the pack on. It is nearly as tall as he is.', 'Rain. Black sand further down.', 'The valley opens. Somewhere there is a river to wade.', 'Past the waterfall. The sky gives way.', 'Evening, on the ridge. From here he can see the houses.'], label: 'How far the session is' },
-  everest: { shots: ['Base Camp, before it is light.', 'The icefall. Everything here leans.', 'The Western Cwm, noon. So bright it hurts.', 'The Lhotse Face, on the rope, while the sun goes.', 'The South Col at night. One lamp.', 'The last ridge, and the sun comes up over the clouds.'], label: 'How far the climb is' },
 };
 
 const Reel = ({ of }) => {
@@ -428,6 +359,5 @@ const Sentence = () => {
 };
 
 const Valley = () => <Reel of="valley" />;
-const Everest = () => <Reel of="everest" />;
 
-export const PIECES = { Foot, Length, Clock, Steps, Mist, Wait, Valley, Everest, Rest, Sentence, SpinningTop };
+export const PIECES = { Foot, Length, Clock, Steps, Valley, Rest, Sentence, SpinningTop };

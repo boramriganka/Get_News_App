@@ -28,6 +28,12 @@ scenes with at most about a hundred words before something to touch or look at,
 and the engineering in the text, with code where it helps. Everything told in it has to
 have happened, and every number comes from running or reading the project.
 
+Write for somebody who has never heard of the project and will give it ten seconds.
+Start with the thing itself, and let them touch it. For every section ask what is in
+it for them, and whether they would miss it. Dates, commit counts, library names,
+file sizes and how we went about it are almost never for them. Posts stay under 380
+words and stories under 1,000. There are tests for both.
+
 Pieces about our own projects sound like a person explaining their work: say what
 the problem was, what the code does about it and what that costs. Use contractions
 and ordinary connecting words. Leave out closing one-liners, things that "have

@@ -136,8 +136,10 @@ it('papers name their source, link to the original and say what to doubt', () =>
 it('a story has its pictures, not too many words before each piece, and pieces that exist', () => {
   allExplainers.filter((e) => e.kind === 'story').forEach((e) => {
     expect(findDashes(e, e.slug)).toEqual([]);
+    // Somebody who has never heard of the project has to get to the end.
+    expect([e.slug, [...e.opening, ...e.scenes.flatMap((s) => [...s.say, ...(s.then || [])])].join(' ').split(/\s+/).length <= 1000]).toEqual([e.slug, true]);
     e.scenes.forEach((s) => {
-      expect([s.id, !s.piece || s.say.join(' ').split(/\s+/).length <= 190]).toEqual([s.id, true]);
+      expect([s.id, !s.piece || s.say.join(' ').split(/\s+/).length <= 70]).toEqual([s.id, true]);
       if (s.image) expect(fs.existsSync(path.join(__dirname, '../../public', s.image.src))).toBe(true);
       if (s.piece) expect([s.piece, !!{ ...PIECES, ...PALETTE_PIECES }[s.piece]]).toEqual([s.piece, true]);
     });
