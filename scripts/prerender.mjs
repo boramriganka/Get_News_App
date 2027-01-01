@@ -60,6 +60,7 @@ const {
   HOME_COPY,
   DEPTHS,
   parseBlocks,
+  parseInline,
   labelsFor,
   groupPieces,
   IDEA,
@@ -548,6 +549,11 @@ ${FOOTER}`;
 // ════════════════════════════════════════════════════════════════════════════════
 {
 
+  const inline = (text) => parseInline(text).map((t) => {
+    if (t.code) return `<code>${e(t.code)}</code>`;
+    return t.href ? `<a href="${a(t.href)}">${e(t.text)}</a>` : e(t.text);
+  }).join('');
+
   /** Render one blog content block to HTML. */
   const renderBlock = (block, idx) => {
     switch (block.type) {
@@ -563,8 +569,10 @@ ${FOOTER}`;
           block.items.map((item) => `<li>${e(item)}</li>`).join('') +
           '</ul>'
         );
+      case 'code':
+        return `<pre><code>${e(block.text)}</code></pre>`;
       default:
-        return `<p>${e(block.text)}</p>`;
+        return `<p>${inline(block.text)}</p>`;
     }
   };
 
