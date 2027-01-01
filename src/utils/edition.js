@@ -39,6 +39,9 @@ export const headline = (a) => {
 
 // What a website puts around an article, and nobody wants to read in one.
 const CLUTTER = /(hide|toggle) caption|\badd .{2,40} (to|on) google|required part of this site|ad blocker|^\W*(share|advertisement|sign up|subscribe|read more|listen|image credit|follow us|\d+ comments?)\b|all rights reserved|getty images|min(ute)? read\b|newsletter|javascript is/i;
+// Three or more sharing buttons in a row, in the middle of a paragraph.
+const BUTTONS = /(?:(?:see all topics|email|copy link|post to (?:x|facebook|threads)|link copied!?|download app|follow us|follow|share|tweet|print|add \w+ (?:on|to) google|summary|whatsapp|linkedin|post)\b!?\s*){3,}/gi;
+export const withoutButtons = (p) => p.replace(BUTTONS, ' ').replace(/\s+/g, ' ').trim();
 export const isClutter = (p) => p.length < 420 && CLUTTER.test(p);
 
 // What there is to print before the whole text has been fetched.
