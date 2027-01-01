@@ -12,19 +12,14 @@ const wallOfPictures = {
       content: "Some sites show pictures in columns of equal width where every picture keeps its own height. The layout is called masonry, after walls made of uneven stones. Doing it well means the columns end at about the same height and the pictures still read in the right order.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Think of queues in a supermarket. If a guard sends people to tills one, two, three, one, two, three, somebody with a full trolley will hold up one queue. If everyone picks the shortest queue, they stay about even.",
         dev: "It is load balancing. Round robin ignores the size of each job. Least-loaded looks at it. Here the load is height in pixels.",
         interview: "It is greedy online scheduling. You place each item without knowing what follows and you never move it again. It is not optimal, and it does not need to be.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "Cropping every photo to the same shape cuts off heads. Rows of different heights leave holes. This keeps the pictures whole and the wall full.",
-        dev: "The easy version, one CSS column box after another, reads down the first column before it reaches the second. The best pictures end up at the bottom left, and the Tab key wanders off with them.",
-        interview: "It is a compact way to talk about layout, reading order, loading and appending, all with one small algorithm at the centre.",
       },
     },
     {
@@ -34,9 +29,6 @@ const wallOfPictures = {
         dev: "```\nfor (const pic of pictures) {\n  const c = tops.indexOf(Math.min(...tops));\n  place(pic, c * columnWidth, tops[c]);\n  tops[c] += pic.height + gap;\n}\n```\n\nKeep `tops`. When the next page arrives you carry on from it, and nothing already on the wall moves. Position with `transform`, inside a container whose height you set to the tallest column.",
         interview: "The server has to send each picture's width and height with the data. Then the box can be placed before the image arrives, and nothing shifts when it does. A main colour sent along makes a decent placeholder.\n\nThe server cannot do the whole layout, though. It does not know how wide the window is, so it cannot tell whether there will be two columns or six. Send the pictures in order and work out positions in the browser.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

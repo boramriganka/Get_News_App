@@ -4,13 +4,14 @@ import allExplainers from './index';
 import { getCategory } from './categories';
 import { START_HERE } from './homeCopy';
 import { INTERACTIVES } from '../components/explainers/interactives';
+import { PALETTE_PIECES } from '../components/explainers/story/PalettePieces';
 import { PIECES } from '../components/explainers/story/Pieces';
 import { parseBlocks } from '../utils/richText';
 
 const KNOWN_INTERACTIVE_IDS = Object.keys(INTERACTIVES);
 
 const MODE_BEARING_TYPES = new Set(['analogy', 'why', 'howItWorks', 'example', 'confusion', 'takeaway']);
-const REQUIRED_SECTIONS = ['what', 'analogy', 'why', 'howItWorks', 'visual', 'example', 'confusion', 'takeaway'];
+const REQUIRED_SECTIONS = ['what', 'howItWorks', 'example', 'confusion', 'takeaway'];
 
 // Recursively finds em dashes (U+2014) and en dashes (U+2013) in any value
 const findDashes = (value, path = '') => {
@@ -55,10 +56,10 @@ it('all mode-bearing sections have simple, dev, and interview variants', () => {
       expect(typeof section.content.simple).toBe('string');
       expect(typeof section.content.dev).toBe('string');
       expect(typeof section.content.interview).toBe('string');
-      // minimum 50 chars per mode to ensure real content
-      expect(section.content.simple.length).toBeGreaterThan(50);
-      expect(section.content.dev.length).toBeGreaterThan(50);
-      expect(section.content.interview.length).toBeGreaterThan(50);
+      // minimum 20 chars per mode to ensure real content
+      expect(section.content.simple.length).toBeGreaterThan(20);
+      expect(section.content.dev.length).toBeGreaterThan(20);
+      expect(section.content.interview.length).toBeGreaterThan(20);
     }
   }
 });
@@ -80,10 +81,19 @@ it('no explainer content contains em dashes or en dashes', () => {
   }
 });
 
-it('all explainers have a visual section', () => {
+it('a demo comes straight after the opening, and nothing promises one that is not there', () => {
   for (const e of allExplainers.filter((x) => !x.kind)) {
-    const hasVisual = e.sections.some((s) => s.type === 'visual');
-    expect(hasVisual).toBe(true);
+    expect([e.slug, e.sections.findIndex((s) => s.type === 'visual')]).toEqual([e.slug, e.interactiveId ? 1 : -1]);
+    if (!e.interactiveId) expect([e.slug, /\b(the|this) demo\b/i.test(JSON.stringify(e.sections))]).toEqual([e.slug, false]);
+  }
+});
+
+it('a first-time reader can finish it: no level of an explainer runs past 400 words', () => {
+  for (const e of allExplainers.filter((x) => x.kind !== 'story')) {
+    ['simple', 'dev', 'interview'].forEach((d) => {
+      const words = e.sections.filter((s) => s.type !== 'deeperDive').map(({ content }) => (typeof content === 'string' ? content : content?.[d] || '')).join(' ').split(/\s+/).length;
+      expect([e.slug, d, words <= 400 || words]).toEqual([e.slug, d, true]);
+    });
   }
 });
 
@@ -132,13 +142,15 @@ it('papers name their source, link to the original and say what to doubt', () =>
   }
 });
 
-it('a story has its pictures, short words before each piece, and pieces that exist', () => {
+it('a story has its pictures, not too many words before each piece, and pieces that exist', () => {
   allExplainers.filter((e) => e.kind === 'story').forEach((e) => {
     expect(findDashes(e, e.slug)).toEqual([]);
+    // Somebody who has never heard of the project has to get to the end.
+    expect([e.slug, [...e.opening, ...e.scenes.flatMap((s) => [...s.say, ...(s.then || [])])].join(' ').split(/\s+/).length <= 1000]).toEqual([e.slug, true]);
     e.scenes.forEach((s) => {
-      expect([s.id, s.say.join(' ').split(/\s+/).length <= 125]).toEqual([s.id, true]);
+      expect([s.id, !s.piece || s.say.join(' ').split(/\s+/).length <= 70]).toEqual([s.id, true]);
       if (s.image) expect(fs.existsSync(path.join(__dirname, '../../public', s.image.src))).toBe(true);
-      if (s.piece) expect([s.piece, !!PIECES[s.piece]]).toEqual([s.piece, true]);
+      if (s.piece) expect([s.piece, !!{ ...PIECES, ...PALETTE_PIECES }[s.piece]]).toEqual([s.piece, true]);
     });
   });
 });

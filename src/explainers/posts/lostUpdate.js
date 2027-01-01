@@ -12,19 +12,14 @@ const lostUpdate = {
       content: "Many bugs with shared data come from two threads running at the same time. JavaScript has one thread, so it is tempting to think they cannot happen. But whenever code waits, other code runs. If you read a number, wait, and then save a new one, somebody else may have changed it in between.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Two people share a bank account and a notebook. Both look: there is ₹500. Each spends 300 and writes down 200. Nobody lied, nobody wrote at the same moment, and 600 is gone from an account that had 500.",
         dev: "Between the read and the write you hold an opinion about the past. Every `await` in there is a chance for it to become wrong.",
         interview: "This is the lost update from database textbooks: read, compute, write, with nothing connecting the write to the value it was based on. One thread rules out a data race. It does not rule out a race.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It sells the same seat twice, uses a voucher twice, or loses a like. Each time it looks like a one-off.",
-        dev: "Tests send one request at a time and always pass. The bug needs two requests within a few milliseconds, so it waits for your busiest day.",
-        interview: "It tells whether someone can say what has to stay true, here \"never more tickets than seats\", and then find the place that enforces it. Often there is none.",
       },
     },
     {
@@ -34,9 +29,6 @@ const lostUpdate = {
         dev: "```\n// two steps, with a gap\nconst { seats } = await db.get(id);\nif (seats > 0) await db.set(id, seats - 1);\n\n// one step\nUPDATE shows SET seats = seats - 1\nWHERE id = $1 AND seats > 0;\n```\n\nIf the second one changes no rows, the show is sold out. The database runs the check and the change together.",
         interview: "Other ways to close the gap: lock the row while you decide (`SELECT … FOR UPDATE`), or store a version and write only if it has not changed, then retry. Locks suit rows that are fought over. Versions suit rows that rarely are.\n\nA lock inside the Node process works for one process. With two copies of the server, each has its own, and you are back at the start. The rule belongs where the data is.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

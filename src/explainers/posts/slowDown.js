@@ -12,19 +12,14 @@ const slowDown = {
       content: "Copying data means reading from one place and writing to another. When reading is faster, the surplus piles up in the middle. Backpressure is the signal from the slow side to the fast side: stop for a moment. Node streams send it. Your code has to listen.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "One person washes dishes, another dries. If the washer is faster, plates stack up between them. Sooner or later the drier says \"wait\". If the washer does not listen, the stack grows until it falls over. The dishes do not get dry any faster either way.",
         dev: "It is flow control inside your own process. `write()` returns `false` to say that its buffer has reached the mark, and `drain` says you can go on.",
         interview: "A buffer absorbs a difference that comes and goes. It cannot absorb one that stays. If the source is faster on average, any buffer fills, and a bigger one only fills later.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It explains the server that runs well for a week and then dies while somebody downloads a large file over a hotel connection.",
-        dev: "One slow client is enough. Your disk reads quickly, their phone does not, and the rest of the file waits in your memory. A few hundred of those and the process is killed.",
-        interview: "It is a small version of a large topic. Queues, thread pools and services all face the same choice when the work comes in too fast: slow the sender, drop something, or fall over.",
       },
     },
     {
@@ -34,9 +29,6 @@ const slowDown = {
         dev: "Let the library do it:\n\n```\nimport { pipeline } from \"node:stream/promises\";\nawait pipeline(source, gzip, response);\n```\n\n`pipeline` passes the signal through every stage, reports errors from any of them, and closes the rest. By hand, it is `if (!out.write(piece)) await once(out, \"drain\")`, plus the error handling that people forget.",
         interview: "`highWaterMark` is a threshold and not a limit. Nothing stops you from writing past it. The stream accepts it all and keeps returning `false`. For byte streams, the default is 64 KiB in current versions of Node, and in object mode it is 16 objects, however big each one may be.\n\nOver a network, the signal goes further than your process. If you stop reading a socket, its receive buffer fills, TCP tells the other side, and the sender slows down as well.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

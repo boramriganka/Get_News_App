@@ -2,6 +2,7 @@ import React, { useEffect, useState, useCallback } from 'react';
 import styled from 'styled-components';
 import { Link, useParams } from 'react-router-dom';
 import blogPosts, { AUTHOR, getPostBySlug, formatPostDate, postReadingTime } from '../../data/blogPosts';
+import { parseInline } from '../../utils/richText';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { Wrap, Lead } from '../ui/editorial';
 import RelatedPosts from './RelatedPosts';
@@ -141,6 +142,11 @@ const Body = styled.div`
     max-width: 66ch;
   }
 
+  p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+  code { font: 0.86em/1.4 var(--font-mono); overflow-wrap: anywhere; }
+  pre { max-width: 66ch; margin-bottom: 1.75rem; padding: 16px 18px; overflow-x: auto; background: ${({ theme }) => theme.surface}; }
+  pre code { font-size: clamp(14px, 1.05vw, 16px); line-height: 1.6; overflow-wrap: normal; }
+
   h2 {
     font-size: clamp(28px, 3vw, 46px);
     font-weight: 420;
@@ -261,6 +267,11 @@ const NotFound = styled.div`
   }
 `;
 
+const inline = (text) => parseInline(text).map((t, i) => {
+  if (t.code) return <code key={i}>{t.code}</code>;
+  return t.href ? <Link key={i} to={t.href}>{t.text}</Link> : t.text;
+});
+
 const renderBlock = (block, i) => {
   switch (block.type) {
     case 'h2':
@@ -275,8 +286,10 @@ const renderBlock = (block, i) => {
           {block.items.map((item, j) => <li key={j}>{item}</li>)}
         </ul>
       );
+    case 'code':
+      return <pre key={i} tabIndex={0}><code>{block.text}</code></pre>;
     default:
-      return <p key={i}>{block.text}</p>;
+      return <p key={i}>{inline(block.text)}</p>;
   }
 };
 

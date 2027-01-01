@@ -65,10 +65,10 @@ const Foot = () => {
       <Stage ref={ref} role="img" aria-label="Somebody walking, with marks on the ground under each foot" />
       <Tools>
         <Row>
-          <span>How much his feet cheat</span>
+          <span>How much the feet slide</span>
           <Range min="0" max="0.6" step="0.05" value={slip} onChange={(e) => { marks.current = []; setSlip(Number(e.target.value)); }} aria-label="How far a foot slides while it is on the ground" />
         </Row>
-        <Say aria-live="polite">{cm > 0 ? `Each foot slides about ${cm} cm while it is meant to be standing. Look at the smears.` : 'Every foot stays where he put it. Now he weighs something.'}</Say>
+        <Say aria-live="polite">{cm > 0 ? `Each foot slides about ${cm} cm while it should be standing still. The smears show how far.` : 'No sliding. Each foot stays where it was put down until he lifts it.'}</Say>
       </Tools>
     </>
   );
@@ -117,7 +117,7 @@ const Length = () => {
           <Btn type="button" $on={stretch} aria-pressed={stretch} onClick={() => setStretch(true)}>slowing him down</Btn>
           <Btn type="button" $on={!stretch} aria-pressed={!stretch} onClick={() => setStretch(false)}>giving him more road</Btn>
         </Row>
-        <Say aria-live="polite">{(pace * 100).toFixed(0)} cm a second, over {km < 1 ? `${Math.round(km * 1000)} m` : `${km.toFixed(1)} km`}. {stretch ? (minutes === 5 ? 'Fine for five minutes.' : minutes === 25 ? 'He walks like a man under water.' : 'You can hardly tell that he is alive.') : 'He walks the way people walk.'}</Say>
+        <Say aria-live="polite">{(pace * 100).toFixed(0)} cm a second, over {km < 1 ? `${Math.round(km * 1000)} m` : `${km.toFixed(1)} km`}. {stretch ? (minutes === 5 ? 'Fine for five minutes.' : minutes === 25 ? 'That’s far too slow to look like walking.' : 'You can barely see him move.') : 'That’s a normal walking speed, whatever the session.'}</Say>
       </Tools>
     </>
   );
@@ -154,19 +154,19 @@ const Clock = () => {
   return (
     <>
       <Clocks>
-        <div><small>Counts one off every second</small><strong data-wrong={gone}>{clockText(counted)}</strong></div>
-        <div><small>Knows when it has to end</small><strong>{clockText(left)}</strong></div>
+        <div><small>Subtracts one every second</small><strong data-wrong={gone}>{clockText(counted)}</strong></div>
+        <div><small>Stores the end time</small><strong>{clockText(left)}</strong></div>
       </Clocks>
       <Tools>
         <Row>
           {!gone && <Btn type="button" $on onClick={close}>Shut the laptop for 40 minutes</Btn>}
-          {gone && <Btn type="button" onClick={() => { setGone(false); setSaid(null); setNow(0); setCounted(LONG); }}>Wind them again</Btn>}
+          {gone && <Btn type="button" onClick={() => { setGone(false); setSaid(null); setNow(0); setCounted(LONG); }}>Start over</Btn>}
         </Row>
         <Say aria-live="polite">
-          {!gone && 'They agree. For now.'}
-          {gone && said === null && 'The left one slept when the laptop slept. The right one knows the session is over. It does not know what you did in the meantime, so it asks.'}
-          {gone && said === true && `Good. ${Math.round(worked)} minutes, written down.`}
-          {gone && said === false && 'Fine. Nothing is written down, and nothing is said about it.'}
+          {!gone && 'Both show the same time while the page is awake.'}
+          {gone && said === null && 'The left one stopped while the laptop was asleep and still shows almost 25 minutes. The right one can tell the session is over, but not whether you were working, so it asks.'}
+          {gone && said === true && `Logged as ${Math.round(worked)} minutes, although the laptop was shut for 40.`}
+          {gone && said === false && 'Then the session isn’t logged.'}
         </Say>
         {gone && said === null && (
           <Row role="group" aria-label="Did you work through it?">
@@ -220,86 +220,18 @@ const Steps = () => {
           <Range min="300" max="8400" step="100" value={height} onChange={(e) => setHeight(Number(e.target.value))} aria-label="Height above the sea in metres" />
           <output>{height.toLocaleString('en-US')} m</output>
         </Row>
-        <Row role="group" aria-label="Who mixes the heights">
-          <span>The heights are mixed</span>
-          <Btn type="button" $on={!fix} aria-pressed={!fix} onClick={() => setFix(false)}>by the chip, in 16 bits</Btn>
-          <Btn type="button" $on={fix} aria-pressed={fix} onClick={() => setFix(true)}>by us, in 32</Btn>
+        <Row role="group" aria-label="How the heights are blended">
+          <span>Heights blended by</span>
+          <Btn type="button" $on={!fix} aria-pressed={!fix} onClick={() => setFix(false)}>the chip, in 16 bits</Btn>
+          <Btn type="button" $on={fix} aria-pressed={fix} onClick={() => setFix(true)}>the shader, in 32 bits</Btn>
         </Row>
-        <Say aria-live="polite">{fix ? 'The mountain again.' : `Nothing between one step and the next exists up here. Each is ${step >= 1 ? `${step} m` : `${Math.round(step * 100)} cm`} high.`}</Say>
+        <Say aria-live="polite">{fix ? 'Blended in 32 bits, the slope is smooth.' : `At this height a 16-bit number can’t hold anything between two steps. Each is ${step >= 1 ? `${step} m` : `${Math.round(step * 100)} cm`} high.`}</Say>
       </Tools>
     </>
   );
 };
 
 /* ---------- The mist ---------- */
-
-const Glass = styled.div`
-  position: relative;
-  overflow: hidden;
-  background: #0d1416;
-  img { display: block; width: 100%; height: auto; }
-  img + img { position: absolute; inset: 0; height: 100%; }
-`;
-
-const Mist = () => {
-  const [much, setMuch] = useState(100);
-  const [asked, setAsked] = useState(false);
-  return (
-    <>
-      <Glass>
-        <img src={`${base}touch.webp`} width="894" height="514" loading="lazy" alt="Something very large, seen through lit fog. The end of one limb is open on the glass like a star, and a woman holds up her hand beside it." />
-        <img src={`${base}touch.webp`} alt="" loading="lazy" style={{ filter: `blur(${much * 0.16}px) brightness(${1 + much * 0.0022}) contrast(${1 - much * 0.0035})`, opacity: much ? 1 : 0, maskImage: 'linear-gradient(#000 40%, #0008 75%, #0000)', WebkitMaskImage: 'linear-gradient(#000 40%, #0008 75%, #0000)', transform: 'scale(1.04)' }} />
-      </Glass>
-      <Tools>
-        <Row>
-          <span>Mist</span>
-          <Range min="0" max="100" value={much} onChange={(e) => setMuch(Number(e.target.value))} aria-label="How much mist there is, in percent" />
-          <output>{much}%</output>
-          <Btn type="button" onClick={() => setAsked(true)}>That much</Btn>
-        </Row>
-        <Say aria-live="polite">{!asked ? 'How much would you leave? Move it until you are a little afraid.' : `You stopped at ${much}. I wrote back: keep 30 percent of that.${Math.abs(much - 30) <= 8 ? ' We would have got along.' : ''}`}</Say>
-      </Tools>
-    </>
-  );
-};
-
-/* ---------- The first second ---------- */
-
-const Phones = styled.div`
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  small { display: block; margin-bottom: 8px; font: 480 15px/1.4 var(--font-sans); color: ${({ theme }) => theme.textSecondary}; }
-  div > span { display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #000; }
-  img { display: block; width: 100%; height: 100%; object-fit: cover; transition: filter 0.7s, opacity 0.4s; }
-`;
-
-const Wait = () => {
-  const [t, setT] = useState(null);
-  useEffect(() => {
-    if (t === null || t >= 10.6) return undefined;
-    const id = setTimeout(() => setT((x) => x + 0.1), 100);
-    return () => clearTimeout(id);
-  }, [t]);
-  const shows = (soft, sharpAt) => ({ opacity: t !== null && t >= soft ? 1 : 0, filter: t >= sharpAt ? 'none' : 'blur(5px)' });
-  return (
-    <>
-      <Phones>
-        <div><small>Before</small><span><img src={`${base}stairs.webp`} alt="" style={shows(10, 10)} /></span></div>
-        <div><small>After</small><span><img src={`${base}stairs.webp`} alt="" style={shows(1, 5.8)} /></span></div>
-      </Phones>
-      <Tools>
-        <Row>
-          <Btn type="button" $on={t === null || t >= 10.6} disabled={t !== null && t < 10.6} onClick={() => setT(0)}>Open Focus on a slow phone</Btn>
-          <output>{t === null ? '' : `${Math.min(10, t).toFixed(1)} s`}</output>
-        </Row>
-        <Say aria-live="polite">{t === null ? 'Real times, at real speed.' : t < 1 ? 'Nothing yet.' : t < 5.8 ? 'On the right there is already somewhere to be.' : t < 10 ? 'On the right he is walking. On the left you have started to wonder whether it is broken.' : 'There. Ten seconds.'}</Say>
-      </Tools>
-    </>
-  );
-};
-
-/* ---------- One whole session, by hand ---------- */
 
 const Film = styled.div`
   position: relative;
@@ -311,7 +243,6 @@ const Film = styled.div`
 
 const REELS = {
   valley: { shots: ['Fog, and a hut with grass on the roof.', 'He has the pack on. It is nearly as tall as he is.', 'Rain. Black sand further down.', 'The valley opens. Somewhere there is a river to wade.', 'Past the waterfall. The sky gives way.', 'Evening, on the ridge. From here he can see the houses.'], label: 'How far the session is' },
-  everest: { shots: ['Base Camp, before it is light.', 'The icefall. Everything here leans.', 'The Western Cwm, noon. So bright it hurts.', 'The Lhotse Face, on the rope, while the sun goes.', 'The South Col at night. One lamp.', 'The last ridge, and the sun comes up over the clouds.'], label: 'How far the climb is' },
 };
 
 const Reel = ({ of }) => {
@@ -385,7 +316,7 @@ const Rest = () => {
       <Stage ref={ref} role="img" aria-label={resting ? 'He sits with a cup in his hands beside a small stove. The rain has stopped.' : 'He stands in the rain with his pack on.'} />
       <Tools>
         <Row><Btn type="button" $on={!resting} aria-pressed={resting} onClick={press}>{resting ? 'Go on' : 'Take a break'}</Btn></Row>
-        <Say aria-live="polite">{resting ? 'There.' : 'This is what a break used to look like.'}</Say>
+        <Say aria-live="polite">{resting ? 'What he does on a break now.' : 'What a break looked like before.'}</Say>
       </Tools>
     </>
   );
@@ -428,6 +359,5 @@ const Sentence = () => {
 };
 
 const Valley = () => <Reel of="valley" />;
-const Everest = () => <Reel of="everest" />;
 
-export const PIECES = { Foot, Length, Clock, Steps, Mist, Wait, Valley, Everest, Rest, Sentence, SpinningTop };
+export const PIECES = { Foot, Length, Clock, Steps, Valley, Rest, Sentence, SpinningTop };

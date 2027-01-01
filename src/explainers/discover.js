@@ -34,6 +34,7 @@ const MEANS = Object.entries({
   'averages-hide-slow-pages': 'latency p99 p95 percentile percentiles',
   'backpressure text-cut-in-half': 'highwatermark drain stream streams',
   'core-web-vitals': 'lcp inp cls lighthouse',
+  'custom-color-palette-case-study': 'oklch hsl contrast wcag palette customcolors brand colour color blindness tokens',
   'a-timer-with-somebody-in-it': 'pomodoro timer timers focus dearmemory webgl shader animation storytelling',
   'color-systems-for-developers': 'colour colours palette',
 }).flatMap(([places, terms]) => terms.split(' ').map((t) => [t, places.split(' ')]))

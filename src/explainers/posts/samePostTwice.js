@@ -12,19 +12,14 @@ const samePostTwice = {
       content: "A feed loads a few posts at a time. To get more, the app has to tell the server where it stopped. There are two common ways to say that. One counts how many you have seen, the other names the last one. They behave the same until something is added or removed.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "You are reading a stack of letters and stop after the third. If you remember \"I have read three\" and someone puts two new ones on top, you will pick up the second letter again. If you leave a bookmark in the stack, new letters on top make no difference.",
         dev: "Offset is an array index held across a mutation. You would never do that inside one function, but it is easy to miss when the array is in a database and the index is in a URL.",
         interview: "`OFFSET` identifies a position, a cursor identifies a row. Positions change whenever something is inserted or deleted before them. Rows do not.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "Seeing something twice is a small annoyance. The other half is worse and nobody notices it: if a post is removed, the counting method skips one, and you never learn that it existed.",
-        dev: "It cannot be reproduced on your machine, because your test data stands still. The report will say \"sometimes I see doubles\", and it will be closed as impossible.",
-        interview: "It is a small question with a clear right answer, followed by a harder one: what if the list is ranked and the ranking changes while you read?",
       },
     },
     {
@@ -34,9 +29,6 @@ const samePostTwice = {
         dev: "```\n-- counts, and drifts\nSELECT … ORDER BY id DESC LIMIT 10 OFFSET 30;\n\n-- marks a place, and does not\nSELECT … WHERE id < 8841 ORDER BY id DESC LIMIT 10;\n```\n\nThe second is also faster on deep pages. With an index the database goes straight to 8841, whereas `OFFSET 30000` reads thirty thousand rows and throws them away.",
         interview: "If you sort by time, two posts can share a timestamp, so the mark has to be a pair: `(created_at, id) < (?, ?)`. Encode it and hand it out as an opaque string, so that clients cannot build their own and you can change what is inside.\n\nFor a ranked feed, order the candidates once, keep that list for the session, and page through it. Otherwise no mark is stable, because the order itself is moving.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

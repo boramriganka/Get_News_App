@@ -12,19 +12,14 @@ const closuresAndScope = {
       content: "A closure is a function together with the variables that were around it when it was created. In JavaScript every function works this way. You notice it when the function outlives the place it came from: the outer code has returned, yet the inner function can still read and change those variables.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Think of a tea stall that keeps your tab on a slip of paper. You leave, come back the next day, and your total is still there, because the stall owner kept the slip. Another customer has another slip. A closure is a function that kept its slip.",
         dev: "Think of an object with one method and a private field. `makeCounter()` returns a function, and `count` is the field only that function can reach. You did not write a class, but you got the same thing: state plus the code allowed to touch it.",
         interview: "Say this first: a closure is a function plus a reference to the environment it was defined in. Then add the part people miss. It is a reference to the variables, not a copy of their values.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It lets a function have a memory of its own. A button can remember which row it belongs to. A counter can keep its count where nothing else can reset it by accident.",
-        dev: "You use closures whether or not you name them. An event handler that knows its item id, a debounce that holds a timer, a React callback that sees this render's props: all of them are functions reading variables from where they were written.",
-        interview: "Two practical reasons. Closures give you privacy without classes, and they decide how long things stay in memory. Anything a reachable closure can see cannot be collected, which is why a forgotten event listener can keep a large object alive.",
       },
     },
     {
@@ -34,9 +29,6 @@ const closuresAndScope = {
         dev: "Creating a function stores a link to the current scope. Calling it creates a new scope whose parent is that stored link, and names are looked up by walking the chain.\n\n```\nfunction makeCounter() {\n  let count = 0;\n  return () => ++count;\n}\nconst a = makeCounter();\nconst b = makeCounter();\na(); a(); // 2\nb();      // 1\n```\n\nEach call to `makeCounter` makes a new `count`, so `a` and `b` never meet.",
         interview: "Every function object has an internal `[[Environment]]` slot pointing at the environment record where it was created. A call creates a new record whose outer reference is that slot, and identifiers resolve outward from there.\n\nFor `for (let ...)`, the spec copies the loop variable into a fresh environment for each iteration and then runs the increment in the new one. With `var` there is one binding for the whole function.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

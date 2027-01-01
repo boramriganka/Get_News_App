@@ -12,19 +12,14 @@ const tokenizationDeepDive = {
       content: "Before a model reads your text, a tokenizer cuts it into pieces and swaps each piece for a number. The pieces are called tokens. A common word is often one token, and an unusual one is several. The model works only with the numbers, and everything you are charged for or limited by is counted in them.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Think of a box of rubber stamps. There is a stamp for \"the\" and a stamp for \"ing\", because those come up all the time. There is no stamp for your surname, so you print it with smaller ones. The more ordinary your sentence, the fewer stamps you need.",
         dev: "It is compression with a dictionary that was fixed before you arrived. The dictionary was built from one body of text, so text that resembles it packs well and everything else packs badly.",
         interview: "Define it as a reversible mapping from strings to integers, learned from data once and then frozen. The word to stress is frozen: the model was trained against these exact pieces, so you cannot swap the tokenizer later.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "If every word had its own number, the list would never end: names, typos, new slang, every language. If every letter had its own number, a page would be thousands of steps long. Pieces of words are the compromise.",
-        dev: "Cost and context limits are per token, so this is a budgeting matter. Code, JSON, long numbers and many non-English languages use more tokens per character than English prose. Measure with the tokenizer of the model you are paying for.",
-        interview: "The size of the vocabulary is a trade. Larger means shorter sequences, and attention is expensive in sequence length. But the input table and the output layer both grow with it. GPT-2 used about 50 thousand entries. GPT-4o's tokenizer has about 200 thousand.",
       },
     },
     {
@@ -34,9 +29,6 @@ const tokenizationDeepDive = {
         dev: "This is byte-pair encoding. Training produces an ordered list of merges. Encoding replays it:\n\n```\nt h e r e\nth e r e     merge 1: t + h\nthe r e      merge 2: th + e\nthe re       merge 9: r + e\n```\n\nReal tokenizers start from bytes and not letters, so no input is impossible. Before merging, text is split on a pattern that usually keeps a space attached to the word after it. That is why \" the\" and \"the\" are different tokens.",
         interview: "The point to get right: BPE applies merges by the order they were learned. It does not look for the longest piece in the vocabulary. The two often agree, and when they do not, order wins. WordPiece, used by BERT, does take the longest match, so knowing which is which shows you have looked.\n\nSentencePiece's unigram model is a third approach: it scores whole segmentations and picks the most likely.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

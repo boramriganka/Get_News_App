@@ -8,7 +8,10 @@ import { Btn, Row } from '../interactives/kit';
 import { Inline } from '../SectionRenderer';
 import Companion from './Companion';
 import Ink from './Ink';
+import { PALETTE_PIECES } from './PalettePieces';
 import { PIECES } from './Pieces';
+
+const ALL = { ...PIECES, ...PALETTE_PIECES };
 
 const Hero = styled(Wrap)`
   min-height: calc(100vh - 57px);
@@ -32,22 +35,31 @@ const Hero = styled(Wrap)`
     line-height: 1;
     letter-spacing: -0.03em;
   }
+
+  &[data-plain='true'] {
+    min-height: 0;
+    padding-bottom: clamp(28px, 3.4vw, 56px);
+    h1 { max-width: 13ch; margin-block: clamp(36px, 7vw, 110px) clamp(18px, 2vw, 32px); font-size: clamp(46px, 8vw, 132px); font-weight: 400; line-height: 0.95; letter-spacing: -0.045em; }
+  }
 `;
 
 const Words = styled.div`
   max-width: 34em;
-  font: 400 clamp(21px, 1.9vw, 29px)/1.45 var(--font-read);
+  font: 400 clamp(19px, 1.5vw, 23px)/1.55 var(--font-read);
   p + p { margin-top: 0.8em; }
+  code { font: 0.84em/1.4 var(--font-mono); overflow-wrap: anywhere; }
+  pre { margin: 1.1em 0; padding: 16px 18px; overflow-x: auto; background: ${({ theme }) => theme.surface}; }
+  pre code { font-size: clamp(14px, 1.05vw, 16.5px); line-height: 1.6; overflow-wrap: normal; }
 `;
 
 const Scene = styled.section`
   scroll-margin-top: 80px;
-  padding-block: clamp(56px, 9vw, 150px);
+  padding-block: clamp(44px, 5.6vw, 96px);
 
   > h2 {
-    max-width: 14ch;
-    margin-bottom: clamp(20px, 2.6vw, 40px);
-    font-size: clamp(40px, 6.6vw, 112px);
+    max-width: 18ch;
+    margin-bottom: clamp(16px, 2vw, 30px);
+    font-size: clamp(34px, 4.6vw, 76px);
     font-weight: 400;
     line-height: 0.95;
     letter-spacing: -0.04em;
@@ -98,7 +110,7 @@ const Yours = styled(Scene)`
 `;
 
 const Say = ({ children }) => (
-  <Words>{children.map((t) => <p key={t}><Inline parts={parseBlocks(t)[0].parts} /></p>)}</Words>
+  <Words>{children.flatMap(parseBlocks).map((b, i) => (b.type === 'code' ? <pre key={i} tabIndex={0}><code>{b.text}</code></pre> : <p key={i}><Inline parts={b.parts} /></p>))}</Words>
 );
 
 // Counts down like any other, on purpose.
@@ -172,20 +184,22 @@ const StoryPage = ({ story, topic }) => {
   const [start] = useState(() => Date.now());
   const from = useRef(null);
   const to = useRef(null);
+  const plain = story.look === 'plain';
 
   return (
     <article ref={from}>
-      <Hero as="header">
+      <Hero as="header" data-plain={plain}>
         <nav aria-label="You are here">
           <TextLink to="/">Explainers</TextLink><span aria-hidden="true">/</span><TextLink to={`/topic/${topic.id}`}>{topic.short}</TextLink>
         </nav>
-        <Countdown />
+        {!plain && <Countdown />}
         <h1>{story.title}</h1>
+        {plain && <Words><p>{story.promise}</p></Words>}
       </Hero>
       <Wrap>
         <Scene aria-label="How it began" style={{ paddingTop: 0 }}><Say>{story.opening}</Say></Scene>
         {story.scenes.map((s) => {
-          const Piece = PIECES[s.piece];
+          const Piece = ALL[s.piece];
           return (
             <Scene key={s.id} id={s.id} aria-labelledby={`${s.id}-t`}>
               <h2 id={`${s.id}-t`}>{s.title}</h2>
@@ -196,7 +210,7 @@ const StoryPage = ({ story, topic }) => {
               {s.then && <Say>{s.then}</Say>}
               {s.under && (
                 <Under>
-                  <summary>How it works: {s.under[0].charAt(0).toLowerCase() + s.under[0].slice(1)}</summary>
+                  <summary>{s.under[0]}</summary>
                   <div>{parseBlocks(s.under[1]).map((b, i) => <p key={i}><Inline parts={b.parts} /></p>)}</div>
                 </Under>
               )}
@@ -205,10 +219,15 @@ const StoryPage = ({ story, topic }) => {
         })}
         <Yours id="yours" aria-labelledby="yours-t">
           <h2 id="yours-t" ref={to}>{story.ending.title}</h2>
-          <Ending ending={story.ending} start={start} />
+          {plain ? (
+            <>
+              <Say>{[...story.ending.say, story.ending.then]}</Say>
+              <Words style={{ marginTop: 20 }}><p><a className="prose-link" href={story.ending.link[1]} target="_blank" rel="noopener noreferrer">{story.ending.link[0]}</a></p></Words>
+            </>
+          ) : <Ending ending={story.ending} start={start} />}
         </Yours>
       </Wrap>
-      <Companion from={from} to={to} ink={theme.text} />
+      {!plain && <Companion from={from} to={to} ink={theme.text} />}
     </article>
   );
 };

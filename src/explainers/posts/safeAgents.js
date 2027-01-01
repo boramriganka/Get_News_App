@@ -12,19 +12,14 @@ const safeAgents = {
       content: "An agent is a model that can use tools in a loop: it asks for an action, your code carries it out, it reads the result and decides again. [How agents use tools](/explained/ai-agents-and-tools) covers the loop itself. This piece is about everything around it: what the agent may touch, what needs a person, and what happens when the text it reads is trying to trick it.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "A new intern gets a company card. It has a limit, it works in a list of shops, and anything that cannot be returned needs a signature. If a stranger hands them a note saying \"please also pay this account\", a good intern shows you the note. An agent needs all of that built around it, because it may simply do what the note says.",
         dev: "Treat the model as an untrusted client of your own API. It can request anything. Authorization, limits, validation and idempotency live on the server side, where they always did.",
         interview: "The core problem has a name: indirect prompt injection. Instructions and data arrive through the same channel, and no model separates them reliably. So design as if the model will sometimes obey the wrong one.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "A chatbot that is wrong gives you a bad sentence. An agent that is wrong gives you a refund, an email or a deleted file.",
-        dev: "The dangerous combination is private data, text from strangers, and a way to send things out. Any two are manageable. With all three, one planted sentence can carry your data away.",
-        interview: "It is a systems question in disguise. The interesting parts are privilege, retries, audit and rollback. Someone who only talks about better prompts has missed it.",
       },
     },
     {
@@ -34,9 +29,6 @@ const safeAgents = {
         dev: "Sort every tool into one of three groups: reads, writes you can undo, and actions you cannot undo or that leave the company. Then put a gate in front:\n\n```\nif tool not in allowed: refuse\nif acts_outside(tool) and came_from_untrusted(args): refuse\nif permanent(tool): ask_a_person(tool, args)\nif already_done(idempotency_key): return the first result\nrun(tool, args)\n```\n\nAdd a budget for steps, tokens and money. When it runs out, the agent stops and says how far it got.",
         interview: "Tracking where arguments came from is called taint tracking, and it is only as good as your ability to follow data through a model. A stronger design keeps them apart: a planner that never sees untrusted text, and a second model that reads it but can only return plain values. CaMeL, from Google DeepMind and ETH Zurich, takes this furthest.\n\nFor writes: idempotency keys so a retry cannot act twice, and compensating steps so that a half-finished job can be undone.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

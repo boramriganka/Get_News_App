@@ -60,6 +60,7 @@ const {
   HOME_COPY,
   DEPTHS,
   parseBlocks,
+  parseInline,
   labelsFor,
   groupPieces,
   IDEA,
@@ -336,9 +337,10 @@ ${FOOTER}`;
 
   /** A story: every scene in words, with its pictures, the engineering folded. */
   const renderStory = (s) => {
-    const words = (list) => (list || []).map((t) => `<p>${inline(parseBlocks(t)[0].parts)}</p>`).join('');
+    const words = (list) => (list || []).map(rich).join('');
     return `${words(s.opening)}
     ${s.scenes.map((x) => `<section id="${x.id}"><h2>${e(x.title)}</h2>${words(x.say)}${x.notes ? `<ul>${x.notes.map((n) => `<li>${e(n)}</li>`).join('')}</ul>` : ''}${x.image ? `<img src="${a(x.image.src)}" width="${x.image.w}" height="${x.image.h}" alt="${a(x.image.alt)}" loading="lazy">` : ''}${words(x.then)}${x.under ? `<details><summary>${e(x.under[0])}</summary>${rich(x.under[1])}</details>` : ''}</section>`).join('\n    ')}
+    <h2>${e(s.ending.title)}</h2>${words(s.look === 'plain' ? [...s.ending.say, s.ending.then] : [s.ending.then])}
     <p><a href="${a(s.ending.link[1])}" rel="noopener noreferrer">${e(s.ending.link[0])}</a></p>`;
   };
 
@@ -547,6 +549,11 @@ ${FOOTER}`;
 // ════════════════════════════════════════════════════════════════════════════════
 {
 
+  const inline = (text) => parseInline(text).map((t) => {
+    if (t.code) return `<code>${e(t.code)}</code>`;
+    return t.href ? `<a href="${a(t.href)}">${e(t.text)}</a>` : e(t.text);
+  }).join('');
+
   /** Render one blog content block to HTML. */
   const renderBlock = (block, idx) => {
     switch (block.type) {
@@ -562,8 +569,10 @@ ${FOOTER}`;
           block.items.map((item) => `<li>${e(item)}</li>`).join('') +
           '</ul>'
         );
+      case 'code':
+        return `<pre><code>${e(block.text)}</code></pre>`;
       default:
-        return `<p>${e(block.text)}</p>`;
+        return `<p>${inline(block.text)}</p>`;
     }
   };
 

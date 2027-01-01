@@ -12,19 +12,14 @@ const slowFew = {
       content: "Response times are not spread evenly around a middle. Most requests are quick and a few are very slow. An average blends the two into a number that nobody experienced. Percentiles show them separately: the 99th percentile is the time that 99 out of 100 requests stay within.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Nine friends arrive on time and one is two hours late. On average, everyone was twelve minutes late. That describes none of the ten people, and it does not help you decide when to serve dinner.",
         dev: "The mean is a summary for bell curves. Latency is a tall spike with a long tail to the right, often with a second bump where a timeout, a cache miss or a garbage collection lives.",
         interview: "p50 tells you about the ordinary path. p99 tells you about queues, retries and contention. They usually have different causes and different fixes.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "The slow few are not the same as few people. A page that needs many requests is as slow as its slowest one, so rare slowness spreads to almost everybody.",
-        dev: "With 1 slow request in 100 and 50 requests per page, about 4 in 10 page views hit at least one. Your busiest users load the most, so they notice first.",
-        interview: "It shows whether you think about distributions or about single numbers. Expect to be asked how p99 for a page relates to p99 for a service. It is worse, and you can work out by how much.",
       },
     },
     {
@@ -34,9 +29,6 @@ const slowFew = {
         dev: "Record each duration with a clock that cannot jump, `performance.now()`, and put it into a histogram. In Node, look at two more things beside it: event loop delay from `monitorEventLoopDelay`, and the time spent waiting for the database. If requests slow down together with the loop, some JavaScript is hogging the thread. If the loop is calm, look further down.",
         interview: "You cannot average percentiles. The p99 of ten servers is not the mean of ten p99s. Merge the histograms and then compute it.\n\nWatch how the load is generated as well. A test client that waits for each reply before sending the next one goes quiet just when the server is stuck, so it records one slow request where real users would have had fifty. Send at a fixed rate and measure from the moment each request was due.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

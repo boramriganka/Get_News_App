@@ -12,19 +12,14 @@ const fixingRetrieval = {
       content: "An assistant that answers from your documents does two jobs: it finds a few passages, then it writes an answer from them. When the answer is wrong, the first job is usually to blame. This piece is about that one. For how the whole thing fits together, start with [letting a model look things up](/explained/rag-retrieval-augmented-generation).",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Someone has cut your handbook into index cards. One card says \"After that it is 50 percent.\" After what? Fifty percent of what? The librarian cannot tell, so the card stays in the drawer, and you get a different one that happens to mention 30 days.",
         dev: "It is a search engine bug that looks like a language model bug. You would not fix a broken SQL query by rewording the text on the page. Yet people rewrite the prompt for a week before looking at what was retrieved.",
         interview: "Split the system in two and give each half its own number. Retrieval: was the right passage in the top k? Generation: given the right passage, was the answer faithful to it? Until you have both, you cannot say what is broken.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "A model given the wrong page will still answer, politely and with confidence. You will not notice from the tone.",
-        dev: "No prompt can recover a passage that was never fetched. If the right one is not in the top 20, everything after that step is wasted effort.",
-        interview: "It is also the cheapest part to improve. Changing how text is split or indexed costs an afternoon of re-indexing. Changing the model costs far more and often does not help.",
       },
     },
     {
@@ -34,9 +29,6 @@ const fixingRetrieval = {
         dev: "In the order I would try them:\n\n(1) Split on headings and keep tables whole. (2) Put a line of context on every chunk before indexing: the title, or a sentence saying what it is about. (3) Run keyword search next to vector search and merge the two lists by rank, because product codes and names get lost in vectors. (4) Fetch 50 candidates and let a reranker, which reads the question and passage together, choose five.",
         interview: "Merging by rank is one line, and it avoids comparing scores that are not on the same scale:\n\n```\nscore(doc) = sum(1 / (60 + rank_in_list))\n```\n\nA bi-encoder turns question and passage into vectors separately, so passages can be indexed in advance. A cross-encoder reads both together, which is more accurate and far too slow for the whole collection. That is why it comes second.\n\nAt scale, the index is a trade too. HNSW has good recall and a large memory bill. IVF with product quantization fits billions of vectors and gives up some recall.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

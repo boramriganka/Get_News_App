@@ -165,7 +165,7 @@ const ExplainerPage = () => {
               )}
               <div>
                 <dt>Length</dt>
-                <dd>{explainer.readingTime} minutes</dd>
+                <dd>{explainer.readingTime} {explainer.readingTime === 1 ? "minute" : "minutes"}</dd>
               </div>
               {first.length > 0 && (
                 <div>

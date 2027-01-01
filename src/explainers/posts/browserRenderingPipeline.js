@@ -12,19 +12,14 @@ const browserRenderingPipeline = {
       content: "A browser turns HTML into a page in a fixed order. It reads the HTML into a tree of elements, works out the styles, measures where every box goes, paints the boxes, and puts the painted layers together on screen. Some files hold up this line. Knowing which ones is most of front-end performance.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Think of printing a poster. You need the text and the style guide before you can lay anything out. Then you measure, then you ink, then you stack the sheets. If someone interrupts while you are still reading the text and says \"stop until my courier arrives\", that is a script tag.",
         dev: "Think of a build pipeline with cached steps. Change something early and everything after it runs again. Change only the last step and it is nearly free. Moving an element with `top` goes back to layout. Moving it with `transform` can be done in the last step.",
         interview: "Describe it as a dependency chain: DOM and styles feed layout, layout feeds paint, paint feeds compositing. Then name the two kinds of blocking. Those are the parts worth points.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It explains the blank screen. The browser usually has your words long before it is allowed to show them, because it is waiting for a file.",
-        dev: "Most loading advice is one of three moves on this line: send less that blocks, let things load without blocking, or start important downloads earlier. If you know the order, you can work out which one a slow page needs.",
-        interview: "The same model covers loading and animation. Loading is about reaching the first paint. Animation is about which steps have to run again every frame.",
       },
     },
     {
@@ -34,9 +29,6 @@ const browserRenderingPipeline = {
         dev: "The rules for a script in the head:\n\n```\n<script src=\"a.js\"></script>        stops the parser\n<script defer src=\"a.js\"></script>  runs after parsing, in order\n<script async src=\"a.js\"></script>  runs as soon as it arrives\n```\n\nModule scripts behave like `defer`. A second, faster scanner looks ahead in the HTML and starts downloads early, so a blocked parser does not mean an idle network.",
         interview: "Stylesheets block painting, not parsing. But a script that follows a stylesheet waits for it, since it may ask for a computed style, so a slow stylesheet can stall the parser through the script.\n\nAfter layout, paint produces lists of drawing commands, and the compositor thread turns layers into the final image. A change to `transform` or `opacity` on its own layer can be handled there, without the main thread. Reading `offsetHeight` just after changing a style forces layout to happen at once.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

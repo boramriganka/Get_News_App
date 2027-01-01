@@ -12,19 +12,14 @@ const coreWebVitals = {
       content: "Core Web Vitals are three measurements Google collects from real visits. LCP is how long until the largest thing on the first screen appears. INP is how long the page takes to react when you tap, click or type. CLS is how much the content moves about on its own. The targets are 2.5 seconds, 200 milliseconds and 0.1.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Picture a restaurant. LCP is how long the main dish takes. INP is how long before the waiter looks up when you raise a hand. CLS is whether someone moves your plate while you are eating. A place can do well at two and still ruin the evening with the third.",
         dev: "They cover three different phases. LCP is mostly network and render-blocking work. INP is main-thread work during use. CLS is layout. That is why one fix rarely moves all three.",
         interview: "Give each one a feeling and a number, then say where the number comes from: real Chrome users, at the 75th percentile. That last part is what separates these from a Lighthouse score.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "The old measurement was \"has the page finished loading\", and a page can finish loading and still be unusable. These three try to describe what the visit felt like.",
-        dev: "They are worth fixing because people feel them. Google also uses them in ranking, but as one signal among many, and a relevant slow page can still beat a fast irrelevant one. Treat ranking as a bonus.",
-        interview: "Averages hide the visitors who suffer most. Scoring the 75th percentile means three out of four visits must meet the target, so you cannot pass on the strength of your own laptop and office wifi.",
       },
     },
     {
@@ -34,9 +29,6 @@ const coreWebVitals = {
         dev: "LCP keeps updating as larger elements appear, and stops at the first tap, scroll or key press. INP covers clicks, taps and key presses for the whole visit and reports close to the worst one. CLS scores each unexpected shift as the share of the screen affected times the distance moved, groups shifts into bursts, and keeps the worst burst.\n\nThe `web-vitals` library reports all three from your own visitors.",
         interview: "Details that come up. INP has three parts: input delay, processing time and presentation delay. On pages with many interactions, one outlier is ignored for every 50. CLS bursts last at most 5 seconds with gaps under 1 second, and shifts within 500 ms of an input are not counted. Public field data comes from the Chrome UX Report, a rolling 28-day window, so a fix takes weeks to show fully.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

@@ -12,19 +12,14 @@ const onCallHelper = {
       content: "When a website breaks, something has to notice and someone has to find out why. The noticing is mostly statistics: compare what is happening with what usually happens at this hour. The finding out is where a language model can help, by reading recent changes and past incidents and suggesting where to look. A person still decides.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "A smoke alarm that shrieks at every slice of toast gets its battery taken out. A good one waits a moment to be sure and rings once. Then the investigator arrives, asks what changed today, and gives the chief a short list, not a verdict.",
         dev: "Detection is a classifier with a cost for each kind of mistake. Diagnosis is retrieval and ranking over recent changes. Build and measure them separately, since they fail separately.",
         interview: "Split it in two at once. Detection must be fast, cheap and predictable, so no language model. Diagnosis can take a minute and be wrong, so long as it shows its evidence.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "Tired people make mistakes, and people who are woken for nothing stop believing the alarm. Then the real one is ignored.",
-        dev: "Large systems change constantly. At any moment there are thousands of recent code and settings changes, and one of them is often the culprit. Reading them all at 3 am is not realistic.",
-        interview: "A wrong suggestion is worse than none, because it sends people the wrong way while the clock runs. That is why the good designs would rather stay silent than guess.",
       },
     },
     {
@@ -34,9 +29,6 @@ const onCallHelper = {
         dev: "Two settings matter for detection: how far from normal, and for how long. A common alternative skips forecasting and watches the error budget. If you promise 99.9% over 30 days, burning the budget 14.4 times too fast for an hour uses 2% of the month, which is worth waking someone for.\n\nFor diagnosis, narrow the changes by time and by which services depend on which. Then let the model rank what is left.",
         interview: "Burn-rate alerts use a long window to be sure and a short one to stop promptly after recovery: for example an hour, confirmed over five minutes. Google's workbook derives the numbers.\n\nFor ranking causes, evaluate by replaying old incidents using only what was known when each began. It is easy to leak the answer by including a ticket that was written later.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

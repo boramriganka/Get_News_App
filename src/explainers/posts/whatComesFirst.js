@@ -12,19 +12,14 @@ const whatComesFirst = {
       content: "When you open an app, it has millions of things it could show and a fraction of a second to choose. It does this in stages: a quick, rough pass finds a few hundred candidates, a careful one scores them, and a last one arranges them. The scoring rule decides what kind of feed it is. This is older than language models, and still the pattern most AI products use to choose what to show.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "Planning a wedding menu. A scout shortlists a few hundred dishes the family might like. A chef tastes and scores each one. Then someone arranges the order, so there are not five paneer dishes in a row. If you pay the caterer by how many plates are picked up, you will get food that looks good, not food people finish.",
         dev: "It is a query plan. Use a cheap index to cut millions of rows to hundreds, then run the expensive function on what is left. Nobody runs the expensive function on the whole table.",
         interview: "Draw the funnel: retrieval, ranking, re-ranking. Put a latency on each. Then spend your time on the objective, because that is where the product lives.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "It explains why your feed feels the way it does. If it is full of things you regret clicking, it was probably built to get clicks.",
-        dev: "The staging is what makes it possible at all. A heavy model on 500 items fits in a couple of hundred milliseconds. On a million it does not fit anywhere.",
-        interview: "The system trains on its own output. It shows something, people click because it was shown, and it learns that they like it. Without care, a feed ends up very sure about a small part of the world.",
       },
     },
     {
@@ -34,9 +29,6 @@ const whatComesFirst = {
         dev: "The first stage often uses two networks, one for the person and one for the item, trained so that a good match gives a large dot product. Item vectors are computed in advance, so serving is one network call and a nearest-neighbour lookup.\n\nThe second stage predicts several things at once, and a weighted sum turns them into a score:\n\n```\nscore = w1*click + w2*minutes + w3*like - w4*hide\n```",
         interview: "Position bias is the detail to bring up yourself. Things shown first get clicked more, whatever they are. Log the position, give it to the model in training, and neutralise it when serving. Otherwise you are learning from your own past ordering.\n\nExploration is the other one: hold back a few places for items the model is unsure about, or it never finds out.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

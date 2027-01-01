@@ -115,10 +115,10 @@ const SpinningTop = () => {
   const late = () => { const p = 1 - 7 / LONG; s.current = { p, going: true, held: false }; top.current.put(p, 7); setState('going'); };
 
   const words = {
-    rest: 'It lies there until you want something from it.',
-    going: left > 24 ? 'It gets up the way it fell.' : left > 8 ? 'Quick and upright. The sun goes down as the time does.' : left > 3 ? 'It begins to lean, and to go round.' : 'Now.',
-    held: 'You stopped, so time all but stops in there too.',
-    over: 'The rim met the table as the clock reached zero. Now it rolls round its own foot until it is tired.',
+    rest: 'Thirty seconds is short for a session, but the steps are the same.',
+    going: left > 24 ? 'Getting up: the recording of the fall, played backwards.' : left > 8 ? 'Spinning fast enough to stay upright.' : left > 3.5 ? 'Close to the critical speed. It leans more and circles faster.' : 'This is the recorded fall, started 3.5 seconds before the end.',
+    held: 'On pause the simulation slows to 3 percent of its speed.',
+    over: 'The rim hit the table at zero. The rest of the recording is it rolling to a stop.',
   };
 
   return (

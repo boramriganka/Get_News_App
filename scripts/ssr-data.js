@@ -18,6 +18,6 @@ export {
 export { HOME_COPY, START_HERE } from '../src/explainers/homeCopy.js';
 export { DEPTHS } from '../src/explainers/depths.js';
 export { IDEA, SCENARIOS, run as runModel, caption } from '../src/explainers/models/eventLoop.js';
-export { parseBlocks } from '../src/utils/richText.js';
+export { parseBlocks, parseInline } from '../src/utils/richText.js';
 export { labelsFor } from '../src/explainers/sectionLabels.js';
 export { QUESTIONS, helpsToKnow, nextIn, related } from '../src/explainers/discover.js';

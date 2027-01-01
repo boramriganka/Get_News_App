@@ -12,19 +12,14 @@ const teachOrTell = {
       content: "When a model does not do what you want, there are three levers. You can ask differently, which is prompting. You can give it the right text to read, which is retrieval. Or you can train it further, which is fine-tuning. LoRA is a way of fine-tuning that leaves the original model alone and trains a small add-on.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "You hire someone. Prompting is explaining the task. Retrieval is giving them the company handbook. Fine-tuning is sending them on a course. You would never send someone on a course to learn this month's price list. You would hand them the list.",
         dev: "Weights are compiled code and context is configuration. You do not recompile to change a setting. LoRA is closer to a patch file: small, stored on its own, applied on top, easy to take off.",
         interview: "Say the decision first: facts go in the context, behaviour goes in the weights. Then give LoRA as the cheap way to do the second, with its cost.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "Training sounds like the serious option, so people reach for it first. It is slow, it goes out of date, and it is often the wrong tool.",
-        dev: "Facts change. A search index can be updated in minutes, a fine-tune needs a new training run. With retrieval you also get sources to show, and you can filter by who is asking. Weights cannot do either.",
-        interview: "Fine-tuning on facts can make things worse. The model picks up the confident tone of the examples faster than their content, so you get fluent answers that are wrong in a new way.",
       },
     },
     {
@@ -34,9 +29,6 @@ const teachOrTell = {
         dev: "For a weight matrix W, LoRA learns a correction that is the product of two narrow matrices:\n\n```\nW' = W + (alpha / r) * B @ A\n# W: 4096 x 4096 = 16.8M numbers, frozen\n# A: r x 4096, B: 4096 x r\n# r = 8 -> 65,536 trained, 0.39%\n```\n\nB starts at zero, so training begins from exactly the model you had. Merged into W it adds no time when running. Kept separate, one base model can serve many adapters.",
         interview: "Memory is the practical gain. Full fine-tuning with Adam in mixed precision needs roughly 16 bytes per parameter: weights, gradients, a full-precision copy and two running averages. For 8 billion parameters that is about 128 GB before activations. A frozen base needs 2 bytes each, or about half a byte in 4 bits, which is QLoRA.\n\nThe bet is that the change a task needs has low rank. Often it does. When it does not, LoRA falls short of a full fine-tune.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',

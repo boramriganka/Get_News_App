@@ -12,19 +12,14 @@ const editingTogether = {
       content: "In a shared document, everybody edits their own copy and sends the changes to everybody else. The hard part is that your change was made on text the other person had already altered. This piece is about how two copies that disagree for a moment end up the same.",
     },
     {
+      type: 'visual',
+    },
+    {
       type: 'analogy',
       content: {
         simple: "You tell a friend on the phone, \"cross out the third item on the list\". While you were talking, they added something at the top. The third item is now a different one. Your instruction was right when you said it and wrong when they heard it.",
         dev: "It is a merge conflict that happens several times a second and that nobody is allowed to see. Git can stop and ask you. A text editor cannot stop between two letters.",
         interview: "The usual shape is optimistic replication: apply locally at once, reconcile later. What you choose is the reconciliation. Either transform operations against each other, or use a data type whose operations can be applied in any order.",
-      },
-    },
-    {
-      type: 'why',
-      content: {
-        simple: "Nobody would use an editor that waits for a server before showing a letter. So your letter appears immediately, and the software has to deal with the consequences.",
-        dev: "The failure is silent. No exception, no red banner. Two people simply have different documents, and each believes theirs is the real one. You find out when one of them prints it.",
-        interview: "It tests whether you can name what must hold: every copy ends the same, an edit never lands before something it depends on, and the result still means what each person meant. The third is the one that a simple \"last save wins\" throws away.",
       },
     },
     {
@@ -34,9 +29,6 @@ const editingTogether = {
         dev: "The server keeps a numbered list of accepted edits. A client sends one batch at a time, marked with the last number it knows, and collects further typing until the reply comes back.\n\n```\nclient → { base: 41, id: \"c7-12\", edit: [keep 8, delete 1, insert \"6\"] }\nserver: transform against 42, 43 … then store as 44\nclient ← { accepted: 44 }\nothers ← { number: 44, edit: … }\n```\n\nOne batch in flight means the server never has to untangle two of yours. The `id` lets it ignore a repeat after a dropped connection.",
         interview: "With a central server, operational transformation only needs to transform a client's edit against the edits it missed. Without a central order you need stronger guarantees, and that is where CRDTs fit: every character gets a permanent identity, so \"after this character\" stays true whatever else happens. You pay with metadata, and with markers for deleted text that must be cleaned up some day.\n\nMany design tools take a third route. Two people rarely change the same property of the same shape, so the last value to reach the server wins, property by property.",
       },
-    },
-    {
-      type: 'visual',
     },
     {
       type: 'example',
