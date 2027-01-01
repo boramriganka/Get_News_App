@@ -13,7 +13,6 @@ import reactVsVue from './posts/reactVsVue';
 import cursorAndClaude from './posts/cursorAndClaude';
 import prReviewChecklist from './posts/prReviewChecklist';
 import colorSystems from './posts/colorSystems';
-import colorPaletteCaseStudy from './posts/colorPaletteCaseStudy';
 import vueMigration from './posts/vueMigration';
 import portfolioProjects from './posts/portfolioProjects';
 import expensiveSecretToWinning from './posts/expensiveSecretToWinning';
@@ -66,6 +65,7 @@ import slowDown from './posts/slowDown';
 import lostUpdate from './posts/lostUpdate';
 import slowFew from './posts/slowFew';
 import focusTimers from './stories/focusTimers';
+import palette from './stories/palette';
 
 // A story is read once, from top to bottom, with the pieces in it.
 const storyWords = (s) => [...s.opening, ...s.scenes.flatMap((x) => [x.title, ...x.say, ...(x.then || []), ...(x.under || [])])].join(' ');
@@ -129,7 +129,6 @@ const allExplainers = [
   cursorAndClaude,
   prReviewChecklist,
   colorSystems,
-  colorPaletteCaseStudy,
   vueMigration,
   portfolioProjects,
   expensiveSecretToWinning,
@@ -146,7 +145,7 @@ const allExplainers = [
   greatDecoupling,
 ]
   .map((e) => ({ ...e, readingTime: readingTimeOf(e) }))
-  .concat({ ...focusTimers, readingTime: estimateReadingTime(storyWords(focusTimers)) + 4 })
+  .concat([[focusTimers, 4], [palette, 2]].map(([s, play]) => ({ ...s, readingTime: estimateReadingTime(storyWords(s)) + play })))
   .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
 export const getBySlug = (slug) => allExplainers.find((e) => e.slug === slug) || null;

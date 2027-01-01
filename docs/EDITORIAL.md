@@ -25,7 +25,13 @@ the originals stay.
 
 A story (`kind: 'story'`, in `src/explainers/stories/`) is a page of its own:
 scenes with at most about a hundred words before something to touch or look at,
-and the engineering folded underneath. Everything told in it has to have happened.
+and the engineering in the text, with code where it helps. Everything told in it has to
+have happened, and every number comes from running or reading the project.
+
+Pieces about our own projects sound like a person explaining their work: say what
+the problem was, what the code does about it and what that costs. Use contractions
+and ordinary connecting words. Leave out closing one-liners, things that "have
+manners", and feelings nobody reported. Say what is still wrong.
 Where a piece can run the real code, it does: `stories/engine` holds files taken
 unchanged from Dear Memory.
 

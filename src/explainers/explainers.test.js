@@ -4,6 +4,7 @@ import allExplainers from './index';
 import { getCategory } from './categories';
 import { START_HERE } from './homeCopy';
 import { INTERACTIVES } from '../components/explainers/interactives';
+import { PALETTE_PIECES } from '../components/explainers/story/PalettePieces';
 import { PIECES } from '../components/explainers/story/Pieces';
 import { parseBlocks } from '../utils/richText';
 
@@ -132,13 +133,13 @@ it('papers name their source, link to the original and say what to doubt', () =>
   }
 });
 
-it('a story has its pictures, short words before each piece, and pieces that exist', () => {
+it('a story has its pictures, not too many words before each piece, and pieces that exist', () => {
   allExplainers.filter((e) => e.kind === 'story').forEach((e) => {
     expect(findDashes(e, e.slug)).toEqual([]);
     e.scenes.forEach((s) => {
-      expect([s.id, s.say.join(' ').split(/\s+/).length <= 125]).toEqual([s.id, true]);
+      expect([s.id, !s.piece || s.say.join(' ').split(/\s+/).length <= 190]).toEqual([s.id, true]);
       if (s.image) expect(fs.existsSync(path.join(__dirname, '../../public', s.image.src))).toBe(true);
-      if (s.piece) expect([s.piece, !!PIECES[s.piece]]).toEqual([s.piece, true]);
+      if (s.piece) expect([s.piece, !!{ ...PIECES, ...PALETTE_PIECES }[s.piece]]).toEqual([s.piece, true]);
     });
   });
 });

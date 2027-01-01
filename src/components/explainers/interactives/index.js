@@ -13,7 +13,6 @@ export const INTERACTIVES = {
   AIDevWorkflow: React.lazy(() => import('./AIDevWorkflow')),
   PRChecklist: React.lazy(() => import('./PRChecklist')),
   ColorSystemsDemo: React.lazy(() => import('./ColorSystemsDemo')),
-  ColorPaletteExplorer: React.lazy(() => import('./ColorPaletteExplorer')),
   VueMigration: React.lazy(() => import('./VueMigration')),
   PortfolioRubric: React.lazy(() => import('./PortfolioRubric')),
   TokenizerLab: React.lazy(() => import('./TokenizerLab')),
