@@ -1,6 +1,162 @@
 {
-  "updatedAt": "2027-01-02T11:19:21.429Z",
+  "updatedAt": "2027-01-02T18:14:30.914Z",
   "items": [
+    {
+      "id": "post_4f492a7dca70",
+      "type": "signal",
+      "title": "River-1-Base now available on AI Gateway",
+      "dek": "Signal note · 1 source · importance 0.74 · generated draft",
+      "sources": [
+        {
+          "title": "River-1-Base now available on AI Gateway",
+          "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+          "source": "Vercel Blog"
+        }
+      ],
+      "tags": [
+        "llm"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Vercel Blog published “River-1-Base now available on AI Gateway”. The radar grouped this as a single-source story from Vercel Blog on the LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "River-1-Base now available on AI Gateway",
+              "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+              "source": "Vercel Blog"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_072d115de3f5",
+      "createdAt": "2027-01-02T18:14:30.914Z",
+      "publishedAt": "2027-01-02T18:14:30.914Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_ac139483366f",
+      "type": "signal",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "dek": "Signal note · 1 source · importance 0.7 · generated draft",
+      "sources": [
+        {
+          "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+          "url": "https://arxiv.org/abs/2612.51164v1",
+          "source": "arXiv AI"
+        }
+      ],
+      "tags": [
+        "ai-papers"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "arXiv AI published “High-dimensional Bayesian Inversion with Black-box Simulators”. The radar grouped this as a single-source story from arXiv AI on the AI papers beat. The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "Papers signal where model capabilities head 6–12 months before they appear in products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+              "url": "https://arxiv.org/abs/2612.51164v1",
+              "source": "arXiv AI"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_6dc82f41b488",
+      "createdAt": "2027-01-02T18:14:30.914Z",
+      "publishedAt": "2027-01-02T18:14:30.914Z",
+      "autoPublished": true
+    },
+    {
+      "id": "post_13626d507ff8",
+      "type": "signal",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "dek": "Signal note · 1 source · importance 0.85 · generated draft",
+      "sources": [
+        {
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "ai-coding",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "Hacker News published “Ask HN: What tools are you using to avoid AI lock in?”. The radar grouped this as a single-source story from Hacker News on the AI coding tools, AI agents beat. It is drawing attention on Hacker News (617 points). The linked originals carry the substance; this note is the pointer and the so-what."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
+            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
+          ]
+        },
+        {
+          "type": "developerImpact",
+          "items": [
+            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "Ask HN: What tools are you using to avoid AI lock in?",
+              "url": "https://news.ycombinator.com/item?id=51147014",
+              "source": "Hacker News"
+            }
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": "clu_33287481350a",
+      "createdAt": "2027-01-02T18:14:30.911Z",
+      "publishedAt": "2027-01-02T18:14:30.911Z",
+      "autoPublished": true
+    },
     {
       "id": "post_a1fc6603916f",
       "type": "signal",
@@ -7106,173 +7262,6 @@
       "clusterId": "clu_b16085347e5b",
       "createdAt": "2026-12-23T09:49:07.201Z",
       "publishedAt": "2026-12-23T09:49:07.201Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_ff8f94da9946",
-      "type": "signal",
-      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-          "url": "https://arxiv.org/abs/2612.37674v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-              "url": "https://arxiv.org/abs/2612.37674v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_8fc231e50d90",
-      "createdAt": "2026-12-23T09:49:07.201Z",
-      "publishedAt": "2026-12-23T09:49:07.201Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_3864e4da5402",
-      "type": "signal",
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-          "url": "https://arxiv.org/abs/2612.37731v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "ai-coding",
-        "llm",
-        "agents",
-        "dev-productivity"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI coding tools, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "AI coding tools are changing the day-to-day shape of engineering work faster than team practices adapt.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Trial it on a low-stakes repo first and compare against your current workflow before standardizing.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-              "url": "https://arxiv.org/abs/2612.37731v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_063e46c7d494",
-      "createdAt": "2026-12-23T09:49:07.197Z",
-      "publishedAt": "2026-12-23T09:49:07.198Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_8ba53e90edeb",
-      "type": "signal",
-      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-          "url": "https://arxiv.org/abs/2612.35479v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "agents"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver”. The radar grouped this as a single-source story from arXiv AI on the AI papers, AI agents beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Agent and tool-use patterns are converging on standards (like MCP) that will outlive individual products."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-              "url": "https://arxiv.org/abs/2612.35479v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_dd85632727ee",
-      "createdAt": "2026-12-23T02:10:00.349Z",
-      "publishedAt": "2026-12-23T02:10:00.349Z",
       "autoPublished": true
     }
   ]
