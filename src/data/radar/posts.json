@@ -1,6 +1,117 @@
 {
-  "updatedAt": "2027-01-02T18:14:30.914Z",
+  "updatedAt": "2027-01-02T19:05:03.161Z",
   "items": [
+    {
+      "id": "post_1a8f332e978c",
+      "type": "briefing",
+      "title": "Daily briefing — 2027-01-02",
+      "dek": "The 6 highest-signal clusters from the last 24 hours, with links to every original source.",
+      "sources": [
+        {
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Blood language: More sweat and tears than proper benchmarking",
+          "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+          "source": "Hacker News"
+        },
+        {
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "url": "https://ghost.hack.build/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+          "url": "https://www.petervijeh.com/projects/iran-strike",
+          "source": "Hacker News"
+        }
+      ],
+      "tags": [
+        "llm",
+        "agents"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "content": "The radar ingested 21 signals from 1 source in the last 24 hours. The strongest activity sits on the AI agents, LLMs beats. Below are the 6 clusters that scored highest on relevance, credibility, and novelty."
+        },
+        {
+          "type": "whyItMatters",
+          "items": [
+            "2026 in LLMs: The year of tools in a loop — 1 source, importance 0.65, on the LLMs beat.",
+            "Teaching Novice Computing and Programming in the Agentic AI Era — 1 source, importance 0.59, on the AI agents beat.",
+            "Stewart Brand has died — 1 source, importance 0.35, on the engineering beat.",
+            "Blood language: More sweat and tears than proper benchmarking — 1 source, importance 0.34, on the engineering beat.",
+            "StarCraft Ghost Full Game Restored (Mostly) — 1 source, importance 0.33, on the engineering beat."
+          ]
+        },
+        {
+          "type": "sources",
+          "items": [
+            {
+              "title": "2026 in LLMs: The year of tools in a loop",
+              "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+              "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Stewart Brand has died",
+              "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Blood language: More sweat and tears than proper benchmarking",
+              "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+              "source": "Hacker News"
+            },
+            {
+              "title": "StarCraft Ghost Full Game Restored (Mostly)",
+              "url": "https://ghost.hack.build/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+              "url": "https://www.petervijeh.com/projects/iran-strike",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "type": "checklist",
+          "items": [
+            "Read the linked originals — this digest is a map, not the territory.",
+            "Check whether anything here touches a dependency you ship to production.",
+            "File anything adoption-worthy as a spike ticket instead of upgrading on impulse.",
+            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production.",
+            "Map this against your tool-calling architecture; favor patterns you can swap providers under."
+          ]
+        }
+      ],
+      "status": "published",
+      "generated": true,
+      "generator": "template",
+      "clusterId": null,
+      "digestDate": "2027-01-02",
+      "createdAt": "2027-01-02T19:05:03.160Z",
+      "publishedAt": "2027-01-02T19:05:03.161Z",
+      "autoPublished": true
+    },
     {
       "id": "post_4f492a7dca70",
       "type": "signal",
@@ -7208,60 +7319,6 @@
       "clusterId": "clu_9bfe7ff63e19",
       "createdAt": "2026-12-23T17:11:23.819Z",
       "publishedAt": "2026-12-23T17:11:23.820Z",
-      "autoPublished": true
-    },
-    {
-      "id": "post_fea7dd486d29",
-      "type": "signal",
-      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-      "dek": "Signal note · 1 source · importance 0.9 · generated draft",
-      "sources": [
-        {
-          "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-          "url": "https://arxiv.org/abs/2612.37726v1",
-          "source": "arXiv AI"
-        }
-      ],
-      "tags": [
-        "ai-papers",
-        "llm"
-      ],
-      "blocks": [
-        {
-          "type": "summary",
-          "content": "arXiv AI published “Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions”. The radar grouped this as a single-source story from arXiv AI on the AI papers, LLMs beat. The linked originals carry the substance; this note is the pointer and the so-what."
-        },
-        {
-          "type": "whyItMatters",
-          "items": [
-            "Papers signal where model capabilities head 6–12 months before they appear in products.",
-            "Model and inference changes move the cost, latency, and capability envelope for anything built on LLMs."
-          ]
-        },
-        {
-          "type": "developerImpact",
-          "items": [
-            "Read the abstract and limitations section; treat benchmark claims as unverified until reproduced.",
-            "Re-baseline prompts, token budgets, and evals before swapping models or providers in production."
-          ]
-        },
-        {
-          "type": "sources",
-          "items": [
-            {
-              "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-              "url": "https://arxiv.org/abs/2612.37726v1",
-              "source": "arXiv AI"
-            }
-          ]
-        }
-      ],
-      "status": "published",
-      "generated": true,
-      "generator": "template",
-      "clusterId": "clu_b16085347e5b",
-      "createdAt": "2026-12-23T09:49:07.201Z",
-      "publishedAt": "2026-12-23T09:49:07.201Z",
       "autoPublished": true
     }
   ]
